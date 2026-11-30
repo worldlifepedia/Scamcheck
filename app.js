@@ -745,7 +745,7 @@
     return meta.m.map(m => {
       const label = t("metric" + m.k.charAt(0).toUpperCase() + m.k.slice(1)) || L(m.n);
       const [lo, hi] = m.f;
-      const local = lo === hi ? money(lo, meta.sym, meta.cur) : money(lo, meta.sym, meta.cur) + "–" + fmtNum(hi, meta.cur);
+      const local = lo === hi ? money(lo, meta.sym, meta.cur) : meta.sym + shortNum(lo, meta.cur) + "–" + shortNum(hi, meta.cur);
       const hv = h.cur === meta.cur ? "" : (lo === hi ? homeAmt(lo, meta.cur) : "≈ " + h.sym + fmtNum(conv(lo, meta.cur, h.cur), h.cur) + "–" + fmtNum(conv(hi, meta.cur, h.cur), h.cur));
       return `<div class="city-metric"><span>${esc(label)}</span><b>${esc(local)}</b><em>${esc(hv)}</em></div>`;
     }).join("");
