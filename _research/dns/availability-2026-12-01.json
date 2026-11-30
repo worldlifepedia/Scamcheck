@@ -32,8 +32,9 @@
   },
   {
    "domain": "scamcheck.co",
-   "rdap": "no-service",
-   "dns": "76.223.54.146"
+   "rdap": "registered",
+   "dns": "76.223.54.146",
+   "note": ".co는 RDAP 미제공. DNS 76.223.54.146(파킹 IP)+/lander → 등록됨. Cloudflare 검색에서도 Unavailable"
   },
   {
    "domain": "scamcheck.app",
@@ -187,12 +188,17 @@
   {
    "domain": "scamcheck.co.kr",
    "rdap": "available",
-   "dns": null
+   "dns": null,
+   "note": "KRNIC RDAP 404 재확인(2026-12-01), DNS NXDOMAIN"
   },
   {
    "domain": "scamcheck.kr",
-   "rdap": "available",
-   "dns": "150.230.217.153"
+   "rdap": "registered",
+   "dns": "150.230.217.153",
+   "registered": "2026-10-05",
+   "expires": "2027-10-05",
+   "note": "KRNIC RDAP 직접 재확인(2026-12-01). 자동 점검의 404는 레이트리밋 오류로 판단"
   }
- ]
+ ],
+ "corrections": "자동 RDAP 조회가 레이트리밋으로 404를 반환한 건은 레지스트리 RDAP 직접 재조회로 정정했다(.kr 계열)."
 }

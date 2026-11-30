@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # ScamCheck v2.0 build: validate data, emit data.js / citylist / search index / static pages / sitemap
-import json, os, re, glob, html, shutil, sys
+import json, os, re, glob, html, shutil, sys, difflib
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
@@ -469,7 +469,8 @@ ICONIC = {
 
 
 def add_venue_variants(c):
-    """The same iconic dish at a tourist/mall restaurant, priced separately."""
+    """Retired in v5.0: the "· 관광지" copies read as duplicate rows."""
+    return c
     for pat in ICONIC.get(c["slug"], []):
         base = next((i for i in c["items"] if i["c"] in ("fruit", "dining") and i.get("vl") != "tourist"
                      and re.search(pat, i["n"][0] + " " + i["n"][1], re.I)), None)
@@ -508,9 +509,26 @@ def canon_name(n):
     return s
 
 
+QUAL = re.compile(r"(1인분|1인|1개|2인|60분|1시간|30분|500g|200g|100g|1kg|1병|1잔|1장|1세트|1팩|1통|1봉|관광지|현지가|정찰제|기념품|메뉴판|· 관광지)")
+KEEP_APART = [("발마사지", "마사지"), ("앱", "택시"), ("쌀국수 보", "쌀국수 가"), ("미고렝", "바미"),
+              ("칙킨", "사테"), ("슬링", "키트"), ("갈비", "닭갈비"), ("가든스", "온실"), ("택시", "버스")]
+
+
+def _core(name):
+    x = re.sub(r"[^0-9a-z가-힣]", "", QUAL.sub("", name.lower()))
+    return x
+
+
+def _keep_apart(a, b):
+    for x, y in KEEP_APART:
+        if (x in a) != (x in b):
+            return True
+    return False
+
+
 def cleanup(c):
     drop = DEDUPE.get(c["slug"], set())
-    out, seen = [], set()
+    out, seen, cores = [], set(), []
     for it in c["items"]:
         if it["n"][0] in drop:
             continue
@@ -524,6 +542,20 @@ def cleanup(c):
         if key and key in seen:
             continue
         seen.add(key)
+        core = _core(it["n"][0])
+        dup = None
+        if core and len(core) >= 3:
+            for prev_core, prev_name in cores:
+                if abs(len(prev_core) - len(core)) > 6:
+                    continue
+                r = difflib.SequenceMatcher(None, prev_core, core).ratio()
+                contained = (prev_core in core or core in prev_core) and abs(len(prev_core) - len(core)) <= 4 and min(len(core), len(prev_core)) >= 4
+                if (r >= 0.85 or contained) and not _keep_apart(it["n"][0], prev_name):
+                    dup = prev_name
+                    break
+        if dup:
+            continue
+        cores.append((core, it["n"][0]))
         out.append(it)
     c["items"] = out
     return c
