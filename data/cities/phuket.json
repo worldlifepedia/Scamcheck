@@ -271,7 +271,11 @@
     "공항→파통 공식 택시 800~1,000밧, 공항버스 100~170밧. 툭툭은 파통 내 200밧부터 — 그랩이 30% 쌉니다.",
     "Airport to Patong: official taxi 800–1,000 baht, airport bus 100–170. Tuk-tuks start at 200 baht around Patong; Grab is 30% less."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "정액 1,500–3,500 요구",
+    "Flat 1,500–3,500 asks"
+   ]
   },
   {
    "id": "hkt-tuktuk",
@@ -307,7 +311,11 @@
     "공항→파통 공식 택시 800~1,000밧, 공항버스 100~170밧. 툭툭은 파통 내 200밧부터 — 그랩이 30% 쌉니다.",
     "Airport to Patong: official taxi 800–1,000 baht, airport bus 100–170. Tuk-tuks start at 200 baht around Patong; Grab is 30% less."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "500밧 고정 요구",
+    "Fixed 500 asks"
+   ]
   },
   {
    "id": "phuket-c051",
@@ -4562,7 +4570,11 @@
     "온라인 투어가 20% 싸고 픽업이 포함됩니다.",
     "Online tours are 20% less with pickup."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "보증금 3,000~10,000 분쟁",
+    "Deposit disputes 3,000–10,000"
+   ]
   },
   {
    "id": "phuket-c056",

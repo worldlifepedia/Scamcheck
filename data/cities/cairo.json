@@ -265,7 +265,11 @@
     "우버·카림이 호객의 절반. 공항→시내 우버 250~350EGP, 공항 택시 500+. 지하철 10EGP.",
     "Uber and Careem cost half of touts; airport to town 250–350 EGP versus 500+ for airport taxis. Metro 10 EGP."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "정액 800 요구",
+    "Flat 800 asks"
+   ]
   },
   {
    "id": "cai-tout",
@@ -300,7 +304,11 @@
     "우버·카림이 호객의 절반. 공항→시내 우버 250~350EGP, 공항 택시 500+. 지하철 10EGP.",
     "Uber and Careem cost half of touts; airport to town 250–350 EGP versus 500+ for airport taxis. Metro 10 EGP."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "정상의 2~3배",
+    "2–3× normal"
+   ]
   },
   {
    "id": "cai-airport-giza",
@@ -2813,7 +2821,11 @@
     "칸 엘 칼릴리 시장은 첫 값의 30%부터 흥정. 관광지 상점 3배. 파피루스는 박물관 샵이 정품.",
     "Khan el-Khalili: open at 30% of the ask; tourist shops triple it. Museum shops sell genuine papyrus."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "“박물관” 사칭",
+    "Fake “museum” shops"
+   ]
   },
   {
    "id": "cairo-tote",
@@ -3505,7 +3517,11 @@
     "공식 매표소 카드 결제 가능, 가이드는 별도.",
     "Official ticket offices take cards; guides are separate."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "내릴 때 추가 요구",
+    "Extra demand on dismount"
+   ]
   },
   {
    "id": "cai-feluccia",

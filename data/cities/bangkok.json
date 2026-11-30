@@ -302,6 +302,10 @@
    "wt": [
     "그랩·볼트가 호객가보다 30~50% 싸고 정찰. 미터 택시는 35밧 시작 + 톨 별도. 툭툭은 흥정이고 밤엔 3배.",
     "Grab and Bolt run 30–50% under tout quotes and are fixed. Meter taxis start at 35 baht plus tolls; tuk-tuks are negotiated and triple at night."
+   ],
+   "note": [
+    "호객 1,000–2,000",
+    "Touts 1,000–2,000"
    ]
   },
   {
@@ -376,6 +380,10 @@
    "wt": [
     "그랩·볼트가 호객가보다 30~50% 싸고 정찰. 미터 택시는 35밧 시작 + 톨 별도. 툭툭은 흥정이고 밤엔 3배.",
     "Grab and Bolt run 30–50% under tout quotes and are fixed. Meter taxis start at 35 baht plus tolls; tuk-tuks are negotiated and triple at night."
+   ],
+   "note": [
+    "300+ 요구",
+    "300+ asks"
    ]
   },
   {
@@ -411,7 +419,11 @@
     "그랩·볼트가 호객가보다 30~50% 싸고 정찰. 미터 택시는 35밧 시작 + 톨 별도. 툭툭은 흥정이고 밤엔 3배.",
     "Grab and Bolt run 30–50% under tout quotes and are fixed. Meter taxis start at 35 baht plus tolls; tuk-tuks are negotiated and triple at night."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "호객 4,000+",
+    "Touts 4,000+"
+   ]
   },
   {
    "id": "bkk-airport-khaosan",
@@ -448,6 +460,10 @@
    "wt": [
     "그랩·볼트가 호객가보다 30~50% 싸고 정찰. 미터 택시는 35밧 시작 + 톨 별도. 툭툭은 흥정이고 밤엔 3배.",
     "Grab and Bolt run 30–50% under tout quotes and are fixed. Meter taxis start at 35 baht plus tolls; tuk-tuks are negotiated and triple at night."
+   ],
+   "note": [
+    "정액 1,200 요구",
+    "Flat 1,200 asks"
    ]
   },
   {
@@ -485,6 +501,10 @@
    "wt": [
     "그랩·볼트가 호객가보다 30~50% 싸고 정찰. 미터 택시는 35밧 시작 + 톨 별도. 툭툭은 흥정이고 밤엔 3배.",
     "Grab and Bolt run 30–50% under tout quotes and are fixed. Meter taxis start at 35 baht plus tolls; tuk-tuks are negotiated and triple at night."
+   ],
+   "note": [
+    "호객 700–1,000",
+    "Touts 700–1,000"
    ]
   },
   {
@@ -552,7 +572,11 @@
     "그랩·볼트가 호객가보다 30~50% 싸고 정찰. 미터 택시는 35밧 시작 + 톨 별도. 툭툭은 흥정이고 밤엔 3배.",
     "Grab and Bolt run 30–50% under tout quotes and are fixed. Meter taxis start at 35 baht plus tolls; tuk-tuks are negotiated and triple at night."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "미터 거부 300+",
+    "Refused meter 300+"
+   ]
   },
   {
    "id": "bangkok-c070",
@@ -621,6 +645,10 @@
    "wt": [
     "그랩·볼트가 호객가보다 30~50% 싸고 정찰. 미터 택시는 35밧 시작 + 톨 별도. 툭툭은 흥정이고 밤엔 3배.",
     "Grab and Bolt run 30–50% under tout quotes and are fixed. Meter taxis start at 35 baht plus tolls; tuk-tuks are negotiated and triple at night."
+   ],
+   "note": [
+    "“미터 고장” 200+",
+    "“Meter broken” 200+"
    ]
   },
   {
@@ -852,7 +880,11 @@
    "si": 6,
    "ng": 0,
    "fixed": 1,
-   "ph": []
+   "ph": [],
+   "note": [
+    "롱테일 1,500–2,000",
+    "Longtail 1,500–2,000"
+   ]
   },
   {
    "id": "bkk-durian",
@@ -2729,7 +2761,11 @@
     "터미널21 '피어21' 푸드코트가 40~70밧 쿠폰제·에어컨·정찰제라 초행자에게 가장 안전. 길거리 50~80밧, 관광지 식당 150밧+.",
     "The Pier 21 food court at Terminal 21 is coupon-based, air-conditioned and fixed-price at 40–70 baht — safest for a first trip. Street stalls 50–80, tourist restaurants 150+."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "카오산 150~250",
+    "Khao San 150–250"
+   ]
   },
   {
    "id": "bangkok-pupong",
@@ -5268,7 +5304,11 @@
     "관광지(카오산·수쿰빗 초입) 300~400밧, 동네 상점 200~250밧. 1시간 기준 가격표를 보고 들어가세요. 왓포 마사지스쿨이 기준점.",
     "Tourist strips (Khao San, lower Sukhumvit) charge 300–400 baht an hour; neighbourhood shops 200–250. Check the posted hourly price — Wat Pho school is the benchmark."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "호텔 1,000+",
+    "Hotel 1,000+"
+   ]
   },
   {
    "id": "bangkok-c080",
@@ -5627,7 +5667,11 @@
     "왕궁·왓포는 매표소 정가(500·200밧). 수상시장·아유타야 투어는 온라인 예약이 20~30% 싸고 픽업이 확실합니다.",
     "The Grand Palace and Wat Pho are fixed at the gate (500/200 baht). Floating-market and Ayutthaya tours are 20–30% cheaper online with confirmed pickup."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "투어 1,500+",
+    "Tours 1,500+"
+   ]
   },
   {
    "id": "bkk-foot-massage",

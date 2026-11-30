@@ -266,7 +266,11 @@
     "공항→시내 에어포트 익스프레스 60루피(20분), 우버 400~600. 지하철 1일권 150루피. 공항 택시 호객 2배.",
     "Airport to town: Airport Express 60 rupees (20 min), Uber 400–600. A metro day pass is 150. Airport touts double it."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "호객 1,000+",
+    "Touts 1,000+"
+   ]
   },
   {
    "id": "delhi-c079",
@@ -3767,7 +3771,11 @@
     "타지마할 1,300루피(외국인) — 온라인 예약. 아그라 당일 투어 3,000~5,000루피, 기차가 편합니다.",
     "Taj Mahal 1,300 rupees for foreigners — book online. Agra day tours 3,000–5,000; the train is easier."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "정부 사무소는 투어 판매 안 함",
+    "Government offices do not sell tours"
+   ]
   },
   {
    "id": "delhi-c074",

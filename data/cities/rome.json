@@ -272,7 +272,11 @@
     "피우미치노→테르미니 레오나르도 익스프레스 14유로(32분), 공항버스 7유로. 시내 100분권 1.5유로.",
     "Fiumicino to Termini: Leonardo Express €14 (32 min), airport bus €7. A 100-minute city ticket is €1.5."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "€80+ 요구",
+    "€80+ asks"
+   ]
   },
   {
    "id": "rome-c079",
@@ -913,7 +917,11 @@
     "바에서 서서 에스프레소 1.2유로, 테이블 3~5유로. 광장 카페는 7유로+.",
     "Standing at the bar: espresso €1.2; seated €3–5; piazza cafes €7+."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "테라스 €5–8",
+    "Terrace €5–8"
+   ]
   },
   {
    "id": "rome-c022",
@@ -2513,7 +2521,11 @@
     "트라스테베레가 콜로세오 앞보다 30% 쌉니다(코페르토 별도).",
     "Trastevere is 30% under the Colosseum area, with coperto extra."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "메뉴에 없이 붙음",
+    "Added with no menu line"
+   ]
   },
   {
    "id": "rome-c015",
@@ -3576,7 +3588,11 @@
     "콜로세오 18유로, 바티칸 박물관 20유로 — 공식 사이트 예약 필수. 현장 줄 2시간.",
     "Colosseum €18, Vatican Museums €20 — book on the official sites; walk-up queues run two hours."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "리셀 €90",
+    "Resale €90"
+   ]
   },
   {
    "id": "rome-c050",

@@ -273,7 +273,11 @@
     "택시 기본요금 500엔, 심야 20% 할증. 3km 이내는 지하철이 3배 쌉니다. GO·S.RIDE 앱 호출이 길에서 잡는 것보다 정찰.",
     "Taxi flagfall ¥500 with a 20% late-night surcharge — the subway is a third of the price under 3 km. GO and S.RIDE app hails are fixed."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "정액 택시 31,500엔",
+    "Flat taxi ¥31,500"
+   ]
   },
   {
    "id": "tyo-haneda-shinjuku",
@@ -1846,7 +1850,11 @@
     "역 앞 체인(요시노야·마루가메)이 400~700엔 정찰로 안전합니다.",
     "Station chains (Yoshinoya, Marugame) are fixed at ¥400–700."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "피해 최대 960만엔",
+    "Reports up to ¥9.6m"
+   ]
   },
   {
    "id": "tokyo-yakiniku",
@@ -4770,7 +4778,11 @@
     "시청 전망대(도쿄도청)는 무료, 시부야스카이 2,500엔. 온라인 사전 예매가 현장보다 200~300엔 싸고 시간 지정으로 대기를 줄입니다.",
     "The Tokyo Metropolitan Government observatory is free; Shibuya Sky is ¥2,500. Booking online saves ¥200–300 and a timed slot cuts the wait."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "리셀 5,000엔",
+    "Resale ¥5,000"
+   ]
   },
   {
    "id": "tokyo-c059",
@@ -4916,7 +4928,11 @@
     "공식 사이트 온라인 예약이 현장보다 200~300엔 쌉니다.",
     "Official online tickets are ¥200–300 under the gate."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "리셀 3,000엔",
+    "Resale ¥3,000"
+   ]
   },
   {
    "id": "tokyo-tyo-natm",

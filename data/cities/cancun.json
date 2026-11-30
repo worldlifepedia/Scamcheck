@@ -265,7 +265,11 @@
     "공항→호텔존 ADO 버스 150MXN, 공항 셔틀 250~400, 택시 800+. 호텔존 택시는 정찰제(200~300MXN).",
     "Airport to hotel zone: ADO bus 150 MXN, shuttle 250–400, taxi 800+. Hotel-zone taxis use fixed rates (200–300)."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "1,200~1,700 요구",
+    "Asks 1,200–1,700"
+   ]
   },
   {
    "id": "cancun-c074",
@@ -1693,7 +1697,11 @@
     "시내 타케리아가 호텔존의 1/3.",
     "Downtown taquerías cost a third of the hotel zone."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "선베드 값 별도",
+    "Lounger fee extra"
+   ]
   },
   {
    "id": "cancun-burger",
@@ -3505,7 +3513,11 @@
     "온라인 15% 쌉니다.",
     "Online tickets save 15%."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "공항 550 요구",
+    "550 asked at the airport"
+   ]
   },
   {
    "id": "cancun-c062",
@@ -3685,7 +3697,11 @@
     "온라인 15% 쌉니다.",
     "Online tickets save 15%."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "보증금 분쟁",
+    "Deposit disputes"
+   ]
   },
   {
    "id": "cancun-c060",

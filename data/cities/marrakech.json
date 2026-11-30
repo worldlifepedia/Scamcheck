@@ -265,7 +265,11 @@
     "공항→메디나 택시 100~150MAD(정찰 표시). 시내 쁘띠 택시 20~30MAD—타기 전 흥정, 미터 요구.",
     "Airport to medina taxi 100–150 MAD (posted). Petit taxis in town 20–30 MAD — agree first or insist on the meter."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "호객 150~250",
+    "Asks 150–250"
+   ]
   },
   {
    "id": "marrakech-c041",
@@ -2152,7 +2156,11 @@
     "수크에서 첫 값의 30~40%부터 흥정.",
     "In the souks, open at 30–40% of the ask."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "“차 한 잔” 함정",
+    "“Tea” sales trap"
+   ]
   },
   {
    "id": "marrakech-c069",
@@ -3938,7 +3946,11 @@
     "마조렐 정원은 공식 150MAD, 대행 200+.",
     "Majorelle Garden is 150 MAD official; agents charge 200+."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "찍은 뒤 200 요구",
+    "Asks 200 after the shot"
+   ]
   },
   {
    "id": "marrakech-c039",

@@ -270,7 +270,11 @@
     "그랩·고젝이 호객의 절반. 공항→스미냑 150,000~250,000루피아. 스쿠터 렌탈 70,000~100,000/일(국제면허 필수).",
     "Grab and Gojek cost half of touts; airport to Seminyak IDR 150,000–250,000. Scooter rental IDR 70,000–100,000 a day with an international licence."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "호객 500,000+",
+    "Touts 500,000+"
+   ]
   },
   {
    "id": "bali-c075",
@@ -3530,7 +3534,11 @@
     "발리 커피(코피 발리) 25,000~35,000루피아, 스페셜티 카페 45,000+. 우붓 카페가 관광지보다 20% 쌉니다.",
     "Balinese coffee is IDR 25,000–35,000, specialty cafes 45,000+; Ubud cafes run 20% under beach areas."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "가짜 루왁 주의",
+    "Fake luwak common"
+   ]
   },
   {
    "id": "bali-c065",
@@ -4552,7 +4560,11 @@
     "사원 입장 50,000~75,000루피아(사롱 대여 포함). 우붓·키나마니 투어는 온라인 예약이 20% 싸고 기사 포함.",
     "Temple entry is IDR 50,000–75,000 including sarong hire; Ubud and Kintamani tours booked online are 20% cheaper with a driver included."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "대행 수수료 2배",
+    "Agent fees double it"
+   ]
   },
   {
    "id": "bali-c076",

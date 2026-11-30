@@ -267,7 +267,11 @@
     "스키폴→중앙역 기차 6.6유로(17분). GVB 1일권 9유로, 3일 21유로. 시내는 자전거가 가장 빠릅니다.",
     "Schiphol to Centraal by train is €6.6 (17 min). GVB day pass €9, three days €21 — a bike is fastest in town."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "정액 €100",
+    "Flat €100"
+   ]
   },
   {
    "id": "amsterdam-app5",
@@ -792,7 +796,11 @@
     "알버트 카위프 시장이 관광지보다 30% 쌉니다. 스트룹와플은 슈퍼(알버트 하인) 2유로, 관광지 5유로.",
     "Albert Cuyp market is 30% under tourist shops; stroopwafels are €2 at Albert Heijn versus €5 in tourist stores."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "Damrak €10–13",
+    "Damrak €10–13"
+   ]
   },
   {
    "id": "ams-cheese",
@@ -4032,7 +4040,11 @@
     "국립미술관 25유로, 고흐 24유로 — 온라인 시간 지정 필수. 안네 프랑크의 집은 6주 전 오픈에 매진.",
     "Rijksmuseum €25, Van Gogh €24 — timed online booking is mandatory in practice. Anne Frank House sells out when tickets open six weeks ahead."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "리셀 3배",
+    "Resale 3×"
+   ]
   },
   {
    "id": "amsterdam-c020",

@@ -273,7 +273,11 @@
     "공항→시내 공항버스 6.75유로(35분), R2 기차 4.6유로, 택시 35~45유로. T-casual 10회권 12.55유로.",
     "Airport to town: Aerobús €6.75 (35 min), R2 train €4.6, taxi €35–45. A T-casual 10-ride card is €12.55."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "정액 €70 요구",
+    "Flat €70 asks"
+   ]
   },
   {
    "id": "barcelona-c044",
@@ -1964,7 +1968,11 @@
     "람블라스 식당 빠에야 1인 20유로+(냉동인 경우 많음), 그라시아·보른 지구 12~15유로. 점심 세트(메누 델 디아) 12~16유로가 정답.",
     "Las Ramblas paella is €20+ a head (often frozen); Gràcia and El Born charge €12–15. The menú del día at lunch, €12–16, is the answer."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "냉동·사진 메뉴",
+    "Frozen, photo menus"
+   ]
   },
   {
    "id": "barcelona-seafoodrice",
@@ -3926,7 +3934,11 @@
     "사그라다 파밀리아 26유로(온라인 필수, 매진 잦음). 구엘공원 10유로. 현장 매표는 1시간+ 대기.",
     "Sagrada Família €26 (online only in practice, often sold out); Park Güell €10. Gate tickets mean an hour-plus wait."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "리셀 €70–100",
+    "Resale €70–100"
+   ]
   },
   {
    "id": "barcelona-c055",

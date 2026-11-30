@@ -1044,13 +1044,19 @@ def city_page(c, lang, cities, meta):
             label = "호객이 부르는 값 — 정상 시세 아님" if ko else "tout price — not the normal price"
             return (f'<span class="d-tout">{p}</span><br><span class="d-sub">{w}</span>'
                     f'<br><span class="d-kind bad">⚠ {esc(label)}</span>')
+        # a documented tout / extra-demand quote is shown apart from the normal price
+        note = it.get("note") or ["", ""]
+        note_txt = (note[0] if ko else note[1]) or ""
+        extra = (f'<span class="d-note">⚠ {esc(note_txt)}</span>'
+                 if note_txt and kind != "tout" else "")
         if kind == "official":
             label = "공식 정가" if ko else "official price"
-            return f'<b>{p}</b><br><span class="d-sub">{w}</span><br><span class="d-kind ok">✓ {esc(label)}</span>'
+            return (f'<b>{p}</b><br><span class="d-sub">{w}</span><br><span class="d-kind ok">✓ {esc(label)}</span>'
+                    + extra)
         cau = f'{c["sym"]}{fmt(it["cau"], c["cur"])}'
         rip = f'{c["sym"]}{fmt(it["rip"], c["cur"])}'
         return (f'<b>{p}</b><br><span class="d-sub">{w}</span>'
-                f'<br><span class="d-kind">🟡 {esc(cau)} · 🔴 {esc(rip)}</span>')
+                f'<br><span class="d-kind">🟡 {esc(cau)} · 🔴 {esc(rip)}</span>' + extra)
 
     def rows(cat):
         items = [i for i in c["items"] if i["c"] == cat]

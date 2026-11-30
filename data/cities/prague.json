@@ -266,7 +266,11 @@
     "공항→시내 119번 버스+지하철 40CZK, 공항 익스프레스 100CZK, 택시 600~800CZK. 24시간권 120CZK.",
     "Airport: bus 119 plus metro for 40 CZK, Airport Express 100, taxi 600–800. A 24-hour pass is 120 CZK."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "호객 1,200",
+    "Touts 1,200"
+   ]
   },
   {
    "id": "prague-c040",
@@ -763,7 +767,11 @@
     "펍 생맥주 0.5L 60~90CZK, 관광지(구시가지 광장) 150CZK+. 현지인은 '라들리치나'·주지코프 지역 펍.",
     "Pub beer 0.5 L is 60–90 CZK, 150+ on Old Town Square; locals drink in Rådlicka and Žižkov."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "광장 120–189",
+    "Square 120–189"
+   ]
   },
   {
    "id": "prg-svickova",
@@ -2332,7 +2340,11 @@
     "주지코프·라들리치나 펍이 구시가지의 절반.",
     "Žižkov and Rådlicka pubs are half of Old Town."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "무게 속이기",
+    "Scale tricks"
+   ]
   },
   {
    "id": "prague-c058",

@@ -274,6 +274,10 @@
    "wt": [
     "떤선녓공항→1군 그랩 120,000~180,000동, 109번 버스 20,000동. 공항 택시 호객은 3배.",
     "Tan Son Nhat to District 1 by Grab is VND 120,000–180,000; bus 109 costs 20,000. Airport touts charge triple."
+   ],
+   "note": [
+    "호객 400,000+",
+    "Touts 400,000+"
    ]
   },
   {
@@ -4646,7 +4650,11 @@
     "벤탄시장보다 동바 시장·빈탄 마켓이 30% 쌉니다. 길거리 컵과일 20,000동.",
     "Dong Ba and Binh Thanh markets are 30% under Ben Thanh; street fruit cups VND 20,000."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "부른 값의 2~3배",
+    "2–3× the local price"
+   ]
   },
   {
    "id": "ho-chi-minh-phin",

@@ -267,6 +267,10 @@
    "wt": [
     "타오위안공항→타이베이역 MRT 150대만달러(35분). 이지카드 100대만달러 보증금, 편의점 충전.",
     "Taoyuan Airport to Taipei Main by MRT is NT$150 (35 min); EasyCard needs a NT$100 deposit, top up at any convenience store."
+   ],
+   "note": [
+    "정액 2,500 요구",
+    "Flat 2,500 asks"
    ]
   },
   {
@@ -4217,7 +4221,11 @@
     "과일은 전통시장(난먼·둥먼)이 야시장보다 20% 쌉니다. 컵에 잘라 파는 야시장 과일은 100대만달러 선.",
     "Traditional markets (Nanmen, Dongmen) run 20% under night markets; cut-fruit cups at night markets are around NT$100."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "무게 속이기",
+    "Scale tricks"
+   ]
   },
   {
    "id": "taipei-c068",

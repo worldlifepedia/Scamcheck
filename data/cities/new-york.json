@@ -267,7 +267,11 @@
     "JFK→맨해튼 지하철+에어트레인 $11.5(60분), 택시 정찰 $70+톨. OMNY 컨택리스 탑승.",
     "JFK to Manhattan: subway plus AirTrain $11.5 (60 min); flat taxi $70 plus tolls. Tap OMNY contactless."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "호객 $150+",
+    "Touts $150+"
+   ]
   },
   {
    "id": "new-york-c030",
@@ -3202,7 +3206,11 @@
     "온라인 10% 쌉니다.",
     "Online tickets are 10% less."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "리셀 $400+",
+    "Resale $400+"
+   ]
   },
   {
    "id": "new-york-c075",

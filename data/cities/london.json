@@ -269,7 +269,11 @@
     "히드로→시내 지하철 5.6파운드(1시간), 히드로 익스프레스 25파운드(15분). 컨택리스 카드로 바로 탑승, 1일 상한 자동 적용.",
     "Heathrow to town: Tube £5.6 (1 hr), Heathrow Express £25 (15 min). Tap a contactless card — the daily cap applies automatically."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "정액 £150",
+    "Flat £150"
+   ]
   },
   {
    "id": "london-c075",
@@ -3769,7 +3773,11 @@
     "대영박물관·테이트는 무료, 런던아이는 온라인이 4파운드 쌉니다.",
     "British Museum and Tate are free; the Eye is £4 less online."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "리셀 £150",
+    "Resale £150"
+   ]
   },
   {
    "id": "london-c082",

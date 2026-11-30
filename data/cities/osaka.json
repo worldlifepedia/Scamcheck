@@ -331,7 +331,11 @@
     "간사이공항→난바 난카이 라피트 1,490엔, 공항급행 970엔(45분). 오사카 주유패스 1일 3,500엔은 지하철 4회 이상이면 이득.",
     "Kansai Airport to Namba: Nankai Rapi:t ¥1,490, airport express ¥970 (45 min). The Osaka Amazing Pass at ¥3,500 pays off after four subway rides."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "정액 30,000엔",
+    "Flat ¥30,000"
+   ]
   },
   {
    "id": "osa-shinosaka",
@@ -1865,7 +1869,11 @@
     "우메다·난바 지하 식당가가 관광지보다 30% 쌉니다.",
     "Umeda and Namba basement dining run 30% under tourist strips."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "메뉴판과 계산서 불일치",
+    "Menu and bill differ"
+   ]
   },
   {
    "id": "osaka-c020",
@@ -4429,7 +4437,11 @@
     "USJ·가이유칸은 온라인 사전권이 현장보다 500~1,000엔 싸고 입장 줄이 짧습니다. 주유패스 가맹 시설은 패스로.",
     "USJ and Kaiyukan online tickets are ¥500–1,000 cheaper than the gate and skip a queue; Amazing Pass partners are covered by the pass."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "리셀 15,000엔",
+    "Resale ¥15,000"
+   ]
   },
   {
    "id": "osaka-osa-usj",

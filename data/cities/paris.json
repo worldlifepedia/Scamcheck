@@ -273,7 +273,11 @@
     "CDG→시내 RER B 11.8유로, 버스 16유로, 택시 정찰 56~65유로. 나비고 이지 1일 12유로.",
     "CDG to town: RER B €11.8, bus €16, fixed taxi €56–65. A Navigo Easy day pass is €12."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "€100+ 요구",
+    "€100+ asks"
+   ]
   },
   {
    "id": "paris-c051",
@@ -2717,7 +2721,11 @@
     "에스프레소 바 1.5~2.5유로, 테라스 자리 4~6유로. 서서 마시면 30% 쌉니다.",
     "Espresso at the bar €1.5–2.5, terrace table €4–6 — standing at the counter saves 30%."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "바 값의 3~4배",
+    "3–4× the bar price"
+   ]
   },
   {
    "id": "paris-cafecreme",
@@ -2868,7 +2876,11 @@
     "에스프레소 바 1.5~2.5유로, 테라스 자리 4~6유로. 서서 마시면 30% 쌉니다.",
     "Espresso at the bar €1.5–2.5, terrace table €4–6 — standing at the counter saves 30%."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "테라스 €4.5–6",
+    "Terrace €4.5–6"
+   ]
   },
   {
    "id": "paris-par-counter",
@@ -4012,7 +4024,11 @@
     "에펠탑 아래 노점이 가장 싸지만(1~3유로) 질은 낮음. 박물관 샵은 정찰·품질 좋음. 공항 2배.",
     "Stalls under the Eiffel Tower are cheapest (€1–3) but poor quality; museum shops are fixed-price and better. Airport 2×."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "리셀 60+",
+    "Resale 60+"
+   ]
   },
   {
    "id": "paris-par-versailles",
@@ -4084,7 +4100,11 @@
     "루브르 22유로, 오르세 16유로 — 공식 사이트 사전 예약 필수(현장 매표 줄 1시간+). 베르사유 RER 포함 32유로.",
     "Louvre €22, Orsay €16 — book on the official site (gate queues run an hour). Versailles including RER is €32."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "리셀 수수료",
+    "Resale fees"
+   ]
   },
   {
    "id": "paris-c057",

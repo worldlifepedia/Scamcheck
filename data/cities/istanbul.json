@@ -265,7 +265,11 @@
     "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 600~900TL(호객 주의). 이스탄불카르트 편의점 구매.",
     "Airport: M11 plus metro 40 TL, Havaist bus 60–90, taxi 600–900 (touts). Buy an Istanbulkart at a kiosk."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "정액 4,000+",
+    "Flat 4,000+"
+   ]
   },
   {
    "id": "istanbul-c050",
@@ -834,7 +838,11 @@
     "과일은 카드쾨이 시장·현지 과일가게. 관광지 2배.",
     "Fruit: Kadıköy market and local greengrocers; tourist areas double it."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "100g 단위 트릭",
+    "Per-100g trick"
+   ]
   },
   {
    "id": "ist-pistachio",
@@ -2770,7 +2778,11 @@
     "그랜드바자르는 첫 값의 40~50%부터 흥정. 향신료는 이집션 바자르가 20% 쌉니다. 카펫은 정찰 매장 권장.",
     "Grand Bazaar: open at 40–50% of the ask. Spices are 20% less at the Spice Bazaar; buy carpets at fixed-price shops."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "“차 한 잔” 상담 함정",
+    "“Tea” sales trap"
+   ]
   },
   {
    "id": "istanbul-c047",
@@ -4158,7 +4170,11 @@
     "톱카프 1,700TL, 아야소피아 25유로 — 온라인 예약. 보스포루스 크루즈 300~500TL(공식 선착장).",
     "Topkapı 1,700 TL, Hagia Sophia €25 — book online. Bosphorus cruises 300–500 TL from the official pier."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "디너 €55+",
+    "Dinner cruise €55+"
+   ]
   },
   {
    "id": "istanbul-c071",

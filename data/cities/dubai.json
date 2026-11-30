@@ -267,7 +267,11 @@
     "공항→시내 지하철 8AED(30분), 택시 60~80AED. NOL 카드 25AED(잔액 포함).",
     "Airport to town: metro 8 AED (30 min), taxi 60–80. A NOL card is 25 AED including credit."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "정액 Dh250",
+    "Flat Dh250"
+   ]
   },
   {
    "id": "dubai-c089",
@@ -2535,7 +2539,11 @@
     "골드 수크가 국제 시세+수공임(8~15%). 몰 매장은 20%+ 비쌉니다. 무게·순도 확인 후 흥정.",
     "Gold Souk prices at international rate plus 8–15% making; mall shops add 20%+. Check weight and purity, then bargain."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "수공비 별도",
+    "Making charge extra"
+   ]
   },
   {
    "id": "dubai-c066",
@@ -3705,7 +3713,11 @@
     "부르즈 할리파 149AED(온라인 139), 사막 투어 150~250AED. 온라인 예약이 15% 쌉니다.",
     "Burj Khalifa 149 AED (139 online); desert safari 150–250. Online booking saves 15%."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "추가금 폭탄",
+    "Extras add up"
+   ]
   },
   {
    "id": "dubai-dub-desert",

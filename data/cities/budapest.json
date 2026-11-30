@@ -266,7 +266,11 @@
     "공항→시내 100E 버스 1,500HUF(40분), 택시 9,000~12,000HUF. 24시간권 2,500HUF.",
     "Airport: bus 100E 1,500 HUF (40 min), taxi 9,000–12,000. A 24-hour pass is 2,500 HUF."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "정액 30,000 요구",
+    "Flat 30,000 asks"
+   ]
   },
   {
    "id": "budapest-c029",
@@ -4196,7 +4200,11 @@
     "국회의사당은 온라인 예약 필수.",
     "Parliament requires online booking."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "나쁜 환율로 손해",
+    "Bad rate costs more"
+   ]
   }
  ],
  "tips": {

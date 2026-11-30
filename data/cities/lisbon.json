@@ -266,7 +266,11 @@
     "공항→시내 지하철 2유로(20분), 택시 12~18유로. 비바 비아지 24시간권 6.8유로. 28번 트램은 소매치기 주의.",
     "Airport to town: metro €2 (20 min), taxi €12–18. A 24-hour Viva Viagem pass is €6.8; watch for pickpockets on tram 28."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "정액 40 요구",
+    "Flat 40 asks"
+   ]
   },
   {
    "id": "lisbon-c064",
@@ -2256,7 +2260,11 @@
     "동네 식당이 알파마 관광지의 절반.",
     "Neighbourhood restaurants are half of Alfama tourist spots."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "주문 안 했는데 붙음",
+    "Added without ordering"
+   ]
   },
   {
    "id": "lisbon-c008",

@@ -264,7 +264,11 @@
     "인천공항→서울역 공항철도 직통 9,500원(43분), 일반 4,150원. 택시 65,000~80,000원. 티머니 카드 편의점 구매.",
     "Incheon to Seoul Station: AREX express ₩9,500 (43 min), all-stop ₩4,150; taxi ₩65,000–80,000. Buy a T-money card at any convenience store."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "콜밴 130,000+",
+    "Call vans 130,000+"
+   ]
   },
   {
    "id": "seoul-c088",
@@ -331,7 +335,11 @@
     "인천공항→서울역 공항철도 직통 9,500원(43분), 일반 4,150원. 택시 65,000~80,000원. 티머니 카드 편의점 구매.",
     "Incheon to Seoul Station: AREX express ₩9,500 (43 min), all-stop ₩4,150; taxi ₩65,000–80,000. Buy a T-money card at any convenience store."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "미터 위 재할증",
+    "Extra surcharge on top"
+   ]
   },
   {
    "id": "seoul-c065",
@@ -979,7 +987,11 @@
     "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
     "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
    ],
-   "ph": []
+   "ph": [],
+   "note": [
+    "양 적고 값 높음",
+    "Small portion, high price"
+   ]
   },
   {
    "id": "seoul-tangerine",
