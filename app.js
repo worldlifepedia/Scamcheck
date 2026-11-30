@@ -1165,7 +1165,7 @@
         <span class="scam-tt"><b>${esc(t("scamHead"))} ${ms.length}${state.lang === "ko" ? "건" : ""}</b><em>${esc(L(city.safety.note))}</em></span></div>
       <div class="scam-list">${rows}</div>
       <div class="scam-acts">
-        ${ms.length > 3 ? `<button class="scam-more" id="scamMore">${open ? esc(t("scamLess")) : `${ms.length - 3}${state.lang === "ko" ? "건" : " "}${esc(t("scamMore"))}`}<svg class="${open ? "up" : ""}"><use href="#i-chev"/></svg></button>` : ""}
+        ${ms.length > 3 ? `<button class="scam-more" id="scamMore">${open ? esc(t("scamLess")) : `${ms.length - 3}${state.lang === "ko" ? "건 " : " "}${esc(t("scamMore"))}`}<svg class="${open ? "up" : ""}"><use href="#i-chev"/></svg></button>` : ""}
         <button class="scam-all" id="scamAll">${esc(t("scamAll"))}<svg><use href="#i-chev"/></svg></button>
       </div>`;
     const more = box.querySelector("#scamMore");
