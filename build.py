@@ -206,26 +206,23 @@ def page_shell(lang, title, desc, rel, canonical, body, jsonld="", hreflang=None
 </body></html>"""
 
 def faq_for(c, lang):
-    """3 numeric Q&A per city."""
-    def pick(cat, n=1):
-        return [i for i in c["items"] if i["c"] == cat][:n]
-    t = pick("taxi", 1)
-    s = pick("scam", 1)
+    """3 numeric Q&A per city, in one language only."""
+    def pick(cat):
+        return [i for i in c["items"] if i["c"] == cat][:1]
+    t = pick("taxi"); f = pick("fruit") or pick("dining")
     q = []
+    ko = lang == "ko"
     if t:
         i = t[0]
-        q.append(("How much is " + i["n"][1].lower() + " in " + c["name"][1] + "?",
-                  f"{i['n'][1]}: normal range {money(i,c,'en')}. Above {c['sym']}{fmt(i['rip'],c['cur'])} is overcharging. {i['tp'][1]}"))
-        q.append((i["n"][1] + " — 정상 요금은?", f"{i['n'][0]} 정상 범위는 {money(i,c,'ko')}입니다. {c['sym']}{fmt(i['rip'],c['cur'])}을 넘으면 바가지입니다. {i['tp'][0]}"))
-    f = pick("fruit", 1) or pick("dining", 1)
+        q.append((f"{i['n'][0]} 정상 요금은 얼마인가요?" if ko else f"How much is {i['n'][1].lower()} in {c['name'][1]}?",
+                  (f"{i['n'][0]}의 정상 범위는 {money(i,c,'ko')}입니다. {c['sym']}{fmt(i['rip'],c['cur'])}을 넘으면 바가지입니다. {i['tp'][0]}"
+                   if ko else f"{i['n'][1]}: normal range {money(i,c,'en')}. Above {c['sym']}{fmt(i['rip'],c['cur'])} is overcharging. {i['tp'][1]}")))
     if f:
         i = f[0]
-        q.append(("How much is " + i["n"][1].lower() + "?", f"{money(i,c,'en')}. Typical fair range; above {c['sym']}{fmt(i['rip'],c['cur'])} is tourist pricing."))
-        q.append((i["n"][0] + " 얼마예요?", f"{money(i,c,'ko')} 정도가 정상입니다. {c['sym']}{fmt(i['rip'],c['cur'])}을 넘으면 관광객 가격입니다."))
-    if s:
-        i = s[0]
-        q.append(("What scams should I avoid in " + c["name"][1] + "?", c["warn"][1] + " " + i["note"][1] if i.get("note") else c["warn"][1]))
-        q.append((c["name"][0] + "에서 조심할 것은?", c["warn"][0]))
+        q.append((f"{i['n'][0]} 얼마예요?" if ko else f"How much is {i['n'][1].lower()}?",
+                  (f"{money(i,c,'ko')} 정도가 정상입니다. {c['sym']}{fmt(i['rip'],c['cur'])}을 넘으면 관광객 가격입니다."
+                   if ko else f"{money(i,c,'en')}. Above {c['sym']}{fmt(i['rip'],c['cur'])} is tourist pricing.")))
+    q.append((f"{c['name'][0]}에서 조심할 것은?" if ko else f"What scams should I avoid in {c['name'][1]}?", c["warn"][0 if ko else 1]))
     return q
 
 def city_page(c, lang, cities, meta):
