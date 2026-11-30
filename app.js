@@ -609,9 +609,9 @@
       <div class="say">
         <div class="say-head"><h3>${t("sayIt")}</h3><span>${state.lang === "ko" ? "카드를 눌러 크게" : "Tap a card to enlarge"}</span></div>
         ${phrases.slice(0, 2).map((p, idx) => `<button class="phrase" data-show="${idx}" aria-label="${esc(lg === "ko" ? p.ko : p.en)}">
-          <div class="ph-loc">${esc(p.loc)}</div>
-          <div class="ph-rom">${esc(p.rom)}</div>
-          <div class="ph-mean">${esc(lg === "ko" ? p.ko : p.en)}</div>
+          <span class="ph-loc">${esc(p.loc)}</span>
+          <span class="ph-rom">${esc(p.rom)}</span>
+          <span class="ph-mean">${esc(lg === "ko" ? p.ko : p.en)}</span>
           <span class="ph-open"><svg><use href="#i-chev"/></svg></span>
         </button>`).join("")}
       </div>
@@ -833,7 +833,7 @@
       <div class="dcc-out" id="dccOut"><span>${t("dccEmpty")}</span></div>
       <div class="dcc-steps">
         <p>${t("dccTip")}</p><p>${t("dccSteps")}</p>
-        ${c.phr && c.phr.find(p => p.id === "dcc") ? `<button class="phrase small" id="dccPhrase"><div class="ph-loc">${esc(c.phr.find(p => p.id === "dcc").loc)}</div><div class="ph-rom">${esc(c.phr.find(p => p.id === "dcc").rom)}</div><div class="ph-mean">${esc(state.lang === "ko" ? c.phr.find(p => p.id === "dcc").ko : c.phr.find(p => p.id === "dcc").en)}</div><span class="ph-open"><svg><use href="#i-chev"/></svg></span></button>` : ""}
+        ${c.phr && c.phr.find(p => p.id === "dcc") ? `<button class="phrase small" id="dccPhrase"><span class="ph-loc">${esc(c.phr.find(p => p.id === "dcc").loc)}</span><span class="ph-rom">${esc(c.phr.find(p => p.id === "dcc").rom)}</span><span class="ph-mean">${esc(state.lang === "ko" ? c.phr.find(p => p.id === "dcc").ko : c.phr.find(p => p.id === "dcc").en)}</span><span class="ph-open"><svg><use href="#i-chev"/></svg></span></button>` : ""}
       </div>`;
     openSheet();
     $("#sheetBody").querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
