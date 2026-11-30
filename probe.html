@@ -1,8 +1,22 @@
 <!doctype html><html><head><meta charset="utf-8"><title>probe</title>
 <style>html,body{margin:0;background:#fff}iframe{border:0;display:block}</style></head>
 <body><script>
-const q=new URLSearchParams(location.search), w=+(q.get("w")||375), h=+(q.get("h")||900), c=q.get("c")||"bangkok";
+const q=new URLSearchParams(location.search), w=+(q.get("w")||375), h=+(q.get("h")||900), c=q.get("c")||"bangkok", act=q.get("act")||"", y=+(q.get("y")||0);
 const f=document.createElement("iframe");
 f.width=w; f.height=h; f.src="./index.html?v=probe#/ko/"+c;
+f.onload=()=>{
+  const d=f.contentDocument, win=f.contentWindow;
+  setTimeout(()=>{
+    if(y) win.scrollTo(0,y);
+    const click=(sel)=>d.querySelector(sel)&&d.querySelector(sel).click();
+    if(act==="tips") click("#guideJump");
+    if(act==="safety") click("[data-safety]");
+    if(act==="offline") click("[data-offline]");
+    if(act==="scam") click("[data-scam-more]");
+    if(act==="item"){ click(".row"); setTimeout(()=>{ const i=d.querySelector("#jIn"); if(i&&q.get("p")){ i.value=q.get("p"); i.dispatchEvent(new win.Event("input",{bubbles:true})); } },400); }
+    if(act==="card"){ click(".row"); setTimeout(()=>{ const i=d.querySelector("#jIn"); if(i&&q.get("p")){ i.value=q.get("p"); i.dispatchEvent(new win.Event("input",{bubbles:true})); } setTimeout(()=>click("#showJudge"),300); },400); }
+    if(q.get("y2")) setTimeout(()=>win.scrollTo(0,+q.get("y2")),700);
+  },900);
+};
 document.body.appendChild(f);
 </script></body></html>
