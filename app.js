@@ -343,7 +343,7 @@
     const list = state.list.filter(c => state.region === "all" || c.region === state.region);
     box.innerHTML = list.map(c => {
       const ms = (c.m || []).slice(0, 3).map(m => {
-        const v = m.f[1];
+        const v = mid(m.f);
         const hv = h.cur === c.cur ? "" : conv(v, c.cur, h.cur);
         return `<span class="cc-metric"><span>${esc(L(m.n))}</span><b>${h.cur === c.cur ? esc(money(v, c.sym, c.cur)) : esc(h.sym + fmtNum(hv, h.cur))}</b></span>`;
       }).join("");
