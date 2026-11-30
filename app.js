@@ -658,7 +658,22 @@
     const med = medianOf(valid.map(r => r.price));
     const excluded = list.length - valid.length;
     const head = valid.length ? `<div class="rep-sum"><b>${t("recentN")} ${valid.length}${state.lang === "ko" ? "건" : ""}</b><span>${t("median")} <b>${money(med, city.sym, city.cur)}</b></span><span class="rep-fixed">${state.lang === "ko" ? "검증 시세는 위 기준 고정" : "Verified range stays fixed above"}</span>${excluded ? `<span class="rep-ex">${state.lang === "ko" ? "검증 대기·제외 " + excluded + "건" : excluded + " unverified excluded"}</span>` : ""}</div>` : `<div class="rep-sum"><span>${state.lang === "ko" ? "아직 검증된 제보가 없습니다 · 첫 제보는 검증 대기로 쌓입니다" : "No verified reports yet · new reports start as unverified"}</span></div>`;
-    return head + list.slice(0, 6).map(r => `<div class="rep-row${r.status === "flagged" ? " flagged" : ""}"><b>${money(r.price, city.sym, city.cur)}</b>${r.status === "unverified" ? `<span class="rep-badge b-wait">${state.lang === "ko" ? "검증 대기" : "Unverified"}</span>` : repBadge(r, it)}<span class="rep-tag t-${r.tag}">${t("tags")[r.tag] || r.tag}</span><span class="rep-place">${esc(t("places")[r.place] || "")}${r.placeName ? " · " + esc(r.placeName) : ""}${r.unit ? " · " + esc(r.unit) : ""}</span><span class="rep-date">${fmtDate(r.ts)}</span>${r.status === "flagged" ? `<span class="rep-flagdone">${state.lang === "ko" ? "허위 신고 누적" : "Flagged"}</span>` : `<button class="rep-flag" data-flag="${esc(r.id || "")}">${state.lang === "ko" ? "허위 신고" : "Report fake"}</button>`}${r.memo ? `<em class="rep-memo">“${esc(r.memo)}”</em>` : ""}</div>`).join("");
+    const rows = list.slice(0, 6).map(r => {
+      const ko = state.lang === "ko";
+      const verb = r.status === "flagged"
+        ? `<span class="rep-flagdone">${ko ? "허위 신고 누적" : "Flagged"}</span>`
+        : `<button class="rep-flag" data-flag="${esc(r.id || "")}">${ko ? "허위 신고" : "Report fake"}</button>`;
+      const badge = r.status === "unverified"
+        ? `<span class="rep-badge b-wait">${ko ? "검증 대기" : "Unverified"}</span>`
+        : r.status === "flagged"
+          ? `<span class="rep-badge b-high">${ko ? "검증 제외" : "Excluded"}</span>`
+          : repBadge(r, it);
+      return `<div class="rep-row${r.status === "flagged" ? " flagged" : ""}">
+        <div class="rr-top"><b>${money(r.price, city.sym, city.cur)}</b>${badge}<span class="rep-tag t-${r.tag}">${t("tags")[r.tag] || r.tag}</span><span class="rep-date">${fmtDate(r.ts)}</span></div>
+        <div class="rr-mid"><span class="rep-place">${esc(t("places")[r.place] || "")}${r.placeName ? " · " + esc(r.placeName) : ""}${r.unit ? " · " + esc(r.unit) : ""}</span>${verb}</div>
+        ${r.memo ? `<em class="rep-memo">“${esc(r.memo)}”</em>` : ""}</div>`;
+    }).join("");
+    return head + rows;
   }
 
   function updateJudge(it, city) {
