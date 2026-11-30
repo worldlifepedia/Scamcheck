@@ -3,7 +3,7 @@
 <body><script>
 const q=new URLSearchParams(location.search), w=+(q.get("w")||375), h=+(q.get("h")||900), c=q.get("c")||"bangkok", act=q.get("act")||"", y=+(q.get("y")||0);
 const f=document.createElement("iframe");
-f.width=w; f.height=h; f.src="./index.html?v=p7#/ko/"+c;
+f.width=w; f.height=h; f.src="./index.html?v=p8&cap=1#/ko/"+c;
 f.onload=()=>{
   const d=f.contentDocument, win=f.contentWindow;
   setTimeout(()=>{

@@ -867,7 +867,9 @@
 
   function renderBody(city) {
     const body = $("#cityBody"); body.innerHTML = "";
-    const items = visibleItems(city);
+    let items = visibleItems(city);
+    // screenshot/capture mode: render a short first screen only
+    if (/[?&]cap=1/.test(location.search)) items = items.slice(0, 8);
     const filtered = state.q.trim() || state.cat !== "all" || state.scamOnly;
     if (filtered) {
       const head = document.createElement("div"); head.className = "list-head";
