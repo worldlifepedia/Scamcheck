@@ -731,3 +731,6 @@ body.in-city .city-sticky{top:56px}
 .off-save{width:100%;margin-top:14px}
 .flash-btn{display:flex;align-items:center;justify-content:center;gap:7px}
 .flash-btn .fb-ico{width:17px;height:17px;flex:0 0 auto}
+.tsec h3 em{font-style:normal;flex:1;min-width:0;white-space:normal;line-height:1.35}
+.trow b{display:block;font-size:11.5px;font-weight:800;color:#0F172A}
+.trow span{display:block;font-size:11px;line-height:1.5;color:#52627A;overflow-wrap:anywhere}

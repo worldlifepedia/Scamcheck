@@ -38,6 +38,30 @@
       quickSub: "공항에 내리자마자, 야시장에서 값을 부를 때",
       quickAirport: "공항 택시, 이 값이면 정상",
       quickAirportSub: "방콕 수완나품 → 시내 ฿350–580",
+      tipsTitle: "현지 팁",
+      tipsSub: "입국·숙소·유흥·쇼핑·세일까지 한 장에",
+      tipsJump: "현지 팁 · 입국 · 숙소 · 쇼핑 한눈에",
+      tipEntry: "출발 전 · 입국 필수",
+      tipStay: "숙소는 이 동네",
+      tipNight: "저녁·야경·유흥",
+      tipShop: "쇼핑·아울렛",
+      tipSale: "세일 시즌",
+      tipPractical: "돈·유심·입장권 실전 팁",
+      tipSee: "보기",
+      scamHead: "이 도시 주요 스캠",
+      scamMore: "건 더 보기",
+      scamLess: "접기",
+      scamAll: "전체 수법과 준비물",
+      offlineTitle: "데이터 없이 보기",
+      offlineSub: "저장한 도시는 비행기 모드에서도 열립니다",
+      offlineCached: "지금 오프라인으로 저장된 도시",
+      offlineNone: "아직 저장된 도시가 없습니다",
+      offlineSave: "28개 도시 전부 저장",
+      offlineSaving: "저장 중…",
+      offlineDone: "저장 완료",
+      offlineNeed: "와이파이에서 한 번만 눌러 두세요",
+      offlineSize: (n) => `${n}개 도시 · 약 ${n * 40}KB`,
+      iconNote: "전용 사진이 없는 품목은 종류 아이콘으로 표시합니다",
       quickCard: "카드 단말기에 원화가 떴다면",
       quickCardSub: "현지 통화로 눌렀을 때 아끼는 돈을 계산",
       quickBargain: "야시장에서 망고 값을 부를 때",
@@ -1154,7 +1178,7 @@
   const AFF_NAME = { airalo: ["Airalo eSIM 보기", "Airalo eSIM"], klook: ["Klook 입장권 보기", "Klook tickets"], klookSeoul: ["Klook 서울 패스", "Klook Seoul pass"], klookArex: ["Klook 공항철도", "Klook airport rail"], se3: ["세시간전 최저가 보기", "3hoursahead deals"] };
   function tipSection(ico, title, rows) {
     if (!rows || !rows.length) return "";
-    return `<section class="tsec"><h3><span>${ico}</span>${esc(title)}</h3><div class="trows">${rows.map(r => `<div class="trow"><b>${esc(L(r[0]))}</b><span>${esc(L(r[1]))}</span></div>`).join("")}</div></section>`;
+    return `<section class="tsec"><h3><span>${ico}</span><em>${esc(title)}</em></h3><div class="trows">${rows.map(r => `<div class="trow"><span>${esc(L(r))}</span></div>`).join("")}</div></section>`;
   }
   function openTips(city) {
     const tp = city.tips || {};

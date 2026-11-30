@@ -1,0 +1,198 @@
+{
+ "checked_at": "2026-12-01T01:11:05+09:00",
+ "source": "registry RDAP via IANA bootstrap + DNS A lookup",
+ "results": [
+  {
+   "domain": "scamcheck.com",
+   "rdap": "registered",
+   "registered": "2004-05-04",
+   "expires": "2027-05-04",
+   "dns": "13.248.169.48"
+  },
+  {
+   "domain": "scamcheck.net",
+   "rdap": "registered",
+   "registered": "2002-10-31",
+   "expires": "2027-10-31",
+   "dns": "66.96.149.32"
+  },
+  {
+   "domain": "scamcheck.org",
+   "rdap": "registered",
+   "registered": "2025-12-27",
+   "expires": "2027-12-27",
+   "dns": "64.190.63.222"
+  },
+  {
+   "domain": "scamcheck.info",
+   "rdap": "registered",
+   "registered": "2015-11-23",
+   "expires": "2027-11-23",
+   "dns": "192.64.119.42"
+  },
+  {
+   "domain": "scamcheck.co",
+   "rdap": "no-service",
+   "dns": "76.223.54.146"
+  },
+  {
+   "domain": "scamcheck.app",
+   "rdap": "registered",
+   "registered": "2024-01-01",
+   "expires": "2027-01-01",
+   "dns": "199.36.158.100"
+  },
+  {
+   "domain": "scamcheck.world",
+   "rdap": "registered",
+   "registered": "2026-02-09",
+   "expires": "2027-02-09",
+   "dns": "3.33.130.190"
+  },
+  {
+   "domain": "scamcheck.dev",
+   "rdap": "registered",
+   "registered": "2026-04-07",
+   "expires": "2027-04-07",
+   "dns": "104.21.64.220"
+  },
+  {
+   "domain": "scamcheck.site",
+   "rdap": "registered",
+   "registered": "2026-10-14",
+   "expires": "2027-10-14",
+   "dns": "216.198.79.1"
+  },
+  {
+   "domain": "scamcheck.xyz",
+   "rdap": "registered",
+   "registered": "2025-09-26",
+   "expires": "2026-09-26",
+   "dns": null
+  },
+  {
+   "domain": "scamcheck.store",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "scamcheck.online",
+   "rdap": "registered",
+   "registered": "2025-10-29",
+   "expires": "2027-10-29",
+   "dns": "35.219.200.1"
+  },
+  {
+   "domain": "scamcheck.travel",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "scamcheck.guide",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "scamcheck.place",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "scamcheck.wiki",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "scamcheck.tips",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "scamcheck.today",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "scamcheck.blog",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "scamcheck.contact",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "scamcheck.reviews",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "scamcheck.zone",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "scamcheck.tools",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "scamcheckguide.com",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "scamcheckhq.com",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "getscamcheck.com",
+   "rdap": "registered",
+   "registered": "2026-07-10",
+   "expires": "2027-07-10",
+   "dns": "216.198.79.65"
+  },
+  {
+   "domain": "payfairprice.com",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "pricetravelcheck.com",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "fairprice.guide",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "realprice.guide",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "streetprice.guide",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "travelprice.guide",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "scamcheck.co.kr",
+   "rdap": "available",
+   "dns": null
+  },
+  {
+   "domain": "scamcheck.kr",
+   "rdap": "available",
+   "dns": "150.230.217.153"
+  }
+ ]
+}
