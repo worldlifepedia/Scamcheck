@@ -1013,19 +1013,40 @@
     if (/여권|passport|현금|cash|주머니|pocket|복대|belt|지갑|wallet/.test(txt)) return "belt";
     return null;
   }
+  function gearItem(key) {
+    const kr = state.home === "KR" && state.lang === "ko";
+    if (kr) {
+      const g = KR_GEAR.find(x => x.id === key) || KR_GEAR[0];
+      return { href: g.u, img: g.img, brand: "Coupang", name: g.n, why: g.d, price: g.p, rate: g.r, cta: t("coupangSee") };
+    }
+    const m = M.products.find(x => x.id === key) || M.products[0];
+    return { href: AFF.amazon(m.asin), img: m.img, brand: "Amazon", name: state.lang === "ko" ? m.name[0] : m.name[1], why: state.lang === "ko" ? m.why[0] : m.why[1], price: "$" + m.price, rate: "★" + m.rating, cta: t("amazonSee") };
+  }
+  function mgCard(key, label) {
+    const g = gearItem(key);
+    return `<a class="mg" href="${g.href}" target="_blank" rel="sponsored noopener">
+      <img src="${g.img}" alt="" width="46" height="46" loading="lazy" decoding="async">
+      <span class="mg-t"><span class="mg-b">${esc(label)} · ${g.brand}</span><b>${esc(g.name)}</b><em>${esc(g.why)}</em><span class="mg-p">${esc(g.price)} <span>${esc(g.rate)}</span></span></span>
+      <span class="mg-c">${esc(g.cta)}</span></a>`;
+  }
   function openSafety(city) {
     const lg = state.lang;
     const LEVEL_EN = { "양호": "Low risk", "보통": "Moderate", "주의": "Caution", "높음": "High risk" };
     const level = lg === "ko" ? city.safety.level : (LEVEL_EN[city.safety.level] || city.safety.level);
+    const used = new Set();
     const methods = city.safety.methods.map(m => {
       const key = gearKeyFor(m);
-      const gear = key ? `<div class="method-gear">${gearCard(key, true).replace('class="gear-card"', 'class="gear-card-inner"')}</div>` : "";
+      let gear = "";
+      if (key && !used.has(key)) { used.add(key); gear = mgCard(key, lg === "ko" ? "이 방법에 맞는 준비물" : "Gear for this risk"); }
       return `<div class="method"><b>${esc(L(m.t))}</b><span>${esc(L(m.h))}</span><em>→ ${esc(L(m.f))}</em>${gear}</div>`;
     }).join("");
+    const rest = (state.home === "KR" && lg === "ko" ? KR_GEAR.map(g => g.id) : M.products.map(g => g.id)).filter(id => !used.has(id)).slice(0, 3);
+    const strip = rest.length ? `<h3 class="mg-h">${lg === "ko" ? "가기 전에 챙기면 좋은 것" : "Worth packing before you go"}</h3><div class="mg-row">${rest.map(id => mgCard(id, lg === "ko" ? "준비물" : "Gear")).join("")}</div>` : "";
     $("#sheetBody").innerHTML = `
       <div class="sheet-head"><span class="sh-ico" style="--ac:${city.accent}"><svg><use href="#i-shield"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${t("safety")}</h2><p>${esc(city.name[lg === "ko" ? 0 : 1])} · ${esc(level)}</p></div><button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
       <p class="safety-note">${esc(L(city.safety.note))}</p>
       <div class="methods">${methods}</div>
+      ${strip}
       <p class="aff-note">${t("aff")}</p>`;
     openSheet();
     $("body").classList.add("locked");
