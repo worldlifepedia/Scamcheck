@@ -830,7 +830,11 @@
     if (state.cat !== "all") arr = arr.filter(i => i.c === state.cat);
     if (state.q.trim()) {
       const q = state.q.trim().toLowerCase();
-      arr = arr.filter(i => (i.n[0] + " " + i.n[1] + " " + i.s[0] + " " + i.s[1] + " " + i.tg[0] + " " + i.tg[1]).toLowerCase().includes(q));
+      const toks = q.split(/\s+/).filter(Boolean);
+      arr = arr.filter(i => {
+        const hay = (i.n[0] + " " + i.n[1] + " " + i.s[0] + " " + i.s[1] + " " + i.tg[0] + " " + i.tg[1]).toLowerCase();
+        return toks.every(tk => hay.includes(tk));
+      });
     }
     if (state.scamOnly) arr = arr.filter(i => i.scam);
     arr = arr.concat(myItems().map(m => m.item).filter(i => state.cat === "all" || i.c === state.cat));
@@ -1414,11 +1418,18 @@
     try { const r = await fetch("data/search.json", { cache: "no-cache" }); state.search = await r.json(); S.setSearch(state.search); }
     catch (e) { state.search = S.search() || []; }
   }
+  function searchHay(r) {
+    const c = state.list && state.list.find(x => x.slug === r.c);
+    const city = c ? c.name[0] + " " + c.name[1] + " " + c.country[0] + " " + c.country[1] + " " + c.slug : "";
+    return (r.n[0] + " " + r.n[1] + " " + r.s[0] + " " + r.s[1] + " " + (r.t || "") + " " + city).toLowerCase();
+  }
   function renderSearch(q) {
     const box = $("#searchResults");
     q = (q || "").trim().toLowerCase();
+    const toks = q.split(/\s+/).filter(Boolean);
     let rows = state.search || [];
-    if (q) rows = rows.filter(r => (r.n[0] + " " + r.n[1] + " " + r.s[0] + " " + r.s[1]).toLowerCase().includes(q));
+    // every word must appear somewhere: "방콕 망고" = city AND item
+    if (toks.length) rows = rows.filter(r => { const h = searchHay(r); return toks.every(tk => h.includes(tk)); });
     if (!q) rows = rows.filter(r => ["bangkok", "da-nang", "nha-trang", "tokyo", "osaka", "fukuoka", "taipei"].includes(r.c)).slice(0, 16);
     const seen = new Set(); const out = [];
     for (const r of rows) { const k = r.c + r.i; if (seen.has(k)) continue; seen.add(k); out.push(r); if (out.length >= 60) break; }
