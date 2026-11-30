@@ -448,6 +448,9 @@
     const lg = state.lang;
     $("#cityTopCount").textContent = city.items.length + myItems().length + (state.lang === "ko" ? "개 품목" : " items");
     $("#cityName").textContent = city.name[lg === "ko" ? 0 : 1];
+    $("#cityTopName").textContent = city.name[lg === "ko" ? 0 : 1];
+    $("#cityEn").textContent = lg === "ko" ? city.name[1] : (city.country ? city.country[1] : "");
+    $("#cityWarn").innerHTML = `<svg><use href="#i-alert"/></svg><span>${esc(city.warn[lg === "ko" ? 0 : 1])}</span>`;
     renderChips(city);
     renderBody(city);
     renderHomeBar();
@@ -701,8 +704,10 @@
   /* ---------- safety sheet ---------- */
   function openSafety(city) {
     const lg = state.lang;
+    const LEVEL_EN = { "양호": "Low risk", "보통": "Moderate", "주의": "Caution", "높음": "High risk" };
+    const level = lg === "ko" ? city.safety.level : (LEVEL_EN[city.safety.level] || city.safety.level);
     $("#sheetBody").innerHTML = `
-      <div class="sheet-head"><span class="sh-ico" style="--ac:${city.accent}"><svg><use href="#i-shield"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${t("safety")} · ${esc(city.name[lg === "ko" ? 0 : 1])}</h2><p>${esc(city.safety.level)}</p></div><button class="iconbtn" data-close><svg><use href="#i-close"/></svg></button></div>
+      <div class="sheet-head"><span class="sh-ico" style="--ac:${city.accent}"><svg><use href="#i-shield"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${t("safety")} · ${esc(city.name[lg === "ko" ? 0 : 1])}</h2><p>${esc(level)}</p></div><button class="iconbtn" data-close aria-label="${t("close")}"><svg><use href="#i-close"/></svg></button></div>
       <p class="safety-note">${esc(city.safety.note[lg === "ko" ? 0 : 1])}</p>
       <div class="methods">${city.safety.methods.map(m => `<div class="method"><b>${esc(m.t[lg === "ko" ? 0 : 1])}</b><span>${esc(m.h[lg === "ko" ? 0 : 1])}</span><em>→ ${esc(m.f[lg === "ko" ? 0 : 1])}</em></div>`).join("")}</div>
       <div class="gear" id="sheetGear"></div>`;
