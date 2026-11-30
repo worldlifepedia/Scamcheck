@@ -1,6 +1,6 @@
 /* ScamCheck v2 service worker — offline city packs */
-const V = "sc-v3-13";
-const SHELL = ["./", "index.html", "styles.css?v=3.3.0", "app.js?v=3.3.0", "store.js?v=3.3.0", "data.js?v=3.3.0", "map.js?v=3.3.0", "fonts/NotoSansThai-subset.woff2", "manifest.json", "favicon.svg", "data/citylist.json", "data/search.json"];
+const V = "sc-v3-14";
+const SHELL = ["./", "index.html", "styles.css?v=3.3.1", "app.js?v=3.3.1", "store.js?v=3.3.1", "data.js?v=3.3.1", "map.js?v=3.3.1", "fonts/NotoSansThai-subset.woff2", "manifest.json", "favicon.svg", "img/kr-belt.jpg", "img/kr-wrist.jpg", "img/kr-sling.png", "data/citylist.json", "data/search.json"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(V).then(c => c.addAll(SHELL).catch(() => { })).then(() => self.skipWaiting()));
 });

@@ -513,12 +513,12 @@
     klookJp: "https://klook.tpx.lt/1FhZbdV5", klookSeoul: "https://klook.tpx.lt/1avlmvgp", klookArex: "https://klook.tpx.lt/nbcbqUtZ",
     airalo: "https://airalo.tpx.lt/I7dA5Avp",
     amazon: (asin) => "https://www.amazon.com/dp/" + asin + "?tag=worldlifepedi-20",
-    coupang: (q) => "https://www.coupang.com/np/search?q=" + encodeURIComponent(q),
   };
+  // 쿠팡 파트너스(AF4884356) 상품 단축 링크 · 2026-11-30 실측 가격·평점
   const KR_GEAR = [
-    { n: "RFID 여권지갑·머니벨트", d: "가방 대신 옷 안에 — 소매치기 1순위 대비", q: "RFID 여권지갑 머니벨트", p: "1만~2만원대", ic: "wallet" },
-    { n: "폰 손목 스트랩", d: "메트로 문 닫힐 때 낚아채기 방지", q: "폰 손목 스트랩", p: "5천~1만원대", ic: "phone" },
-    { n: "도난방지 크로스백", d: "잠금 지퍼·앞으로 메는 슬링백", q: "도난방지 크로스백", p: "2만~4만원대", ic: "bag" },
+    { n: "트래블라이트 해킹방지 복대여권지갑", d: "가방 대신 허리에 — 옷 안에 여권·현금", p: "7,550원", r: "★4.5 (1,136)", img: "img/kr-belt.jpg", u: "https://link.coupang.com/a/i6ibsO2wCq" },
+    { n: "지가드 도난방지 강화 폰 스트랩", d: "손목에 걸어 문 닫힐 때 낚아채기 방지", p: "13,800원", r: "★4.8 (2,153)", img: "img/kr-wrist.jpg", u: "https://link.coupang.com/a/i6idn0RyV2" },
+    { n: "니즈솔브 잠금 방수 크로스백", d: "잠금 지퍼·앞으로 메는 슬링백", p: "13,890원", r: "★4.5 (2,343)", img: "img/kr-sling.png", u: "https://link.coupang.com/a/i6iia0BsAe" },
   ];
   function gearFor(city) {
     if (!city) return [];
@@ -533,9 +533,9 @@
     const sub = city ? t("gearSub") : (state.lang === "ko" ? "현지 수법에 맞춘 실전 장비" : "Practical gear for the scams you will meet");
     let cards = "";
     if (kr) {
-      cards = KR_GEAR.map(g => `<a class="gear-card" href="${AFF.coupang(g.q)}" target="_blank" rel="sponsored noopener">
-        <span class="gear-img icon"><svg><use href="#i-${g.ic}"/></svg></span>
-        <span class="gear-body"><span class="gear-brand">Coupang</span><b>${esc(g.n)}</b><em>${esc(g.d)}</em><span class="gear-price">${esc(g.p)}</span></span>
+      cards = KR_GEAR.map(g => `<a class="gear-card" href="${g.u}" target="_blank" rel="sponsored noopener">
+        <img class="gear-img" src="${g.img}" alt="${esc(g.n)}" loading="lazy" width="66" height="66">
+        <span class="gear-body"><span class="gear-brand">Coupang</span><b>${esc(g.n)}</b><em>${esc(g.d)}</em><span class="gear-price">${esc(g.p)} · ${esc(g.r)}</span></span>
         <span class="gear-cta coupang">${t("coupangSee")} →</span></a>`).join("");
     } else {
       cards = products.map(p => `<a class="gear-card" href="${AFF.amazon(p.asin)}" target="_blank" rel="sponsored noopener">
