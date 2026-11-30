@@ -5,9 +5,10 @@ const q=new URLSearchParams(location.search), c=q.get("c")||"bangkok", h=+(q.get
 for(const w of [375,360,412]){
   const fig=document.createElement("figure");
   const cap=document.createElement("figcaption"); cap.textContent=w+"px"; fig.appendChild(cap);
-  const f=document.createElement("iframe"); f.width=w; f.height=h; f.src="./index.html?v=p9&cap=1#/ko/"+c;
+  const f=document.createElement("iframe"); f.width=w; f.height=h; f.src="./index.html?v=p10&cap=1#/ko/"+c;
   f.setAttribute("aria-hidden","true"); f.setAttribute("tabindex","-1");
-  f.onload=()=>{ const d=f.contentDocument; setTimeout(()=>{ const click=s=>d.querySelector(s)&&d.querySelector(s).click(); if(act==="scam") click("[data-scam-more]"); if(act==="tips") click("#guideJump"); },1600); };
+  f.onload=()=>{ const d=f.contentDocument, win=f.contentWindow; setTimeout(()=>{ const click=s=>d.querySelector(s)&&d.querySelector(s).click(); if(act==="scam") click("[data-scam-more]"); if(act==="tips") click("#guideJump");
+ if(act==="card"){ click(".row"); setTimeout(()=>{ const i=d.querySelector("#jIn"); if(i){ i.value="800"; i.dispatchEvent(new win.Event("input",{bubbles:true})); } setTimeout(()=>click("#showJudge"),400); },600); } },1600); };
   fig.appendChild(f); document.getElementById("row").appendChild(fig);
 }
 </script></body></html>
