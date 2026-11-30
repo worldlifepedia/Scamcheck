@@ -18,7 +18,7 @@
     ko: {
       home: "홈", search: "검색", searchPh: "도시·품목 검색 (예: 방콕 망고)", close: "닫기",
       heroTitle: "부른 값, 정상일까?", heroSub: "지도에서 도시를 고르면 공항 택시부터 바나나 한 송이까지, 2026 정상 시세가 바로 나옵니다.",
-      popular: "한국인이 많이 가는 곳", mapHint: "핀을 눌러 도시 미리보기 · 두 손가락으로 확대", allCities: "전체 도시", citiesBy: "도시별 시세", regions: { all: "전체", asia: "아시아", europe: "유럽", mena: "중동", americas: "미주" },
+      popular: "한국인이 많이 가는 곳", mapHint: "권역을 누르면 확대 · 핀을 누르면 도시 미리보기", allCities: "전체 도시", citiesBy: "도시별 시세", regions: { all: "전체", asia: "아시아", europe: "유럽", mena: "중동", americas: "미주" },
       items: "개 품목", open: "열기", all: "전체", scamOnly: "🚨 바가지·스캠만", nearby: "이 근처 도시", pickCity: "하나를 고르세요", searchIn: "이 도시에서 검색 (예: 망고)",
       fair: "정상", negotiable: "네고 가능", rip: "바가지", fairTop: "정상 상한", caution: "흥정 시작",
       pricePh: "부른 값", verdictIdle: "숫자를 넣으면 바로 판정합니다", payFair: "그대로 내도 됩니다", payNego: "이 정도면 깎아보세요", payRip: "바가지입니다",
@@ -50,7 +50,7 @@
     en: {
       home: "Home", search: "Search", searchPh: "Search city or item (e.g. Bangkok mango)", close: "Close",
       heroTitle: "Is that price normal?", heroSub: "Pick a city on the map and see 2026 fair prices — from airport taxis to a bunch of bananas.",
-      popular: "Most popular right now", mapHint: "Tap a pin for a preview · pinch to zoom", allCities: "All cities", citiesBy: "Prices by city", regions: { all: "All", asia: "Asia", europe: "Europe", mena: "Mideast", americas: "Americas" },
+      popular: "Most popular right now", mapHint: "Tap a region to zoom · tap a pin for a preview", allCities: "All cities", citiesBy: "Prices by city", regions: { all: "All", asia: "Asia", europe: "Europe", mena: "Mideast", americas: "Americas" },
       items: "items", open: "Open", all: "All", scamOnly: "🚨 Overcharge only", nearby: "Cities here", pickCity: "pick one", searchIn: "Search in this city (e.g. mango)",
       fair: "Fair", negotiable: "Negotiable", rip: "Overcharged", fairTop: "Fair top", caution: "Bargain line",
       pricePh: "Quoted price", verdictIdle: "Type a price to judge it", payFair: "Pay it — this is normal", payNego: "Counter lower — start at the fair top", payRip: "Overcharged",
@@ -313,7 +313,7 @@
     const s = geo.sc * mk;
     const fs = rect.width >= 900 ? 10.5 : (rect.width < 430 ? 9 : 9.6);   // label size on screen, px
     const showLabels = mk >= 1.4;
-    const showMajor = rect.width >= 620 || mk >= 1.8;
+    const showMajor = true;   // city names always beat unlabelled dots; the layout hides only true collisions
     const dotR = 4.4 / s, haloR = 10 / s, hitR = 15 / s;
 
     mapPts = $$("#pins .pin").map(gEl => {
