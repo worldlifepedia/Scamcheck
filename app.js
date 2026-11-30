@@ -966,7 +966,7 @@
       ? `<img class="row-img" src="img/items/${esc(it.im)}-160.jpg" alt="" loading="lazy" decoding="async" width="48" height="48">`
       : `<span class="row-ico"><svg><use href="#i-${esc(it.ic || CAT_META[it.c].ic)}"/></svg></span>`;
     b.innerHTML = `${pic}
-      <span class="row-main"><span class="row-name">${esc(L(it.n))}${top}${scam}</span><span class="row-sub">${esc(subTxt(it))}</span><span class="row-tag">${it.vl ? `<i class="ven v-${it.vl}">${esc(venueLabel(it.vl))}</i>` : ""}<i class="tg">${esc(L(it.tg))}</i></span></span>
+      <span class="row-main"><span class="row-name">${esc(L(it.n))}${top}${scam}</span>${subTxt(it) === L(it.tg) ? "" : `<span class="row-sub">${esc(subTxt(it))}</span>`}<span class="row-tag">${it.vl ? `<i class="ven v-${it.vl}">${esc(venueLabel(it.vl))}</i>` : ""}<i class="tg">${esc(L(it.tg))}</i></span></span>
       <span class="row-price"><b>${esc(range(it, city))}</b><em>${esc(homeRange(it, city.cur))}</em></span>
       <svg class="row-chev"><use href="#i-chev"/></svg>`;
     b.onclick = () => openItem(city, it);

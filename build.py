@@ -674,7 +674,7 @@ def load():
             v71.apply(c)
         # the unit tag must be a unit, not a pricing mode or a repeated price
         MODE = re.compile(r"현지가|정찰제|고정 요금|앱 고정가|타기 전|미터|기념품 기본|점심 기준|카페 기준|교통카드|공식 요금|정가|무시|전액|흥정|가격표|총액", re.I)
-        PRICEY = re.compile(r"\d[\d,.]*\s*(밧|엔|원|동|루피|리라|디르함|파운드|달러|유로|페소|바트|AED|THB|JPY|KRW)|\d+\s*[~–-]\s*\d+")
+        PRICEY = re.compile(r"\d[\d,.]*\s*(밧|엔|원|동|루피|리라|디르함|파운드|달러|유로|페소|바트|baht|yen|won|rupee|dirham|lira|pound|dollar|euro|peso|AED|THB|JPY|KRW|VND|EGP|INR|TWD|CZK|HUF|MAD|TRY|MXN)|\d+\s*[~–-]\s*\d+", re.I)
         for it in c["items"]:
             tg = it.get("tg") or ["", ""]
             if MODE.search(tg[0]) or PRICEY.search(tg[0]) or True:
