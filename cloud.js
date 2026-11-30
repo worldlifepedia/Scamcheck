@@ -52,6 +52,7 @@
 
   /* 익명 기기 ID — 개인정보 없음. 지우면 새 기기로 취급된다. */
   function cid() {
+    if (!store) store = defaultStore();
     if (!store) return "";
     var v = store.get(CID_KEY);
     if (v && /^[A-Za-z0-9_-]{8,64}$/.test(v)) return v;
@@ -135,27 +136,37 @@
   var RATE_CODES = { rate_limited_30s: 1, rate_limited_hour: 1, rate_limited_ip: 1 };
   var DROP_CODES = { duplicate: 1 };
 
-  function submit(rec) {
-    if (!ready()) return Promise.resolve({ ok: false, queued: false, error: "disabled" });
+  /* 한 건 전송 — 큐 부수효과 없음. flush 와 submit 이 공유한다. */
+  function send(rec) {
+    if (!ready()) return Promise.resolve({ ok: false, retryable: false, error: "disabled" });
     var body = {
       p_city: rec.city, p_item: rec.item, p_price: rec.price, p_client: rec.client || cid(),
       p_place: rec.place || "other", p_place_name: rec.placeName || null,
       p_unit: rec.unit || null, p_tag: rec.tag || "fair", p_memo: rec.memo || null,
       p_new_name: rec.newName || null, p_new_cat: rec.newCat || null
     };
-    if (!body.p_client) return Promise.resolve({ ok: false, queued: false, error: "no_client" });
+    if (!body.p_client) return Promise.resolve({ ok: false, retryable: false, error: "no_client" });
     return rpc("submit_report", body).then(function (d) {
-      return { ok: true, queued: false, id: d && d.id, status: d && d.status, raw: d };
+      return { ok: true, id: d && d.id, status: d && d.status, raw: d };
     }).catch(function (e) {
-      if (e.code === "network" || (e.status >= 500 && e.status < 600)) {
-        qadd(rec);
-        return { ok: false, queued: true, error: "offline" };
-      }
-      return { ok: false, queued: false, error: e.code, rateLimited: !!RATE_CODES[e.code], drop: !!DROP_CODES[e.code] };
+      var retry = e.code === "network" || e.status === 0 || e.status === 408 ||
+        e.status === 429 || (e.status >= 500 && e.status < 600);
+      return { ok: false, retryable: retry, error: e.code || "error", status: e.status };
     });
   }
 
-  /* 큐 비우기 — 성공·영구실패는 큐에서 제거, 네트워크 실패면 남겨 두고 중단 */
+  function submit(rec) {
+    return send(rec).then(function (r) {
+      if (r.ok) return { ok: true, queued: false, id: r.id, status: r.status, raw: r.raw };
+      if (r.retryable) {
+        qadd(rec);
+        return { ok: false, queued: true, error: r.error === "disabled" ? "disabled" : "offline" };
+      }
+      return { ok: false, queued: false, error: r.error, rateLimited: !!RATE_CODES[r.error], drop: !!DROP_CODES[r.error] };
+    });
+  }
+
+  /* 큐 비우기 — 성공·영구실패는 큐에서 제거, 재시도 가능한 실패면 남겨 두고 중단(중복 생성 없음) */
   function flush() {
     if (!ready()) return Promise.resolve({ sent: 0, left: q().length });
     var items = q();
@@ -164,10 +175,11 @@
     return items.reduce(function (chain, it) {
       return chain.then(function (stop) {
         if (stop) return true;
-        return submit(it.rec).then(function (r) {
-          if (r.ok || (!r.queued && !r.rateLimited)) { qdrop(it.k); if (r.ok) sent++; return false; }
-          if (r.rateLimited) { qdrop(it.k); return false; }   // 도배로 거절된 건 버린다
-          return true;                                        // 네트워크 실패 → 남기고 중단
+        return send(it.rec).then(function (r) {
+          if (r.ok) { qdrop(it.k); sent++; return false; }
+          if (r.retryable) return true;          // 네트워크 실패 → 남기고 중단
+          qdrop(it.k);                           // 도배·중복 등 거절된 건 버린다
+          return false;
         });
       });
     }, Promise.resolve(false)).then(function () {

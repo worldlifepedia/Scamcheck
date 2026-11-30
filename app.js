@@ -393,20 +393,36 @@
   }
 
   function openClusterPop(group) {
-    const rows = group.members.map(m => state.list.find(c => c.slug === m.slug)).filter(Boolean)
-      .sort((a, b) => (b.count || 0) - (a.count || 0));
+    const rows = clusterRows(group);
+    if (window.innerWidth < 620) { openClusterSheet(rows); return; }
     const pop = $("#mapPop");
     pop.innerHTML = `<button class="pop-x" aria-label="${t("close")}">✕</button>
       <div class="pop-head"><b>${t("nearby")}</b><span class="pop-en">${t("pickCity")}</span></div>
-      <div class="pop-list">${rows.map(c => `<button class="pop-city" data-slug="${c.slug}">
-        <span class="pop-dot" style="background:${c.accent}"></span>
-        <span class="pc-n">${esc(c.name[state.lang === "ko" ? 0 : 1])}</span>
-        <span class="pc-en">${esc(c.country[state.lang === "ko" ? 0 : 1])} · ${c.count} ${t("items")}</span>
-        <svg><use href="#i-chev"/></svg></button>`).join("")}</div>`;
+      <div class="pop-list">${rows.map(clusterRow).join("")}</div>`;
     pop.hidden = false;
     pop.querySelector(".pop-x").onclick = hideMapPop;
     pop.querySelectorAll(".pop-city").forEach(b => b.onclick = () => { hideMapPop(); enterCity(b.dataset.slug); });
     placePop(pop, group.cx, group.cy);
+  }
+
+  function clusterRows(group) {
+    return group.members.map(m => state.list.find(c => c.slug === m.slug)).filter(Boolean)
+      .sort((a, b) => (b.count || 0) - (a.count || 0));
+  }
+  const clusterRow = (c) => `<button class="pop-city" data-slug="${c.slug}">
+        <span class="pop-dot" style="background:${c.accent}"></span>
+        <span class="pc-n">${esc(c.name[state.lang === "ko" ? 0 : 1])}</span>
+        <span class="pc-en">${esc(c.country[state.lang === "ko" ? 0 : 1])} · ${c.count} ${t("items")}</span>
+        <svg><use href="#i-chev"/></svg></button>`;
+
+  // On a phone the map is only ~225px tall, so overlapping pins open a bottom sheet instead.
+  function openClusterSheet(rows) {
+    const body = $("#sheetBody");
+    body.innerHTML = `<div class="sheet-head"><span class="sh-ico" style="--ac:#38bdf8"><svg><use href="#i-pin"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${t("nearby")}</h2><p>${t("pickCity")}</p></div><button class="iconbtn" data-close aria-label="${t("close")}"><svg><use href="#i-close"/></svg></button></div>
+      <div class="pop-list sheet-cities">${rows.map(clusterRow).join("")}</div>`;
+    openSheet();
+    body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    body.querySelectorAll(".pop-city").forEach(b => b.onclick = () => { closeSheet(); enterCity(b.dataset.slug); });
   }
 
   function openPop(c, p) {
