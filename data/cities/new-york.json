@@ -23,8 +23,8 @@
  "safety": {
   "level": "보통",
   "note": [
-   "지하철 소매치기·폰 낚아채기. 밤엔 사람 많은 역 이용.",
-   "Subway pickpockets and phone snatches. Use busy stations at night."
+   "지하철 소매치기·폰 낚아채기가 실제 문제. 밤엔 사람 많은 역과 큰길을 이용하고, 폰은 손에 쥐지 마세요.",
+   "Subway pickpockets and phone snatches are the real risk. At night use busy stations and main streets, and keep your phone out of your hand."
   ],
   "methods": [
    {
@@ -155,7 +155,7 @@
     ]
    }
   ],
-  "risk": "높음",
+  "risk": "보통",
   "count": 9
  },
  "offer": {
@@ -263,8 +263,8 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "JFK→맨해튼 지하철+에어트레인 $11.5(60분), 택시 정찰 $70+톨. OMNY 컨택리스 탑승.",
-    "JFK to Manhattan: subway plus AirTrain $11.5 (60 min); flat taxi $70 plus tolls. Tap OMNY contactless."
+    "JFK→맨해튼 지하철+에어트레인 $11.75(60분), 택시 정찰 $70+톨. OMNY 컨택리스 탑승.",
+    "JFK to Manhattan: subway plus AirTrain $11.75 (60 min); flat taxi $70 plus tolls. Tap OMNY contactless."
    ],
    "ph": [],
    "note": [
@@ -302,46 +302,10 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "JFK→맨해튼 지하철+에어트레인 $11.5(60분), 택시 정찰 $70+톨. OMNY 컨택리스 탑승.",
-    "JFK to Manhattan: subway plus AirTrain $11.5 (60 min); flat taxi $70 plus tolls. Tap OMNY contactless."
+    "JFK→맨해튼 지하철+에어트레인 $11.75(60분), 택시 정찰 $70+톨. OMNY 컨택리스 탑승.",
+    "JFK to Manhattan: subway plus AirTrain $11.75 (60 min); flat taxi $70 plus tolls. Tap OMNY contactless."
    ],
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "new-york-daypass",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "교통 1일권",
-    "Transit day pass"
-   ],
-   "s": [
-    "1일 무제한",
-    "Unlimited 1 day"
-   ],
-   "f": [
-    11,
-    34
-   ],
-   "cau": 51.0,
-   "rip": 64.6,
-   "tg": [
-    "3회 이상이면 이득",
-    "Worth it at 3+ rides"
-   ],
-   "tp": [
-    "1일 3회 이상 타면 이득.",
-    "Buy it if you ride three times or more."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "JFK→맨해튼 지하철+에어트레인 $11.5(60분), 택시 정찰 $70+톨. OMNY 컨택리스 탑승.",
-    "JFK to Manhattan: subway plus AirTrain $11.5 (60 min); flat taxi $70 plus tolls. Tap OMNY contactless."
-   ],
-   "std": 1,
    "ph": []
   },
   {
@@ -406,8 +370,8 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "JFK→맨해튼 지하철+에어트레인 $11.5(60분), 택시 정찰 $70+톨. OMNY 컨택리스 탑승.",
-    "JFK to Manhattan: subway plus AirTrain $11.5 (60 min); flat taxi $70 plus tolls. Tap OMNY contactless."
+    "JFK→맨해튼 지하철+에어트레인 $11.75(60분), 택시 정찰 $70+톨. OMNY 컨택리스 탑승.",
+    "JFK to Manhattan: subway plus AirTrain $11.75 (60 min); flat taxi $70 plus tolls. Tap OMNY contactless."
    ],
    "ph": []
   },
@@ -444,8 +408,8 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "JFK→맨해튼 지하철+에어트레인 $11.5(60분), 택시 정찰 $70+톨. OMNY 컨택리스 탑승.",
-    "JFK to Manhattan: subway plus AirTrain $11.5 (60 min); flat taxi $70 plus tolls. Tap OMNY contactless."
+    "JFK→맨해튼 지하철+에어트레인 $11.75(60분), 택시 정찰 $70+톨. OMNY 컨택리스 탑승.",
+    "JFK to Manhattan: subway plus AirTrain $11.75 (60 min); flat taxi $70 plus tolls. Tap OMNY contactless."
    ],
    "std": 1
   },
@@ -468,12 +432,12 @@
    "cau": 40.0,
    "rip": 52.0,
    "tg": [
-    "타기 전 흥정",
-    "Agree first"
+    "미터·앱 고정가",
+    "Meter or app price"
    ],
    "tp": [
-    "짧은 구간일수록 부르는 값이 세다.",
-    "Short rides get the worst quotes."
+    "미터기·앱 요금 기준",
+    "Meter or app fare"
    ],
    "ph": [
     "toomuch"
@@ -528,11 +492,11 @@
     "Per person"
    ],
    "f": [
-    11,
-    14
+    11.75,
+    11.75
    ],
-   "cau": 18,
-   "rip": 24,
+   "cau": 11.75,
+   "rip": 11.75,
    "tg": [
     "$11~14",
     "$11–14"
@@ -545,8 +509,8 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "JFK→맨해튼 지하철+에어트레인 $11.5(60분), 택시 정찰 $70+톨. OMNY 컨택리스 탑승.",
-    "JFK to Manhattan: subway plus AirTrain $11.5 (60 min); flat taxi $70 plus tolls. Tap OMNY contactless."
+    "JFK→맨해튼 지하철+에어트레인 $11.75(60분), 택시 정찰 $70+톨. OMNY 컨택리스 탑승.",
+    "JFK to Manhattan: subway plus AirTrain $11.75 (60 min); flat taxi $70 plus tolls. Tap OMNY contactless."
    ],
    "ph": []
   },
@@ -580,8 +544,8 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "JFK→맨해튼 지하철+에어트레인 $11.5(60분), 택시 정찰 $70+톨. OMNY 컨택리스 탑승.",
-    "JFK to Manhattan: subway plus AirTrain $11.5 (60 min); flat taxi $70 plus tolls. Tap OMNY contactless."
+    "JFK→맨해튼 지하철+에어트레인 $11.75(60분), 택시 정찰 $70+톨. OMNY 컨택리스 탑승.",
+    "JFK to Manhattan: subway plus AirTrain $11.75 (60 min); flat taxi $70 plus tolls. Tap OMNY contactless."
    ],
    "std": 1,
    "ph": []
@@ -599,11 +563,11 @@
     "Airport"
    ],
    "f": [
-    8.5,
-    8.5
+    8.75,
+    8.75
    ],
-   "cau": 8.5,
-   "rip": 8.5,
+   "cau": 8.75,
+   "rip": 8.75,
    "tg": [
     "1회",
     "One ride"
@@ -713,8 +677,8 @@
    "ng": 0,
    "fixed": 1,
    "wt": [
-    "JFK→맨해튼 지하철+에어트레인 $11.5(60분), 택시 정찰 $70+톨. OMNY 컨택리스 탑승.",
-    "JFK to Manhattan: subway plus AirTrain $11.5 (60 min); flat taxi $70 plus tolls. Tap OMNY contactless."
+    "JFK→맨해튼 지하철+에어트레인 $11.75(60분), 택시 정찰 $70+톨. OMNY 컨택리스 탑승.",
+    "JFK to Manhattan: subway plus AirTrain $11.75 (60 min); flat taxi $70 plus tolls. Tap OMNY contactless."
    ],
    "v4": 1,
    "ph": []
@@ -749,8 +713,8 @@
    "ng": 0,
    "fixed": 1,
    "wt": [
-    "JFK→맨해튼 지하철+에어트레인 $11.5(60분), 택시 정찰 $70+톨. OMNY 컨택리스 탑승.",
-    "JFK to Manhattan: subway plus AirTrain $11.5 (60 min); flat taxi $70 plus tolls. Tap OMNY contactless."
+    "JFK→맨해튼 지하철+에어트레인 $11.75(60분), 택시 정찰 $70+톨. OMNY 컨택리스 탑승.",
+    "JFK to Manhattan: subway plus AirTrain $11.75 (60 min); flat taxi $70 plus tolls. Tap OMNY contactless."
    ],
    "v5": 1,
    "ph": []
@@ -820,80 +784,6 @@
    "ph": []
   },
   {
-   "id": "new-york-c089",
-   "c": "taxi",
-   "ic": "bus",
-   "n": [
-    "옴니버스 버스",
-    "Omny bus ride"
-   ],
-   "s": [
-    "대중교통",
-    "Public transport"
-   ],
-   "f": [
-    3.0,
-    3.0
-   ],
-   "cau": 3.0,
-   "rip": 3.0,
-   "tg": [
-    "1회",
-    "One ride"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 1,
-   "wt": [
-    "JFK→맨해튼 지하철+에어트레인 $11.5(60분), 택시 정찰 $70+톨. OMNY 컨택리스 탑승.",
-    "JFK to Manhattan: subway plus AirTrain $11.5 (60 min); flat taxi $70 plus tolls. Tap OMNY contactless."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "new-york-c042",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "쵸프트 치즈",
-    "Chopped cheese"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    8.0,
-    12.0
-   ],
-   "cau": 18.5,
-   "rip": 27.5,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "cheese",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 트레이더 조·알디, 편의점은 2.5배.",
-    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "new-york-c005",
    "c": "fruit",
    "ic": "food",
@@ -916,8 +806,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -970,7 +860,7 @@
   {
    "id": "new-york-c007",
    "c": "dining",
-   "ic": "coffee",
+   "ic": "food",
    "n": [
     "스테이크",
     "Steak dinner"
@@ -994,7 +884,7 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "tea",
+   "im": null,
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -1204,8 +1094,8 @@
     "Chicken wings, 12"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     16.0,
@@ -1255,8 +1145,8 @@
     "Per person"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1429,8 +1319,8 @@
     "Cocktail"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     16.0,
@@ -1481,8 +1371,8 @@
     "6 pcs"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "dimsum",
@@ -1519,8 +1409,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "coffee",
@@ -1557,10 +1447,48 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 트레이더 조·알디, 편의점은 2.5배.",
+    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "new-york-c042",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "촙드 치즈",
+    "Chopped cheese"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    8.0,
+    12.0
+   ],
+   "cau": 18.5,
+   "rip": 27.5,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
+   ],
+   "si": 0,
+   "im": "cheese",
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -1630,8 +1558,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1667,8 +1595,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1704,8 +1632,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1839,8 +1767,8 @@
     "Draft beer"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     8.0,
@@ -1891,8 +1819,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "cheese",
@@ -1929,8 +1857,8 @@
     "6 pcs"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "dimsum",
@@ -2043,8 +1971,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2080,8 +2008,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2154,8 +2082,8 @@
     "2 pcs"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2417,8 +2345,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -3941,8 +3869,8 @@
      "Airport to city"
     ],
     "b": [
-     "JFK 에어트레인 8.5달러+지하철 2.9달러(60분), 택시 70~120달러",
-     "JFK AirTrain $8.5 plus subway $2.9 (60 min); taxi $70–120"
+     "JFK 에어트레인 8.75달러+지하철 3달러(합산 11.75, 60분), 택시 70~120달러",
+     "JFK AirTrain $8.75 plus $3 subway ($11.75 total, 60 min); taxi $70–120"
     ]
    },
    {
@@ -4103,8 +4031,8 @@
  },
  "guide": {
   "air": [
-   "JFK: 에어트레인+지하철 $11.50. 라과디아: Q70 버스+지하철 $2.90.",
-   "JFK: AirTrain plus subway $11.50. LaGuardia: Q70 bus plus subway $2.90."
+   "JFK: 에어트레인+지하철 $11.75. 라과디아: Q70 버스+지하철 $3.",
+   "JFK: AirTrain plus subway $11.75. LaGuardia: Q70 bus plus subway $3."
   ],
   "tip": [
    "팁 15–20%. 바에서는 $1–2/잔.",

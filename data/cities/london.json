@@ -850,8 +850,8 @@
     "3 pcs"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "seafood",
@@ -888,8 +888,8 @@
     "Per 100 g"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "cheese",
@@ -926,8 +926,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -963,8 +963,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1000,8 +1000,8 @@
     "Per 400 g"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "strawberry",
@@ -1038,8 +1038,8 @@
     "2 pcs"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1075,8 +1075,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "apple",
@@ -1584,8 +1584,8 @@
     "Gin and tonic"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     9.0,
@@ -1635,8 +1635,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1710,8 +1710,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1765,7 +1765,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "포테이토? no",
+    "잭킷 포테이토",
     "Pie shop lunch"
    ],
    "s": [
@@ -1857,45 +1857,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 테스코·세인즈버리 로컬.",
-    "Fruit: Tesco or Sainsbury's Local."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "london-c043",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "잭킷 포테이토",
-    "Jacket potato"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    6.0,
-    10.0
-   ],
-   "cau": 15.5,
-   "rip": 23.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1917,8 +1880,8 @@
     "Pimm's cup"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     7.0,
@@ -1941,44 +1904,6 @@
    "wt": [
     "펍 런치 스페셜이 저녁보다 30% 쌉니다.",
     "Pub lunch specials are 30% under dinner."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "london-c023",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "샌드위치? 아님",
-    "Sandwich (premium)"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    5.0,
-    9.0
-   ],
-   "cau": 14.0,
-   "rip": 20.5,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "sandwich",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "테스코 익스프레스·세인즈버리 로컬이 편의점보다 30% 쌉니다. 식사 세트(메인+음료) 5파운드.",
-    "Tesco Express and Sainsbury's Local run 30% under convenience stores; the meal deal is £5."
    ],
    "v5": 1,
    "ph": []
@@ -2119,8 +2044,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2156,8 +2081,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2179,8 +2104,8 @@
     "Cider"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     4.0,
@@ -2268,8 +2193,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",

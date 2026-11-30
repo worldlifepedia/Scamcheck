@@ -259,8 +259,8 @@
    "cau": 40300,
    "rip": 59800,
    "tg": [
-    "2,580엔",
-    "¥2,580"
+    "20,000~26,000엔",
+    "¥20,000–26,000"
    ],
    "tp": [
     "4인 승차면 1인당 5,000~6,500엔. 공식 택시 승강장에서만 타세요.",
@@ -1178,7 +1178,7 @@
    "c": "fruit",
    "ic": "ice",
    "n": [
-    "디저트 몬자",
+    "다이후크 모찌",
     "Daifuku mochi"
    ],
    "s": [
@@ -1196,8 +1196,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2971,8 +2971,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -4279,7 +4279,7 @@
    "c": "gift",
    "ic": "gift",
    "n": [
-    "기타카트 1봉",
+    "키트캣 1봉",
     "KitKat"
    ],
    "s": [
@@ -5233,8 +5233,8 @@
     "Scan passport and purchase record at the customs kiosk; green means cleared, red means inspection with the goods."
    ],
    [
-    "공항 3시간 전 도착. 나리타·간사이는 출국심사 대기가 길어 환급까지 40분을 잡으세요.",
-    "Arrive 3 hours before departure; Narita and Kansai immigration queues plus the refund step need about 40 minutes."
+    "공항 3시간 전 도착. 나리타·하네다 모두 출국심사 대기가 길어 면세 환급까지 40분을 잡으세요.",
+    "Arrive three hours before departure; both Narita and Haneda queue at immigration, so add 40 minutes for the refund step."
    ],
    [
     "한국 반입 면세 US$800, 주류 2L·$400, 담배 200개비, 향수 100㎖. 일본산 과일·육류 반입 금지.",

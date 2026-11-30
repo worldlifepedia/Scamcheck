@@ -825,8 +825,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -862,8 +862,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -899,8 +899,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -936,8 +936,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "grape",
@@ -974,8 +974,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1011,8 +1011,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "orange",
@@ -1049,8 +1049,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "banana",
@@ -1087,8 +1087,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "apple",
@@ -1125,8 +1125,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "watermelon",
@@ -1758,8 +1758,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1943,8 +1943,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "cake",
@@ -2004,8 +2004,8 @@
     "Ruin bar cocktail"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     1000.0,
@@ -2117,8 +2117,8 @@
     "Beer 0.5 L"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     800.0,
@@ -2155,8 +2155,8 @@
     "Fröccs"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     800.0,
@@ -2192,8 +2192,8 @@
     "Unicum"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     800.0,

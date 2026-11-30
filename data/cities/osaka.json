@@ -1455,8 +1455,8 @@
     "Per skewer"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "yakitori",
@@ -1830,8 +1830,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2618,8 +2618,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "takoyaki",
@@ -4124,8 +4124,8 @@
     "Ningyo-yaki"
    ],
    "s": [
-    "아사쿠사 노점",
-    "Asakusa stall"
+    "신세카이 노점",
+    "Shinsekai stall"
    ],
    "f": [
     280,
@@ -4927,8 +4927,8 @@
     "Scan passport and purchase record at the customs kiosk; green means cleared, red means inspection with the goods."
    ],
    [
-    "공항 3시간 전 도착. 나리타·간사이는 출국심사 대기가 길어 환급까지 40분을 잡으세요.",
-    "Arrive 3 hours before departure; Narita and Kansai immigration queues plus the refund step need about 40 minutes."
+    "공항 3시간 전 도착. 간사이공항은 출국심사 대기가 길어 면세 환급까지 40분을 잡으세요.",
+    "Arrive three hours before departure; Kansai immigration queues plus the refund step need about 40 minutes."
    ],
    [
     "한국 반입 면세 US$800, 주류 2L·$400, 담배 200개비, 향수 100㎖. 일본산 과일·육류 반입 금지.",

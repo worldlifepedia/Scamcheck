@@ -1591,7 +1591,7 @@
     "Lunch set 15–20"
    ],
    "si": 2,
-   "im": "tea",
+   "im": null,
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -2209,8 +2209,8 @@
     "Beer, 1 pint"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     7.0,
@@ -2247,8 +2247,8 @@
     "Kir"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     7.0,

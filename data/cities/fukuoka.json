@@ -62,12 +62,12 @@
      "Late taxi surcharge"
     ],
     "h": [
-     "22시 이후 할증을 여러 번 붙인다",
-     "Repeats the late-night surcharge"
+     "22~05시에 20% 할증이 한 번 붙는데, 앱 견적과 다르다고 추가로 부른다",
+     "A single 20% surcharge applies 22:00–05:00; some ask for more than the app quote"
     ],
     "f": [
-     "앱 호출, 요금 확인",
-     "Use an app and check the fare"
+     "앱 견적과 영수증 대조",
+     "Compare the app quote with the receipt"
     ]
    },
    {
@@ -521,42 +521,6 @@
    "ph": []
   },
   {
-   "id": "fukuoka-daypass",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "교통 1일권",
-    "Transit day pass"
-   ],
-   "s": [
-    "1일 무제한",
-    "Unlimited 1 day"
-   ],
-   "f": [
-    640,
-    1200
-   ],
-   "cau": 1800.0,
-   "rip": 2280.0,
-   "tg": [
-    "3회 이상이면 이득",
-    "Worth it at 3+ rides"
-   ],
-   "tp": [
-    "1일 3회 이상 타면 이득.",
-    "Buy it if you ride three times or more."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "후쿠오카공항→하카타역 지하철 2정거장 260엔(5분). 시내는 지하철 1일권 640엔이 3회부터 이득.",
-    "Fukuoka Airport to Hakata Station is two subway stops, ¥260 (5 min). A ¥640 subway day pass pays off after three rides."
-   ],
-   "std": 1,
-   "ph": []
-  },
-  {
    "id": "fukuoka-c039",
    "c": "taxi",
    "ic": "taxi",
@@ -569,11 +533,11 @@
     "Taxi"
    ],
    "f": [
-    570,
-    570
+    680,
+    680
    ],
-   "cau": 570,
-   "rip": 570,
+   "cau": 680,
+   "rip": 680,
    "tg": [
     "편도",
     "One way"
@@ -590,6 +554,42 @@
     "Flagfall ¥680; airport to Tenjin is ¥1,500–2,000 versus ¥260 by subway."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "fukuoka-daypass",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "지하철 1일권",
+    "Subway day pass"
+   ],
+   "s": [
+    "1일 무제한",
+    "Unlimited 1 day"
+   ],
+   "f": [
+    640,
+    640
+   ],
+   "cau": 640,
+   "rip": 640,
+   "tg": [
+    "3회 이상이면 이득",
+    "Worth it at 3+ rides"
+   ],
+   "tp": [
+    "1일 3회 이상 타면 이득.",
+    "Buy it if you ride three times or more."
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "후쿠오카공항→하카타역 지하철 2정거장 260엔(5분). 시내는 지하철 1일권 640엔이 3회부터 이득.",
+    "Fukuoka Airport to Hakata Station is two subway stops, ¥260 (5 min). A ¥640 subway day pass pays off after three rides."
+   ],
+   "std": 1,
    "ph": []
   },
   {
@@ -890,7 +890,7 @@
    "c": "fruit",
    "ic": "food",
    "n": [
-    "토리텐 5개",
+    "오이타식 토리텐 5개",
     "Toriten, 5"
    ],
    "s": [
@@ -908,8 +908,8 @@
     "5 pcs"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1447,8 +1447,8 @@
     "Per person"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1822,8 +1822,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "ramen",
@@ -2943,8 +2943,8 @@
     "Japanese kitchen knife"
    ],
    "s": [
-    "가마타·공구점",
-    "Kappabashi"
+    "하카타 백화점·전문점",
+    "Hakata department stores"
    ],
    "f": [
     2760,
@@ -3670,43 +3670,6 @@
    "ph": []
   },
   {
-   "id": "fukuoka-shiroi",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "시로이코이비토 12개",
-    "Shiroi Koibito, 12"
-   ],
-   "s": [
-    "기념품점",
-    "Souvenir shop"
-   ],
-   "f": [
-    640,
-    1100
-   ],
-   "cau": 1700,
-   "rip": 2530,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "홋카이도산이지만 전국 판매",
-    "Hokkaido-made, sold everywhere"
-   ],
-   "si": 0,
-   "im": "snack",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "하카타역 데이토스·이와타야가 정찰. 공항 1.2배.",
-    "Deitos at Hakata Station and Iwata-ya are fixed price; airport 1.2×."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "fukuoka-c019",
    "c": "gift",
    "ic": "gift",
@@ -3885,43 +3848,6 @@
     "Deitos at Hakata Station and Iwata-ya are fixed price; airport 1.2×."
    ],
    "std": 1,
-   "ph": []
-  },
-  {
-   "id": "fukuoka-ningyo",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "닌교야키",
-    "Ningyo-yaki"
-   ],
-   "s": [
-    "아사쿠사 노점",
-    "Asakusa stall"
-   ],
-   "f": [
-    280,
-    550
-   ],
-   "cau": 850,
-   "rip": 1260,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "바로 먹거나 선물용",
-    "Eat now or gift box"
-   ],
-   "si": 0,
-   "im": "puppet",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "하카타역 데이토스·이와타야가 정찰. 공항 1.2배.",
-    "Deitos at Hakata Station and Iwata-ya are fixed price; airport 1.2×."
-   ],
-   "v4": 1,
    "ph": []
   },
   {
@@ -4568,8 +4494,8 @@
     "Small bars in Tenjin Nishi-dori and Daimyo, ¥2,000–3,000 a head"
    ],
    [
-    "야타이는 현금만인 곳 많음 — 만엔 지폐 준비",
-    "Many yatai are cash only — bring smaller notes"
+    "야타이는 현금만인 곳 많음 — 1,000엔권과 동전을 준비",
+    "Many yatai are cash only — carry 1,000-yen notes and coins"
    ]
   ],
   "shop": [
@@ -4582,7 +4508,7 @@
     "Marinoa City (40 min by bus): outlets and a Ferris wheel"
    ],
    [
-    "멘타이코는 하카타역 이치란? 아니고 '후쿠야' 같은 전문점이 포장에 강함",
+    "멘타이코는 '후쿠야' 같은 전문점이 포장에 강함",
     "Buy mentaiko at a specialist counter for proper packing"
    ]
   ],
@@ -4667,8 +4593,8 @@
     "Consular Call Center +82-2-3210-0404 (24h); Korean Embassy in Tokyo and consulates in Osaka, Fukuoka and Nagoya."
    ],
    [
-    "대형병원: 도쿄 세인트루크스·준텐도, 오사카 대학병원, 후쿠오카 규슈대학병원 — 외국인 창구 운영.",
-    "Major hospitals: St. Luke's and Juntendo (Tokyo), Osaka University Hospital, Kyushu University Hospital (Fukuoka) — all have international desks."
+    "대형병원: 규슈대학병원(마이다시)·하카타 스미레 클리닉 — 외국인 진료 창구 운영.",
+    "Major hospitals: Kyushu University Hospital (Maidashi) and Hakata Smile Clinic both see foreign patients."
    ]
   ],
   "depart": [
@@ -4681,8 +4607,8 @@
     "Scan passport and purchase record at the customs kiosk; green means cleared, red means inspection with the goods."
    ],
    [
-    "공항 3시간 전 도착. 나리타·간사이는 출국심사 대기가 길어 환급까지 40분을 잡으세요.",
-    "Arrive 3 hours before departure; Narita and Kansai immigration queues plus the refund step need about 40 minutes."
+    "공항 2시간 전 도착(국제선). 후쿠오카공항은 출국심사가 짧아 30분이면 통과하지만, 면세 환급 절차에 20분을 더 잡으세요.",
+    "Arrive two hours before an international flight. Fukuoka Airport clears immigration in about 30 minutes; add 20 for the tax-free refund step."
    ],
    [
     "한국 반입 면세 US$800, 주류 2L·$400, 담배 200개비, 향수 100㎖. 일본산 과일·육류 반입 금지.",

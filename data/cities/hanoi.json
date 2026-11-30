@@ -58,16 +58,16 @@
    },
    {
     "t": [
-     "구두닦이 사기",
-     "Shoe shine scam"
+     "강제 구두닦이·0 자릿수 혼동",
+     "Forced shoe-shine and zero-count"
     ],
     "h": [
-     "닦는 척하며 신발을 망가뜨리고 수리비를 요구한다",
-     "'Fixes' your shoe and charges for damage"
+     "닦겠다고 하지도 않았는데 신발을 닦은 뒤 200,000~500,000동을 요구하고, 20,000동을 500,000동으로 부른다",
+     "They shine your shoes unasked, then ask 200,000–500,000 dong and call 20,000 a 500,000"
     ],
     "f": [
-     "거절, 신발은 발에서",
-     "Decline, keep your shoes on"
+     "거절은 분명히, 지폐는 직접 세어 건네기",
+     "Refuse clearly and count every note yourself"
     ]
    },
    {
@@ -133,7 +133,7 @@
      "Water and towel charges"
     ],
     "h": [
-     "식당에서 물·수건·김치? 비용을 붙인다",
+     "식당에서 물·수건·김치 등 기본찬에 비용을 붙인다",
      "Restaurants add water, towel and side charges"
     ],
     "f": [
@@ -246,14 +246,14 @@
     "35 km"
    ],
    "f": [
-    250000,
-    400000
+    350000,
+    450000
    ],
-   "cau": 500000,
-   "rip": 700000,
+   "cau": 550000,
+   "rip": 750000,
    "tg": [
-    "그랩 25~40만",
-    "Grab 250–400k"
+    "그랩 35~45만",
+    "Grab 350–450k"
    ],
    "tp": [
     "버스 86번 45,000동",
@@ -821,8 +821,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "durian",
@@ -859,8 +859,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "rambutan",
@@ -950,46 +950,6 @@
     "Dong Xuan market is local-priced and tourist stalls double it; summer lychee and longan run VND 30,000–50,000 a kilo."
    ],
    "ph": []
-  },
-  {
-   "id": "hanoi-banhkhot",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "반코트",
-    "Banh khot"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    28000,
-    48000
-   ],
-   "cau": 74000,
-   "rip": 110000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "한 접시에 5~7개",
-    "Five to seven per plate"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동쑤언 시장. 관광지 노점은 2배.",
-    "Fruit: Dong Xuan market; tourist stalls double it."
-   ],
-   "v4": 1
   },
   {
    "id": "hanoi-passionfruit",
@@ -1171,8 +1131,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "pomelo",
@@ -1369,8 +1329,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1406,8 +1366,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "watermelon",
@@ -1917,8 +1877,8 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "쌀국수 가 1그릇",
-    "Pho ga"
+    "닭고기 샘국수(퍼 가)",
+    "Pho ga, chicken pho"
    ],
    "s": [
     "길거리·노점",
@@ -1935,8 +1895,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "pho",
@@ -2064,44 +2024,6 @@
    "ph": []
   },
   {
-   "id": "hanoi-bunbo",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "분보후에",
-    "Bun bo hue"
-   ],
-   "s": [
-    "식당",
-    "Shop"
-   ],
-   "f": [
-    38000,
-    62000
-   ],
-   "cau": 96000,
-   "rip": 143000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "매운 편이니 고추는 조절",
-    "Spicy — go easy on the chili"
-   ],
-   "si": 0,
-   "im": "noodle",
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "구시가지 로컬 식당이 호안끼엠 앞보다 40% 쌉니다.",
-    "Old Quarter local diners are 40% under Hoan Kiem frontage."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "hanoi-latte",
    "c": "dining",
    "ic": "coffee",
@@ -2162,8 +2084,8 @@
     "5 pcs"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2181,8 +2103,8 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "분닥 1그릇",
-    "Bun doc"
+    "분닥(bún đậu) 1그릇",
+    "Bun dau"
    ],
    "s": [
     "길거리·노점",
@@ -2199,8 +2121,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2248,200 +2170,6 @@
     "Old Quarter local diners are 40% under Hoan Kiem frontage."
    ],
    "std": 1,
-   "ph": []
-  },
-  {
-   "id": "hanoi-comga",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "껌가(닭밥)",
-    "Com ga, chicken rice"
-   ],
-   "s": [
-    "식당",
-    "Shop"
-   ],
-   "f": [
-    33000,
-    57000
-   ],
-   "cau": 88000,
-   "rip": 131000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "호이안식이 유명",
-    "Hoi An style is the classic"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "chickenrice",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동쑤언 시장. 관광지 노점은 2배.",
-    "Fruit: Dong Xuan market; tourist stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "hanoi-caolau",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "까오러우",
-    "Cao lau"
-   ],
-   "s": [
-    "호이안 식당",
-    "Hoi An shop"
-   ],
-   "f": [
-    33000,
-    57000
-   ],
-   "cau": 88000,
-   "rip": 131000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "호이안에서만 먹는 면",
-    "Only really found in Hoi An"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "noodle",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동쑤언 시장. 관광지 노점은 2배.",
-    "Fruit: Dong Xuan market; tourist stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "hanoi-comtam",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "껌땀(Cơm tấm)",
-    "Com tam"
-   ],
-   "s": [
-    "식당",
-    "Shop"
-   ],
-   "f": [
-    33000,
-    57000
-   ],
-   "cau": 88000,
-   "rip": 131000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "돼지갈비 얹은 버전",
-    "Get it with the pork chop"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "구시가지 로컬 식당이 호안끼엠 앞보다 40% 쌉니다.",
-    "Old Quarter local diners are 40% under Hoan Kiem frontage."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "hanoi-miquang",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "미꽝",
-    "Mi quang"
-   ],
-   "s": [
-    "식당",
-    "Shop"
-   ],
-   "f": [
-    33000,
-    57000
-   ],
-   "cau": 88000,
-   "rip": 131000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "국물이 적은 면",
-    "Not much broth — that is normal"
-   ],
-   "si": 0,
-   "im": "miquang",
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "구시가지 로컬 식당이 호안끼엠 앞보다 40% 쌉니다.",
-    "Old Quarter local diners are 40% under Hoan Kiem frontage."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "hanoi-bunchaca",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "분짜카",
-    "Bun cha ca"
-   ],
-   "s": [
-    "식당",
-    "Shop"
-   ],
-   "f": [
-    33000,
-    57000
-   ],
-   "cau": 88000,
-   "rip": 131000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "다낭식 생선 국수",
-    "Da Nang fish-cake noodles"
-   ],
-   "si": 0,
-   "im": "noodle",
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "구시가지 노점·로컬 식당 30,000~50,000동, 관광지(호안끼엠 앞) 80,000+. '포 자 쿠옹' 같은 줄 서는 집이 기준.",
-    "Old Quarter stalls and local diners VND 30,000–50,000; Hoan Kiem tourist spots 80,000+. Queue-worthy shops like Pho Gia Truyen set the standard."
-   ],
-   "v4": 1,
    "ph": []
   },
   {
@@ -3106,8 +2834,8 @@
     "Tiger beer"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바·비어",
+    "Local bar / beer"
    ],
    "f": [
     25000,
@@ -3494,8 +3222,8 @@
     "Hanoi fresh beer"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바·비어",
+    "Local bar / beer"
    ],
    "f": [
     15000,
@@ -3519,44 +3247,6 @@
    "wt": [
     "윈마트·서클K가 정찰. 생수 5,000동, 맥주 15,000동. 구시가지 미니마트는 20% 비쌉니다.",
     "WinMart and Circle K are fixed-price: water VND 5,000, beer 15,000. Old Quarter minimarts add 20%."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "hanoi-c026",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "사탕수수 주스",
-    "Sugarcane juice"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    10000,
-    20000
-   ],
-   "cau": 31000,
-   "rip": 46000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "orange",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동쑤언 시장. 관광지 노점은 2배.",
-    "Fruit: Dong Xuan market; tourist stalls double it."
    ],
    "v5": 1,
    "ph": []
@@ -3602,7 +3292,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "누옥미아(사탕수수)",
+    "누옥미아(사탕수수 주스)",
     "Nuoc mia, sugarcane juice"
    ],
    "s": [
@@ -4272,7 +3962,7 @@
    "c": "gift",
    "ic": "gift",
    "n": [
-    "선전 포스터",
+    "베트남 빈티지 포스터",
     "Propaganda poster"
    ],
    "s": [
@@ -4382,7 +4072,7 @@
    "c": "gift",
    "ic": "gift",
    "n": [
-    "누옥맘 1병",
+    "누옥맘(피시소스) 1병",
     "Nuoc mam, fish sauce"
    ],
    "s": [
@@ -4449,43 +4139,6 @@
     "Dong Xuan market and Hang Gai are cheapest."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "hanoi-c037",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "피시소스 500ml",
-    "Fish sauce"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    45000,
-    80000
-   ],
-   "cau": 124000,
-   "rip": 184000,
-   "tg": [
-    "500ml",
-    "Per bottle"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "fishsauce",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "동쑤언 시장·항가이 거리가 최저가.",
-    "Dong Xuan market and Hang Gai are cheapest."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -5310,8 +4963,8 @@
     "Ta Hien beer street (15,000–25,000 dong); Hoan Kiem night market Fri–Sun evenings"
    ],
    [
-    "호안끼엠 수상인형극 100,000~200,000동 — 공연 1시간 전 매표",
-    "Water puppet show 100,000–200,000 dong; buy an hour ahead"
+    "호안끼엠 수상인형극 150,000~200,000동 — 공연 1시간 전 매표",
+    "Water puppet show 150,000–200,000 dong; buy an hour ahead"
    ],
    [
     "밤 호수 주변 구두닦이·기념품 호객은 값 3배",
@@ -5427,8 +5080,8 @@
     "The effective refund is about 8.5% after fees; show receipts and goods before checking bags."
    ],
    [
-    "공항 3시간 전. 하노이 노이바이·호치민 떤선녓 모두 출국심사 30~50분.",
-    "Arrive 3 hours early; immigration at Noi Bai and Tan Son Nhat takes 30–50 minutes."
+    "공항 3시간 전. 노이바이 출국심사는 30~40분.",
+    "Arrive three hours early; Noi Bai immigration takes 30–40 minutes."
    ],
    [
     "한국 반입 면세 US$800·주류 2L·담배 200개비. 베트남 커피·과일은 검역 신고 대상.",
@@ -5491,7 +5144,7 @@
     "Half day: Ho Chi Minh mausoleum (07:30–10:30) → Temple of Literature (30,000) → Old Quarter walk. Four hours."
    ],
    [
-    "하루: 호안끼엠 → 문묘 → 점심 분짜 → 오후 하롱베이 방면? 무리 — 하노이 시내+야시장이 낫습니다.",
+    "하루: 호안끼엠 → 문묘 → 점심 분짜 → 오후 시내 산책과 야시장. 하롱베이는 1박 일정으로 따로 잡으세요.",
     "Full day: Hoan Kiem → Temple of Literature → bun cha lunch → Old Quarter night market; Halong is too far for a day."
    ],
    [

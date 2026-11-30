@@ -1,4 +1,4 @@
-# ScamCheck v7.3 — build notes (internal)
+# ScamCheck v7.4 — build notes (internal)
 
 ## Structure
 - `data/cities/{slug}.json` — the single source per city: items, scams (`gear`), tips (incl. `tips.entry`), guide, six phrases (`loc/rom/kr/ko/en`), emergency numbers (`emg`).
@@ -14,6 +14,22 @@
 - Per-city hotel note: `localStorage sc_v2_prefs.hotel_<slug>` (the old global `hotel` key is ignored — it showed one city's hotel in another).
 - `🚨 바가지 주의만` filters on a documented tout ask (`note` / `scam` / `tout`); pack data carries no bare `scam` flag.
 - Quick bar: 3 items on home, 4 in a city, removed from the DOM flow while a sheet is open.
+
+## v7.4 notes
+- `tools/wherebuy.py` decides every `wt` at build time. A rule now has to pass a topic
+  guard (`_fits`): a ramen line cannot land on an airport taxi, a fruit line cannot land
+  on a dessert, a market-bargaining line stays on gift rows, an airport-transfer line
+  stays on airport rows (airport codes count). Rows that still need their own advice use
+  `OVERRIDE[(city, item id)]`; transport rows fall back to `TAXI[city]`.
+- `_build/audit_deep.py` is the second-sweep audit: haggling on board-priced items,
+  wrong-topic `wt`, working notes ("? no", "아님"), another city's landmark or currency,
+  duplicate rows, wrong icon/photo, a Japanese bar label outside Japan, and the pinned
+  price checks. It must print `0 errors` before a push.
+- Board-priced rows (dining, produce, mart, plain tickets) carry `메뉴판 정찰가` /
+  `시장·마트 정찰가` / `매표소 정찰가`, never `흥정 가능`.
+- A city that has no metro, airport rail or tourist day pass carries none of those rows
+  (`TEMPLATE_DROP` in `_build/v74_patch.py` lists them).
+- `_build/v74_patch.py` holds every data edit of this sweep, written to be re-runnable.
 
 ## City JSON schema (short keys)
 ```

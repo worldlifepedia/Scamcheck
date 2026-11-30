@@ -292,11 +292,11 @@
     "Round trip"
    ],
    "f": [
-    300000,
-    400000
+    650000,
+    950000
    ],
-   "cau": 500000,
-   "rip": 650000,
+   "cau": 1200000,
+   "rip": 1600000,
    "tg": [
     "30~40만동",
     "300–400k"
@@ -667,42 +667,6 @@
    "std": 1
   },
   {
-   "id": "nha-trang-daypass",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "교통 1일권",
-    "Transit day pass"
-   ],
-   "s": [
-    "1일 무제한",
-    "Unlimited 1 day"
-   ],
-   "f": [
-    30000,
-    50000
-   ],
-   "cau": 75000.0,
-   "rip": 95000.0,
-   "tg": [
-    "3회 이상이면 이득",
-    "Worth it at 3+ rides"
-   ],
-   "tp": [
-    "1일 3회 이상 타면 이득.",
-    "Buy it if you ride three times or more."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "깜란공항→시내 그랩 300,000~400,000동, 셔틀버스 65,000동. 공항 호객 2배.",
-    "Cam Ranh Airport to town by Grab is VND 300,000–400,000; the shuttle is 65,000. Airport touts double it."
-   ],
-   "std": 1,
-   "ph": []
-  },
-  {
    "id": "nha-trang-c058",
    "c": "taxi",
    "ic": "bus",
@@ -736,42 +700,6 @@
     "Cam Ranh Airport to town by Grab is VND 300,000–400,000; the shuttle is 65,000. Airport touts double it."
    ],
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "nha-trang-transit",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "지하철·버스 1회",
-    "Metro or bus, one ride"
-   ],
-   "s": [
-    "교통카드 기준",
-    "With transit card"
-   ],
-   "f": [
-    8000,
-    12000
-   ],
-   "cau": 21600.0,
-   "rip": 28800.0,
-   "tg": [
-    "교통카드",
-    "Transit card"
-   ],
-   "tp": [
-    "현금 승차는 더 비싸다.",
-    "Cash fares cost more."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "깜란공항→시내 그랩 300,000~400,000동, 셔틀버스 65,000동. 공항 호객 2배.",
-    "Cam Ranh Airport to town by Grab is VND 300,000–400,000; the shuttle is 65,000. Airport touts double it."
-   ],
-   "std": 1,
    "ph": []
   },
   {
@@ -834,8 +762,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "durian",
@@ -872,8 +800,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "mango",
@@ -910,8 +838,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "rambutan",
@@ -1225,8 +1153,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1373,8 +1301,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "pineapple",
@@ -1411,8 +1339,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "watermelon",
@@ -1939,8 +1867,8 @@
     "6 pcs"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "seafood",
@@ -2024,7 +1952,7 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
+    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 안쪽 지역이 현지가.",
     "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
    ],
    "v4": 1,
@@ -2174,7 +2102,7 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
+    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 안쪽 지역이 현지가.",
     "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
    ],
    "v4": 1,
@@ -2223,7 +2151,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "분수아 1그릇",
+    "분수아(해파리 국수)",
     "Bun sua jellyfish noodles"
    ],
    "s": [
@@ -2250,7 +2178,7 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
+    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 안쪽 지역이 현지가.",
     "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
    ],
    "v5": 1,
@@ -2287,46 +2215,6 @@
    ],
    "si": 0,
    "im": "chickenrice",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 쩌담 시장. 해변 노점은 2배.",
-    "Fruit: Xom Moi market; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "nha-trang-caolau",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "까오러우",
-    "Cao lau"
-   ],
-   "s": [
-    "호이안 식당",
-    "Hoi An shop"
-   ],
-   "f": [
-    37000,
-    64000
-   ],
-   "cau": 99000,
-   "rip": 147000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "호이안에서만 먹는 면",
-    "Only really found in Hoi An"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "noodle",
    "vl": "local",
    "ng": 1,
    "fixed": 0,
@@ -2375,44 +2263,6 @@
    "ph": []
   },
   {
-   "id": "nha-trang-miquang",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "미꽝",
-    "Mi quang"
-   ],
-   "s": [
-    "식당",
-    "Shop"
-   ],
-   "f": [
-    37000,
-    64000
-   ],
-   "cau": 99000,
-   "rip": 147000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "국물이 적은 면",
-    "Not much broth — that is normal"
-   ],
-   "si": 0,
-   "im": "miquang",
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "시내 로컬 식당이 쩐푸 해변보다 40% 쌉니다.",
-    "Inner-district diners are 40% under Tran Phu beachfront."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "nha-bunchaca",
    "c": "dining",
    "ic": "food",
@@ -2444,7 +2294,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
+    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 안쪽 지역이 현지가.",
     "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
    ],
    "ph": []
@@ -2472,8 +2322,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "pho",
@@ -2481,7 +2331,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
+    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 안쪽 지역이 현지가.",
     "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
    ],
    "v5": 1,
@@ -2522,7 +2372,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
+    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 안쪽 지역이 현지가.",
     "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
    ],
    "v4": 1
@@ -2675,7 +2525,7 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
+    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 안쪽 지역이 현지가.",
     "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
    ],
    "v4": 1,
@@ -2742,8 +2592,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "icecream",
@@ -3049,8 +2899,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -3474,8 +3324,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "banhmi",
@@ -3483,7 +3333,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
+    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 안쪽 지역이 현지가.",
     "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
    ],
    "v5": 1,
@@ -3498,8 +3348,8 @@
     "Tiger beer"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바·비어",
+    "Local bar / beer"
    ],
    "f": [
     20000,
@@ -3573,8 +3423,8 @@
     "Larue beer"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바·비어",
+    "Local bar / beer"
    ],
    "f": [
     15000,
@@ -3607,7 +3457,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "누옥미아(사탕수수)",
+    "누옥미아(사탕수수 주스)",
     "Nuoc mia, sugarcane juice"
    ],
    "s": [
@@ -3678,44 +3528,6 @@
     "WinMart and Co.op Mart are fixed (water VND 5,000); tourist minimarts add 20%."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "nha-trang-c029",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "사탕수수 주스",
-    "Sugarcane juice"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    10000,
-    20000
-   ],
-   "cau": 31000,
-   "rip": 46000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "orange",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 쩌담 시장. 해변 노점은 2배.",
-    "Fruit: Xom Moi market; beach stalls double it."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -3937,43 +3749,6 @@
     "Xom Moi market is cheapest; airport double."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "nha-trang-c044",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "건해산물 500g",
-    "Dried seafood, 500 g"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    200000,
-    400000
-   ],
-   "cau": 620000,
-   "rip": 920000,
-   "tg": [
-    "500g",
-    "Per 500 g"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "seafood",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "해산물은 1kg 시세 확인 후 주문. 관광객 거리 쩐푸 식당은 2배, 현지인 시장(쩌담)이 반값.",
-    "Weigh and price by the kilo first: Tran Phu tourist restaurants double it, while Xom Moi market is half."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -4451,7 +4226,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
+    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 안쪽 지역이 현지가.",
     "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
    ],
    "v5": 1,
@@ -4462,7 +4237,7 @@
    "c": "gift",
    "ic": "gift",
    "n": [
-    "누옥맘 1병",
+    "누옥맘(피시소스) 1병",
     "Nuoc mam, fish sauce"
    ],
    "s": [
@@ -4529,43 +4304,6 @@
     "Xom Moi market is cheapest; airport double."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "nha-trang-c045",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "피시소스 500ml",
-    "Fish sauce"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    45000,
-    80000
-   ],
-   "cau": 124000,
-   "rip": 184000,
-   "tg": [
-    "500ml",
-    "Per bottle"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "fishsauce",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "쩌담 시장이 최저가, 공항은 2배.",
-    "Xom Moi market is cheapest; airport double."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -5039,7 +4777,7 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
+    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 안쪽 지역이 현지가.",
     "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
    ],
    "ph": []
@@ -5075,7 +4813,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
+    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 안쪽 지역이 현지가.",
     "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
    ],
    "v5": 1,
@@ -5148,7 +4886,7 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
+    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 안쪽 지역이 현지가.",
     "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
    ],
    "v5": 1,
@@ -5184,7 +4922,7 @@
    "ng": 0,
    "fixed": 1,
    "wt": [
-    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
+    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 안쪽 지역이 현지가.",
     "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
    ],
    "ph": []
@@ -5277,8 +5015,8 @@
   ],
   "prep": [
    [
-    "한국 여권 무비자 45일(2023-08 확대), 여권 잔여 6개월 이상. 45일 초과·재입국은 e-비자 필요.",
-    "Koreans get 45 days visa-free (since Aug 2023) with 6 months' passport validity; longer stays or re-entry need an e-visa."
+    "한국 여권은 입국마다 무비자 45일(여권 잔여 6개월 이상). 45일을 넘기려면 e-비자(90일)를 받아야 합니다.",
+    "Korean passports get 45 days visa-free on each entry, with six months' validity left. Staying longer needs a 90-day e-visa."
    ],
    [
     "e-비자: evisa.gov.vn 공식만 — 90일 단수 $25·복수 $50, 처리 3영업일. 대행 사이트가 2~3배 받습니다.",
@@ -5317,8 +5055,8 @@
     "The effective refund is about 8.5% after fees; show receipts and goods before checking bags."
    ],
    [
-    "공항 3시간 전. 하노이 노이바이·호치민 떤선녓 모두 출국심사 30~50분.",
-    "Arrive 3 hours early; immigration at Noi Bai and Tan Son Nhat takes 30–50 minutes."
+    "깜란공항은 시내에서 35km — 국제선은 3시간 전, 성수기엔 출국심사 30~40분을 더 잡으세요.",
+    "Cam Ranh is 35 km from town: be there three hours before an international flight and add 30–40 minutes for immigration in peak season."
    ],
    [
     "한국 반입 면세 US$800·주류 2L·담배 200개비. 베트남 커피·과일은 검역 신고 대상.",
@@ -5339,8 +5077,8 @@
     "Town SIMs are VND 100,000–200,000; an eSIM is easier, and town gold shops give better exchange."
    ],
    [
-    "리조트가 섬처럼 떨어져 있는 곳이 많습니다 — 시내 중심 숙소면 식당·마사지가 도보권.",
-    "Many resorts sit isolated — a town-centre hotel puts restaurants and massage within walking distance."
+    "깜란공항 주변(바이자이·깜하이동)에 리조트 단지가 몰려 있어 공항에서는 15~30분이지만, 나트랑 시내까지는 40분 이상 걸립니다.",
+    "The resort clusters around Cam Ranh (Bai Dai, Cam Hai Dong) are 15–30 minutes from the airport but 40+ minutes from Nha Trang town."
    ]
   ],
   "eat": [
@@ -5371,7 +5109,7 @@
     "Po Nagar towers cost 30,000; before 08:00 is quiet, with a city-and-sea panorama from the hill."
    ],
    [
-    "혼쫑 곶 30,000동 일몰, 또는 빈펄 케이블카(850,000동) 야경.",
+    "혼쫑 곶 30,000동 일몰, 또는 빈펄 케이블카(650,000동) 야경.",
     "Hon Chong promontory at sunset is 30,000, or the Vinpearl cable car (850,000) for night views."
    ]
   ],
@@ -5391,23 +5129,23 @@
   ],
   "entry": [
    [
-    "베트남: 한국 여권 45일 무비자(여권 6개월 이상). 45일 초과·재입국은 e-비자 필요",
-    "Vietnam: Korean passports get 45 days visa-free (6 months validity); longer stays need an e-visa"
+    "베트남: 한국 여권 무비자 45일(여권 6개월 이상), 입국마다 새로 적용됩니다.",
+    "Vietnam: 45 days visa-free for Korean passports (six months' validity), reset on each entry."
    ],
    [
     "e-비자: evisa.gov.vn 공식 포털에서 90일 단수 $25·복수 $50, 처리 3영업일",
     "E-visa: evisa.gov.vn only, 90 days, US$25 single / US$50 multiple, 3 working days"
    ],
    [
-    "도착 후 30일 내 재입국은 무비자 가능하지만, e-비자 없이 45일을 넘기면 과태료",
-    "Re-entry within 30 days is visa-free, but overstaying 45 days without an e-visa brings a fine"
+    "45일을 넘겨 체류하면 e-비자(90일) 대상입니다. 무비자로 45일을 넘기면 과태료와 함께 다음 입국이 거절될 수 있습니다.",
+    "Anything past 45 days needs the 90-day e-visa; overstaying the exemption brings a fine and can bar your next entry."
    ]
   ]
  },
  "guide": {
   "air": [
-   "깜란공항→시내 35km. 셔틀버스 65,000동, 그랩 350,000–450,000동.",
-   "Cam Ranh Airport is 35 km out: shuttle 65,000 VND, Grab 350,000–450,000."
+   "깜란공항→시내 35km. 셔틀버스 65,000동, 그랩 300,000~400,000동.",
+   "Cam Ranh Airport is 35 km out: shuttle 65,000 VND, Grab 300,000–400,000."
   ],
   "tip": [
    "팁은 선택. 마사지 30,000동 정도.",

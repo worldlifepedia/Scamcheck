@@ -787,8 +787,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "durian",
@@ -862,8 +862,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "rambutan",
@@ -1137,8 +1137,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "guava",
@@ -1175,8 +1175,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "pomelo",
@@ -1253,8 +1253,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1327,8 +1327,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "banhmi",
@@ -1439,8 +1439,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "watermelon",
@@ -2766,8 +2766,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "yakitori",
@@ -2804,8 +2804,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "icecream",
@@ -3341,8 +3341,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -3458,8 +3458,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "banhmi",
@@ -3496,8 +3496,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -3789,8 +3789,8 @@
     "Tiger beer"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바·비어",
+    "Local bar / beer"
    ],
    "f": [
     20000,
@@ -3864,8 +3864,8 @@
     "Larue beer"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바·비어",
+    "Local bar / beer"
    ],
    "f": [
     15000,
@@ -4820,43 +4820,6 @@
    "ph": []
   },
   {
-   "id": "da-nang-c042",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "피시소스 500ml",
-    "Fish sauce, 500 ml"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    45000,
-    80000
-   ],
-   "cau": 124000,
-   "rip": 184000,
-   "tg": [
-    "500ml",
-    "Per bottle"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "fishsauce",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "한시장이 최저가(흥정), 공항은 2배.",
-    "Han market is cheapest if you bargain; the airport is double."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "da-nang-phin",
    "c": "gift",
    "ic": "gift",
@@ -5739,8 +5702,8 @@
     "The effective refund is about 8.5% after fees; show receipts and goods before checking bags."
    ],
    [
-    "공항 3시간 전. 하노이 노이바이·호치민 떤선녓 모두 출국심사 30~50분.",
-    "Arrive 3 hours early; immigration at Noi Bai and Tan Son Nhat takes 30–50 minutes."
+    "공항 3시간 전. 다낭공항은 국제선 출국심사 20~40분, 성수기엔 더 깁니다.",
+    "Arrive three hours early; Da Nang immigration takes 20–40 minutes and longer in peak season."
    ],
    [
     "한국 반입 면세 US$800·주류 2L·담배 200개비. 베트남 커피·과일은 검역 신고 대상.",

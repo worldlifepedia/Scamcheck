@@ -836,8 +836,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "durian",
@@ -1228,8 +1228,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1342,8 +1342,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "watermelon",
@@ -2285,8 +2285,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "noodle",
@@ -2861,8 +2861,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "icecream",
@@ -3540,8 +3540,8 @@
     "Tiger beer"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바·비어",
+    "Local bar / beer"
    ],
    "f": [
     22000,
@@ -3578,8 +3578,8 @@
     "Saigon beer"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바·비어",
+    "Local bar / beer"
    ],
    "f": [
     20000,
@@ -3612,7 +3612,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "누옥미아(사탕수수)",
+    "누옥미아(사탕수수 주스)",
     "Nuoc mia, sugarcane juice"
    ],
    "s": [
@@ -3683,44 +3683,6 @@
     "Co.op Mart and Circle K are fixed-price (water VND 6,000, beer 18,000); District 1 minimarts add 20%."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "ho-chi-minh-c030",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "사탕수수 주스",
-    "Sugarcane juice"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    10000,
-    20000
-   ],
-   "cau": 31000,
-   "rip": 46000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "orange",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
-    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -4321,7 +4283,7 @@
    "c": "gift",
    "ic": "gift",
    "n": [
-    "누옥맘 1병",
+    "누옥맘(피시소스) 1병",
     "Nuoc mam, fish sauce"
    ],
    "s": [
@@ -4388,43 +4350,6 @@
     "Bargain at Ben Thanh; An Dong is closer to fixed price."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "ho-chi-minh-c043",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "피시소스 500ml",
-    "Fish sauce"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    45000,
-    80000
-   ],
-   "cau": 124000,
-   "rip": 184000,
-   "tg": [
-    "500ml",
-    "Per bottle"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "fishsauce",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "벤탄시장은 흥정, 안동시장이 정찰에 가깝습니다.",
-    "Bargain at Ben Thanh; An Dong is closer to fixed price."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -5313,7 +5238,7 @@
      "Airport to city"
     ],
     "b": [
-     "109번 버스 20,000동, 그랩 20만~30만동. 택시는 비엔송그룹?",
+     "109번 버스 20,000동, 그랩 20만~30만동. 택시는 비나선·마이린",
      "Bus 109 is 20,000 dong; Grab 200–300k; use only Mai Linh or Vinasun taxis"
     ]
    },
@@ -5371,8 +5296,8 @@
     "The effective refund is about 8.5% after fees; show receipts and goods before checking bags."
    ],
    [
-    "공항 3시간 전. 하노이 노이바이·호치민 떤선녓 모두 출국심사 30~50분.",
-    "Arrive 3 hours early; immigration at Noi Bai and Tan Son Nhat takes 30–50 minutes."
+    "공항 3시간 전. 떤선녓 출국심사는 30~50분, 저녁 국제선은 더 깁니다.",
+    "Arrive three hours early; Tan Son Nhat immigration takes 30–50 minutes and longer for evening departures."
    ],
    [
     "한국 반입 면세 US$800·주류 2L·담배 200개비. 베트남 커피·과일은 검역 신고 대상.",

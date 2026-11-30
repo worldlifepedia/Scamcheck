@@ -25,7 +25,7 @@ RULES["bangkok"] = [
     (r"택시|taxi|툭툭|tuk|그랩|grab|bolt|공항", "그랩·볼트가 호객가보다 30~50% 싸고 정찰. 미터 택시는 35밧 시작 + 톨 별도. 툭툭은 흥정이고 밤엔 3배.", "Grab and Bolt run 30–50% under tout quotes and are fixed. Meter taxis start at 35 baht plus tolls; tuk-tuks are negotiated and triple at night."),
     (r"기념품|souvenir|자석|magnet|향|incense|실크|silk|비누|soap", "짜뚜짝 주말시장(토·일)이 최저가, 공항 면세점은 2배. 아이콘시암 '솜분'은 고급 비누·향이 정찰제라 선물용으로 안전.", "Chatuchak weekend market is cheapest; airport duty-free is double. IconSiam's Somboon area is fixed-price for nicer soaps and incense — safer for gifts."),
     (r"유심|sim|이심|esim", "공항 유심 299~599밧. 시내 AIS·트루 매장은 199~399밧이고 여권만 있으면 즉시 개통. eSIM은 도착 전 설치가 가장 빠릅니다.", "Airport SIMs are 299–599 baht; AIS/True shops in town sell 199–399 with passport activation. A pre-installed eSIM is fastest."),
-    (r"입장권|ticket|투어|tour|왕궁|palace|왓|wat", "왕궁·왓포는 매표소 정가(500·200밧). 수상시장·아유타야 투어는 온라인 예약이 20~30% 싸고 픽업이 확실합니다.", "The Grand Palace and Wat Pho are fixed at the gate (500/200 baht). Floating-market and Ayutthaya tours are 20–30% cheaper online with confirmed pickup."),
+    (r"입장권|ticket|투어|tour|왕궁|palace|왓포|왓아룬|왓차이", "왕궁·왓포는 매표소 정가(500·200밧). 수상시장·아유타야 투어는 온라인 예약이 20~30% 싸고 픽업이 확실합니다.", "The Grand Palace and Wat Pho are fixed at the gate (500/200 baht). Floating-market and Ayutthaya tours are 20–30% cheaper online with confirmed pickup."),
 ]
 
 # ---------------------------------------------------------------- Tokyo
@@ -59,7 +59,7 @@ RULES["osaka"] = [
 
 # ---------------------------------------------------------------- Fukuoka
 RULES["fukuoka"] = [
-    (r"라멘|ramen|하카타|hakata|돈코쓰|tonkotsu", "하카타역·텐진 라멘 800~1,000엔. 이치란은 관광객 가격(1,200엔+), 현지 체인 '신신' 700엔대가 가성비.", "Hakata Station and Tenjin ramen run ¥800–1,000; Ichiran is tourist-priced (¥1,200+), while local chain Shin-Shin is around ¥700."),
+    (r"라멘|ramen|돈코쓰|tonkotsu", "하카타역·텐진 라멘 800~1,000엔. 이치란은 관광객 가격(1,200엔+), 현지 체인 '신신' 700엔대가 가성비.", "Hakata Station and Tenjin ramen run ¥800–1,000; Ichiran is tourist-priced (¥1,200+), while local chain Shin-Shin is around ¥700."),
     (r"야타이|yatai|포장마차|屋台", "나카스 야타이는 1인 3,000~4,000엔(자릿세 포함). 하카타·텐진 야타이가 관광객 덜 붐빕니다.", "Nakasu yatai run ¥3,000–4,000 a head with seating charges; Hakata and Tenjin stalls are less crowded with tourists."),
     (r"명란|mentaiko|기념품|souvenir|과자|snack", "하카타역 데이토스·텐진 이와타야가 명란·과자 정찰. 공항 면세는 1.2배. 냉장 명란은 보냉팩 필수.", "Hakata Station's Deitos and Tenjin's Iwata-ya are fixed-price for mentaiko and snacks; the airport is 1.2×. Chilled mentaiko needs a cold pack."),
     (r"편의점|convenience|도시락|bento|오니기리|onigiri", "세븐일레븐·로손 가격 동일. 하카타·텐진 점포가 24시간이라 야식은 여기서.", "7-Eleven and Lawson price the same; the Hakata and Tenjin branches are 24 hours for late food."),
@@ -79,7 +79,7 @@ RULES["taipei"] = [
     (r"편의점|convenience|도시락|bento|우유|milk", "7-Eleven·패밀리마트 도시락 65~95대만달러. '푸런' 슈퍼가 과자·음료 최저가.", "7-Eleven and FamilyMart bento NT$65–95; PX Mart supermarkets are cheapest for snacks and drinks."),
     (r"커피|coffee|라떼|아메리카노", "카페 아메리카노 60~90대만달러, 편의점 45. 루이사·카마 커피가 체인 중 무난.", "Cafe americano NT$60–90, convenience NT$45; Louisa and Cama are the reliable chains."),
     (r"교통|mrt|지하철|공항|airport|버스|bus", "타오위안공항→타이베이역 MRT 150대만달러(35분). 이지카드 100대만달러 보증금, 편의점 충전.", "Taoyuan Airport to Taipei Main by MRT is NT$150 (35 min); EasyCard needs a NT$100 deposit, top up at any convenience store."),
-    (r"택시|taxi|우버|uber", "기본 70대만달러, 공항→시내 1,000~1,300. 우버가 미터와 비슷하고 호객이 없습니다.", "Flagfall NT$70; airport to town NT$1,000–1,300. Uber matches the meter and avoids touts."),
+    (r"택시|taxi|우버|uber", "기본 85대만달러, 공항→시내 1,000~1,300. 우버가 미터와 비슷하고 호객이 없습니다.", "Flagfall NT$85; airport to town NT$1,000–1,300. Uber matches the meter and avoids touts."),
     (r"기념품|souvenir|파인애플케이크|pineapple ?cake|차|tea|우롱|oolong", "치아더·이지팡이 파인애플케이크 정찰(300~400대만달러). 관광지 노점은 2배. 우롱차는 마오콩 찻집이 샘플 제공.", "Chia Te and EasyPang sell fixed-price pineapple cakes (NT$300–400); tourist stalls double it. Maokong tea houses offer samples."),
     (r"입장권|ticket|투어|tour|101|전망대", "타이베이101 전망대 600대만달러, 온라인 550. 국립고궁박물원 350. 야시장 투어는 불필요 — 스스로 도보.", "Taipei 101 observatory NT$600 (NT$550 online); National Palace Museum NT$350. Skip paid night-market tours — they are walkable."),
     (r"마사지|massage|발마사지|foot", "발마사지 60분 600~900대만달러, 시먼딩은 1,200+. 주택가 상점이 30% 쌉니다.", "Foot massage is NT$600–900 an hour, NT$1,200+ in Ximending; residential shops are 30% cheaper."),
@@ -103,7 +103,7 @@ RULES["singapore"] = [
     (r"편의점|convenience|마트|supermarket|생수|water|맥주|beer", "7-Eleven은 비싸고(생수 2S$), 페어프라이스·콜드스토리지가 0.6~1S$. 리쿼 콘트롤로 22:30 이후 주류 판매 제한.", "7-Eleven is pricey (water S$2); FairPrice and Cold Storage sell at S$0.6–1. Alcohol sales stop at 22:30 under liquor control rules."),
     (r"커피|coffee|코피|kopi|라떼", "코피티암 '코피' 1.2~1.6S$가 현지 표준. 스타벅스 6~7S$. 호커센터 커피가 가장 쌉니다.", "Kopitiam kopi is S$1.2–1.6, the local benchmark; Starbucks S$6–7. Hawker coffee is cheapest."),
     (r"교통|mrt|지하철|공항|airport|버스|bus|택시|taxi|그랩|grab", "창이공항→시내 MRT 2.5S$(50분), 그랩 20~30S$. MRT는 컨택리스 카드로 바로 탑승, 현금 불필요.", "Changi to town by MRT is S$2.5 (50 min) versus S$20–30 by Grab. Contactless bank cards work directly on the MRT — no cash needed."),
-    (r"기념품|souvenir|차|tea|TWG|바쿠테|bak ?kut ?teh", "TWG는 백화점 정가, 공항도 동일. 야쿤 카야잼·바쿠테 스파이스는 머스터드씨드·FairPrice가 30% 쌉니다.", "TWG is fixed-price in department stores and the airport alike; Ya Kun kaya and bak kut teh spices are 30% cheaper at Mustafa or FairPrice."),
+    (r"기념품|souvenir|차|tea|TWG|바쿠테|bak ?kut ?teh", "TWG는 백화점 정가, 공항도 동일. 야쿤 카야잼·바쿠테 스파이스는 무스타파·FairPrice가 30% 쌉니다.", "TWG is fixed-price in department stores and the airport alike; Ya Kun kaya and bak kut teh spices are 30% cheaper at Mustafa or FairPrice."),
     (r"입장권|ticket|투어|tour|유니버설|universal|동물원|zoo|가든|garden", "가든스바이더베이 온실 32S$(온라인 28), 유니버설 88S$. 클룩·공식 사이트가 현장보다 10~15% 쌉니다.", "Gardens by the Bay conservatories S$32 (S$28 online), Universal S$88. Klook or the official site beats the gate by 10–15%."),
     (r"마사지|massage|(?<![가-힣])스파|(?<![a-z])spa\b", "풋마사지 60분 35~50S$, 관광지(클락키) 70S$+. 주택가(HDB) 상점이 절반.", "Foot massage S$35–50 an hour; Clarke Quay tourist shops S$70+. HDB neighbourhood shops are half that."),
 ]
@@ -135,7 +135,7 @@ RULES["da-nang"] = [
 
 # ---------------------------------------------------------------- Hanoi
 RULES["hanoi"] = [
-    (r"포|pho|분짜|bun ?cha|반미|banh ?mi|짜까|cá", "구시가지 노점·로컬 식당 30,000~50,000동, 관광지(호안끼엠 앞) 80,000+. '포 자 쿠옹' 같은 줄 서는 집이 기준.", "Old Quarter stalls and local diners VND 30,000–50,000; Hoan Kiem tourist spots 80,000+. Queue-worthy shops like Pho Gia Truyen set the standard."),
+    (r"(?<![가-힣])포(?![가-힣])|(?<![A-Za-z])pho(?![A-Za-z])|분짜|bun ?cha|반미|banh ?mi|짜까|cá", "구시가지 노점·로컬 식당 30,000~50,000동, 관광지(호안끼엠 앞) 80,000+. '포 자 쿠옹' 같은 줄 서는 집이 기준.", "Old Quarter stalls and local diners VND 30,000–50,000; Hoan Kiem tourist spots 80,000+. Queue-worthy shops like Pho Gia Truyen set the standard."),
     (r"과일|fruit|망고|mango|두리안|durian|롱안|longan|리치|lychee", "동쑤언 시장이 현지가, 관광지 노점은 2배. 여름 리치·롱안은 1kg 30,000~50,000동.", "Dong Xuan market is local-priced and tourist stalls double it; summer lychee and longan run VND 30,000–50,000 a kilo."),
     (r"편의점|convenience|윈마트|winmart|씨엔마트|생수|water|맥주|beer", "윈마트·서클K가 정찰. 생수 5,000동, 맥주 15,000동. 구시가지 미니마트는 20% 비쌉니다.", "WinMart and Circle K are fixed-price: water VND 5,000, beer 15,000. Old Quarter minimarts add 20%."),
     (r"커피|coffee|cà ?phê|에그커피|egg ?coffee|라떼", "에그커피 35,000~50,000동, 카페 콩 35,000동. 호안끼엠 호수변 카페는 60,000동+.", "Egg coffee VND 35,000–50,000; Cong chain 35,000. Cafes facing Hoan Kiem lake charge 60,000+."),
@@ -160,14 +160,14 @@ RULES["ho-chi-minh"] = [
 # ---------------------------------------------------------------- Nha Trang
 RULES["nha-trang"] = [
     (r"해산물|seafood|조개|clams|새우|shrimp|게|crab|랍스터|lobster", "해산물은 1kg 시세 확인 후 주문. 관광객 거리 쩐푸 식당은 2배, 현지인 시장(쩌담)이 반값.", "Weigh and price by the kilo first: Tran Phu tourist restaurants double it, while Xom Moi market is half."),
-    (r"반미|banh ?mi|포|pho|분|bun|짜까", "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.", "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."),
+    (r"반미|banh ?mi|(?<![가-힣])포(?![가-힣])|(?<![A-Za-z])pho(?![A-Za-z])|분|bun|짜까", "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 안쪽 지역이 현지가.", "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."),
     (r"과일|fruit|망고|mango|두리안|durian|코코넛|coconut|용과", "쩌담 시장이 최저가, 해변 노점은 2배. 망고 1kg 40,000동 선.", "Xom Moi market is cheapest; beach stalls double it. Mango is around VND 40,000 a kilo."),
     (r"편의점|convenience|윈마트|씨엔마트|생수|water|맥주|beer", "윈마트·씨엔마트 정찰(생수 5,000동). 관광지 미니마트 20% 비쌉니다.", "WinMart and Co.op Mart are fixed (water VND 5,000); tourist minimarts add 20%."),
     (r"커피|coffee|라떼|cà ?phê", "카페 25,000~40,000동. 해변 카페는 50,000동+.", "Cafes VND 25,000–40,000; beachfront 50,000+."),
     (r"교통|택시|taxi|그랩|grab|공항|airport|버스|bus", "깜란공항→시내 그랩 300,000~400,000동, 셔틀버스 65,000동. 공항 호객 2배.", "Cam Ranh Airport to town by Grab is VND 300,000–400,000; the shuttle is 65,000. Airport touts double it."),
     (r"기념품|souvenir|라탄|커피빈|요술|주산|진주", "쩌담 시장이 최저가. 해변 상점은 1.5~2배. 공항 2배.", "Xom Moi market is cheapest; beach shops 1.5–2×; airport 2×."),
     (r"마사지|massage|(?<![가-힣])스파|(?<![a-z])spa\b", "마사지 60분 200,000~300,000동, 관광지 400,000+. 시내 상점이 30% 쌉니다.", "Massage VND 200,000–300,000 an hour, 400,000+ in tourist areas; town shops 30% less."),
-    (r"입장권|ticket|투어|tour|섬|island|스노클|snorkel|빈펄|vinpearl", "빈펄 케이블카 950,000동(온라인 850,000). 섬 투어는 온라인 15% 싸고 장비 포함 확인.", "Vinpearl cable car is VND 950,000 (850,000 online); island tours are 15% cheaper online — confirm gear is included."),
+    (r"입장권|ticket|투어|tour|섬|island|스노클|snorkel|빈펄|vinpearl", "빈펄 케이블카 왕복 650,000동, 빈원더스 포함 950,000동(온라인 850,000). 섬 투어는 온라인 15% 싸고 장비 포함 확인.", "Vinpearl cable car is VND 650,000 return, or 950,000 with VinWonders (850,000 online); island tours are 15% cheaper online — confirm gear is included."),
 ]
 
 # ---------------------------------------------------------------- Phuket
@@ -200,9 +200,9 @@ RULES["barcelona"] = [
     (r"하몽|jamon|jambon|올리브|olive|치즈|cheese|타파스|tapas", "보케리아 시장은 관광가(하몽 100g 12유로+), 메르카도나 마트는 반값. 현지인은 라 보케리아 대신 산트 안토니 시장을 갑니다.", "La Boqueria is tourist-priced (jamón €12+ per 100 g); Mercadona is half. Locals use Sant Antoni market instead."),
     (r"빠에야|paella|감바스|gambas|빈초|pincho|초로|churro", "람블라스 식당 빠에야 1인 20유로+(냉동인 경우 많음), 그라시아·보른 지구 12~15유로. 점심 세트(메누 델 디아) 12~16유로가 정답.", "Las Ramblas paella is €20+ a head (often frozen); Gràcia and El Born charge €12–15. The menú del día at lunch, €12–16, is the answer."),
     (r"커피|coffee|café|cortado|라떼", "카페 Cortado 1.5~2유로, 관광지 3.5유로. 바에서 서서 마시면 20~30% 쌉니다.", "A cortado is €1.5–2, €3.5 in tourist spots; standing at the bar saves 20–30%."),
-    (r"교통|metro|지하철|공항|airport|버스|bus|택시|taxi", "공항→시내 공항버스 6.75유로(35분), R2 기차 4.6유로, 택시 35~45유로. T-casual 10회권 12.55유로.", "Airport to town: Aerobús €6.75 (35 min), R2 train €4.6, taxi €35–45. A T-casual 10-ride card is €12.55."),
+    (r"교통|metro|지하철|공항|airport|버스|bus|택시|taxi", "공항→시내 에어로버스 7.25유로(35분), R2 기차 4.6유로, 택시 35~45유로. T-casual 10회권 12.55유로.", "Airport to town: Aerobús €7.25 (35 min), R2 train €4.6, taxi €35–45. A T-casual 10-ride card is €12.55."),
     (r"기념품|souvenir|가우디|gaudi|자석|magnet|에스파드리유|espadrille", "람블라스 노점은 2배. 고딕지구 상점·산트 안토니 시장이 정찰. 에스파드리유는 라 마누엘 등 전문점이 20~35유로.", "Ramblas stalls double it; Gothic Quarter shops and Sant Antoni market are fixed. Espadrilles at specialists like La Manual run €20–35."),
-    (r"입장권|ticket|투어|tour|사그라다|sagrada|구엘|guell|가우디", "사그라다 파밀리아 26유로(온라인 필수, 매진 잦음). 구엘공원 10유로. 현장 매표는 1시간+ 대기.", "Sagrada Família €26 (online only in practice, often sold out); Park Güell €10. Gate tickets mean an hour-plus wait."),
+    (r"입장권|ticket|투어|tour|사그라다|sagrada|구엘|guell|가우디", "사그라다 파밀리아 26유로(온라인 필수, 매진 잦음). 구엘공원 18유로. 현장 매표는 1시간+ 대기.", "Sagrada Família €26 (online only in practice, often sold out); Park Güell €18. Gate tickets mean an hour-plus wait."),
     (r"마사지|massage|(?<![가-힣])스파|(?<![a-z])spa\b", "관광지 70유로+, 동네 50유로. 해변 마사지 20유로(불법 노점, 피할 것).", "Tourist massage €70+, neighbourhood €50. Beach massage at €20 is unlicensed — skip it."),
 ]
 
@@ -242,14 +242,14 @@ RULES["rome"] = [
 
 # ---------------------------------------------------------------- Prague
 RULES["prague"] = [
-    (r"맥주|beer|필스너|pilsner|코젤|koz", "펍 생맥주 0.5L 60~90CZK, 관광지(구시가지 광장) 150CZK+. 현지인은 '라들리치나'·주지코프 지역 펍.", "Pub beer 0.5 L is 60–90 CZK, 150+ on Old Town Square; locals drink in Rådlicka and Žižkov."),
-    (r"굴라시|goulash|스비치|svickova|트르들로|trdelnik|굴레", "굴라시 200~280CZK, 관광지 350+. 트르들로는 60~90CZK — 관광지 150. 시장(하블라스카)이 저렴.", "Goulash 200–280 CZK, 350+ in tourist spots; trdelník 60–90 (150 tourist). Havelské market is cheaper."),
+    (r"맥주|beer|필스너|pilsner|코젤|koz", "펍 생맥주 0.5L 39~80CZK, 관광지(구시가지 광장) 150CZK+. 현지인은 라들리체·주지코프 지역 펍.", "Pub beer 0.5 L is 39–80 CZK, 150+ on Old Town Square; locals drink in Radlice and Žižkov."),
+    (r"굴라시|goulash|스비치|svickova|트르들로|trdelnik|굴레", "굴라시 200~280CZK, 관광지 350+. 트르들니크는 80~150CZK — 관광지 200. 시장(하벨)이 저렴.", "Goulash 200–280 CZK, 350+ in tourist spots; trdelník 80–150 (200 tourist). Havelské market is cheaper."),
     (r"커피|coffee|라떼|카페|cafe", "카페 60~90CZK, 관광지 120+. 체코 카페 문화는 오래 앉아도 추가 요금 없음.", "Cafes 60–90 CZK, 120+ tourist; Czech cafe culture lets you sit as long as you like."),
-    (r"교통|지하철|metro|트램|tram|버스|bus|공항|airport|택시|taxi", "공항→시내 119번 버스+지하철 40CZK, 공항 익스프레스 100CZK, 택시 600~800CZK. 24시간권 120CZK.", "Airport: bus 119 plus metro for 40 CZK, Airport Express 100, taxi 600–800. A 24-hour pass is 120 CZK."),
+    (r"교통|지하철|metro|트램|tram|버스|bus|공항|airport|택시|taxi", "공항→시내 119번 버스+지하철 40CZK, 공항 익스프레스 100CZK, 택시 500~700CZK. 30분권 39CZK, 24시간권 150CZK, 72시간권 350CZK.", "Airport: bus 119 plus metro for 40 CZK, Airport Express 100, taxi 500–700. A 30-minute ticket is 39 CZK, 24 hours 150, 72 hours 350."),
     (r"환전|exchange|money", "시내 환전소 '0% 수수료'는 실제 환율이 나쁩니다. ATM 또는 은행 환전이 안전. 광장 환전은 피하세요.", "'0% commission' exchanges give poor rates; use an ATM or a bank. Avoid the square's exchange offices."),
-    (r"기념품|souvenir|보헤미아|bohemia|크리스탈|crystal|마리오네트|marionette", "관광지 상점 2배. 하블라스카 시장·체코 전통 상점이 정찰. 크리스탈은 공식 브랜드샵이 안전.", "Tourist shops double it; Havelské market and traditional shops are fixed. Buy crystal at official brand stores."),
-    (r"입장권|ticket|투어|tour|성|castle|프라하성", "프라하성 회랑권 250CZK, 대성당 무료(입장). 야간 투어는 온라인 20% 쌉니다.", "Prague Castle circuit ticket 250 CZK; the cathedral is free to enter. Night tours are 20% cheaper online."),
-    (r"마사지|massage|(?<![가-힣])스파|(?<![a-z])spa\b|맥주스파", "60분 900~1,300CZK, 관광지 1,800+. 맥주 스파는 1인 1,500CZK부터.", "60 minutes 900–1,300 CZK, 1,800+ tourist; beer spas start at 1,500 CZK a person."),
+    (r"기념품|souvenir|보헤미아|bohemia|크리스탈|crystal|마리오네트|marionette", "관광지 상점 2배. 하벨 시장·체코 전통 상점이 정찰. 크리스탈은 공식 브랜드샵이 안전.", "Tourist shops double it; Havel market and traditional shops are fixed. Buy crystal at official brand stores."),
+    (r"입장권|ticket|투어|tour|성|castle|프라하성", "프라하성 회랑권 350~450CZK, 대성당 무료(입장). 야간 투어는 온라인 20% 쌉니다.", "Prague Castle circuit ticket 350–450 CZK; the cathedral is free to enter. Night tours are 20% cheaper online."),
+    (r"마사지|massage|(?<![가-힣])스파|(?<![a-z])spa\b|맥주스파", "60분 800~1,500CZK, 관광지 1,800+. 맥주 스파는 1인 1,500CZK부터.", "60 minutes 800–1,500 CZK, 1,800+ tourist; beer spas start at 1,500 CZK a person."),
 ]
 
 # ---------------------------------------------------------------- Budapest
@@ -268,7 +268,7 @@ RULES["istanbul"] = [
     (r"케밥|kebab|도네르|doner|라흐마준|lahmacun|피데|pide", "술탄아흐메트 관광지 2배. 카라쾨이·카드쾨이 로컬 식당이 100~150TL, 관광지 250+.", "Sultanahmet doubles it; Karaköy and Kadıköy locals charge 100–150 TL versus 250+ in tourist spots."),
     (r"터키차|tea|차이|cay|커피|coffee|터키커피", "차이 1잔 15~25TL, 관광지 40. 터키커피 40~60TL. 그랜드바자르 찻집은 관광가.", "A glass of çay is 15–25 TL (40 tourist); Turkish coffee 40–60. Grand Bazaar tea houses are tourist-priced."),
     (r"그랜드바자르|bazaar|향신료|spice|기념품|souvenir|카펫|carpet|도자기", "그랜드바자르는 첫 값의 40~50%부터 흥정. 향신료는 이집션 바자르가 20% 쌉니다. 카펫은 정찰 매장 권장.", "Grand Bazaar: open at 40–50% of the ask. Spices are 20% less at the Spice Bazaar; buy carpets at fixed-price shops."),
-    (r"교통|지하철|metro|트램|tram|공항|airport|택시|taxi|이스탄불카르트", "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 600~900TL(호객 주의). 이스탄불카르트 편의점 구매.", "Airport: M11 plus metro 40 TL, Havaist bus 60–90, taxi 600–900 (touts). Buy an Istanbulkart at a kiosk."),
+    (r"교통|지하철|metro|트램|tram|공항|airport|택시|taxi|이스탄불카르트", "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 2,000~2,800TL(호객 주의). 이스탄불카르트 편의점 구매.", "Airport: M11 plus metro 40 TL, Havaist bus 60–90, taxi 2,000–2,800 (touts). Buy an Istanbulkart at a kiosk."),
     (r"입장권|ticket|투어|tour|아야소피아|hagia|톱카프|topkapi|보스포루스|bosphorus", "톱카프 1,700TL, 아야소피아 25유로 — 온라인 예약. 보스포루스 크루즈 300~500TL(공식 선착장).", "Topkapı 1,700 TL, Hagia Sophia €25 — book online. Bosphorus cruises 300–500 TL from the official pier."),
     (r"마사지|massage|하맘|hamam|터키욕", "하맘 1,200~2,000TL, 관광지 2,500+. 수건·스크럽 별도 확인.", "Hamam 1,200–2,000 TL, 2,500+ tourist; confirm towel and scrub extras."),
     (r"맥주|beer|에페스|efes|라크|raki", "에페스 생맥주 0.5L 80~120TL, 관광지 180. 라크는 마트가 절반.", "Efes draft 0.5 L 80–120 TL, 180 tourist; raki at supermarkets is half."),
@@ -279,9 +279,9 @@ RULES["dubai"] = [
     (r"샤와르마|shawarma|팔라펠|falafel|후무스|hummus|만디|mandi", "몰 푸드코트 25~40AED, 로컬 식당(데이라·카라마) 12~20AED. 관광지 60+.", "Mall food courts 25–40 AED, local restaurants (Deira, Karama) 12–20; tourist spots 60+."),
     (r"커피|coffee|라떼|아메리카노", "카페 15~22AED, 몰 25~30. 편의점 커피 8AED. 아랍식 카르다멈 커피 3~5AED.", "Cafes 15–22 AED, malls 25–30; convenience coffee 8. Arabic qahwa with cardamom 3–5."),
     (r"금|gold|금수저|금값", "골드 수크가 국제 시세+수공임(8~15%). 몰 매장은 20%+ 비쌉니다. 무게·순도 확인 후 흥정.", "Gold Souk prices at international rate plus 8–15% making; mall shops add 20%+. Check weight and purity, then bargain."),
-    (r"교통|지하철|metro|버스|bus|공항|airport|택시|taxi", "공항→시내 지하철 8AED(30분), 택시 60~80AED. NOL 카드 25AED(잔액 포함).", "Airport to town: metro 8 AED (30 min), taxi 60–80. A NOL card is 25 AED including credit."),
+    (r"교통|지하철|metro|버스|bus|공항|airport|택시|taxi", "공항→시내 지하철 8AED(30분), 택시 60~80AED(마리나 90~130). NOL 카드 25AED(잔액 포함).", "Airport to town: metro 8 AED (30 min), taxi 60–80 (Marina 90–130). A NOL card is 25 AED including credit."),
     (r"기념품|souvenir|향수|perfume|오우드|oud|대추야자|dates", "골드 수크·스파이스 수크가 몰보다 30% 쌉니다. 공항 면세는 1.2배. 대추야자는 슈퍼가 신선.", "Gold and Spice souks are 30% under malls; the airport is 1.2×. Supermarket dates are fresher."),
-    (r"입장권|ticket|투어|tour|부르즈|burj|사막|desert|프레임|frame", "부르즈 할리파 149AED(온라인 139), 사막 투어 150~250AED. 온라인 예약이 15% 쌉니다.", "Burj Khalifa 149 AED (139 online); desert safari 150–250. Online booking saves 15%."),
+    (r"입장권|ticket|투어|tour|부르즈|burj|사막|desert|프레임|frame", "부르즈 할리파 124층 169AED(온라인 149), 일몰대 2배. 사막 투어 150~250AED. 온라인 예약이 15% 쌉니다.", "Burj Khalifa floor 124 is 169 AED (149 online) and double at sunset; desert safari 150–250. Online booking saves 15%."),
     (r"맥주|beer|술|alcohol", "호텔 바에서만 판매(라이선스), 45~60AED. 주류 매장(MMI)은 30~40% 쌉니다 — 거주자 제한 확인.", "Alcohol is served in licensed hotel bars at 45–60 AED; MMI liquor stores are 30–40% less (residency rules apply)."),
     (r"마사지|massage|(?<![가-힣])스파|(?<![a-z])spa\b", "호텔 스파 300~450AED, 동네 150~200. 관광지 저가 마사지는 피하세요.", "Hotel spas 300–450 AED, neighbourhood 150–200. Avoid cheap massage touts in tourist areas."),
 ]
@@ -290,7 +290,7 @@ RULES["dubai"] = [
 RULES["marrakech"] = [
     (r"타진|tajine|쿠스쿠스|couscous|하리라|harira|민트티|mint ?tea", "광장(제마 엘 프나) 식당 2배. 메디나 골목 로컬 식당 40~70MAD. 민트티 10~15MAD, 광장 30.", "Jemaa el-Fna restaurants double it; medina back-street eateries 40–70 MAD. Mint tea 10–15, 30 on the square."),
     (r"향신료|spice|아르간|argan|기념품|souvenir|가죽|leather|랜턴|lantern", "수크 흥정은 첫 값의 30~40%부터. 아르간 오일은 협동조합 매장이 정품. 광장 상점은 2배.", "In the souks open at 30–40% of the ask; argan oil is genuine at cooperative shops; square-side shops double it."),
-    (r"교통|택시|taxi|공항|airport|버스|bus|마차|caliche", "공항→메디나 택시 100~150MAD(정찰 표시). 시내 쁘띠 택시 20~30MAD—타기 전 흥정, 미터 요구.", "Airport to medina taxi 100–150 MAD (posted). Petit taxis in town 20–30 MAD — agree first or insist on the meter."),
+    (r"교통|택시|taxi|공항|airport|버스|bus|마차|caliche", "공항→메디나 게시 요금 80MAD(낮)·120MAD(밤). 150 이상 요구는 바가지. 시내 쁘띠 택시 20~40MAD—타기 전 합의.", "Airport to medina is a posted 80 MAD by day and 120 at night; anything from 150 up is overcharging. Petit taxis in town 20–40 MAD — agree first."),
     (r"리야드|riad|숙소|hotel", "리야드는 메디나 안이 분위기 좋지만 골목이 복잡 — 짐 들고 찾기 어려우면 도착 전 위치 확인 문자를 받으세요.", "Riads inside the medina have the atmosphere but tangled alleys — get a location message before arrival if carrying bags."),
     (r"입장권|ticket|투어|tour|사하라|sahara|정원|garden|마조렐|majorelle", "마조렐 정원 150MAD(온라인 200+ 대행 주의). 사하라 2박 투어 1,500~2,500MAD — 저가는 숙소·식사 별도.", "Majorelle Garden 150 MAD (agents charge 200+). Two-night Sahara tours run 1,500–2,500 MAD — cheap ones exclude lodging and meals."),
     (r"마사지|massage|하맘|hamam|스파|spa", "하맘+마사지 250~400MAD, 리야드 스파 600+. 수건·비누 포함 확인.", "Hammam plus massage 250–400 MAD, riad spas 600+; confirm towel and soap are included."),
@@ -300,8 +300,9 @@ RULES["marrakech"] = [
 RULES["cairo"] = [
     (r"코샤리|koshari|타메야|falafel|풀|foul|샤와르마", "코샤리 40~70EGP, 관광지 120+. 현지 체인 '아부 타레크'가 기준. 나일변 식당은 3배.", "Koshari 40–70 EGP, 120+ tourist; the Abu Tarek chain is the benchmark. Nile-side restaurants triple it."),
     (r"향신료|spice|기념품|souvenir|파피루스|papyrus|향수|perfume", "칸 엘 칼릴리 시장은 첫 값의 30%부터 흥정. 관광지 상점 3배. 파피루스는 박물관 샵이 정품.", "Khan el-Khalili: open at 30% of the ask; tourist shops triple it. Museum shops sell genuine papyrus."),
-    (r"교통|택시|taxi|우버|uber|공항|airport|버스|bus|지하철|metro", "우버·카림이 호객의 절반. 공항→시내 우버 250~350EGP, 공항 택시 500+. 지하철 10EGP.", "Uber and Careem cost half of touts; airport to town 250–350 EGP versus 500+ for airport taxis. Metro 10 EGP."),
-    (r"입장권|ticket|투어|tour|피라미드|pyramid|기자|giza|박물관|museum", "기자 피라미드 700EGP, 대이집트박물관 1,200EGP — 카드 결제 가능. 현장 가이드·낙타는 별도 흥정.", "Giza pyramids 700 EGP, Grand Egyptian Museum 1,200 — cards accepted. Guides and camels are negotiated separately."),
+    (r"교통|택시|taxi|우버|uber|공항|airport|버스|bus|지하철|metro", "우버·카림이 호객의 절반. 공항→시내 우버 300~450EGP, 공항 택시 400~600(호객 500+). 지하철 8~15EGP.", "Uber and Careem cost half of touts; airport to town 250–350 EGP versus 500+ for airport taxis. Metro 10 EGP."),
+    (r"박물관|museum", "대이집트박물관 1,200EGP, 구관 550EGP — 카드 결제 가능, 온라인 예약 권장.", "Grand Egyptian Museum 1,200 EGP, old museum 550 — cards accepted, book online."),
+    (r"피라미드|pyramid|기자|giza", "기자 피라미드 700EGP, 대이집트박물관 1,200EGP — 카드 결제 가능. 현장 가이드·낙타는 별도 흥정.", "Giza pyramids 700 EGP, Grand Egyptian Museum 1,200 — cards accepted. Guides and camels are negotiated separately."),
     (r"물|water|생수", "생수 5~10EGP. 수돗물은 마시지 말고, 얼음도 호텔·체인 카페만.", "Bottled water 5–10 EGP; don't drink tap water, and take ice only at hotels and chain cafes."),
     (r"마사지|massage|(?<![가-힣])스파|(?<![a-z])spa\b", "호텔 스파 600~900EGP, 동네 300. 여성 전용 스파는 별도 확인.", "Hotel spas 600–900 EGP, neighbourhood 300; confirm women-only hours separately."),
 ]
@@ -321,9 +322,9 @@ RULES["new-york"] = [
 RULES["cancun"] = [
     (r"타코|taco|엔칠라다|enchilada|과카몰리|guacamole|케사디아|quesadilla", "호텔존 250~350MXN, 시내(엘 센트로) 60~120MXN. 관광지 3배 — 시내 '타케리아'가 정답.", "Hotel zone 250–350 MXN; downtown El Centro 60–120. Tourist spots triple it — downtown taquerías are the answer."),
     (r"과일|fruit|망고|mango|파파야|papaya|수박|watermelon", "시내 시장(메르카도 28)이 호텔존보다 3배 쌉니다. 컵과일 40MXN, 호텔 120.", "Mercado 28 downtown is a third of hotel-zone prices; fruit cups 40 MXN versus 120 at hotels."),
-    (r"교통|택시|taxi|버스|bus|공항|airport|ADO", "공항→호텔존 ADO 버스 150MXN, 공항 셔틀 250~400, 택시 800+. 호텔존 택시는 정찰제(200~300MXN).", "Airport to hotel zone: ADO bus 150 MXN, shuttle 250–400, taxi 800+. Hotel-zone taxis use fixed rates (200–300)."),
+    (r"교통|택시|taxi|버스|bus|공항|airport|\bADO\b", "공항→시내 ADO 130MXN, 호텔존 250~400MXN. 공항 택시 800~1,200, 호텔존 택시는 정찰제(250~400).", "Airport to downtown by ADO is 130 MXN, to the hotel zone 250–400; airport taxis 800–1,200, and hotel-zone taxis run fixed rates of 250–400."),
     (r"기념품|souvenir|테킬라|tequila|은|silver|자석", "시내 시장(메르카도 23·28)이 호텔존 상점의 절반. 테킬라는 슈퍼(체드라우이)가 정찰.", "Downtown markets (23, 28) are half of hotel-zone shops; tequila is fixed-price at Chedraui."),
-    (r"입장권|ticket|투어|tour|치첸|chichen| cenote|セノーテ|세노테", "치첸이차 614MXN(온라인 550), 세노테 투어 1,200~1,800MXN. 온라인 예약이 15% 쌉니다.", "Chichén Itzá 614 MXN (550 online); cenote tours 1,200–1,800. Online saves 15%."),
+    (r"입장권|ticket|투어|tour|치첸|chichen| cenote|セノーテ|세노테", "치첸이차 614MXN(온라인 550), 세노테 투어 1,200~1,800MXN. 공식 사이트 예약이 현장보다 쌉니다.", "Chichén Itzá 614 MXN (550 online); cenote tours 1,200–1,800. Online saves 15%."),
     (r"마사지|massage|(?<![가-힣])스파|(?<![a-z])spa\b", "호텔 스파 1,500MXN+, 시내 600~900. 해변 마사지 400~600.", "Hotel spas 1,500+ MXN, downtown 600–900; beach massage 400–600."),
     (r"맥주|beer|술|alcohol", "슈퍼 맥주 25~35MXN, 바 60~90. 호텔 미니바 3배.", "Supermarket beer 25–35 MXN, bars 60–90; hotel minibars triple it."),
 ]
@@ -332,7 +333,7 @@ RULES["cancun"] = [
 RULES["delhi"] = [
     (r"카레|curry|버터치킨|butter ?chicken|탄두리|tandoori|비리아니|biryani|차트|chaat", "관광지(카나트 플레이스) 2배. 로컬 식당 150~300루피, 관광지 600+. 호텔 레스토랑 1,200+.", "Connaught Place doubles it; local diners 150–300 rupees versus 600+ tourist. Hotel restaurants 1,200+."),
     (r"차이|chai|라씨|lassi|커피|coffee", "차이 10~20루피, 라씨 40~60. 관광지 100+. 길거리 차이는 끓인 것만.", "Chai 10–20 rupees, lassi 40–60; tourist spots 100+. Only drink street chai that is boiled."),
-    (r"향신료|spice|기념품|souvenir|차|tea|카슈미르|pashmina", "정부 엠포리움(델리 하트)이 정찰·정품. 카나트 플레이스 상점은 흥정. '카슈미르 양모' 사기는 흔합니다.", "Government emporiums (Delhi Haat) are fixed-price and genuine; Connaught Place shops bargain. 'Kashmiri pashmina' scams are common."),
+    (r"향신료|spice|기념품|souvenir|(?<![가-힣])차(?![가-힣])|(?<![A-Za-z])tea(?![A-Za-z])|카슈미르|pashmina", "정부 엠포리움(델리 하트)이 정찰·정품. 카나트 플레이스 상점은 흥정. '카슈미르 양모' 사기는 흔합니다.", "Government emporiums (Delhi Haat) are fixed-price and genuine; Connaught Place shops bargain. 'Kashmiri pashmina' scams are common."),
     (r"교통|택시|taxi|우버|uber|올라|ola|공항|airport|지하철|metro", "공항→시내 에어포트 익스프레스 60루피(20분), 우버 400~600. 지하철 1일권 150루피. 공항 택시 호객 2배.", "Airport to town: Airport Express 60 rupees (20 min), Uber 400–600. A metro day pass is 150. Airport touts double it."),
     (r"입장권|ticket|투어|tour|타지|taj|아그라|agra|붉은요새|red ?fort", "타지마할 1,300루피(외국인) — 온라인 예약. 아그라 당일 투어 3,000~5,000루피, 기차가 편합니다.", "Taj Mahal 1,300 rupees for foreigners — book online. Agra day tours 3,000–5,000; the train is easier."),
     (r"물|water|생수", "생수 20루피. 수돗물·얼음 금지, 호텔 물만.", "Bottled water 20 rupees; avoid tap water and ice except at hotels."),
@@ -388,7 +389,7 @@ DEFAULTS = {
            "ticket": ["공식 예매처·서울패스가 현장보다 유리합니다.", "Official booking and the Seoul pass beat the gate."]},
  "singapore": {"fruit": ["과일은 페어프라이스·콜드스토리지. 호커센터 과일은 20% 비쌉니다.", "Fruit: FairPrice or Cold Storage; hawker fruit runs 20% more."],
                "dining": ["호커센터(맥스웰·라우파삿)가 식당보다 40~60% 쌉니다.", "Hawker centres (Maxwell, Lau Pa Sat) are 40–60% under restaurants."],
-               "gift": ["머스터드씨드·야쿤이 관광지보다 30% 쌉니다.", "Mustafa and Ya Kun run 30% under tourist shops."],
+               "gift": ["무스타파·야쿤이 관광지보다 30% 쌉니다.", "Mustafa and Ya Kun run 30% under tourist shops."],
                "ticket": ["클룩·공식 사이트가 현장보다 10~15% 쌉니다.", "Klook or official sites are 10–15% under the gate."]},
  "bali": {"fruit": ["과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.", "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."],
           "dining": ["와룽(로컬 식당)이 관광지 레스토랑의 절반입니다.", "Warungs cost half of tourist restaurants."],
@@ -417,7 +418,7 @@ DEFAULTS = {
  "taipei": {"fruit": ["과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.", "Fruit: Nanmen and Dongmen markets are 20% under night markets."],
             "dining": ["야시장·로컬 식당이 관광지보다 30% 쌉니다.", "Night markets and local diners are 30% under tourist spots."],
             "gift": ["치아더·이지팡 정찰, 관광지 노점 2배.", "Chia Te and EasyPang are fixed; tourist stalls double it."],
-            "ticket": ["온라인 550대만달러, 현장 600.", "NT$550 online versus 600 at the gate."]},
+            "ticket": ["현장 매표소 정가, 온라인 예약이 10~15% 쌉니다.", "Fixed at the gate; online booking saves 10–15%."]},
  "paris": {"fruit": ["과일은 모노프리·프랑프리, 시장(알리그르)이 신선합니다.", "Fruit: Monoprix or Franprix; Aligre market is freshest."],
            "dining": ["점심 포뮬 코스가 저녁보다 30~40% 쌉니다.", "The lunch formule is 30–40% under dinner."],
            "gift": ["박물관 샵이 정찰·품질 좋음, 에펠 노점은 1~3유로.", "Museum shops are fixed and better made; Eiffel stalls €1–3."],
@@ -425,7 +426,7 @@ DEFAULTS = {
  "barcelona": {"fruit": ["과일은 메르카도나 마트가 보케리아의 반값.", "Fruit: Mercadona is half of La Boqueria."],
                "dining": ["점심 메누 델 디아(12~16유로)가 저녁보다 30% 쌉니다.", "The menú del día at lunch (€12–16) is 30% under dinner."],
                "gift": ["고딕지구 상점·산트 안토니 시장이 정찰.", "Gothic Quarter shops and Sant Antoni market are fixed price."],
-               "ticket": ["사그라다는 온라인 필수(매진 잦음).", "Sagrada Família is online-only in practice and often sold out."]},
+               "ticket": ["사그라다 26유로·구엘 18유로 모두 온라인 필수(매진 잦음).", "Sagrada Família €26 and Park Güell €18 are both effectively online-only and sell out."]},
  "amsterdam": {"fruit": ["과일은 알버트 하인·알버트 카위프 시장.", "Fruit: Albert Heijn or Albert Cuyp market."],
                "dining": ["브라운 카페·스트리트 푸드가 관광지 광장보다 30% 쌉니다.", "Brown cafes and street food are 30% under tourist squares."],
                "gift": ["알버트 카위프 시장이 30% 쌉니다.", "Albert Cuyp market is 30% cheaper."],
@@ -433,19 +434,19 @@ DEFAULTS = {
  "london": {"fruit": ["과일은 테스코·세인즈버리 로컬.", "Fruit: Tesco or Sainsbury's Local."],
             "dining": ["펍 런치 스페셜이 저녁보다 30% 쌉니다.", "Pub lunch specials are 30% under dinner."],
             "gift": ["슈퍼 티백이 기념품 티의 1/3 가격입니다.", "Supermarket tea bags cost a third of gift-shop tea."],
-            "ticket": ["대영박물관·테이트는 무료, 런던아이는 온라인이 4파운드 쌉니다.", "British Museum and Tate are free; the Eye is £4 less online."]},
+            "ticket": ["공식 사이트 온라인이 현장보다 10% 쌉니다. 인기 명소는 시간 지정 예약.", "Official online tickets run about 10% under the gate; popular sights use timed slots."]},
  "rome": {"fruit": ["과일은 코프(Coop)·코나드(Conad) 슈퍼, 캄포 데 피오리는 관광가.", "Fruit: Coop or Conad supermarkets; Campo de' Fiori is tourist-priced."],
           "dining": ["트라스테베레가 콜로세오 앞보다 30% 쌉니다(코페르토 별도).", "Trastevere is 30% under the Colosseum area, with coperto extra."],
           "gift": ["슈퍼가 올리브오일·파스타 반값.", "Supermarkets halve olive oil and pasta."],
           "ticket": ["공식 사이트 예약 필수 — 현장 줄 2시간.", "Book on the official site; walk-up queues run two hours."]},
  "prague": {"fruit": ["과일은 알버트·빌라 슈퍼.", "Fruit: Albert or Billa supermarkets."],
-            "dining": ["주지코프·라들리치나 펍이 구시가지의 절반.", "Žižkov and Rådlicka pubs are half of Old Town."],
-            "gift": ["하블라스카 시장이 관광지 상점보다 30% 쌉니다.", "Havelské market is 30% under tourist shops."],
+            "dining": ["주지코프·라들리체 펍이 구시가지의 절반.", "Žižkov and Radlice pubs are half of Old Town."],
+            "gift": ["하벨 시장이 관광지 상점보다 30% 쌉니다.", "Havel market is 30% under tourist shops."],
             "ticket": ["온라인 투어가 20% 쌉니다.", "Online tours are 20% less."]},
  "budapest": {"fruit": ["과일은 그레이트 마켓 1층·알디.", "Fruit: Great Market Hall ground floor or Aldi."],
               "dining": ["유지부더·7구 로컬 식당이 관광지보다 30% 쌉니다.", "Újlipótváros and District 7 diners are 30% under tourist areas."],
               "gift": ["중앙시장 1층이 최저가, 바치 거리는 2배.", "Great Market Hall ground floor is cheapest; Váci utca doubles it."],
-              "ticket": ["국회의사당은 온라인 예약 필수.", "Parliament requires online booking."]},
+              "ticket": ["공식 사이트 온라인 예약이 현장보다 쌉니다.", "Booking on the official site beats the gate."]},
  "istanbul": {"fruit": ["과일은 카드쾨이 시장·현지 과일가게. 관광지 2배.", "Fruit: Kadıköy market and local greengrocers; tourist areas double it."],
               "dining": ["카라쾨이·카드쾨이 로컬 식당이 술탄아흐메트의 절반.", "Karaköy and Kadıköy locals are half of Sultanahmet."],
               "gift": ["이집션 바자르가 그랜드바자르보다 20% 쌉니다(흥정).", "Spice Bazaar is 20% under the Grand Bazaar, and you still bargain."],
@@ -457,7 +458,7 @@ DEFAULTS = {
  "marrakech": {"fruit": ["과일은 메디나 시장(수크)이 광장보다 30% 쌉니다.", "Fruit: medina souk is 30% under the square."],
                "dining": ["메디나 골목 로컬 식당이 제마 엘 프나의 절반.", "Medina back-street eateries are half of Jemaa el-Fna."],
                "gift": ["수크에서 첫 값의 30~40%부터 흥정.", "In the souks, open at 30–40% of the ask."],
-               "ticket": ["마조렐 정원은 공식 150MAD, 대행 200+.", "Majorelle Garden is 150 MAD official; agents charge 200+."]},
+               "ticket": ["공식 창구가 정찰 — 리야드를 통한 예약이 픽업·가이드까지 안전합니다.", "Official counters are fixed price; booking through your riad adds pickup and a guide safely."]},
  "cairo": {"fruit": ["과일은 로컬 과일가게, 관광지 2배.", "Fruit: local greengrocers; tourist spots double it."],
            "dining": ["코샤리·풀 체인이 관광지 식당의 1/3.", "Koshari and foul chains cost a third of tourist restaurants."],
            "gift": ["칸 엘 칼릴리는 첫 값의 30%부터 흥정.", "At Khan el-Khalili, open at 30% of the ask."],
@@ -469,7 +470,7 @@ DEFAULTS = {
  "cancun": {"fruit": ["과일은 메르카도 28이 호텔존의 1/3.", "Fruit: Mercado 28 is a third of the hotel zone."],
             "dining": ["시내 타케리아가 호텔존의 1/3.", "Downtown taquerías cost a third of the hotel zone."],
             "gift": ["메르카도 23·28이 호텔존 상점의 절반.", "Mercados 23 and 28 are half of hotel-zone shops."],
-            "ticket": ["온라인 15% 쌉니다.", "Online tickets save 15%."]},
+            "ticket": ["공식 포털(visitax.gob.mx) 사전 납부를 권장합니다. 온라인 10% 절약.", "Pay in advance at the official portal (visitax.gob.mx); online saves 10%."]},
  "delhi": {"fruit": ["과일은 로컬 과일가게, 호텔 3배.", "Fruit: local fruit carts; hotels triple it."],
            "dining": ["로컬 식당이 카나트 플레이스의 절반.", "Local diners are half of Connaught Place."],
            "gift": ["정부 엠포리움(델리 하트)이 정찰·정품.", "Government emporiums (Delhi Haat) are fixed and genuine."],
@@ -520,18 +521,151 @@ FRUIT_RE = re.compile(r"망고|바나나|두리안|리치|람부탄|망고스틴
 COOKED_RE = re.compile(r"아이스크림|빙수|주스|스무디|셰이크|잼|건망고|말랭이|칩\b|쿠키|케이크|파이\b|빵|아이스|젤라토|푸딩|커피|녹차|홍차|맥주|비어|와인|칵테일|구이|튀김|볶음|면\b|국수|밥\b|죽\b|전\b|떡|순대|김밥|꼬치|사테|만두|샌드위치|버거|피자|랩\b|토스트|핫도그|호떡|붕어빵|어묵|타코|세비체|케밥|샤와르마|비리야니|탈리|도사|카레|수프|스프|찌개|볶이|무침|절임|피클|치즈|올리브|하몽|살루미|소시지|베이컨|계란|달걀|오믈렛|아이스|컵밥|명란|건어물|누가|마수|로티|카놈|꽈배기|오뎅|부타만|도라야키|타이야키|크레페|와플|추로스|츄로스|서예|&#|ice ?cream|shaved|juice|smoothie|shake|jam|dried|cookie|cake|pie\b|bread|gelato|pudding|coffee|tea\b|beer|wine|cocktail|grill|fried|stir|noodle|rice\b|porridge|pancake|skewer|satay|dumpling|sandwich|burger|pizza|wrap\b|toast|hot ?dog|fish ?cake|taco|ceviche|kebab|shawarma|biryani|thali|dosa|curry|soup|stew|pickle|cheese|olive|ham\b|salami|sausage|bacon|egg|omelette|omelet", re.I)
 
 
+# ---------------------------------------------------------------- topic guard
+# A rule that matched a name is still wrong if the tip talks about another product:
+# a ramen line on an airport taxi, a fruit line on a dessert, a souvenir line with
+# haggling on a museum ticket. The guard sends those back to the category default.
+GUARDS = [
+    (re.compile(r"과일은|과일:|Fruit:", re.I),
+     re.compile(r"망고|바나나|두리안|리치|람부탄|망고스틴|파파야|수박|파인애플|오렌지|사과|포도|딸기|복숭아|자두|귤|레몬|라임|석류|무화과|대추|코코넛|구아바|용과|잭프루트|포멜로|아보카도|키위|멜론|샤인머스캣|자몽|롱안|fruit|mango|banana|durian|lychee|rambutan|mangosteen|papaya|watermelon|pineapple|orange|apple|grape|strawberry|peach|plum|coconut|guava|pomelo|avocado|kiwi|melon|longan", re.I)),
+    (re.compile(r"라멘|ramen|돈코쓰|tonkotsu", re.I),
+     re.compile(r"라멘|ramen|돈코쓰|tonkotsu|츠케멘|tsukemen", re.I)),
+    (re.compile(r"쌀국수|(?<![가-힣])포 자|Pho Gia|포보|pho bo|pho ga", re.I),
+     re.compile(r"쌀국수|pho|퍼|포보|국수|noodle|면|분", re.I)),
+    (re.compile(r"미술관|박물관|museum|gallery|의사당|parliament|수도원|monastery|전망대|observatory", re.I),
+     re.compile(r"미술관|박물관|museum|gallery|의사당|parliament|수도원|monastery|전망대|observatory|타워|tower|전망|sky|미라클|가든|garden|궁|palace|성|castle", re.I)),
+    (re.compile(r"^(?:공항|airport|\b[A-Z]{3}\b\s*(?:→|to))", re.I),
+     re.compile(r"공항|airport|나리타|하네다|인천|김포|수완나품|돈므앙|노이바이|깜란|타오위안|창이|응우라라이|스키폴|히드로|엘프라트|다빈치|아타튀르크|JFK|라과디아|뉴어크|IST|SAW|DXB|BKK|DMK|HKT|DPS|SGN|HAN|CXR|DAD|SIN|TPE|NRT|HND|KIX|ITM|FUK|ICN|GMP|CDG|ORY|BCN|LHR|LGW|FCO|CIA|LIS|PRG|BUD|AMS|LGA|EWR|CUN|DEL|CAI|RAK|공항철도|공항버스", re.I)),
+    (re.compile(r"센토|온천|spa\b|사우나", re.I),
+     re.compile(r"온천|센토|spa|사우나|목욕|hot ?spring|bath", re.I)),
+    (re.compile(r"케이블카|곤돌라|cable car|gondola", re.I),
+     re.compile(r"케이블카|곤돌라|cable|gondola|로프웨이", re.I)),
+    (re.compile(r"수상인형극|water puppet", re.I),
+     re.compile(r"수상인형극|water puppet|인형극|puppet", re.I)),
+    (re.compile(r"기모노|kimono|다도|tea ceremony", re.I),
+     re.compile(r"기모노|kimono|다도|tea ceremony|유카타|yukata", re.I)),
+    (re.compile(r"(?:흥정|bargain)[^.]*(?:시장|수크|souk|bazaar|market)|(?:시장|수크|souk|bazaar|market)[^.]*(?:흥정|bargain)", re.I),
+     None),   # a market-bargaining line belongs to gift rows, not to a ticket or a bowl of noodles
+    # a convenience-store line is for water, snacks and drinks — not for produce
+    (re.compile(r"7-Eleven이|7-Eleven (is|sells)|편의점 컵커피|편의점 (도시락|오니기리|맥주|생수|컵|과자)", re.I),
+     re.compile(r"생수|물\b|맥주|beer|과자|snack|라면|컵|도시락|bento|오니기리|onigiri|우유|milk|아이스|ice|초콜릿|chocolate|음료|drink|커피|coffee", re.I)),
+]
+
+# A handful of rows where the generic bucket is still the wrong shop or the wrong
+# price. Keyed by (city, item id) so a rename elsewhere cannot move them.
+OVERRIDE = {
+    ("fukuoka", "fukuoka-c043"): ["텐진·하카타 백화점 대여점 3,000~6,000엔, 반납 시간 확인. 다자이후 관광지 대여는 6,000엔+.", "Department-store rental in Tenjin and Hakata is ¥3,000–6,000 with a return time; Dazaifu tourist rentals start at ¥6,000."],
+    ("fukuoka", "fukuoka-c044"): ["하카타·텐진 다도 교실 2,500~5,000엔(1시간). 관광지 체험은 2배.", "Tea-ceremony classes in Hakata and Tenjin are ¥2,500–5,000 an hour; tourist experiences double it."],
+    ("fukuoka", "fuk-ohori"): ["오호리 공원 보트장에서 직접 1,000~1,500엔(30분). 주말은 30분 대기.", "Rent at the Ohori Park boathouse for ¥1,000–1,500 per 30 minutes; weekends queue about 30 minutes."],
+    ("fukuoka", "fukuoka-fuk-umenohana"): ["다자이후 매화원 300엔, 2월 개화. 텐만구 본전 입장은 무료.", "The Dazaifu plum garden is ¥300 and blooms in February; Tenmangu itself is free."],
+    ("fukuoka", "fukuoka-c049"): ["유후인 버스 투어 5,000~7,000엔. 하카타역 버스터미널 발, 온라인 예약이 10~20% 쌉니다.", "Yufuin bus tours run ¥5,000–7,000 from the Hakata bus terminal; online booking is 10–20% less."],
+    ("fukuoka", "fukuoka-fuk-yufuin"): ["유후인 당일 버스 3,000~3,500엔, 하카타역 버스터미널 발. 좌석 지정은 현장 발권.", "The Yufuin day bus is ¥3,000–3,500 from the Hakata bus terminal; seats are sold on the day."],
+    ("fukuoka", "fukuoka-fuk-marinewor"): ["마린월드 2,500엔, 온라인 2,300엔. 하카타역 버스 30분.", "Marine World is ¥2,500 (2,300 online), 30 minutes by bus from Hakata."],
+    ("fukuoka", "fukuoka-c050"): ["팀랩 2,400엔 — 시간 지정 온라인 예약이 필수.", "TeamLab is ¥2,400; a timed online booking is required."],
+    ("hanoi", "han-waterpuppet"): ["탕롱 수상인형극장 매표소 정찰가 150,000~200,000동. 1시간 전 매표, 온라인 대행은 수수료가 붙습니다.", "Thang Long theatre sells at the counter for VND 150,000–200,000; buy an hour ahead, and agent sites add a fee."],
+    ("hanoi", "hanoi-c045"): ["항박·항마 상점가의 포스터 전문점이 정찰. 관광지 노점은 2배.", "Poster shops on Hang Bac and Hang Ma are fixed price; tourist stalls double it."],
+    ("marrakech", "marrakech-c032"): ["자르댕 마조렐 150MAD(공식), 야간 200. 온라인 시간 지정이 필수입니다.", "Jardin Majorelle is 150 MAD official and 200 for the night slot; a timed online ticket is required."],
+    ("bali", "bali-c022"): ["우붓·아융강 래프팅은 투어사 직판 350,000~650,000루피아. 호텔 데스크는 2배.", "Rafting on the Ayung is IDR 350,000–650,000 direct from operators; hotel desks double it."],
+    ("bali", "bali-c084"): ["우붓 요가 스튜디오 1회 150,000~300,000루피아, 5회권이 20% 쌉니다.", "Ubud yoga drop-ins are IDR 150,000–300,000; a five-class pass saves 20%."],
+    ("amsterdam", "amsterdam-c053"): ["GVB 1시간권 3.4유로, 24시간권 9유로. 컨택리스 카드로 개찰구 통과.", "GVB is €3.4 for an hour and €9 for a day; tap a contactless card at the gate."],
+    ("amsterdam", "amsterdam-c051"): ["자전거 투어 2시간 25~35유로, 헬멧 포함. 시내 렌탈은 1일 12~18유로.", "A two-hour bike tour is €25–35 with helmet; shop rental is €12–18 a day."],
+    ("budapest", "budapest-daypass"): ["24시간권 2,500HUF, 72시간권 5,500HUF. BKK 자동판매기·앱 구매.", "A 24-hour pass is 2,500 HUF and 72 hours 5,500; buy at BKK machines or in the app."],
+    ("lisbon", "lisbon-c055"): ["24시간권 6.8유로, 비바 비아지 카드 0.5유로 별도. 지하철·트램·페리 공용.", "A 24-hour pass is €6.8 plus a €0.5 Viva Viagem card; it covers metro, tram and ferries."],
+    ("cancun", "cancun-short2"): ["시내 2km 100~200MXN, 호텔존은 정찰제. 우버·디디가 택시보다 30% 쌉니다.", "Two kilometres downtown is 100–200 MXN; the hotel zone is fixed-rate. Uber and DiDi run 30% under taxis."],
+    ("ho-chi-minh", "ho-chi-minh-c058"): ["수상버스 1A 노선 15,000동, 벤탄→투티엠 30분. 오후 10시 전 막차.", "Water bus 1A costs 15,000 dong, Ben Thanh to Thu Thiem in 30 minutes, last boat before 22:00."],
+    ("istanbul", "istanbul-c031"): ["보스포루스 페리 1회 20~35TL(이스탄불카르트). 관광 유람선은 300~500TL.", "A commuter ferry is 20–35 TL on an Istanbulkart; tourist cruises run 300–500 TL."],
+    ("tokyo", "tokyo-tyo-skyliner"): ["스카이라이너 2,570엔(41분), 나리타 익스프레스 3,250엔. 온라인 할인권이 200엔 쌉니다.", "Skyliner is ¥2,570 (41 min) and the N'EX ¥3,250; online discount tickets save about ¥200."],
+    ("taipei", "taipei-c047"): ["공항 유심 5일 300~600대만달러, 시내 통신사 매장이 100대만달러 쌉니다. eSIM은 도착 전 설치.", "Airport SIMs run NT$300–600 for five days; carrier shops in town are NT$100 cheaper, and an eSIM can be installed before you fly."],
+    ("taipei", "taipei-c055"): ["타이베이 동물원 100대만달러(정찰). 입장권은 현장·이지카드 모두 같습니다.", "Taipei Zoo is NT$100 flat, at the gate or by EasyCard."],
+    ("taipei", "taipei-c058"): ["예류 지질공원 120대만달러 정찰. 버스 1815로 1시간 30분.", "Yehliu geopark is NT$120 flat; bus 1815 takes about 90 minutes."],
+    ("taipei", "tpe-palace"): ["국립고궁박물원 350대만달러, 온라인 예약으로 입장 줄을 줄입니다.", "National Palace Museum is NT$350; booking online cuts the entry queue."],
+    ("taipei", "tpe-101"): ["타이베이101 전망대 600대만달러, 온라인 550. 일몰 시간대는 2주 전 예약.", "Taipei 101 observatory is NT$600 (550 online); book the sunset slot two weeks ahead."],
+    ("taipei", "taipei-tpe-maokong"): ["마오콩 곤돌라 120대만달러 정찰, 월요일 정기 점검 휴무. 수요일 오전이 한산.", "Maokong gondola is NT$120 flat and closes Mondays for maintenance; Wednesday mornings are quiet."],
+    ("taipei", "taipei-c059"): ["핑시 천등 200~400대만달러, 4면 색상별 가격. 기차역 앞 상점이 정찰.", "Pingxi sky lanterns cost NT$200–400 by the number of sides; shops by the station are fixed price."],
+    ("taipei", "taipei-tpe-shifen"): ["스펀 천등 250대만달러(4면). 철길 상점은 정찰, 사진 대행은 별도.", "Shifen lanterns are NT$250 for four sides; track-side shops are fixed price, photo help extra."],
+    ("taipei", "tpe-hotspring"): ["베이터우 개인탕 1시간 500~900대만달러, 주말 1,200. 현장 결제가 대개 쌉니다.", "Beitou private baths are NT$500–900 an hour and 1,200 at weekends; paying on site is usually cheaper."],
+    ("taipei", "taipei-tpe-beitou"): ["베이터우 공립 온천 200~400대만달러(개인탕은 별도). 수건 대여 50대만달러.", "Beitou's public baths are NT$200–400 with private tubs extra; towel rental NT$50."],
+    ("taipei", "taipei-c066"): ["발마사지 60분 600~900대만달러, 시먼딩은 1,200+. 주택가 상점이 30% 쌉니다.", "Foot massage is NT$600–900 an hour, NT$1,200+ in Ximending; residential shops are 30% cheaper."],
+    ("taipei", "tpe-massage"): ["마사지 60분 600~1,000대만달러, 호텔 스파는 1,500+. 주택가 상점이 30% 쌉니다.", "Massage is NT$600–1,000 an hour and 1,500+ in hotel spas; neighbourhood shops are 30% cheaper."],
+    ("taipei", "taipei-c067"): ["차 체험 500~1,200대만달러, 마오콩 찻집은 1인 300대만달러부터. 예약이 확실합니다.", "Tea ceremonies run NT$500–1,200; Maokong teahouses start at NT$300 a head, and booking is safer."],
+    ("taipei", "taipei-c068"): ["야시장 먹방 투어 800~1,500대만달러 — 혼자 다니면 300대만달러면 충분합니다.", "Night-market food tours cost NT$800–1,500, while eating your own way costs about NT$300."],
+    ("rome", "rome-72h"): ["72시간권 18유로, 48시간권 12.5유로. 첫 탑승 때 개시, ATAC 앱·자판기 구매.", "A 72-hour pass is €18 and 48 hours €12.5; it starts at first validation — buy in the ATAC app or machines."],
+    ("rome", "rome-c038"): ["48시간권 12.5유로, 24시간권 7유로. 첫 탑승 때 개시됩니다.", "A 48-hour pass is €12.5 and 24 hours €7; it starts at first validation."],
+    ("rome", "rome-rome-atac"): ["100분권 1.5유로, 지하철 1회 포함. 자판기·탭 결제 모두 같은 값.", "A 100-minute ticket is €1.5 and includes one metro ride; machines and tap-to-pay charge the same."],
+    ("budapest", "budapest-c063"): ["다뉴브 페리(11·12번) 1회 750HUF, BKK 승차권과 별도. 야경은 19시 이후.", "The Danube ferry (lines 11 and 12) is 750 HUF a ride, separate from BKK tickets; go after 19:00 for the lights."],
+    ("da-nang", "dad-hoian-bus"): ["다낭→호이안 셔틀 60,000~120,000동, 다낭 버스터미널 발. 그랩 300,000동대.", "The Da Nang–Hoi An shuttle is VND 60,000–120,000 from the Da Nang bus station; Grab runs about 300,000."],
+    ("delhi", "delhi-c066"): ["2S 기차 뉴델리→아그라 400~700루피, IRCTC 온라인 예약. 당일 표는 매진이 잦습니다.", "A 2S train from New Delhi to Agra is 400–700 rupees, booked on IRCTC; same-day seats often sell out."],
+    ("lisbon", "lisbon-c050"): ["24시간권 6.8유로 + 비바 비아지 카드 0.5유로. 지하철·트램·페리 공용.", "A 24-hour pass is €6.8 plus a €0.5 Viva Viagem card, covering metro, tram and ferries."],
+    ("lisbon", "lisbon-c054"): ["리스본→신트라 기차 왕복 4.8유로(40분), 로시우역 발. 신트라 시내 버스 434번 별도.", "Lisbon to Sintra is €4.8 return (40 min) from Rossio; Sintra bus 434 is separate."],
+    ("taipei", "taipei-c061"): ["타이베이 관광패스 1일 150대만달러부터(3일 700). MRT·버스 무제한, 야시장 할인 없음.", "The Taipei tourist pass starts at NT$150 for one day (700 for three), with unlimited MRT and buses."],
+    ("london", "lon-eye"): ["런던아이 33파운드, 온라인 29. 시간 지정 예약이 줄을 줄입니다.", "The London Eye is £33, or £29 online; a timed slot cuts the queue."],
+    ("budapest", "budapest-c026"): ["국회의사당 투어 12,000HUF(EU 6,000) — 온라인 예약 필수, 여권 지참.", "Parliament tours are 12,000 HUF (6,000 for EU) — book online and bring a passport."],
+    ("lisbon", "lisbon-lis-sintra"): ["페냐궁 20유로, 무어인 성 8유로 — 온라인 시간 지정. 신트라 기차 왕복 5.5유로.", "Pena Palace is €20 and the Moorish Castle €8, both timed online; the Sintra train is €5.5 return."],
+    ("tokyo", "tokyo-c069"): ["하코네 프리패스는 오다큐 역 창구·공식 사이트 정찰. 신주쿠발 로망스카는 별도 예약.", "The Hakone Free Pass is fixed price at Odakyu counters and online; the Romancecar from Shinjuku is booked separately."],
+}
+
+
+def _fits(tip, name, cat):
+    txt = tip[0] + " " + tip[1]
+    for clue, ok in GUARDS:
+        if clue.search(txt):
+            if ok is None:
+                if cat != "gift" and not (cat == "ticket" and re.search(r"투어|tour|사파리|safari", name, re.I)):
+                    return False
+            elif not ok.search(name):
+                return False
+    return True
+
+
+# A local ride/transit line for every city: without it a transport row that the
+# airport rules do not fit would carry no advice at all.
+TAXI = {
+ "bangkok": ["그랩·볼트가 정찰이고 미터 택시는 35밧 시작. BTS·MRT는 17~62밧, 교통카드는 라빗카드.", "Grab and Bolt are fixed price; meter taxis start at 35 baht. BTS/MRT rides are 17–62 baht on a Rabbit card."],
+ "tokyo": ["스이카·파스모 한 장이면 지하철·버스·편의점 결제까지. 택시 기본 500엔, 심야 20% 할증.", "One Suica or PASMO covers subways, buses and stores; taxi flagfall ¥500 with a 20% late-night surcharge."],
+ "osaka": ["오사카 주유패스 1일 3,500엔은 지하철 4회 이상이면 이득. 택시 기본 680엔.", "The Osaka Amazing Pass at ¥3,500 pays off after four subway rides; taxi flagfall is ¥680."],
+ "fukuoka": ["지하철 1일권 640엔은 3회부터 이득. 하야카켄 카드로 지하철·버스 공용.", "The ¥640 subway day pass pays off after three rides; the Hayakaken card covers subway and bus."],
+ "seoul": ["티머니 한 장으로 지하철·버스 환승 할인. 택시 기본 4,800원, 심야 할증 20~40%.", "One T-money card gives the transfer discount across subway and bus; taxi flagfall ₩4,800 with a 20–40% late-night surcharge."],
+ "singapore": ["컨택리스 카드로 MRT·버스 바로 탑승. 관광패스 1일 17S$, 3일 35S$.", "Tap a contactless card on the MRT and buses; the tourist pass is S$17 for one day and S$35 for three."],
+ "bali": ["그랩·고젝이 정찰이고 호객의 절반. 스쿠터는 70,000~120,000루피아/일, 국제면허 필수.", "Grab and Gojek are fixed and half of touts; scooters cost IDR 70,000–120,000 a day with an international licence."],
+ "phuket": ["툭툭은 파통 안에서 200밧부터, 그랩이 30% 쌉니다. 공항버스 100~170밧.", "Tuk-tuks start at 200 baht around Patong and Grab is 30% less; the airport bus is 100–170 baht."],
+ "da-nang": ["그랩이 정찰이고 미터 택시보다 20% 쌉니다. 그랩바이크 20,000~30,000동.", "Grab is fixed and 20% under metered taxis; GrabBike runs VND 20,000–30,000."],
+ "hanoi": ["그랩이 정찰이고 공항버스 86번은 45,000동. 시내버스 7,000동.", "Grab is fixed price, bus 86 to the airport is 45,000 dong, and city buses cost 7,000."],
+ "ho-chi-minh": ["그랩이 정찰, 109번 버스 20,000동. 수상버스 1A는 15,000동.", "Grab is fixed price, bus 109 costs 20,000 dong and water bus 1A 15,000."],
+ "nha-trang": ["그랩이 정찰이고 공항 셔틀 65,000동. 시내버스 8,000동.", "Grab is fixed price, the airport shuttle is 65,000 dong and city buses 8,000."],
+ "taipei": ["이지카드 100대만달러 보증금 + 충전, MRT 25~65대만달러. 택시 기본 85.", "An EasyCard is NT$100 deposit plus top-up; MRT rides are NT$25–65 and taxi flagfall NT$85."],
+ "cairo": ["우버·케림이 정찰, 지하철 8~15 EGP. 택시는 미터 요구.", "Uber and Careem are fixed price, the metro is 8–15 EGP, and in taxis insist on the meter."],
+ "dubai": ["Nol 카드 25AED(잔액 포함)로 메트로·버스·트램. 메트로 1회 3~8AED.", "A Nol card is 25 AED including credit and covers metro, bus and tram; metro rides are 3–8 AED."],
+ "istanbul": ["이스탄불카르트로 지하철·트램·페리 1회 20~35TL. 앱 택시가 미터와 비슷합니다.", "An Istanbulkart covers metro, tram and ferry at 20–35 TL a ride; app taxis track the meter."],
+ "marrakech": ["쁘띠택시 20~40MAD, 타기 전 합의. 시내버스 4~6MAD.", "Petit taxis are 20–40 MAD, agreed before you ride; city buses 4–6 MAD."],
+ "barcelona": ["T-casual 10회권 12.55유로, Hola BCN 48시간 17유로. 택시 기본 2.5유로.", "A T-casual 10-ride card is €12.55 and Hola BCN 48 hours €17; taxi flagfall €2.5."],
+ "paris": ["나비고 이지 1일 12유로, t+ 10장 17.35유로. 택시 기본 4.4유로.", "Navigo Easy is €12 a day and ten t+ tickets €17.35; taxi flagfall €4.4."],
+ "rome": ["100분권 1.5유로, 24시간권 7유로. 택시 기본 3.5유로, 공항 정액 별도.", "A 100-minute ticket is €1.5 and 24 hours €7; taxi flagfall €3.5, with airport flat fares separate."],
+ "lisbon": ["비바 비아지 카드 0.5유로 + 24시간권 6.8유로. 트램 28번은 같은 승차권.", "A Viva Viagem card costs €0.5 and a 24-hour pass €6.8; tram 28 uses the same ticket."],
+ "london": ["컨택리스 카드로 지하철·버스, 하루 상한이 자동 적용. 1회 3파운드.", "Tap a contactless card on the Tube and buses with the daily cap applied automatically; a ride is £3."],
+ "amsterdam": ["GVB 1시간권 3.4유로, 24시간권 9유로. 컨택리스 카드로 개찰구 통과.", "GVB is €3.4 for an hour and €9 for a day; tap a contactless card at the gate."],
+ "prague": ["30분권 39CZK, 24시간권 150CZK, 72시간권 350CZK. 앱·자판기 구매.", "A 30-minute ticket is 39 CZK, 24 hours 150 and 72 hours 350; buy in the app or machines."],
+ "budapest": ["24시간권 2,500HUF, 72시간권 5,500HUF. BKK 앱·자판기 구매.", "A 24-hour pass is 2,500 HUF and 72 hours 5,500; buy in the BKK app or machines."],
+ "new-york": ["OMNY 컨택리스로 지하철·버스 3달러, 주간 상한 34달러. 에어트레인은 별도 8.75달러.", "Tap OMNY for a $3 subway or bus ride with a $34 weekly cap; the AirTrain is $8.75 extra."],
+ "cancun": ["시내버스 12~20MXN, 호텔존 택시는 정찰제. 우버·디디가 30% 쌉니다.", "City buses are 12–20 MXN and hotel-zone taxis charge fixed rates; Uber and DiDi run 30% less."],
+ "delhi": ["델리 메트로 10~60루피, 공항 익스프레스 60루피. 우버·올라가 정찰.", "Delhi Metro rides are 10–60 rupees and the Airport Express 60; Uber and Ola are fixed price."],
+}
+
+
 def pick(text, slug, cat=None):
     """Specific rule first, then the bucket that actually matches the item."""
     import re as _re
+    iid = text.get("id") if isinstance(text, dict) else None
     if isinstance(text, dict):
         name = text.get("n", ["", ""])
         text = (name[0] if name else "") + " " + (name[1] if len(name) > 1 else "")
     if _re.search(r"짐 보관|locker|라운지|lounge|보관함", text, _re.I):
         return None          # a locker has no "where to buy" cheaper — the box would be noise
+    if iid and (slug, iid) in OVERRIDE:
+        return list(OVERRIDE[(slug, iid)])
     out = None
     for pat, ko, en in RULES.get(slug, []):
         try:
-            if _re.search(pat, text, _re.I):
+            if _re.search(pat, text, _re.I) and _fits([ko, en], text, cat):
                 out = [ko, en]
                 break
         except Exception:
@@ -547,8 +681,10 @@ def pick(text, slug, cat=None):
                 out = list(d["snack"]) if d.get("snack") else (list(SNACK[slug]) if slug in SNACK else list(GENERIC_MARKET))
             elif out is None:
                 out = list(GENERIC_MARKET)
-    elif out is None and cat and cat != "taxi" and d.get(cat):
+    elif out is None and cat and d.get(cat):
         out = list(d[cat])
+    if out is None and cat == "taxi" and slug in TAXI:
+        out = list(TAXI[slug])
     # a fruit line never belongs on a cooked dish or a non-fruit good
     if out and _re.search(r"과일|fruit", out[0] + " " + out[1], _re.I) and not is_fruit:
         out = list(d["snack"]) if d.get("snack") else (list(SNACK[slug]) if slug in SNACK else list(GENERIC_MARKET))

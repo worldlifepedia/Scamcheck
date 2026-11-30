@@ -789,8 +789,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -862,8 +862,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -899,8 +899,8 @@
     "Per 100 g"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "cheese",
@@ -977,8 +977,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1014,8 +1014,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1051,8 +1051,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1088,8 +1088,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1125,8 +1125,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1162,8 +1162,8 @@
     "Per 100 g"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1235,8 +1235,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1272,8 +1272,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1309,8 +1309,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1346,8 +1346,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1894,8 +1894,8 @@
     "Jeneber"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     5.0,
@@ -1931,8 +1931,8 @@
     "Craft beer"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     6.0,
@@ -2007,8 +2007,8 @@
     "Heineken draft"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     5.0,
@@ -4167,8 +4167,8 @@
     "Chains: FEBO's wall-mounted croquettes at €2–3 are fast and cheap with average taste; Albert Heijn sandwiches €3."
    ],
    [
-    "아침은 알버트 하인 빵+치즈 4유로. 커피는 카페 2.5~3.5유로(커피숍 아님).",
-    "Breakfast: Albert Heijn bread and cheese €4; coffee at a café €2.5–3.5 (not a coffeeshop)."
+    "아침은 알버트 하인 빵+치즈 4유로. 커피는 일반 카페 2.5~3.5유로(커피숍은 대마 판매점).",
+    "Breakfast: Albert Heijn bread and cheese at about €4. Coffee in a normal cafe is €2.5–3.5; a coffeeshop sells cannabis, not coffee."
    ]
   ],
   "photo": [

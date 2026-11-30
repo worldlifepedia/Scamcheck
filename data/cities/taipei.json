@@ -456,8 +456,8 @@
    "c": "taxi",
    "ic": "train",
    "n": [
-    "공항 MRT → 타이베이역 택시",
-    "Airport MRT taxi"
+    "공항 MRT → 타이베이역",
+    "Airport MRT to Taipei Main"
    ],
    "s": [
     "1인, 35분",
@@ -852,8 +852,8 @@
     "Wax apple, 1 kg"
    ],
    "s": [
-    "과일 노점",
-    "Fruit stall"
+    "과일 노점, 12~2월 제철",
+    "Fruit stall, best Dec–Feb"
    ],
    "f": [
     100.0,
@@ -984,8 +984,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1099,8 +1099,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1136,8 +1136,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1507,8 +1507,8 @@
     "Taiwan whisky"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "바·펍",
+    "Bar / pub"
    ],
    "f": [
     250.0,
@@ -1531,44 +1531,6 @@
    "wt": [
     "야시장·로컬 식당이 관광지보다 30% 쌉니다.",
     "Night markets and local diners are 30% under tourist spots."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "taipei-c003",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "딤섬 4종",
-    "Dim sum, 4"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    220.0,
-    400.0
-   ],
-   "cau": 620.0,
-   "rip": 920.0,
-   "tg": [
-    "1인분",
-    "Per person"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "im": "dimsum",
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "스린야시장 지파이 80~100대만달러, 딤섬 전문점(딘타이펑) 200~300. 야시장이 30% 쌉니다.",
-    "Shilin night market chicken cutlet NT$80–100; Din Tai Fung dim sum NT$200–300. Night markets are 30% cheaper."
    ],
    "v5": 1,
    "ph": []
@@ -1785,8 +1747,8 @@
     "Per person"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "icecream",
@@ -1805,7 +1767,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "마수 3개",
+    "모찌(마슈) 3개",
     "Mochi, 3"
    ],
    "s": [
@@ -1823,8 +1785,8 @@
     "3 pcs"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1898,7 +1860,7 @@
    ],
    "tp": [
     "편의점 커피가 반값",
-    "Konbini coffee is half price"
+    "Convenience-store coffee is half price"
    ],
    "si": 0,
    "im": "coffee",
@@ -1973,8 +1935,8 @@
     "Per bag"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "tempura",
@@ -2105,8 +2067,8 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "주러우즈",
-    "Zhurou zhi"
+    "주러우쯔(돼지고기 육포) 1장",
+    "Zhurou zhi pork jerky"
    ],
    "s": [
     "길거리·노점",
@@ -2123,8 +2085,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2184,8 +2146,8 @@
     "Kaoliang"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "바·펍",
+    "Bar / pub"
    ],
    "f": [
     80.0,
@@ -2251,43 +2213,6 @@
    "ph": []
   },
   {
-   "id": "taipei-c013",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "대장포소장",
-    "Taiwanese sausage in rice"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    70.0,
-    110.0
-   ],
-   "cau": 170.0,
-   "rip": 253.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
-    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "taipei-c022",
    "c": "dining",
    "ic": "food",
@@ -2310,8 +2235,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2574,8 +2499,8 @@
     "2 pcs"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "cake",
@@ -2594,7 +2519,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "아쭝 미엔셴",
+    "아종 면선",
     "Ay-Chung vermicelli"
    ],
    "s": [
@@ -2656,44 +2581,6 @@
    "si": 0,
    "im": "noodle",
    "vl": "street",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "야시장·로컬 식당이 관광지보다 30% 쌉니다.",
-    "Night markets and local diners are 30% under tourist spots."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "taipei-tpe-braised",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "지루판 1그릇",
-    "Braised pork rice"
-   ],
-   "s": [
-    "식당 · 1그릇",
-    "Shop · bowl"
-   ],
-   "f": [
-    50.0,
-    80.0
-   ],
-   "cau": 124.0,
-   "rip": 184.0,
-   "tg": [
-    "정찰제",
-    "Fixed"
-   ],
-   "tp": [
-    "작은 그릇, 2그릇이 보통",
-    "Small bowls — order two"
-   ],
-   "si": 0,
-   "im": "luroufan",
-   "vl": "local",
    "ng": 0,
    "fixed": 0,
    "wt": [
@@ -2802,8 +2689,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "cake",
@@ -2992,43 +2879,6 @@
    "tp": [
     "깨지기 쉬움",
     "Fragile — wrap well"
-   ],
-   "si": 0,
-   "im": "tea",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "치아더·이지팡이 파인애플케이크 정찰(300~400대만달러). 관광지 노점은 2배. 우롱차는 마오콩 찻집이 샘플 제공.",
-    "Chia Te and EasyPang sell fixed-price pineapple cakes (NT$300–400); tourist stalls double it. Maokong tea houses offer samples."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "taipei-tpe-oolong",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "우롱차 150g",
-    "Oolong tea, 150 g"
-   ],
-   "s": [
-    "차 상점",
-    "Tea shop"
-   ],
-   "f": [
-    500.0,
-    1200.0
-   ],
-   "cau": 1860.0,
-   "rip": 2760.0,
-   "tg": [
-    "정찰제",
-    "Fixed"
-   ],
-   "tp": [
-    "시음 가능",
-    "You can taste"
    ],
    "si": 0,
    "im": "tea",
@@ -3298,42 +3148,6 @@
     "Chia Te and EasyPang are fixed; tourist stalls double it."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "taipei-c037",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "마수 기념품",
-    "Mochi gift box"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    250.0,
-    500.0
-   ],
-   "cau": 775.0,
-   "rip": 1150.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "치아더·이지팡이 파인애플케이크 정찰(300~400대만달러). 관광지 노점은 2배. 우롱차는 마오콩 찻집이 샘플 제공.",
-    "Chia Te and EasyPang sell fixed-price pineapple cakes (NT$300–400); tourist stalls double it. Maokong tea houses offer samples."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -4045,7 +3859,7 @@
    "c": "ticket",
    "ic": "massage",
    "n": [
-    "온천 개인탕 1시간",
+    "베이터우 온천 개인탕 1시간",
     "Private hot spring, 1 h"
    ],
    "s": [
@@ -4146,42 +3960,6 @@
     "NT$550 online versus 600 at the gate."
    ],
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "taipei-tpe-beitou",
-   "c": "ticket",
-   "ic": "massage",
-   "n": [
-    "베이터우 온천",
-    "Beitou hot spring"
-   ],
-   "s": [
-    "1인",
-    "Per person"
-   ],
-   "f": [
-    200.0,
-    400.0
-   ],
-   "cau": 620.0,
-   "rip": 920.0,
-   "tg": [
-    "정찰제",
-    "Fixed"
-   ],
-   "tp": [
-    "공공 온천이 저렴",
-    "Public baths are cheapest"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "온라인 550대만달러, 현장 600.",
-    "NT$550 online versus 600 at the gate."
-   ],
-   "v4": 1,
    "ph": []
   },
   {
@@ -4456,8 +4234,8 @@
   ],
   "night": [
    [
-    "스린 야시장(22시까지): 닭튀김·오이오믈렛. 라오허는 관광객 적고 현지인 많음",
-    "Shilin night market until 22:00 for fried chicken and oyster omelette; Raohe is more local"
+    "스린 야시장(22시까지): 닭튀김·굴 오믈렛(어아지엔). 라오허는 관광객 적고 현지인 많음",
+    "Shilin night market until 22:00 for fried chicken and oyster omelette (oa-tsian); Raohe is more local"
    ],
    [
     "신이 루프탑 바는 드레스코드 확인",
@@ -4512,8 +4290,8 @@
      "Tickets"
     ],
     "b": [
-     "101 전망대·고궁박물원은 온라인 예약이 입장 줄을 줄임. 마오콩 곤돌라 수요일 휴무",
-     "Book 101 and the Palace Museum online to skip queues; Maokong gondola closes Mondays"
+     "101 전망대·고궁박물원은 온라인 예약이 입장 줄을 줄임. 마오콩 곤돌라는 월요일 정기 점검 휴무",
+     "Book 101 and the Palace Museum online to skip queues; Maokong gondola closes Mondays for maintenance"
     ],
     "link": "se3"
    },
@@ -4603,8 +4381,8 @@
   ],
   "arrive": [
    [
-    "타오위안공항: MRT 공항선 150대만달러(35분, 06:00~23:00) → 타이베이역. 국광버스 125대만달러.",
-    "Taoyuan Airport: MRT airport line NT$150 (35 min, 06:00–23:00) to Taipei Main; the Kuo-Kuang bus is NT$125."
+    "타오위안공항: MRT 공항선 160대만달러(급행 35~40분·완행 50분, 06:00~23:00) → 타이베이역. 국광버스 125대만달러.",
+    "Taoyuan Airport: MRT airport line NT$160 (35–40 min express, 50 min all-stops, 06:00–23:00) to Taipei Main; the Kuo-Kuang bus is NT$125."
    ],
    [
     "MRT 막차 24:00 전후. 이후는 공항버스(24시간) 또는 택시 1,000~1,300대만달러.",
@@ -4643,8 +4421,8 @@
     "The Xiangshan (Elephant Mountain) trail is free — 20 minutes up for the 101 panorama; arrive 40 minutes before sunset."
    ],
    [
-    "타이베이101 전망대 600대만달러(온라인 550), 89층. 대안은 먼산 호텔 바(1잔 400)에서 무료 전망.",
-    "Taipei 101's observatory is NT$600 (NT$550 online) on floor 89; a drink at a Maokong or hotel bar gives the view for NT$400."
+    "타이베이101 전망대 600대만달러(온라인 550), 89층. 대안은 마오콩 찻집이나 호텔 바(1잔 400)에서 같은 야경.",
+    "Taipei 101's observatory is NT$600 (NT$550 online) on floor 89; a drink at a Maokong teahouse or a hotel bar gives the same view for NT$400."
    ],
    [
     "예류·주펀은 오전 10시 전이 한산. 주펀 석등은 18:30 점등 직후가 가장 예쁩니다.",
@@ -4682,8 +4460,8 @@
  },
  "guide": {
   "air": [
-   "타오위안공항: 공항 MRT 160NT(50분), 국광버스 125NT.",
-   "Taoyuan Airport: Airport MRT NT$160 (50 min), Kuo-Kuang bus NT$125."
+   "타오위안공항: 공항 MRT 160NT(급행 35~40분·완행 50분), 국광버스 125NT.",
+   "Taoyuan Airport: Airport MRT NT$160 (35–40 min express, 50 min all-stops), Kuo-Kuang bus NT$125."
   ],
   "tip": [
    "팁 없음. 레스토랑은 서비스차지 10%.",

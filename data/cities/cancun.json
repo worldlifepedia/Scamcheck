@@ -21,10 +21,10 @@
   "Airport taxis are zone-priced and prepaid at the counter — never haggle outside"
  ],
  "safety": {
-  "level": "양호",
+  "level": "보통",
   "note": [
-   "관광지 바가지와 젯스키·렌터카 보증금 분쟁. 밤에는 5th Ave 중심으로.",
-   "Overcharging and jetski/rental deposit disputes. Stay on 5th Ave at night."
+   "관광지 바가지와 젯스키·렌터카 보증금 분쟁이 실제 문제. 밤에는 호텔존 중심가(쿠쿨칸 대로)를 벗어나지 마세요.",
+   "Overcharging and jetski or rental-car deposit disputes are the real problems. At night stay on the hotel-zone strip (Boulevard Kukulcán)."
   ],
   "methods": [
    {
@@ -244,11 +244,11 @@
     "Per car, by zone"
    ],
    "f": [
-    600,
+    800,
     1200
    ],
    "cau": 1500,
-   "rip": 1900,
+   "rip": 2000,
    "tg": [
     "카운터 선불",
     "Prepay at the counter"
@@ -300,42 +300,6 @@
    "si": 0,
    "ng": 0,
    "fixed": 0,
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "cancun-c035",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "공항 택시",
-    "Airport taxi"
-   ],
-   "s": [
-    "공항",
-    "Airport"
-   ],
-   "f": [
-    400.0,
-    600.0
-   ],
-   "cau": 930.0,
-   "rip": 1380.0,
-   "tg": [
-    "편도",
-    "One way"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "공항→호텔존 ADO 버스 150MXN, 공항 셔틀 250~400, 택시 800+. 호텔존 택시는 정찰제(200~300MXN).",
-    "Airport to hotel zone: ADO bus 150 MXN, shuttle 250–400, taxi 800+. Hotel-zone taxis use fixed rates (200–300)."
-   ],
    "v5": 1,
    "ph": []
   },
@@ -404,41 +368,6 @@
    "ph": []
   },
   {
-   "id": "cun-ado",
-   "c": "taxi",
-   "ic": "bus",
-   "n": [
-    "ADO 버스 → 시내",
-    "ADO bus to downtown"
-   ],
-   "s": [
-    "1인",
-    "Per person"
-   ],
-   "f": [
-    250,
-    400
-   ],
-   "cau": 500,
-   "rip": 650,
-   "tg": [
-    "250~400",
-    "250–400"
-   ],
-   "tp": [
-    "터미널에서 탑승",
-    "Departs from the terminal"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "공항→호텔존 ADO 버스 150MXN, 공항 셔틀 250~400, 택시 800+. 호텔존 택시는 정찰제(200~300MXN).",
-    "Airport to hotel zone: ADO bus 150 MXN, shuttle 250–400, taxi 800+. Hotel-zone taxis use fixed rates (200–300)."
-   ],
-   "ph": []
-  },
-  {
    "id": "cun-taxi-city",
    "c": "taxi",
    "ic": "taxi",
@@ -474,42 +403,6 @@
    "ph": []
   },
   {
-   "id": "cancun-airbus",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "공항버스·공항철도 1인",
-    "Airport bus or train, per person"
-   ],
-   "s": [
-    "공항 → 시내",
-    "Airport → city"
-   ],
-   "f": [
-    250,
-    400
-   ],
-   "cau": 640.0,
-   "rip": 840.0,
-   "tg": [
-    "고정 요금",
-    "Fixed fare"
-   ],
-   "tp": [
-    "공식 매표소·기계에서 산다.",
-    "Buy at the official counter or machine."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "공항→호텔존 ADO 버스 150MXN, 공항 셔틀 250~400, 택시 800+. 호텔존 택시는 정찰제(200~300MXN).",
-    "Airport to hotel zone: ADO bus 150 MXN, shuttle 250–400, taxi 800+. Hotel-zone taxis use fixed rates (200–300)."
-   ],
-   "std": 1,
-   "ph": []
-  },
-  {
    "id": "cancun-can-taxis",
    "c": "taxi",
    "ic": "taxi",
@@ -522,11 +415,11 @@
     "One ride"
    ],
    "f": [
-    250.0,
-    400.0
+    250,
+    400
    ],
-   "cau": 620.0,
-   "rip": 920.0,
+   "cau": 500,
+   "rip": 700,
    "tg": [
     "흥정 가능",
     "Negotiable"
@@ -617,42 +510,6 @@
    "ph": []
   },
   {
-   "id": "cancun-daypass",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "교통 1일권",
-    "Transit day pass"
-   ],
-   "s": [
-    "1일 무제한",
-    "Unlimited 1 day"
-   ],
-   "f": [
-    100,
-    200
-   ],
-   "cau": 300.0,
-   "rip": 380.0,
-   "tg": [
-    "3회 이상이면 이득",
-    "Worth it at 3+ rides"
-   ],
-   "tp": [
-    "1일 3회 이상 타면 이득.",
-    "Buy it if you ride three times or more."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "공항→호텔존 ADO 버스 150MXN, 공항 셔틀 250~400, 택시 800+. 호텔존 택시는 정찰제(200~300MXN).",
-    "Airport to hotel zone: ADO bus 150 MXN, shuttle 250–400, taxi 800+. Hotel-zone taxis use fixed rates (200–300)."
-   ],
-   "std": 1,
-   "ph": []
-  },
-  {
    "id": "cancun-short2",
    "c": "taxi",
    "ic": "taxi",
@@ -729,40 +586,38 @@
    "std": 1
   },
   {
-   "id": "cancun-can-adobus",
+   "id": "cun-ado",
    "c": "taxi",
    "ic": "bus",
    "n": [
-    "공항 ADO 버스",
-    "ADO airport bus"
+    "ADO 버스 → 시내",
+    "ADO bus to downtown"
    ],
    "s": [
     "1인",
     "Per person"
    ],
    "f": [
-    130.0,
-    130.0
+    130,
+    130
    ],
-   "cau": 130.0,
-   "rip": 130.0,
+   "cau": 130,
+   "rip": 130,
    "tg": [
-    "정찰제",
-    "Fixed"
+    "250~400",
+    "250–400"
    ],
    "tp": [
-    "호텔존 정류장 확인",
-    "Check the Hotel Zone stop"
+    "터미널에서 탑승",
+    "Departs from the terminal"
    ],
    "si": 0,
-   "im": "bus",
    "ng": 0,
-   "fixed": 1,
+   "fixed": 0,
    "wt": [
     "공항→호텔존 ADO 버스 150MXN, 공항 셔틀 250~400, 택시 800+. 호텔존 택시는 정찰제(200~300MXN).",
     "Airport to hotel zone: ADO bus 150 MXN, shuttle 250–400, taxi 800+. Hotel-zone taxis use fixed rates (200–300)."
    ],
-   "v4": 1,
    "ph": []
   },
   {
@@ -802,42 +657,6 @@
    "ph": []
   },
   {
-   "id": "cancun-transit",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "지하철·버스 1회",
-    "Metro or bus, one ride"
-   ],
-   "s": [
-    "교통카드 기준",
-    "With transit card"
-   ],
-   "f": [
-    10,
-    15
-   ],
-   "cau": 27.0,
-   "rip": 36.0,
-   "tg": [
-    "교통카드",
-    "Transit card"
-   ],
-   "tp": [
-    "현금 승차는 더 비싸다.",
-    "Cash fares cost more."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "공항→호텔존 ADO 버스 150MXN, 공항 셔틀 250~400, 택시 800+. 호텔존 택시는 정찰제(200~300MXN).",
-    "Airport to hotel zone: ADO bus 150 MXN, shuttle 250–400, taxi 800+. Hotel-zone taxis use fixed rates (200–300)."
-   ],
-   "std": 1,
-   "ph": []
-  },
-  {
    "id": "cancun-c021",
    "c": "fruit",
    "ic": "food",
@@ -860,8 +679,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -897,8 +716,8 @@
     "3 pcs"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -934,8 +753,8 @@
     "3 pcs"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -971,8 +790,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1008,8 +827,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "mango",
@@ -1046,8 +865,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1083,8 +902,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "coconut",
@@ -1197,8 +1016,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "mango",
@@ -1235,8 +1054,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "papaya",
@@ -1273,8 +1092,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "banana",
@@ -1311,8 +1130,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "watermelon",
@@ -1890,14 +1709,14 @@
   {
    "id": "cancun-c018",
    "c": "dining",
-   "ic": "food",
+   "ic": "beer",
    "n": [
     "메스칼 1잔",
     "Mezcal"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "칸티나·바",
+    "Cantina / bar"
    ],
    "f": [
     120.0,
@@ -2001,14 +1820,14 @@
   {
    "id": "cancun-c015",
    "c": "dining",
-   "ic": "food",
+   "ic": "beer",
    "n": [
     "마르가리타",
     "Margarita"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "칸티나·바",
+    "Cantina / bar"
    ],
    "f": [
     120.0,
@@ -2095,8 +1914,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2132,8 +1951,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2224,14 +2043,14 @@
   {
    "id": "cancun-c016",
    "c": "dining",
-   "ic": "food",
+   "ic": "beer",
    "n": [
     "미첼라다",
     "Michelada"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "칸티나·바",
+    "Cantina / bar"
    ],
    "f": [
     80.0,
@@ -2281,8 +2100,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "churros",
@@ -2359,8 +2178,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2396,8 +2215,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2451,14 +2270,14 @@
   {
    "id": "cancun-c017",
    "c": "dining",
-   "ic": "food",
+   "ic": "beer",
    "n": [
     "세르베사",
     "Cerveza"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "칸티나·바",
+    "Cantina / bar"
    ],
    "f": [
     40.0,
@@ -2560,43 +2379,6 @@
    "ph": []
   },
   {
-   "id": "cun-beer",
-   "c": "dining",
-   "ic": "beer",
-   "n": [
-    "맥주 1병",
-    "Beer"
-   ],
-   "s": [
-    "마트·바",
-    "Mart / bar"
-   ],
-   "f": [
-    30,
-    60
-   ],
-   "cau": 85,
-   "rip": 120,
-   "tg": [
-    "30~60",
-    "30–60"
-   ],
-   "tp": [
-    "바 70",
-    "Bars 70"
-   ],
-   "si": 1,
-   "im": "beer",
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "슈퍼 맥주 25~35MXN, 바 60~90. 호텔 미니바 3배.",
-    "Supermarket beer 25–35 MXN, bars 60–90; hotel minibars triple it."
-   ],
-   "ph": []
-  },
-  {
    "id": "cun-coco",
    "c": "dining",
    "ic": "food",
@@ -2659,7 +2441,7 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "honey",
+   "im": "juice",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -3059,8 +2841,8 @@
    "cau": 930.0,
    "rip": 1380.0,
    "tg": [
-    "정찰제",
-    "Fixed"
+    "1병",
+    "Per bottle"
    ],
    "tp": [
     "액체류는 위탁",
@@ -3068,7 +2850,7 @@
    ],
    "si": 0,
    "im": "sake",
-   "ng": 1,
+   "ng": 0,
    "fixed": 0,
    "wt": [
     "시내 시장(메르카도 23·28)이 호텔존 상점의 절반. 테킬라는 슈퍼(체드라우이)가 정찰.",
@@ -3082,8 +2864,8 @@
    "c": "gift",
    "ic": "gift",
    "n": [
-    "울라마 목공예",
-    "Wood carving"
+    "올리날라 칠기 목공예",
+    "Olinalá lacquer woodcraft"
    ],
    "s": [
     "상점·기념품",
@@ -3439,43 +3221,6 @@
     "Downtown markets (23, 28) are half of hotel-zone shops; tequila is fixed-price at Chedraui."
    ],
    "std": 1,
-   "ph": []
-  },
-  {
-   "id": "cancun-c030",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "자석",
-    "Magnet"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    40.0,
-    80.0
-   ],
-   "cau": 124.0,
-   "rip": 184.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "magnet",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "시내 시장(메르카도 23·28)이 호텔존 상점의 절반. 테킬라는 슈퍼(체드라우이)가 정찰.",
-    "Downtown markets (23, 28) are half of hotel-zone shops; tequila is fixed-price at Chedraui."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -3879,42 +3624,6 @@
     "Online tickets save 15%."
    ],
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "cancun-can-chichen",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "치첸이트사 투어",
-    "Chichen Itza tour"
-   ],
-   "s": [
-    "1인",
-    "Per person"
-   ],
-   "f": [
-    900.0,
-    1400.0
-   ],
-   "cau": 2170.0,
-   "rip": 3220.0,
-   "tg": [
-    "정찰제",
-    "Fixed"
-   ],
-   "tp": [
-    "입장료 포함 확인",
-    "Check the entry fee is included"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "치첸이차 614MXN(온라인 550), 세노테 투어 1,200~1,800MXN. 온라인 예약이 15% 쌉니다.",
-    "Chichén Itzá 614 MXN (550 online); cenote tours 1,200–1,800. Online saves 15%."
-   ],
-   "v4": 1,
    "ph": []
   },
   {

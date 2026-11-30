@@ -169,7 +169,7 @@
   {
    "id": "meter",
    "loc": "شغّل العداد لو سمحت",
-   "rom": "shaghghil el-3addad law samaht",
+   "rom": "shaghghil el-addad law samaht",
    "kr": "솨갈 엘앋다드 로 삼핫",
    "ko": "미터기 켜 주세요",
    "en": "Please turn on the meter"
@@ -185,7 +185,7 @@
   {
    "id": "cheap",
    "loc": "ينفع أقل؟",
-   "rom": "yenfa3 aqall?",
+   "rom": "yenfa aqall?",
    "kr": "옌파 아칼",
    "ko": "조금 깎아 주세요",
    "en": "Can you lower it?"
@@ -346,8 +346,8 @@
    "c": "taxi",
    "ic": "taxi",
    "n": [
-    "앱 택시 5km",
-    "Ride-hail, 5 km"
+    "앱 택시 5km(우버·케림)",
+    "Ride-hail 5 km, Uber/Careem"
    ],
    "s": [
     "우버·케림",
@@ -448,38 +448,6 @@
    "ng": 0,
    "fixed": 0,
    "std": 1
-  },
-  {
-   "id": "dubai-c076",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "그랩 5km",
-    "Careem, 5 km"
-   ],
-   "s": [
-    "택시",
-    "Taxi"
-   ],
-   "f": [
-    20.0,
-    35.0
-   ],
-   "cau": 54.0,
-   "rip": 80.0,
-   "tg": [
-    "편도",
-    "One way"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "v5": 1,
-   "ph": []
   },
   {
    "id": "dubai-daypass",
@@ -693,38 +661,6 @@
    "ph": []
   },
   {
-   "id": "dubai-c004",
-   "c": "taxi",
-   "ic": "boat",
-   "n": [
-    "아브라 보트",
-    "Abra ride"
-   ],
-   "s": [
-    "대중교통",
-    "Public transport"
-   ],
-   "f": [
-    2.0,
-    3.0
-   ],
-   "cau": 5.0,
-   "rip": 7.0,
-   "tg": [
-    "1회",
-    "One ride"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "dxb-abra",
    "c": "taxi",
    "ic": "boat",
@@ -756,43 +692,6 @@
    "ph": []
   },
   {
-   "id": "dubai-c090",
-   "c": "taxi",
-   "ic": "boat",
-   "n": [
-    "아브라 수상택시",
-    "Abra water taxi"
-   ],
-   "s": [
-    "대중교통",
-    "Public transport"
-   ],
-   "f": [
-    2.0,
-    2.0
-   ],
-   "cau": 2.0,
-   "rip": 2.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "im": "water",
-   "ng": 0,
-   "fixed": 1,
-   "wt": [
-    "공항→시내 지하철 8AED(30분), 택시 60~80AED. NOL 카드 25AED(잔액 포함).",
-    "Airport to town: metro 8 AED (30 min), taxi 60–80. A NOL card is 25 AED including credit."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "dubai-c024",
    "c": "fruit",
    "ic": "food",
@@ -815,8 +714,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -852,8 +751,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -889,8 +788,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -926,8 +825,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -963,8 +862,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1000,8 +899,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1037,8 +936,8 @@
     "3 pcs"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1074,8 +973,8 @@
     "3 pcs"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1111,8 +1010,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1430,7 +1329,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "맥부스",
+    "마치부스",
     "Machboos"
    ],
    "s": [
@@ -1514,43 +1413,6 @@
    ],
    "f": [
     40.0,
-    70.0
-   ],
-   "cau": 108.0,
-   "rip": 161.0,
-   "tg": [
-    "1인분",
-    "Per person"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "카라마·데이라 로컬 식당이 몰 푸드코트보다 쌉니다.",
-    "Karama and Deira locals undercut mall food courts."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "dubai-c022",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "맛부스 램",
-    "Lamb machboos"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    45.0,
     70.0
    ],
    "cau": 108.0,
@@ -1932,8 +1794,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "icecream",
@@ -1970,8 +1832,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "rice",
@@ -2065,7 +1927,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "카막? no",
+    "카막(낙타 우유)",
     "Camel milk"
    ],
    "s": [
@@ -2205,44 +2067,6 @@
    "wt": [
     "카라마·데이라 로컬 식당이 몰 푸드코트보다 쌉니다.",
     "Karama and Deira locals undercut mall food courts."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "dubai-c062",
-   "c": "dining",
-   "ic": "coffee",
-   "n": [
-    "아랍 커피",
-    "Arabic coffee"
-   ],
-   "s": [
-    "카페",
-    "Cafe"
-   ],
-   "f": [
-    10.0,
-    20.0
-   ],
-   "cau": 31.0,
-   "rip": 46.0,
-   "tg": [
-    "1잔",
-    "Per cup"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "im": "coffee",
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "카페 15~22AED, 몰 25~30. 편의점 커피 8AED. 아랍식 카르다멈 커피 3~5AED.",
-    "Cafes 15–22 AED, malls 25–30; convenience coffee 8. Arabic qahwa with cardamom 3–5."
    ],
    "v5": 1,
    "ph": []
@@ -2396,47 +2220,11 @@
    "ph": []
   },
   {
-   "id": "dubai-c010",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "금 시장 1g",
-    "Gold souk, 1 g"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    320.0,
-    360.0
-   ],
-   "cau": 558.0,
-   "rip": 828.0,
-   "tg": [
-    "1g",
-    "Per gram"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "골드 수크가 국제 시세+수공임(8~15%). 몰 매장은 20%+ 비쌉니다. 무게·순도 확인 후 흥정.",
-    "Gold Souk prices at international rate plus 8–15% making; mall shops add 20%+. Check weight and purity, then bargain."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "dxb-gold",
    "c": "gift",
    "ic": "gift",
    "n": [
-    "금 1g",
+    "금 1g(수크 시세)",
     "Gold, 1 g"
    ],
    "s": [
@@ -2725,43 +2513,6 @@
     "Gold and Spice souks are 30% under malls."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "dubai-c035",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "부쿠르",
-    "Bukhoor incense"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    40.0,
-    120.0
-   ],
-   "cau": 186.0,
-   "rip": 276.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "incense",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "골드·스파이스 수크가 몰보다 30% 쌉니다.",
-    "Gold and Spice souks are 30% under malls."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -3168,43 +2919,6 @@
    "ph": []
   },
   {
-   "id": "dubai-c064",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "데이트 500g",
-    "Dates, 500 g"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    20.0,
-    40.0
-   ],
-   "cau": 62.0,
-   "rip": 92.0,
-   "tg": [
-    "500g",
-    "Per 500 g"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "dates",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "골드 수크·스파이스 수크가 몰보다 30% 쌉니다. 공항 면세는 1.2배. 대추야자는 슈퍼가 신선.",
-    "Gold and Spice souks are 30% under malls; the airport is 1.2×. Supermarket dates are fresher."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "dubai-saffron",
    "c": "gift",
    "ic": "gift",
@@ -3313,43 +3027,6 @@
     "Gold and Spice souks are 30% under malls."
    ],
    "std": 1,
-   "ph": []
-  },
-  {
-   "id": "dubai-c069",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "자석",
-    "Magnet"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    10.0,
-    20.0
-   ],
-   "cau": 31.0,
-   "rip": 46.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "magnet",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "골드·스파이스 수크가 몰보다 30% 쌉니다.",
-    "Gold and Spice souks are 30% under malls."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -3591,8 +3268,8 @@
     "Check inclusions"
    ],
    "tp": [
-    "픽업·BBQ 포함인지",
-    "Pickup and BBQ included?"
+    "픽업·바비큐 포함 여부 확인",
+    "Confirm pickup and BBQ are included"
    ],
    "si": 0,
    "ng": 0,
@@ -3606,42 +3283,6 @@
     "추가금 폭탄",
     "Extras add up"
    ]
-  },
-  {
-   "id": "dubai-dub-desert",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "사막 투어 (4WD)",
-    "Desert safari, 4WD"
-   ],
-   "s": [
-    "1인",
-    "Per person"
-   ],
-   "f": [
-    150.0,
-    250.0
-   ],
-   "cau": 388.0,
-   "rip": 575.0,
-   "tg": [
-    "정찰제",
-    "Fixed"
-   ],
-   "tp": [
-    "픽업 포함 확인",
-    "Check hotel pickup"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "부르즈 할리파 149AED(온라인 139), 사막 투어 150~250AED. 온라인 예약이 15% 쌉니다.",
-    "Burj Khalifa 149 AED (139 online); desert safari 150–250. Online booking saves 15%."
-   ],
-   "v4": 1,
-   "ph": []
   },
   {
    "id": "dubai-c047",
@@ -3782,79 +3423,6 @@
    "si": 0,
    "im": "cruise",
    "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "온라인 예약이 15% 쌉니다.",
-    "Online booking saves 15%."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "dubai-c077",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "부르즈 칼리파 124층",
-    "Burj Khalifa 124F"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    169.0,
-    200.0
-   ],
-   "cau": 310.0,
-   "rip": 460.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "부르즈 할리파 149AED(온라인 139), 사막 투어 150~250AED. 온라인 예약이 15% 쌉니다.",
-    "Burj Khalifa 149 AED (139 online); desert safari 150–250. Online booking saves 15%."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "dubai-c012",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "데즈 아프리카 수족관",
-    "Dubai Aquarium"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    120.0,
-    180.0
-   ],
-   "cau": 279.0,
-   "rip": 414.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "im": "aquarium",
-   "ng": 0,
    "fixed": 0,
    "wt": [
     "온라인 예약이 15% 쌉니다.",
@@ -4125,12 +3693,12 @@
     "Dubai Museum"
    ],
    "s": [
-    "관광지",
-    "At the sights"
+    "재개관 준비 중",
+    "Closed for renovation"
    ],
    "f": [
-    3.0,
-    3.0
+    3,
+    3
    ],
    "cau": 3.0,
    "rip": 3.0,
@@ -4139,8 +3707,8 @@
     "Per person"
    ],
    "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
+    "방문 전 공식 사이트 확인",
+    "Check the official site before going"
    ],
    "si": 0,
    "im": "water",
@@ -4227,8 +3795,8 @@
      "Burj Khalifa"
     ],
     "b": [
-     "124층 169 AED부터, 일몰 시간대는 2배 — 온라인 예약",
-     "From 169 AED for floor 124; sunset slots cost double — book online"
+     "124층 169 AED부터(온라인 149), 일몰 시간대는 2배 — 온라인 예약",
+     "From 169 AED for floor 124 (149 online); sunset slots cost double — book online"
     ],
     "link": "se3"
    },
@@ -4239,8 +3807,8 @@
      "Airport to city"
     ],
     "b": [
-     "메트로 8.5 AED(30분), 택시 40~70 AED. Nol 카드 25 AED",
-     "Metro 8.5 AED (30 min), taxi 40–70 AED; Nol card 25 AED"
+     "메트로 8.5 AED(30분), 택시 60~80 AED(마리나 90~130). Nol 카드 25 AED",
+     "Metro 8.5 AED (30 min), taxi 60–80 AED (Marina 90–130); Nol card 25 AED"
     ]
    },
    {
@@ -4401,8 +3969,8 @@
  },
  "guide": {
   "air": [
-   "두바이공항: 메트로 8AED(30분), 택시 60–80AED.",
-   "Dubai Airport: metro 8 AED (30 min), taxi 60–80 AED."
+   "두바이공항: 메트로 8AED(30분), 택시 60–80AED(마리나 90–130).",
+   "Dubai Airport: metro 8 AED (30 min), taxi 60–80 AED (Marina 90–130)."
   ],
   "tip": [
    "서비스 포함. 팁 10%면 충분.",

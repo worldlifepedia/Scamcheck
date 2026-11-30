@@ -489,19 +489,19 @@
    "c": "taxi",
    "ic": "taxi",
    "n": [
-    "24시간권",
-    "24-hour ticket"
+    "24시간 교통권",
+    "24-hour pass"
    ],
    "s": [
     "대중교통",
     "Public transport"
    ],
    "f": [
-    120.0,
-    120.0
+    150,
+    150
    ],
-   "cau": 120.0,
-   "rip": 120.0,
+   "cau": 150,
+   "rip": 150,
    "tg": [
     "1일",
     "Per day"
@@ -516,42 +516,6 @@
    "wt": [
     "프라하성 회랑권 250CZK, 대성당 무료(입장). 야간 투어는 온라인 20% 쌉니다.",
     "Prague Castle circuit ticket 250 CZK; the cathedral is free to enter. Night tours are 20% cheaper online."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "prague-c041",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "24시간 교통권",
-    "24-hour pass"
-   ],
-   "s": [
-    "대중교통",
-    "Public transport"
-   ],
-   "f": [
-    120.0,
-    120.0
-   ],
-   "cau": 120.0,
-   "rip": 120.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 1,
-   "wt": [
-    "공항→시내 119번 버스+지하철 40CZK, 공항 익스프레스 100CZK, 택시 600~800CZK. 24시간권 120CZK.",
-    "Airport: bus 119 plus metro for 40 CZK, Airport Express 100, taxi 600–800. A 24-hour pass is 120 CZK."
    ],
    "v5": 1,
    "ph": []
@@ -625,41 +589,6 @@
    "ph": []
   },
   {
-   "id": "prg-tram",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "트램 30분권",
-    "Tram, 30 min"
-   ],
-   "s": [
-    "1회",
-    "Single"
-   ],
-   "f": [
-    30,
-    40
-   ],
-   "cau": 50,
-   "rip": 80,
-   "tg": [
-    "30~40",
-    "30–40"
-   ],
-   "tp": [
-    "차내 80",
-    "On board 80"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "공항→시내 119번 버스+지하철 40CZK, 공항 익스프레스 100CZK, 택시 600~800CZK. 24시간권 120CZK.",
-    "Airport: bus 119 plus metro for 40 CZK, Airport Express 100, taxi 600–800. A 24-hour pass is 120 CZK."
-   ],
-   "ph": []
-  },
-  {
    "id": "prague-c029",
    "c": "taxi",
    "ic": "bus",
@@ -696,23 +625,58 @@
    "ph": []
   },
   {
+   "id": "prg-tram",
+   "c": "taxi",
+   "ic": "train",
+   "n": [
+    "트램 30분권",
+    "Tram, 30 min"
+   ],
+   "s": [
+    "1회",
+    "Single"
+   ],
+   "f": [
+    39,
+    39
+   ],
+   "cau": 39,
+   "rip": 39,
+   "tg": [
+    "30~40",
+    "30–40"
+   ],
+   "tp": [
+    "차내 80",
+    "On board 80"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "공항→시내 119번 버스+지하철 40CZK, 공항 익스프레스 100CZK, 택시 600~800CZK. 24시간권 120CZK.",
+    "Airport: bus 119 plus metro for 40 CZK, Airport Express 100, taxi 600–800. A 24-hour pass is 120 CZK."
+   ],
+   "ph": []
+  },
+  {
    "id": "prague-c027",
    "c": "taxi",
    "ic": "train",
    "n": [
-    "메트로 30분",
-    "Metro 30-min ticket"
+    "메트로 30분권",
+    "Metro, 30 min"
    ],
    "s": [
     "대중교통",
     "Public transport"
    ],
    "f": [
-    24.0,
-    30.0
+    39,
+    39
    ],
-   "cau": 46.0,
-   "rip": 69.0,
+   "cau": 39,
+   "rip": 39,
    "tg": [
     "1회",
     "One ride"
@@ -754,8 +718,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -791,48 +755,11 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "strawberry",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 알버트·빌라 슈퍼.",
-    "Fruit: Albert or Billa supermarkets."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "prague-c080",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "브람보락",
-    "Bramborák"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    80.0,
-    130.0
-   ],
-   "cau": 202.0,
-   "rip": 299.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -866,8 +793,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -903,48 +830,11 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "grape",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 알버트·빌라 슈퍼.",
-    "Fruit: Albert or Billa supermarkets."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "prague-c083",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "흘레비체크",
-    "Chlebíček"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    40.0,
-    70.0
-   ],
-   "cau": 108.0,
-   "rip": 161.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -978,8 +868,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1015,8 +905,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "orange",
@@ -1053,8 +943,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "apple",
@@ -1091,8 +981,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "banana",
@@ -1488,8 +1378,8 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "비프 슈니첼",
-    "Vepřový řízek"
+    "돼지 슈니첼(베프르조비 리제크)",
+    "Pork schnitzel, vepřový řízek"
    ],
    "s": [
     "로컬 식당",
@@ -1521,48 +1411,11 @@
    "ph": []
   },
   {
-   "id": "prague-c077",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "굴라시 크네들로",
-    "Guláš s knedlíkem"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    170.0,
-    250.0
-   ],
-   "cau": 388.0,
-   "rip": 575.0,
-   "tg": [
-    "1인분",
-    "Per person"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "굴라시 200~280CZK, 관광지 350+. 트르들로는 60~90CZK — 관광지 150. 시장(하블라스카)이 저렴.",
-    "Goulash 200–280 CZK, 350+ in tourist spots; trdelník 60–90 (150 tourist). Havelské market is cheaper."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "prague-c004",
    "c": "dining",
    "ic": "food",
    "n": [
-    "튀긴 치즈",
+    "튀긴 치즈(스마제니 시르)",
     "Fried cheese"
    ],
    "s": [
@@ -1585,43 +1438,6 @@
    ],
    "si": 0,
    "im": "cheese",
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "주지코프·라들리치나 펍이 구시가지의 절반.",
-    "Žižkov and Rådlicka pubs are half of Old Town."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "prague-c078",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "스마제니 시르",
-    "Smažený sýr"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    150.0,
-    220.0
-   ],
-   "cau": 341.0,
-   "rip": 506.0,
-   "tg": [
-    "1인분",
-    "Per person"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -1787,7 +1603,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "구운 소시지",
+    "구운 소시지(클로바사)",
     "Grilled sausage"
    ],
    "s": [
@@ -1805,45 +1621,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 알버트·빌라 슈퍼.",
-    "Fruit: Albert or Billa supermarkets."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "prague-c054",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "클로바사",
-    "Klobása"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    90.0,
-    150.0
-   ],
-   "cau": 232.0,
-   "rip": 345.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1902,8 +1681,8 @@
     "Utopenci"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     80.0,
@@ -1949,8 +1728,8 @@
    "cau": 232.0,
    "rip": 345.0,
    "tg": [
-    "1잔",
-    "Per cup"
+    "1조각",
+    "Per piece"
    ],
    "tp": [
     "메뉴판·현지 표준가",
@@ -1990,8 +1769,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2081,43 +1860,6 @@
    "ph": []
   },
   {
-   "id": "prague-c085",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "팔라친카",
-    "Palačinka"
-   ],
-   "s": [
-    "카페",
-    "Cafe"
-   ],
-   "f": [
-    80.0,
-    130.0
-   ],
-   "cau": 202.0,
-   "rip": 299.0,
-   "tg": [
-    "1잔",
-    "Per cup"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "주지코프·라들리치나 펍이 구시가지의 절반.",
-    "Žižkov and Rådlicka pubs are half of Old Town."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "prague-c050",
    "c": "dining",
    "ic": "food",
@@ -2163,8 +1905,8 @@
     "Limská borovička"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     70.0,
@@ -2230,43 +1972,6 @@
    "ph": []
   },
   {
-   "id": "prague-c081",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "우토페네츠",
-    "Utopenec"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    60.0,
-    100.0
-   ],
-   "cau": 155.0,
-   "rip": 230.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 알버트·빌라 슈퍼.",
-    "Fruit: Albert or Billa supermarkets."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "prg-ham",
    "c": "dining",
    "ic": "food",
@@ -2325,8 +2030,8 @@
    "cau": 155.0,
    "rip": 230.0,
    "tg": [
-    "1잔",
-    "Per cup"
+    "1조각",
+    "Per piece"
    ],
    "tp": [
     "메뉴판·현지 표준가",
@@ -2352,8 +2057,8 @@
     "Moravian wine"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     60.0,
@@ -2386,7 +2091,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "만두? no",
+    "만두",
     "Bread dumpling side"
    ],
    "s": [
@@ -2541,8 +2246,8 @@
     "Dark beer"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     55.0,
@@ -2626,8 +2331,8 @@
    "cau": 108.0,
    "rip": 161.0,
    "tg": [
-    "1잔",
-    "Per cup"
+    "1조각",
+    "Per piece"
    ],
    "tp": [
     "메뉴판·현지 표준가",
@@ -2934,43 +2639,6 @@
     "Tourist shops double it; Havelské market and traditional shops are fixed. Buy crystal at official brand stores."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "prague-c020",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "인형",
-    "Puppet"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    200.0,
-    800.0
-   ],
-   "cau": 1240.0,
-   "rip": 1840.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "puppet",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "하블라스카 시장이 관광지 상점보다 30% 쌉니다.",
-    "Havelské market is 30% under tourist shops."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -3832,7 +3500,7 @@
     450
    ],
    "cau": 550,
-   "rip": 700,
+   "rip": 750,
    "tg": [
     "350~450",
     "350–450"
@@ -4159,8 +3827,8 @@
   ],
   "night": [
    [
-    "구시가지 광장·두칼니 거리(맥주 45~70 CZK), 관광지 가격 2배",
-    "Old Town Square and Dlouhá (beer 45–70 CZK); tourist streets double"
+    "구시가지 광장·들로우하 거리(맥주 39~80 CZK), 관광지 가격 2배",
+    "Old Town Square and Dlouhá (beer 39–80 CZK); tourist streets double"
    ],
    [
     "지즈코프·비노흐라디 로컬 펍이 절반 가격",
@@ -4215,8 +3883,8 @@
      "Prague Castle"
     ],
     "b": [
-     "회랑권 250~450 CZK, 성당 본당은 무료 구역. 오전 9시 전이 한산",
-     "Circuit tickets 250–450 CZK; the cathedral nave has a free area — go before 09:00"
+     "회랑권 350~450 CZK, 성당 본당은 무료 구역. 오전 9시 전이 한산",
+     "Circuit tickets 350–450 CZK; the cathedral nave has a free area — go before 09:00"
     ],
     "link": "se3"
    },
@@ -4227,8 +3895,8 @@
      "Airport to city"
     ],
     "b": [
-     "119번 버스 100 CZK→메트로, 또는 공항 익스프레스 200 CZK. 택시 500~700 CZK",
-     "Bus 119 for 100 CZK plus metro, or the AE bus at 200; taxi 500–700 CZK"
+     "119번 버스+메트로 40 CZK, 또는 공항 익스프레스 100 CZK. 택시 500~700 CZK",
+     "Bus 119 plus metro for 40 CZK, or the AE bus at 100; taxi 500–700 CZK"
     ]
    },
    {

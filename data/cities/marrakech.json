@@ -17,8 +17,8 @@
  "lat": 31.6295,
  "lng": -7.9811,
  "warn": [
-  "공항→메디나 게시 요금 80디르함(낮) — 300 요구는 바가지",
-  "Posted airport fare is 80 MAD by day; 300 is overcharging"
+  "공항→메디나 게시 요금은 낮 80·밤 120디르함 — 300 요구는 바가지",
+  "The posted airport-to-medina fare is 80 MAD by day and 120 at night; 300 is overcharging"
  ],
  "safety": {
   "level": "보통",
@@ -113,16 +113,16 @@
    },
    {
     "t": [
-     "양탄자 강매",
-     "Carpet hard sell"
+     "민트티 접대 후 고가 구매 유도",
+     "Mint tea then a hard sell"
     ],
     "h": [
-     "차 한 잔 후 수천 디르함 카펫을 강매한다",
-     "Tea then a multi-thousand-dirham carpet pitch"
+     "수크 상점에서 민트티를 대접한 뒤 수천 디르함짜리 카펫·가죽을 사라고 압박한다",
+     "A souk shop serves mint tea, then pushes a carpet or leather at thousands of dirhams"
     ],
     "f": [
-     "차 거절, 자리 떠나기",
-     "Refuse tea and leave"
+     "값을 묻지 않고 앉지 않기, 정찰 매장 이용",
+     "Do not sit down without asking prices; use fixed-price shops"
     ]
    },
    {
@@ -340,42 +340,6 @@
    "ph": []
   },
   {
-   "id": "marrakech-c028",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "공항 택시",
-    "Airport taxi"
-   ],
-   "s": [
-    "공항",
-    "Airport"
-   ],
-   "f": [
-    150.0,
-    250.0
-   ],
-   "cau": 388.0,
-   "rip": 575.0,
-   "tg": [
-    "편도",
-    "One way"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "공항→메디나 택시 100~150MAD(정찰 표시). 시내 쁘띠 택시 20~30MAD—타기 전 흥정, 미터 요구.",
-    "Airport to medina taxi 100–150 MAD (posted). Petit taxis in town 20–30 MAD — agree first or insist on the meter."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "marrakech-c030",
    "c": "taxi",
    "ic": "bus",
@@ -438,7 +402,7 @@
     "Official fare or app quote"
    ],
    "si": 0,
-   "im": "tea",
+   "im": null,
    "ng": 0,
    "fixed": 0,
    "wt": [
@@ -476,42 +440,6 @@
    ],
    "si": 0,
    "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "공항→메디나 택시 100~150MAD(정찰 표시). 시내 쁘띠 택시 20~30MAD—타기 전 흥정, 미터 요구.",
-    "Airport to medina taxi 100–150 MAD (posted). Petit taxis in town 20–30 MAD — agree first or insist on the meter."
-   ],
-   "std": 1,
-   "ph": []
-  },
-  {
-   "id": "marrakech-airbus",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "공항버스·공항철도 1인",
-    "Airport bus or train, per person"
-   ],
-   "s": [
-    "공항 → 시내",
-    "Airport → city"
-   ],
-   "f": [
-    30,
-    50
-   ],
-   "cau": 80.0,
-   "rip": 105.0,
-   "tg": [
-    "고정 요금",
-    "Fixed fare"
-   ],
-   "tp": [
-    "공식 매표소·기계에서 산다.",
-    "Buy at the official counter or machine."
-   ],
-   "si": 0,
-   "ng": 0,
    "fixed": 0,
    "wt": [
     "공항→메디나 택시 100~150MAD(정찰 표시). 시내 쁘띠 택시 20~30MAD—타기 전 흥정, 미터 요구.",
@@ -594,42 +522,6 @@
    "std": 1
   },
   {
-   "id": "marrakech-daypass",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "교통 1일권",
-    "Transit day pass"
-   ],
-   "s": [
-    "1일 무제한",
-    "Unlimited 1 day"
-   ],
-   "f": [
-    20,
-    40
-   ],
-   "cau": 60.0,
-   "rip": 76.0,
-   "tg": [
-    "3회 이상이면 이득",
-    "Worth it at 3+ rides"
-   ],
-   "tp": [
-    "1일 3회 이상 타면 이득.",
-    "Buy it if you ride three times or more."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "공항→메디나 택시 100~150MAD(정찰 표시). 시내 쁘띠 택시 20~30MAD—타기 전 흥정, 미터 요구.",
-    "Airport to medina taxi 100–150 MAD (posted). Petit taxis in town 20–30 MAD — agree first or insist on the meter."
-   ],
-   "std": 1,
-   "ph": []
-  },
-  {
    "id": "marrakech-short2",
    "c": "taxi",
    "ic": "taxi",
@@ -662,42 +554,6 @@
    "ng": 0,
    "fixed": 0,
    "std": 1
-  },
-  {
-   "id": "marrakech-transit",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "지하철·버스 1회",
-    "Metro or bus, one ride"
-   ],
-   "s": [
-    "교통카드 기준",
-    "With transit card"
-   ],
-   "f": [
-    4,
-    8
-   ],
-   "cau": 14.4,
-   "rip": 19.2,
-   "tg": [
-    "교통카드",
-    "Transit card"
-   ],
-   "tp": [
-    "현금 승차는 더 비싸다.",
-    "Cash fares cost more."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "공항→메디나 택시 100~150MAD(정찰 표시). 시내 쁘띠 택시 20~30MAD—타기 전 흥정, 미터 요구.",
-    "Airport to medina taxi 100–150 MAD (posted). Petit taxis in town 20–30 MAD — agree first or insist on the meter."
-   ],
-   "std": 1,
-   "ph": []
   },
   {
    "id": "marrakech-c029",
@@ -736,118 +592,6 @@
    "ph": []
   },
   {
-   "id": "marrakech-c065",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "브루엣",
-    "Briouat"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    60.0,
-    120.0
-   ],
-   "cau": 186.0,
-   "rip": 276.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메디나 시장(수크)이 광장보다 30% 쌉니다.",
-    "Fruit: medina souk is 30% under the square."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "marrakech-c071",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "아몬드 꿀 과자",
-    "Almond honey sweet"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    60.0,
-    120.0
-   ],
-   "cau": 186.0,
-   "rip": 276.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "honey",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메디나 시장(수크)이 광장보다 30% 쌉니다.",
-    "Fruit: medina souk is 30% under the square."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "marrakech-c072",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "피클 3종",
-    "Pickled vegetables"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    60.0,
-    120.0
-   ],
-   "cau": 186.0,
-   "rip": 276.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메디나 시장(수크)이 광장보다 30% 쌉니다.",
-    "Fruit: medina souk is 30% under the square."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "marrakech-c045",
    "c": "fruit",
    "ic": "food",
@@ -866,52 +610,15 @@
    "cau": 124.0,
    "rip": 184.0,
    "tg": [
-    "1kg",
-    "Per kg"
+    "500g",
+    "500 g"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "dates",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메디나 시장(수크)이 광장보다 30% 쌉니다.",
-    "Fruit: medina souk is 30% under the square."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "marrakech-c064",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "자알루크",
-    "Zaâlouk"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    40.0,
-    70.0
-   ],
-   "cau": 108.0,
-   "rip": 161.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -945,45 +652,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메디나 시장(수크)이 광장보다 30% 쌉니다.",
-    "Fruit: medina souk is 30% under the square."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "marrakech-c054",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "셰바키아",
-    "Chebakia"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    30.0,
-    60.0
-   ],
-   "cau": 93.0,
-   "rip": 138.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1019,8 +689,8 @@
     "Per 500 g"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "olive",
@@ -1057,8 +727,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "pomegranate",
@@ -1070,42 +740,6 @@
     "Fruit: medina souk is 30% under the square."
    ],
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "rak-msemen",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "므스멘 1장",
-    "Msemen"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    5,
-    10
-   ],
-   "cau": 15,
-   "rip": 22,
-   "tg": [
-    "5~10",
-    "5–10"
-   ],
-   "tp": [
-    "꿀·아몬드 추가",
-    "Honey and almonds extra"
-   ],
-   "si": 1,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메디나 시장(수크)이 광장보다 30% 쌉니다.",
-    "Fruit: medina souk is 30% under the square."
-   ],
    "ph": []
   },
   {
@@ -1131,8 +765,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "orange",
@@ -1201,80 +835,6 @@
    ],
    "cau": 434.0,
    "rip": 644.0,
-   "tg": [
-    "1인분",
-    "Per person"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "메디나 골목 로컬 식당이 제마 엘 프나의 절반.",
-    "Medina back-street eateries are half of Jemaa el-Fna."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "marrakech-c008",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "메초이",
-    "Mechoui lamb"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    100.0,
-    180.0
-   ],
-   "cau": 279.0,
-   "rip": 414.0,
-   "tg": [
-    "1인분",
-    "Per person"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "메디나 골목 로컬 식당이 제마 엘 프나의 절반.",
-    "Medina back-street eateries are half of Jemaa el-Fna."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "marrakech-c066",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "마슈위",
-    "Mchoui"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    100.0,
-    180.0
-   ],
-   "cau": 279.0,
-   "rip": 414.0,
    "tg": [
     "1인분",
     "Per person"
@@ -1445,6 +1005,118 @@
    "ph": []
   },
   {
+   "id": "marrakech-c065",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "브루엣",
+    "Briouat"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    60.0,
+    120.0
+   ],
+   "cau": 186.0,
+   "rip": 276.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메디나 시장(수크)이 광장보다 30% 쌉니다.",
+    "Fruit: medina souk is 30% under the square."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "marrakech-c071",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "아몬드 꿀 과자",
+    "Almond honey sweet"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    60.0,
+    120.0
+   ],
+   "cau": 186.0,
+   "rip": 276.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
+   ],
+   "si": 0,
+   "im": "honey",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메디나 시장(수크)이 광장보다 30% 쌉니다.",
+    "Fruit: medina souk is 30% under the square."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "marrakech-c072",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "피클 3종",
+    "Pickled vegetables"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    60.0,
+    120.0
+   ],
+   "cau": 186.0,
+   "rip": 276.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메디나 시장(수크)이 광장보다 30% 쌉니다.",
+    "Fruit: medina souk is 30% under the square."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "marrakech-c007",
    "c": "dining",
    "ic": "food",
@@ -1604,8 +1276,8 @@
     "Moroccan wine"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "라이선스 바·호텔 바",
+    "Licensed / hotel bar"
    ],
    "f": [
     50.0,
@@ -1672,6 +1344,43 @@
    "ph": []
   },
   {
+   "id": "marrakech-c064",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "자알루크",
+    "Zaâlouk"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    40.0,
+    70.0
+   ],
+   "cau": 108.0,
+   "rip": 161.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메디나 시장(수크)이 광장보다 30% 쌉니다.",
+    "Fruit: medina souk is 30% under the square."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "marrakech-c013",
    "c": "dining",
    "ic": "beer",
@@ -1680,8 +1389,8 @@
     "Casablanca beer"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "라이선스 바·호텔 바",
+    "Licensed / hotel bar"
    ],
    "f": [
     40.0,
@@ -1705,6 +1414,43 @@
    "wt": [
     "메디나 골목 로컬 식당이 제마 엘 프나의 절반.",
     "Medina back-street eateries are half of Jemaa el-Fna."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "marrakech-c054",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "셰바키아",
+    "Chebakia"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    30.0,
+    60.0
+   ],
+   "cau": 93.0,
+   "rip": 138.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메디나 시장(수크)이 광장보다 30% 쌉니다.",
+    "Fruit: medina souk is 30% under the square."
    ],
    "v5": 1,
    "ph": []
@@ -1770,8 +1516,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1882,8 +1628,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2009,6 +1755,42 @@
    "ph": []
   },
   {
+   "id": "rak-msemen",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "므스멘 1장",
+    "Msemen"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "cau": 15,
+   "rip": 22,
+   "tg": [
+    "5~10",
+    "5–10"
+   ],
+   "tp": [
+    "꿀·아몬드 추가",
+    "Honey and almonds extra"
+   ],
+   "si": 1,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메디나 시장(수크)이 광장보다 30% 쌉니다.",
+    "Fruit: medina souk is 30% under the square."
+   ],
+   "ph": []
+  },
+  {
    "id": "rak-rug",
    "c": "gift",
    "ic": "gift",
@@ -2084,47 +1866,11 @@
    "ph": []
   },
   {
-   "id": "marrakech-c019",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "램프",
-    "Moroccan lantern"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    150.0,
-    500.0
-   ],
-   "cau": 775.0,
-   "rip": 1150.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "수크 흥정은 첫 값의 30~40%부터. 아르간 오일은 협동조합 매장이 정품. 광장 상점은 2배.",
-    "In the souks open at 30–40% of the ask; argan oil is genuine at cooperative shops; square-side shops double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "marrakech-mrk-lamp",
    "c": "gift",
    "ic": "gift",
    "n": [
-    "모로코 램프",
+    "모로코 램프·랜턴",
     "Moroccan lamp"
    ],
    "s": [
@@ -2230,41 +1976,6 @@
     "In the souks, open at 30–40% of the ask."
    ],
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "rak-lantern",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "랜턴 1개",
-    "Lantern"
-   ],
-   "s": [
-    "수크",
-    "Souk"
-   ],
-   "f": [
-    100,
-    250
-   ],
-   "cau": 350,
-   "rip": 500,
-   "tg": [
-    "100~250",
-    "100–250"
-   ],
-   "tp": [
-    "짐 크기 확인",
-    "Check luggage size"
-   ],
-   "si": 2,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "수크 흥정은 첫 값의 30~40%부터. 아르간 오일은 협동조합 매장이 정품. 광장 상점은 2배.",
-    "In the souks open at 30–40% of the ask; argan oil is genuine at cooperative shops; square-side shops double it."
-   ],
    "ph": []
   },
   {
@@ -2931,43 +2642,6 @@
    "ph": []
   },
   {
-   "id": "marrakech-c023",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "자석",
-    "Magnet"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    20.0,
-    40.0
-   ],
-   "cau": 62.0,
-   "rip": 92.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "magnet",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "수크에서 첫 값의 30~40%부터 흥정.",
-    "In the souks, open at 30–40% of the ask."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "marrakech-magnet",
    "c": "gift",
    "ic": "gift",
@@ -3475,47 +3149,11 @@
    "ph": []
   },
   {
-   "id": "marrakech-c063",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "메디나 가이드 투어",
-    "Medina guided walk"
-   ],
-   "s": [
-    "투어·입장권",
-    "Tour / ticket"
-   ],
-   "f": [
-    200.0,
-    400.0
-   ],
-   "cau": 620.0,
-   "rip": 920.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "마조렐 정원 150MAD(온라인 200+ 대행 주의). 사하라 2박 투어 1,500~2,500MAD — 저가는 숙소·식사 별도.",
-    "Majorelle Garden 150 MAD (agents charge 200+). Two-night Sahara tours run 1,500–2,500 MAD — cheap ones exclude lodging and meals."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "rak-hammam",
    "c": "ticket",
    "ic": "ticket",
    "n": [
-    "하맘 1시간",
+    "함맘 1시간",
     "Hammam, 1 h"
    ],
    "s": [
@@ -3846,8 +3484,8 @@
      "Getting around"
     ],
     "b": [
-     "쁘띠택시 30~60 MAD(시내), 흥정 필수. 공항 150~250 MAD",
-     "Petit taxis 30–60 MAD in town, always negotiate; airport 150–250"
+     "쁘띠택시 시내 20~40 MAD, 타기 전 합의. 공항 80(낮)·120(밤) 게시 요금",
+     "Petit taxis 20–40 MAD in town, agree before you ride; the airport fare is a posted 80 by day and 120 at night"
     ]
    },
    {

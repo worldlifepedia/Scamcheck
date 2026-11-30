@@ -127,30 +127,30 @@
    },
    {
     "t": [
-     "호커센터 자리 판매",
-     "Hawker seat selling"
+     "DCC·원화 결제",
+     "Paying in won (DCC)"
     ],
     "h": [
-     "빈자리를 돈 받고 양보하는 척하며 요금을 요구한다",
-     "Someone 'gives up' a seat then asks for money"
+     "카드 단말에서 원화로 결제하면 환율·수수료가 붙어 3~5% 더 나온다",
+     "Choosing KRW at the terminal adds 3–5% in spread and fees"
     ],
     "f": [
-     "티슈 팩 예약 문화만, 돈 요구 거절",
-     "A tissue packet reserves a seat; refuse money requests"
+     "현지통화(S$)로 결제",
+     "Always pay in Singapore dollars"
     ]
    },
    {
     "t": [
-     "공항 택시 정액",
-     "Airport taxi flat fare"
+     "공항 무허가 택시 호객",
+     "Unlicensed airport taxis"
     ],
     "h": [
-     "MRT 2달러 거리를 60달러에 부른다",
-     "Charges S$60 for a S$2 MRT ride"
+     "공식 택시 줄 밖에서 정액을 부르며 시내까지 두 배를 받는다",
+     "Drivers outside the official queue quote flat fares at double the meter"
     ],
     "f": [
-     "MRT·공식 택시 줄 이용",
-     "Take the MRT or the official taxi queue"
+     "공식 택시 줄이나 그랩, 낮에는 MRT",
+     "Use the official queue, Grab, or the MRT by day"
     ]
    }
   ],
@@ -322,11 +322,11 @@
     "Public transport"
    ],
    "f": [
-    25.0,
-    35.0
+    35,
+    35
    ],
-   "cau": 54.0,
-   "rip": 80.5,
+   "cau": 35,
+   "rip": 35,
    "tg": [
     "3일",
     "3 days"
@@ -350,19 +350,19 @@
    "c": "taxi",
    "ic": "taxi",
    "n": [
-    "교통 1일권",
-    "Transit day pass"
+    "관광패스 1일",
+    "Singapore Tourist Pass, 1 day"
    ],
    "s": [
     "1일 무제한",
     "Unlimited 1 day"
    ],
    "f": [
-    12,
-    20
+    17,
+    17
    ],
-   "cau": 30.0,
-   "rip": 38.0,
+   "cau": 17,
+   "rip": 17,
    "tg": [
     "3회 이상이면 이득",
     "Worth it at 3+ rides"
@@ -379,42 +379,6 @@
     "Changi to town by MRT is S$2.5 (50 min) versus S$20–30 by Grab. Contactless bank cards work directly on the MRT — no cash needed."
    ],
    "std": 1,
-   "ph": []
-  },
-  {
-   "id": "singapore-c076",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "MRT 관광 패스",
-    "Tourist pass"
-   ],
-   "s": [
-    "대중교통",
-    "Public transport"
-   ],
-   "f": [
-    10.0,
-    20.0
-   ],
-   "cau": 31.0,
-   "rip": 46.0,
-   "tg": [
-    "1일",
-    "Per day"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "창이공항→시내 MRT 2.5S$(50분), 그랩 20~30S$. MRT는 컨택리스 카드로 바로 탑승, 현금 불필요.",
-    "Changi to town by MRT is S$2.5 (50 min) versus S$20–30 by Grab. Contactless bank cards work directly on the MRT — no cash needed."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -628,42 +592,6 @@
    "ng": 0,
    "fixed": 1,
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "singapore-airbus",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "공항버스·공항철도 1인",
-    "Airport bus or train, per person"
-   ],
-   "s": [
-    "공항 → 시내",
-    "Airport → city"
-   ],
-   "f": [
-    2,
-    3
-   ],
-   "cau": 4.8,
-   "rip": 6.3,
-   "tg": [
-    "고정 요금",
-    "Fixed fare"
-   ],
-   "tp": [
-    "공식 매표소·기계에서 산다.",
-    "Buy at the official counter or machine."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "창이공항→시내 MRT 2.5S$(50분), 그랩 20~30S$. MRT는 컨택리스 카드로 바로 탑승, 현금 불필요.",
-    "Changi to town by MRT is S$2.5 (50 min) versus S$20–30 by Grab. Contactless bank cards work directly on the MRT — no cash needed."
-   ],
-   "std": 1,
    "ph": []
   },
   {
@@ -990,8 +918,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "rambutan",
@@ -1028,8 +956,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "dragonfruit",
@@ -1066,8 +994,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "fruitmarket",
@@ -1144,8 +1072,8 @@
     "3 pcs"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "springroll",
@@ -1222,8 +1150,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "coconut",
@@ -1260,8 +1188,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1388,46 +1316,9 @@
    "ph": []
   },
   {
-   "id": "singapore-c069",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "칙센",
-    "Chilli crab"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    40.0,
-    70.0
-   ],
-   "cau": 108.5,
-   "rip": 161.0,
-   "tg": [
-    "1인분",
-    "Per person"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "호커센터가 식당보다 40~60% 쌉니다. 맥스웰·라우파삿이 관광지 호커보다 20% 저렴. 칠리크랩만 식당 가격(60~90S$).",
-    "Hawker centres are 40–60% under restaurants; Maxwell and Lau Pa Sat run 20% below tourist hawkers. Chilli crab is the exception at S$60–90 in restaurants."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "singapore-steak",
    "c": "dining",
-   "ic": "coffee",
+   "ic": "food",
    "n": [
     "스테이크",
     "Steak"
@@ -1451,7 +1342,7 @@
     "Watch the 10% service charge"
    ],
    "si": 0,
-   "im": "streetfood",
+   "im": null,
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -1579,7 +1470,7 @@
   {
    "id": "sin-sling",
    "c": "dining",
-   "ic": "food",
+   "ic": "beer",
    "n": [
     "싱가포르 슬링",
     "Singapore Sling"
@@ -1603,7 +1494,7 @@
     "Order at the bar"
    ],
    "si": 1,
-   "im": "bag",
+   "im": "cocktail",
    "vl": "tourist",
    "ng": 0,
    "fixed": 1,
@@ -1660,8 +1551,8 @@
     "Craft beer"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "바·펍",
+    "Bar / pub"
    ],
    "f": [
     12.0,
@@ -1750,8 +1641,8 @@
     "10 sticks"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "satay",
@@ -1805,7 +1696,7 @@
   {
    "id": "singapore-sin-nonya",
    "c": "dining",
-   "ic": "ice",
+   "ic": "food",
    "n": [
     "논야 케이크",
     "Nonya kueh"
@@ -1901,8 +1792,8 @@
     "10 sticks"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "satay",
@@ -1925,8 +1816,8 @@
     "Tiger beer"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "바·펍",
+    "Bar / pub"
    ],
    "f": [
     8.0,
@@ -1959,7 +1850,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "오이 오믈렛",
+    "굴 오믈렛(오이스터 오믈렛)",
     "Oyster omelette"
    ],
    "s": [
@@ -1977,8 +1868,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2182,9 +2073,9 @@
   {
    "id": "singapore-c072",
    "c": "dining",
-   "ic": "ice",
+   "ic": "food",
    "n": [
-    "캐러트 케이크",
+    "캐럿 케이크(무떡)",
     "Carrot cake"
    ],
    "s": [
@@ -2202,8 +2093,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "cake",
@@ -2334,7 +2225,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "로락",
+    "로미(Lor Mee)",
     "Lor mee"
    ],
    "s": [
@@ -2539,8 +2430,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "icecream",
@@ -2779,41 +2670,6 @@
     "Kopitiam kopi is S$1.2–1.6, the local benchmark; Starbucks S$6–7. Hawker coffee is cheapest."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "sin-bakkwa",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "바쿠와 500g",
-    "Bak kwa 500 g"
-   ],
-   "s": [
-    "1팩",
-    "Per pack"
-   ],
-   "f": [
-    30,
-    50
-   ],
-   "cau": 65,
-   "rip": 85,
-   "tg": [
-    "S$30~50",
-    "S$30–50"
-   ],
-   "tp": [
-    "명절엔 줄",
-    "Queues at festivals"
-   ],
-   "si": 1,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "머스터드씨드·야쿤이 관광지보다 30% 쌉니다.",
-    "Mustafa and Ya Kun run 30% under tourist shops."
-   ],
    "ph": []
   },
   {
@@ -3108,43 +2964,6 @@
     "Mustafa and Ya Kun run 30% under tourist shops."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "singapore-c043",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "난양 커피 원두",
-    "Nanyang coffee beans"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    10.0,
-    20.0
-   ],
-   "cau": 31.0,
-   "rip": 46.0,
-   "tg": [
-    "1팩",
-    "Per pack"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "coffee",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "코피티암 '코피' 1.2~1.6S$가 현지 표준. 스타벅스 6~7S$. 호커센터 커피가 가장 쌉니다.",
-    "Kopitiam kopi is S$1.2–1.6, the local benchmark; Starbucks S$6–7. Hawker coffee is cheapest."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -4054,8 +3873,8 @@
     "Orchard Road for tax-free and department stores, busy weekends"
    ],
    [
-    "부기스 스트리트 마켓: 기념품·가성비",
-    "Bugis Street Market for gifts and value"
+    "부기스 스트리트 마켓: 기념품·가성비. 향신료·차는 무스타파(Mustafa)가 정찰",
+    "Bugis Street Market for gifts and value; spices and tea are fixed-price at Mustafa"
    ],
    [
     "아울렛: IMM(주롱, MRT 30분) — 현지인 아울렛",
@@ -4145,8 +3964,8 @@
     "230V type G (UK) — Korean plugs need an adapter. 26–32°C all year, wettest November–January."
    ],
    [
-    "벌금 국가: 지하철 음식·음료 반입, 껌 판매, 흡연 구역 위반 과태료가 큽니다. 리쿼 콘트롤로 22:30 이후 주류 판매 제한.",
-    "Fines are real: no food or drink on the MRT, no gum sales, strict smoking zones. Liquor control stops alcohol sales after 22:30."
+    "벌금 국가: 지하철 음식·음료 반입, 껌 판매, 흡연 구역 위반 과태료가 큽니다. 담배는 반입 면세가 0개비 — 전량 신고·과세 대상입니다. 주류는 22:30 이후 판매 제한.",
+    "Heavy fines: no food or drink on the MRT, no gum sales, strict smoking zones. There is no duty-free tobacco allowance — declare every cigarette. Alcohol sales stop after 22:30."
    ]
   ],
   "emergency": [
@@ -4183,8 +4002,8 @@
   ],
   "arrive": [
    [
-    "창이공항: MRT 2.5싱가포르달러(50분, 05:30~23:30) → 시내. 공항 셔틀 9싱가포르달러, 택시 20~30.",
-    "Changi: MRT S$2.5 (50 min, 05:30–23:30) to town; airport shuttle S$9, taxi S$20–30."
+    "창이공항: MRT 2.60싱가포르달러(45~50분, 탄아메라 환승, 05:30~23:30) → 시내. 공항 셔틀 9싱가포르달러, 택시 20~30.",
+    "Changi: MRT S$2.60 (45–50 min with the Tanah Merah change, 05:30–23:30) to town; airport shuttle S$9, taxi S$20–30."
    ],
    [
     "MRT 막차 23:30 전후. 이후는 택시·그랩 25~40싱가포르달러(심야 할증 25%).",
@@ -4262,8 +4081,8 @@
  },
  "guide": {
   "air": [
-   "창이공항: MRT 2.60S$(45분), 그랩 20–30S$. 심야는 공항 서차지.",
-   "Changi: MRT S$2.60 (45 min), Grab S$20–30. Night rides add an airport surcharge."
+   "창이공항: MRT 2.60S$(45~50분), 그랩 20–30S$. 심야는 공항 서차지.",
+   "Changi: MRT S$2.60 (45–50 min), Grab S$20–30. Night rides add an airport surcharge."
   ],
   "tip": [
    "서비스차지 10%가 붙고 팁은 불필요.",

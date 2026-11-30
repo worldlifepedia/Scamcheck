@@ -33,12 +33,12 @@
      "Exchange commission trick"
     ],
     "h": [
-     "수수료를 떼고 세다가 일부를 빼돌린다",
-     "Skims notes while counting and deducts 'commission'"
+     "리뷰를 산 환전소가 세는 도중 지폐를 빼돌린다",
+     "Review-farmed changers skim notes while counting"
     ],
     "f": [
-     "공인 환전소, 소리 내어 세기",
-     "Use authorised exchangers and count aloud"
+     "공인 환전소(PT 표기), 소리 내어 세기",
+     "Use authorised counters (marked PT.) and count aloud"
     ]
    },
    {
@@ -71,16 +71,16 @@
    },
    {
     "t": [
-     "스노클링 장비 파손",
-     "Snorkel damage claim"
+     "무면허 스쿠터 단속",
+     "Unlicensed scooter stops"
     ],
     "h": [
-     "망가진 장비를 빌려주고 보상금을 요구한다",
-     "Broken gear rented out, then charged for"
+     "경찰이 국제면허·헬멧을 확인하고 벌금을 물리거나 오토바이를 압수한다",
+     "Police check international licences and helmets, then fine or impound the bike"
     ],
     "f": [
-     "받을 때 상태 촬영",
-     "Photograph the gear on receipt"
+     "국제운전면허·헬멧, 벌금은 영수증",
+     "Carry an IDP and helmet; ask for a receipt"
     ]
    },
    {
@@ -141,16 +141,16 @@
    },
    {
     "t": [
-     "빌라 보증금",
-     "Villa deposit"
+     "가짜 QRIS·오토바이 날치기",
+     "Fake QRIS and bag snatches"
     ],
     "h": [
-     "퇴실 후 보증금을 돌려주지 않는다",
-     "Deposit not returned after checkout"
+     "남의 QRIS 스티커를 붙여 송금을 가로채거나, 지나가며 가방을 낚아챈다",
+     "A sticker over the merchant's QRIS takes your transfer; a passing bike takes your bag"
     ],
     "f": [
-     "플랫폼 결제·사진 기록",
-     "Pay through platforms and document the room"
+     "가게 주인에게 이름 확인 후 결제, 가방은 몸 앞으로",
+     "Confirm the merchant's name before paying; wear bags across the body"
     ]
    }
   ],
@@ -487,42 +487,6 @@
    "v4": 1
   },
   {
-   "id": "bali-airbus",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "공항버스·공항철도 1인",
-    "Airport bus or train, per person"
-   ],
-   "s": [
-    "공항 → 시내",
-    "Airport → city"
-   ],
-   "f": [
-    100000,
-    150000
-   ],
-   "cau": 240000.0,
-   "rip": 315000.0,
-   "tg": [
-    "고정 요금",
-    "Fixed fare"
-   ],
-   "tp": [
-    "공식 매표소·기계에서 산다.",
-    "Buy at the official counter or machine."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "그랩·고젝이 호객의 절반. 공항→스미냑 150,000~250,000루피아. 스쿠터 렌탈 70,000~100,000/일(국제면허 필수).",
-    "Grab and Gojek cost half of touts; airport to Seminyak IDR 150,000–250,000. Scooter rental IDR 70,000–100,000 a day with an international licence."
-   ],
-   "std": 1,
-   "ph": []
-  },
-  {
    "id": "bali-c072",
    "c": "taxi",
    "ic": "bike",
@@ -592,42 +556,6 @@
     "Grab and Gojek cost half of touts; airport to Seminyak IDR 150,000–250,000. Scooter rental IDR 70,000–100,000 a day with an international licence."
    ],
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bali-daypass",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "교통 1일권",
-    "Transit day pass"
-   ],
-   "s": [
-    "1일 무제한",
-    "Unlimited 1 day"
-   ],
-   "f": [
-    20000,
-    50000
-   ],
-   "cau": 75000.0,
-   "rip": 95000.0,
-   "tg": [
-    "3회 이상이면 이득",
-    "Worth it at 3+ rides"
-   ],
-   "tp": [
-    "1일 3회 이상 타면 이득.",
-    "Buy it if you ride three times or more."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "그랩·고젝이 호객의 절반. 공항→스미냑 150,000~250,000루피아. 스쿠터 렌탈 70,000~100,000/일(국제면허 필수).",
-    "Grab and Gojek cost half of touts; airport to Seminyak IDR 150,000–250,000. Scooter rental IDR 70,000–100,000 a day with an international licence."
-   ],
-   "std": 1,
    "ph": []
   },
   {
@@ -775,38 +703,6 @@
    "ph": []
   },
   {
-   "id": "bali-transit",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "지하철·버스 1회",
-    "Metro or bus, one ride"
-   ],
-   "s": [
-    "교통카드 기준",
-    "With transit card"
-   ],
-   "f": [
-    4400,
-    10000
-   ],
-   "cau": 18000.0,
-   "rip": 24000.0,
-   "tg": [
-    "교통카드",
-    "Transit card"
-   ],
-   "tp": [
-    "현금 승차는 더 비싸다.",
-    "Cash fares cost more."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "std": 1,
-   "ph": []
-  },
-  {
    "id": "bali-c055",
    "c": "fruit",
    "ic": "fruit",
@@ -829,8 +725,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "durian",
@@ -867,8 +763,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "mango",
@@ -905,8 +801,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "rambutan",
@@ -1032,43 +928,6 @@
    "ph": []
   },
   {
-   "id": "bali-c044",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "토피 옥",
-    "Tofu tempeh plate"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    20000,
-    35000
-   ],
-   "cau": 54000,
-   "rip": 80000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
-    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "bali-c057",
    "c": "fruit",
    "ic": "fruit",
@@ -1091,8 +950,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "papaya",
@@ -1129,8 +988,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "pineapple",
@@ -1167,8 +1026,8 @@
     "5 pcs"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1204,8 +1063,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "watermelon",
@@ -1251,7 +1110,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·찌앙구 와룽이 가장 저렴.",
+    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·짱구 와룽이 가장 저렴.",
     "Warung meals are IDR 25,000–45,000 versus IDR 90,000+ at tourist restaurants; Ubud and Canggu warungs are cheapest."
    ],
    "ph": []
@@ -1804,8 +1663,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1886,7 +1745,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·찌앙구 와룽이 가장 저렴.",
+    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·짱구 와룽이 가장 저렴.",
     "Warung meals are IDR 25,000–45,000 versus IDR 90,000+ at tourist restaurants; Ubud and Canggu warungs are cheapest."
    ],
    "ph": []
@@ -2027,8 +1886,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2138,8 +1997,8 @@
     "5 pcs"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "satay",
@@ -2147,7 +2006,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·찌앙구 와룽이 가장 저렴.",
+    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·짱구 와룽이 가장 저렴.",
     "Warung meals are IDR 25,000–45,000 versus IDR 90,000+ at tourist restaurants; Ubud and Canggu warungs are cheapest."
    ],
    "v5": 1,
@@ -2250,8 +2109,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2287,15 +2146,15 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·찌앙구 와룽이 가장 저렴.",
+    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·짱구 와룽이 가장 저렴.",
     "Warung meals are IDR 25,000–45,000 versus IDR 90,000+ at tourist restaurants; Ubud and Canggu warungs are cheapest."
    ],
    "v5": 1,
@@ -2491,14 +2350,14 @@
   {
    "id": "bali-c050",
    "c": "dining",
-   "ic": "food",
+   "ic": "beer",
    "n": [
     "아락 1잔",
     "Arak"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     25000,
@@ -2557,7 +2416,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·찌앙구 와룽이 가장 저렴.",
+    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·짱구 와룽이 가장 저렴.",
     "Warung meals are IDR 25,000–45,000 versus IDR 90,000+ at tourist restaurants; Ubud and Canggu warungs are cheapest."
    ],
    "ph": []
@@ -2585,8 +2444,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2622,8 +2481,45 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
+    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "bali-c044",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "타후 템페",
+    "Tahu tempeh"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "cau": 54000,
+   "rip": 80000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2659,8 +2555,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2696,8 +2592,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2733,8 +2629,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2790,7 +2686,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "나시 짬뽕",
+    "나시 징고",
     "Nasi jinggo"
    ],
    "s": [
@@ -2808,8 +2704,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2858,45 +2754,6 @@
    ],
    "v5": 1,
    "ph": []
-  },
-  {
-   "id": "bali-batik",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "바틱 원단",
-    "Batik cloth"
-   ],
-   "s": [
-    "시장",
-    "Market"
-   ],
-   "f": [
-    1835000,
-    5505000
-   ],
-   "cau": 8533000,
-   "rip": 12661000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "손염색 확인",
-    "Ask if it is hand-dyed"
-   ],
-   "ph": [
-    "cheap"
-   ],
-   "si": 0,
-   "im": "silk",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "우붓 시장은 흥정 필수(첫 값의 40~50%부터). 스미냑 부티크는 정찰이지만 2~3배. 수까와티 시장이 최저가.",
-    "Ubud market requires bargaining (start at 40–50% of the ask); Seminyak boutiques are fixed but 2–3×. Sukawati market is cheapest."
-   ],
-   "v4": 1
   },
   {
    "id": "bli-silver",
@@ -3006,6 +2863,45 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "bali-batik",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "바틱 원단",
+    "Batik cloth"
+   ],
+   "s": [
+    "시장",
+    "Market"
+   ],
+   "f": [
+    150000,
+    450000
+   ],
+   "cau": 620000,
+   "rip": 900000,
+   "tg": [
+    "1m",
+    "1 m"
+   ],
+   "tp": [
+    "손염색 확인",
+    "Ask if it is hand-dyed"
+   ],
+   "ph": [
+    "cheap"
+   ],
+   "si": 0,
+   "im": "silk",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "우붓 시장은 흥정 필수(첫 값의 40~50%부터). 스미냑 부티크는 정찰이지만 2~3배. 수까와티 시장이 최저가.",
+    "Ubud market requires bargaining (start at 40–50% of the ask); Seminyak boutiques are fixed but 2–3×. Sukawati market is cheapest."
+   ],
+   "v4": 1
   },
   {
    "id": "bali-tshirt",
@@ -3960,7 +3856,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "사원 입장 50,000~75,000루피아(사롱 대여 포함). 우붓·키나마니 투어는 온라인 예약이 20% 싸고 기사 포함.",
+    "사원 입장 50,000~75,000루피아(사롱 대여 포함). 우붓·킨타마니 투어는 온라인 예약이 20% 싸고 기사 포함.",
     "Temple entry is IDR 50,000–75,000 including sarong hire; Ubud and Kintamani tours booked online are 20% cheaper with a driver included."
    ],
    "v5": 1,
@@ -4044,7 +3940,7 @@
    "c": "ticket",
    "ic": "ticket",
    "n": [
-    "세누 계곡 트레킹",
+    "시드멘 계곡 트레킹",
     "Sidemen trek"
    ],
    "s": [
@@ -4141,7 +4037,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "사원 입장 50,000~75,000루피아(사롱 대여 포함). 우붓·키나마니 투어는 온라인 예약이 20% 싸고 기사 포함.",
+    "사원 입장 50,000~75,000루피아(사롱 대여 포함). 우붓·킨타마니 투어는 온라인 예약이 20% 싸고 기사 포함.",
     "Temple entry is IDR 50,000–75,000 including sarong hire; Ubud and Kintamani tours booked online are 20% cheaper with a driver included."
    ],
    "v5": 1,
@@ -4177,7 +4073,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "사원 입장 50,000~75,000루피아(사롱 대여 포함). 우붓·키나마니 투어는 온라인 예약이 20% 싸고 기사 포함.",
+    "사원 입장 50,000~75,000루피아(사롱 대여 포함). 우붓·킨타마니 투어는 온라인 예약이 20% 싸고 기사 포함.",
     "Temple entry is IDR 50,000–75,000 including sarong hire; Ubud and Kintamani tours booked online are 20% cheaper with a driver included."
    ],
    "v5": 1,
@@ -4214,7 +4110,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "발리 마사지 60분 100,000~200,000루피아. 우붓·찌앙구가 스미냑보다 30% 쌉니다. 5성급 스파는 800,000+.",
+    "발리 마사지 60분 100,000~200,000루피아. 우붓·짱구가 스미냑보다 30% 쌉니다. 5성급 스파는 800,000+.",
     "Balinese massage is IDR 100,000–200,000 an hour — Ubud/Canggu 30% under Seminyak; five-star spas start at IDR 800,000."
    ],
    "v5": 1,
@@ -4286,7 +4182,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "발리 마사지 60분 100,000~200,000루피아. 우붓·찌앙구가 스미냑보다 30% 쌉니다. 5성급 스파는 800,000+.",
+    "발리 마사지 60분 100,000~200,000루피아. 우붓·짱구가 스미냑보다 30% 쌉니다. 5성급 스파는 800,000+.",
     "Balinese massage is IDR 100,000–200,000 an hour — Ubud/Canggu 30% under Seminyak; five-star spas start at IDR 800,000."
    ],
    "v5": 1,
@@ -4322,7 +4218,7 @@
    "ng": 1,
    "fixed": 1,
    "wt": [
-    "사원 입장 50,000~75,000루피아(사롱 대여 포함). 우붓·키나마니 투어는 온라인 예약이 20% 싸고 기사 포함.",
+    "사원 입장 50,000~75,000루피아(사롱 대여 포함). 우붓·킨타마니 투어는 온라인 예약이 20% 싸고 기사 포함.",
     "Temple entry is IDR 50,000–75,000 including sarong hire; Ubud and Kintamani tours booked online are 20% cheaper with a driver included."
    ],
    "ph": [],
@@ -4361,7 +4257,7 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "사원 입장 50,000~75,000루피아(사롱 대여 포함). 우붓·키나마니 투어는 온라인 예약이 20% 싸고 기사 포함.",
+    "사원 입장 50,000~75,000루피아(사롱 대여 포함). 우붓·킨타마니 투어는 온라인 예약이 20% 싸고 기사 포함.",
     "Temple entry is IDR 50,000–75,000 including sarong hire; Ubud and Kintamani tours booked online are 20% cheaper with a driver included."
    ],
    "v5": 1,
@@ -4397,7 +4293,7 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "사원 입장 50,000~75,000루피아(사롱 대여 포함). 우붓·키나마니 투어는 온라인 예약이 20% 싸고 기사 포함.",
+    "사원 입장 50,000~75,000루피아(사롱 대여 포함). 우붓·킨타마니 투어는 온라인 예약이 20% 싸고 기사 포함.",
     "Temple entry is IDR 50,000–75,000 including sarong hire; Ubud and Kintamani tours booked online are 20% cheaper with a driver included."
    ],
    "v5": 1,
@@ -4433,7 +4329,7 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "사원 입장 50,000~75,000루피아(사롱 대여 포함). 우붓·키나마니 투어는 온라인 예약이 20% 싸고 기사 포함.",
+    "사원 입장 50,000~75,000루피아(사롱 대여 포함). 우붓·킨타마니 투어는 온라인 예약이 20% 싸고 기사 포함.",
     "Temple entry is IDR 50,000–75,000 including sarong hire; Ubud and Kintamani tours booked online are 20% cheaper with a driver included."
    ],
    "v5": 1,
@@ -4587,7 +4483,7 @@
     "Seminyak Village and Beachwalk: fixed prices, modern"
    ],
    [
-    "아울렛: 발리 컬렉션? 아니고 '발리 갈레리아'가 기념품에 무난",
+    "아울렛: '발리 갈레리아'가 기념품에 무난",
     "For gifts, Bali Galeria is the easiest one-stop shop"
    ],
    [
@@ -4614,17 +4510,10 @@
     ],
     "link": "airalo"
    },
-   {
-    "ico": "🛂",
-    "t": [
-     "관광세·비자",
-     "Levy and visa"
-    ],
-    "b": [
-     "관광세 150,000루피아를 Love Bali에서 미리 납부, e-VOA 500,000루피아",
-     "Pay the IDR 150,000 levy on Love Bali and the IDR 500,000 e-VOA in advance"
-    ]
-   },
+   [
+    "관광세 150,000루피아는 Love Bali에서 미리 내고 바우처를 저장하세요 — 숙소·공항에서 확인합니다. e-VOA 500,000루피아는 연장이 필요할 때만.",
+    "Pay the IDR 150,000 levy on Love Bali in advance and keep the voucher — hotels and the airport check it. The IDR 500,000 e-VOA is only for travellers who may extend."
+   ],
    {
     "ico": "🛵",
     "t": [
@@ -4661,8 +4550,8 @@
   ],
   "prep": [
    [
-    "한국 여권은 e-VOA 필요: evisa.imigrasi.gov.id 에서 500,000루피아(약 $32), 30일·1회 연장. 도착비자 창구도 가능.",
-    "Koreans need an e-VOA: IDR 500,000 (about US$32) at evisa.imigrasi.gov.id, 30 days, extendable once; visa-on-arrival desks also work."
+    "한국 여권은 무비자 30일(연장 불가). 30일을 넘기려면 입국 전 e-VOA 500,000루피아를 받아야 하고, e-VOA는 30일 1회 연장됩니다.",
+    "Korean passports get 30 days visa-free with no extension. To stay longer, enter on a e-VOA (IDR 500,000), which extends once for another 30 days."
    ],
    [
     "발리 관광세 150,000루피아를 lovebali.baliprov.go.id 또는 Love Bali 앱에서 사전 납부 — 바우처 저장.",
@@ -4725,7 +4614,7 @@
   ],
   "eat": [
    [
-    "우붓 '와룽' 골목과 짜앙구 와룽이 25,000~45,000루피아. 관광지 레스토랑은 90,000+.",
+    "우붓 '와룽' 골목과 짱구 와룽이 25,000~45,000루피아. 관광지 레스토랑은 90,000+.",
     "Warungs in Ubud and Canggu charge IDR 25,000–45,000; tourist restaurants start at 90,000."
    ],
    [
@@ -4761,7 +4650,7 @@
     "Half day: Ubud Palace → Ubud market → Campuhan ridge → spa. Four hours."
    ],
    [
-    "하루: 오전 뜨갈랄랑 → 점심 우붓 → 오후 성수 사원 → 저녁 짜앙구. 기사 포함 600,000~800,000루피아.",
+    "하루: 오전 뜨갈랄랑 → 점심 우붓 → 오후 성수 사원 → 저녁 짱구. 기사 포함 600,000~800,000루피아.",
     "Full day: Tegallalang → Ubud lunch → Tirta Empul → Canggu at night; a driver costs 600,000–800,000."
    ],
    [
@@ -4775,8 +4664,8 @@
     "Bali levy IDR 150,000, pay at lovebali.baliprov.go.id or the Love Bali app and keep the voucher"
    ],
    [
-    "한국 여권은 e-VOA 필요: evisa.imigrasi.go.id에서 500,000루피아, 30일 체류·1회 연장",
-    "Korean passports need an e-VOA: IDR 500,000 for 30 days on evisa.imigrasi.go.id, extendable once"
+    "한국 여권은 무비자 30일, 연장은 안 됩니다. 연장이 필요하면 e-VOA(500,000루피아·evisa.imigrasi.go.id)로 입국해 30일을 한 번 더 받으세요.",
+    "Visa-free entry is 30 days with no extension. If you may extend, enter on an e-VOA (IDR 500,000 at evisa.imigrasi.go.id) and add 30 days once."
    ],
    [
     "입국카드+세관신고는 allindonesia.imigrasi.go.id에서 무료 제출(2026년 7월 통합)",

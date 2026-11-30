@@ -500,14 +500,14 @@
     "€1.30 per ride"
    ],
    "f": [
-    13,
-    13
+    12.55,
+    12.55
    ],
-   "cau": 13,
-   "rip": 13,
+   "cau": 12.55,
+   "rip": 12.55,
    "tg": [
-    "10회 €13",
-    "€13 for 10"
+    "10회 €12.55",
+    "€12.55 for 10"
    ],
    "tp": [
     "1회권 €2.55",
@@ -587,43 +587,6 @@
     "공항→시내 공항버스 6.75유로(35분), R2 기차 4.6유로, 택시 35~45유로. T-casual 10회권 12.55유로.",
     "Airport to town: Aerobús €6.75 (35 min), R2 train €4.6, taxi €35–45. A T-casual 10-ride card is €12.55."
    ],
-   "ph": []
-  },
-  {
-   "id": "barcelona-bcn-aerobus",
-   "c": "taxi",
-   "ic": "bus",
-   "n": [
-    "공항 Aerobus",
-    "Airport Aerobus"
-   ],
-   "s": [
-    "35분",
-    "35 min"
-   ],
-   "f": [
-    7.0,
-    7.0
-   ],
-   "cau": 7.0,
-   "rip": 7.0,
-   "tg": [
-    "정찰제",
-    "Fixed"
-   ],
-   "tp": [
-    "기사에게 현금/카드 확인",
-    "Cash or card on board"
-   ],
-   "si": 0,
-   "im": "bus",
-   "ng": 0,
-   "fixed": 1,
-   "wt": [
-    "공항→시내 공항버스 6.75유로(35분), R2 기차 4.6유로, 택시 35~45유로. T-casual 10회권 12.55유로.",
-    "Airport to town: Aerobús €6.75 (35 min), R2 train €4.6, taxi €35–45. A T-casual 10-ride card is €12.55."
-   ],
-   "v4": 1,
    "ph": []
   },
   {
@@ -754,8 +717,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -829,8 +792,8 @@
     "Per 100 g"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -866,8 +829,8 @@
     "Per 100 g"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "cheese",
@@ -1018,8 +981,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "peach",
@@ -1132,8 +1095,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1169,8 +1132,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "grape",
@@ -1283,8 +1246,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1320,8 +1283,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1834,8 +1797,8 @@
     "Pintxos, 5"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     8.0,
@@ -1996,8 +1959,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "sandwich",
@@ -2221,8 +2184,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2281,8 +2244,8 @@
     "Craft beer"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     5.0,
@@ -2432,8 +2395,8 @@
     "Ratafia"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     4.0,
@@ -2880,8 +2843,8 @@
     "Clara beer"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "로컬 바",
+    "Local bar"
    ],
    "f": [
     3.0,
@@ -4711,8 +4674,8 @@
      "Airport to city"
     ],
     "b": [
-     "에어로버스 7.25유로(35분), T-casual 10회 12유로. 택시 25~40유로",
-     "Aerobús €7.25 (35 min), T-casual 10 rides €12, taxi €25–40"
+     "에어로버스 7.25유로(35분), T-casual 10회 12.55유로. 택시 25~40유로",
+     "Aerobús €7.25 (35 min), T-casual 10 rides €12.55, taxi €25–40"
     ]
    },
    {

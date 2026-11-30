@@ -2067,7 +2067,7 @@
     "Side streets are cheaper"
    ],
    "si": 1,
-   "im": "tea",
+   "im": null,
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -2198,14 +2198,14 @@
   {
    "id": "seoul-c046",
    "c": "dining",
-   "ic": "food",
+   "ic": "beer",
    "n": [
     "전통주 한 잔",
     "Traditional liquor"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "주점·바",
+    "Pub / bar"
    ],
    "f": [
     6000,
@@ -2483,8 +2483,8 @@
     "5 pcs"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "tempura",
@@ -2559,8 +2559,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2620,8 +2620,8 @@
     "Draft beer"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "주점·바",
+    "Pub / bar"
    ],
    "f": [
     5000,
@@ -2800,14 +2800,14 @@
   {
    "id": "seoul-c045",
    "c": "dining",
-   "ic": "food",
+   "ic": "beer",
    "n": [
     "막걸리 1병",
     "Makgeolli"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "주점·바",
+    "Pub / bar"
    ],
    "f": [
     5000,
@@ -2933,8 +2933,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -3007,8 +3007,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "rice",
@@ -3083,8 +3083,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -3270,8 +3270,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "rice",

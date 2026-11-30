@@ -247,8 +247,8 @@
     2000,
     2800
    ],
-   "cau": 3300,
-   "rip": 4500,
+   "cau": 3500,
+   "rip": 4600,
    "tg": [
     "71.94 시작",
     "71.94 flag fall"
@@ -262,7 +262,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 600~900TL(호객 주의). 이스탄불카르트 편의점 구매.",
+    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 2,000~2,800TL(호객 주의). 이스탄불카르트 편의점 구매.",
     "Airport: M11 plus metro 40 TL, Havaist bus 60–90, taxi 600–900 (touts). Buy an Istanbulkart at a kiosk."
    ],
    "ph": [],
@@ -270,6 +270,42 @@
     "정액 4,000+",
     "Flat 4,000+"
    ]
+  },
+  {
+   "id": "istanbul-c038",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "공항 택시",
+    "Airport taxi"
+   ],
+   "s": [
+    "공항",
+    "Airport"
+   ],
+   "f": [
+    2000,
+    2800
+   ],
+   "cau": 3500,
+   "rip": 4600,
+   "tg": [
+    "편도",
+    "One way"
+   ],
+   "tp": [
+    "공식 요금·앱 견적 기준",
+    "Official fare or app quote"
+   ],
+   "si": 0,
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 2,000~2,800TL(호객 주의). 이스탄불카르트 편의점 구매.",
+    "Airport: M11 plus metro 40 TL, Havaist bus 60–90, taxi 600–900 (touts). Buy an Istanbulkart at a kiosk."
+   ],
+   "v5": 1,
+   "ph": []
   },
   {
    "id": "istanbul-c050",
@@ -333,43 +369,7 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 600~900TL(호객 주의). 이스탄불카르트 편의점 구매.",
-    "Airport: M11 plus metro 40 TL, Havaist bus 60–90, taxi 600–900 (touts). Buy an Istanbulkart at a kiosk."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "istanbul-c038",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "공항 택시",
-    "Airport taxi"
-   ],
-   "s": [
-    "공항",
-    "Airport"
-   ],
-   "f": [
-    700.0,
-    1200.0
-   ],
-   "cau": 1860.0,
-   "rip": 2760.0,
-   "tg": [
-    "편도",
-    "One way"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 600~900TL(호객 주의). 이스탄불카르트 편의점 구매.",
+    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 2,000~2,800TL(호객 주의). 이스탄불카르트 편의점 구매.",
     "Airport: M11 plus metro 40 TL, Havaist bus 60–90, taxi 600–900 (touts). Buy an Istanbulkart at a kiosk."
    ],
    "v5": 1,
@@ -405,7 +405,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 600~900TL(호객 주의). 이스탄불카르트 편의점 구매.",
+    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 2,000~2,800TL(호객 주의). 이스탄불카르트 편의점 구매.",
     "Airport: M11 plus metro 40 TL, Havaist bus 60–90, taxi 600–900 (touts). Buy an Istanbulkart at a kiosk."
    ],
    "std": 1,
@@ -444,7 +444,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 600~900TL(호객 주의). 이스탄불카르트 편의점 구매.",
+    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 2,000~2,800TL(호객 주의). 이스탄불카르트 편의점 구매.",
     "Airport: M11 plus metro 40 TL, Havaist bus 60–90, taxi 600–900 (touts). Buy an Istanbulkart at a kiosk."
    ],
    "std": 1
@@ -479,7 +479,7 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 600~900TL(호객 주의). 이스탄불카르트 편의점 구매.",
+    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 2,000~2,800TL(호객 주의). 이스탄불카르트 편의점 구매.",
     "Airport: M11 plus metro 40 TL, Havaist bus 60–90, taxi 600–900 (touts). Buy an Istanbulkart at a kiosk."
    ],
    "std": 1,
@@ -550,7 +550,7 @@
    "ng": 0,
    "fixed": 1,
    "wt": [
-    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 600~900TL(호객 주의). 이스탄불카르트 편의점 구매.",
+    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 2,000~2,800TL(호객 주의). 이스탄불카르트 편의점 구매.",
     "Airport: M11 plus metro 40 TL, Havaist bus 60–90, taxi 600–900 (touts). Buy an Istanbulkart at a kiosk."
    ],
    "v4": 1,
@@ -586,7 +586,7 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 600~900TL(호객 주의). 이스탄불카르트 편의점 구매.",
+    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 2,000~2,800TL(호객 주의). 이스탄불카르트 편의점 구매.",
     "Airport: M11 plus metro 40 TL, Havaist bus 60–90, taxi 600–900 (touts). Buy an Istanbulkart at a kiosk."
    ],
    "v5": 1,
@@ -622,7 +622,7 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 600~900TL(호객 주의). 이스탄불카르트 편의점 구매.",
+    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 2,000~2,800TL(호객 주의). 이스탄불카르트 편의점 구매.",
     "Airport: M11 plus metro 40 TL, Havaist bus 60–90, taxi 600–900 (touts). Buy an Istanbulkart at a kiosk."
    ],
    "std": 1,
@@ -726,7 +726,7 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 600~900TL(호객 주의). 이스탄불카르트 편의점 구매.",
+    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 2,000~2,800TL(호객 주의). 이스탄불카르트 편의점 구매.",
     "Airport: M11 plus metro 40 TL, Havaist bus 60–90, taxi 600–900 (touts). Buy an Istanbulkart at a kiosk."
    ],
    "v5": 1,
@@ -832,8 +832,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -869,8 +869,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -906,45 +906,8 @@
     "6 pcs"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 카드쾨이 시장·현지 과일가게. 관광지 2배.",
-    "Fruit: Kadıköy market and local greengrocers; tourist areas double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "istanbul-c006",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "발륵 에크멕",
-    "Balık ekmek"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    100.0,
-    200.0
-   ],
-   "cau": 310.0,
-   "rip": 460.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -980,8 +943,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1017,8 +980,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1054,8 +1017,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1091,8 +1054,8 @@
     "Per kg"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "pomegranate",
@@ -1129,8 +1092,8 @@
     "Per 500 g"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "olive",
@@ -1167,8 +1130,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1204,8 +1167,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "시장·마트 정찰가",
+    "Market scale price — fixed"
    ],
    "si": 0,
    "im": "tea",
@@ -1518,14 +1481,14 @@
   {
    "id": "istanbul-c017",
    "c": "dining",
-   "ic": "food",
+   "ic": "beer",
    "n": [
     "라크 1잔",
     "Raki"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "메이하네·바",
+    "Meyhane / bar"
    ],
    "f": [
     300.0,
@@ -1546,7 +1509,7 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "에페스 생맥주 0.5L 80~120TL, 관광지 180. 라크는 마트가 절반.",
+    "에페스 생맥주 0.5L 120~200TL, 관광지 280. 라크는 마트가 절반.",
     "Efes draft 0.5 L 80–120 TL, 180 tourist; raki at supermarkets is half."
    ],
    "v5": 1,
@@ -1657,7 +1620,7 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "술탄아흐메트 관광지 2배. 카라쾨이·카드쾨이 로컬 식당이 100~150TL, 관광지 250+.",
+    "술탄아흐메트 관광지 2배. 이스켄데르 1인 320~500TL, 관광지 600+. 카드쾨이·카라쾨이 로컬은 300선.",
     "Sultanahmet doubles it; Karaköy and Kadıköy locals charge 100–150 TL versus 250+ in tourist spots."
    ],
    "v5": 1,
@@ -1695,7 +1658,7 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "술탄아흐메트 관광지 2배. 카라쾨이·카드쾨이 로컬 식당이 100~150TL, 관광지 250+.",
+    "술탄아흐메트 관광지 2배. 이스켄데르 1인 320~500TL, 관광지 600+. 카드쾨이·카라쾨이 로컬은 300선.",
     "Sultanahmet doubles it; Karaköy and Kadıköy locals charge 100–150 TL versus 250+ in tourist spots."
    ],
    "v5": 1,
@@ -1733,7 +1696,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "술탄아흐메트 관광지 2배. 카라쾨이·카드쾨이 로컬 식당이 100~150TL, 관광지 250+.",
+    "술탄아흐메트 관광지 2배. 이스켄데르 1인 320~500TL, 관광지 600+. 카드쾨이·카라쾨이 로컬은 300선.",
     "Sultanahmet doubles it; Karaköy and Kadıköy locals charge 100–150 TL versus 250+ in tourist spots."
    ],
    "ph": []
@@ -1761,8 +1724,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -1821,8 +1784,8 @@
     "Meze, 3"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "메이하네·바",
+    "Meyhane / bar"
    ],
    "f": [
     180.0,
@@ -1881,47 +1844,10 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "에페스 생맥주 0.5L 80~120TL, 관광지 180. 라크는 마트가 절반.",
+    "에페스 생맥주 0.5L 120~200TL, 관광지 280. 라크는 마트가 절반.",
     "Efes draft 0.5 L 80–120 TL, 180 tourist; raki at supermarkets is half."
    ],
    "std": 1,
-   "ph": []
-  },
-  {
-   "id": "istanbul-c002",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "도네르",
-    "Döner"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    120.0,
-    250.0
-   ],
-   "cau": 388.0,
-   "rip": 575.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "술탄아흐메트 관광지 2배. 카라쾨이·카드쾨이 로컬 식당이 100~150TL, 관광지 250+.",
-    "Sultanahmet doubles it; Karaköy and Kadıköy locals charge 100–150 TL versus 250+ in tourist spots."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -2040,7 +1966,7 @@
    "c": "dining",
    "ic": "coffee",
    "n": [
-    "타흐미스",
+    "타흐미스 커피",
     "Tahmis coffee"
    ],
    "s": [
@@ -2078,7 +2004,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "되네르",
+    "도네르",
     "Doner"
    ],
    "s": [
@@ -2108,7 +2034,7 @@
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "술탄아흐메트 관광지 2배. 카라쾨이·카드쾨이 로컬 식당이 100~150TL, 관광지 250+.",
+    "술탄아흐메트 관광지 2배. 이스켄데르 1인 320~500TL, 관광지 600+. 카드쾨이·카라쾨이 로컬은 300선.",
     "Sultanahmet doubles it; Karaköy and Kadıköy locals charge 100–150 TL versus 250+ in tourist spots."
    ],
    "v4": 1
@@ -2144,7 +2070,7 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "술탄아흐메트 관광지 2배. 카라쾨이·카드쾨이 로컬 식당이 100~150TL, 관광지 250+.",
+    "술탄아흐메트 관광지 2배. 이스켄데르 1인 320~500TL, 관광지 600+. 카드쾨이·카라쾨이 로컬은 300선.",
     "Sultanahmet doubles it; Karaköy and Kadıköy locals charge 100–150 TL versus 250+ in tourist spots."
    ],
    "v5": 1,
@@ -2159,8 +2085,8 @@
     "Efes beer"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "메이하네·바",
+    "Meyhane / bar"
    ],
    "f": [
     120.0,
@@ -2182,7 +2108,7 @@
    "ng": 0,
    "fixed": 0,
    "wt": [
-    "에페스 생맥주 0.5L 80~120TL, 관광지 180. 라크는 마트가 절반.",
+    "에페스 생맥주 0.5L 120~200TL, 관광지 280. 라크는 마트가 절반.",
     "Efes draft 0.5 L 80–120 TL, 180 tourist; raki at supermarkets is half."
    ],
    "v5": 1,
@@ -2248,8 +2174,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "im": "orange",
@@ -2286,15 +2212,15 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "술탄아흐메트 관광지 2배. 카라쾨이·카드쾨이 로컬 식당이 100~150TL, 관광지 250+.",
+    "술탄아흐메트 관광지 2배. 이스켄데르 1인 320~500TL, 관광지 600+. 카드쾨이·카라쾨이 로컬은 300선.",
     "Sultanahmet doubles it; Karaköy and Kadıköy locals charge 100–150 TL versus 250+ in tourist spots."
    ],
    "v5": 1,
@@ -2323,8 +2249,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2360,8 +2286,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2379,7 +2305,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "수 북레니",
+    "수 뵈레기",
     "Su böreği"
    ],
    "s": [
@@ -2397,8 +2323,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2434,8 +2360,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "메뉴판 정찰가",
+    "Menu price — fixed"
    ],
    "si": 0,
    "vl": "street",
@@ -2489,9 +2415,9 @@
   {
    "id": "istanbul-c082",
    "c": "dining",
-   "ic": "food",
+   "ic": "beer",
    "n": [
-    "보자",
+    "보자(Boza)",
     "Boza"
    ],
    "s": [
@@ -2528,7 +2454,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "발릭 에크메크",
+    "발륵 에크메크(생선 샌드위치)",
     "Balik ekmek"
    ],
    "s": [
@@ -2600,48 +2526,11 @@
    "ph": []
   },
   {
-   "id": "ist-tea",
-   "c": "dining",
-   "ic": "coffee",
-   "n": [
-    "차 1잔",
-    "Çay"
-   ],
-   "s": [
-    "동네 차집",
-    "Local tea house"
-   ],
-   "f": [
-    20,
-    35
-   ],
-   "cau": 50,
-   "rip": 70,
-   "tg": [
-    "20~35",
-    "20–35"
-   ],
-   "tp": [
-    "해안 60",
-    "Waterfront 60"
-   ],
-   "si": 1,
-   "im": "tea",
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "카라쾨이·카드쾨이 로컬 식당이 술탄아흐메트의 절반.",
-    "Karaköy and Kadıköy locals are half of Sultanahmet."
-   ],
-   "ph": []
-  },
-  {
    "id": "istanbul-cay",
    "c": "dining",
    "ic": "coffee",
    "n": [
-    "차이(홍차)",
+    "차이 1잔(홍차)",
     "Cay"
    ],
    "s": [
