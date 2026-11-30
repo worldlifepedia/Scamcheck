@@ -566,29 +566,29 @@
   },
   {
    "id": "dad-seafood",
-   "c": "fruit",
+   "c": "dining",
    "ic": "food",
    "n": [
-    "해산물 저녁 2인",
-    "Seafood dinner for two"
+    "새우·조개 구이 1접시",
+    "Grilled prawn & clam plate"
    ],
    "s": [
-    "미케·한강",
-    "My Khe / Han River"
+    "해산물 식당 · 1접시",
+    "Seafood shop · one plate"
    ],
    "f": [
-    200000,
-    400000
+    90000,
+    160000
    ],
-   "cau": 550000,
-   "rip": 800000,
+   "cau": 240000,
+   "rip": 340000,
    "tg": [
-    "2인 20~40만",
-    "200–400k"
+    "1접시",
+    "Per plate"
    ],
    "tp": [
-    "kg 단위 가격 먼저 확인",
-    "Confirm price per kg first"
+    "무게 확인 후 조리, 조리비 따로",
+    "Weigh first; cooking fee is separate"
    ],
    "si": 2
   },

@@ -328,26 +328,26 @@
    "c": "fruit",
    "ic": "food",
    "n": [
-    "넴느엉 세트",
-    "Nem nuong set"
+    "넴느엉 꼬치 5개",
+    "Nem nuong, 5 skewers"
    ],
    "s": [
-    "2인, 직접 싸 먹기",
-    "For two"
+    "로컬 식당 · 꼬치",
+    "Local shop · skewers"
    ],
    "f": [
-    80000,
-    140000
+    40000,
+    70000
    ],
-   "cau": 180000,
-   "rip": 250000,
+   "cau": 100000,
+   "rip": 140000,
    "tg": [
-    "8~14만동",
-    "80–140k"
+    "5개",
+    "5 skewers"
    ],
    "tp": [
-    "채소·라이스페이퍼 포함",
-    "Includes wraps"
+    "쌈 채소와 소스 포함 확인",
+    "Ask if herbs and dip are included"
    ],
    "si": 2
   },

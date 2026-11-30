@@ -1,0 +1,944 @@
+{
+ "cities": {
+  "bangkok": {
+   "file": "4Y1A1159_Bangkok_(33536795515).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:4Y1A1159_Bangkok_%2833536795515%29.jpg",
+   "author": "Ninara from Helsinki, Finland",
+   "license": "CC BY 2.0",
+   "title": "Bangkok"
+  },
+  "da-nang": {
+   "file": "Dragon_Bridge,_Da_Nang_during_day_-_20230819_(cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dragon_Bridge%2C_Da_Nang_during_day_-_20230819_%28cropped%29.jpg",
+   "author": "Somerset999",
+   "license": "CC BY-SA 4.0",
+   "title": "Da Nang"
+  },
+  "nha-trang": {
+   "file": "Nha_Trang_,_Vietnam_-_panoramio_(35).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nha_Trang_%2C_Vietnam_-_panoramio_%2835%29.jpg",
+   "author": "Kaz Ish",
+   "license": "CC BY-SA 3.0",
+   "title": "Nha Trang"
+  },
+  "tokyo": {
+   "file": "Skyscrapers_of_Shinjuku_2009_January.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January.jpg",
+   "author": "Morio",
+   "license": "CC BY-SA 3.0",
+   "title": "Tokyo"
+  },
+  "osaka": {
+   "file": "Osaka_Castle_03bs3200.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_03bs3200.jpg",
+   "author": "663highland",
+   "license": "CC BY 2.5",
+   "title": "Osaka"
+  },
+  "fukuoka": {
+   "file": "Fukuoka_Skyline_of_Seaside_Momochi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fukuoka_Skyline_of_Seaside_Momochi.jpg",
+   "author": "Nryate",
+   "license": "CC BY-SA 4.0",
+   "title": "Fukuoka"
+  },
+  "taipei": {
+   "file": "Taipei_Skyline_2022.06.29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Taipei_Skyline_2022.06.29.jpg",
+   "author": "毛貓大少爺",
+   "license": "CC BY-SA 2.0",
+   "title": "Taipei"
+  },
+  "hanoi": {
+   "file": "Hanoi_skyline_with_Ba_Vi_Mountain.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanoi_skyline_with_Ba_Vi_Mountain.jpg",
+   "author": "Quangnlnhe182394",
+   "license": "CC0",
+   "title": "Hanoi"
+  },
+  "ho-chi-minh": {
+   "file": "Ho_Chi_Minh_City,_City_Hall,_2020-01_CN-03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City%2C_City_Hall%2C_2020-01_CN-03.jpg",
+   "author": "Steffen Schmitz (more photos)",
+   "license": "CC BY-SA 4.0",
+   "title": "Ho Chi Minh City"
+  },
+  "singapore": {
+   "file": "Flag_of_Singapore.svg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Singapore.svg",
+   "author": "Original: Government of Singapore Vector:  Zscout370",
+   "license": "Public domain",
+   "title": "Singapore"
+  },
+  "bali": {
+   "file": "Bali_in_Indonesia_(special_marker).svg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bali_in_Indonesia_%28special_marker%29.svg",
+   "author": "TUBS",
+   "license": "CC BY-SA 3.0",
+   "title": "Bali"
+  },
+  "delhi": {
+   "file": "Jama_Masjid_2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jama_Masjid_2011.jpg",
+   "author": "Marcin Białek",
+   "license": "CC BY-SA 4.0",
+   "title": "Delhi"
+  },
+  "phuket": {
+   "file": "Phuket_Aerial.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Phuket_Aerial.jpg",
+   "author": "Bennypc",
+   "license": "CC BY-SA 4.0",
+   "title": "Phuket province"
+  },
+  "seoul": {
+   "file": "중화전의_낮.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%EC%A4%91%ED%99%94%EC%A0%84%EC%9D%98_%EB%82%AE.jpg",
+   "author": "Eunmi Park",
+   "license": "CC BY-SA 4.0",
+   "title": "Seoul"
+  },
+  "paris": {
+   "file": "La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_août_2014_(2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg",
+   "author": "Yann Caradec from Paris, France",
+   "license": "CC BY-SA 2.0",
+   "title": "Paris"
+  },
+  "barcelona": {
+   "file": "Evening_light_over_Barcelona.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Evening_light_over_Barcelona.jpg",
+   "author": "M McBey",
+   "license": "CC BY 2.0",
+   "title": "Barcelona"
+  },
+  "london": {
+   "file": "London_Skyline_(125508655).jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:London_Skyline_%28125508655%29.jpeg",
+   "author": "Ilya Grigorik",
+   "license": "CC BY-SA 3.0",
+   "title": "London"
+  },
+  "rome": {
+   "file": "Colosseo_2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+   "author": "FeaturedPics",
+   "license": "CC BY-SA 4.0",
+   "title": "Rome"
+  },
+  "amsterdam": {
+   "file": "Imagen_de_los_canales_concéntricos_en_Ámsterdam.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Imagen_de_los_canales_conc%C3%A9ntricos_en_%C3%81msterdam.png",
+   "author": "Andrés Barrios",
+   "license": "CC BY-SA 4.0",
+   "title": "Amsterdam"
+  },
+  "prague": {
+   "file": "Prague_(6365119737).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Prague_%286365119737%29.jpg",
+   "author": "Moyan Brenn from Italy",
+   "license": "CC BY 2.0",
+   "title": "Prague"
+  },
+  "lisbon": {
+   "file": "Lisbon_(36831596786)_(cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lisbon_%2836831596786%29_%28cropped%29.jpg",
+   "author": "Deensel",
+   "license": "CC BY 2.0",
+   "title": "Lisbon"
+  },
+  "budapest": {
+   "file": "View_from_Gellért_Hill_to_the_Danube,_Hungary_-_Budapest_(28493220635).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:View_from_Gell%C3%A9rt_Hill_to_the_Danube%2C_Hungary_-_Budapest_%2828493220635%29.jpg",
+   "author": "Visions of Domino",
+   "license": "CC BY 2.0",
+   "title": "Budapest"
+  },
+  "istanbul": {
+   "file": "Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Historical_peninsula_and_modern_skyline_of_Istanbul.jpg",
+   "author": "Hunanuk",
+   "license": "CC0",
+   "title": "Istanbul"
+  },
+  "dubai": {
+   "file": "Burj_Khalifa_2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_2021.jpg",
+   "author": "Wikimedia Commons contributor",
+   "license": "CC",
+   "title": "Dubai"
+  },
+  "marrakech": {
+   "file": "Marrakech,_Morocco_(5421595453)_(5).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marrakech%2C_Morocco_%285421595453%29_%285%29.jpg",
+   "author": "YoTuT from United States",
+   "license": "CC BY 2.0",
+   "title": "Marrakesh"
+  },
+  "cairo": {
+   "file": "Cairo_From_Tower_(cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cairo_From_Tower_%28cropped%29.jpg",
+   "author": "Wael El Sisi",
+   "license": "CC BY-SA 3.0",
+   "title": "Cairo"
+  },
+  "new-york": {
+   "file": "View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg",
+   "author": "Dllu",
+   "license": "CC BY-SA 4.0",
+   "title": "New York City"
+  },
+  "cancun": {
+   "file": "Cancun_Strand_Luftbild_(22143397586).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cancun_Strand_Luftbild_%2822143397586%29.jpg",
+   "author": "dronepicr",
+   "license": "CC BY 2.0",
+   "title": "Cancún"
+  }
+ },
+ "items": {
+  "padthai": {
+   "file": "Phat_Thai_kung_Chang_Khien_street_stall.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Phat_Thai_kung_Chang_Khien_street_stall.jpg",
+   "author": "Takeaway",
+   "license": "CC BY-SA 3.0",
+   "title": "Pad thai"
+  },
+  "mangosticky": {
+   "file": "Mango_sticy_rice_(3859549574).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mango_sticy_rice_%283859549574%29.jpg",
+   "author": "Dennis Wong from Hong Kong, Hong Kong",
+   "license": "CC BY 2.0",
+   "title": "Mango sticky rice"
+  },
+  "banhmi": {
+   "file": "Bánh_mì_thịt_nướng.png",
+   "page": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC_th%E1%BB%8Bt_n%C6%B0%E1%BB%9Bng.png",
+   "author": "nsaum75¡שיחת!‎",
+   "license": "CC BY-SA 3.0",
+   "title": "Bánh mì"
+  },
+  "pho": {
+   "file": "Bowl_of_Meatball_pho.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bowl_of_Meatball_pho.jpg",
+   "author": "SerraKnightz",
+   "license": "CC BY 4.0",
+   "title": "Pho"
+  },
+  "takoyaki": {
+   "file": "ソースとポン酢のたこ焼き.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%A8%E3%83%9D%E3%83%B3%E9%85%A2%E3%81%AE%E3%81%9F%E3%81%93%E7%84%BC%E3%81%8D.jpg",
+   "author": "加茂川の民",
+   "license": "CC0",
+   "title": "Takoyaki"
+  },
+  "sushi": {
+   "file": "Sushi_platter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sushi_platter.jpg",
+   "author": "chidorian from Japan",
+   "license": "CC BY-SA 2.0",
+   "title": "Sushi"
+  },
+  "ramen": {
+   "file": "Shoyu_Ramen（Tokyo_Ramen）_-_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg",
+   "author": "Quercus acuta",
+   "license": "CC BY-SA 4.0",
+   "title": "Ramen"
+  },
+  "macaron": {
+   "file": "VanillaMacaron.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:VanillaMacaron.jpg",
+   "author": "Michelle Naherny",
+   "license": "CC BY-SA 4.0",
+   "title": "Macaron"
+  },
+  "croissant": {
+   "file": "Croissant-Petr_Kratochvil.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Croissant-Petr_Kratochvil.jpg",
+   "author": "Petr Kratochvil",
+   "license": "CC0",
+   "title": "Croissant"
+  },
+  "paella": {
+   "file": "01_Paella_Valenciana_original.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:01_Paella_Valenciana_original.jpg",
+   "author": "Jan Harenburg",
+   "license": "CC BY-SA 4.0",
+   "title": "Paella"
+  },
+  "dimsum": {
+   "file": "Chinese_DimSum_(9023590541).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chinese_DimSum_%289023590541%29.jpg",
+   "author": "LeonardKong",
+   "license": "CC BY 2.0",
+   "title": "Dim sum"
+  },
+  "chickenrice": {
+   "file": "Hainanese_Chicken_Rice.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hainanese_Chicken_Rice.jpg",
+   "author": "No machine-readable author provided. Terence assumed (based on copyright claims).",
+   "license": "CC BY 2.5",
+   "title": "Hainanese chicken rice"
+  },
+  "laksa": {
+   "file": "Nyonya_Laksa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nyonya_Laksa.jpg",
+   "author": "Giddy98",
+   "license": "CC BY-SA 4.0",
+   "title": "Laksa"
+  },
+  "tuktuk": {
+   "file": "Bajaj_auto-rickshaw_in_Sri_Lanka.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bajaj_auto-rickshaw_in_Sri_Lanka.jpg",
+   "author": "calflier001, cropped by uploader Mr.choppers",
+   "license": "CC BY-SA 2.0",
+   "title": "Auto rickshaw"
+  },
+  "mango": {
+   "file": "Mangos_-_single_and_halved.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg",
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "title": "Mango"
+  },
+  "durian": {
+   "file": "Durian_in_black.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Durian_in_black.jpg",
+   "author": "مانفی",
+   "license": "CC BY-SA 4.0",
+   "title": "Durian"
+  },
+  "coconut": {
+   "file": "Cocos_nucifera_-_Köhler–s_Medizinal-Pflanzen-187.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cocos_nucifera_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-187.jpg",
+   "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+   "license": "Public domain",
+   "title": "Coconut"
+  },
+  "vncoffee": {
+   "file": "Viet-coffee.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Viet-coffee.jpg",
+   "author": "Mike Verdone",
+   "license": "Public domain",
+   "title": "Cà phê sữa đá"
+  },
+  "beer": {
+   "file": "Jeju_beer_09_(cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeju_beer_09_%28cropped%29.jpg",
+   "author": "KOREA.NET - Official page of the Republic of Korea",
+   "license": "CC BY 2.0",
+   "title": "Beer"
+  },
+  "silk": {
+   "file": "Thai_Silk_Cloth_-_Ban_Tha_Sawang.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thai_Silk_Cloth_-_Ban_Tha_Sawang.jpg",
+   "author": "JJ Harrison (https://www.jjharrison.com.au/)",
+   "license": "CC BY-SA 3.0",
+   "title": "Thai silk"
+  },
+  "magnet": {
+   "file": "Colección_de_imanes_de_frigorífico_(RPS_28-06-2015).png",
+   "page": "https://commons.wikimedia.org/wiki/File:Colecci%C3%B3n_de_imanes_de_frigor%C3%ADfico_%28RPS_28-06-2015%29.png",
+   "author": "Raimundo Pastor",
+   "license": "CC BY-SA 4.0",
+   "title": "Refrigerator magnet"
+  },
+  "thaitea": {
+   "file": "Cha_yen.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Cha_yen.JPG",
+   "author": "Takeaway",
+   "license": "CC BY-SA 3.0",
+   "title": "Thai tea"
+  },
+  "tempura": {
+   "file": "Tempura_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tempura_01.jpg",
+   "author": "Yaco*",
+   "license": "CC BY 2.0",
+   "title": "Tempura"
+  },
+  "gelato": {
+   "file": "Delicious_Gelato_on_display.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Delicious_Gelato_on_display.jpg",
+   "author": "EquipmentAndConcepts",
+   "license": "CC BY-SA 4.0",
+   "title": "Gelato"
+  },
+  "oliveoil": {
+   "file": "Oliven_V1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oliven_V1.jpg",
+   "author": "Poyraz 72",
+   "license": "CC BY-SA 4.0",
+   "title": "Olive oil"
+  },
+  "ham": {
+   "file": "Jamon_iberico_de_bellota_2_(cinco_jotas).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jamon_iberico_de_bellota_2_%28cinco_jotas%29.jpg",
+   "author": "Cantabrucu",
+   "license": "CC0",
+   "title": "Jamón ibérico"
+  },
+  "onigiri": {
+   "file": "小料理バルさくら_特製おにぎり.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E6%96%99%E7%90%86%E3%83%90%E3%83%AB%E3%81%95%E3%81%8F%E3%82%89_%E7%89%B9%E8%A3%BD%E3%81%8A%E3%81%AB%E3%81%8E%E3%82%8A.jpg",
+   "author": "脇山航",
+   "license": "CC BY-SA 4.0",
+   "title": "Onigiri"
+  },
+  "yakiniku": {
+   "file": "Yakiniku_002.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yakiniku_002.jpg",
+   "author": "Jonathan Lin",
+   "license": "CC BY-SA 2.0",
+   "title": "Yakiniku"
+  },
+  "seafood": {
+   "file": "Plateau_van_zeevruchten.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Plateau_van_zeevruchten.jpg",
+   "author": "Frits Hoogesteger at nl.wikibooks",
+   "license": "CC BY-SA 3.0",
+   "title": "Seafood"
+  },
+  "streetfood": {
+   "file": "StreetfoodNY.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:StreetfoodNY.jpg",
+   "author": "hu:User:Totya",
+   "license": "CC BY-SA 3.0",
+   "title": "Street food"
+  },
+  "fruitmarket": {
+   "file": "Fruit_Platter-_Seasonal_Fruits.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fruit_Platter-_Seasonal_Fruits.jpg",
+   "author": "روتانا",
+   "license": "CC BY 4.0",
+   "title": "Fruit"
+  },
+  "market": {
+   "file": "The_Moorish_Bazaar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Moorish_Bazaar.jpg",
+   "author": "Rudolf Ernst",
+   "license": "Public domain",
+   "title": "Market (place)"
+  },
+  "convenience": {
+   "file": "Corner_shop,_Stainland_Road,_Holywell_Green,_Stainland_-_geograph.org.uk_-_586201.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Corner_shop%2C_Stainland_Road%2C_Holywell_Green%2C_Stainland_-_geograph.org.uk_-_586201.jpg",
+   "author": "Humphrey Bolton",
+   "license": "CC BY-SA 2.0",
+   "title": "Convenience store"
+  },
+  "taxi": {
+   "file": "TAXI.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TAXI.jpg",
+   "author": "Petar Milošević",
+   "license": "CC BY-SA 4.0",
+   "title": "Taxi"
+  },
+  "train": {
+   "file": "Seoul-metro-2009-20180916-103548.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Seoul-metro-2009-20180916-103548.jpg",
+   "author": "LERK",
+   "license": "CC BY-SA 4.0",
+   "title": "Rapid transit"
+  },
+  "temple": {
+   "file": "เจดีย์ประธานทรงปรางค์วัดอรุณ2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
+   "author": "Mastertongapollo",
+   "license": "CC BY-SA 4.0",
+   "title": "Wat Arun"
+  },
+  "coffee": {
+   "file": "Latte_and_dark_coffee.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Latte_and_dark_coffee.jpg",
+   "author": "Bex Walton",
+   "license": "CC BY 2.0",
+   "title": "Coffee"
+  },
+  "icecream": {
+   "file": "Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg",
+   "author": "Steven Depolo",
+   "license": "CC BY 2.0",
+   "title": "Ice cream"
+  },
+  "noodle": {
+   "file": "Nabeyaku_ramen_(cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nabeyaku_ramen_%28cropped%29.jpg",
+   "author": "The original uploader was Hykw-a4 at Japanese Wikipedia.",
+   "license": "CC BY-SA 3.0",
+   "title": "Noodle soup"
+  },
+  "tonkatsu": {
+   "file": "\"Amai-Yuwaku\"_Special_Loin_Pork_Cutlet1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%22Amai-Yuwaku%22_Special_Loin_Pork_Cutlet1.jpg",
+   "author": "ＫｏＺ",
+   "license": "CC BY-SA 4.0",
+   "title": "Tonkatsu"
+  },
+  "udon": {
+   "file": "鶏天のうどん.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E9%B6%8F%E5%A4%A9%E3%81%AE%E3%81%86%E3%81%A9%E3%82%93.jpg",
+   "author": "加茂川の民",
+   "license": "CC0",
+   "title": "Udon"
+  },
+  "soba": {
+   "file": "一般的なざる蕎麦.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%80%E8%88%AC%E7%9A%84%E3%81%AA%E3%81%96%E3%82%8B%E8%95%8E%E9%BA%A6.jpg",
+   "author": "加茂川の民2",
+   "license": "CC0",
+   "title": "Soba"
+  },
+  "curryrice": {
+   "file": "Beef_curry_rice_003.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Beef_curry_rice_003.jpg",
+   "author": "Ocdp",
+   "license": "CC0",
+   "title": "Japanese curry"
+  },
+  "yakitori": {
+   "file": "Cooking_yakitori.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cooking_yakitori.jpg",
+   "author": "竹麦魚(Searobin)",
+   "license": "CC BY-SA 3.0",
+   "title": "Yakitori"
+  },
+  "okonomiyaki": {
+   "file": "Okonomiyaki_001.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Okonomiyaki_001.jpg",
+   "author": "ume-y",
+   "license": "CC BY 2.0",
+   "title": "Okonomiyaki"
+  },
+  "gyoza": {
+   "file": "台灣南投草屯水餃Nantou,_Taiwan_Caotun_dumplings.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E5%8D%97%E6%8A%95%E8%8D%89%E5%B1%AF%E6%B0%B4%E9%A4%83Nantou%2C_Taiwan_Caotun_dumplings.jpg",
+   "author": "Yeepunchmen",
+   "license": "CC BY-SA 4.0",
+   "title": "Jiaozi"
+  },
+  "beefnoodle": {
+   "file": "Lanzhou_La_Mian.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lanzhou_La_Mian.jpg",
+   "author": "MDRX",
+   "license": "CC BY-SA 4.0",
+   "title": "Beef noodle soup"
+  },
+  "luroufan": {
+   "file": "Lurou_fan(Taiwanese_cuisine).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lurou_fan%28Taiwanese_cuisine%29.jpg",
+   "author": "Jzest",
+   "license": "CC BY-SA 2.5",
+   "title": "Lu rou fan"
+  },
+  "bubbletea": {
+   "file": "Bubble_Tea.png",
+   "page": "https://commons.wikimedia.org/wiki/File:Bubble_Tea.png",
+   "author": "Howief",
+   "license": "CC BY-SA 3.0",
+   "title": "Bubble tea"
+  },
+  "pineapplecake": {
+   "file": "Taiwanese_Pineapple_Cake_001.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Taiwanese_Pineapple_Cake_001.jpg",
+   "author": "Ocdp",
+   "license": "CC0",
+   "title": "Pineapple cake"
+  },
+  "chilicrab": {
+   "file": "Chilli_crab-02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chilli_crab-02.jpg",
+   "author": "megawatts86",
+   "license": "CC BY-SA 2.0",
+   "title": "Chili crab"
+  },
+  "kayatoast": {
+   "file": "Kaya_toast_on_a_plate.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaya_toast_on_a_plate.jpg",
+   "author": "Pinklily08",
+   "license": "CC BY-SA 4.0",
+   "title": "Kaya toast"
+  },
+  "bak kut teh": {
+   "file": "Song_Fa_Bak_Kut_Teh,_New_Bridge_Rd,_Singapore_(2023)_06.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Song_Fa_Bak_Kut_Teh%2C_New_Bridge_Rd%2C_Singapore_%282023%29_06.jpg",
+   "author": "Chainwit.",
+   "license": "CC BY 4.0",
+   "title": "Bak kut teh"
+  },
+  "banhxeo": {
+   "file": "Banh_Xeo_with_fish_sauce_and_vegetables.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Banh_Xeo_with_fish_sauce_and_vegetables.jpg",
+   "author": "HungryHuy",
+   "license": "CC BY 2.0",
+   "title": "Bánh xèo"
+  },
+  "miquang": {
+   "file": "Mì_Quảng,_Da_Nang,_Vietnam.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%AC_Qu%E1%BA%A3ng%2C_Da_Nang%2C_Vietnam.jpg",
+   "author": "Christopher Crouzet",
+   "license": "CC BY-SA 4.0",
+   "title": "Mì Quảng"
+  },
+  "buncha": {
+   "file": "Bún_chả_Vietnamese_food.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3_Vietnamese_food.jpg",
+   "author": "stuart_spivack",
+   "license": "CC BY 2.0",
+   "title": "Bún chả"
+  },
+  "springroll": {
+   "file": "Spring_Rolls_(3357696061).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spring_Rolls_%283357696061%29.jpg",
+   "author": "Donna Benjamin",
+   "license": "CC BY-SA 2.0",
+   "title": "Spring roll"
+  },
+  "eggcoffee": {
+   "file": "Cà_phê_trứng.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:C%C3%A0_ph%C3%AA_tr%E1%BB%A9ng.jpg",
+   "author": "travel oriented",
+   "license": "CC BY-SA 2.0",
+   "title": "Egg coffee"
+  },
+  "sontam": {
+   "file": "2013_Tam_Lao.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2013_Tam_Lao.jpg",
+   "author": "Takeaway",
+   "license": "CC BY-SA 3.0",
+   "title": "Som tam"
+  },
+  "thaicurry": {
+   "file": "Thai_green_chicken_curry_and_roti.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thai_green_chicken_curry_and_roti.jpg",
+   "author": "Takeaway",
+   "license": "CC BY-SA 3.0",
+   "title": "Green curry"
+  },
+  "satay": {
+   "file": "Sate_Udang.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Sate_Udang.JPG",
+   "author": "Gunawan Kartapranata",
+   "license": "CC BY-SA 4.0",
+   "title": "Satay"
+  },
+  "roti": {
+   "file": "YosriRotiCanai.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:YosriRotiCanai.jpg",
+   "author": "Yosri at ms.wikipedia",
+   "license": "GFDL",
+   "title": "Roti canai"
+  },
+  "taiyaki": {
+   "file": "Taiyaki_003.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Taiyaki_003.jpg",
+   "author": "Ocdp",
+   "license": "CC0",
+   "title": "Taiyaki"
+  },
+  "mochi": {
+   "file": "Mochi_002.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mochi_002.jpg",
+   "author": "Kropsoq",
+   "license": "CC BY-SA 3.0",
+   "title": "Mochi"
+  },
+  "castella": {
+   "file": "Castella,made_in_nagasaki-city,japan.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Castella%2Cmade_in_nagasaki-city%2Cjapan.JPG",
+   "author": "katorisi",
+   "license": "CC BY-SA 3.0",
+   "title": "Castella"
+  },
+  "churros": {
+   "file": "Chocolate_con_churros_(27343655726).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chocolate_con_churros_%2827343655726%29.jpg",
+   "author": "Joy",
+   "license": "CC BY 2.0",
+   "title": "Churros"
+  },
+  "tapas": {
+   "file": "TapasenBarcelona.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:TapasenBarcelona.JPG",
+   "author": "Elemaki",
+   "license": "CC BY 3.0",
+   "title": "Tapas"
+  },
+  "sangria": {
+   "file": "Red_Wine_Sangria_with_lemon,_lime,_apple,_and_orange_served_in_a_glass_-_Evan_Swigart.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Wine_Sangria_with_lemon%2C_lime%2C_apple%2C_and_orange_served_in_a_glass_-_Evan_Swigart.jpg",
+   "author": "Evan Swigart from Chicago, USA",
+   "license": "CC BY 2.0",
+   "title": "Sangria"
+  },
+  "baguette": {
+   "file": "Baguettes,_Paris,_France_-_panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Baguettes%2C_Paris%2C_France_-_panoramio.jpg",
+   "author": "Nick Thweatt",
+   "license": "CC BY-SA 3.0",
+   "title": "Baguette"
+  },
+  "cheese": {
+   "file": "Cheese_platter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cheese_platter.jpg",
+   "author": "Wikimedia Commons contributor",
+   "license": "CC BY-SA 3.0",
+   "title": "Cheese"
+  },
+  "wine": {
+   "file": "Red_and_white_wine_in_glass.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_and_white_wine_in_glass.jpg",
+   "author": "André Karwath",
+   "license": "CC BY-SA 2.5",
+   "title": "Wine"
+  },
+  "banana": {
+   "file": "Bananavarieties.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bananavarieties.jpg",
+   "author": "TimothyPilgrim",
+   "license": "CC BY-SA 3.0",
+   "title": "Banana"
+  },
+  "watermelon": {
+   "file": "Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg",
+   "author": "Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia)",
+   "license": "CC BY-SA 3.0",
+   "title": "Watermelon"
+  },
+  "pineapple": {
+   "file": "കൈതച്ചക്ക.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg",
+   "author": "Suniltg at Malayalam Wikipedia",
+   "license": "CC BY 3.0",
+   "title": "Pineapple"
+  },
+  "mangosteen": {
+   "file": "Berthe_Hoola_van_Nooten48.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Berthe_Hoola_van_Nooten48.jpg",
+   "author": "Berthe Hoola van Nooten (1817-1892), Pieter De Pannemaeker (lithographer)",
+   "license": "Public domain",
+   "title": "Mangosteen"
+  },
+  "rambutan": {
+   "file": "Rambutan_white_background_alt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rambutan_white_background_alt.jpg",
+   "author": "Muhammad Mahdi Karim",
+   "license": "GFDL 1.2",
+   "title": "Rambutan"
+  },
+  "guava": {
+   "file": "Guava_pink_fruit.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Guava_pink_fruit.jpg",
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "title": "Guava"
+  },
+  "dragonfruit": {
+   "file": "Pitaya_cross_section_ed2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pitaya_cross_section_ed2.jpg",
+   "author": "SMasters",
+   "license": "CC BY-SA 3.0",
+   "title": "Pitaya"
+  },
+  "strawberry": {
+   "file": "Garden_strawberry_(Fragaria_×_ananassa)_single2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_%28Fragaria_%C3%97_ananassa%29_single2.jpg",
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "title": "Strawberry"
+  },
+  "grape": {
+   "file": "Grapes,_Rostov-on-Don,_Russia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Grapes%2C_Rostov-on-Don%2C_Russia.jpg",
+   "author": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "title": "Grape"
+  },
+  "peach": {
+   "file": "Illustration_Prunus_persica_clean_no_descr.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Illustration_Prunus_persica_clean_no_descr.jpg",
+   "author": "File:Illustration Prunus persica0.jpg: PLEASE COMPLETE AUTHOR INFORMATION\nderivative work: Kenraiz",
+   "license": "Public domain",
+   "title": "Peach"
+  },
+  "melon": {
+   "file": "Cantaloupe_and_canary_melon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cantaloupe_and_canary_melon.jpg",
+   "author": "Atomicbre at English Wikipedia",
+   "license": "CC BY 3.0",
+   "title": "Melon"
+  },
+  "apple": {
+   "file": "Pink_lady_and_cross_section.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pink_lady_and_cross_section.jpg",
+   "author": "fir0002  flagstaffotos [at] gmail.com\n\t\tCanon 20D + Sigma 150mm f/2.8",
+   "license": "GFDL 1.2",
+   "title": "Apple"
+  },
+  "papaya": {
+   "file": "Carica_papaya_-_Köhler–s_Medizinal-Pflanzen-029.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Carica_papaya_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-029.jpg",
+   "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+   "license": "Public domain",
+   "title": "Papaya"
+  },
+  "fishsauce": {
+   "file": "Sauce_de_poisson.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sauce_de_poisson.jpg",
+   "author": "Assassas77",
+   "license": "CC BY-SA 4.0",
+   "title": "Fish sauce"
+  },
+  "instant": {
+   "file": "Mama_instant_noodle_block.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mama_instant_noodle_block.jpg",
+   "author": "Takeaway",
+   "license": "CC BY-SA 3.0",
+   "title": "Instant noodle"
+  },
+  "sake": {
+   "file": "Overflowing_sake_glass_in_masu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Overflowing_sake_glass_in_masu.jpg",
+   "author": "Intforce",
+   "license": "CC BY-SA 4.0",
+   "title": "Sake"
+  },
+  "matcha": {
+   "file": "Matcha_Scoop.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Matcha_Scoop.jpg",
+   "author": "Evanhoever",
+   "license": "CC BY-SA 4.0",
+   "title": "Matcha"
+  },
+  "tea": {
+   "file": "Longjing_tea_steeping_in_gaiwan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Longjing_tea_steeping_in_gaiwan.jpg",
+   "author": "Difference engine",
+   "license": "CC BY-SA 4.0",
+   "title": "Tea"
+  },
+  "honey": {
+   "file": "Runny_hunny.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg",
+   "author": "Scott Bauer, USDA ARS",
+   "license": "Public domain",
+   "title": "Honey"
+  },
+  "lantern": {
+   "file": "Red_paper_lanterns,_Shanghai,_2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_paper_lanterns%2C_Shanghai%2C_2012.jpg",
+   "author": "Thierry from Gif-sur-Yvette, France",
+   "license": "CC BY 2.0",
+   "title": "Paper lantern"
+  },
+  "tshirt": {
+   "file": "Woman_in_a_V-Neck_T-Shirt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Woman_in_a_V-Neck_T-Shirt.jpg",
+   "author": "Spreadshirt",
+   "license": "CC BY 2.0",
+   "title": "T-shirt"
+  },
+  "bag": {
+   "file": "Totebag.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Totebag.jpg",
+   "author": "Duphyc",
+   "license": "CC BY-SA 4.0",
+   "title": "Tote bag"
+  },
+  "postcard": {
+   "file": "Burns_on_Ayr_Postcard_1899.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burns_on_Ayr_Postcard_1899.jpg",
+   "author": "Unknown author.",
+   "license": "Public domain",
+   "title": "Postcard"
+  },
+  "keychain": {
+   "file": "Car_Keys.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Car_Keys.jpg",
+   "author": "Mpelletier1",
+   "license": "CC BY-SA 3.0",
+   "title": "Keychain"
+  },
+  "incense": {
+   "file": "Rökelse_SSB_Helga_Trefaldighet_gif.gif",
+   "page": "https://commons.wikimedia.org/wiki/File:R%C3%B6kelse_SSB_Helga_Trefaldighet_gif.gif",
+   "author": "Atleett",
+   "license": "CC0",
+   "title": "Incense"
+  },
+  "coffeebeans": {
+   "file": "Roasted_coffee_beans.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg",
+   "author": "MarkSweep",
+   "license": "Public domain",
+   "title": "Coffee bean"
+  },
+  "cashew": {
+   "file": "Cashew_apples.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cashew_apples.jpg",
+   "author": "Abhishek Jacob",
+   "license": "CC BY-SA 3.0",
+   "title": "Cashew"
+  },
+  "driedmango": {
+   "file": "Манго_сушеное.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BD%D0%B3%D0%BE_%D1%81%D1%83%D1%88%D0%B5%D0%BD%D0%BE%D0%B5.jpg",
+   "author": "Pannet",
+   "license": "CC BY-SA 4.0",
+   "title": "Dried mango"
+  },
+  "massage": {
+   "file": "Thaimassage.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thaimassage.jpg",
+   "author": "Bhattharasinthorn Kosawan &amp; Chot-Anan Kittiraweechot",
+   "license": "CC BY 3.0",
+   "title": "Thai massage"
+  },
+  "sim": {
+   "file": "SIM-Karte_von_Telefónica_O2_Europe_-_Standard_und_Micro.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:SIM-Karte_von_Telef%C3%B3nica_O2_Europe_-_Standard_und_Micro.jpg",
+   "author": "Telefónica O₂ Europe\n\nScan by User:Mattes",
+   "license": "Public domain",
+   "title": "SIM card"
+  },
+  "water": {
+   "file": "Water_Bottle_(51308317077).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Water_Bottle_%2851308317077%29.jpg",
+   "author": "Alabama Extension",
+   "license": "CC0",
+   "title": "Bottled water"
+  },
+  "snack": {
+   "file": "Potato-Chips.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Potato-Chips.jpg",
+   "author": "Evan-Amos          for those who dont know, this guy wrote this",
+   "license": "Public domain",
+   "title": "Potato chip"
+  },
+  "spice": {
+   "file": "Spices1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spices1.jpg",
+   "author": "Photo taken by Bertrand Devouard",
+   "license": "CC BY-SA 3.0",
+   "title": "Spice"
+  },
+  "gift": {
+   "file": "Prezenty_EXP_096_(ubt).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Prezenty_EXP_096_%28ubt%29.JPG",
+   "author": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]",
+   "license": "CC BY 4.0",
+   "title": "Gift"
+  },
+  "orange": {
+   "file": "Oranges_-_whole-halved-segment.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
+   "author": "Ivar Leidus",
+   "license": "CC BY-SA 4.0",
+   "title": "Orange (fruit)"
+  }
+ }
+}

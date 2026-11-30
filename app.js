@@ -1,4 +1,6 @@
-/* ScamCheck v2.0 — map-first price checker */
+/* ScamCheck v4.0 — photo-first travel price checker
+   Flow: search / region / city card (photo + 3 labelled prices) → city hero + practical guide
+   → sticky search + category tabs (真 filter) → item sheet with instant verdict + local phrase. */
 (function () {
   "use strict";
   const M = window.FP_META, MAP = window.FP_MAP, S = window.FPStore;
@@ -6,78 +8,192 @@
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const NO_DEC = new Set(["KRW", "JPY", "VND", "IDR", "HUF", "CLP", "PYG"]);
-  const CATS = ["taxi", "fruit", "dining", "mart", "gift", "ticket"];
+  const CATS = ["taxi", "fruit", "dining", "gift", "ticket"];
   const CAT_META = {
     taxi: { emoji: "🚕", ic: "taxi" }, fruit: { emoji: "🥭", ic: "fruit" },
-    dining: { emoji: "🍜", ic: "food" }, mart: { emoji: "🏪", ic: "water" },
-    gift: { emoji: "🎁", ic: "gift" }, ticket: { emoji: "🎟️", ic: "ticket" },
+    dining: { emoji: "🍜", ic: "food" }, gift: { emoji: "🎁", ic: "gift" },
+    ticket: { emoji: "🎟️", ic: "ticket" },
   };
+  const VENUE = { street: ["길거리·야시장", "Street / night market"], local: ["로컬 식당", "Local eatery"], tourist: ["관광지·쇼핑몰", "Tourist / mall"] };
   const FALLBACK_FX = { USD: 1, KRW: 1334.28, EUR: 0.9143, GBP: 0.7634, CAD: 1.4251, AUD: 1.5048, NZD: 1.8301, CHF: 0.8365, SEK: 10.2616, NOK: 9.8007, PLN: 4.0847, CZK: 22.3206, JPY: 159.54, SGD: 1.2907, TWD: 32.965, HKD: 7.8286, THB: 33.921, VND: 25828.8, IDR: 18342, PHP: 63.802, MYR: 4.1222, INR: 93.155, CNY: 6.6639, AED: 3.6725, SAR: 3.75, BRL: 5.5428, MXN: 19.634, TRY: 50.794, HUF: 352.4, EGP: 48.2, MAD: 9.92 };
 
   const I18N = {
     ko: {
-      home: "홈", search: "검색", searchPh: "도시·품목 검색 (예: 방콕 망고)", close: "닫기",
-      heroTitle: "부른 값, 정상일까?", heroSub: "지도에서 도시를 고르면 공항 택시부터 바나나 한 송이까지, 2026 정상 시세가 바로 나옵니다.",
-      popular: "한국인이 많이 가는 곳", mapHint: "권역을 누르면 확대 · 핀을 누르면 도시 미리보기", allCities: "전체 도시", citiesBy: "도시별 시세", regions: { all: "전체", asia: "아시아", europe: "유럽", mena: "중동", americas: "미주" },
-      items: "개 품목", open: "열기", all: "전체", scamOnly: "🚨 바가지·스캠만", nearby: "이 근처 도시", pickCity: "하나를 고르세요", searchIn: "이 도시에서 검색 (예: 망고)",
-      fair: "정상", negotiable: "네고 가능", rip: "바가지", fairTop: "정상 상한", caution: "흥정 시작",
-      pricePh: "부른 값", verdictIdle: "숫자를 넣으면 바로 판정합니다", payFair: "그대로 내도 됩니다", payNego: "이 정도면 깎아보세요", payRip: "바가지입니다",
-      fairRange: "정상 시세", sayIt: "현지어로 이렇게 말하세요", showIt: "상대에게 보여주기", tip: "팁", sources: "출처·기준일",
-      reports: "최근 제보", noReports: "아직 제보가 없습니다. 다녀온 값이 있으면 남겨 주세요.", report: "가격 제보", reportShort: "제보",
-      reportTitle: "가격 제보", reportPrice: "내가 낸 값", place: "장소 유형", placeName: "세부 장소명 (선택)", unit: "수량·단위", situation: "상황", memo: "한 줄 메모 (선택)",
-      memoPh: "예: 카드기 DCC 유도함 / 흥정하니 절반으로 내림", submit: "제보 남기기", saved: "제보를 저장했습니다", needPrice: "금액을 입력하세요",
-      newItem: "목록에 없는 품목 제보", newItemName: "품목 이름", newItemCat: "분류", mine: "내 제보",
+      kicker: "2026 여행지 물가 · 바가지 판정",
+      heroTitle: "부른 값, 정상일까?",
+      heroSub: "공항 교통부터 야시장 망고 한 봉지까지, 2026년 정상 가격을 바로 보여드립니다. 숫자만 넣으면 3초에 답해요.",
+      facts: (n, c) => `<b>${c}개 도시</b> · <b>${n.toLocaleString("ko-KR")}개 품목</b> · 2026년 11월 기준`,
+      searchPh: "도시·음식 검색 (예: 방콕 망고)",
+      pickTitle: "어디로 가세요?",
+      pickSub: "도시를 고르면 공항 교통·한 끼·커피 시세부터 보여드립니다",
+      allCities: "도시 전체",
+      mapOpen: "지도에서 고르기", mapClose: "목록으로 보기",
+      mapHint: "도시를 눌러 보기 · 두 손가락으로 확대",
+      metricAir: "공항→시내", metricMeal: "한 끼 식사", metricCoffee: "커피 한 잔",
+      metricNote: "정상 범위의 중간값 · 내 통화 환산",
+      items: "개 품목", itemsShort: "개",
+      regions: { all: "전체", asia: "아시아", europe: "유럽", mena: "중동", americas: "미주" },
+      popular: "한국인이 많이 가는 곳",
+      quickTitle: "이럴 때 바로 켜세요",
+      quickSub: "공항에 내리자마자, 야시장에서 값을 부를 때",
+      quickAirport: "공항 택시, 이 값이면 정상",
+      quickAirportSub: "방콕 수완나품 → 시내 ฿350–580",
+      quickCard: "카드 단말기에 원화가 떴다면",
+      quickCardSub: "현지 통화로 눌렀을 때 아끼는 돈을 계산",
+      quickBargain: "야시장에서 망고 값을 부를 때",
+      quickBargainSub: "망고 1kg ฿60–100, 반값부터 시작",
+      open: "열기", go: "바로 열기",
+      toolCard: "카드 결제, 현지통화로?",
+      toolCardSub: "원화(KRW)로 결제하라면 얼마나 더 내는지 바로 계산",
+      toolOffline: "데이터 없이 보기",
+      toolOfflineSub: "비행기 모드·해외 데이터 없이도 이 도시 시세와 문장이 열립니다",
+      howTitle: "이렇게 씁니다",
+      how1: "도시를 고르면 공항 교통·한 끼·커피 시세가 먼저 보입니다.",
+      how2: "품목을 눌러 상인이 부른 값을 넣으면 바로 판정합니다.",
+      how3: "초록이면 그대로, 노랑이면 정상 상한까지 깎고, 빨강이면 다시 부르세요.",
+      howNote: "가격은 2026년 현장 관측과 공식 요금표 기준입니다. 판정은 협상의 근거로 쓰세요.",
+      cityGuide: "현지 실전 정보",
+      gAir: "공항→시내", gTip: "팁·자릿세", gCash: "결제·현금", gFx: "환전", gTrap: "물값·주의",
+      all: "전체", scamOnly: "🚨 바가지 주의만",
+      searchIn: "이 도시에서 검색 (예: 망고)",
+      fair: "정상", negotiable: "깎으면 OK", rip: "바가지",
+      fairTop: "정상 상한", caution: "흥정 시작", ripShort: "바가지",
+      pricePh: "부른 값", verdictIdle: "부른 값을 넣으면 바로 판정해요",
+      payFair: "그대로 내도 됩니다", payNego: "정상 상한까지 깎아보세요", payRip: "바가지예요, 다시 부르세요",
+      fairRange: "정상 시세", sayIt: "이렇게 말하세요", showIt: "상대에게 보여주기",
+      sayHint: "카드를 눌러 크게 보여주기",
+      showVendor: "기사·상인에게 보여주기",
+      tip: "팁", sources: "출처·기준일",
+      reports: "최근 제보", noReports: "아직 제보가 없습니다.", report: "가격 제보", reportShort: "제보",
+      reportTitle: "가격 제보", reportPrice: "내가 낸 값", place: "장소 유형", placeName: "세부 장소명 (선택)",
+      unit: "수량·단위", situation: "상황", memo: "한 줄 메모 (선택)",
+      memoPh: "예: 카드 단말기에서 원화 눌렀음 / 흥정하니 절반으로 내림", submit: "제보 남기기",
+      saved: "제보를 저장했습니다", needPrice: "금액을 입력하세요", newItem: "목록에 없는 품목 제보",
+      newItemName: "품목 이름", newItemCat: "분류", mine: "내 제보",
       places: { airport: "공항", sight: "관광지 앞", street: "야시장·노점", market: "로컬 시장", mart: "마트·편의점", restaurant: "식당·카페" },
-      units: ["1개", "1kg", "1인", "편도 1회", "1병", "1시간"], tags: { fair: "🟢 정가", nego: "🟡 흥정 성공", rip: "🔴 바가지", scam: "⚠️ 스캠 주의" },
+      units: ["1개", "1kg", "1인", "편도 1회", "1병", "1시간"],
+      tags: { fair: "🟢 정가", nego: "🟡 흥정 성공", rip: "🔴 바가지", scam: "⚠️ 스캠 주의" },
       tagShort: { fair: "🟢 정가", nego: "🟡 흥정", rip: "🔴 바가지", scam: "⚠️ 스캠" },
-      emptyRepTitle: "아직 유저 제보가 없어요", emptyRepSub: "위 시세로 샀다면 첫 현장 기록을 남겨 보세요!", reportNow: "제보하기",
-      quickTitle: "이럴 때 바로 켜세요", quickSub: "공항에 내리자마자, 계산대 앞에서, 야시장에서", quickAirport: "공항 택시 바가지", quickAirportSub: "수완나품 → 아속 정상 ฿350–580", quickDcc: "카드 DCC 함정", quickDccSub: "원화 결제 누르면 얼마 손해인지", quickBargain: "야시장 흥정", quickBargainSub: "망고 1kg ฿60–100, 반값 시작",
-      dccFairPay: "정상 결제라면", dccExtra: "추가로 내는 돈", dccRateNormal: "정상 환율", dccRipLine: "무조건 현지 통화 버튼을 누르세요",
-      dcc: "DCC 계산기", dccSub: "카드 결제창에서 원화로 눌렀을 때 손해를 계산", dccLocal: "결제 금액 (현지 통화)", dccCharged: "카드에 찍힌 금액 (내 통화)",
-      dccResult: "결과", dccFee: "초과 수수료", dccGood: "정상 범위", dccOk: "카드 수수료 범위", dccBad: "DCC 수수료 (손해)", dccRip: "바가지 수준", dccTip: "현지 통화로 결제하세요. 단말기의 KRW·USD 버튼을 누르지 않으면 됩니다.",
-      dccSteps: "카드사 앱에서 ‘해외 원화결제 차단’을 켜 두면 강제 DCC도 막힙니다.", dccEmpty: "두 금액을 넣으면 초과율이 나옵니다",
-      offline: "오프라인 저장", offlineSub: "비행기 모드에서도 이 도시 시세와 문장을 봅니다", offlineBtn: "이 도시 저장", offlineDone: "저장했습니다 · 오프라인에서 열립니다",
-      safety: "치안·수법", safetySub: "이 도시에서 실제로 당하는 수법", gear: "여행 준비물", gearSub: "현지에서 많이 챙기는 실전 장비",
-      amazonSee: "Amazon에서 보기", coupangSee: "쿠팡에서 보기", aff: "제휴 링크 · 수수료를 받을 수 있습니다. 가격은 판매처에서 확인하세요.",
+      emptyRepTitle: "아직 여행자 제보가 없어요", emptyRepSub: "이 시세로 샀다면 첫 기록을 남겨 보세요.", reportNow: "제보하기",
+      cardTitle: "카드 결제, 현지통화로?",
+      cardSub: "카드 단말기에 원화(KRW)로 뜨면 얼마나 더 내는지 3초에 계산",
+      cardLocal: "결제 금액 (현지 통화)", cardCharged: "카드에 찍힌 금액 (내 통화)",
+      cardFair: "오늘 환율로는", cardExtra: "더 내는 돈", cardRate: "단말기가 쓴 환율", cardRateNormal: "오늘 환율",
+      cardGood: "정상 범위", cardOk: "카드 수수료 범위", cardBad: "단말기 수수료 (손해)",cardRip: "바가지 수준",
+      cardTip: "카드 단말기에 내 통화 버튼이 보이면 꼭 현지 통화를 누르세요.",
+      cardSteps: "카드사 앱에서 ‘해외 원화결제 차단’을 켜 두면 강제로 원화 결제되는 것도 막힙니다.",
+      cardEmpty: "두 금액을 넣으면 초과율이 나옵니다", cardCity: "결제한 도시", cardOpen: "계산하기",
+      offline: "이 도시 저장", offlineDone: "저장했습니다 · 오프라인에서 열립니다", save: "저장",
+      safety: "이 도시에서 조심할 것", safetySub: "실제로 많이 당하는 수법과 대처",
+      safetyGear: "이 수법엔 이게 도움돼요",
+      gear: "함께 챙기면 좋은 것", gearSub: "현지 수법에 맞춘 실전 장비",
+      amazonSee: "Amazon에서 보기", coupangSee: "쿠팡에서 보기",
+      aff: "제휴 링크 · 수수료를 받을 수 있습니다. 가격은 판매처에서 확인하세요.",
       official: "공식 예매처", officialSub: "리셀·스킵더라인은 공식이 아닙니다.",
       transfer: "정찰제 공항 픽업", transferSub: "호객·미터기 거부가 걱정되면 미리 고정가로", transferSee: "Klook에서 보기",
       esim: "도착 전 eSIM", esimSub: "공항 와이파이 인증 전에 데이터부터", esimSee: "Airalo에서 보기",
-      back: "뒤로", fxLive: "실시간 환율", fxBase: "기준 환율", homeLabel: "내 나라", changeHome: "내 나라·통화", searchCity: "도시·품목 검색",
-      noResult: "결과가 없습니다", seeAll: "전체 보기", showLocal: "현지 통화", more: "더 보기", less: "접기", collapse: "접기",
-      reportFor: "제보", addNew: "＋ 목록에 없는 품목 제보", recentN: "최근 제보", median: "중앙값", route: "구간", sample: "예시",
-      low: "싸다", high: "비싸다", gaugeNote: "정상 범위 안이면 초록", allItems: "전체 품목", dccOpen: "계산하기", viewSheet: "자세히",
+      back: "뒤로", fxLive: "실시간 환율", fxBase: "기준 환율", homeLabel: "내 나라", changeHome: "내 나라·통화",
+      searchCity: "도시·음식 검색", noResult: "결과가 없습니다", allCitiesTitle: "도시 전체",
+      more: "더 보기", reportFor: "제보", recentN: "최근 제보", median: "중앙값",
+      low: "싸다", high: "비싸다", gaugeNote: "정상 범위 안이면 초록",
+      refMid: "중간값", online: "온라인", cityLoadFail: "도시 정보를 불러오지 못했습니다",
+      oneReport: "30초에 한 건만 제보할 수 있습니다", offWarn: "시세와 차이가 커서 ‘검증 대기’로만 기록됩니다. 중앙값·공식 시세에는 반영되지 않습니다.",
+      savedUnverified: "시세와 차이가 커 ‘검증 대기’로만 기록했습니다",
+      flagMsg: (n) => n >= 3 ? "허위 신고 3건 · 집계에서 제외했습니다" : `허위 신고 ${n}/3건 · 3건이 모이면 제외됩니다`,
+      verifiedNote: "검증 시세는 위 기준 고정", unverified: "검증 대기", excluded: "검증 제외", flagged: "허위 신고 누적",
+      reportFake: "허위 신고", noVerified: "아직 검증된 제보가 없습니다 · 새 제보는 검증 대기로 쌓입니다",
+      excludedN: (n) => `검증 대기·제외 ${n}건`, myReport: "내 제보",
+      newItemPh: "예: 코코넛 아이스크림", placeNamePh: "예: 아속역 앞",
+      guideShow: "자세히", guideHide: "접기",
+      fixedBadge: "정찰제 · 메뉴판 가격", fixedNote: "부르는 값이 아니라 메뉴·정찰 가격입니다. 아래 팁과 주문 문장만 확인하세요.",
     },
     en: {
-      home: "Home", search: "Search", searchPh: "Search city or item (e.g. Bangkok mango)", close: "Close",
-      heroTitle: "Is that price normal?", heroSub: "Pick a city on the map and see 2026 fair prices — from airport taxis to a bunch of bananas.",
-      popular: "Most popular right now", mapHint: "Tap a region to zoom · tap a pin for a preview", allCities: "All cities", citiesBy: "Prices by city", regions: { all: "All", asia: "Asia", europe: "Europe", mena: "Mideast", americas: "Americas" },
-      items: "items", open: "Open", all: "All", scamOnly: "🚨 Overcharge only", nearby: "Cities here", pickCity: "pick one", searchIn: "Search in this city (e.g. mango)",
-      fair: "Fair", negotiable: "Negotiable", rip: "Overcharged", fairTop: "Fair top", caution: "Bargain line",
-      pricePh: "Quoted price", verdictIdle: "Type a price to judge it", payFair: "Pay it — this is normal", payNego: "Counter lower — start at the fair top", payRip: "Overcharged",
-      fairRange: "Fair range", sayIt: "Say it in the local language", showIt: "Show this to them", tip: "Tip", sources: "Sources & check date",
-      reports: "Recent reports", noReports: "No reports yet. Add what you paid.", report: "Report a price", reportShort: "Report",
-      reportTitle: "Report a price", reportPrice: "What you paid", place: "Place type", placeName: "Place name (optional)", unit: "Quantity / unit", situation: "Situation", memo: "One-line note (optional)",
-      memoPh: "e.g. pushed DCC on the card machine / halved after bargaining", submit: "Submit report", saved: "Report saved", needPrice: "Enter an amount",
-      newItem: "Report an item not listed", newItemName: "Item name", newItemCat: "Category", mine: "My report",
+      kicker: "2026 travel prices · overcharge check",
+      heroTitle: "Is that price normal?",
+      heroSub: "From the airport ride to a bag of mangoes at the night market — see the 2026 fair price, then type what they quoted you.",
+      facts: (n, c) => `<b>${c} cities</b> · <b>${n.toLocaleString("en-US")} items</b> · checked Nov 2026`,
+      searchPh: "Search city or food (e.g. Bangkok mango)",
+      pickTitle: "Where are you going?",
+      pickSub: "Pick a city to see airport transfer, one meal and coffee prices first",
+      allCities: "All cities",
+      mapOpen: "Pick on the map", mapClose: "Back to list",
+      mapHint: "Tap a city · pinch to zoom",
+      metricAir: "Airport → city", metricMeal: "One meal", metricCoffee: "Coffee",
+      metricNote: "Midpoint of the fair range, in your currency",
+      items: "items", itemsShort: "",
+      regions: { all: "All", asia: "Asia", europe: "Europe", mena: "Middle East", americas: "Americas" },
+      popular: "Most popular",
+      quickTitle: "Open it when you need it",
+      quickSub: "At the airport curb, in the night market",
+      quickAirport: "Airport taxi, is this normal?",
+      quickAirportSub: "Bangkok Suvarnabhumi → city ฿350–580",
+      quickCard: "Terminal offers your home currency?",
+      quickCardSub: "See what you lose if you tap it",
+      quickBargain: "Quoted a price for mangoes?",
+      quickBargainSub: "Mango 1 kg ฿60–100, start lower",
+      open: "Open", go: "Open",
+      toolCard: "Card payment: local or home?",
+      toolCardSub: "See the hidden markup when a terminal offers to charge you in KRW or USD",
+      toolOffline: "Use it without data",
+      toolOfflineSub: "Prices and phrases open in airplane mode, no roaming needed",
+      howTitle: "How it works",
+      how1: "Pick a city — airport transfer, one meal and coffee appear first.",
+      how2: "Tap an item and type the price you were quoted.",
+      how3: "Green means pay it, yellow means counter to the fair top, red means walk away.",
+      howNote: "Ranges come from 2026 field checks and official tariffs. A verdict is a bargaining reference.",
+      cityGuide: "Practical notes",
+      gAir: "Airport → city", gTip: "Tipping", gCash: "Card & cash", gFx: "Money exchange", gTrap: "Water & traps",
+      all: "All", scamOnly: "🚨 Overcharge only",
+      searchIn: "Search in this city (e.g. mango)",
+      fair: "Fair", negotiable: "Bargain", rip: "Overcharged",
+      fairTop: "Fair top", caution: "Bargain line", ripShort: "Overcharged",
+      pricePh: "Quoted price", verdictIdle: "Type a price to judge it",
+      payFair: "Pay it — this is normal", payNego: "Counter down to the fair top", payRip: "Overcharged — ask again",
+      fairRange: "Fair range", sayIt: "Say it like this", showIt: "Show this to them",
+      sayHint: "Tap a card to enlarge",
+      showVendor: "Show the driver / vendor",
+      tip: "Tip", sources: "Sources & check date",
+      reports: "Recent reports", noReports: "No reports yet.", report: "Report a price", reportShort: "Report",
+      reportTitle: "Report a price", reportPrice: "What you paid", place: "Place type", placeName: "Place name (optional)",
+      unit: "Quantity", situation: "Situation", memo: "One-line note (optional)",
+      memoPh: "e.g. terminal pushed home currency / halved after bargaining", submit: "Submit report",
+      saved: "Report saved", needPrice: "Enter an amount", newItem: "Report an item not listed",
+      newItemName: "Item name", newItemCat: "Category", mine: "My report",
       places: { airport: "Airport", sight: "At a sight", street: "Night market / stall", market: "Local market", mart: "Mart / convenience", restaurant: "Restaurant / cafe" },
-      units: ["1 pc", "1 kg", "per person", "one way", "1 bottle", "1 hour"], tags: { fair: "🟢 Fair", nego: "🟡 Bargained down", rip: "🔴 Overcharged", scam: "⚠️ Scam alert" },
+      units: ["1 pc", "1 kg", "per person", "one way", "1 bottle", "1 hour"],
+      tags: { fair: "🟢 Fair", nego: "🟡 Bargained", rip: "🔴 Overcharged", scam: "⚠️ Scam" },
       tagShort: { fair: "🟢 Fair", nego: "🟡 Bargained", rip: "🔴 Overcharged", scam: "⚠️ Scam" },
-      emptyRepTitle: "No reports from travellers yet", emptyRepSub: "Paid around these prices? Leave the first field note for the next person.", reportNow: "Add a report",
-      quickTitle: "Open it when you need it", quickSub: "At the airport curb, at the card machine, in the night market", quickAirport: "Airport taxi scam", quickAirportSub: "Suvarnabhumi → Asok fair ฿350–580", quickDcc: "Card DCC trap", quickDccSub: "What pressing your own currency costs", quickBargain: "Night-market bargain", quickBargainSub: "Mango 1 kg ฿60–100, start lower",
-      dccFairPay: "If charged normally", dccExtra: "Extra you pay", dccRateNormal: "Fair rate", dccRipLine: "Always press the local-currency button",
-      dcc: "DCC calculator", dccSub: "See what you lose when the card machine charges your home currency", dccLocal: "Local amount", dccCharged: "Amount charged (your currency)",
-      dccResult: "Result", dccFee: "Extra fee", dccGood: "Normal", dccOk: "Card fee range", dccBad: "DCC markup (loss)", dccRip: "Overcharged",
-      dccTip: "Always pay in the local currency. Do not press the KRW/USD button.", dccSteps: "Turn on ‘block home-currency billing’ in your card app to stop forced DCC.", dccEmpty: "Enter both amounts to see the markup",
-      offline: "Save offline", offlineSub: "See this city’s prices and phrases in airplane mode", offlineBtn: "Save this city", offlineDone: "Saved · opens offline",
-      safety: "Safety & scams", safetySub: "What actually happens in this city", gear: "Travel gear", gearSub: "What people actually carry here",
-      amazonSee: "View on Amazon", coupangSee: "View on Coupang", aff: "Affiliate link · we may earn a commission. Check the price at the seller.",
+      emptyRepTitle: "No traveller reports yet", emptyRepSub: "Paid around these prices? Leave the first note.", reportNow: "Add a report",
+      cardTitle: "Card payment: local or home?",
+      cardSub: "See in three seconds what you lose when the terminal charges your home currency",
+      cardLocal: "Local amount", cardCharged: "Charged in your currency",
+      cardFair: "At today's rate", cardExtra: "Extra you pay", cardRate: "Terminal's rate", cardRateNormal: "Today's rate",
+      cardGood: "Normal", cardOk: "Card fee range", cardBad: "Terminal markup (loss)", cardRip: "Overcharged",
+      cardTip: "If the terminal offers to charge your home currency, always press the local currency.",
+      cardSteps: "Turn on ‘block home-currency billing’ in your card app to stop forced conversion.",
+      cardEmpty: "Enter both amounts to see the markup", cardCity: "City you paid in", cardOpen: "Calculate",
+      offline: "Save this city", offlineDone: "Saved · opens offline", save: "Save",
+      safety: "What to watch in this city", safetySub: "The scams that actually happen here",
+      safetyGear: "Gear that answers this one",
+      gear: "Worth packing", gearSub: "Practical gear for the scams you will meet",
+      amazonSee: "View on Amazon", coupangSee: "View on Coupang",
+      aff: "Affiliate link · we may earn a commission. Check the price at the seller.",
       official: "Official tickets", officialSub: "Resale and skip-the-line are not official.",
       transfer: "Fixed-price airport pickup", transferSub: "Skip the touts and lock the fare", transferSee: "View on Klook",
       esim: "eSIM before landing", esimSub: "Data before the airport Wi-Fi check", esimSee: "View on Airalo",
-      back: "Back", fxLive: "Live FX", fxBase: "Base rate", homeLabel: "My country", changeHome: "Country & currency", searchCity: "Search city or item",
-      noResult: "No results", seeAll: "See all", showLocal: "Local currency", more: "More", less: "Less", collapse: "Collapse",
-      reportFor: "Report", addNew: "＋ Report an item not listed", recentN: "Recent reports", median: "median", route: "Route", sample: "Example",
-      low: "Cheap", high: "Pricey", gaugeNote: "Green is the normal range", allItems: "All items", dccOpen: "Calculate", viewSheet: "Details",
+      back: "Back", fxLive: "Live FX", fxBase: "Base rate", homeLabel: "My country", changeHome: "Country & currency",
+      searchCity: "Search city or food", noResult: "No results", allCitiesTitle: "All cities",
+      more: "More", reportFor: "Report", recentN: "Recent reports", median: "median",
+      low: "Cheap", high: "Pricey", gaugeNote: "Green is the normal range",
+      refMid: "Midpoint", online: "Online", cityLoadFail: "Could not load this city",
+      oneReport: "One report per 30 seconds", offWarn: "Far from the normal range. Saved as unverified only, never counted in the median.", savedUnverified: "Saved as unverified only",
+      flagMsg: (n) => n >= 3 ? "3 flags · excluded from totals" : `${n}/3 flags · excluded at 3`,
+      verifiedNote: "Verified range stays fixed above", unverified: "Unverified", excluded: "Excluded", flagged: "Flagged",
+      reportFake: "Report fake", noVerified: "No verified reports yet · new ones start unverified",
+      excludedN: (n) => `${n} unverified excluded`, myReport: "My report",
+      newItemPh: "e.g. coconut ice cream", placeNamePh: "e.g. outside Asok station",
+      guideShow: "More", guideHide: "Less",
+      fixedBadge: "Fixed price · as listed", fixedNote: "This is a listed menu or counter price, not a quote. Use the tip and the order phrase below.",
     }
   };
   const t = (k) => I18N[state.lang][k];
@@ -86,7 +202,7 @@
   const state = {
     lang: "ko", home: "KR", city: null, cat: "all", q: "", scamOnly: false,
     rates: Object.assign({}, FALLBACK_FX), fxLive: false, list: null, packs: {}, search: null,
-    collapsed: {}, region: "all", history: [],
+    collapsed: {}, region: "all", mapOpen: false,
   };
   const homeC = () => M.homeCountries.find(h => h.code === state.home) || M.homeCountries[0];
   const rate = (cur) => state.rates[cur] || FALLBACK_FX[cur] || 1;
@@ -95,7 +211,7 @@
   /* ---------- format ---------- */
   function fmtNum(n, cur) {
     const v = Number(n) || 0;
-    const dec = NO_DEC.has(cur) ? 0 : (v > 0 && v < 20 && Math.abs(v % 1) > 0.001 ? 2 : 0);
+    const dec = NO_DEC.has(cur) ? 0 : (v > 0 && v < 20 && Math.abs(v % 1) > 0.001 ? 1 : 0);
     return v.toLocaleString(state.lang === "ko" ? "ko-KR" : "en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec });
   }
   function money(n, sym, cur) { return sym + fmtNum(n, cur); }
@@ -107,7 +223,7 @@
     const h = homeC();
     if (h.cur === cur) return "";
     const v = conv(amt, cur, h.cur);
-    const dec = NO_DEC.has(h.cur) ? 0 : (v < 10 ? 2 : v < 100 ? 1 : 0);
+    const dec = NO_DEC.has(h.cur) ? 0 : (v < 10 ? 1 : v < 100 ? 1 : 0);
     return "≈ " + h.sym + v.toLocaleString(state.lang === "ko" ? "ko-KR" : "en-US", { maximumFractionDigits: dec });
   }
   function fmtDate(ts) {
@@ -118,6 +234,7 @@
     if (days < 30) return state.lang === "ko" ? days + "일 전" : days + "d ago";
     return d.toISOString().slice(0, 7).replace("-", ".");
   }
+  const mid = (f) => (f[0] + f[1]) / 2;
 
   /* ---------- fx ---------- */
   async function loadFx() {
@@ -126,7 +243,7 @@
     try {
       const r = await fetch("https://open.er-api.com/v6/latest/USD", { cache: "no-store" });
       const j = await r.json();
-      if (j && j.rates && j.rates.KRW) { Object.assign(state.rates, j.rates); state.fxLive = true; S.setFx({ ts: Date.now(), rates: j.rates }); renderHomeBar(); }
+      if (j && j.rates && j.rates.KRW) { Object.assign(state.rates, j.rates); state.fxLive = true; S.setFx({ ts: Date.now(), rates: j.rates }); renderHomeBar(); renderCityPicker(); renderHeroFacts(); }
     } catch (e) { }
   }
 
@@ -144,16 +261,23 @@
       const r = await fetch("data/citylist.json", { cache: "no-cache" });
       state.list = await r.json(); S.setCitylist(state.list);
     } catch (e) { state.list = S.citylist() || []; }
+    const total = $("#heroTotal"); if (total && state.list) total.textContent = state.list.reduce((a, c) => a + c.count, 0);
     renderHome();
     route();
     window.addEventListener("hashchange", route);
-    window.addEventListener("online", () => { toast(state.lang === "ko" ? "온라인" : "Online"); });
-    if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => { });
+    window.addEventListener("online", () => toast(t("online")));
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("sw.js").then((reg) => {
+        reg.update().catch(() => { });
+        let reloaded = false;
+        navigator.serviceWorker.addEventListener("controllerchange", () => {
+          if (reloaded) return; reloaded = true; location.reload();
+        });
+      }).catch(() => { });
+    }
   }
 
-  function syncLangButtons() {
-    $$("#langSw button").forEach(b => b.classList.toggle("on", b.dataset.lang === state.lang));
-  }
+  function syncLangButtons() { $$("#langSw button").forEach(b => b.classList.toggle("on", b.dataset.lang === state.lang)); }
 
   function route() {
     const h = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
@@ -169,9 +293,7 @@
       if (langChanged) { $("#homeFlag").textContent = homeC().flag; $("#homeCur").textContent = homeC().cur; renderHome(); }
     }
   }
-
   function go(hash) { location.hash = hash; }
-
   function showView(v) {
     $("#view-home").hidden = v !== "home";
     $("#view-city").hidden = v !== "city";
@@ -179,14 +301,22 @@
   }
 
   /* ---------- home ---------- */
+  function renderHeroFacts() {
+    const el = $("#heroFacts"); if (!el || !state.list) return;
+    el.innerHTML = t("facts")(state.list.reduce((a, c) => a + c.count, 0), state.list.length);
+  }
   function renderHome() {
-    const lg = state.lang;
-    $("#heroTitle").textContent = t("heroTitle");
-    $("#mapHint").textContent = t("mapHint"); $("#heroSub").textContent = t("heroSub");
+    $("#heroKicker").textContent = t("kicker");
+    $("#heroTitle").textContent = t("heroTitle"); $("#heroSub").textContent = t("heroSub");
     $("#homeSearchTxt").textContent = t("searchPh");
-    $("#quickTitle").textContent = t("popular"); $("#allCitiesBtn").innerHTML = t("allCities") + " " + (state.list ? state.list.length : 28) + '<svg><use href="#i-chev"/></svg>';
-    $("#citiesTitle").textContent = t("citiesBy");
-    renderRegions(); renderMap(); renderPop(); renderTools(); renderQuickStart(); renderCityGroups(); renderGear($("#homeGear"), null);
+    $("#pickTitle").textContent = t("pickTitle"); $("#pickSub").textContent = t("pickSub");
+    $("#allCitiesBtn").innerHTML = t("allCities") + " " + (state.list ? state.list.length : 28) + '<svg><use href="#i-chev"/></svg>';
+    $("#mapToggleTxt").textContent = state.mapOpen ? t("mapClose") : t("mapOpen");
+    renderHeroFacts(); renderRegions(); renderCityPicker(); renderQuickStart(); renderTools(); renderHow();
+    renderMap();
+    $("#mapCard").hidden = !state.mapOpen;
+    $("#mapCard").classList.toggle("open", state.mapOpen);
+    $("#mapToggle").classList.toggle("open", state.mapOpen);
     renderHomeBar();
   }
 
@@ -194,37 +324,95 @@
     const box = $("#mapRegions"); box.innerHTML = "";
     ["all", "asia", "europe", "mena", "americas"].forEach(r => {
       const b = document.createElement("button");
-      b.className = "mchip" + (state.region === r ? " on" : "");
+      b.className = "chip" + (state.region === r ? " on" : "");
       b.textContent = t("regions")[r] || r;
-      b.onclick = () => { state.region = r; renderRegions(); renderMap(false, true); };
+      b.onclick = () => {
+        state.region = r; renderRegions(); renderCityPicker();
+        if (state.mapOpen && state.list) renderMap(false, true);
+        b.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" });
+      };
       box.appendChild(b);
     });
   }
 
+  function renderCityPicker() {
+    const box = $("#cityGrid"); if (!box || !state.list) return;
+    const h = homeC();
+    const list = state.list.filter(c => state.region === "all" || c.region === state.region);
+    box.innerHTML = list.map(c => {
+      const ms = (c.m || []).slice(0, 3).map(m => {
+        const v = mid(m.f);
+        const hv = h.cur === c.cur ? "" : conv(v, c.cur, h.cur);
+        return `<span class="cc-metric"><span>${esc(L(m.n))}</span><b>${h.cur === c.cur ? esc(money(v, c.sym, c.cur)) : esc(h.sym + fmtNum(hv, h.cur))}</b></span>`;
+      }).join("");
+      return `<button class="city-card" data-slug="${c.slug}" aria-label="${esc(L(c.name))}">
+        <span class="cc-photo"><img src="${c.im}" alt="${esc(L(c.name))}" loading="lazy" decoding="async" width="400" height="250"><span class="cc-shade"></span>
+          <span class="cc-top"><span class="cc-name"><span class="cc-flag">${c.flag}</span>${esc(L(c.name))}</span><span class="cc-count">${c.count}${state.lang === "ko" ? "개" : ""}</span></span>
+        </span>
+        <span class="cc-body"><span class="cc-country">${esc(L(c.country))} · ${state.lang === "ko" ? c.count + "개 품목" : c.count + " items"}</span><span class="cc-metrics">${ms}</span></span>
+      </button>`;
+    }).join("");
+    box.querySelectorAll("[data-slug]").forEach(b => b.onclick = () => enterCity(b.dataset.slug));
+  }
+
+  function renderQuickStart() {
+    const box = $("#quickStart"); if (!box) return;
+    const go = t("go");
+    const items = [
+      { k: "airport", img: "img/items/taxi-160.jpg", ttl: t("quickAirport"), sub: t("quickAirportSub") },
+      { k: "card", img: "img/items/terminal-160.jpg", ttl: t("quickCard"), sub: t("quickCardSub") },
+      { k: "bargain", img: "img/items/mango-160.jpg", ttl: t("quickBargain"), sub: t("quickBargainSub") },
+    ];
+    box.innerHTML = `<div class="qs-head"><h2>${esc(t("quickTitle"))}</h2><p>${esc(t("quickSub"))}</p></div>
+      <div class="qs-grid">${items.map(i => `<button class="qs-card" data-qs="${i.k}">
+        <img class="qs-photo" src="${i.img}" alt="" loading="lazy" width="64" height="64">
+        <span class="qs-txt"><b>${esc(i.ttl)}</b><em>${esc(i.sub)}</em></span>
+        <span class="qs-go">${esc(go)}<svg><use href="#i-chev"/></svg></span></button>`).join("")}</div>`;
+    box.querySelector('[data-qs="airport"]').onclick = () => openCityItem("bangkok", "bkk-airport-asok");
+    box.querySelector('[data-qs="card"]').onclick = () => openCard();
+    box.querySelector('[data-qs="bargain"]').onclick = () => openCityItem("bangkok", "bkk-mango");
+  }
+
+  function renderHow() {
+    $("#howSec").innerHTML = `<h2>${esc(t("howTitle"))}</h2><ol>
+      <li><b>1</b><span>${esc(t("how1"))}</span></li>
+      <li><b>2</b><span>${esc(t("how2"))}</span></li>
+      <li><b>3</b><span>${esc(t("how3"))}</span></li></ol>
+      <p class="how-note">${esc(t("howNote"))}</p>`;
+  }
+
+  function renderTools() {
+    const box = $("#toolCards"); box.innerHTML = "";
+    const a = document.createElement("button");
+    a.className = "tool-card";
+    a.innerHTML = `<span class="tool-ico"><svg><use href="#i-card"/></svg></span><b>${esc(t("toolCard"))}</b><span class="tc-sub">${esc(t("toolCardSub"))}</span>`;
+    a.onclick = () => openCard();
+    const b = document.createElement("button");
+    b.className = "tool-card";
+    b.innerHTML = `<span class="tool-ico"><svg><use href="#i-plane"/></svg></span><b>${esc(t("toolOffline"))}</b><span class="tc-sub">${esc(t("toolOfflineSub"))}</span>`;
+    b.onclick = () => { const c = state.list && state.list.find(x => x.slug === "bangkok"); if (c) openCityItem("bangkok", "bkk-mango"); };
+    box.append(a, b);
+  }
+
+  /* ---------- map ---------- */
   const proj = (lng, lat) => {
     const W = MAP.w, TOP = MAP.top, BOT = MAP.bot;
     const m = (la) => Math.log(Math.tan(Math.PI / 4 + (Math.max(-85, Math.min(85, la)) * Math.PI) / 180 / 2));
     return { x: ((lng + 180) / 360) * W, y: ((m(TOP) - m(lat)) / (m(TOP) - m(BOT))) * MAP.h };
   };
-
   let mk = 1, mx = 0, my = 0, mapAnim = 0, mapPts = [];
-  // Hand-picked, non-overlapping city labels for the world view (8–10 cities)
   const MAJOR = {
     "new-york": { dx: 0, dy: -13 }, "cancun": { dx: 0, dy: 15 },
     "london": { dx: 0, dy: -15 }, "barcelona": { dx: 0, dy: 17 },
     "dubai": { dx: 10, dy: 4 }, "delhi": { dx: 0, dy: -13 },
     "bangkok": { dx: 0, dy: -13 }, "bali": { dx: 0, dy: 16 }, "tokyo": { dx: -2, dy: -13 },
   };
-  // screen text measurement, cached (keeps label layout cheap during pan/zoom)
   const measureText = (() => {
     const cv = document.createElement("canvas"), ctx = cv.getContext("2d"), cache = new Map();
     return (txt, fs) => {
       const key = fs.toFixed(1) + "|" + txt;
       let v = cache.get(key);
-      if (v == null) {
-        ctx.font = `800 ${fs}px "Noto Sans KR","Noto Sans Thai",system-ui,sans-serif`;
-        v = ctx.measureText(txt).width; cache.set(key, v);
-      }
+      if (v == null) { ctx.font = `800 ${fs}px "Noto Sans KR","Noto Sans Thai",system-ui,sans-serif`; v = ctx.measureText(txt).width; cache.set(key, v); }
       return v;
     };
   })();
@@ -243,8 +431,7 @@
       g.innerHTML = `<circle class="pin-hit" cx="${p.x}" cy="${p.y}" r="6"/>` +
         `<circle class="pin-halo" cx="${p.x}" cy="${p.y}" r="10" fill="${c.accent}"/>` +
         `<circle class="pin-dot" cx="${p.x}" cy="${p.y}" r="4.4" fill="${c.accent}"/>` +
-        `<text class="pin-label${major ? " major" : ""}" data-dx="${major ? major.dx : 0}" data-dy="${major ? major.dy : -13}" text-anchor="middle">${esc(c.name[state.lang === "ko" ? 0 : 1])}</text>`;
-      g.addEventListener("click", () => { if (dragMoved) return; onPinTap(c); });
+        `<text class="pin-label${major ? " major" : ""}" data-dx="${major ? major.dx : 0}" data-dy="${major ? major.dy : -13}" text-anchor="middle">${esc(L(c.name))}</text>`;
       pins.appendChild(g);
     });
     hideMapPop();
@@ -259,24 +446,21 @@
     const xs = pts.map(p => p.x), ys = pts.map(p => p.y);
     const minX = Math.min(...xs), maxX = Math.max(...xs), minY = Math.min(...ys), maxY = Math.max(...ys);
     const cx = (minX + maxX) / 2, cy = (minY + maxY) / 2;
-    // "All" keeps the whole world in frame — only re-centre it.
     if (state.region === "all" || list.length < 2) return { k: 1, x: MAP.w / 2 - cx, y: MAP.h / 2 - cy };
     const bw = Math.max(maxX - minX, 24), bh = Math.max(maxY - minY, 24);
-    const padX = Math.min(64, w * 0.09), padY = Math.min(46, h * 0.12);
+    const padX = Math.min(56, w * 0.08), padY = Math.min(42, h * 0.11);
     let k = Math.min((w - padX * 2) / (bw * sc), (h - padY * 2) / (bh * sc));
-    k = Math.max(1, Math.min(k, 9));
+    k = Math.max(1, Math.min(k, 7));
     return { k, x: MAP.w / 2 - cx * k, y: MAP.h / 2 - cy * k };
   }
-
   function fitRegion(list, animate) {
-    if (!list.length) return;
+    if (!list || !list.length) return;
     const from = { k: mk, x: mx, y: my };
-    const t = regionTarget(list);
-    mk = t.k; mx = t.x; my = t.y; clampMap();
+    const tg = regionTarget(list);
+    mk = tg.k; mx = tg.x; my = tg.y; clampMap();
     const to = { k: mk, x: mx, y: my };
     if (animate) animateMapTo(from, to); else applyMap();
   }
-
   function animateMapTo(from, to) {
     cancelAnimationFrame(mapAnim); mapAnim = 0;
     const still = Math.abs(from.k - to.k) < 0.005 && Math.abs(from.x - to.x) < 1 && Math.abs(from.y - to.y) < 1;
@@ -284,21 +468,16 @@
     const dur = 520, t0 = performance.now(), ease = (p) => 1 - Math.pow(1 - p, 3);
     const step = (now) => {
       const p = Math.min(1, (now - t0) / dur), e = ease(p);
-      mk = from.k + (to.k - from.k) * e;
-      mx = from.x + (to.x - from.x) * e;
-      my = from.y + (to.y - from.y) * e;
-      applyMap();
-      mapAnim = p < 1 ? requestAnimationFrame(step) : 0;
+      mk = from.k + (to.k - from.k) * e; mx = from.x + (to.x - from.x) * e; my = from.y + (to.y - from.y) * e;
+      applyMap(); mapAnim = p < 1 ? requestAnimationFrame(step) : 0;
     };
     mapAnim = requestAnimationFrame(step);
   }
-
   function clampMap() {
     mk = Math.max(1, Math.min(mk, 9));
     mx = Math.min(MAP.w * 0.55, Math.max(-MAP.w * (mk - 0.55), mx));
     my = Math.min(MAP.h * 0.55, Math.max(-MAP.h * (mk - 0.55), my));
   }
-
   function mapGeom() {
     const rect = $("#mapWrap").getBoundingClientRect();
     const sc = Math.max(rect.width / MAP.w, rect.height / MAP.h) || 0.4;
@@ -311,11 +490,10 @@
     $("#mapG").setAttribute("transform", `translate(${mx} ${my}) scale(${mk})`);
     const geo = mapGeom(), rect = geo.rect;
     const s = geo.sc * mk;
-    const fs = rect.width >= 900 ? 10.5 : (rect.width < 430 ? 9 : 9.6);   // label size on screen, px
-    const showLabels = mk >= 1.4;
-    const showMajor = true;   // city names always beat unlabelled dots; the layout hides only true collisions
-    const dotR = 4.4 / s, haloR = 10 / s, hitR = 15 / s;
-
+    const narrow = rect.width < 560;
+    const fs = rect.width >= 900 ? 10.5 : (narrow ? 9 : 9.6);
+    const showLabels = mk >= 1.35;
+    const dotR = 4.4 / s, haloR = 10 / s, hitR = 16 / s;
     mapPts = $$("#pins .pin").map(gEl => {
       const dot = gEl.querySelector(".pin-dot");
       const x = +dot.getAttribute("cx"), y = +dot.getAttribute("cy");
@@ -326,11 +504,9 @@
       const sp = toScreen(geo, x, y);
       return { g: gEl, slug: gEl.dataset.slug, x, y, sx: sp.x, sy: sp.y, label: lab, major: lab.classList.contains("major"), group: null };
     });
-
-    // group pins that sit on top of each other at this zoom — a tap opens a chooser
     const groups = [];
     mapPts.forEach(p => {
-      let best = null, bd = 26;
+      let best = null, bd = narrow ? 30 : 26;
       groups.forEach(gr => { const d = Math.hypot(gr.cx - p.sx, gr.cy - p.sy); if (d < bd) { bd = d; best = gr; } });
       if (!best) { best = { members: [], cx: p.sx, cy: p.sy }; groups.push(best); }
       best.members.push(p);
@@ -340,13 +516,30 @@
     mapPts.forEach(p => { p.group = groups.find(gr => gr.members.indexOf(p) >= 0); });
     mapPts.forEach(p => p.g.classList.toggle("in-group", p.group.members.length > 1));
 
-    // labels: place each one on the first free spot around its pin (declutter)
+    // cluster badges replace overlapping labels on narrow screens
+    const cl = $("#clusterLabels"); if (cl) cl.innerHTML = "";
+    if (narrow) {
+      groups.filter(gr => gr.members.length > 1).forEach(gr => {
+        const u = toUser(geo, gr.cx, gr.cy);
+        const gEl = document.createElementNS("http://www.w3.org/2000/svg", "g");
+        gEl.setAttribute("class", "cluster-badge");
+        gEl.setAttribute("transform", `translate(${u.x} ${u.y})`);
+        gEl.innerHTML = `<circle class="cb-ring" r="${13 / s}"/><circle cx="0" cy="0" r="${13 / s}" fill="#fff" opacity=".9"/><text class="cb-t" y="${1 / s}" font-size="${11 / s}">${gr.members.length}</text>`;
+        gEl.style.pointerEvents = "all"; gEl.style.cursor = "pointer";
+        gEl.addEventListener("click", (ev) => { ev.stopPropagation(); if (dragMoved) return; openClusterSheet(clusterRows(gr)); });
+        cl.appendChild(gEl);
+      });
+    }
+
     const placed = [];
     const queryW = Math.min(240, rect.width * 0.42);
     const order = mapPts.slice().sort((a, b) => (b.major - a.major) || (a.sx - b.sx));
     order.forEach(p => {
       const lab = p.label;
-      const show = p.major ? (showMajor || showLabels) : showLabels;
+      const inCluster = p.group.members.length > 1;
+      let show = p.major ? showLabels || true : showLabels;
+      if (inCluster) show = false;
+      if (narrow && !p.major && show) show = showLabels && mk > 2.0;
       let box = null;
       if (show) {
         const txt = lab.textContent;
@@ -354,14 +547,13 @@
         w = Math.min(w, queryW);
         const h = fs + 3;
         const base = [+lab.dataset.dx || 0, +lab.dataset.dy || -13];
-        const cands = [base, [0, -13], [0, 15], [0, -24], [0, 26], [0, -35], [0, 37],
-          [18, -5], [-18, -5], [18, 10], [-18, 10], [24, -16], [-24, -16]];
+        const cands = [base, [0, -13], [0, 15], [0, -24], [0, 26], [0, -35], [0, 37], [18, -5], [-18, -5], [18, 10], [-18, 10], [24, -16], [-24, -16]];
         for (const [dx, dy] of cands) {
           const cxp = p.sx + dx, cyp = p.sy + dy;
           const b = { x: cxp - w / 2, y: cyp - h / 2, w, h };
           if (b.x < 2 || b.y < 2 || b.x + b.w > rect.width - 2 || b.y + b.h > rect.height - 2) continue;
           if (placed.some(o => b.x < o.x + o.w && o.x < b.x + b.w && b.y < o.y + o.h && o.y < b.y + b.h)) continue;
-          if (mapPts.some(o => o !== p && Math.abs(o.sx - cxp) < w / 2 + 5 && Math.abs(o.sy - cyp) < h / 2 + 5)) continue;
+          if (mapPts.some(o => o !== p && o.group === p.group ? false : Math.abs(o.sx - cxp) < w / 2 + 4 && Math.abs(o.sy - cyp) < h / 2 + 4)) continue;
           box = b; break;
         }
       }
@@ -378,47 +570,32 @@
 
   function placePop(pop, sx, sy) {
     const wrap = $("#mapWrap").getBoundingClientRect();
-    const pw = Math.min(300, wrap.width - 24);
+    const pw = Math.min(300, wrap.width - 20);
     pop.style.width = pw + "px";
     const ph = pop.offsetHeight || 190;
-    pop.style.left = Math.max(8, Math.min(wrap.width - pw - 8, sx - pw / 2)) + "px";
-    pop.style.top = Math.max(8, Math.min(wrap.height - ph - 8, sy - 12)) + "px";
+    pop.style.left = Math.max(6, Math.min(wrap.width - pw - 6, sx - pw / 2)) + "px";
+    pop.style.top = Math.max(6, Math.min(wrap.height - ph - 6, sy - 12)) + "px";
   }
   function hideMapPop() { const pop = $("#mapPop"); if (pop) { pop.hidden = true; pop.innerHTML = ""; } }
 
   function onPinTap(c) {
     const p = mapPts.find(x => x.slug === c.slug);
     if (!p) return;
-    if (p.group && p.group.members.length > 1) openClusterPop(p.group); else openPop(c, p);
+    if (p.group && p.group.members.length > 1) openClusterSheet(clusterRows(p.group)); else openPop(c, p);
   }
-
-  function openClusterPop(group) {
-    const rows = clusterRows(group);
-    if (window.innerWidth < 620) { openClusterSheet(rows); return; }
-    const pop = $("#mapPop");
-    pop.innerHTML = `<button class="pop-x" aria-label="${t("close")}">✕</button>
-      <div class="pop-head"><b>${t("nearby")}</b><span class="pop-en">${t("pickCity")}</span></div>
-      <div class="pop-list">${rows.map(clusterRow).join("")}</div>`;
-    pop.hidden = false;
-    pop.querySelector(".pop-x").onclick = hideMapPop;
-    pop.querySelectorAll(".pop-city").forEach(b => b.onclick = () => { hideMapPop(); enterCity(b.dataset.slug); });
-    placePop(pop, group.cx, group.cy);
-  }
-
   function clusterRows(group) {
     return group.members.map(m => state.list.find(c => c.slug === m.slug)).filter(Boolean)
       .sort((a, b) => (b.count || 0) - (a.count || 0));
   }
   const clusterRow = (c) => `<button class="pop-city" data-slug="${c.slug}">
         <span class="pop-dot" style="background:${c.accent}"></span>
-        <span class="pc-n">${esc(c.name[state.lang === "ko" ? 0 : 1])}</span>
-        <span class="pc-en">${esc(c.country[state.lang === "ko" ? 0 : 1])} · ${c.count} ${t("items")}</span>
+        <span class="pc-n">${esc(L(c.name))}</span>
+        <span class="pc-en">${esc(L(c.country))} · ${c.count} ${t("items")}</span>
         <svg><use href="#i-chev"/></svg></button>`;
 
-  // On a phone the map is only ~225px tall, so overlapping pins open a bottom sheet instead.
   function openClusterSheet(rows) {
     const body = $("#sheetBody");
-    body.innerHTML = `<div class="sheet-head"><span class="sh-ico" style="--ac:#38bdf8"><svg><use href="#i-pin"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${t("nearby")}</h2><p>${t("pickCity")}</p></div><button class="iconbtn" data-close aria-label="${t("close")}"><svg><use href="#i-close"/></svg></button></div>
+    body.innerHTML = `<div class="sheet-head"><span class="sh-ico" style="--ac:#38bdf8"><svg><use href="#i-pin"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${esc(t("popular"))}</h2><p>${esc(t("pickTitle"))}</p></div><button class="iconbtn" data-close aria-label="닫기"><svg><use href="#i-close"/></svg></button></div>
       <div class="pop-list sheet-cities">${rows.map(clusterRow).join("")}</div>`;
     openSheet();
     body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
@@ -427,101 +604,15 @@
 
   function openPop(c, p) {
     const pop = $("#mapPop");
-    const top = (c.top || []).slice(0, 3);
-    pop.innerHTML = `<button class="pop-x" aria-label="${t("close")}">✕</button>
-      <div class="pop-head"><span class="pop-dot" style="background:${c.accent}"></span><b>${esc(c.name[state.lang === "ko" ? 0 : 1])}</b><span class="pop-en">${esc(c.country[state.lang === "ko" ? 0 : 1])} · ${c.count} ${t("items")}</span></div>
-      <div class="pop-rows">${top.map(i => `<div class="pop-row"><span>${esc(i.n[state.lang === "ko" ? 0 : 1])}</span><b>${money(i.f[0], c.sym, c.cur)}${i.f[1] !== i.f[0] ? "–" + fmtNum(i.f[1], c.cur) : ""}</b></div>`).join("")}</div>
-      <button class="btn-primary pop-go">${esc(c.name[state.lang === "ko" ? 0 : 1])} ${esc(t("open"))} →</button>`;
+    const top = (c.m || []).map(m => `<div class="pop-row"><span>${esc(L(m.n))}</span><b>${esc(money(mid(m.f), c.sym, c.cur))}</b></div>`).join("");
+    pop.innerHTML = `<button class="pop-x" aria-label="close">✕</button>
+      <div class="pop-head"><span class="pop-dot" style="background:${c.accent}"></span><b>${esc(L(c.name))}</b><span class="pop-en">${esc(L(c.country))} · ${c.count} ${t("items")}</span></div>
+      <div class="pop-rows">${top}</div>
+      <button class="btn-primary pop-go">${esc(L(c.name))} ${esc(t("open"))} →</button>`;
     pop.hidden = false;
     pop.querySelector(".pop-x").onclick = hideMapPop;
     pop.querySelector(".pop-go").onclick = () => enterCity(c.slug);
     placePop(pop, p.sx, p.sy);
-  }
-
-  function renderPop() {
-    const box = $("#popChips"); box.innerHTML = "";
-    const ids = ["bangkok", "danang", "nhatrang", "fukuoka", "tokyo", "osaka", "taipei", "hanoi", "hochiminh", "singapore"];
-    ids.forEach(id => {
-      const c = state.list && state.list.find(x => x.slug === id); if (!c) return;
-      const b = document.createElement("button");
-      b.className = "citychip"; b.style.setProperty("--ac", c.accent);
-      b.innerHTML = `<span class="cc-name">${esc(c.name[state.lang === "ko" ? 0 : 1])}</span><span class="cc-n">${c.count}</span>`;
-      b.onclick = () => enterCity(c.slug);
-      box.appendChild(b);
-    });
-  }
-
-  function renderTools() {
-    const box = $("#toolCards"); box.innerHTML = "";
-    const a = document.createElement("button");
-    a.className = "tool-card"; a.innerHTML = `<span class="tool-ico">💳</span><b>${t("dcc")}</b><span>${t("dccSub")}</span>`;
-    a.onclick = () => openDcc();
-    const b = document.createElement("button");
-    b.className = "tool-card"; b.innerHTML = `<span class="tool-ico">📶</span><b>${t("offline")}</b><span>${t("offlineSub")}</span>`;
-    b.onclick = () => { const c = state.list && state.list[0]; if (c) enterCity(c.slug); };
-    box.append(a, b);
-  }
-
-  function renderQuickStart() {
-    const box = $("#quickStart"); if (!box) return;
-    const go = state.lang === "ko" ? "바로 열기" : "Open";
-    box.innerHTML = `<div class="qs-head"><h2>${esc(t("quickTitle"))}</h2><p>${esc(t("quickSub"))}</p></div>
-      <div class="qs-grid">
-        <button class="qs-card" data-qs="airport"><span class="qs-ico">🛬</span><b>${esc(t("quickAirport"))}</b><em>${esc(t("quickAirportSub"))}</em><span class="qs-go">${go} →</span></button>
-        <button class="qs-card" data-qs="dcc"><span class="qs-ico">💳</span><b>${esc(t("quickDcc"))}</b><em>${esc(t("quickDccSub"))}</em><span class="qs-go">${go} →</span></button>
-        <button class="qs-card" data-qs="bargain"><span class="qs-ico">🍢</span><b>${esc(t("quickBargain"))}</b><em>${esc(t("quickBargainSub"))}</em><span class="qs-go">${go} →</span></button>
-      </div>`;
-    box.querySelector('[data-qs="airport"]').onclick = () => openCityItem("bangkok", "bkk-airport-asok");
-    box.querySelector('[data-qs="dcc"]').onclick = () => openDcc();
-    box.querySelector('[data-qs="bargain"]').onclick = () => openCityItem("bangkok", "bkk-mango");
-  }
-
-  async function openCityItem(slug, id) {
-    try {
-      const pack = await loadCity(slug);
-      const it = pack.items.find(i => i.id === id);
-      if (it) openItem(pack, it);
-    } catch (e) {
-      toast(state.lang === "ko" ? "도시 정보를 불러오지 못했습니다" : "Could not load the city");
-    }
-  }
-
-  function openAllCities() {
-    if (!state.list) return;
-    const order = ["asia", "europe", "mena", "americas"];
-    const groups = {};
-    state.list.forEach(c => (groups[c.region] = groups[c.region] || []).push(c));
-    const body = order.filter(r => groups[r]).map(r => {
-      const rows = groups[r].map(c => {
-        const top = (c.top && c.top[0]) || null;
-        return `<button class="ac-row" data-slug="${c.slug}"><span class="ac-dot" style="background:${c.accent}"></span><span><span class="ac-n">${esc(c.name[state.lang === "ko" ? 0 : 1])}</span> <span class="ac-c">${esc(c.country[state.lang === "ko" ? 0 : 1])} ${c.count}${state.lang === "ko" ? "개" : ""}</span></span><span class="ac-p">${top ? esc(money(top.f[0], c.sym, c.cur)) + (top.f[1] !== top.f[0] ? "–" + fmtNum(top.f[1], c.cur) : "") : ""}</span><svg><use href="#i-chev"/></svg></button>`;
-      }).join("");
-      return `<div class="ac-reg">${esc(t("regions")[r])}</div><div class="ac-list">${rows}</div>`;
-    }).join("");
-    $("#sheetBody").innerHTML = `<div class="sheet-head"><span class="sh-ico" style="--ac:#0ea5a5"><svg><use href="#i-globe"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${esc(t("allCities"))} ${state.list.length}</h2><p>${esc(t("citiesBy"))}</p></div><button class="iconbtn" data-close><svg><use href="#i-close"/></svg></button></div>${body}`;
-    openSheet();
-    $("#sheetBody").querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
-    $("#sheetBody").querySelectorAll("[data-slug]").forEach(b => b.onclick = () => { closeSheet(); enterCity(b.dataset.slug); });
-  }
-
-  function renderCityGroups() {
-    const box = $("#cityGroups"); box.innerHTML = "";
-    if (!state.list) return;
-    const groups = { asia: [], europe: [], mena: [], americas: [] };
-    state.list.forEach(c => (groups[c.region] || groups.asia).push(c));
-    Object.keys(groups).forEach(r => {
-      if (!groups[r].length) return;
-      const h = document.createElement("div"); h.className = "grp-head"; h.textContent = t("regions")[r];
-      const list = document.createElement("div"); list.className = "city-rows";
-      groups[r].forEach(c => {
-        const row = document.createElement("button"); row.className = "city-row";
-        const top = (c.top && c.top[0]) || null;
-        row.innerHTML = `<span class="cr-dot" style="background:${c.accent}"></span><span class="cr-name"><b>${esc(c.name[state.lang === "ko" ? 0 : 1])}</b><em>${esc(c.country[state.lang === "ko" ? 0 : 1])}</em></span><span class="cr-price">${top ? esc(money(top.f[0], c.sym, c.cur)) + (top.f[1] !== top.f[0] ? "–" + fmtNum(top.f[1], c.cur) : "") : ""}<em>${c.count} ${t("items")}</em></span><svg class="cr-chev"><use href="#i-chev"/></svg>`;
-        row.onclick = () => enterCity(c.slug);
-        list.appendChild(row);
-      });
-      box.append(h, list);
-    });
   }
 
   /* ---------- gear / affiliate ---------- */
@@ -532,55 +623,59 @@
   };
   // 쿠팡 파트너스(AF4884356) 상품 단축 링크 · 2026-11-30 실측 가격·평점
   const KR_GEAR = [
-    { n: "트래블라이트 해킹방지 복대여권지갑", d: "가방 대신 허리에 — 옷 안에 여권·현금", p: "7,550원", r: "★4.5 (1,136)", img: "img/kr-belt.jpg", u: "https://link.coupang.com/a/i6ibsO2wCq" },
-    { n: "지가드 도난방지 강화 폰 스트랩", d: "손목에 걸어 문 닫힐 때 낚아채기 방지", p: "13,800원", r: "★4.8 (2,153)", img: "img/kr-wrist.jpg", u: "https://link.coupang.com/a/i6idn0RyV2" },
-    { n: "니즈솔브 잠금 방수 크로스백", d: "잠금 지퍼·앞으로 메는 슬링백", p: "13,890원", r: "★4.5 (2,343)", img: "img/kr-sling.png", u: "https://link.coupang.com/a/i6iia0BsAe" },
+    { id: "belt", n: "트래블라이트 해킹방지 복대여권지갑", d: "가방 대신 허리에 — 옷 안에 여권·현금", p: "7,550원", r: "★4.5 (1,136)", img: "img/kr-belt.jpg", u: "https://link.coupang.com/a/i6ibsO2wCq" },
+    { id: "wrist", n: "지가드 도난방지 강화 폰 스트랩", d: "손목에 걸어 문 닫힐 때 낚아채기 방지", p: "13,800원", r: "★4.8 (2,153)", img: "img/kr-wrist.jpg", u: "https://link.coupang.com/a/i6idn0RyV2" },
+    { id: "sling", n: "니즈솔브 잠금 방수 크로스백", d: "잠금 지퍼·앞으로 메는 슬링백", p: "13,890원", r: "★4.5 (2,343)", img: "img/kr-sling.png", u: "https://link.coupang.com/i6iia0BsAe" },
   ];
-  function gearFor(city) {
-    if (!city) return [];
-    const ids = (city.safety && city.safety.products) || [];
-    return M.products.filter(p => !ids.length || ids.includes(p.id));
-  }
-  function renderGear(box, city) {
-    if (!box) return;
+  KR_GEAR[2].u = "https://link.coupang.com/a/i6iia0BsAe";
+  function gearCard(p, compact) {
     const kr = state.home === "KR" && state.lang === "ko";
-    const products = city ? gearFor(city) : M.products.slice(0, 3);
-    const title = city ? t("gear") : (state.lang === "ko" ? "여행 전에 챙기면 좋은 것" : "Worth packing before you go");
-    const sub = city ? t("gearSub") : (state.lang === "ko" ? "현지 수법에 맞춘 실전 장비" : "Practical gear for the scams you will meet");
-    let cards = "";
     if (kr) {
-      cards = KR_GEAR.map(g => `<a class="gear-card" href="${g.u}" target="_blank" rel="sponsored noopener">
-        <img class="gear-img" src="${g.img}" alt="${esc(g.n)}" loading="lazy" width="66" height="66">
+      const g = KR_GEAR.find(x => x.id === p) || KR_GEAR[0];
+      return `<a class="gear-card" href="${g.u}" target="_blank" rel="sponsored noopener">
+        <img class="gear-img" src="${g.img}" alt="${esc(g.n)}" loading="lazy" width="62" height="62">
         <span class="gear-body"><span class="gear-brand">Coupang</span><b>${esc(g.n)}</b><em>${esc(g.d)}</em><span class="gear-meta"><span class="gear-price">${esc(g.p)}</span><span class="gear-rate">${esc(g.r)}</span></span></span>
-        <span class="gear-cta coupang">${t("coupangSee")} →</span></a>`).join("");
-    } else {
-      cards = products.map(p => `<a class="gear-card" href="${AFF.amazon(p.asin)}" target="_blank" rel="sponsored noopener">
-        <img class="gear-img" src="img/${p.id}.jpg" alt="${esc(p.name[1])}" loading="lazy" width="66" height="66">
-        <span class="gear-body"><span class="gear-brand">Amazon</span><b>${esc(p.name[1])}</b><em>${esc(p.why[1])}</em><span class="gear-price">$${p.price} · ★${p.rating} (${p.reviews.toLocaleString("en-US")})</span></span>
-        <span class="gear-cta">${t("amazonSee")} →</span></a>`).join("");
+        <span class="gear-cta coupang">${t("coupangSee")} →</span></a>`;
     }
-    if (!cards) { box.hidden = true; return; }
-    box.hidden = false;
-    box.innerHTML = `<div class="gear-head"><h2>${esc(title)}</h2><p>${esc(sub)}</p></div><div class="gear-list">${cards}</div><p class="aff-note">${t("aff")}</p>`;
+    const m = M.products.find(x => x.id === p) || M.products[0];
+    return `<a class="gear-card" href="${AFF.amazon(m.asin)}" target="_blank" rel="sponsored noopener">
+      <img class="gear-img" src="${m.img}" alt="${esc(m.name[1])}" loading="lazy" width="62" height="62">
+      <span class="gear-body"><span class="gear-brand">Amazon</span><b>${esc(state.lang === "ko" ? m.name[0] : m.name[1])}</b><em>${esc(state.lang === "ko" ? m.why[0] : m.why[1])}</em><span class="gear-meta"><span class="gear-price">$${m.price}</span><span class="gear-rate">★${m.rating} (${m.reviews.toLocaleString("en-US")})</span></span></span>
+      <span class="gear-cta">${t("amazonSee")} →</span></a>`;
   }
 
   /* ---------- city ---------- */
   async function enterCity(slug, fromRoute) {
     const meta = state.list && state.list.find(c => c.slug === slug);
     if (!meta) return;
-    state.city = slug; state.cat = "all"; state.q = ""; state.collapsed = {};
+    state.city = slug; state.cat = "all"; state.q = ""; state.scamOnly = false; state.collapsed = {};
     if (!fromRoute) go("#/" + state.lang + "/" + slug);
     showView("city");
-    $("#cityTopName").textContent = meta.name[state.lang === "ko" ? 0 : 1];
-    $("#cityName").textContent = meta.name[state.lang === "ko" ? 0 : 1];
-    $("#cityEn").textContent = meta.name[state.lang === "ko" ? 1 : 0];
+    $("#cityTopName").textContent = L(meta.name);
+    $("#cityHeroImg").src = meta.im; $("#cityHeroImg").alt = L(meta.name);
+    $("#cityFlag").textContent = meta.flag;
+    $("#cityName").textContent = L(meta.name);
+    $("#cityEn").textContent = state.lang === "ko" ? meta.name[1] : L(meta.country);
     $("#cityCur").textContent = meta.cur;
-    $("#cityWarn").innerHTML = `<svg><use href="#i-alert"/></svg><span>${esc(meta.warn[state.lang === "ko" ? 0 : 1])}</span>`;
-    $("#cityHero").style.setProperty("--ac", meta.accent);
+    $("#cityTopCount").textContent = meta.count + (state.lang === "ko" ? "개 품목" : " items");
     $("#cityBody").innerHTML = `<div class="loading">${state.lang === "ko" ? "불러오는 중…" : "Loading…"}</div>`;
+    $("#cityMetrics").innerHTML = renderMetrics(meta, true);
+    $("#cityWarn").innerHTML = `<svg><use href="#i-alert"/></svg><span>${esc(L(meta.warn))}</span>`;
     const pack = await loadCity(slug);
     if (state.city !== slug) return;
     renderCity(pack);
+  }
+
+  function renderMetrics(meta, compact) {
+    if (!meta.m || !meta.m.length) return "";
+    const h = homeC();
+    return meta.m.map(m => {
+      const label = t("metric" + m.k.charAt(0).toUpperCase() + m.k.slice(1)) || L(m.n);
+      const [lo, hi] = m.f;
+      const local = lo === hi ? money(lo, meta.sym, meta.cur) : money(lo, meta.sym, meta.cur) + "–" + fmtNum(hi, meta.cur);
+      const hv = h.cur === meta.cur ? "" : (lo === hi ? homeAmt(lo, meta.cur) : "≈ " + h.sym + fmtNum(conv(lo, meta.cur, h.cur), h.cur) + "–" + fmtNum(conv(hi, meta.cur, h.cur), h.cur));
+      return `<div class="city-metric"><span>${esc(label)}</span><b>${esc(local)}</b><em>${esc(hv)}</em></div>`;
+    }).join("");
   }
 
   async function loadCity(slug) {
@@ -595,16 +690,15 @@
       throw e;
     }
   }
-
   function myItems() { return state.city ? S.myItems(state.city) : []; }
 
   function renderCity(city) {
-    const lg = state.lang;
     $("#cityTopCount").textContent = city.items.length + myItems().length + (state.lang === "ko" ? "개 품목" : " items");
-    $("#cityName").textContent = city.name[lg === "ko" ? 0 : 1];
-    $("#cityTopName").textContent = city.name[lg === "ko" ? 0 : 1];
-    $("#cityEn").textContent = lg === "ko" ? city.name[1] : (city.country ? city.country[1] : "");
-    $("#cityWarn").innerHTML = `<svg><use href="#i-alert"/></svg><span>${esc(city.warn[lg === "ko" ? 0 : 1])}</span>`;
+    $("#cityName").textContent = L(city.name);
+    $("#cityEn").textContent = state.lang === "ko" ? city.name[1] : L(city.country);
+    $("#cityWarn").innerHTML = `<svg><use href="#i-alert"/></svg><span>${esc(L(city.warn))}</span>`;
+    $("#cityMetrics").innerHTML = renderMetrics(city, false);
+    renderGuide(city);
     renderChips(city);
     renderBody(city);
     renderHomeBar();
@@ -612,33 +706,60 @@
     $("#cityQ").placeholder = t("searchIn");
   }
 
+  function renderGuide(city) {
+    const g = city.guide || {};
+    const rows = [["air", "🛬"], ["tip", "🍽️"], ["cash", "💳"], ["fx", "💱"], ["trap", "⚠️"]]
+      .filter(([k]) => g[k]);
+    let box = $("#cityGuide");
+    if (!box) {
+      box = document.createElement("div");
+      box.id = "cityGuide"; box.className = "guide";
+      $("#cityWarn").after(box);
+    }
+    if (!rows.length) { box.hidden = true; return; }
+    box.hidden = false;
+    box.innerHTML = `<h2>${esc(t("cityGuide"))}</h2><div class="guide-rows">${rows.map(([k, em]) => `
+      <div class="guide-row"><span class="gr-ico">${em}</span><div><b>${esc(t("g" + k.charAt(0).toUpperCase() + k.slice(1)))}</b><p>${esc(L(g[k]))}</p></div></div>`).join("")}</div>`;
+  }
+
   function renderChips(city) {
     const box = $("#catChips"); box.innerHTML = "";
-    const add = (id, label, on) => {
+    const add = (id, label, on, n) => {
       const b = document.createElement("button");
-      b.className = "chip" + (on ? " on" : ""); b.dataset.cat = id; b.textContent = label;
+      b.className = "chip" + (on ? " on" : ""); b.dataset.cat = id;
+      b.innerHTML = `${esc(label)}${n != null ? `<span class="cn">${n}</span>` : ""}`;
       b.onclick = () => {
-        if (id === "scam") { state.scamOnly = !state.scamOnly; }
+        if (id === "scam") { state.scamOnly = !state.scamOnly; state.cat = "all"; }
         else { state.cat = id; state.scamOnly = false; }
         renderChips(city); renderBody(city);
+        b.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" });
+        scrollToList();
       };
       box.appendChild(b);
     };
-    add("all", t("all"), state.cat === "all" && !state.scamOnly);
+    const mine = myItems().map(m => m.item);
+    add("all", t("all"), state.cat === "all" && !state.scamOnly, city.items.length + mine.length);
     CATS.forEach(c => {
-      const n = city.items.filter(i => i.c === c).length;
-      add(c, `${CAT_META[c].emoji} ${catLabel(c)} ${n}`, state.cat === c && !state.scamOnly);
+      const n = city.items.filter(i => i.c === c).length + mine.filter(i => i.c === c).length;
+      if (!n) return;
+      add(c, `${CAT_META[c].emoji} ${catLabel(c)}`, state.cat === c && !state.scamOnly, n);
     });
-    add("scam", t("scamOnly"), state.scamOnly);
+    add("scam", t("scamOnly"), state.scamOnly, null);
+  }
+  function scrollToList() {
+    const sticky = $("#citySticky"); if (!sticky) return;
+    const y = sticky.getBoundingClientRect().top + window.scrollY - 8;
+    if (window.scrollY > y + 4) window.scrollTo({ top: y, behavior: reduceMotion() ? "auto" : "smooth" });
   }
   function catLabel(c) {
-    const ko = { taxi: "택시·교통", fruit: "과일·길거리", dining: "식당·카페", mart: "마트·생필품", gift: "특산품·기념품", ticket: "마사지·티켓" };
-    const en = { taxi: "Transport", fruit: "Fruit & street", dining: "Dining & drinks", mart: "Mart & basics", gift: "Souvenirs", ticket: "Tickets & services" };
+    const ko = { taxi: "택시·교통", fruit: "과일·야시장", dining: "식당·카페", gift: "기념품·특산품", ticket: "마사지·투어·입장권" };
+    const en = { taxi: "Transport", fruit: "Fruit & night markets", dining: "Restaurants & cafes", gift: "Souvenirs", ticket: "Massage, tours & tickets" };
     return (state.lang === "ko" ? ko : en)[c];
   }
+  function venueLabel(v) { const x = VENUE[v]; return x ? (state.lang === "ko" ? x[0] : x[1]) : ""; }
 
   function renderHomeBar() {
-    const h = homeC(), c = state.city ? state.cityMeta : null;
+    const h = homeC();
     const el = $("#homeBar"); if (!el) return;
     const b = h.base || {};
     const parts = [];
@@ -651,60 +772,65 @@
 
   function visibleItems(city) {
     let arr = city.items.slice();
+    if (state.cat !== "all") arr = arr.filter(i => i.c === state.cat);
     if (state.q.trim()) {
       const q = state.q.trim().toLowerCase();
       arr = arr.filter(i => (i.n[0] + " " + i.n[1] + " " + i.s[0] + " " + i.s[1] + " " + i.tg[0] + " " + i.tg[1]).toLowerCase().includes(q));
     }
     if (state.scamOnly) arr = arr.filter(i => i.scam);
-    arr = arr.concat(myItems().map(m => m.item));
+    arr = arr.concat(myItems().map(m => m.item).filter(i => state.cat === "all" || i.c === state.cat));
     return arr;
   }
 
   function renderBody(city) {
     const body = $("#cityBody"); body.innerHTML = "";
     const items = visibleItems(city);
-    if (state.q.trim() || state.cat !== "all" || state.scamOnly) {
+    const filtered = state.q.trim() || state.cat !== "all" || state.scamOnly;
+    if (filtered) {
+      const head = document.createElement("div"); head.className = "list-head";
+      const label = state.scamOnly ? t("scamOnly") : (state.cat === "all" ? t("all") : catLabel(state.cat));
+      head.innerHTML = `<b>${esc(label)}</b><span>${items.length}${state.lang === "ko" ? "개" : " items"}</span>`;
+      body.appendChild(head);
+      if (!items.length) { body.innerHTML = `<div class="empty">${t("noResult")}</div>`; return; }
       const list = document.createElement("div"); list.className = "list";
       items.forEach(it => list.appendChild(rowEl(it, city)));
       body.appendChild(list);
-      if (!items.length) body.innerHTML = `<div class="empty">${t("noResult")}</div>`;
-      return;
-    }
-    // All: utility cards + grouped sections
-    const utils = document.createElement("div"); utils.className = "utils";
-    const dcc = document.createElement("button"); dcc.className = "util";
-    dcc.innerHTML = `<span class="util-ico">💳</span><span><b>${t("dcc")}</b><em>${t("dccSub")}</em></span><svg><use href="#i-chev"/></svg>`;
-    dcc.onclick = () => openDcc(city);
-    const safety = document.createElement("button"); safety.className = "util";
-    safety.innerHTML = `<span class="util-ico">🛡️</span><span><b>${t("safety")}</b><em>${city.safety.note[state.lang === "ko" ? 0 : 1]}</em></span><svg><use href="#i-chev"/></svg>`;
-    safety.onclick = () => openSafety(city);
-    utils.append(dcc, safety);
-    body.appendChild(utils);
+    } else {
+      const utils = document.createElement("div"); utils.className = "utils";
+      const card = document.createElement("button"); card.className = "util";
+      card.innerHTML = `<span class="util-ico"><svg><use href="#i-card"/></svg></span><span><b>${esc(t("cardTitle"))}</b><em>${esc(t("cardSub"))}</em></span>`;
+      card.onclick = () => openCard(city);
+      const safety = document.createElement("button"); safety.className = "util";
+      safety.innerHTML = `<span class="util-ico"><svg><use href="#i-shield"/></svg></span><span><b>${esc(t("safety"))}</b><em>${esc(L(city.safety.note))}</em></span>`;
+      safety.onclick = () => openSafety(city);
+      utils.append(card, safety);
+      body.appendChild(utils);
 
-    CATS.forEach(cat => {
-      const arr = city.items.filter(i => i.c === cat);
-      const mine = myItems().map(m => m.item).filter(i => i.c === cat);
-      if (!arr.length && !mine.length) return;
-      const all = arr.concat(mine);
-      const sec = document.createElement("section"); sec.className = "sec";
-      const collapsed = !!state.collapsed[cat];
-      const head = document.createElement("button"); head.className = "sec-head";
-      head.innerHTML = `<span class="sec-emoji">${CAT_META[cat].emoji}</span><span class="sec-title">${esc(catLabel(cat))}</span><span class="sec-n">${all.length}</span><svg class="sec-chev${collapsed ? " col" : ""}"><use href="#i-chev"/></svg>`;
-      head.onclick = () => { state.collapsed[cat] = !collapsed; renderBody(city); };
-      sec.appendChild(head);
-      if (!collapsed) {
-        const list = document.createElement("div"); list.className = "list";
-        all.forEach(it => list.appendChild(rowEl(it, city)));
-        sec.appendChild(list);
-      }
-      body.appendChild(sec);
-    });
-    const add = document.createElement("button"); add.className = "add-new"; add.textContent = t("addNew");
-    add.onclick = () => openReport(city, null);
-    body.appendChild(add);
-    const gear = document.createElement("div"); gear.className = "gear"; body.appendChild(gear); renderGear(gear, city);
+      CATS.forEach(cat => {
+        const arr = city.items.filter(i => i.c === cat);
+        const mine = myItems().map(m => m.item).filter(i => i.c === cat);
+        if (!arr.length && !mine.length) return;
+        const all = arr.concat(mine);
+        const sec = document.createElement("section"); sec.className = "sec";
+        const collapsed = !!state.collapsed[cat];
+        const head = document.createElement("button"); head.className = "sec-head";
+        head.innerHTML = `<span class="sec-emoji">${CAT_META[cat].emoji}</span><span class="sec-title">${esc(catLabel(cat))}</span><span class="sec-n">${all.length}</span><svg class="sec-chev${collapsed ? " col" : ""}"><use href="#i-chev"/></svg>`;
+        head.onclick = () => { state.collapsed[cat] = !collapsed; renderBody(city); };
+        sec.appendChild(head);
+        if (!collapsed) {
+          const list = document.createElement("div"); list.className = "list";
+          all.forEach(it => list.appendChild(rowEl(it, city)));
+          sec.appendChild(list);
+        }
+        body.appendChild(sec);
+      });
+      const add = document.createElement("button"); add.className = "add-new"; add.textContent = t("newItem");
+      add.onclick = () => openReport(city, null);
+      body.appendChild(add);
+      const gear = document.createElement("div"); gear.className = "gear"; body.appendChild(gear); renderGear(gear, city);
+    }
     const foot = document.createElement("p"); foot.className = "city-foot";
-    foot.textContent = (state.lang === "ko" ? "가격은 2026년 관측·공식 요금 기준 범위입니다. 판정은 협상의 근거로 쓰세요." : "Ranges come from 2026 observations and official tariffs. Use the verdict as a bargaining reference.");
+    foot.textContent = t("howNote");
     body.appendChild(foot);
   }
 
@@ -712,8 +838,9 @@
     const b = document.createElement("button"); b.className = "row" + (it.mine ? " mine" : "");
     const top = it.top === 1 ? `<span class="row-top">TOP</span>` : "";
     const scam = it.scam ? `<span class="row-scam">⚠</span>` : "";
-    b.innerHTML = `<span class="row-ico" style="--ac:${city.accent}"><svg><use href="#i-${it.ic || CAT_META[it.c].ic}"/></svg></span>
-      <span class="row-main"><span class="row-name">${esc(L(it.n))}${top}${scam}</span><span class="row-sub">${esc(L(it.s) || catLabel(it.c))}</span><span class="row-tag">${esc(L(it.tg))}</span></span>
+    const im = it.im || CAT_META[it.c].ic;
+    b.innerHTML = `<img class="row-img" src="img/items/${esc(im)}-160.jpg" alt="" loading="lazy" decoding="async" width="48" height="48">
+      <span class="row-main"><span class="row-name">${esc(L(it.n))}${top}${scam}</span><span class="row-sub">${esc(L(it.s) || catLabel(it.c))}</span><span class="row-tag">${it.vl ? `<i class="ven v-${it.vl}">${esc(venueLabel(it.vl))}</i>` : ""}<i>${esc(L(it.tg))}</i></span></span>
       <span class="row-price"><b>${esc(range(it, city))}</b><em>${esc(homeAmt(it.f[0], city.cur))}</em></span>
       <svg class="row-chev"><use href="#i-chev"/></svg>`;
     b.onclick = () => openItem(city, it);
@@ -735,29 +862,33 @@
     if (!phrases.length) phrases.push({ loc: "—", rom: "", ko: "—", en: "—" });
     const reportList = S.reports(it.id);
     const srcs = (it.si != null && city.src[it.si] ? [city.src[it.si]] : city.src.slice(0, 2));
-    const esc2 = esc;
     const sheet = $("#sheetBody");
+    const im = it.im || CAT_META[it.c].ic;
     sheet.innerHTML = `
+      <div class="sheet-photo"><img src="img/items/${esc(im)}-400.jpg" alt="" decoding="async"><span class="sheet-photo-tag">${CAT_META[it.c].emoji} ${esc(catLabel(it.c))}${it.vl ? " · " + esc(venueLabel(it.vl)) : ""}</span>
+        <button class="iconbtn sheet-close" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
       <div class="sheet-head">
-        <span class="sh-ico" style="--ac:${city.accent}"><svg><use href="#i-${it.ic || CAT_META[it.c].ic}"/></svg></span>
-        <div class="sh-txt"><h2 id="sheetTitle">${esc2(L(it.n))}</h2><p>${esc2(L(it.s))}</p></div>
-        <button class="iconbtn" data-close aria-label="${t("close")}"><svg><use href="#i-close"/></svg></button>
+        <div class="sh-txt"><h2 id="sheetTitle">${esc(L(it.n))}</h2><p>${esc(L(it.s))}</p></div>
       </div>
-      <div class="judge">
+      ${it.ng ? `<div class="judge">
         <div class="judge-label"><span>${t("fairRange")}</span><b>${esc(range(it, city))} <em>${esc(homeAmt(it.f[0], cur))}</em></b></div>
         <label class="judge-in"><span>${sym}</span><input id="jIn" type="text" inputmode="decimal" autocomplete="off" placeholder="0"><em>${cur}</em></label>
         <div class="judge-home" id="jHome"></div>
         <div class="gauge" id="gauge">
           <div class="g-track"><i class="z-fair"></i><i class="z-nego"></i><i class="z-rip"></i><b class="g-mark" id="gMark"></b></div>
-          <div class="g-labels"><span>0</span><span class="gl-fair">${t("fair")} ${esc(money(it.f[1], sym, cur))}</span><span class="gl-rip">${t("rip")} ${esc(money(it.rip, sym, cur))}</span></div>
+          <div class="g-labels"><span>0</span><span class="gl-fair">${t("fair")} ${esc(money(it.f[1], sym, cur))}</span><span class="gl-rip">${t("ripShort")} ${esc(money(it.rip, sym, cur))}</span></div>
         </div>
         <div class="verdict" id="verdict"><span class="v-chip">—</span><span class="v-main">${t("verdictIdle")}</span><span class="v-sub"></span></div>
-        <div class="judge-meta">${t("fairTop")} ${esc(money(it.f[1], sym, cur))} · ${t("caution")} ${esc(money(it.cau, sym, cur))} · ${t("rip")} ${esc(money(it.rip, sym, cur))}</div>
-        <button class="flash-btn" id="showJudge"><span>📺</span>${state.lang === "ko" ? "기사·상인에게 보여주기" : "Show the driver / vendor"}</button>
-      </div>
+        <div class="judge-meta">${t("fairTop")} ${esc(money(it.f[1], sym, cur))} · ${t("caution")} ${esc(money(it.cau, sym, cur))} · ${t("ripShort")} ${esc(money(it.rip, sym, cur))}</div>
+        <button class="flash-btn" id="showJudge"><span>📺</span>${t("showVendor")}</button>
+      </div>` : `<div class="fixed-price">
+        <div class="fp-head"><span class="fp-badge">${t("fixedBadge")}</span><span>${it.vl ? esc(venueLabel(it.vl)) : esc(catLabel(it.c))}</span></div>
+        <div class="fp-value"><span>${t("fairRange")}</span><b>${esc(range(it, city))}</b><em>${esc(homeAmt(it.f[0], cur))}</em></div>
+        <p class="fp-note">${t("fixedNote")}</p>
+      </div>`}
       ${it.c === "taxi" ? taxiCompare(it, city) : ""}
       <div class="say">
-        <div class="say-head"><h3>${t("sayIt")}</h3><span>${state.lang === "ko" ? "카드를 눌러 크게" : "Tap a card to enlarge"}</span></div>
+        <div class="say-head"><h3>${t("sayIt")}</h3><span>${t("sayHint")}</span></div>
         ${phrases.slice(0, 2).map((p, idx) => `<button class="phrase" data-show="${idx}" aria-label="${esc(lg === "ko" ? p.ko : p.en)}">
           <span class="ph-loc">${esc(p.loc)}</span>
           <span class="ph-rom">${esc(p.rom)}</span>
@@ -765,8 +896,8 @@
           <span class="ph-open"><svg><use href="#i-chev"/></svg></span>
         </button>`).join("")}
       </div>
-      ${it.note ? `<div class="warnline"><b>${t("rip")}</b> ${esc2(L(it.note))}</div>` : ""}
-      <div class="tipbox"><span>💡</span><div><b>${t("tip")}</b><p>${esc2(L(it.tp))}</p></div></div>
+      ${it.note ? `<div class="warnline"><b>${t("ripShort")}</b> ${esc(L(it.note))}</div>` : ""}
+      <div class="tipbox"><span>💡</span><div><b>${t("tip")}</b><p>${esc(L(it.tp))}</p></div></div>
       ${affFor(city, it)}
       <div class="reports">
         <div class="rep-head"><h3>${t("reports")}</h3><button class="btn-ghost" data-report>${t("reportShort")} +</button></div>
@@ -776,8 +907,10 @@
     `;
     openSheet();
     const input = $("#jIn");
-    input.addEventListener("input", () => updateJudge(it, city));
-    input.addEventListener("focus", () => setTimeout(() => input.scrollIntoView({ block: "center", behavior: "smooth" }), 250));
+    if (input) {
+      input.addEventListener("input", () => updateJudge(it, city));
+      input.addEventListener("focus", () => setTimeout(() => input.scrollIntoView({ block: "center", behavior: "smooth" }), 250));
+    }
     sheet.querySelectorAll("[data-show]").forEach(b => b.onclick = () => showPhrase(phrases[+b.dataset.show], city));
     const sj = $("#showJudge"); if (sj) sj.onclick = () => {
       const v = parseFloat(($("#jIn").value || "").replace(/[^0-9.]/g, ""));
@@ -789,10 +922,7 @@
     const re = sheet.querySelector("[data-rep-empty]"); if (re) re.onclick = () => openReport(city, it);
     sheet.querySelectorAll("[data-flag]").forEach(b => b.onclick = () => {
       const n = S.flagReport(it.id, b.dataset.flag);
-      toast(state.lang === "ko"
-        ? (n >= 3 ? "허위 신고 3건 · 집계에서 제외했습니다" : `허위 신고 ${n}/3건 · 3건이 모이면 집계에서 제외됩니다`)
-        : (n >= 3 ? "3 flags · excluded from totals" : `${n}/3 flags · excluded at 3`));
-      openItem(city, it);
+      toast(t("flagMsg")(n)); openItem(city, it);
     });
     sheet.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
   }
@@ -809,17 +939,14 @@
     const valid = validReports(list, it);
     const med = medianOf(valid.map(r => r.price));
     const excluded = list.length - valid.length;
-    const head = valid.length ? `<div class="rep-sum"><b>${t("recentN")} ${valid.length}${state.lang === "ko" ? "건" : ""}</b><span>${t("median")} <b>${money(med, city.sym, city.cur)}</b></span><span class="rep-fixed">${state.lang === "ko" ? "검증 시세는 위 기준 고정" : "Verified range stays fixed above"}</span>${excluded ? `<span class="rep-ex">${state.lang === "ko" ? "검증 대기·제외 " + excluded + "건" : excluded + " unverified excluded"}</span>` : ""}</div>` : `<div class="rep-sum"><span>${state.lang === "ko" ? "아직 검증된 제보가 없습니다 · 첫 제보는 검증 대기로 쌓입니다" : "No verified reports yet · new reports start as unverified"}</span></div>`;
+    const head = valid.length ? `<div class="rep-sum"><b>${t("recentN")} ${valid.length}${state.lang === "ko" ? "건" : ""}</b><span>${t("median")} <b>${money(med, city.sym, city.cur)}</b></span><span class="rep-fixed">${t("verifiedNote")}</span>${excluded ? `<span class="rep-ex">${t("excludedN")(excluded)}</span>` : ""}</div>` : `<div class="rep-sum"><span>${t("noVerified")}</span></div>`;
     const rows = list.slice(0, 6).map(r => {
       const ko = state.lang === "ko";
       const verb = r.status === "flagged"
-        ? `<span class="rep-flagdone">${ko ? "허위 신고 누적" : "Flagged"}</span>`
-        : `<button class="rep-flag" data-flag="${esc(r.id || "")}">${ko ? "허위 신고" : "Report fake"}</button>`;
-      const badge = r.status === "unverified"
-        ? `<span class="rep-badge b-wait">${ko ? "검증 대기" : "Unverified"}</span>`
-        : r.status === "flagged"
-          ? `<span class="rep-badge b-high">${ko ? "검증 제외" : "Excluded"}</span>`
-          : repBadge(r, it);
+        ? `<span class="rep-flagdone">${t("flagged")}</span>`
+        : `<button class="rep-flag" data-flag="${esc(r.id || "")}">${t("reportFake")}</button>`;
+      const badge = r.status === "unverified" ? `<span class="rep-badge b-wait">${t("unverified")}</span>`
+        : r.status === "flagged" ? `<span class="rep-badge b-high">${t("excluded")}</span>` : repBadge(r, it);
       return `<div class="rep-row${r.status === "flagged" ? " flagged" : ""}">
         <div class="rr-top"><b>${money(r.price, city.sym, city.cur)}</b>${badge}<span class="rep-tag t-${r.tag}">${t("tags")[r.tag] || r.tag}</span><span class="rep-date">${fmtDate(r.ts)}</span></div>
         <div class="rr-mid"><span class="rep-place">${esc(t("places")[r.place] || "")}${r.placeName ? " · " + esc(r.placeName) : ""}${r.unit ? " · " + esc(r.unit) : ""}</span>${verb}</div>
@@ -855,7 +982,6 @@
     }
   }
 
-  /* ---------- affiliate in sheets ---------- */
   function affFor(city, it) {
     const isAirport = /airport|공항/i.test(it.n[0] + it.n[1] + it.s[0] + it.s[1]) || it.id.includes("airport");
     if (isAirport) {
@@ -872,23 +998,36 @@
     return "";
   }
 
-  /* ---------- safety sheet ---------- */
+  /* ---------- safety with 1:1 gear ---------- */
+  function gearKeyFor(method) {
+    const txt = (method.t[0] + " " + method.t[1] + " " + method.h[0] + " " + method.h[1]).toLowerCase();
+    if (/폰|휴대폰|phone|날치기|snatch|오토바이|motorbike|지하철|metro|subway|문|door/.test(txt)) return "wrist";
+    if (/가방|bag|백팩|backpack|지퍼|zip|슬링|sling|소매치기|pickpocket/.test(txt)) return "sling";
+    if (/여권|passport|현금|cash|주머니|pocket|복대|belt|지갑|wallet/.test(txt)) return "belt";
+    return null;
+  }
   function openSafety(city) {
     const lg = state.lang;
     const LEVEL_EN = { "양호": "Low risk", "보통": "Moderate", "주의": "Caution", "높음": "High risk" };
     const level = lg === "ko" ? city.safety.level : (LEVEL_EN[city.safety.level] || city.safety.level);
+    const methods = city.safety.methods.map(m => {
+      const key = gearKeyFor(m);
+      const gear = key ? `<div class="method-gear">${gearCard(key, true).replace('class="gear-card"', 'class="gear-card-inner"')}</div>` : "";
+      return `<div class="method"><b>${esc(L(m.t))}</b><span>${esc(L(m.h))}</span><em>→ ${esc(L(m.f))}</em>${gear}</div>`;
+    }).join("");
     $("#sheetBody").innerHTML = `
-      <div class="sheet-head"><span class="sh-ico" style="--ac:${city.accent}"><svg><use href="#i-shield"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${t("safety")} · ${esc(city.name[lg === "ko" ? 0 : 1])}</h2><p>${esc(level)}</p></div><button class="iconbtn" data-close aria-label="${t("close")}"><svg><use href="#i-close"/></svg></button></div>
-      <p class="safety-note">${esc(city.safety.note[lg === "ko" ? 0 : 1])}</p>
-      <div class="methods">${city.safety.methods.map(m => `<div class="method"><b>${esc(m.t[lg === "ko" ? 0 : 1])}</b><span>${esc(m.h[lg === "ko" ? 0 : 1])}</span><em>→ ${esc(m.f[lg === "ko" ? 0 : 1])}</em></div>`).join("")}</div>
-      <div class="gear" id="sheetGear"></div>`;
-    openSheet(); renderGear($("#sheetGear"), city);
+      <div class="sheet-head"><span class="sh-ico" style="--ac:${city.accent}"><svg><use href="#i-shield"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${t("safety")}</h2><p>${esc(city.name[lg === "ko" ? 0 : 1])} · ${esc(level)}</p></div><button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
+      <p class="safety-note">${esc(L(city.safety.note))}</p>
+      <div class="methods">${methods}</div>
+      <p class="aff-note">${t("aff")}</p>`;
+    openSheet();
+    $("body").classList.add("locked");
     $("#sheetBody").querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
   }
 
   /* ---------- phrases ---------- */
   function showPhrase(p, city) {
-    $("#showInner").innerHTML = `<div class="show-lang">${esc(city.name[state.lang === "ko" ? 0 : 1])}</div>
+    $("#showInner").innerHTML = `<div class="show-lang">${esc(L(city.name))}</div>
       <div class="show-loc">${esc(p.loc)}</div>
       <div class="show-rom">${esc(p.rom)}</div>
       <div class="show-mean">${esc(state.lang === "ko" ? p.ko : p.en)}</div>
@@ -896,22 +1035,18 @@
     $("#showCard").hidden = false;
     document.body.classList.add("locked");
   }
-
   function showOffer(city, amt, fallback) {
     const o = city.offer;
     const amtTxt = fmtNum(amt, city.cur);
     const loc = o ? o.loc.replace("%s", amtTxt) : (fallback ? fallback.loc : amtTxt);
     const rom = o ? o.rom.replace("%s", amtTxt) : "";
     const mean = state.lang === "ko" ? `${amtTxt} ${city.cur}면 사겠습니다` : `I will pay ${amtTxt} ${city.cur}`;
-    $("#showInner").innerHTML = `<div class="show-lang">${esc(city.name[state.lang === "ko" ? 0 : 1])} · ${esc(city.cur)}</div>
-      <div class="show-loc">${esc(loc)}</div>
-      <div class="show-rom">${esc(rom)}</div>
-      <div class="show-mean">${esc(mean)}</div>
+    $("#showInner").innerHTML = `<div class="show-lang">${esc(L(city.name))} · ${esc(city.cur)}</div>
+      <div class="show-loc">${esc(loc)}</div><div class="show-rom">${esc(rom)}</div><div class="show-mean">${esc(mean)}</div>
       <div class="show-foot">${state.lang === "ko" ? "정상 상한 가격을 크게 보여주세요" : "Show your counter-offer"}</div>`;
     $("#showCard").hidden = false;
     document.body.classList.add("locked");
   }
-
   function taxiCompare(it, city) {
     if (it.f[0] === it.f[1] && !it.note) return "";
     let tout = it.note ? L(it.note) : money(it.rip, city.sym, city.cur) + "+";
@@ -926,17 +1061,16 @@
 
   /* ---------- report ---------- */
   function openReport(city, it) {
-    const lg = state.lang;
     const isNew = !it;
     const units = t("units");
     $("#sheetBody").innerHTML = `
       <div class="sheet-head"><span class="sh-ico" style="--ac:${city.accent}"><svg><use href="#i-${isNew ? "plus" : (it.ic || "food")}"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${t("reportTitle")}</h2><p>${esc(isNew ? t("newItem") : L(it.n))}</p></div><button class="iconbtn" data-close><svg><use href="#i-close"/></svg></button></div>
-      ${isNew ? `<label class="fld"><span>${t("newItemName")}</span><input id="rName" type="text" placeholder="${state.lang === "ko" ? "예: 코코넛 아이스크림" : "e.g. coconut ice cream"}"></label>
+      ${isNew ? `<label class="fld"><span>${t("newItemName")}</span><input id="rName" type="text" placeholder="${t("newItemPh")}"></label>
       <div class="fld"><span>${t("newItemCat")}</span><div class="chips" id="rCat">${CATS.map((c, i) => `<button class="chip${i === 0 ? " on" : ""}" data-cat="${c}">${CAT_META[c].emoji} ${esc(catLabel(c))}</button>`).join("")}</div></div>` : ""}
       <label class="fld"><span>${t("reportPrice")} (${city.cur})</span><div class="price-in"><b>${city.sym}</b><input id="rPrice" type="text" inputmode="decimal" placeholder="0"><em id="rHome"></em></div></label>
       <p class="rep-warn" id="rWarn" hidden></p>
       <div class="fld"><span>${t("place")}</span><div class="chips" id="rPlace">${Object.keys(t("places")).map((p, i) => `<button class="chip${i === 0 ? " on" : ""}" data-place="${p}">${esc(t("places")[p])}</button>`).join("")}</div></div>
-      <label class="fld"><span>${t("placeName")}</span><input id="rPlaceName" type="text" placeholder="${state.lang === "ko" ? "예: 아속역 앞" : "e.g. outside Asok station"}"></label>
+      <label class="fld"><span>${t("placeName")}</span><input id="rPlaceName" type="text" placeholder="${t("placeNamePh")}"></label>
       <div class="fld"><span>${t("unit")}</span><div class="chips" id="rUnit">${units.map((u, i) => `<button class="chip${i === 0 ? " on" : ""}" data-unit="${esc(u)}">${esc(u)}</button>`).join("")}</div></div>
       <div class="fld"><span>${t("situation")}</span><div class="chips" id="rTag">${["fair", "nego", "rip", "scam"].map((k, i) => `<button class="chip tag-${k}${i === 0 ? " on" : ""}" data-tag="${k}">${t("tagShort")[k]}</button>`).join("")}</div></div>
       <label class="fld"><span>${t("memo")}</span><input id="rMemo" type="text" maxlength="90" placeholder="${t("memoPh")}"></label>
@@ -955,15 +1089,11 @@
     pick("rPlace", "place", "place"); pick("rUnit", "unit", "unit"); pick("rTag", "tag", "tag");
     const price = $("#rPrice");
     const warnBox = $("#rWarn");
-    const WARN_TXT = state.lang === "ko"
-      ? "⚠️ 시세와 차이가 커서 ‘검증 대기(Unverified)’로만 기록됩니다. 중앙값·공식 시세에는 반영되지 않습니다."
-      : "⚠️ Far from the normal range. This is saved as Unverified only and never counted in the median or the official range.";
     const updateWarn = () => {
       if (!warnBox) return;
       const v = parseFloat(price.value.replace(/[^0-9.]/g, ""));
       const off = !isNew && isFinite(v) && v > 0 && (v < it.f[0] * 0.4 || v > it.f[1] * 3.5);
-      if (off) { warnBox.textContent = WARN_TXT; warnBox.hidden = false; }
-      else { warnBox.hidden = true; }
+      if (off) { warnBox.textContent = t("offWarn"); warnBox.hidden = false; } else { warnBox.hidden = true; }
     };
     price.addEventListener("input", () => {
       const v = parseFloat(price.value.replace(/[^0-9.]/g, ""));
@@ -975,44 +1105,42 @@
       const v = parseFloat(price.value.replace(/[^0-9.]/g, ""));
       if (!isFinite(v) || v <= 0) { toast(t("needPrice")); price.focus(); return; }
       const now = Date.now();
-      if (S.lastReport && now - S.lastReport() < 30000) { toast(state.lang === "ko" ? "30초에 한 건만 제보할 수 있습니다" : "One report per 30 seconds"); return; }
+      if (S.lastReport && now - S.lastReport() < 30000) { toast(t("oneReport")); return; }
       const unverified = !isNew && (v < it.f[0] * 0.4 || v > it.f[1] * 3.5);
       S.setLastReport(now);
       const rec = { status: unverified ? "unverified" : "verified", flags: 0, price: v, place: sel.place, placeName: $("#rPlaceName").value.trim(), unit: sel.unit, tag: sel.tag, memo: $("#rMemo").value.trim(), ts: Date.now() };
       if (isNew) {
         const name = ($("#rName").value || "").trim() || (state.lang === "ko" ? "내가 제보한 품목" : "My reported item");
         const id = "my-" + Date.now();
-        const item = { id, c: sel.cat, ic: CAT_META[sel.cat].ic, n: [name, name], s: [rec.placeName || t("mine"), rec.placeName || t("mine")], f: [v, v], cau: v * 1.3, rip: v * 1.6, tg: [fmtNum(v, city.cur) + " " + city.cur, fmtNum(v, city.cur) + " " + city.cur], tp: [rec.memo || "내 제보", rec.memo || "My report"], mine: 1 };
+        const item = { id, c: sel.cat, ic: CAT_META[sel.cat].ic, n: [name, name], s: [rec.placeName || t("mine"), rec.placeName || t("mine")], f: [v, v], cau: v * 1.3, rip: v * 1.6, tg: [fmtNum(v, city.cur) + " " + city.cur, fmtNum(v, city.cur) + " " + city.cur], tp: [rec.memo || t("myReport"), rec.memo || "My report"], mine: 1, im: CAT_META[sel.cat].ic };
         S.addReport(id, rec); S.addMyItem(city.slug, { item, rec });
         toast(t("saved")); closeSheet(); renderCity(city); return;
       }
       S.addReport(it.id, rec);
-      toast(unverified ? (state.lang === "ko" ? "일반 시세와 차이가 커 ‘검증 대기’로만 기록했습니다" : "Far from the normal range · saved as unverified only") : t("saved"));
+      toast(unverified ? t("savedUnverified") : t("saved"));
       closeSheet(); openItem(city, it);
     };
   }
 
-  /* ---------- DCC ---------- */
-  function openDcc(city, homeMode) {
+  /* ---------- card payment calculator ---------- */
+  function openCard(city, homeMode) {
     const fromHome = homeMode !== undefined ? homeMode : !city;
     if (!city) {
       const cached = state.packs["bangkok"];
-      if (cached) return openDcc(cached, true);
-      return loadCity("bangkok").then(p => openDcc(p, true)).catch(() => openDcc({ cur: "THB", sym: "฿", slug: "bangkok", name: ["방콕", "Bangkok"], phr: [] }, true));
+      if (cached) return openCard(cached, true);
+      return loadCity("bangkok").then(p => openCard(p, true)).catch(() => openCard({ cur: "THB", sym: "฿", slug: "bangkok", name: ["방콕", "Bangkok"], phr: [] }, true));
     }
-    const c = city;
-    const h = homeC();
-    const cityOpts = fromHome && state.list ? state.list.map(x => `<option value="${x.slug}"${x.slug === c.slug ? " selected" : ""}>${esc(x.name[state.lang === "ko" ? 0 : 1])} · ${x.cur}</option>`).join("") : "";
+    const c = city, h = homeC();
+    const cityOpts = fromHome && state.list ? state.list.map(x => `<option value="${x.slug}"${x.slug === c.slug ? " selected" : ""}>${esc(L(x.name))} · ${x.cur}</option>`).join("") : "";
     $("#sheetBody").innerHTML = `
-      <div class="sheet-head"><span class="sh-ico" style="--ac:#f97316"><svg><use href="#i-card"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${t("dcc")}</h2><p>${t("dccSub")}</p></div><button class="iconbtn" data-close aria-label="${t("close")}"><svg><use href="#i-close"/></svg></button></div>
-      ${fromHome ? `<label class="fld dcc-city"><span>${state.lang === "ko" ? "결제한 도시" : "City you paid in"}</span><select id="dccCity">${cityOpts}</select></label>` : ""}
+      <div class="sheet-head"><span class="sh-ico" style="--ac:#f97316"><svg><use href="#i-card"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${t("cardTitle")}</h2><p>${t("cardSub")}</p></div><button class="iconbtn" data-close><svg><use href="#i-close"/></svg></button></div>
+      ${fromHome ? `<label class="fld dcc-city"><span>${t("cardCity")}</span><select id="dccCity">${cityOpts}</select></label>` : ""}
       <div class="dcc-grid">
-        <label class="fld"><span>${t("dccLocal")} (${c.cur})</span><div class="price-in"><b>${c.sym}</b><input id="dccLocal" type="text" inputmode="decimal" placeholder="0"></div></label>
-        <label class="fld"><span>${t("dccCharged")} (${h.cur})</span><div class="price-in"><b>${h.sym}</b><input id="dccCharged" type="text" inputmode="decimal" placeholder="0"></div></label>
+        <label class="fld"><span>${t("cardLocal")} (${c.cur})</span><div class="price-in"><b>${c.sym}</b><input id="dccLocal" type="text" inputmode="decimal" placeholder="0"></div></label>
+        <label class="fld"><span>${t("cardCharged")} (${h.cur})</span><div class="price-in"><b>${h.sym}</b><input id="dccCharged" type="text" inputmode="decimal" placeholder="0"></div></label>
       </div>
-      <div class="dcc-out" id="dccOut"><span>${t("dccEmpty")}</span></div>
-      <div class="dcc-steps">
-        <p>${t("dccTip")}</p><p>${t("dccSteps")}</p>
+      <div class="dcc-out" id="dccOut"><span>${t("cardEmpty")}</span></div>
+      <div class="dcc-steps"><p>${t("cardTip")}</p><p>${t("cardSteps")}</p>
         ${c.phr && c.phr.find(p => p.id === "dcc") ? `<button class="phrase small" id="dccPhrase"><span class="ph-loc">${esc(c.phr.find(p => p.id === "dcc").loc)}</span><span class="ph-rom">${esc(c.phr.find(p => p.id === "dcc").rom)}</span><span class="ph-mean">${esc(state.lang === "ko" ? c.phr.find(p => p.id === "dcc").ko : c.phr.find(p => p.id === "dcc").en)}</span><span class="ph-open"><svg><use href="#i-chev"/></svg></span></button>` : ""}
       </div>`;
     openSheet();
@@ -1021,7 +1149,7 @@
       const sel = $("#dccCity");
       if (sel) sel.onchange = () => {
         const nx = state.list.find(x => x.slug === sel.value);
-        if (nx) { const pack = state.packs[nx.slug]; if (pack) openDcc(pack, true); else loadCity(nx.slug).then(p => openDcc(p, true)); }
+        if (nx) { const pack = state.packs[nx.slug]; if (pack) openCard(pack, true); else loadCity(nx.slug).then(p => openCard(p, true)); }
       };
     }
     const dp = $("#dccPhrase"); if (dp) dp.onclick = () => { const p = c.phr.find(x => x.id === "dcc"); if (p) showPhrase(p, c); };
@@ -1029,23 +1157,22 @@
       const lv = parseFloat($("#dccLocal").value.replace(/[^0-9.]/g, ""));
       const cv = parseFloat($("#dccCharged").value.replace(/[^0-9.]/g, ""));
       const out = $("#dccOut");
-      if (!isFinite(lv) || lv <= 0 || !isFinite(cv) || cv <= 0) { out.innerHTML = `<span>${t("dccEmpty")}</span>`; return; }
+      if (!isFinite(lv) || lv <= 0 || !isFinite(cv) || cv <= 0) { out.className = "dcc-out"; out.innerHTML = `<span>${t("cardEmpty")}</span>`; return; }
       const fair = conv(lv, c.cur, h.cur);
       const extra = cv - fair;
       const pct = (cv / fair - 1) * 100;
-      let kind = "good", label = t("dccGood");
-      if (pct > 7) { kind = "rip"; label = t("dccRip"); }
-      else if (pct > 3) { kind = "bad"; label = t("dccBad"); }
-      else if (pct > 1) { kind = "ok"; label = t("dccOk"); }
+      let kind = "good", label = t("cardGood");
+      if (pct > 7) { kind = "rip"; label = t("cardRip"); }
+      else if (pct > 3) { kind = "bad"; label = t("cardBad"); }
+      else if (pct > 1) { kind = "ok"; label = t("cardOk"); }
       out.className = "dcc-out " + kind;
-      const loss = extra > 0 ? `${h.sym}${fmtNum(extra, h.cur)}` : `${h.sym}0`;
       out.innerHTML = `<div class="dcc-big">${pct > 0 ? "+" : ""}${pct.toFixed(1)}%</div><div class="dcc-label">${label}</div>
-        <div class="dcc-rows"><span>${t("dccFairPay")}</span><b>${h.sym}${fmtNum(fair, h.cur)}</b></div>
-        <div class="dcc-rows"><span>${extra >= 0 ? t("dccExtra") : (state.lang === "ko" ? "정상보다 적음" : "Below fair")}</span><b style="color:${extra > 0 ? "#B91C1C" : "#116B37"}">${extra >= 0 ? "+" : "-"}${h.sym}${fmtNum(Math.abs(extra), h.cur)}</b></div>
-        <div class="dcc-rows"><span>${state.lang === "ko" ? "적용 환율" : "Implied rate"}</span><b>1 ${c.cur} = ${fmtNum(cv / lv, h.cur)} ${h.cur}</b></div>
-        <div class="dcc-rows"><span>${t("dccRateNormal")}</span><b>1 ${c.cur} = ${fmtNum(fair / lv, h.cur)} ${h.cur}</b></div>
-        ${pct > 1 ? `<div class="dcc-warn">${t("dccRipLine")}</div>` : ""}
-        <button class="flash-mini" id="dccShow">📺 ${state.lang === "ko" ? "현지 통화로 결제해 주세요 (No DCC)" : "Charge in local currency (No DCC)"}</button>`;
+        <div class="dcc-rows"><span>${t("cardFair")}</span><b>${h.sym}${fmtNum(fair, h.cur)}</b></div>
+        <div class="dcc-rows"><span>${extra >= 0 ? t("cardExtra") : (state.lang === "ko" ? "정상보다 적음" : "Below fair")}</span><b style="color:${extra > 0 ? "#B91C1C" : "#116B37"}">${extra >= 0 ? "+" : "-"}${h.sym}${fmtNum(Math.abs(extra), h.cur)}</b></div>
+        <div class="dcc-rows"><span>${t("cardRate")}</span><b>1 ${c.cur} = ${fmtNum(cv / lv, h.cur)} ${h.cur}</b></div>
+        <div class="dcc-rows"><span>${t("cardRateNormal")}</span><b>1 ${c.cur} = ${fmtNum(fair / lv, h.cur)} ${h.cur}</b></div>
+        ${pct > 1 ? `<div class="dcc-warn">${t("cardTip")}</div>` : ""}
+        <button class="flash-mini" id="dccShow">📺 ${state.lang === "ko" ? "현지 통화로 결제해 주세요" : "Charge in local currency"}</button>`;
       const db = $("#dccShow"); if (db) db.onclick = () => { const p = (c.phr || []).find(x => x.id === "dcc"); if (p) showPhrase(p, c); };
     };
     $("#dccLocal").addEventListener("input", calc); $("#dccCharged").addEventListener("input", calc);
@@ -1066,7 +1193,8 @@
       $("#homeList").querySelectorAll("[data-code]").forEach(b => b.onclick = () => {
         state.home = b.dataset.code; S.setPref("home", state.home);
         $("#homeFlag").textContent = homeC().flag; $("#homeCur").textContent = homeC().cur;
-        closeSheet(); renderHomeBar(); if (state.city) { const c = state.packs[state.city]; if (c) renderCity(c); } renderHome();
+        closeSheet(); renderHomeBar(); renderCityPicker();
+        if (state.city) { const c = state.packs[state.city]; if (c) renderCity(c); }
       });
     };
     list(); $("#hq").addEventListener("input", list);
@@ -1078,30 +1206,27 @@
     $("#searchWrap").hidden = false; document.body.classList.add("locked");
     const inp = $("#globalQ"); inp.value = ""; inp.focus();
     await ensureSearch();
-    renderSearch("");
-    inp.oninput = () => renderSearch(inp.value);
+    renderSearch(""); inp.oninput = () => renderSearch(inp.value);
   }
   async function ensureSearch() {
     if (state.search) return;
-    try {
-      const r = await fetch("data/search.json", { cache: "no-cache" });
-      state.search = await r.json(); S.setSearch(state.search);
-    } catch (e) { state.search = S.search() || []; }
+    try { const r = await fetch("data/search.json", { cache: "no-cache" }); state.search = await r.json(); S.setSearch(state.search); }
+    catch (e) { state.search = S.search() || []; }
   }
   function renderSearch(q) {
     const box = $("#searchResults");
     q = (q || "").trim().toLowerCase();
     let rows = state.search || [];
     if (q) rows = rows.filter(r => (r.n[0] + " " + r.n[1] + " " + r.s[0] + " " + r.s[1]).toLowerCase().includes(q));
-    if (!q) rows = rows.filter(r => ["bangkok", "da-nang", "nha-trang", "tokyo", "osaka", "fukuoka", "taipei"].includes(r.c)).slice(0, 14);
+    if (!q) rows = rows.filter(r => ["bangkok", "da-nang", "nha-trang", "tokyo", "osaka", "fukuoka", "taipei"].includes(r.c)).slice(0, 16);
     const seen = new Set(); const out = [];
-    for (const r of rows) { const k = r.c + r.i; if (seen.has(k)) continue; seen.add(k); out.push(r); if (out.length >= 40) break; }
+    for (const r of rows) { const k = r.c + r.i; if (seen.has(k)) continue; seen.add(k); out.push(r); if (out.length >= 60) break; }
     if (!out.length) { box.innerHTML = `<div class="empty">${t("noResult")}</div>`; return; }
     const groups = {};
     out.forEach(r => (groups[r.c] = groups[r.c] || []).push(r));
     box.innerHTML = Object.keys(groups).map(slug => {
       const c = state.list.find(x => x.slug === slug); if (!c) return "";
-      return `<div class="sr-group"><div class="sr-city">${esc(c.name[state.lang === "ko" ? 0 : 1])}</div>${groups[slug].map(r =>
+      return `<div class="sr-group"><div class="sr-city">${esc(L(c.name))} · ${esc(L(c.country))}</div>${groups[slug].map(r =>
         `<button class="sr-row" data-c="${slug}" data-i="${esc(r.i)}"><span>${esc(r.n[state.lang === "ko" ? 0 : 1])}</span><b>${money(r.f[0], c.sym, c.cur)}${r.f[1] !== r.f[0] ? "–" + fmtNum(r.f[1], c.cur) : ""}</b></button>`).join("")}</div>`;
     }).join("");
     box.querySelectorAll("[data-c]").forEach(b => b.onclick = async () => {
@@ -1109,8 +1234,37 @@
       $("#searchWrap").hidden = true; document.body.classList.remove("locked");
       await enterCity(slug);
       const pack = state.packs[slug];
-      if (pack) { const it = pack.items.find(x => x.id === iid); if (it) setTimeout(() => openItem(pack, it), 120); }
+      if (pack) { const it = pack.items.find(x => x.id === iid); if (it) setTimeout(() => openItem(pack, it), 140); }
     });
+  }
+
+  /* ---------- all cities ---------- */
+  function openAllCities() {
+    if (!state.list) return;
+    const order = ["asia", "europe", "mena", "americas"];
+    const groups = {};
+    state.list.forEach(c => (groups[c.region] = groups[c.region] || []).push(c));
+    const h = homeC();
+    const body = order.filter(r => groups[r]).map(r => {
+      const rows = groups[r].map(c => {
+        const m = (c.m && c.m[1]) || (c.m && c.m[0]);
+        const val = m ? (h.cur === c.cur ? money(mid(m.f), c.sym, c.cur) : h.sym + fmtNum(conv(mid(m.f), c.cur, h.cur), h.cur)) : "";
+        return `<button class="ac-row" data-slug="${c.slug}"><span class="ac-dot" style="background:${c.accent}"></span><span><span class="ac-n">${esc(L(c.name))}</span> <span class="ac-c">${esc(L(c.country))} · ${c.count}</span></span><span class="ac-p">${m ? esc(t("metricMeal")) : ""}<b>${esc(val)}</b></span><svg><use href="#i-chev"/></svg></button>`;
+      }).join("");
+      return `<div class="ac-reg">${esc(t("regions")[r])}</div><div class="ac-list">${rows}</div>`;
+    }).join("");
+    $("#sheetBody").innerHTML = `<div class="sheet-head"><span class="sh-ico" style="--ac:#0ea5a5"><svg><use href="#i-globe"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${esc(t("allCitiesTitle"))} ${state.list.length}</h2><p>${esc(t("pickSub"))}</p></div><button class="iconbtn" data-close><svg><use href="#i-close"/></svg></button></div>${body}`;
+    openSheet();
+    $("#sheetBody").querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    $("#sheetBody").querySelectorAll("[data-slug]").forEach(b => b.onclick = () => { closeSheet(); enterCity(b.dataset.slug); });
+  }
+
+  async function openCityItem(slug, id) {
+    try {
+      const pack = await loadCity(slug);
+      const it = pack.items.find(i => i.id === id);
+      if (it) openItem(pack, it);
+    } catch (e) { toast(t("cityLoadFail")); }
   }
 
   /* ---------- sheets ---------- */
@@ -1123,21 +1277,47 @@
   $("#showCard").addEventListener("click", (e) => { if (e.target.id === "showCard") { $("#showCard").hidden = true; document.body.classList.remove("locked"); } });
 
   let toastT = null;
-  function toast(msg) { const el = $("#toast"); el.textContent = msg; el.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => el.hidden = true, 2200); }
+  function toast(msg) { const el = $("#toast"); el.textContent = msg; el.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => el.hidden = true, 2400); }
 
-  /* ---------- map interactions ---------- */
+  /* ---------- map gestures: pan + real pinch ---------- */
   let dragMoved = false;
   (function mapEvents() {
     const wrap = $("#mapWrap"), svg = $("#worldmap");
+    const pts = new Map();
     let dragging = false, captured = false, sx = 0, sy = 0, ox = 0, oy = 0, pinch = null;
-    // Capture the pointer only once a drag actually starts — capturing on press makes the
-    // browser retarget the click to the <svg>, so pin taps never reach their own handler.
-    svg.addEventListener("pointerdown", (e) => {
-      cancelAnimationFrame(mapAnim); mapAnim = 0;
-      dragging = true; captured = false; dragMoved = false; sx = e.clientX; sy = e.clientY; ox = mx; oy = my;
-    });
-    svg.addEventListener("click", (e) => { if (!dragMoved && !e.target.closest(".pin")) hideMapPop(); });
-    svg.addEventListener("pointermove", (e) => {
+    const dist = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
+    const center = (a, b) => ({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 });
+
+    const onDown = (e) => {
+      if (!wrap || !svg) return;
+      pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (pts.size === 1) {
+        cancelAnimationFrame(mapAnim); mapAnim = 0;
+        dragging = true; captured = false; dragMoved = false;
+        sx = e.clientX; sy = e.clientY; ox = mx; oy = my;
+      } else if (pts.size === 2) {
+        dragging = false;
+        const [a, b] = Array.from(pts.values());
+        const r = svg.getBoundingClientRect();
+        const c = center(a, b);
+        pinch = { d: dist(a, b), k: mk, x: mx, y: my, cx: (c.x - r.left) / r.width * MAP.w, cy: (c.y - r.top) / r.height * MAP.h };
+      }
+    };
+    const onMove = (e) => {
+      if (!pts.has(e.pointerId)) return;
+      pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (pts.size >= 2 && pinch) {
+        e.preventDefault();
+        dragMoved = true;
+        const [a, b] = Array.from(pts.values());
+        const d = dist(a, b);
+        if (!pinch.d) return;
+        const nk = Math.max(1, Math.min(9, pinch.k * (d / pinch.d)));
+        mx = pinch.cx - (pinch.cx - pinch.x) * (nk / pinch.k);
+        my = pinch.cy - (pinch.cy - pinch.y) * (nk / pinch.k);
+        mk = nk; clampMap(); applyMap();
+        return;
+      }
       if (!dragging) return;
       if (!captured) {
         if (Math.abs(e.clientX - sx) + Math.abs(e.clientY - sy) <= 6) return;
@@ -1145,28 +1325,27 @@
         try { svg.setPointerCapture(e.pointerId); captured = true; } catch (_) { }
       }
       const r = svg.getBoundingClientRect();
-      const dx = (e.clientX - sx) / r.width * MAP.w, dy = (e.clientY - sy) / r.height * MAP.h;
-      mx = ox + dx; my = oy + dy; clampMap(); applyMap();
-    });
-    const endDrag = (e) => {
-      if (captured && e && e.pointerId != null) { try { svg.releasePointerCapture(e.pointerId); } catch (_) { } }
-      dragging = false; captured = false;
+      mx = ox + (e.clientX - sx) / r.width * MAP.w;
+      my = oy + (e.clientY - sy) / r.height * MAP.h;
+      clampMap(); applyMap();
     };
-    svg.addEventListener("pointerup", endDrag);
-    svg.addEventListener("pointercancel", endDrag);
+    const onUp = (e) => {
+      pts.delete(e.pointerId);
+      if (captured && e.pointerId != null) { try { svg.releasePointerCapture(e.pointerId); } catch (_) { } }
+      if (pts.size < 2) pinch = null;
+      if (pts.size === 0) { dragging = false; captured = false; setTimeout(() => { dragMoved = false; }, 0); }
+    };
+    wrap.addEventListener("pointerdown", onDown, { passive: true });
+    wrap.addEventListener("pointermove", onMove, { passive: false });
+    wrap.addEventListener("pointerup", onUp);
+    wrap.addEventListener("pointercancel", onUp);
+    wrap.addEventListener("pointerleave", (e) => { if (pts.size === 0) return; });
+    wrap.addEventListener("click", (e) => { if (!dragMoved && !e.target.closest(".pin")) hideMapPop(); });
     svg.addEventListener("wheel", (e) => {
-      e.preventDefault();
-      zoomAt(e.clientX, e.clientY, e.deltaY < 0 ? 1.18 : 1 / 1.18);
+      if (!state.mapOpen) return;
+      e.preventDefault(); zoomAt(e.clientX, e.clientY, e.deltaY < 0 ? 1.18 : 1 / 1.18);
     }, { passive: false });
-    wrap.addEventListener("touchmove", (e) => {
-      if (e.touches.length === 2) {
-        e.preventDefault();
-        const d = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
-        if (pinch) zoomAt((e.touches[0].clientX + e.touches[1].clientX) / 2, (e.touches[0].clientY + e.touches[1].clientY) / 2, d / pinch);
-        pinch = d;
-      }
-    }, { passive: false });
-    wrap.addEventListener("touchend", () => { pinch = null; });
+
     function zoomAt(cx, cy, f) {
       const r = svg.getBoundingClientRect();
       const px = (cx - r.left) / r.width * MAP.w, py = (cy - r.top) / r.height * MAP.h;
@@ -1174,12 +1353,14 @@
       mx = px - (px - mx) * (nk / mk); my = py - (py - my) * (nk / mk); mk = nk;
       clampMap(); applyMap();
     }
-    $("#zoomIn").onclick = () => { const r = svg.getBoundingClientRect(); zoomAt(r.left + r.width / 2, r.top + r.height / 2, 1.35); };
-    $("#zoomOut").onclick = () => { const r = svg.getBoundingClientRect(); zoomAt(r.left + r.width / 2, r.top + r.height / 2, 1 / 1.35); };
-    window.addEventListener("resize", () => { if (state.list && !state.city) fitRegion(state.list.filter(c => state.region === "all" || c.region === state.region)); });
+    $("#zoomIn").onclick = () => { const r = svg.getBoundingClientRect(); zoomAt(r.left + r.width / 2, r.top + r.height / 2, 1.4); };
+    $("#zoomOut").onclick = () => { const r = svg.getBoundingClientRect(); zoomAt(r.left + r.width / 2, r.top + r.height / 2, 1 / 1.4); };
+    window.addEventListener("resize", () => {
+      if (state.list && !state.city && state.mapOpen) fitRegion(state.list.filter(c => state.region === "all" || c.region === state.region));
+    });
   })();
 
-  /* ---------- top bar ---------- */
+  /* ---------- top bar & inputs ---------- */
   $("#brandBtn").onclick = () => { state.city = null; go("#/" + state.lang); showView("home"); renderHome(); };
   $("#homeBtn").onclick = openHomeSheet;
   $$("#langSw button").forEach(b => b.onclick = () => {
@@ -1193,6 +1374,14 @@
   $("#citySearchBtn").onclick = openSearch;
   $("#allCitiesBtn").onclick = openAllCities;
   $("#cityBack").onclick = () => { state.city = null; go("#/" + state.lang); showView("home"); renderHome(); };
+  $("#mapToggle").onclick = () => {
+    state.mapOpen = !state.mapOpen;
+    $("#mapCard").hidden = !state.mapOpen;
+    $("#mapCard").classList.toggle("open", state.mapOpen);
+    $("#mapToggle").classList.toggle("open", state.mapOpen);
+    $("#mapToggleTxt").textContent = state.mapOpen ? t("mapClose") : t("mapOpen");
+    if (state.mapOpen) requestAnimationFrame(() => { fitRegion(state.list.filter(c => state.region === "all" || c.region === state.region)); $("#mapCard").scrollIntoView({ block: "center", behavior: "smooth" }); });
+  };
   $("#cityQ").addEventListener("input", (e) => {
     state.q = e.target.value;
     if (state.city && state.packs[state.city]) renderBody(state.packs[state.city]);

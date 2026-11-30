@@ -4,12 +4,11 @@ import json, os, re, glob, html, shutil, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
-CATS = ["taxi", "fruit", "dining", "mart", "gift", "ticket"]
+CATS = ["taxi", "fruit", "dining", "gift", "ticket"]
 CAT_LABEL = {
     "taxi": ["🚕 택시·교통", "🚕 Transport"],
     "fruit": ["🥭 과일·길거리", "🥭 Fruit & street"],
     "dining": ["🍜 식당·카페", "🍜 Dining & drinks"],
-    "mart": ["🏪 마트·생필품", "🏪 Mart & basics"],
     "gift": ["🎁 특산품·기념품", "🎁 Souvenirs"],
     "ticket": ["🎟️ 마사지·티켓", "🎟️ Tickets & services"],
 }
@@ -21,7 +20,7 @@ NUM = {"THB": 0, "VND": 0, "IDR": 0, "KRW": 0, "JPY": 0, "HUF": 0, "TWD": 0, "CL
 def die(msg):
     print("ERROR:", msg); sys.exit(1)
 
-DERIVED = [
+DERIVED_DISABLED = [
     ("tissue", "mart", "tissue", ["휴대용 티슈 10팩", "Pocket tissues, 10 packs"], ["편의점", "Store"], 2.8, 4.6, ["10팩", "10 packs"], ["가방에 한 팩", "Keep one in your bag"]),
     ("wipes", "mart", "tissue", ["물티슈 20매", "Wet wipes, 20"], ["편의점", "Store"], 2.2, 3.4, ["20매", "20 sheets"], ["야시장에서 손 닦기", "Handy at night markets"]),
     ("sanitizer", "mart", "medicine", ["손소독제 50ml", "Hand sanitizer 50 ml"], ["약국·편의점", "Pharmacy"], 3.6, 5.4, ["50ml", "50 ml"], ["길거리 음식 전에", "Before street food"]),
@@ -56,7 +55,7 @@ def dup(c, key):
         if any(k in n for k in keys): return True
     return False
 
-DERIVED2 = [
+DERIVED2_DISABLED = [
     ("locker", "ticket", "clock", ["짐 보관소 1일", "Luggage locker, 1 day"], ["역·공항", "Station / airport"], 3.2, 4.6, ["1일", "1 day"], ["큰 캐리어는 2배", "Large cases cost double"], "coffee"),
     ("aircoffee", "dining", "coffee", ["공항 커피", "Airport coffee"], ["출국장", "Departures"], 1.2, 1.6, ["1잔", "Per cup"], ["시내의 1.5~2배", "1.5–2× the city price"], "coffee"),
     ("icecoffee", "dining", "coffee", ["편의점 아이스커피", "Convenience iced coffee"], ["1잔", "Per cup"], 0.7, 1.0, ["1잔", "Per cup"], ["체인커피보다 싸다", "Cheaper than a chain"], "coffee"),
@@ -111,7 +110,7 @@ def derived_price(c, key, lo, hi):
 def merge_derived(c, prices):
     pr = prices.get(c["slug"], {})
     base = (pr.get("water") or [0, 0])[1]
-    for k, cat, ic, n, s, fl, fh, tg, tp, src in DERIVED2:
+    for k, cat, ic, n, s, fl, fh, tg, tp, src in []:
         iid = f"{c['slug']}-{k}"
         if iid in {i['id'] for i in c['items']} or dup(c, k): continue
         b = (pr.get(src) or [0, 0])[1]
@@ -120,12 +119,15 @@ def merge_derived(c, prices):
         c["items"].append({"id": iid, "c": cat, "ic": ic, "n": n, "s": s, "f": [lo, hi], "cau": round(hi * 1.7, 1), "rip": round(hi * 2.3, 1), "tg": tg, "tp": tp, "ph": [], "si": 0, "std": 1})
     if not base: return c
     have = {i["id"] for i in c["items"]}
-    for k, cat, ic, n, s, fl, fh, tg, tp in DERIVED:
+    for k, cat, ic, n, s, fl, fh, tg, tp in []:
         iid = f"{c['slug']}-{k}"
         if iid in have or dup(c, k): continue
         lo, hi = derived_price(c, k, base * fl, base * fh)
         c["items"].append({"id": iid, "c": cat, "ic": ic, "n": n, "s": s, "f": [lo, hi], "cau": round(hi * 2.0, 1), "rip": round(hi * 2.7, 1), "tg": tg, "tp": tp, "ph": [], "si": 0, "std": 1})
     return c
+
+STD_SKIP = {"sunscreen", "mosquito", "umbrella", "laundry", "sandwich", "yogurt", "snack", "water", "water15", "soda", "beer711", "ramen", "milk", "sim"}
+
 
 def merge_std(c, std, prices):
     """Add the shared standard items with city prices (data/std-prices.json)."""
@@ -133,6 +135,7 @@ def merge_std(c, std, prices):
     have = {i["id"] for i in c["items"]}
     for t in std:
         k = t["k"]
+        if k in STD_SKIP: continue
         if k not in pr or dup(c, k): continue
         lo, hi = pr[k]
         if hi <= 0: continue
@@ -156,13 +159,270 @@ POP = [
 POP_RANK = {s: i for i, s in enumerate(POP)}
 
 
+FLAG = {
+    "thailand": "🇹🇭", "vietnam": "🇻🇳", "japan": "🇯🇵", "taiwan": "🇹🇼", "singapore": "🇸🇬",
+    "france": "🇫🇷", "spain": "🇪🇸", "united-kingdom": "🇬🇧", "italy": "🇮🇹", "netherlands": "🇳🇱",
+    "czechia": "🇨🇿", "portugal": "🇵🇹", "hungary": "🇭🇺", "turkiye": "🇹🇷", "uae": "🇦🇪",
+    "morocco": "🇲🇦", "egypt": "🇪🇬", "united-states": "🇺🇸", "mexico": "🇲🇽", "india": "🇮🇳",
+    "indonesia": "🇮🇩", "south-korea": "🇰🇷",
+}
+
+# Photo key for the 1,700+ items.  Specific dishes first, then category fallbacks.
+IMG_RULES = [
+    (r"망고 스티키|mango sticky", "mangosticky"),
+    (r"팟타이|pad thai", "padthai"), (r"팟카파오|pad kra", "padthai"),
+    (r"쏨땀|솜땀|som tam|somtam", "sontam"), (r"똠얌|똠카|tom yum|tom kha", "thaicurry"),
+    (r"카레|curry", "curryrice"), (r"카오만가이|치킨라이스|chicken rice|껐m가|하이난", "chickenrice"),
+    (r"반미|bánh mì|banh mi", "banhmi"), (r"포보|phở|pho\b", "pho"),
+    (r"미꽝|mi quang", "miquang"), (r"분짜|bun cha", "buncha"),
+    (r"반쎄오|banh xeo", "banhxeo"), (r"춘권|spring roll|짜지오|고이꾸온|반꾸온", "springroll"),
+    (r"락사|laksa", "laksa"), (r"칠리크랩|chili crab", "chilicrab"),
+    (r"카야|kaya", "kayatoast"), (r"바쿠테|bak kut", "bak kut teh"),
+    (r"사테|satay", "satay"), (r"로티|roti", "roti"),
+    (r"타코야키|takoyaki", "takoyaki"), (r"오코노미야키|okonomiyaki", "okonomiyaki"),
+    (r"야키토리|yakitori|닭꼬치|꼬치", "yakitori"), (r"스시|초밥|sushi", "sushi"),
+    (r"라멘|ramen", "ramen"), (r"우동|udon", "udon"), (r"소바|soba", "soba"),
+    (r"돈카츠|tonkatsu", "tonkatsu"), (r"텐동|텐푸라|tempura|튀김", "tempura"),
+    (r"규동|gyudon|불고기|beef bowl", "beefnoodle"), (r"야키니쿠|yakiniku|삼겹살|갈비|고기", "yakiniku"),
+    (r"오니기리|onigiri|도시락|bento", "onigiri"), (r"만두|교자|gyoza|딤섬|dim sum|샤오롱", "dimsum"),
+    (r"루러우|lu rou", "luroufan"), (r"牛肉麵|뉴러우몐|beef noodle", "beefnoodle"),
+    (r"버블티|bubble tea", "bubbletea"), (r"타이 아이스티|타이티|thai tea|차 담", "thaitea"),
+    (r"에그 커피|egg coffee", "eggcoffee"), (r"코코넛 커피|coconut coffee", "coffee"),
+    (r"카페|커피|coffee|라떼|latte|아메리카노", "coffee"),
+    (r"에스프레소|에sua|쓰어다", "vncoffee"),
+    (r"맥주|비어|beer|하이볼|사케|sake|소주|상그리아|sangria|카바|cava|와인|wine|베르무트", None),
+    (r"아이스크림|ice cream|젤라토|gelato|빙수|셰이크|스무디|smoothie|아이스", "icecream"),
+    (r"마카롱|macaron", "macaron"), (r"크루아상|croissant", "croissant"),
+    (r"바게트|baguette", "baguette"), (r"치즈|cheese", "cheese"),
+    (r"파에야|paella|해산물밥|해물밥", "paella"), (r"하몽|jamon|초리조|chorizo", "ham"),
+    (r"올리브 오일|olive oil", "oliveoil"), (r"추로스|churros", "churros"),
+    (r"타파스|tapas", "tapas"), (r"감바스|gambas|새우|해산물|seafood|오징어|가리비|게|랍스터|굴", "seafood"),
+    (r"딸기|strawberry", "strawberry"), (r"샤인머스캣|포도|grape", "grape"),
+    (r"망고|mango", "mango"), (r"두리안|durian", "durian"), (r"코코넛|coconut", "coconut"),
+    (r"바나나|banana", "banana"), (r"수박|watermelon", "watermelon"),
+    (r"파인애플|pineapple", "pineapple"), (r"망고스틴|mangosteen", "mangosteen"),
+    (r"람부탄|rambutan|리치|lychee", "rambutan"), (r"구아바|guava", "guava"),
+    (r"용과|dragon fruit|dragonfruit", "dragonfruit"), (r"파파야|papaya", "papaya"),
+    (r"복숭아|peach", "peach"), (r"사과|apple", "apple"), (r"멜론|melon", "melon"),
+    (r"귤|오렌지|orange|주스|juice", "orange"),
+    (r"피시소스|fish sauce|누옥맘", "fishsauce"), (r"칠리|chili|고추장|머스터드|향신료|spice|사프란", "spice"),
+    (r"실크|silk|스카프|손수건|후로시키|유카타|원단|넥타이", "silk"),
+    (r"향|incense", "incense"), (r"자석|magnet", "magnet"), (r"엽서|postcard", "postcard"),
+    (r"열쇠고리|키링|keychain", "keychain"), (r"티셔츠|t-shirt|유니폼|모자|hat", "tshirt"),
+    (r"가방|bag|바구니|파우치|에코백|슬링", "bag"),
+    (r"원두|coffee bean|커피콩", "coffeebeans"), (r"캐슈|cashew", "cashew"),
+    (r"건망고|dried mango", "driedmango"), (r"꿀|honey|잼|jam", "honey"),
+    (r"말차|matcha|녹차|차\b|tea|홍차", "tea"), (r"라면|noodle cup|컵라면", "instant"),
+    (r"유심|sim", "sim"), (r"마사지|massage", "massage"),
+    (r"입장권|티켓|ticket", "temple"),
+    (r"과일|fruit", "fruitmarket"),
+    (r"물|water", "water"),
+]
+BEER_IMG = (r"맥주|비어|beer|하이볼|사이더", "beer")
+WINE_IMG = (r"사케|sake|소주|상그리아|sangria|카바|cava|와인|wine|베르무트|칵테일", "wine")
+CAT_IMG = {"taxi": "taxi", "fruit": "streetfood", "dining": "streetfood", "mart": "convenience", "gift": "market", "ticket": "temple"}
+
+
+def img_for(it):
+    if it.get("im"):
+        return it["im"]
+    txt = (it["n"][0] + " " + it["n"][1]).lower()
+    for pat, key in (BEER_IMG, WINE_IMG):
+        if re.search(pat, txt):
+            return key
+    for pat, key in IMG_RULES:
+        if re.search(pat, txt):
+            return key or CAT_IMG.get(it["c"], "market")
+    return CAT_IMG.get(it["c"], "market")
+
+
+def merge_expand(c, rows):
+    """Add the v4 catalogue rows (already priced in the city's currency)."""
+    have = {i["id"] for i in c["items"]}
+    names = {re.sub(r"[^0-9a-z가-힣]", "", i["n"][0].lower()) for i in c["items"]}
+    phids = {p["id"] for p in c["phr"]}
+    def rnd(v):
+        if c["cur"] in ("VND", "IDR"):
+            return int(round(v / 1000.0) * 1000)
+        if c["cur"] == "KRW":
+            return int(round(v / 100.0) * 100)
+        if c["cur"] == "JPY":
+            return int(round(v / 10.0) * 10)
+        if c["cur"] in ("EUR", "SGD", "USD", "GBP"):
+            return round(v * 2) / 2
+        return float(round(v))
+    for r in rows:
+        (key, cat, ic, ko, en, sk, se, lo, hi, tko, ten, pko, pen, im, ph, mlo, mhi) = r
+        iid = "%s-%s" % (c["slug"], key)
+        norm = re.sub(r"[^0-9a-z가-힣]", "", ko.lower())
+        if iid in have or norm in names:
+            continue
+        lo, hi = rnd(lo), rnd(hi)
+        if hi <= lo:
+            hi = lo + (1000 if c["cur"] in ("VND", "IDR") else (10 if c["cur"] == "JPY" else 1))
+        cau, rip = max(rnd(hi * mlo), hi), max(rnd(hi * mhi), hi)
+        c["items"].append({
+            "id": iid, "c": cat, "ic": ic, "n": [ko, en], "s": [sk, se], "f": [lo, hi],
+            "cau": cau, "rip": rip, "tg": [tko, ten], "tp": [pko, pen],
+            "ph": [ph] if ph in phids else [], "si": 0, "im": im, "v4": 1,
+        })
+        have.add(iid); names.add(norm)
+    return c
+
+
+def metrics_of(c):
+    """Three labelled reference prices per city — never a naked number on a card."""
+    want = [("air", "-airbus", ("공항→시내", "Airport to city"), (r"공항버스|airport bus|공항철도",)),
+            ("meal", "-meal", ("한 끼 식사", "One meal"), (r"로컬 한 끼|local meal",)),
+            ("coffee", "-coffee", ("커피 한 잔", "Coffee"), (r"아메리카노|americano",))]
+    out = []
+    for key, suffix, label, pats in want:
+        it = next((i for i in c["items"] if i["id"] == c["slug"] + suffix), None)
+        if not it:
+            it = next((i for i in c["items"] if any(re.search(p, i["n"][0] + " " + i["n"][1], re.I) for p in pats)), None)
+        if not it:
+            continue
+        out.append({"k": key, "n": list(label), "f": it["f"]})
+    return out
+
+
+def classify(c):
+    """Venue level for food items and whether the price is quoted / negotiable."""
+    for it in c["items"]:
+        it.pop("vl", None); it.pop("ng", None)
+        cat = it["c"]
+        txt = " ".join(list(it["n"]) + list(it["s"]) + [str(x) for x in it.get("tg", [])])
+        vl = ""
+        if cat in ("fruit", "dining"):
+            if re.search(r"관광|tourist|공항|airport|몰|mall|호텔|hotel|리조트|resort|전망|rooftop|백화점|department|공연장|venue", txt, re.I):
+                vl = "tourist"
+            elif re.search(r"노점|야시장|시장|포장마차|stall|night market|market|street|푸드트럭|food truck|편의점|convenience", txt, re.I):
+                vl = "street"
+            else:
+                vl = "local"
+        it["vl"] = vl
+        ng = False
+        if cat == "taxi":
+            quoted = re.search(r"택시|taxi|툭툭|tuk|오토바이|motorbike|보트|boat|호객|투어|tour|미터", txt, re.I)
+            fixed = re.search(r"지하철|metro|subway|버스|bus|BTS|MRT|기차|train|철도|rail|패스|pass|1일권|tram|페리|ferry", txt, re.I)
+            ng = bool(quoted) and not bool(fixed)
+        elif cat == "fruit":
+            ng = not re.search(r"편의점|convenience", txt, re.I)
+        elif cat == "dining":
+            ng = bool(re.search(r"무게|1kg|\bkg\b|시장가|market price|해산물|seafood|게\b|crab|랍스터|lobster|전골|hotpot", txt, re.I))
+        elif cat == "gift":
+            ng = not re.search(r"백화점|department|몰|mall|공항|airport|정품|체인", txt, re.I)
+        elif cat == "ticket":
+            ng = bool(re.search(r"투어|tour|리셀|resale|툭툭|tuk|호객", txt, re.I))
+        it["ng"] = 1 if ng else 0
+    return c
+
+
+ICONIC = {
+    "bangkok": [r"팟타이|pad thai", r"망고 스티키|mango sticky"],
+    "phuket": [r"팟타이|pad thai", r"해산물 1kg|seafood, 1 kg"],
+    "da-nang": [r"반미|bánh mì", r"까오러우|cao lau"],
+    "nha-trang": [r"반칸|banh canh", r"분짜까|bun cha ca"],
+    "hanoi": [r"쌀국수 한 그릇|pho", r"분짜|bun cha"],
+    "ho-chi-minh": [r"쌀국수 한 그릇|pho", r"반미|bánh mì"],
+    "tokyo": [r"라멘|ramen", r"스시|sushi"],
+    "osaka": [r"타코야키|takoyaki", r"오코노미야키|okonomiyaki"],
+    "fukuoka": [r"라멘|ramen", r"오코노미야키|okonomiyaki"],
+    "taipei": [r"牛肉麵|뉴러우몐|beef noodle", r"망고 빙수|mango shaved"],
+    "singapore": [r"치킨라이스|chicken rice", r"칠리크랩|chili crab"],
+    "paris": [r"크루아상|croissant", r"크레페|crepe"],
+    "barcelona": [r"빠에야|paella", r"타파스|tapas"],
+    "seoul": [r"광장시장|gwangjang", r"치킨|chicken"],
+}
+
+
+def add_venue_variants(c):
+    """The same iconic dish at a tourist/mall restaurant, priced separately."""
+    for pat in ICONIC.get(c["slug"], []):
+        base = next((i for i in c["items"] if i["c"] in ("fruit", "dining") and i.get("vl") != "tourist"
+                     and re.search(pat, i["n"][0] + " " + i["n"][1], re.I)), None)
+        if not base:
+            continue
+        if c["cur"] in ("VND", "IDR"):
+            f = [int(round(base["f"][0] * 1.9 / 1000) * 1000), int(round(base["f"][1] * 1.9 / 1000) * 1000)]
+        elif c["cur"] == "JPY":
+            f = [int(round(base["f"][0] * 1.9 / 10) * 10), int(round(base["f"][1] * 1.9 / 10) * 10)]
+        elif c["cur"] in ("EUR", "SGD", "USD", "GBP"):
+            f = [round(base["f"][0] * 1.9 * 2) / 2, round(base["f"][1] * 1.9 * 2) / 2]
+        else:
+            f = [int(round(base["f"][0] * 1.9)), int(round(base["f"][1] * 1.9))]
+        iid = base["id"] + "-tourist"
+        if any(i["id"] == iid for i in c["items"]):
+            continue
+        c["items"].append({
+            "id": iid, "c": base["c"], "ic": base.get("ic"), "n": [base["n"][0] + " · 관광지 식당", base["n"][1] + " · tourist restaurant"],
+            "s": ["관광지·쇼핑몰 식당 · 1인", "Tourist / mall restaurant · per person"],
+            "f": f, "cau": round(f[1] * 1.4, 2), "rip": round(f[1] * 1.9, 2),
+            "tg": ["관광지 가격", "Tourist price"], "tp": ["같은 음식이 노점·로컬 식당에서는 절반 이하입니다", "The same dish costs half or less at a stall or local shop"],
+            "ph": base.get("ph", []), "si": 0, "im": base.get("im"), "v4": 1, "vl": "tourist", "ng": 0,
+        })
+    return c
+
+
+BANNED_ITEM = re.compile(r"선크림|진통제|보건용 마스크|손소독|물티슈|휴대용 티슈|여행용 어댑터|모기 기피|계산서 자릿수|\bbill\b|dinner for two|2인|장바구니|shopping haul|쇼핑 목록", re.I)
+RENAME = {"껐m가(닭밥)": "껌가(닭밥)", " pork chop rice": "Pork chop rice", "Pork chop rice": "Pork chop rice"}
+DROP_NAME = re.compile(r"^샌드위치$|^Sandwich$|^타미야 샌드위치$|^팔라펠 샌드위치$|^Falafel sandwich$|델리 샌드위치|파스트라미 샌드위치|Deli sandwich|Pastrami sandwich", re.I)
+
+
+def canon_name(n):
+    s = re.sub(r"\([^)]*\)", "", n).lower()
+    s = re.sub(r"[0-9]+(?:\.[0-9]+)?\s*(?:kg|g|ml|l|개|장|접시|그릇|인|명|잔|병|팩|봉|미|입|pc|pcs|piece|pieces)?", "", s)
+    s = re.sub(r"[^0-9a-z가-힣]", "", s)
+    return s
+
+
+def cleanup(c):
+    out, seen = [], set()
+    for it in c["items"]:
+        for k, v in RENAME.items():
+            if it["n"][0] == k:
+                it["n"][0] = v
+        name = it["n"][0] + " " + it["n"][1]
+        if BANNED_ITEM.search(name) or DROP_NAME.search(it["n"][0]) or DROP_NAME.search(it["n"][1]):
+            continue
+        key = canon_name(it["n"][0])
+        if key and key in seen:
+            continue
+        seen.add(key)
+        out.append(it)
+    c["items"] = out
+    return c
+
+
 def load():
     meta = json.load(open(os.path.join(DATA, "meta.json"), encoding="utf-8"))
     std = json.load(open(os.path.join(DATA, "std.json"), encoding="utf-8"))
     prices = json.load(open(os.path.join(DATA, "std-prices.json"), encoding="utf-8"))
+    expand = json.load(open(os.path.join(DATA, "expand-v4.json"), encoding="utf-8"))
+    guides = json.load(open(os.path.join(DATA, "guides.json"), encoding="utf-8"))
+    local2 = {}
+    l2p = os.path.join(DATA, "local2.json")
+    if os.path.exists(l2p):
+        local2 = json.load(open(l2p, encoding="utf-8"))
     cities = []
     for p in sorted(glob.glob(os.path.join(DATA, "cities", "*.json"))):
-        c = merge_derived(merge_std(json.load(open(p, encoding="utf-8")), std, prices), prices)
+        raw = json.load(open(p, encoding="utf-8"))
+        raw["items"] = [i for i in raw["items"] if i["c"] != "mart"]
+        rows = [r for r in expand.get(raw["slug"], []) if r[1] != "mart"]
+        for r in local2.get(raw["slug"], []):
+            rows.append(list(r) + [1.55, 2.3] if len(r) == 15 else list(r))
+        raw = merge_expand(raw, rows)
+        c = merge_derived(merge_std(raw, std, prices), prices)
+        c["guide"] = guides.get(c["slug"], {})
+        for it in c["items"]:
+            it["im"] = img_for(it)
+            if not os.path.exists(os.path.join(ROOT, "img", "items", str(it["im"]) + "-160.jpg")):
+                alt = CAT_IMG.get(it["c"], "market")
+                it["im"] = alt if os.path.exists(os.path.join(ROOT, "img", "items", alt + "-160.jpg")) else "market"
+        cleanup(c)
+        classify(c)
+        add_venue_variants(c)
+        classify(c)
         cities.append(c)
     # region order: asia, europe, mena, americas; then popularity, then item count
     order = {"asia": 0, "europe": 1, "mena": 2, "americas": 3}
@@ -214,7 +474,8 @@ def citylist(meta, cities):
             "country": c["country"], "countrySlug": c["countrySlug"],
             "name": c["name"], "cur": c["cur"], "sym": c["sym"], "accent": c["accent"],
             "lat": c["lat"], "lng": c["lng"], "count": len(c["items"]),
-            "warn": c["warn"], "level": c["safety"]["level"],
+            "warn": c["warn"], "level": c["safety"]["level"], "flag": FLAG.get(c["countrySlug"], "🌍"),
+            "im": "img/cities/%s.jpg" % c["slug"], "m": metrics_of(c),
             "top": [{"n": i["n"], "f": i["f"], "c": i["c"], "id": i["id"]} for i in top],
         })
     return out

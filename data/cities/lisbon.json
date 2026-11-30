@@ -1,36 +1,567 @@
 {
-"id":"lisbon","slug":"lisbon","region":"europe","country":["포르투갈","Portugal"],"countrySlug":"portugal",
-"name":["리스본","Lisbon"],"cur":"EUR","sym":"€","accent":"#ffb703","lat":38.7223,"lng":-9.1393,
-"warn":["트램 28번은 소매치기 성지 — 가방을 앞으로","Tram 28 is a pickpocket hotspot — bag in front"],
-"safety":{"level":"보통","note":["가격 사기는 적고 소매치기가 문제. 트램 28·산타주스타 엘리베이터.","Little price fraud; pickpockets on tram 28 and the Santa Justa lift."],
-"methods":[
-{"t":["트램 28 소매치기","Tram 28 pickpocket"],"h":["문 앞 압박·가방 지퍼","Crowd at the doors"],"f":["가방 앞, 앞좌석","Bag in front"]},
-{"t":["couvert 청구","Couvert charge"],"h":["주문 안 한 빵·올리브 값","Bread and olives you did not order"],"f":["안 먹으면 돌려보내기","Send it back"]}]},
-"offer":{"loc":"Posso pagar %s euros","rom":"posso pagar %s euros","ko":"%s유로면 살게요","en":"I will pay €%s"},
-"phr":[
-{"id":"toomuch","loc":"É muito caro","rom":"é muito caro","ko":"너무 비싸요","en":"Too expensive"},
-{"id":"cheap","loc":"Pode baixar o preço?","rom":"pode baixar o preço","ko":"조금 깎아 주세요","en":"Can you lower it?"},
-{"id":"dcc","loc":"Cobre em euros, por favor","rom":"cobre em euros","ko":"유로로 결제해 주세요","en":"Charge me in euros"}],
-"src":[
-{"t":"리스본 교통 요금","d":"2026","u":"https://www.carris.pt/en/"},
-{"t":"리스본 물가 2026","d":"2026.10","u":"https://www.traveldojo.com/lisbon/costs/"},
-{"t":"Numbeo 리스본","d":"2026.11","u":"https://www.numbeo.com/cost-of-living/in/Lisbon"}],
-"items":[
-{"id":"lis-airport","c":"taxi","ic":"taxi","n":["공항 → 시내","Airport → centre"],"s":["약 7km","7 km"],"f":[12,20],"cau":25,"rip":35,"note":["정액 40 요구","Flat 40 asks"],"tg":["미터 12~20","Meter 12–20"],"tp":["메트로 €1.9","Metro €1.9"],"si":0,"top":1},
-{"id":"lis-metro","c":"taxi","ic":"train","n":["메트로 1회","Metro ride"],"s":["1회","Single"],"f":[1.8,2],"cau":3,"rip":4,"tg":["€1.8~2","€1.8–2"],"tp":["24시간권 €7.25","24h pass €7.25"],"si":0},
-{"id":"lis-nata","c":"fruit","ic":"food","n":["파스텔 드 나타","Pastel de nata"],"s":["1개","Each"],"f":[1.3,1.6],"cau":2.2,"rip":3.5,"tg":["€1.3~1.6","€1.3–1.6"],"tp":["관광지 €3.5","Tourist spots €3.5"],"si":1,"top":2},
-{"id":"lis-bifana","c":"fruit","ic":"food","n":["비파나","Bifana"],"s":["타스카","Tasca"],"f":[3,5],"cau":7,"rip":10,"tg":["€3~5","€3–5"],"tp":["관광지 €8","Tourist spots €8"],"si":1},
-{"id":"lis-bacalhau","c":"fruit","ic":"food","n":["바칼라우 크로켓","Codfish cake"],"s":["1개","Each"],"f":[1.5,2.5],"cau":4,"rip":5.5,"tg":["€1.5~2.5","€1.5–2.5"],"tp":["관광지 €4","Tourist spots €4"],"si":1},
-{"id":"lis-ginjinha","c":"dining","ic":"bar","n":["진지냐 1잔","Ginjinha"],"s":["작은 바","Small bar"],"f":[2,3],"cau":4.5,"rip":6,"tg":["€2~3","€2–3"],"tp":["초콜릿 컵 +€0.5","Chocolate cup extra"],"si":1},
-{"id":"lis-coffee","c":"dining","ic":"coffee","n":["비스파초","Bica espresso"],"s":["바","Bar"],"f":[0.8,1.3],"cau":2,"rip":3,"tg":["€0.8~1.3","€0.8–1.3"],"tp":["관광지 €3","Tourist spots €3"],"si":1},
-{"id":"lis-market","c":"dining","ic":"food","n":["타임아웃 마켓 1접시","Time Out Market plate"],"s":["1인","Per person"],"f":[8,15],"cau":20,"rip":28,"tg":["€8~15","€8–15"],"tp":["관광지 가격","Tourist pricing"],"si":1},
-{"id":"lis-magnet","c":"gift","ic":"gift","n":["아줄레주 자석","Azulejo magnet"],"s":["기념품점","Souvenir shop"],"f":[5,10],"cau":14,"rip":18,"tg":["€5~10","€5–10"],"tp":["공항 2배","Airport doubles it"],"si":2},
-{"id":"lis-sardine","c":"gift","ic":"food","n":["정어리 통조림","Sardine tin"],"s":["1캔","Per tin"],"f":[3,6],"cau":9,"rip":12,"tg":["€3~6","€3–6"],"tp":["빈티지 디자인 8","Vintage tins 8"],"si":2},
-{"id":"lis-port","c":"gift","ic":"bottle","n":["포트 와인 375ml","Port wine 375 ml"],"s":["1병","Per bottle"],"f":[10,20],"cau":28,"rip":38,"tg":["€10~20","€10–20"],"tp":["공항 2배","Airport doubles it"],"si":2},
-{"id":"lis-tram","c":"ticket","ic":"train","n":["트램 28번","Tram 28"],"s":["1회","Single"],"f":[1.9,3.3],"cau":5,"rip":8,"tg":["차내 €3.3","On board €3.3"],"tp":["24시간권 €7.25","24h pass €7.25"],"si":1},
-{"id":"lis-belem","c":"ticket","ic":"museum","n":["제로니무스 수도원","Jerónimos Monastery"],"s":["성인","Adult"],"f":[12,12],"cau":18,"rip":26,"tg":["정가 €12","€12 fixed"],"tp":["온라인 예약","Book online"],"si":2},
-{"id":"lis-tower","c":"ticket","ic":"museum","n":["벨렝 탑","Belém Tower"],"s":["성인","Adult"],"f":[8,8],"cau":12,"rip":18,"tg":["정가 €8","€8 fixed"],"tp":["월요일 휴무","Closed Mondays"],"si":2},
-{"id":"lis-fado","c":"ticket","ic":"bar","n":["파두 디너","Fado dinner"],"s":["1인","Per person"],"f":[40,60],"cau":80,"rip":100,"tg":["€40~60","€40–60"],"tp":["공연만 €20","Show only €20"],"si":2},
-{"id":"lis-couvert","c":"dining","ic":"food","n":["쿠베르트(빵·올리브)","Couvert"],"s":["1인","Per person"],"f":[2,4],"cau":6,"rip":8,"note":["주문 안 했는데 붙음","Added without ordering"],"tg":["안 먹으면 반환","Send it back"],"tp":["손대지 않으면 안 낸다","Do not touch it"],"si":1,"scam":1}
-]
+ "id": "lisbon",
+ "slug": "lisbon",
+ "region": "europe",
+ "country": [
+  "포르투갈",
+  "Portugal"
+ ],
+ "countrySlug": "portugal",
+ "name": [
+  "리스본",
+  "Lisbon"
+ ],
+ "cur": "EUR",
+ "sym": "€",
+ "accent": "#ffb703",
+ "lat": 38.7223,
+ "lng": -9.1393,
+ "warn": [
+  "트램 28번은 소매치기 성지 — 가방을 앞으로",
+  "Tram 28 is a pickpocket hotspot — bag in front"
+ ],
+ "safety": {
+  "level": "보통",
+  "note": [
+   "가격 사기는 적고 소매치기가 문제. 트램 28·산타주스타 엘리베이터.",
+   "Little price fraud; pickpockets on tram 28 and the Santa Justa lift."
+  ],
+  "methods": [
+   {
+    "t": [
+     "트램 28 소매치기",
+     "Tram 28 pickpocket"
+    ],
+    "h": [
+     "문 앞 압박·가방 지퍼",
+     "Crowd at the doors"
+    ],
+    "f": [
+     "가방 앞, 앞좌석",
+     "Bag in front"
+    ]
+   },
+   {
+    "t": [
+     "couvert 청구",
+     "Couvert charge"
+    ],
+    "h": [
+     "주문 안 한 빵·올리브 값",
+     "Bread and olives you did not order"
+    ],
+    "f": [
+     "안 먹으면 돌려보내기",
+     "Send it back"
+    ]
+   }
+  ]
+ },
+ "offer": {
+  "loc": "Posso pagar %s euros",
+  "rom": "posso pagar %s euros",
+  "ko": "%s유로면 살게요",
+  "en": "I will pay €%s"
+ },
+ "phr": [
+  {
+   "id": "toomuch",
+   "loc": "É muito caro",
+   "rom": "é muito caro",
+   "ko": "너무 비싸요",
+   "en": "Too expensive"
+  },
+  {
+   "id": "cheap",
+   "loc": "Pode baixar o preço?",
+   "rom": "pode baixar o preço",
+   "ko": "조금 깎아 주세요",
+   "en": "Can you lower it?"
+  },
+  {
+   "id": "dcc",
+   "loc": "Cobre em euros, por favor",
+   "rom": "cobre em euros",
+   "ko": "유로로 결제해 주세요",
+   "en": "Charge me in euros"
+  }
+ ],
+ "src": [
+  {
+   "t": "리스본 교통 요금",
+   "d": "2026",
+   "u": "https://www.carris.pt/en/"
+  },
+  {
+   "t": "리스본 물가 2026",
+   "d": "2026.10",
+   "u": "https://www.traveldojo.com/lisbon/costs/"
+  },
+  {
+   "t": "Numbeo 리스본",
+   "d": "2026.11",
+   "u": "https://www.numbeo.com/cost-of-living/in/Lisbon"
+  }
+ ],
+ "items": [
+  {
+   "id": "lis-airport",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "공항 → 시내",
+    "Airport → centre"
+   ],
+   "s": [
+    "약 7km",
+    "7 km"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "cau": 25,
+   "rip": 35,
+   "note": [
+    "정액 40 요구",
+    "Flat 40 asks"
+   ],
+   "tg": [
+    "미터 12~20",
+    "Meter 12–20"
+   ],
+   "tp": [
+    "메트로 €1.9",
+    "Metro €1.9"
+   ],
+   "si": 0,
+   "top": 1
+  },
+  {
+   "id": "lis-metro",
+   "c": "taxi",
+   "ic": "train",
+   "n": [
+    "메트로 1회",
+    "Metro ride"
+   ],
+   "s": [
+    "1회",
+    "Single"
+   ],
+   "f": [
+    1.8,
+    2
+   ],
+   "cau": 3,
+   "rip": 4,
+   "tg": [
+    "€1.8~2",
+    "€1.8–2"
+   ],
+   "tp": [
+    "24시간권 €7.25",
+    "24h pass €7.25"
+   ],
+   "si": 0
+  },
+  {
+   "id": "lis-nata",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "파스텔 드 나타",
+    "Pastel de nata"
+   ],
+   "s": [
+    "1개",
+    "Each"
+   ],
+   "f": [
+    1.3,
+    1.6
+   ],
+   "cau": 2.2,
+   "rip": 3.5,
+   "tg": [
+    "€1.3~1.6",
+    "€1.3–1.6"
+   ],
+   "tp": [
+    "관광지 €3.5",
+    "Tourist spots €3.5"
+   ],
+   "si": 1,
+   "top": 2
+  },
+  {
+   "id": "lis-bifana",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "비파나",
+    "Bifana"
+   ],
+   "s": [
+    "타스카",
+    "Tasca"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "cau": 7,
+   "rip": 10,
+   "tg": [
+    "€3~5",
+    "€3–5"
+   ],
+   "tp": [
+    "관광지 €8",
+    "Tourist spots €8"
+   ],
+   "si": 1
+  },
+  {
+   "id": "lis-bacalhau",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "바칼라우 크로켓",
+    "Codfish cake"
+   ],
+   "s": [
+    "1개",
+    "Each"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "cau": 4,
+   "rip": 5.5,
+   "tg": [
+    "€1.5~2.5",
+    "€1.5–2.5"
+   ],
+   "tp": [
+    "관광지 €4",
+    "Tourist spots €4"
+   ],
+   "si": 1
+  },
+  {
+   "id": "lis-ginjinha",
+   "c": "dining",
+   "ic": "bar",
+   "n": [
+    "진지냐 1잔",
+    "Ginjinha"
+   ],
+   "s": [
+    "작은 바",
+    "Small bar"
+   ],
+   "f": [
+    2,
+    3
+   ],
+   "cau": 4.5,
+   "rip": 6,
+   "tg": [
+    "€2~3",
+    "€2–3"
+   ],
+   "tp": [
+    "초콜릿 컵 +€0.5",
+    "Chocolate cup extra"
+   ],
+   "si": 1
+  },
+  {
+   "id": "lis-coffee",
+   "c": "dining",
+   "ic": "coffee",
+   "n": [
+    "비스파초",
+    "Bica espresso"
+   ],
+   "s": [
+    "바",
+    "Bar"
+   ],
+   "f": [
+    0.8,
+    1.3
+   ],
+   "cau": 2,
+   "rip": 3,
+   "tg": [
+    "€0.8~1.3",
+    "€0.8–1.3"
+   ],
+   "tp": [
+    "관광지 €3",
+    "Tourist spots €3"
+   ],
+   "si": 1
+  },
+  {
+   "id": "lis-market",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "타임아웃 마켓 1접시",
+    "Time Out Market plate"
+   ],
+   "s": [
+    "1인",
+    "Per person"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "cau": 20,
+   "rip": 28,
+   "tg": [
+    "€8~15",
+    "€8–15"
+   ],
+   "tp": [
+    "관광지 가격",
+    "Tourist pricing"
+   ],
+   "si": 1
+  },
+  {
+   "id": "lis-magnet",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "아줄레주 자석",
+    "Azulejo magnet"
+   ],
+   "s": [
+    "기념품점",
+    "Souvenir shop"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "cau": 14,
+   "rip": 18,
+   "tg": [
+    "€5~10",
+    "€5–10"
+   ],
+   "tp": [
+    "공항 2배",
+    "Airport doubles it"
+   ],
+   "si": 2
+  },
+  {
+   "id": "lis-sardine",
+   "c": "gift",
+   "ic": "food",
+   "n": [
+    "정어리 통조림",
+    "Sardine tin"
+   ],
+   "s": [
+    "1캔",
+    "Per tin"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "cau": 9,
+   "rip": 12,
+   "tg": [
+    "€3~6",
+    "€3–6"
+   ],
+   "tp": [
+    "빈티지 디자인 8",
+    "Vintage tins 8"
+   ],
+   "si": 2
+  },
+  {
+   "id": "lis-port",
+   "c": "gift",
+   "ic": "bottle",
+   "n": [
+    "포트 와인 375ml",
+    "Port wine 375 ml"
+   ],
+   "s": [
+    "1병",
+    "Per bottle"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "cau": 28,
+   "rip": 38,
+   "tg": [
+    "€10~20",
+    "€10–20"
+   ],
+   "tp": [
+    "공항 2배",
+    "Airport doubles it"
+   ],
+   "si": 2
+  },
+  {
+   "id": "lis-tram",
+   "c": "ticket",
+   "ic": "train",
+   "n": [
+    "트램 28번",
+    "Tram 28"
+   ],
+   "s": [
+    "1회",
+    "Single"
+   ],
+   "f": [
+    1.9,
+    3.3
+   ],
+   "cau": 5,
+   "rip": 8,
+   "tg": [
+    "차내 €3.3",
+    "On board €3.3"
+   ],
+   "tp": [
+    "24시간권 €7.25",
+    "24h pass €7.25"
+   ],
+   "si": 1
+  },
+  {
+   "id": "lis-belem",
+   "c": "ticket",
+   "ic": "museum",
+   "n": [
+    "제로니무스 수도원",
+    "Jerónimos Monastery"
+   ],
+   "s": [
+    "성인",
+    "Adult"
+   ],
+   "f": [
+    12,
+    12
+   ],
+   "cau": 18,
+   "rip": 26,
+   "tg": [
+    "정가 €12",
+    "€12 fixed"
+   ],
+   "tp": [
+    "온라인 예약",
+    "Book online"
+   ],
+   "si": 2
+  },
+  {
+   "id": "lis-tower",
+   "c": "ticket",
+   "ic": "museum",
+   "n": [
+    "벨렝 탑",
+    "Belém Tower"
+   ],
+   "s": [
+    "성인",
+    "Adult"
+   ],
+   "f": [
+    8,
+    8
+   ],
+   "cau": 12,
+   "rip": 18,
+   "tg": [
+    "정가 €8",
+    "€8 fixed"
+   ],
+   "tp": [
+    "월요일 휴무",
+    "Closed Mondays"
+   ],
+   "si": 2
+  },
+  {
+   "id": "lis-fado",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "파두 공연 입장권 1인",
+    "Fado show ticket"
+   ],
+   "s": [
+    "공연장 · 음료 1잔 포함",
+    "Venue · one drink included"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "cau": 55,
+   "rip": 70,
+   "tg": [
+    "1인",
+    "Per person"
+   ],
+   "tp": [
+    "음식 포함 여부 확인, 공연 1시간",
+    "Check if food is included; shows run about an hour"
+   ],
+   "si": 2
+  },
+  {
+   "id": "lis-couvert",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "쿠베르트(빵·올리브)",
+    "Couvert"
+   ],
+   "s": [
+    "1인",
+    "Per person"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "cau": 6,
+   "rip": 8,
+   "note": [
+    "주문 안 했는데 붙음",
+    "Added without ordering"
+   ],
+   "tg": [
+    "안 먹으면 반환",
+    "Send it back"
+   ],
+   "tp": [
+    "손대지 않으면 안 낸다",
+    "Do not touch it"
+   ],
+   "si": 1,
+   "scam": 1
+  }
+ ]
 }
