@@ -204,7 +204,7 @@
       const p = proj(c.lng, c.lat);
       const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
       g.setAttribute("class", "pin"); g.dataset.slug = c.slug;
-      g.innerHTML = `<circle class="pin-halo" cx="${p.x}" cy="${p.y}" r="13" fill="${c.accent}"/><circle class="pin-dot" cx="${p.x}" cy="${p.y}" r="5.2" fill="${c.accent}"/><text class="pin-label" x="${p.x}" y="${p.y - 14}" text-anchor="middle">${esc(c.name[state.lang === "ko" ? 0 : 1])}</text>`;
+      g.innerHTML = `<circle class="pin-halo" cx="${p.x}" cy="${p.y}" r="10" fill="${c.accent}"/><circle class="pin-dot" cx="${p.x}" cy="${p.y}" r="4.4" fill="${c.accent}"/><text class="pin-label" x="${p.x}" y="${p.y - 14}" text-anchor="middle">${esc(c.name[state.lang === "ko" ? 0 : 1])}</text>`;
       g.addEventListener("click", (e) => { if (dragMoved) return; openPop(c, p); });
       pins.appendChild(g);
     });
