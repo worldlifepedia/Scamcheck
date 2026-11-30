@@ -850,7 +850,7 @@ def unit_of(it, c, lang=0):
         u = m[-1].strip().replace(" ", "")
         return en_unit(u) if lang else u
     t = ((it.get("tg") or ["", ""])[lang] or "").strip()
-    if t and len(t) <= 12 and not UNIT_BAD.search(t) and not re.search(r"[¥฿₩₫€£$]|\d[\d,]*\s*(밧|엔|원|동|루피|리라|디르함|파운드|달러|유로|페소|바트)", t):
+    if t and len(t) <= 12 and not UNIT_BAD.search(t) and not re.search(r"[¥฿₩₫€£$]|\d[\d,]*\s*(밧|엔|원|동|루피|리라|디르함|파운드|달러|유로|페소|바트|baht|yen|won|rupee|dirham|lira|pound|dollar|euro|peso)", t, re.I):
         return en_unit(t) if lang else t
     return CAT_UNIT[it["c"]][lang]
 
