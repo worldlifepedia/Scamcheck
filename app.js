@@ -333,7 +333,7 @@
       b.onclick = () => {
         state.region = r; renderRegions(); renderCityPicker();
         if (state.mapOpen && state.list) renderMap(false, true);
-        b.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" });
+        b.scrollIntoView({ inline: "nearest", block: "nearest", behavior: "smooth" });
       };
       box.appendChild(b);
     });
@@ -737,7 +737,7 @@
         if (id === "scam") { state.scamOnly = !state.scamOnly; state.cat = "all"; }
         else { state.cat = id; state.scamOnly = false; }
         renderChips(city); renderBody(city);
-        b.scrollIntoView({ inline: "center", block: "nearest", behavior: "smooth" });
+        b.scrollIntoView({ inline: "nearest", block: "nearest", behavior: "smooth" });
         scrollToList();
       };
       box.appendChild(b);
