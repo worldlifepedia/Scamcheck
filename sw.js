@@ -2,7 +2,7 @@
    Network-first for HTML / JS / CSS / JSON so a new deploy is visible on the next open,
    cache-first only for images and fonts. skipWaiting + clients.claim so the phone swaps
    to the new version immediately. */
-const V = "sc-v4-1";
+const V = "sc-v4-2";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "store.js", "data.js", "map.js",
   "manifest.json", "favicon.svg", "data/citylist.json", "data/search.json",
   "fonts/NotoSansThai-subset.woff2"];
@@ -42,7 +42,10 @@ self.addEventListener("fetch", (e) => {
   }
 
   // network-first: documents, scripts, styles, JSON data
-  e.respondWith(fetch(req).then(res => {
+  // reload: bypass the HTTP cache too, so a fresh deploy is never masked by a 10-minute CDN copy
+  let fresh;
+  try { fresh = new Request(req, { cache: "reload" }); } catch (_) { fresh = req; }
+  e.respondWith(fetch(fresh).then(res => {
     if (res && res.ok) { const cp = res.clone(); caches.open(V).then(c => c.put(req, cp)); }
     return res;
   }).catch(() => caches.match(req).then(hit => hit || (req.destination === "document" ? caches.match("index.html") : Response.error()))));
