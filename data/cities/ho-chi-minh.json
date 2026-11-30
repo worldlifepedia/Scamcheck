@@ -1,0 +1,781 @@
+{
+ "id": "hochiminh",
+ "slug": "ho-chi-minh",
+ "region": "asia",
+ "country": [
+  "베트남",
+  "Vietnam"
+ ],
+ "countrySlug": "vietnam",
+ "name": [
+  "호치민",
+  "Ho Chi Minh City"
+ ],
+ "cur": "VND",
+ "sym": "₫",
+ "accent": "#e17055",
+ "lat": 10.8231,
+ "lng": 106.6297,
+ "warn": [
+  "공항 도착홀에서 말 거는 기사는 정상 요금의 2~3배를 부른다",
+  "Drivers who approach you inside arrivals charge 2–3× the normal fare"
+ ],
+ "safety": {
+  "level": "보통",
+  "note": [
+   "과청구와 오토바이 날치기가 다발. 1군 밤길은 가방을 앞으로.",
+   "Overcharging and motorbike snatches. Keep your bag in front in District 1 at night."
+  ],
+  "methods": [
+   {
+    "t": [
+     "공항 택시 호객",
+     "Airport taxi tout"
+    ],
+    "h": [
+     "정액 40만동 요구",
+     "Asks 400,000 flat"
+    ],
+    "f": [
+     "그랩·비나선",
+     "Grab or Vinasun"
+    ]
+   },
+   {
+    "t": [
+     "벤탄시장 2중 가격",
+     "Ben Thanh dual pricing"
+    ],
+    "h": [
+     "외국인에게 2~3배",
+     "2–3× for foreigners"
+    ],
+    "f": [
+     "시장 안쪽·고정가 매장",
+     "Go deeper or fixed-price shops"
+    ]
+   },
+   {
+    "t": [
+     "오토바이 날치기",
+     "Motorbike snatch"
+    ],
+    "h": [
+     "도로 쪽 폰을 낚아챔",
+     "Snatches phones on the road side"
+    ],
+    "f": [
+     "가방 안쪽, 폰 주머니",
+     "Bag inside, phone in pocket"
+    ]
+   }
+  ]
+ },
+ "offer": {
+  "loc": "Tôi trả %s đồng được không?",
+  "rom": "tôi trả %s đồng được không",
+  "ko": "%s동이면 살게요",
+  "en": "I will pay %s dong"
+ },
+ "phr": [
+  {
+   "id": "meter",
+   "loc": "Bật đồng hồ giúp tôi nhé",
+   "rom": "bật đồng hồ giúp tôi nhé",
+   "ko": "미터기 켜 주세요",
+   "en": "Please turn on the meter"
+  },
+  {
+   "id": "toomuch",
+   "loc": "Đắt quá",
+   "rom": "đắt quá",
+   "ko": "너무 비싸요",
+   "en": "Too expensive"
+  },
+  {
+   "id": "cheap",
+   "loc": "Bớt một chút được không?",
+   "rom": "bớt một chút được không",
+   "ko": "조금 깎아 주세요",
+   "en": "Can you lower it?"
+  },
+  {
+   "id": "howmuch",
+   "loc": "Bao nhiêu tiền?",
+   "rom": "bao nhiêu tiền",
+   "ko": "얼마예요?",
+   "en": "How much?"
+  },
+  {
+   "id": "dcc",
+   "loc": "Tính bằng tiền Việt nhé",
+   "rom": "tính bằng tiền Việt nhé",
+   "ko": "동으로 결제해 주세요",
+   "en": "Charge me in dong"
+  },
+  {
+   "id": "no",
+   "loc": "Không, cảm ơn",
+   "rom": "không, cảm ơn",
+   "ko": "괜찮습니다",
+   "en": "No, thank you"
+  }
+ ],
+ "src": [
+  {
+   "t": "탄손녓→1군 2026",
+   "d": "2026.11.15",
+   "u": "https://hochiminhtours.com/tan-son-nhat-airport-to-district-1/"
+  },
+  {
+   "t": "공항 이동 비교",
+   "d": "2026.09",
+   "u": "https://www.vietnamtourism.com/en/tan-son-nhat-airport-to-district-1-taxi-grab-bus-109-and-real-prices"
+  },
+  {
+   "t": "Numbeo 호치민",
+   "d": "2026.11",
+   "u": "https://www.numbeo.com/cost-of-living/in/Ho-Chi-Minh-City"
+  },
+  {
+   "t": "GOV.UK 베트남",
+   "d": "2026.11",
+   "u": "https://www.gov.uk/foreign-travel-advice/vietnam/safety-and-security"
+  }
+ ],
+ "items": [
+  {
+   "id": "hcm-airport-d1",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "공항 → 1군",
+    "Airport → District 1"
+   ],
+   "s": [
+    "약 7km, 25~45분",
+    "7 km, 25–45 min"
+   ],
+   "f": [
+    150000,
+    280000
+   ],
+   "cau": 350000,
+   "rip": 450000,
+   "note": [
+    "호객 400,000+",
+    "Touts 400,000+"
+   ],
+   "tg": [
+    "그랩 15~25만",
+    "Grab 150–250k"
+   ],
+   "tp": [
+    "비나선·마이린 공식 줄",
+    "Official Vinasun / Mai Linh queue"
+   ],
+   "ph": [
+    "meter"
+   ],
+   "si": 0,
+   "top": 1
+  },
+  {
+   "id": "hcm-bus109",
+   "c": "taxi",
+   "ic": "bus",
+   "n": [
+    "공항버스 109",
+    "Airport bus 109"
+   ],
+   "s": [
+    "1인, 45분",
+    "Per person"
+   ],
+   "f": [
+    8000,
+    15000
+   ],
+   "cau": 25000,
+   "rip": 40000,
+   "tg": [
+    "8~15k",
+    "8–15k"
+   ],
+   "tp": [
+    "T3에서 탑승",
+    "Departs from T3"
+   ],
+   "si": 1
+  },
+  {
+   "id": "hcm-thaodien",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "1군 → 타오디엔",
+    "D1 → Thao Dien"
+   ],
+   "s": [
+    "약 8km",
+    "8 km"
+   ],
+   "f": [
+    90000,
+    140000
+   ],
+   "cau": 180000,
+   "rip": 250000,
+   "tg": [
+    "9~14만",
+    "90–140k"
+   ],
+   "tp": [
+    "그랩이 정가",
+    "Grab is fixed"
+   ],
+   "ph": [
+    "meter"
+   ],
+   "si": 1
+  },
+  {
+   "id": "hcm-grabbike",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "그랩바이크 공항→1군",
+    "GrabBike, airport → D1"
+   ],
+   "s": [
+    "1인",
+    "Per person"
+   ],
+   "f": [
+    90000,
+    140000
+   ],
+   "cau": 180000,
+   "rip": 250000,
+   "tg": [
+    "9~14만",
+    "90–140k"
+   ],
+   "tp": [
+    "헬멧 제공, 짐은 작게",
+    "Helmet provided"
+   ],
+   "si": 1
+  },
+  {
+   "id": "hcm-banhmi",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "반미 1개",
+    "Banh mi"
+   ],
+   "s": [
+    "길거리",
+    "Street stalls"
+   ],
+   "f": [
+    20000,
+    40000
+   ],
+   "cau": 55000,
+   "rip": 80000,
+   "tg": [
+    "2~4만",
+    "20–40k"
+   ],
+   "tp": [
+    "관광지 6만",
+    "Tourist spots 60k"
+   ],
+   "si": 2,
+   "top": 2
+  },
+  {
+   "id": "hcm-pho",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "쌀국수 한 그릇",
+    "Pho"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local shops"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "cau": 90000,
+   "rip": 120000,
+   "tg": [
+    "4~7만",
+    "40–70k"
+   ],
+   "tp": [
+    "소고기 6~7만",
+    "Beef 60–70k"
+   ],
+   "si": 2
+  },
+  {
+   "id": "hcm-comtam",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "껌땀 (깨진밥)",
+    "Com tam"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local shops"
+   ],
+   "f": [
+    35000,
+    60000
+   ],
+   "cau": 80000,
+   "rip": 110000,
+   "tg": [
+    "3.5~6만",
+    "35–60k"
+   ],
+   "tp": [
+    "점심 메뉴",
+    "Lunch staple"
+   ],
+   "si": 2
+  },
+  {
+   "id": "hcm-bunbo",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "분보후에",
+    "Bun bo Hue"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local shops"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "cau": 80000,
+   "rip": 110000,
+   "tg": [
+    "4~6만",
+    "40–60k"
+   ],
+   "tp": [
+    "매운 편",
+    "It is spicy"
+   ],
+   "si": 2
+  },
+  {
+   "id": "hcm-mango",
+   "c": "fruit",
+   "ic": "fruit",
+   "n": [
+    "망고 1kg",
+    "Mango, 1 kg"
+   ],
+   "s": [
+    "벤탄·로컬 시장",
+    "Ben Thanh / local market"
+   ],
+   "f": [
+    25000,
+    45000
+   ],
+   "cau": 70000,
+   "rip": 100000,
+   "tg": [
+    "1kg 25~45k",
+    "25–45k/kg"
+   ],
+   "tp": [
+    "벤탄은 2~3배",
+    "Ben Thanh charges 2–3×"
+   ],
+   "si": 2
+  },
+  {
+   "id": "hcm-mangosteen",
+   "c": "fruit",
+   "ic": "fruit",
+   "n": [
+    "망고스틴 1kg",
+    "Mangosteen, 1 kg"
+   ],
+   "s": [
+    "시장",
+    "Market"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "cau": 100000,
+   "rip": 140000,
+   "tg": [
+    "1kg 40~70k",
+    "40–70k/kg"
+   ],
+   "tp": [
+    "줄기 빼고 달아라",
+    "Weigh without stems"
+   ],
+   "si": 2
+  },
+  {
+   "id": "hcm-coconut",
+   "c": "fruit",
+   "ic": "fruit",
+   "n": [
+    "코코넛 1개",
+    "Fresh coconut"
+   ],
+   "s": [
+    "노점",
+    "Stalls"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "cau": 35000,
+   "rip": 50000,
+   "tg": [
+    "15~25k",
+    "15–25k"
+   ],
+   "tp": [
+    "관광지 3만",
+    "Tourist areas 30k"
+   ],
+   "si": 2
+  },
+  {
+   "id": "hcm-coffee",
+   "c": "dining",
+   "ic": "coffee",
+   "n": [
+    "베트남 커피",
+    "Vietnamese coffee"
+   ],
+   "s": [
+    "카페",
+    "Cafes"
+   ],
+   "f": [
+    25000,
+    45000
+   ],
+   "cau": 60000,
+   "rip": 85000,
+   "tg": [
+    "25~45k",
+    "25–45k"
+   ],
+   "tp": [
+    "연유 커피 3.5만",
+    "Condensed-milk coffee 35k"
+   ],
+   "si": 2
+  },
+  {
+   "id": "hcm-beer",
+   "c": "dining",
+   "ic": "beer",
+   "n": [
+    "로컬 맥주 1잔",
+    "Local beer"
+   ],
+   "s": [
+    "비어홀",
+    "Beer hall"
+   ],
+   "f": [
+    25000,
+    50000
+   ],
+   "cau": 70000,
+   "rip": 100000,
+   "tg": [
+    "2.5~5만",
+    "25–50k"
+   ],
+   "tp": [
+    "관광지 8만",
+    "Tourist bars 80k"
+   ],
+   "si": 2
+  },
+  {
+   "id": "hcm-rooftop",
+   "c": "dining",
+   "ic": "bar",
+   "n": [
+    "루프탑 칵테일",
+    "Rooftop cocktail"
+   ],
+   "s": [
+    "1잔",
+    "Per drink"
+   ],
+   "f": [
+    150000,
+    300000
+   ],
+   "cau": 380000,
+   "rip": 500000,
+   "tg": [
+    "15~30만",
+    "150–300k"
+   ],
+   "tp": [
+    "뷰 값 포함",
+    "You pay for the view"
+   ],
+   "si": 2
+  },
+  {
+   "id": "hcm-coffeebeans",
+   "c": "gift",
+   "ic": "coffee",
+   "n": [
+    "원두 250g",
+    "Coffee beans 250 g"
+   ],
+   "s": [
+    "카페·시장",
+    "Cafe / market"
+   ],
+   "f": [
+    80000,
+    150000
+   ],
+   "cau": 200000,
+   "rip": 280000,
+   "tg": [
+    "8~15만",
+    "80–150k"
+   ],
+   "tp": [
+    "분쇄 요청 가능",
+    "They can grind it"
+   ],
+   "si": 2
+  },
+  {
+   "id": "hcm-silk",
+   "c": "gift",
+   "ic": "shirt",
+   "n": [
+    "실크 스카프",
+    "Silk scarf"
+   ],
+   "s": [
+    "시장·상점",
+    "Market"
+   ],
+   "f": [
+    200000,
+    500000
+   ],
+   "cau": 700000,
+   "rip": 1000000,
+   "tg": [
+    "20~50만",
+    "200–500k"
+   ],
+   "tp": [
+    "광택·태그 확인",
+    "Check sheen and label"
+   ],
+   "si": 2
+  },
+  {
+   "id": "hcm-conical",
+   "c": "gift",
+   "ic": "shirt",
+   "n": [
+    "논라 1개",
+    "Conical hat"
+   ],
+   "s": [
+    "시장",
+    "Market"
+   ],
+   "f": [
+    50000,
+    100000
+   ],
+   "cau": 150000,
+   "rip": 220000,
+   "tg": [
+    "5~10만",
+    "50–100k"
+   ],
+   "tp": [
+    "관광지 15만",
+    "Tourist spots 150k"
+   ],
+   "si": 2
+  },
+  {
+   "id": "hcm-lacquer",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "칠기 소품",
+    "Lacquer box"
+   ],
+   "s": [
+    "공예점",
+    "Craft shops"
+   ],
+   "f": [
+    150000,
+    400000
+   ],
+   "cau": 550000,
+   "rip": 800000,
+   "tg": [
+    "15~40만",
+    "150–400k"
+   ],
+   "tp": [
+    "벤탄 2배",
+    "Ben Thanh doubles it"
+   ],
+   "si": 2
+  },
+  {
+   "id": "hcm-warmuseum",
+   "c": "ticket",
+   "ic": "museum",
+   "n": [
+    "전쟁기념관",
+    "War Remnants Museum"
+   ],
+   "s": [
+    "1인",
+    "Per person"
+   ],
+   "f": [
+    40000,
+    40000
+   ],
+   "cau": 60000,
+   "rip": 90000,
+   "tg": [
+    "정가 4만",
+    "40k fixed"
+   ],
+   "tp": [
+    "오전이 덜 붐빈다",
+    "Mornings are quieter"
+   ],
+   "si": 2
+  },
+  {
+   "id": "hcm-cuchi",
+   "c": "ticket",
+   "ic": "bus",
+   "n": [
+    "쿠치 터널 반일 투어",
+    "Cu Chi half-day tour"
+   ],
+   "s": [
+    "1인",
+    "Per person"
+   ],
+   "f": [
+    250000,
+    400000
+   ],
+   "cau": 500000,
+   "rip": 700000,
+   "tg": [
+    "25~40만",
+    "250–400k"
+   ],
+   "tp": [
+    "픽업·입장 포함 확인",
+    "Confirm pickup and entry"
+   ],
+   "si": 2
+  },
+  {
+   "id": "hcm-massage",
+   "c": "ticket",
+   "ic": "massage",
+   "n": [
+    "마사지 60분",
+    "Massage, 60 min"
+   ],
+   "s": [
+    "1군",
+    "District 1"
+   ],
+   "f": [
+    200000,
+    400000
+   ],
+   "cau": 550000,
+   "rip": 750000,
+   "tg": [
+    "20~40만",
+    "200–400k"
+   ],
+   "tp": [
+    "팁 5만",
+    "Tip about 50k"
+   ],
+   "si": 2
+  },
+  {
+   "id": "hcm-ben-thanh",
+   "c": "gift",
+   "ic": "market",
+   "n": [
+    "벤탄시장 과일",
+    "Ben Thanh market fruit"
+   ],
+   "s": [
+    "1kg, 외국인 가격",
+    "Per kg, tourist price"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "cau": 110000,
+   "rip": 160000,
+   "note": [
+    "부른 값의 2~3배",
+    "2–3× the local price"
+   ],
+   "tg": [
+    "시장 밖에서 사라",
+    "Buy outside the market"
+   ],
+   "tp": [
+    "로컬 시장이 절반",
+    "Local markets are half"
+   ],
+   "si": 2,
+   "scam": 1
+  }
+ ]
+}

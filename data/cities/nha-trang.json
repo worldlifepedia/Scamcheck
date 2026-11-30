@@ -1,0 +1,748 @@
+{
+ "id": "nhatrang",
+ "slug": "nha-trang",
+ "region": "asia",
+ "country": [
+  "베트남",
+  "Vietnam"
+ ],
+ "countrySlug": "vietnam",
+ "name": [
+  "나트랑",
+  "Nha Trang"
+ ],
+ "cur": "VND",
+ "sym": "₫",
+ "accent": "#22c1c3",
+ "lat": 12.2388,
+ "lng": 109.1967,
+ "warn": [
+  "깜란 공항 택시는 공식 게시 요금 30만동부터 — 80만동 요구는 바가지",
+  "Cam Ranh taxis post 300,000 dong; an 800,000 quote is overcharging"
+ ],
+ "safety": {
+  "level": "보통",
+  "note": [
+   "관광지 과청구와 오토바이 날치기가 중심. 야시장에서 잔돈을 안 주는 경우가 많다.",
+   "Overcharging and motorbike snatches. Night markets often short-change."
+  ],
+  "methods": [
+   {
+    "t": [
+     "공항 택시 정액",
+     "Airport flat quote"
+    ],
+    "h": [
+     "게시 요금 30만동인데 80만동 요구",
+     "300k posted, 800k asked"
+    ],
+    "f": [
+     "게시판 확인",
+     "Check the posted board"
+    ]
+   },
+   {
+    "t": [
+     "잔돈 안 줌",
+     "No change"
+    ],
+    "h": [
+     "큰 지폐 내면 잔돈을 안 준다",
+     "Hand a big note and get no change"
+    ],
+    "f": [
+     "잔돈 준비",
+     "Keep small notes"
+    ]
+   },
+   {
+    "t": [
+     "오토바이 날치기",
+     "Motorbike snatch"
+    ],
+    "h": [
+     "해변 도로에서 폰·가방",
+     "Phones and bags by the beach road"
+    ],
+    "f": [
+     "가방은 안쪽",
+     "Bag on the inside"
+    ]
+   }
+  ]
+ },
+ "offer": {
+  "loc": "Tôi trả %s đồng được không?",
+  "rom": "tôi trả %s đồng được không",
+  "ko": "%s동이면 살게요",
+  "en": "I will pay %s dong"
+ },
+ "phr": [
+  {
+   "id": "meter",
+   "loc": "Bật đồng hồ giúp tôi nhé",
+   "rom": "bật đồng hồ giúp tôi nhé",
+   "ko": "미터기 켜 주세요",
+   "en": "Please turn on the meter"
+  },
+  {
+   "id": "toomuch",
+   "loc": "Đắt quá",
+   "rom": "đắt quá",
+   "ko": "너무 비싸요",
+   "en": "That is too expensive"
+  },
+  {
+   "id": "cheap",
+   "loc": "Bớt một chút được không?",
+   "rom": "bớt một chút được không",
+   "ko": "조금 깎아 주세요",
+   "en": "Can you lower it?"
+  },
+  {
+   "id": "howmuch",
+   "loc": "Bao nhiêu tiền?",
+   "rom": "bao nhiêu tiền",
+   "ko": "얼마예요?",
+   "en": "How much?"
+  },
+  {
+   "id": "dcc",
+   "loc": "Tính bằng tiền Việt nhé",
+   "rom": "tính bằng tiền Việt nhé",
+   "ko": "동으로 결제해 주세요",
+   "en": "Charge me in dong"
+  },
+  {
+   "id": "no",
+   "loc": "Không, cảm ơn",
+   "rom": "không, cảm ơn",
+   "ko": "괜찮습니다",
+   "en": "No, thank you"
+  }
+ ],
+ "src": [
+  {
+   "t": "깜란 공항 공식 택시 요금",
+   "d": "2026.11",
+   "u": "https://www.camranh.aero/en/airport-guide/transport/parking"
+  },
+  {
+   "t": "깜란→나트랑 2026",
+   "d": "2026.11",
+   "u": "https://nhatrangnotes.com/en/cam-ranh-airport-to-nha-trang/"
+  },
+  {
+   "t": "나트랑 물가",
+   "d": "2026.11",
+   "u": "https://www.numbeo.com/cost-of-living/in/Nha-Trang"
+  },
+  {
+   "t": "GOV.UK 베트남",
+   "d": "2026.11",
+   "u": "https://www.gov.uk/foreign-travel-advice/vietnam/safety-and-security"
+  }
+ ],
+ "items": [
+  {
+   "id": "nha-airport",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "깜란 공항 → 시내",
+    "Cam Ranh Airport → city"
+   ],
+   "s": [
+    "약 35km, 45~60분",
+    "35 km, 45–60 min"
+   ],
+   "f": [
+    300000,
+    400000
+   ],
+   "cau": 600000,
+   "rip": 800000,
+   "note": [
+    "호객 800,000–1,200,000",
+    "Touts 800k–1.2m"
+   ],
+   "tg": [
+    "게시 30만동",
+    "Posted 300k"
+   ],
+   "tp": [
+    "T2 국제선 게시판 요금",
+    "Posted board at T2"
+   ],
+   "ph": [
+    "meter"
+   ],
+   "si": 0,
+   "top": 1
+  },
+  {
+   "id": "nha-airport-bus",
+   "c": "taxi",
+   "ic": "bus",
+   "n": [
+    "공항버스 18번",
+    "Airport bus 18"
+   ],
+   "s": [
+    "1인, 50~60분",
+    "Per person"
+   ],
+   "f": [
+    50000,
+    75000
+   ],
+   "cau": 100000,
+   "rip": 150000,
+   "tg": [
+    "5~7.5만동",
+    "50–75k"
+   ],
+   "tp": [
+    "VinBus 16-2는 5만동",
+    "VinBus 16-2 is 50k"
+   ],
+   "si": 1
+  },
+  {
+   "id": "nha-vinpearl",
+   "c": "taxi",
+   "ic": "boat",
+   "n": [
+    "빈펄 케이블카",
+    "Vinpearl cable car"
+   ],
+   "s": [
+    "왕복",
+    "Round trip"
+   ],
+   "f": [
+    300000,
+    400000
+   ],
+   "cau": 500000,
+   "rip": 650000,
+   "tg": [
+    "30~40만동",
+    "300–400k"
+   ],
+   "tp": [
+    "섬 입장권 별도",
+    "Island ticket separate"
+   ],
+   "si": 1
+  },
+  {
+   "id": "nha-honchong",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "시내 → 혼쫑",
+    "City → Hon Chong"
+   ],
+   "s": [
+    "약 5km",
+    "5 km"
+   ],
+   "f": [
+    60000,
+    90000
+   ],
+   "cau": 130000,
+   "rip": 180000,
+   "tg": [
+    "6~9만동",
+    "60–90k"
+   ],
+   "tp": [
+    "그랩이 정가",
+    "Grab is the fixed price"
+   ],
+   "ph": [
+    "meter"
+   ]
+  },
+  {
+   "id": "nha-bancan",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "반깐 1접시",
+    "Banh can"
+   ],
+   "s": [
+    "노점, 5~6개",
+    "Stalls"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "cau": 70000,
+   "rip": 95000,
+   "tg": [
+    "3~5만동",
+    "30–50k"
+   ],
+   "tp": [
+    "생선 소스에 찍어",
+    "Dip in fish sauce"
+   ],
+   "si": 2,
+   "top": 2
+  },
+  {
+   "id": "nha-bunchaca",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "분짜까 (생선 국수)",
+    "Bun cha ca"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local shops"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "cau": 80000,
+   "rip": 110000,
+   "tg": [
+    "4~6만동",
+    "40–60k"
+   ],
+   "tp": [
+    "나트랑 향토 음식",
+    "Nha Trang specialty"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nha-nemnuong",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "넴느엉 세트",
+    "Nem nuong set"
+   ],
+   "s": [
+    "2인, 직접 싸 먹기",
+    "For two"
+   ],
+   "f": [
+    80000,
+    140000
+   ],
+   "cau": 180000,
+   "rip": 250000,
+   "tg": [
+    "8~14만동",
+    "80–140k"
+   ],
+   "tp": [
+    "채소·라이스페이퍼 포함",
+    "Includes wraps"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nha-mango",
+   "c": "fruit",
+   "ic": "fruit",
+   "n": [
+    "망고 1kg",
+    "Mango, 1 kg"
+   ],
+   "s": [
+    "담시장·노점",
+    "Dam market"
+   ],
+   "f": [
+    25000,
+    45000
+   ],
+   "cau": 60000,
+   "rip": 90000,
+   "tg": [
+    "1kg 25~45k",
+    "25–45k/kg"
+   ],
+   "tp": [
+    "담시장이 로컬 가격",
+    "Dam market is local priced"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nha-banana",
+   "c": "fruit",
+   "ic": "fruit",
+   "n": [
+    "바나나 1kg",
+    "Bananas, 1 kg"
+   ],
+   "s": [
+    "시장",
+    "Market"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "cau": 35000,
+   "rip": 50000,
+   "tg": [
+    "1kg 15~25k",
+    "15–25k/kg"
+   ],
+   "tp": [
+    "한 송이 2만동",
+    "A bunch about 20k"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nha-dragon",
+   "c": "fruit",
+   "ic": "fruit",
+   "n": [
+    "용과 1kg",
+    "Dragon fruit, 1 kg"
+   ],
+   "s": [
+    "시장·마트",
+    "Market"
+   ],
+   "f": [
+    15000,
+    30000
+   ],
+   "cau": 40000,
+   "rip": 60000,
+   "tg": [
+    "1kg 15~30k",
+    "15–30k/kg"
+   ],
+   "tp": [
+    "붉은 속이 달다",
+    "Red flesh is sweeter"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nha-coconut",
+   "c": "fruit",
+   "ic": "fruit",
+   "n": [
+    "코코넛 1개",
+    "Fresh coconut"
+   ],
+   "s": [
+    "해변·노점",
+    "Beach stalls"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "cau": 35000,
+   "rip": 50000,
+   "tg": [
+    "15~25k",
+    "15–25k"
+   ],
+   "tp": [
+    "해변 3만동",
+    "Beach 30k"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nha-avocado",
+   "c": "fruit",
+   "ic": "coffee",
+   "n": [
+    "아보카도 스무디",
+    "Avocado smoothie"
+   ],
+   "s": [
+    "카페·노점",
+    "Cafes"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "cau": 55000,
+   "rip": 75000,
+   "tg": [
+    "25~40k",
+    "25–40k"
+   ],
+   "tp": [
+    "연유 넣으면 달다",
+    "With condensed milk it is sweet"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nha-seafood",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "야시장 해산물 1kg",
+    "Night-market seafood, 1 kg"
+   ],
+   "s": [
+    "1kg, 2인",
+    "Per kg"
+   ],
+   "f": [
+    200000,
+    350000
+   ],
+   "cau": 450000,
+   "rip": 600000,
+   "tg": [
+    "1kg 20~35만",
+    "200–350k/kg"
+   ],
+   "tp": [
+    "무게 달기 전 가격 확인",
+    "Confirm price before weighing"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nha-beer",
+   "c": "dining",
+   "ic": "beer",
+   "n": [
+    "로컬 맥주 1캔",
+    "Local beer can"
+   ],
+   "s": [
+    "편의점",
+    "Store"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "cau": 35000,
+   "rip": 50000,
+   "tg": [
+    "15~25k",
+    "15–25k"
+   ],
+   "tp": [
+    "바 3만동",
+    "Bars 30k"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nha-driedseafood",
+   "c": "gift",
+   "ic": "food",
+   "n": [
+    "건어물 500g",
+    "Dried seafood 500 g"
+   ],
+   "s": [
+    "담시장",
+    "Dam market"
+   ],
+   "f": [
+    150000,
+    300000
+   ],
+   "cau": 400000,
+   "rip": 550000,
+   "tg": [
+    "15~30만",
+    "150–300k"
+   ],
+   "tp": [
+    "밀봉 포장 요청",
+    "Ask for vacuum packing"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nha-conical",
+   "c": "gift",
+   "ic": "shirt",
+   "n": [
+    "논라 1개",
+    "Conical hat"
+   ],
+   "s": [
+    "시장·노점",
+    "Market"
+   ],
+   "f": [
+    50000,
+    100000
+   ],
+   "cau": 140000,
+   "rip": 200000,
+   "tg": [
+    "5~10만",
+    "50–100k"
+   ],
+   "tp": [
+    "관광지 15만",
+    "Tourist spots 150k"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nha-pearl",
+   "c": "gift",
+   "ic": "gem",
+   "n": [
+    "진주 목거리",
+    "Pearl necklace"
+   ],
+   "s": [
+    "진주 양식장·시장",
+    "Pearl farm"
+   ],
+   "f": [
+    300000,
+    800000
+   ],
+   "cau": 1200000,
+   "rip": 1800000,
+   "tg": [
+    "30~80만",
+    "300–800k"
+   ],
+   "tp": [
+    "감정서 요구, 진주는 문질러 확인",
+    "Ask for a certificate"
+   ],
+   "si": 2,
+   "scam": 1
+  },
+  {
+   "id": "nha-mudbath",
+   "c": "ticket",
+   "ic": "massage",
+   "n": [
+    "머드 온천 1회",
+    "Mud bath"
+   ],
+   "s": [
+    "1인, 2시간",
+    "Per person"
+   ],
+   "f": [
+    300000,
+    450000
+   ],
+   "cau": 550000,
+   "rip": 700000,
+   "tg": [
+    "30~45만",
+    "300–450k"
+   ],
+   "tp": [
+    "공식 사이트 예약이 싸다",
+    "Book on the official site"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nha-massage",
+   "c": "ticket",
+   "ic": "massage",
+   "n": [
+    "마사지 60분",
+    "Massage, 60 min"
+   ],
+   "s": [
+    "시내 스파",
+    "City spas"
+   ],
+   "f": [
+    200000,
+    350000
+   ],
+   "cau": 450000,
+   "rip": 600000,
+   "tg": [
+    "20~35만",
+    "200–350k"
+   ],
+   "tp": [
+    "팁 5만동",
+    "Tip about 50k"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nha-ponagar",
+   "c": "ticket",
+   "ic": "temple",
+   "n": [
+    "포나가르 탑 입장",
+    "Po Nagar towers"
+   ],
+   "s": [
+    "1인",
+    "Per person"
+   ],
+   "f": [
+    30000,
+    30000
+   ],
+   "cau": 50000,
+   "rip": 80000,
+   "tg": [
+    "정가 3만",
+    "30k fixed"
+   ],
+   "tp": [
+    "일찍 가면 덜 덥다",
+    "Go early"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nha-island",
+   "c": "ticket",
+   "ic": "boat",
+   "n": [
+    "섬 스노클링 투어",
+    "Island snorkeling tour"
+   ],
+   "s": [
+    "1인, 점심 포함",
+    "Per person"
+   ],
+   "f": [
+    500000,
+    900000
+   ],
+   "cau": 1100000,
+   "rip": 1500000,
+   "tg": [
+    "50~90만",
+    "500–900k"
+   ],
+   "tp": [
+    "장비·입장료 포함 확인",
+    "Confirm gear and fees"
+   ],
+   "si": 2
+  }
+ ]
+}
