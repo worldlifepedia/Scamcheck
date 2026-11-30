@@ -535,7 +535,7 @@
     if (kr) {
       cards = KR_GEAR.map(g => `<a class="gear-card" href="${g.u}" target="_blank" rel="sponsored noopener">
         <img class="gear-img" src="${g.img}" alt="${esc(g.n)}" loading="lazy" width="66" height="66">
-        <span class="gear-body"><span class="gear-brand">Coupang</span><b>${esc(g.n)}</b><em>${esc(g.d)}</em><span class="gear-price">${esc(g.p)} · ${esc(g.r)}</span></span>
+        <span class="gear-body"><span class="gear-brand">Coupang</span><b>${esc(g.n)}</b><em>${esc(g.d)}</em><span class="gear-meta"><span class="gear-price">${esc(g.p)}</span><span class="gear-rate">${esc(g.r)}</span></span></span>
         <span class="gear-cta coupang">${t("coupangSee")} →</span></a>`).join("");
     } else {
       cards = products.map(p => `<a class="gear-card" href="${AFF.amazon(p.asin)}" target="_blank" rel="sponsored noopener">
