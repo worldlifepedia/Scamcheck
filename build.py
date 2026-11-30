@@ -272,7 +272,7 @@ def merge_expand(c, rows):
 
 def metrics_of(c):
     """Three labelled reference prices per city — never a naked number on a card."""
-    want = [("air", "-airbus", ("공항→시내", "Airport to city"), (r"공항버스|airport bus|공항철도",)),
+    want = [("air", "-airbus", ("공항 버스·철도", "Airport bus / rail"), (r"공항버스|공항철도|airport bus|airport rail|aerobus|에어로버스|havaist|하바이스트|airport express",)),
             ("meal", "-meal", ("한 끼 식사", "One meal"), (r"로컬 한 끼|local meal",)),
             ("coffee", "-coffee", ("커피 한 잔", "Coffee"), (r"아메리카노|americano",))]
     out = []
@@ -411,8 +411,8 @@ def load():
         rows = [r for r in expand.get(raw["slug"], []) if r[1] != "mart"]
         for r in local2.get(raw["slug"], []):
             rows.append(list(r) + [1.55, 2.3] if len(r) == 15 else list(r))
-        raw = merge_expand(raw, rows)
-        c = merge_derived(merge_std(raw, std, prices), prices)
+        raw = merge_expand(merge_std(raw, std, prices), rows)
+        c = merge_derived(raw, prices)
         c["guide"] = guides.get(c["slug"], {})
         for it in c["items"]:
             it["im"] = img_for(it)
