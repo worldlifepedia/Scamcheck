@@ -412,6 +412,12 @@
   }
   function go(hash) { hideMapPop(); location.hash = hash; }
   function showView(v) {
+    // a route change ends whatever overlay was open: no sheet, big card or search
+    // may stay on top of the city the hash just moved to
+    if (document.body.classList.contains("locked")) {
+      $("#sheetWrap").hidden = true; $("#searchWrap").hidden = true; $("#showCard").hidden = true;
+      document.body.classList.remove("locked", "sheet-open");
+    }
     $("#view-home").hidden = v !== "home";
     $("#view-city").hidden = v !== "city";
     document.body.classList.toggle("in-city", v === "city");
