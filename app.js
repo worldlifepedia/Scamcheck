@@ -1113,23 +1113,31 @@
   let dragMoved = false;
   (function mapEvents() {
     const wrap = $("#mapWrap"), svg = $("#worldmap");
-    let dragging = false, sx = 0, sy = 0, ox = 0, oy = 0, pinch = null;
-    const toSvg = (e) => { const r = svg.getBoundingClientRect(); return { x: (e.clientX - r.left) / r.width * MAP.w, y: (e.clientY - r.top) / r.height * MAP.h }; };
+    let dragging = false, captured = false, sx = 0, sy = 0, ox = 0, oy = 0, pinch = null;
+    // Capture the pointer only once a drag actually starts — capturing on press makes the
+    // browser retarget the click to the <svg>, so pin taps never reach their own handler.
     svg.addEventListener("pointerdown", (e) => {
       cancelAnimationFrame(mapAnim); mapAnim = 0;
-      dragging = true; dragMoved = false; sx = e.clientX; sy = e.clientY; ox = mx; oy = my;
-      svg.setPointerCapture(e.pointerId);
+      dragging = true; captured = false; dragMoved = false; sx = e.clientX; sy = e.clientY; ox = mx; oy = my;
     });
     svg.addEventListener("click", (e) => { if (!dragMoved && !e.target.closest(".pin")) hideMapPop(); });
     svg.addEventListener("pointermove", (e) => {
       if (!dragging) return;
+      if (!captured) {
+        if (Math.abs(e.clientX - sx) + Math.abs(e.clientY - sy) <= 6) return;
+        dragMoved = true;
+        try { svg.setPointerCapture(e.pointerId); captured = true; } catch (_) { }
+      }
       const r = svg.getBoundingClientRect();
       const dx = (e.clientX - sx) / r.width * MAP.w, dy = (e.clientY - sy) / r.height * MAP.h;
-      if (Math.abs(e.clientX - sx) + Math.abs(e.clientY - sy) > 6) dragMoved = true;
       mx = ox + dx; my = oy + dy; clampMap(); applyMap();
     });
-    svg.addEventListener("pointerup", () => { dragging = false; });
-    svg.addEventListener("pointercancel", () => { dragging = false; });
+    const endDrag = (e) => {
+      if (captured && e && e.pointerId != null) { try { svg.releasePointerCapture(e.pointerId); } catch (_) { } }
+      dragging = false; captured = false;
+    };
+    svg.addEventListener("pointerup", endDrag);
+    svg.addEventListener("pointercancel", endDrag);
     svg.addEventListener("wheel", (e) => {
       e.preventDefault();
       zoomAt(e.clientX, e.clientY, e.deltaY < 0 ? 1.18 : 1 / 1.18);
