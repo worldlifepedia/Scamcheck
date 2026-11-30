@@ -1,0 +1,16 @@
+[
+["슬라이스 피자","Pizza slice","s",4,6],
+["베이글 앤 크림치즈","Bagel and cream cheese","s",4,8],
+["핫도그","Hot dog","s",3,6],
+["할랄 푸드 카트","Halal cart platter","s",10,16],
+["딤섬 4개","Dim sum, 4","s",8,14],
+["코니 아일랜드","Coney Island","t",0,0,"1인|Per person","무료","Free"],
+["스태튼 아일랜드 페리","Staten Island ferry","u",0,0,"1회|One ride","무료","Free"],
+["브로드웨이 러시","Broadway rush ticket","t",45,90,"1인|Per person",""],
+["메트 미술관","The Met","t",30,30,"1인|Per person",""],
+["자유의 여신상 페리","Statue ferry","t",25,30,"1인|Per person",""],
+["첼시 마켓","Chelsea Market","t",0,0,"1인|Per person","무료","Free"],
+["브루클린 브리지 도보","Brooklyn Bridge walk","t",0,0,"1인|Per person","무료","Free"],
+["옴니버스 버스","Omny bus ride","u",2.9,2.9,"1회|One ride",""],
+["NYC 페리","NYC Ferry","u",4,4,"1회|One ride",""]
+]

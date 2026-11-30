@@ -969,7 +969,7 @@
           <div class="g-labels"><span>0</span><span class="gl-fair">${t("fair")} ${esc(money(it.f[1], sym, cur))}</span><span class="gl-rip">${t("ripShort")} ${esc(money(it.rip, sym, cur))}</span></div>
         </div>
         <div class="verdict" id="verdict"><span class="v-chip">—</span><span class="v-main">${t("verdictIdle")}</span><span class="v-sub"></span></div>
-        <div class="judge-meta">${state.lang === "ko" ? `정상 ${esc(range(it, city))} · ${esc(money(it.f[1], sym, cur))} 넘으면 비쌈` : `Fair ${esc(range(it, city))} · above ${esc(money(it.f[1], sym, cur))} is too much`}</div>
+        <div class="judge-meta">${state.lang === "ko" ? `정상 ${esc(range(it, city))}` : `Fair ${esc(range(it, city))}`}</div>
         <button class="flash-btn" id="showJudge"><svg class="fb-ico"><use href="#i-chat"/></svg>${t("showVendor")}</button>
       </div>` : `<div class="fixed-price">
         <div class="fp-head"><span class="fp-badge">${t("fixedBadge")}</span><span>${it.vl ? esc(venueLabel(it.vl)) : esc(catLabel(it.c))}</span></div>
@@ -1068,8 +1068,10 @@
       const m = map[kind];
       vd.querySelector(".v-chip").textContent = m[0];
       vd.querySelector(".v-main").textContent = m[2];
-      const gap = kind === "fair" ? "" : (v - it.f[1]);
-      vd.querySelector(".v-sub").textContent = kind === "fair" ? "" : (state.lang === "ko" ? `정상 상한 ${m[3]} · ${fmtNum(gap, city.cur)} ${city.cur} 차이` : `Fair top ${m[3]} · ${fmtNum(gap, city.cur)} ${city.cur} over`);
+      const gap = kind === "fair" ? 0 : Math.max(0, v - it.f[1]);
+      vd.querySelector(".v-sub").textContent = kind === "fair" ? "" : (state.lang === "ko"
+        ? (kind === "nego" ? `${esc(money(gap, city.sym, city.cur))}만 깎으면 정상` : `정상 상한 ${esc(m[3])} · ${esc(money(gap, city.sym, city.cur))} 더 부름`)
+        : (kind === "nego" ? `${money(gap, city.sym, city.cur)} less and it is fair` : `Fair top ${m[3]} · ${money(gap, city.sym, city.cur)} over`));
     }
   }
 

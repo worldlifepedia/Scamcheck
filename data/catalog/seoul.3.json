@@ -1,0 +1,14 @@
+[
+["컵밥","Cup rice","s",3500,5500],
+["냉면 1그릇","Naengmyeon","r",9000,14000],
+["감자탕 1인","Gamjatang","r",10000,15000],
+["칼국수 1그릇","Kalguksu","r",8000,12000],
+["호떡 1개","Hotteok","s",1500,2500],
+["토스트 1개","Korean toast","s",3500,6000],
+["편의점 삼각김밥","Triangle kimbap","s",1500,2500],
+["고궁 통합권","Palace pass","t",10000,10000,"1인|Per person",""],
+["한강 자전거","Han river bike","u",3000,6000,"1시간|1 hour",""],
+["뮤지컬 명동","Myeongdong musical","t",60000,120000,"1인|Per person",""],
+["서울시티패스","Seoul City Pass","u",15000,25000,"1일|Per day",""],
+["찜질방","Jjimjilbang","k",12000,18000,"1인|Per person",""]
+]

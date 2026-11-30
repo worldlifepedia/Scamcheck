@@ -1,0 +1,16 @@
+[
+["카락 차이","Karak chai","c",5,10],
+["루카이마트","Luqaimat","s",15,30],
+["맥부스","Machboos","r",45,80],
+["낙타 우유","Camel milk","c",10,20],
+["아브라 보트","Abra ride","u",2,3,"1회|One ride",""],
+["부르즈 할리파","Burj Khalifa","t",169,300,"1인|Per person",""],
+["사막 사파리","Desert safari","k",150,300,"1인|Per person",""],
+["마리나 크루즈","Marina cruise","k",100,200,"1시간|1 hour",""],
+["미래 박물관","Museum of the Future","t",145,200,"1인|Per person",""],
+["글로벌 빌리지","Global Village","t",30,50,"1인|Per person",""],
+["금 시장 1g","Gold souk, 1 g","q",320,360,"1g|Per gram",""],
+["아랍어 서예 액자","Arabic calligraphy","q",80,250],
+["데즈 아프리카 수족관","Dubai Aquarium","t",120,180,"1인|Per person",""],
+["케밥 플래터","Kebab platter","r",40,70]
+]
