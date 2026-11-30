@@ -63,6 +63,51 @@ DERIVED2 = [
     ("nighttaxi", "taxi", "taxi", ["심야 택시 3km", "Late-night taxi, 3 km"], ["22시 이후", "After 22:00"], 1.15, 1.5, ["할증 포함", "Surcharge included"], ["미터 할증은 1회만", "One surcharge only"], "short2"),
 ]
 
+# Measured 2026 shelf prices for the long-tail derived items (v3.3).
+# The multiplier derivation anchors on the 500ml water high price, which is a
+# convenience-store price in EUR/JPY, so small goods came out 1.5-3x too high there.
+FIX = {
+    ("bangkok", "energy"): (18, 35), ("bangkok", "soymilk"): (12, 22),
+    ("bangkok", "painkiller"): (30, 70), ("bangkok", "mask"): (30, 60),
+    ("bangkok", "locker"): (100, 200),
+    ("da-nang", "energy"): (10000, 20000), ("da-nang", "soymilk"): (8000, 15000),
+    ("da-nang", "painkiller"): (20000, 50000), ("da-nang", "mask"): (20000, 40000),
+    ("da-nang", "sanitizer"): (20000, 40000), ("da-nang", "tissue"): (15000, 30000),
+    ("da-nang", "wipes"): (12000, 24000), ("da-nang", "icecream"): (10000, 20000),
+    ("da-nang", "locker"): (50000, 100000), ("da-nang", "aircoffee"): (35000, 55000),
+    ("tokyo", "energy"): (190, 300), ("tokyo", "soymilk"): (90, 160),
+    ("tokyo", "painkiller"): (600, 1100), ("tokyo", "mask"): (300, 600),
+    ("tokyo", "tissue"): (330, 550), ("tokyo", "wipes"): (220, 400),
+    ("tokyo", "sanitizer"): (400, 650), ("tokyo", "chocolate"): (160, 280),
+    ("tokyo", "adapter"): (1000, 1800), ("tokyo", "locker"): (400, 800),
+    ("tokyo", "aircoffee"): (550, 750), ("tokyo", "icecoffee"): (150, 280),
+    ("paris", "energy"): (1.5, 2.6), ("paris", "soymilk"): (1.2, 2.2),
+    ("paris", "painkiller"): (3.5, 7), ("paris", "mask"): (4, 8),
+    ("paris", "tissue"): (3.5, 6.5), ("paris", "wipes"): (2.5, 4.5),
+    ("paris", "sanitizer"): (2.5, 5), ("paris", "chocolate"): (1.5, 3.2),
+    ("paris", "adapter"): (10, 20), ("paris", "icecream"): (2.5, 4.5),
+    ("paris", "locker"): (5.5, 9.5), ("paris", "aircoffee"): (4.5, 6.5),
+    ("paris", "icecoffee"): (2.5, 4),
+    ("barcelona", "energy"): (1.5, 2.6), ("barcelona", "soymilk"): (1.2, 2.0),
+    ("barcelona", "painkiller"): (2.5, 5), ("barcelona", "mask"): (3, 6),
+    ("barcelona", "tissue"): (2.5, 4.5), ("barcelona", "wipes"): (2, 3.5),
+    ("barcelona", "sanitizer"): (2.5, 4.5), ("barcelona", "chocolate"): (1.5, 2.8),
+    ("barcelona", "adapter"): (8, 15), ("barcelona", "icecream"): (2.2, 3.8),
+    ("barcelona", "locker"): (5.5, 9.5), ("barcelona", "aircoffee"): (3, 4.5),
+}
+
+
+def derived_price(c, key, lo, hi):
+    """Measured override first, then currency rounding of the multiplier value."""
+    fix = FIX.get((c["slug"], key))
+    if fix: return fix
+    if c["cur"] in ("EUR", "USD", "GBP", "SGD", "MAD", "AED", "TRY", "MXN"):
+        return round(lo, 1), round(hi, 1)
+    if c["cur"] in ("VND", "IDR", "KRW", "JPY", "HUF", "EGP", "INR", "CZK", "TWD"):
+        return round(lo / 10) * 10, round(hi / 10) * 10
+    return round(lo), round(hi)
+
+
 def merge_derived(c, prices):
     pr = prices.get(c["slug"], {})
     base = (pr.get("water") or [0, 0])[1]
@@ -71,26 +116,14 @@ def merge_derived(c, prices):
         if iid in {i['id'] for i in c['items']} or dup(c, k): continue
         b = (pr.get(src) or [0, 0])[1]
         if not b: continue
-        lo, hi = b * fl, b * fh
-        if c["cur"] in ("EUR", "USD", "GBP", "SGD", "MAD", "AED", "TRY", "MXN"):
-            lo, hi = round(lo, 1), round(hi, 1)
-        elif c["cur"] in ("VND", "IDR", "KRW", "JPY", "HUF", "EGP", "INR", "CZK", "TWD"):
-            lo, hi = round(lo / 10) * 10, round(hi / 10) * 10
-        else:
-            lo, hi = round(lo), round(hi)
+        lo, hi = derived_price(c, k, b * fl, b * fh)
         c["items"].append({"id": iid, "c": cat, "ic": ic, "n": n, "s": s, "f": [lo, hi], "cau": round(hi * 1.7, 1), "rip": round(hi * 2.3, 1), "tg": tg, "tp": tp, "ph": [], "si": 0, "std": 1})
     if not base: return c
     have = {i["id"] for i in c["items"]}
     for k, cat, ic, n, s, fl, fh, tg, tp in DERIVED:
         iid = f"{c['slug']}-{k}"
         if iid in have or dup(c, k): continue
-        lo, hi = base * fl, base * fh
-        if c["cur"] in ("EUR", "USD", "GBP", "SGD", "MAD", "AED", "TRY", "MXN"):
-            lo, hi = round(lo, 1), round(hi, 1)
-        elif c["cur"] in ("VND", "IDR", "KRW", "JPY", "HUF", "EGP", "INR", "CZK", "TWD"):
-            lo, hi = round(lo / 10) * 10, round(hi / 10) * 10
-        else:
-            lo, hi = round(lo), round(hi)
+        lo, hi = derived_price(c, k, base * fl, base * fh)
         c["items"].append({"id": iid, "c": cat, "ic": ic, "n": n, "s": s, "f": [lo, hi], "cau": round(hi * 2.0, 1), "rip": round(hi * 2.7, 1), "tg": tg, "tp": tp, "ph": [], "si": 0, "std": 1})
     return c
 
