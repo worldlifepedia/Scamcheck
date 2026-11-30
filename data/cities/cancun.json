@@ -2,7 +2,7 @@
 "id":"cancun","slug":"cancun","region":"americas","country":["멕시코","Mexico"],"countrySlug":"mexico",
 "name":["칸쿤","Cancún"],"cur":"MXN","sym":"MX$","accent":"#2a9d8f","lat":21.1619,"lng":-86.8515,
 "warn":["공항 택시는 존별 정액, 카운터에서 선불 — 밖에서 흥정 금지","Airport taxis are zone-priced and prepaid at the counter — never haggle outside"],
-"safety":{"level":"보통","note":["관광지 과청구와 젯스키·렌터카 보증금 분쟁. 밤에는 5th Ave 중심으로.","Overcharging and jetski/rental deposit disputes. Stay on 5th Ave at night."],
+"safety":{"level":"보통","note":["관광지 바가지와 젯스키·렌터카 보증금 분쟁. 밤에는 5th Ave 중심으로.","Overcharging and jetski/rental deposit disputes. Stay on 5th Ave at night."],
 "methods":[
 {"t":["공항 택시 흥정","Airport taxi haggle"],"h":["1,200~1,700페소 요구","Asks 1,200–1,700 pesos"],"f":["카운터 정액","Prepay at the counter"]},
 {"t":["젯스키 보증금","Jetski deposit"],"h":["수리비 수백 달러","Hundreds of dollars for damage"],"f":["4면 영상","Film all sides"]},

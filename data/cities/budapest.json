@@ -2,9 +2,9 @@
 "id":"budapest","slug":"budapest","region":"europe","country":["헝가리","Hungary"],"countrySlug":"hungary",
 "name":["부다페스트","Budapest"],"cur":"HUF","sym":"Ft","accent":"#9b8cff","lat":47.4979,"lng":19.0402,
 "warn":["포린트 자릿수를 속인다 — 계산서의 0 개수를 세라","Forint zeroes get confused — count them on the bill"],
-"safety":{"level":"보통","note":["관광지 소매치기와 택시 과청구. 밤에는 루인바 주변에서 지갑 조심.","Pickpockets at sights and taxi overcharging. Watch wallets near ruin bars."],
+"safety":{"level":"보통","note":["관광지 소매치기와 택시 바가지. 밤에는 루인바 주변에서 지갑 조심.","Pickpockets at sights and taxi overcharging. Watch wallets near ruin bars."],
 "methods":[
-{"t":["택시 과청구","Taxi overcharge"],"h":["정액 30,000Ft 요구","Asks a flat 30,000"],"f":["Főtaxi·Bolt 미터","Főtaxi or Bolt meter"]},
+{"t":["택시 바가지","Taxi overcharge"],"h":["정액 30,000Ft 요구","Asks a flat 30,000"],"f":["Főtaxi·Bolt 미터","Főtaxi or Bolt meter"]},
 {"t":["자릿수 속임","Zero trick"],"h":["10,000을 100,000으로","10,000 becomes 100,000"],"f":["0 개수 세기","Count the zeroes"]},
 {"t":["환전 마진","Exchange margin"],"h":["“0% 수수료”에 나쁜 환율","“0% fee” with a bad rate"],"f":["공식 환전소","Official exchange"]}]},
 "offer":{"loc":"%s forintért megveszem","rom":"%s forintért megveszem","ko":"%s포린트면 살게요","en":"I will pay %s forint"},

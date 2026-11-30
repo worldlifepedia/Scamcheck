@@ -2,7 +2,7 @@
 "id":"hanoi","slug":"hanoi","region":"asia","country":["베트남","Vietnam"],"countrySlug":"vietnam",
 "name":["하노이","Hanoi"],"cur":"VND","sym":"₫","accent":"#ffa94d","lat":21.0278,"lng":105.8342,
 "warn":["공항 “택시” 호객은 3배 — 그랩·86번 버스만","Airport taxi touts charge triple — use Grab or bus 86"],
-"safety":{"level":"보통","note":["폭력은 드물고 대부분 몇 달러 과청구. 오토바이 가방 낚아채기 주의.","Mostly a few dollars of overcharging. Watch motorbike bag snatches."],
+"safety":{"level":"보통","note":["폭력은 드물고 대부분 몇 달러 바가지. 오토바이 가방 낚아채기 주의.","Mostly a few dollars of overcharging. Watch motorbike bag snatches."],
 "methods":[
 {"t":["공항 택시 호객","Airport tout"],"h":["정액 3배, 고속 미터","Triple flat, fast meter"],"f":["그랩·86번 버스","Grab or bus 86"]},
 {"t":["지폐 바꿔치기","Note swap"],"h":["500k를 20k로 바꿔 셈","Swaps 500k for 20k"],"f":["소리 내어 세기","Count aloud"]},
