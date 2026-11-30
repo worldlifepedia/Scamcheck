@@ -365,7 +365,7 @@
   function renderBody() {
     const main = $("main");
     const keepHead = $("#cityHead"), keepJudge = $("#judge");
-    main.querySelectorAll(".dyn").forEach(n => n.remove());
+    main.querySelectorAll(".block").forEach(n => n.remove());
 
     if (state.q) {
       const s = renderSearchResults(state.q); s.classList.add("dyn");
