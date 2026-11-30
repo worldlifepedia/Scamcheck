@@ -97,8 +97,8 @@ window.FP_DATA = {
           src:[{t:"국토교통국",d:"2026.04.20",u:"https://taxifare.org/jp/tokyo/"}],seed:[{d:"2026.11",p:500,v:"fair"}]},
         {id:"tyo-tsukiji",cat:"local",top:2,icon:"food",name:"츠키지 해산물덮밥",sub:"장외시장",cmp:"meal",fair:[1500,3000],caution:4500,rip:6000,ripNote:"우니덮밥 22,000",tag:"3,000 상한",tip:"골목 카운터가 싸고 좋다",
           src:[{t:"현지 취재",d:"2025.12.24",u:"https://soranews24.com/2025/12/24/disillusionment-at-tsukijis-tourist-target-prices-led-us-to-a-great-ramen-restaurant-in-tokyo/"}],seed:[{d:"2025.12",p:2400,v:"fair"}]},
-        {id:"tyo-coffee",cat:"basic",icon:"coffee",name:"카페 커피",sub:"레귤러",cmp:"coffee",fair:[400,550],caution:700,rip:1000,ripNote:"관광지 900",tag:"400~550엔",tip:"체인 400, 관광지 700+",
-          src:[{t:"Numbeo 2026.11",d:"2026.11",u:"https://www.numbeo.com/cost-of-living/in/Tokyo"}],seed:[{d:"2026.11",p:464,v:"fair"}]}
+        {id:"tyo-coffee",cat:"basic",icon:"coffee",name:"카페 커피",sub:"레귤러",cmp:"coffee",fair:[400,600],caution:750,rip:1000,ripNote:"관광지 900",tag:"400~600엔",tip:"체인 400, 관광지 750+",
+          src:[{t:"Numbeo 2026.11",d:"2026.11",u:"https://www.numbeo.com/cost-of-living/in/Tokyo"}],seed:[{d:"2026.11",p:500,v:"fair"}]}
       ]},
 
     { id:"osaka", region:"asia", name:"오사카", en:"Osaka", flag:"JP", cur:"JPY", sym:"¥", accent:"#ff8fab",
