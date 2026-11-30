@@ -869,3 +869,101 @@ body.locked .quickbar,body.sheet-open .quickbar{display:none}
 
 /* saved confirmation never covers the input: it sits at the top of the screen */
 .toast{top:calc(10px + var(--safe-t));bottom:auto;max-width:calc(100vw - 28px);text-align:center;font-weight:750}
+
+/* ===== v7.5 — the first screen fits, and a number becomes a card in one tap ===== */
+
+/* Country marks are a two-letter badge, not an emoji flag: Android, Windows and
+   desktop Chrome render 🇰🇷 as a boxed "KR", which looked like a bug on the one
+   line that tells you what the prices are compared against. */
+.cflag{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:17px;padding:0 4px;border-radius:5px;background:#101828;color:#fff;font-style:normal;font-size:9.5px;font-weight:850;letter-spacing:.04em;line-height:1;flex:0 0 auto}
+.pill .cflag{height:16px;min-width:24px;font-size:9px}
+.hr-flag{display:inline-flex;flex:0 0 auto}
+.home-row .hr-flag .cflag{height:18px;min-width:28px;font-size:10px}
+
+/* city header: back · name · my-country pill (the dead 44px spacer is gone) */
+.city-top-gap{display:none!important}
+.city-home-pill{min-height:38px;padding:0 9px;gap:5px;font-size:12px;flex:0 0 auto}
+
+/* home hero on one line up top: the badge on the left, the counts on the right */
+.hero-top{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:20px}
+.hero-facts{margin:0;flex:1 1 auto;min-width:0;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:10px;font-weight:650;color:#98A2B3}
+.hero-facts b{color:var(--ink2)}
+
+/* show cards: ten lines in two places — the table, then the street */
+.show-group{display:flex;align-items:center;gap:6px;margin:12px 2px 6px;font-size:11px;font-weight:850;color:#667085;letter-spacing:-.1px}
+.show-group:first-of-type{margin-top:10px}
+.show-group i{font-style:normal;background:#EEF1F5;border-radius:99px;padding:1px 6px;font-size:9.5px;font-weight:800;color:#667085}
+.show-list{gap:6px}
+.show-row{padding:9px 12px;border-radius:12px}
+.show-row .sr-txt b{font-size:17px}
+.show-row .sr-loc{font-size:15px;line-height:1.4}
+.show-row .sr-txt em{font-size:10px;font-weight:600;color:#98A2B3}
+
+/* the verdict's result line becomes the next action */
+.offer-slot{margin-top:10px}
+.offer-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 11px;box-shadow:var(--shadow-sm)}
+.oc-head{display:flex;align-items:baseline;gap:6px;font-size:11px;font-weight:800;color:var(--ink2)}
+.oc-head b{font-size:18px;color:var(--brand-dark);letter-spacing:-.4px;margin-left:auto;font-variant-numeric:tabular-nums}
+.oc-head em{font-style:normal;font-size:10px;color:#B45309;font-weight:700;white-space:nowrap}
+.oc-sub{font-size:10.5px;color:var(--muted);margin-top:1px}
+.offer-btn{margin-top:8px;width:100%;min-height:46px;border-radius:12px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;padding:6px 10px}
+.offer-btn span{font-size:13px;font-weight:850;letter-spacing:-.25px}
+.offer-btn em{font-style:normal;font-size:10px;font-weight:600;opacity:.72}
+.offer-btn:active{transform:scale(.995)}
+
+/* DCC: the card line is on screen before the numbers are typed */
+.flash-btn.dcc-flash{flex-direction:column;gap:0;min-height:50px;margin-top:9px;margin-bottom:9px}
+.dcc-flash .fb-t{font-size:12.5px;font-weight:850;letter-spacing:-.2px}
+.dcc-flash em{font-style:normal;font-size:10px;font-weight:600;opacity:.72}
+
+@media(max-width:640px){
+  /* the section's own subtitle repeated the hero line; the title alone carries it */
+  .picker-title p{display:none}
+  .picker-head{padding-bottom:6px}
+}
+
+/* ---- phones: 375x812 is the screen the brief measures ---- */
+@media(max-width:899px){
+  .city-top{padding:max(2px,var(--safe-t)) 0 2px}
+  /* photo 142px, metrics, one quiet baseline line, then the first price rows */
+  .city-hero{height:142px;border-radius:18px}
+  .city-hero-body{bottom:10px;gap:6px}
+  .city-hero-body h1{font-size:22px;letter-spacing:-.6px}
+  .city-hero .city-en{font-size:11px}
+  .city-hero .city-cur{font-size:9.5px;padding:2px 7px}
+  .city-metrics{margin-top:8px;gap:6px}
+  .city-metric{padding:6px 8px 5px;border-radius:12px}
+  .city-metric b{font-size:12px}
+  .city-metric em{font-size:9px}
+  .city-warn{margin-top:6px;padding:6px 9px;font-size:11px;line-height:1.32;border-radius:11px}
+  .city-warn svg{width:14px;height:14px}
+
+  /* the baseline line replaces the 44px card that used to push the list down */
+  .homebar{margin-top:5px;padding:0 2px;min-height:18px;background:none;border:0;box-shadow:none;gap:6px;flex-wrap:nowrap;overflow:hidden;font-size:10px;color:var(--muted)}
+  .homebar .hb-flag{display:none}
+  .homebar .cflag{height:15px;min-width:22px;font-size:8.5px}
+  .homebar .hb-t{font-size:10px;font-weight:800;color:var(--ink2);white-space:nowrap}
+  .homebar .hb-v{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:10px;color:#667085}
+  .homebar .hb-fx{margin-left:0;font-size:8.5px;padding:1px 4px;border-radius:4px;background:#EEF1F5;color:#667085;white-space:nowrap}
+
+  .city-sticky{top:44px;margin-top:6px;padding:5px 14px 6px}
+  .city-search{height:40px}
+  .city-search input{height:38px}
+  .chips.scroll{margin-top:5px;min-height:40px;padding-bottom:2px}
+  .city-body{padding-top:8px}
+  .sec{margin-top:12px}
+  .sec-head{min-height:30px;padding:0 2px 5px}
+  .row{min-height:62px;padding:7px 11px}
+
+  /* home: one line of copy, one compact fact line, search higher up */
+  .hero{padding:4px 2px 10px}
+  .hero-kicker{font-size:10.5px;padding:3px 8px;white-space:nowrap;flex:0 0 auto}
+  .hero h1{margin-top:5px;font-size:clamp(25px,7.2vw,40px)}
+  .hero p{margin-top:4px;font-size:13px;line-height:1.45;max-width:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .hero-facts{margin-top:0}
+  .searchbar{margin-top:10px;min-height:48px;font-size:14.5px}
+}
+
+/* static city pages: the ten show-card lines sit in the same two groups as the app */
+.d-pgroup{font-size:12px;font-weight:850;color:#667085;margin:14px 0 6px;letter-spacing:-.1px}
+.d-pgroup:first-child{margin-top:10px}

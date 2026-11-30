@@ -1,8 +1,8 @@
-/* ScamCheck v7.3 service worker
+/* ScamCheck v7.5 service worker
    Network-first for HTML / JS / CSS / JSON so a new deploy is visible on the next open,
    cache-first only for images and fonts. skipWaiting + clients.claim so the phone swaps
    to the new version immediately. */
-const V = "sc-v7-3";
+const V = "sc-v7-5";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "store.js", "data.js", "map.js",
   "manifest.json", "favicon.svg", "data/citylist.json", "data/search.json",
   "fonts/NotoSansThai-subset.woff2"];

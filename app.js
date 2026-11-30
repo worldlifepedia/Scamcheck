@@ -21,8 +21,8 @@
     ko: {
       kicker: "2026 여행지 물가 · 바가지 판정",
       heroTitle: "부른 값, 정상일까?",
-      heroSub: "공항 교통부터 야시장 망고 한 봉지까지, 2026년 정상 가격을 바로 보여드립니다. 숫자만 넣으면 3초에 답해요.",
-      facts: (n, c) => `<b>${c}개 도시</b> · <b>${n.toLocaleString("ko-KR")}개 품목</b> · 2026년 12월 기준`,
+      heroSub: "공항 택시부터 야시장 망고까지, 정상가 3초 판정",
+      facts: (n, c) => `${c}개 도시 · ${n.toLocaleString("ko-KR")}개 품목`,
       searchPh: "도시·음식 검색 (예: 방콕 망고)",
       pickTitle: "어디로 가세요?",
       pickSub: "도시를 고르면 공항 교통·한 끼·커피 시세부터 보여드립니다",
@@ -30,6 +30,7 @@
       qbSearchAria: "도시·품목 검색 열기", qbCardAria: "카드 결제 계산기 열기", qbOfflineAria: "오프라인 저장 열기",
       qbGuideAria: "이 도시 여행 가이드 열기", qbScamAria: "이 도시 바가지 품목만 보기",
       priceNote: "가격은 2026년 공개 요금표와 현지 물가 자료를 교차한 범위입니다. 판정은 협상의 근거로 쓰세요.",
+      baseLine: "기준", baseCoffee: "커피", baseMeal: "한 끼", baseAirport: "공항→시내", baseFxLive: "실시간 환율", baseFxBase: "기준 환율",
       allCities: "도시 전체",
       mapOpen: "지도", mapClose: "목록",
       mapHint: "도시를 눌러 보기 · 두 손가락으로 확대",
@@ -123,9 +124,13 @@
       guideNote: "2026년 12월 확인 기준입니다. 규정·요금은 바뀔 수 있으니 출발 전 공식 사이트에서 한 번 더 확인하세요.",
       guideEmpty: "이 항목은 준비 중입니다.",
       fixedBadge: "정찰제 · 메뉴판 가격", fixedNote: "부르는 값이 아니라 메뉴·정찰 가격입니다. 아래 팁과 주문 문장만 확인하세요.",
-      showTitle: "현장 쇼카드", showSub: "주문·응급 — 화면을 크게 띄워 그대로 보여주세요",
-      showTabOrder: "식당 주문", showTabHelp: "응급·연락", showJump: "현장 쇼카드 · 주문·응급",
-      orderHint: "식당·노점에서 이 카드를 눌러 크게 보여주세요",
+      showTitle: "현장 쇼카드", showSub: "주문·가격·응급 쇼카드",
+      showTabOrder: "주문·요청", showTabHelp: "응급·연락", showJump: "현장 쇼카드 · 주문·응급",
+      showGroupOrder: "식당·주문", showGroupAsk: "가격·택시·안내",
+      orderHint: "카드를 누르면 한 문장씩 크게 열립니다",
+      offerTitle: "되제안 가격", offerSub: "정상 상한 — 이 가격이면 정상",
+      offerBtn: (m) => `${m}에 해 주세요 — 크게 보여주기`,
+      dccBig: "원화 말고 현지 통화로 결제해 주세요", dccBigShow: "크게 보여주기",
       emgTitle: "응급 번호", emgHint: "탭하면 바로 걸립니다", consular: "영사콜센터 (24시간)",
       hotelTitle: "내 숙소 메모", hotelPh: "숙소 이름·주소 — 택시·경찰에 보여줄 메모", hotelSave: "저장", hotelSaved: "저장했습니다",
       hotelOffline: "이 기기에만 저장됩니다", showBigHint: "이 화면을 그대로 보여주세요",
@@ -137,10 +142,10 @@
     en: {
       kicker: "2026 travel prices · overcharge check",
       heroTitle: "Is that price normal?",
-      heroSub: "From the airport ride to a bag of mangoes at the night market — see the 2026 fair price, then type what they quoted you.",
-      facts: (n, c) => `<b>${c} cities</b> · <b>${n.toLocaleString("en-US")} items</b> · checked Dec 2026`,
+      heroSub: "Airport taxi to market mango: 3-second check",
+      facts: (n, c) => `${c} cities · ${n.toLocaleString("en-US")} items`,
       searchPh: "Search city or food (e.g. Bangkok mango)",
-      pickTitle: "Where are you going?",
+      pickTitle: "Where to?",
       pickSub: "Pick a city to see airport transfer, one meal and coffee prices first",
       qbSearch: "Search", qbCard: "Card", qbOffline: "Offline", qbGuide: "Guide", qbScam: "Scams",
       qbSearchAria: "Search cities and items", qbCardAria: "Open the card payment calculator", qbOfflineAria: "Open offline saving",
@@ -238,9 +243,15 @@
       guideNote: "Checked December 2026. Rules and fares change — confirm on the official site before you fly.",
       guideEmpty: "This section is being prepared.",
       fixedBadge: "Fixed price · as listed", fixedNote: "This is a listed menu or counter price, not a quote. Use the tip and the order phrase below.",
-      showTitle: "Show cards", showSub: "Ordering and emergencies — hold the screen up",
-      showTabOrder: "Ordering", showTabHelp: "Help & contacts", showJump: "Show cards · order & help",
-      orderHint: "Tap a card to show it full screen at the table",
+      showTitle: "Show cards", showSub: "Ordering, prices, help",
+      showTabOrder: "Order & ask", showTabHelp: "Help & contacts", showJump: "Show cards · order & help",
+      showGroupOrder: "Restaurant & ordering", showGroupAsk: "Price, taxi, asking",
+      orderHint: "Tap a card to open one line full screen",
+      offerTitle: "Your counter-offer", offerSub: "Fair top — normal at this price",
+      offerBtn: (m) => `Ask ${m} — show it big`,
+      dccBig: "Charge me in the local currency, not in won", dccBigShow: "Show it big",
+      baseLine: "baseline", baseCoffee: "coffee", baseMeal: "meal", baseAirport: "airport", baseFxLive: "live rate", baseFxBase: "ref rate",
+      homeTitle: "My country & currency",
       emgTitle: "Emergency numbers", emgHint: "Tap to call", consular: "Korean consular centre (24h)",
       hotelTitle: "My hotel note", hotelPh: "Hotel name and address — show a driver or the police", hotelSave: "Save", hotelSaved: "Saved",
       hotelOffline: "Stored on this device only", showBigHint: "Show this screen as it is",
@@ -355,7 +366,7 @@
     state.home = S.home() || (state.lang === "ko" ? "KR" : "US");
     document.documentElement.lang = state.lang;
     syncLangButtons();
-    $("#homeFlag").textContent = homeC().flag; $("#homeCur").textContent = homeC().cur;
+    syncHomePill();
     loadFx();
     try {
       const r = await fetch("data/citylist.json", { cache: "no-cache" });
@@ -398,16 +409,17 @@
   function route() {
     const h = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
     const parts = h.split("/").filter(Boolean);
-    let langChanged = false;
     if (parts[0] === "ko" || parts[0] === "en") {
-      if (state.lang !== parts[0]) { state.lang = parts[0]; S.setPref("lang", parts[0]); document.documentElement.lang = parts[0]; syncLangButtons(); langChanged = true; }
+      if (state.lang !== parts[0]) { state.lang = parts[0]; S.setPref("lang", parts[0]); document.documentElement.lang = parts[0]; syncLangButtons(); }
       parts.shift();
     }
     if (parts.length) enterCity(parts[0], true);
     else {
       renderedSlug = null;
       if (state.city) { state.city = null; showView("home"); }
-      if (langChanged) { $("#homeFlag").textContent = homeC().flag; $("#homeCur").textContent = homeC().cur; renderHome(); }
+      // home is re-rendered on every return, not only on a language switch: a trip
+      // to a city and back used to keep the previous language's hero and search hint
+      syncHomePill(); renderHome();
     }
   }
   function go(hash) { hideMapPop(); location.hash = hash; }
@@ -902,6 +914,7 @@
     $("#cityQ").placeholder = t("searchIn");
     renderChips(city);
     renderBody(city);
+    syncHomePill();
     try { renderHomeBar(); } catch (e) { console.warn("homebar", e); }
     renderQuickBar();
   }
@@ -962,11 +975,27 @@
     const el = $("#homeBar"); if (!el) return;
     const b = h.base || {};
     const parts = [];
-    if (b.coffee) parts.push(`${state.lang === "ko" ? "커피" : "coffee"} ${h.sym}${fmtNum(b.coffee, h.cur)}`);
-    if (b.meal) parts.push(`${state.lang === "ko" ? "한 끼" : "meal"} ${h.sym}${fmtNum(b.meal, h.cur)}`);
-    if (b.transfer) parts.push(`${state.lang === "ko" ? "공항→시내" : "airport"} ${h.sym}${fmtNum(b.transfer, h.cur)}`);
-    el.innerHTML = `<span class="hb-flag">${h.flag}</span><span class="hb-t">${esc(h.short[state.lang === "ko" ? 0 : 1])} ${state.lang === "ko" ? "기준" : "baseline"}</span><span class="hb-v">${parts.join(" · ")}</span><span class="hb-fx">${state.fxLive ? t("fxLive") : t("fxBase")}</span>`;
+    if (b.coffee) parts.push(`${t("baseCoffee")} ${h.sym}${fmtNum(b.coffee, h.cur)}`);
+    if (b.meal) parts.push(`${t("baseMeal")} ${h.sym}${fmtNum(b.meal, h.cur)}`);
+    if (b.transfer) parts.push(`${t("baseAirport")} ${h.sym}${fmtNum(b.transfer, h.cur)}`);
+    // v7.5: one quiet line under the metrics instead of a card at the top — the
+    // first price rows have to clear the floating bar on a 375x812 screen.
+    el.innerHTML = `${flagBadge(h.code)}<b class="hb-t">${esc(h.short[state.lang === "ko" ? 0 : 1])} ${esc(t("baseLine"))}</b><span class="hb-v">${esc(parts.join(" · "))}</span><span class="hb-fx">${esc(state.fxLive ? t("baseFxLive") : t("baseFxBase"))}</span>`;
+    // 375px is the target: drop the last baseline instead of showing a cut price
+    const v = el.querySelector(".hb-v");
+    while (v && parts.length > 1 && v.scrollWidth > v.clientWidth + 1) { parts.pop(); v.textContent = parts.join(" · "); }
     el.onclick = openHomeSheet;
+  }
+
+  // Flags as a two-letter badge: the emoji flag falls back to a boxed "KR" on
+  // Android, Windows and headless Chrome, which is exactly the look we cannot ship.
+  function flagBadge(code) { return `<i class="cflag" aria-hidden="true">${esc(String(code || "").toUpperCase())}</i>`; }
+  function syncHomePill() {
+    const h = homeC();
+    const f = $("#homeFlag"); if (f) f.outerHTML = `<span id="homeFlag">${flagBadge(h.code)}</span>`;
+    const c = $("#homeCur"); if (c) c.textContent = h.cur;
+    const cf = $("#cityTopFlag"); if (cf) cf.outerHTML = `<span id="cityTopFlag">${flagBadge(h.code)}</span>`;
+    const cc = $("#cityTopCur"); if (cc) cc.textContent = h.cur;
   }
 
   function visibleItems(city) {
@@ -1072,6 +1101,7 @@
     return GENERIC_SUB.has(v) ? catLabel(it.c) : (v || catLabel(it.c));
   }
 
+  let judgeCtx = null;   // the item sheet the counter-offer button belongs to
   function verdictOf(it, v) {
     if (!isFinite(v) || v <= 0) return null;
     // A listed price has no bargaining step: anything above it is simply overcharging.
@@ -1109,8 +1139,7 @@
           <div class="g-labels"><span>0</span><span class="gl-fair">${t("fair")} ${esc(money(it.f[1], sym, cur))}</span><span class="gl-rip">${t("ripShort")} ${esc(money(it.rip, sym, cur))}</span></div>
         </div>
         <div class="verdict" id="verdict"><span class="v-chip">—</span><span class="v-main">${t("verdictIdle")}</span><span class="v-sub"></span></div>
-        <div class="judge-meta">${state.lang === "ko" ? `정상 ${esc(range(it, city))}` : `Fair ${esc(range(it, city))}`}</div>
-        <button class="flash-btn" id="showJudge"><svg class="fb-ico"><use href="#i-chat"/></svg>${t("showVendor")}</button>
+        <div class="offer-slot" id="offerSlot"></div>
       </div>` : `<div class="fixed-price">
         <div class="fp-head"><span class="fp-badge">${t("fixedBadge")}</span><span>${it.vl ? esc(venueLabel(it.vl)) : esc(catLabel(it.c))}</span></div>
         <div class="fp-value"><span>${t("fairRange")}</span><b>${esc(range(it, city))}</b><em>${esc(homeRange(it, cur))}</em></div>
@@ -1145,12 +1174,7 @@
     }
     sheet.querySelectorAll("[data-show]").forEach(b => b.onclick = () => showPhrase(phrases[+b.dataset.show], city));
     const ss = $("#sayShow"); if (ss) ss.onclick = () => openShowcards(city, "order");
-    const sj = $("#showJudge"); if (sj) sj.onclick = () => {
-      const v = numVal($("#jIn").value);
-      const kind = verdictOf(it, v);
-      if (kind === "fair" || !kind) showPhrase(phrases[0], city);
-      else showOffer(city, it, it.f[0] + (it.f[1] - it.f[0]) * 0.4);
-    };
+    judgeCtx = { city, it };
     const rb = sheet.querySelector("[data-report]"); if (rb) rb.onclick = () => openReport(city, it);
     const re = sheet.querySelector("[data-rep-empty]"); if (re) re.onclick = () => openReport(city, it);
     sheet.querySelectorAll("[data-flag]").forEach(b => b.onclick = () => {
@@ -1181,6 +1205,26 @@
     return head + rows;
   }
 
+  // v7.5: the verdict ends in an action — the number to counter with, ready as a
+  // full-screen show card in the country's own language.
+  function offerTargetFor(it, cur) {
+    // the number at which the ask becomes normal — never above the fair top and
+    // never below it either, so the card and the verdict sentence agree
+    return roundOffer(it.f[1], cur);
+  }
+  function renderOfferSlot(it, city, kind) {
+    const slot = $("#offerSlot"); if (!slot) return;
+    if (kind !== "nego" && kind !== "rip") { slot.innerHTML = ""; return; }
+    const amt = offerTargetFor(it, city.cur);
+    const h = homeC();
+    const homeTxt = h.cur !== city.cur ? homeLabel(conv(amt, city.cur, h.cur)) : "";
+    slot.innerHTML = `<div class="offer-card">
+      <div class="oc-head"><span>${esc(t("offerTitle"))}</span><b>${esc(money(amt, city.sym, city.cur))}</b><em>${esc(homeTxt)}</em></div>
+      <div class="oc-sub">${esc(t("offerSub"))}</div>
+      <button class="offer-btn" data-offer="${amt}"><span>${esc(t("offerBtn")(money(amt, city.sym, city.cur)))}</span></button>
+    </div>`;
+  }
+
   function updateJudge(it, city) {
     const v = numVal($("#jIn").value);
     const h = homeC();
@@ -1208,6 +1252,7 @@
         ? (kind === "nego" ? `${money(gap, city.sym, city.cur)}만 깎으면 정상` : `정상 상한 ${m[3]} · ${money(gap, city.sym, city.cur)} 더 부름`)
         : (kind === "nego" ? `${money(gap, city.sym, city.cur)} less and it is fair` : `Fair top ${m[3]} · ${money(gap, city.sym, city.cur)} over`));
     }
+    renderOfferSlot(it, city, kind);
   }
 
   function affFor(city, it) {
@@ -1491,12 +1536,18 @@
     if (!list.length) return `<p class="gempty">${esc(t("guideEmpty"))}</p>`;
     // Korean meaning first and big, then the local script and its reading underneath:
     // a two-ended row (Thai … Korean) is unreadable at arm's length in a restaurant.
-    return `<p class="d-small show-hint">${esc(t("orderHint"))}</p>
-      <div class="show-list">${list.map((o, i) => `<button class="show-row" data-big="${i}">
+    // v7.5: ten lines split where the traveller is standing — the table, then the street.
+    const row = (o, i) => `<button class="show-row" data-big="${i}">
         <span class="sr-txt"><b>${esc(lg ? o.ko : o.en)}</b>
           <span class="sr-loc">${esc(o.loc)}</span>
           <em>${esc(lg && o.kr ? o.kr : o.rom)}</em></span>
-        <svg><use href="#i-chev"/></svg></button>`).join("")}</div>`;
+        <svg><use href="#i-chev"/></svg></button>`;
+    const cut = Math.min(5, list.length);
+    const group = (label, arr, off) => (arr.length ? `<div class="show-group"><span>${esc(label)}</span><i>${arr.length}</i></div>
+      <div class="show-list">${arr.map((o, k) => row(o, k + off)).join("")}</div>` : "");
+    return `<p class="d-small show-hint">${esc(t("orderHint"))}</p>
+      ${group(t("showGroupOrder"), list.slice(0, cut), 0)}
+      ${group(t("showGroupAsk"), list.slice(cut), cut)}`;
   }
   function openShowcards(city, tab) {
     if (!city) return;
@@ -1562,32 +1613,10 @@
     $("#showCard").hidden = false;
     document.body.classList.add("locked");
   }
-  // "I will pay X" in the country's own language. %s is the number.
-  const OFFER = {
-    thailand: { loc: "ราคา %s บาทได้ไหมครับ/ค่ะ", ko: "%s밧에 해 주세요", en: "Could you do %s baht?" },
-    japan: { loc: "「%s」でお願いします", ko: "%s엔에 해 주세요", en: "I will take it at %s yen" },
-    vietnam: { loc: "%s thôi được không?", ko: "%s동에 해 주세요", en: "Could you do %s dong?" },
-    spain: { loc: "¿Me lo deja en %s?", ko: "%s에 해 주세요", en: "Could you leave it at %s?" },
-    mexico: { loc: "¿Me lo deja en %s pesos?", ko: "%s페소에 해 주세요", en: "Could you leave it at %s pesos?" },
-    france: { loc: "Vous me le laissez à %s ?", ko: "%s에 해 주세요", en: "Could you leave it at %s?" },
-    italy: { loc: "Lo faccio a %s, va bene?", ko: "%s에 해 주세요", en: "I will take it at %s" },
-    portugal: { loc: "Faz por %s?", ko: "%s에 해 주세요", en: "Could you do %s?" },
-    czechia: { loc: "Za %s, ano?", ko: "%s에 해 주세요", en: "For %s, yes?" },
-    hungary: { loc: "%s-ért megkapom?", ko: "%s에 해 주세요", en: "Can I have it for %s?" },
-    turkiye: { loc: "%s olsun mu?", ko: "%s에 해 주세요", en: "Shall we make it %s?" },
-    uae: { loc: "بـ %s درهم؟", ko: "%s디르함에 해 주세요", en: "For %s dirhams?" },
-    morocco: { loc: "بـ %s درهم؟", ko: "%s디르함에 해 주세요", en: "For %s dirhams?" },
-    egypt: { loc: "بـ %s جنيه؟", ko: "%s파운드에 해 주세요", en: "For %s pounds?" },
-    india: { loc: "%s रुपये में दे दीजिए", ko: "%s루피에 해 주세요", en: "Please give it for %s rupees" },
-    indonesia: { loc: "Bisa %s?", ko: "%s에 해 주세요", en: "Can you do %s?" },
-    netherlands: { loc: "Voor %s, goed?", ko: "%s에 해 주세요", en: "For %s, okay?" },
-    "united-kingdom": { loc: "Could you do %s?", ko: "%s에 해 주세요", en: "Could you do %s?" },
-    "united-states": { loc: "Could you do %s?", ko: "%s에 해 주세요", en: "Could you do %s?" },
-    singapore: { loc: "Can you do %s?", ko: "%s에 해 주세요", en: "Can you do %s?" },
-    taiwan: { loc: "算 %s 可以嗎？", ko: "%s에 해 주세요", en: "Can you do %s?" },
-    "south-korea": { loc: "%s원에 해 주세요", ko: "%s원에 해 주세요", en: "Please do it for %s won" },
-  };
-  function offerFor(city) { return OFFER[city.countrySlug] || { loc: "I can pay %s", ko: "%s에 해 주세요", en: "I can pay %s" }; }
+  // "I will pay X" in the country's own language. %s is the number; the line per
+  // country lives in data/meta.json (M.offer) so the app and the static pages read
+  // the same copy — 22 native-review corrections of 2026-12-01.
+  function offerFor(city) { return ((M.offer || {})[city.countrySlug]) || { loc: "I can pay %s", ko: "%s에 해 주세요", en: "I can pay %s" }; }
   function offerPhrase(city, amtTxt) {
     return offerFor(city).loc.replace("%s", amtTxt);
   }
@@ -1599,14 +1628,14 @@
   }
   function showOffer(city, it, amt) {
     amt = roundOffer(amt, city.cur);
-    const amtTxt = fmtNum(Math.round(amt), city.cur);
+    // keep the cents a EUR/USD counter needs; JPY/THB have none
+    const amtTxt = fmtNum(amt, city.cur);
     const o = offerFor(city);
     const loc = offerPhrase(city, amtTxt);
     const back = state.lang === "ko" ? o.ko.replace("%s", amtTxt) : o.en.replace("%s", amtTxt);
-    const askHi = roundOffer(it.f[0] + (it.f[1] - it.f[0]) * 0.6, city.cur);
     const hint = state.lang === "ko"
-      ? `제안 범위 ${range({ f: [it.f[0], askHi] }, city)} — 상한을 부르지 마세요`
-      : `Ask ${range({ f: [it.f[0], askHi] }, city)} — never open at the top`;
+      ? `정상 범위 ${range(it, city)} — 이 선을 넘겨 부르지 마세요`
+      : `Fair is ${range(it, city)} — do not open above it`;
     $("#showInner").innerHTML = `<div class="show-lang">${esc(L(city.name))} · ${esc(city.cur)}</div>
       <div class="show-loc">${esc(loc)}</div><div class="show-mean">${esc(back)}</div>
       <div class="show-foot">${esc(hint)}</div>`;
@@ -1624,6 +1653,14 @@
     </div>`;
   }
   $("#showClose").onclick = () => { $("#showCard").hidden = true; document.body.classList.remove("locked", "sheet-open"); };
+  // the counter-offer card under the verdict, and the DCC card button, both open the
+  // same full-screen show card — one tap from a number to something to hold up.
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-offer]");
+    if (!b || !judgeCtx) return;
+    e.preventDefault();
+    showOffer(judgeCtx.city, judgeCtx.it, +b.dataset.offer);
+  });
 
   /* ---------- report ---------- */
   function openReport(city, it) {
@@ -1711,9 +1748,10 @@
       <div class="sheet-head"><span class="sh-ico" style="--ac:#f97316"><svg><use href="#i-card"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${t("cardTitle")}</h2><p>${t("cardSub")}</p></div><button class="iconbtn" data-close><svg><use href="#i-close"/></svg></button></div>
       ${fromHome ? `<label class="fld dcc-city"><span>${t("cardCity")}</span><select id="dccCity">${cityOpts}</select></label>` : ""}
       <div class="dcc-grid">
-        <label class="fld"><span>${t("cardLocal")} (${c.cur})</span><div class="price-in"><b>${c.sym}</b><input id="dccLocal" type="text" inputmode="decimal" placeholder="0"></div></label>
-        <label class="fld"><span>${t("cardCharged")} (${h.cur})</span><div class="price-in"><b>${h.sym}</b><input id="dccCharged" type="text" inputmode="decimal" placeholder="0"></div></label>
+        <label class="fld"><span>${t("cardLocal")} · ${c.cur}</span><div class="price-in"><b>${c.sym}</b><input id="dccLocal" type="text" inputmode="decimal" placeholder="0"></div></label>
+        <label class="fld"><span>${t("cardCharged")} · ${h.cur}</span><div class="price-in"><b>${h.sym}</b><input id="dccCharged" type="text" inputmode="decimal" placeholder="0"></div></label>
       </div>
+      <button class="flash-btn dcc-flash" id="dccShowBig"><span class="fb-t">${esc(t("dccBig"))}</span><em>${esc(t("dccBigShow"))}</em></button>
       <div class="dcc-out" id="dccOut"><span>${t("cardEmpty")}</span></div>
       <div class="dcc-steps"><p>${t("cardTip")}</p><p>${t("cardSteps")}</p>
         <button class="phrase small" id="dccPhrase"><span class="ph-loc">${esc(dccP.loc)}</span><span class="ph-rom">${esc(state.lang === "ko" && dccP.kr ? dccP.kr : dccP.rom)}</span><span class="ph-mean">${esc(state.lang === "ko" ? dccP.ko : dccP.en)}</span><span class="ph-open"><svg><use href="#i-chev"/></svg></span></button>
@@ -1728,6 +1766,7 @@
       };
     }
     const dp = $("#dccPhrase"); if (dp) dp.onclick = () => showPhrase(dccP, c);
+    const dbig = $("#dccShowBig"); if (dbig) dbig.onclick = () => showPhrase(dccP, c);
     const calc = () => {
       const lv = numVal($("#dccLocal").value);
       const cv = numVal($("#dccCharged").value);
@@ -1746,9 +1785,7 @@
         <div class="dcc-rows"><span>${extra >= 0 ? t("cardExtra") : (state.lang === "ko" ? "정상보다 적음" : "Below fair")}</span><b style="color:${extra > 0 ? "#B91C1C" : "#116B37"}">${extra >= 0 ? "+" : "-"}${h.sym}${fmtNum(Math.abs(extra), h.cur)}</b></div>
         <div class="dcc-rows"><span>${t("cardRate")}</span><b>1 ${c.cur} = ${fmtNum(cv / lv, h.cur)} ${h.cur}</b></div>
         <div class="dcc-rows"><span>${t("cardRateNormal")}</span><b>1 ${c.cur} = ${fmtNum(fair / lv, h.cur)} ${h.cur}</b></div>
-        ${pct > 1 ? `<div class="dcc-warn">${t("cardTip")}</div>` : ""}
-        <button class="flash-mini" id="dccShow">📺 ${state.lang === "ko" ? "현지 통화로 결제해 주세요" : "Charge in local currency"}</button>`;
-      const db = $("#dccShow"); if (db) db.onclick = () => showPhrase(dccP, c);
+        ${pct > 1 ? `<div class="dcc-warn">${t("cardTip")}</div>` : ""}`;
     };
     $("#dccLocal").addEventListener("input", calc); $("#dccCharged").addEventListener("input", calc);
   }
@@ -1764,10 +1801,10 @@
     const list = () => {
       const q = ($("#hq").value || "").toLowerCase();
       $("#homeList").innerHTML = M.homeCountries.filter(h => !q || (h.name[0] + h.name[1] + h.code + h.cur).toLowerCase().includes(q)).map(h =>
-        `<button class="home-row${h.code === state.home ? " on" : ""}" data-code="${h.code}"><span>${h.flag}</span><b>${esc(h.name[lg === "ko" ? 0 : 1])}</b><em>${h.cur}</em>${h.code === state.home ? "✓" : ""}</button>`).join("");
+        `<button class="home-row${h.code === state.home ? " on" : ""}" data-code="${h.code}"><span class="hr-flag">${flagBadge(h.code)}</span><b>${esc(h.name[lg === "ko" ? 0 : 1])}</b><em>${h.cur}</em>${h.code === state.home ? "✓" : ""}</button>`).join("");
       $("#homeList").querySelectorAll("[data-code]").forEach(b => b.onclick = () => {
         state.home = b.dataset.code; S.setPref("home", state.home);
-        $("#homeFlag").textContent = homeC().flag; $("#homeCur").textContent = homeC().cur;
+        syncHomePill();
         closeSheet(); renderHomeBar(); renderCityPicker();
         if (state.city) { const c = state.packs[state.city]; if (c) renderCity(c); }
       });
@@ -1945,9 +1982,10 @@
   /* ---------- top bar & inputs ---------- */
   $("#brandBtn").onclick = () => { state.city = null; renderedSlug = null; go("#/" + state.lang); showView("home"); renderHome(); };
   $("#homeBtn").onclick = openHomeSheet;
+  $("#cityTopHome").onclick = openHomeSheet;
   $$("#langSw button").forEach(b => b.onclick = () => {
     state.lang = b.dataset.lang; S.setPref("lang", state.lang); document.documentElement.lang = state.lang; syncLangButtons();
-    $("#homeFlag").textContent = homeC().flag; $("#homeCur").textContent = homeC().cur;
+    syncHomePill();
     if (state.city) { const c = state.packs[state.city]; if (c) { renderCity(c); renderHomeBar(); } }
     else renderHome();
     renderQuickBar();

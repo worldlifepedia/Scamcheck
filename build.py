@@ -1078,10 +1078,16 @@ def showcards_block(c, meta, lang):
     cons = meta.get("consular") or {}
     if not order and not emg:
         return ""
-    cards = "".join(
-        f'<div class="d-phrase"><div class="d-loc">{esc(o["loc"])}</div>'
-        f'<div class="d-kr">{(esc(o["kr"]) if ko else esc(o["rom"]))}</div>'
-        f'<div class="d-mean">{esc(o["ko"] if ko else o["en"])}</div></div>' for o in order)
+    def card(o):
+        return (f'<div class="d-phrase"><div class="d-loc">{esc(o["loc"])}</div>'
+                f'<div class="d-kr">{(esc(o["kr"]) if ko else esc(o["rom"]))}</div>'
+                f'<div class="d-mean">{esc(o["ko"] if ko else o["en"])}</div></div>')
+    # v7.5: the ten lines are read in two places — the table, then the street
+    cut = min(5, len(order))
+    head1 = "식당·주문" if ko else "Restaurant &amp; ordering"
+    head2 = "가격·택시·안내" if ko else "Price, taxi, asking"
+    cards = (f'<h3 class="d-pgroup">{head1}</h3>' + "".join(card(o) for o in order[:cut]) +
+             (f'<h3 class="d-pgroup">{head2}</h3>' + "".join(card(o) for o in order[cut:]) if order[cut:] else ""))
     nums = "".join(f'<li><b>{esc(e["t"][0 if ko else 1])}</b> {esc(e["n"])}</li>' for e in emg)
     if cons:
         nums += (f'<li><b>{esc(cons["ko"] if ko else cons["en"])}</b> '

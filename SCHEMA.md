@@ -1,4 +1,4 @@
-# ScamCheck v7.4 — build notes (internal)
+# ScamCheck v7.5 — build notes (internal)
 
 ## Structure
 - `data/cities/{slug}.json` — the single source per city: items, scams (`gear`), tips (incl. `tips.entry`), guide, six phrases (`loc/rom/kr/ko/en`), emergency numbers (`emg`).
@@ -30,6 +30,35 @@
 - A city that has no metro, airport rail or tourist day pass carries none of those rows
   (`TEMPLATE_DROP` in `_build/v74_patch.py` lists them).
 - `_build/v74_patch.py` holds every data edit of this sweep, written to be re-runnable.
+
+## v7.5 notes
+- **First screen at 375×812**: the city hero is 142 px, the home-country baseline is one
+  quiet line under the metrics (it used to be a 44 px card), and the duplicate judge line
+  under the verdict is gone. Measured: search + category chips + three price rows sit above
+  the floating bar (Bangkok, warning included). `_build/v75_checks.py` asserts it, not a screenshot reader.
+- **Home hero**: badge + count on one line, one line of copy, one compact fact line; the city
+  picker's own subtitle is hidden under 640 px because the hero already says it.
+- **Country marks are `.cflag` badges (KR/US)**, never the emoji flag: Android, Windows and
+  desktop Chrome render 🇰🇷 as a boxed "KR" and the baseline line looked broken.
+- **Show cards**: 22 countries × 10 phrases in `data/meta.json` → `order`
+  (`식당·주문` 5 + `가격·택시·안내` 5), grouped in the sheet and in the static pages. The five
+  restaurant asks are the native-review versions (Mexico `Agua natural`, Thailand `เช็กบิล`,
+  Vietnam `Tính tiền`, Czech `Účet`); the five survival asks are new in v7.5.
+- **Counter-offer line**: `data/meta.json` → `offer`, one line per country with `%s` for the
+  amount; the app reads `M.offer` (no copy in `app.js` any more) and the static pages share it.
+- **Verdict → card**: a 🟡/🔴 verdict renders `#offerSlot`; the card's amount is the fair top
+  (`f[1]`, rounded by `roundOffer`) so the card and the verdict sentence agree. One listener on
+  `[data-offer]` opens `showOffer`; the card's foot quotes the whole fair range.
+- **DCC**: the "charge me in the local currency" button sits above the result, before any
+  number is typed, and opens the city's `dcc` phrase full screen.
+- **Emergency numbers re-checked 2026-12-01** (GOV.UK travel advice, French consular pages, the
+  national operators). Morocco: 190/19 police and 150/15 ambulance-fire (mobile vs landline),
+  177 gendarmerie. Egypt: 122 police, 123 ambulance, 180 fire, 126 tourist police.
+- Returning to the home route now re-renders the home view: going city → home kept the previous
+  language's hero and search hint.
+- Thai tone marks look thin in the build box's headless Chromium even with Google's own Noto
+  Sans Thai file (byte-identical to `fonts/NotoSansThai-subset.woff2`); a system Thai font in the
+  same engine draws them correctly, so this is the capture environment, not the CSS.
 
 ## City JSON schema (short keys)
 ```

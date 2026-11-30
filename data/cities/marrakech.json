@@ -3671,16 +3671,32 @@
    "k": "police",
    "n": "190",
    "t": [
-    "경찰",
-    "Police"
+    "경찰 (휴대폰)",
+    "Police (mobile)"
+   ]
+  },
+  {
+   "k": "police",
+   "n": "19",
+   "t": [
+    "경찰 (유선)",
+    "Police (landline)"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "150",
+   "t": [
+    "구급·소방 (휴대폰)",
+    "Ambulance/fire (mobile)"
    ]
   },
   {
    "k": "ambulance",
    "n": "15",
    "t": [
-    "구급",
-    "Ambulance"
+    "구급·소방 (유선)",
+    "Ambulance/fire (landline)"
    ]
   },
   {
