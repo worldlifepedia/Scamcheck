@@ -161,6 +161,7 @@
 <div class="toast" id="toast" hidden></div>
 
 <script>window.__err=[];window.addEventListener("error",function(e){window.__err.push(e.message)});</script>
+<script>window.__e=[];addEventListener("error",e=>window.__e.push(e.message+" @"+(e.filename||"").split("/").pop()+":"+e.lineno));</script>
 <script src="data.js?v=5.0.0"></script>
 <script src="map.js?v=5.0.0"></script>
 <script src="store.js?v=5.0.0"></script>
