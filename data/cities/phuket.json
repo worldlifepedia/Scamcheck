@@ -89,8 +89,8 @@
      "Fake pearls and gems"
     ],
     "h": [
-     "양식 진주를 천연이라며 5배에 판다",
-     "Cultured pearls sold as natural at 5x"
+     "양식 진주를 천연이라며 몇 배 값에 판다",
+     "Farmed pearls sold as natural at several times the value"
     ],
     "f": [
      "전문점·감정서",
@@ -389,42 +389,6 @@
    "ph": []
   },
   {
-   "id": "phuket-c046",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "공항 택시",
-    "Airport taxi"
-   ],
-   "s": [
-    "공항",
-    "Airport"
-   ],
-   "f": [
-    800.0,
-    1200.0
-   ],
-   "cau": 1860.0,
-   "rip": 2760.0,
-   "tg": [
-    "편도",
-    "One way"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "공항→파통 공식 택시 800~1,000밧, 공항버스 100~170밧. 툭툭은 파통 내 200밧부터 — 그랩이 30% 쌉니다.",
-    "Airport to Patong: official taxi 800–1,000 baht, airport bus 100–170. Tuk-tuks start at 200 baht around Patong; Grab is 30% less."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "hkt-town",
    "c": "taxi",
    "ic": "taxi",
@@ -633,42 +597,6 @@
     "Airport to Patong: official taxi 800–1,000 baht, airport bus 100–170. Tuk-tuks start at 200 baht around Patong; Grab is 30% less."
    ],
    "std": 1,
-   "ph": []
-  },
-  {
-   "id": "phuket-c047",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "그랩 5km",
-    "Grab, 5 km"
-   ],
-   "s": [
-    "택시",
-    "Taxi"
-   ],
-   "f": [
-    150.0,
-    250.0
-   ],
-   "cau": 388.0,
-   "rip": 575.0,
-   "tg": [
-    "편도",
-    "One way"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "공항→파통 공식 택시 800~1,000밧, 공항버스 100~170밧. 툭툭은 파통 내 200밧부터 — 그랩이 30% 쌉니다.",
-    "Airport to Patong: official taxi 800–1,000 baht, airport bus 100–170. Tuk-tuks start at 200 baht around Patong; Grab is 30% less."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -1318,44 +1246,6 @@
    "ph": []
   },
   {
-   "id": "phuket-c029",
-   "c": "dining",
-   "ic": "beer",
-   "n": [
-    "버킷 칵테일",
-    "Bucket cocktail"
-   ],
-   "s": [
-    "로컬 바·비어",
-    "Local bar / beer"
-   ],
-   "f": [
-    300.0,
-    500.0
-   ],
-   "cau": 775.0,
-   "rip": 1150.0,
-   "tg": [
-    "1통",
-    "Per bucket"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "im": "wine",
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "야시장(나카·카론)이 해변 식당보다 40% 쌉니다.",
-    "Night markets (Naka, Karon) are 40% under beach restaurants."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "hkt-seafood",
    "c": "dining",
    "ic": "food",
@@ -1657,80 +1547,6 @@
    "ph": []
   },
   {
-   "id": "phuket-c014",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "홍합 1kg",
-    "Mussels, 1 kg"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    150.0,
-    250.0
-   ],
-   "cau": 388.0,
-   "rip": 575.0,
-   "tg": [
-    "1kg",
-    "Per kg"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "야시장(나카·카론)이 해변 식당보다 40% 쌉니다.",
-    "Night markets (Naka, Karon) are 40% under beach restaurants."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "phuket-c015",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "조개 구이 1kg",
-    "Grilled clams, 1 kg"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    150.0,
-    250.0
-   ],
-   "cau": 388.0,
-   "rip": 575.0,
-   "tg": [
-    "1kg",
-    "Per kg"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "해변 식당(파통·라와이)은 방콕의 1.5~2배. 라와이 해산물 시장에서 사서 조리 맡기면 반값 — 무게 확인 필수.",
-    "Beach restaurants (Patong, Rawai) run 1.5–2× Bangkok. Buy at Rawai seafood market and have it cooked — half price, but watch the scale."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "phuket-c009",
    "c": "dining",
    "ic": "food",
@@ -1809,7 +1625,7 @@
   {
    "id": "phuket-c001",
    "c": "dining",
-   "ic": "fruit",
+   "ic": "food",
    "n": [
     "망고 스티키 라이스",
     "Mango sticky rice"
@@ -3112,7 +2928,7 @@
   {
    "id": "phuket-todmun",
    "c": "dining",
-   "ic": "ice",
+   "ic": "food",
    "n": [
     "똠문플라(어묵 튀김)",
     "Tod mun pla, fish cakes"
@@ -3788,7 +3604,7 @@
     "cheap"
    ],
    "si": 0,
-   "im": "tshirt",
+   "im": null,
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -4389,43 +4205,6 @@
    "ph": []
   },
   {
-   "id": "phuket-c065",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "스쿠버 2회",
-    "Two-tank dive"
-   ],
-   "s": [
-    "투어·입장권",
-    "Tour / ticket"
-   ],
-   "f": [
-    2500.0,
-    3500.0
-   ],
-   "cau": 5425.0,
-   "rip": 8050.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "im": "diving",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "온라인 투어가 20% 싸고 픽업이 포함됩니다.",
-    "Online tours are 20% less with pickup."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "phuket-c055",
    "c": "ticket",
    "ic": "ticket",
@@ -4525,7 +4304,7 @@
     "Sightseeing premium, up to 2x"
    ],
    "si": 0,
-   "im": "honey",
+   "im": null,
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -4636,7 +4415,7 @@
     "Sightseeing premium, up to 2x"
    ],
    "si": 0,
-   "im": "sim",
+   "im": null,
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -4709,7 +4488,7 @@
     "Sightseeing premium, up to 2x"
    ],
    "si": 0,
-   "im": "wine",
+   "im": null,
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -4789,43 +4568,6 @@
     "해변 마사지 300~400밧, 상점 400~600밧, 리조트 스파 2,500밧+. 상점이 리조트의 1/4.",
     "Beach massage 300–400 baht, shops 400–600, resort spas 2,500+. Shops cost a quarter of resorts."
    ],
-   "ph": []
-  },
-  {
-   "id": "phuket-c058",
-   "c": "ticket",
-   "ic": "massage",
-   "n": [
-    "발마사지 60분",
-    "Foot massage, 60 min"
-   ],
-   "s": [
-    "투어·입장권",
-    "Tour / ticket"
-   ],
-   "f": [
-    250.0,
-    450.0
-   ],
-   "cau": 698.0,
-   "rip": 1035.0,
-   "tg": [
-    "60분",
-    "60 min"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "im": "massage",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "해변 마사지 300~400밧, 상점 400~600밧, 리조트 스파 2,500밧+. 상점이 리조트의 1/4.",
-    "Beach massage 300–400 baht, shops 400–600, resort spas 2,500+. Shops cost a quarter of resorts."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -4967,12 +4709,12 @@
   ],
   "prep": [
    [
-    "한국 여권 무비자 60일(2024-07 확대). 여권 잔여 6개월 이상, 귀국 항공권 지참.",
-    "Koreans get 60 days visa-free (extended July 2024); passport valid 6 months, carry a return ticket."
+    "한국 여권 무비자 60일. 여권 잔여 6개월 이상, 귀국 항공권 지참.",
+    "Koreans get 60 days visa-free; passport valid six months and a return ticket."
    ],
    [
-    "TDAC(태국 디지털 입국카드) 의무 — 도착 3일 전부터 tdac.immigration.go.th 에서 무료 제출. $20~90 받는 사칭 사이트가 입국자의 10%를 잡습니다.",
-    "Thailand Digital Arrival Card (TDAC) is mandatory — submit free at tdac.immigration.go.th within 3 days of arrival. Copycat sites charging $20–90 catch about 10% of arrivals."
+    "TDAC(태국 디지털 입국카드) 의무 — 도착 3일 전부터 tdac.immigration.go.th 에서 무료 제출. 수수료를 받는 유사 사이트가 많으니 주소 확인.",
+    "The Thailand Digital Arrival Card is mandatory — submit it free at tdac.immigration.go.th within three days of arrival, and check the address because paid look-alikes imitate it."
    ],
    [
     "연중 27~35℃, 5~10월 우기. 실내 냉방이 강해 얇은 긴팔이 필요합니다. 220V, A/B/C형 콘센트 — 한국 플러그 그대로 꽂힙니다.",
@@ -5007,8 +4749,8 @@
     "Visit the customs/refund desk before checking bags — without the stamp there is no refund."
    ],
    [
-    "공항은 국제선 3시간 전 도착. 수완나품은 출국장이 넓어 보안·출국심사에 40~60분 잡으세요.",
-    "Arrive 3 hours before an international flight; Suvarnabhumi security and immigration take 40–60 minutes."
+    "국제선은 3시간 전 도착. 푸켓공항은 출국심사 20~40분이면 충분하지만 성수기엔 1시간을 잡으세요.",
+    "Arrive three hours before an international flight; Phuket immigration takes 20–40 minutes, an hour in peak season."
    ],
    [
     "한국 반입 면세: 1인 US$800, 주류 2L·$400, 담배 200개비, 향수 100㎖. 육류·과일·종자는 검역 대상.",
@@ -5017,8 +4759,8 @@
   ],
   "arrive": [
    [
-    "푸켓공항: 공식 택시 800~1,000밧(파통 45분), 공항버스 100~170밧(1시간 30분). 그랩은 공항 진입 제한.",
-    "Phuket Airport: official taxi 800–1,000 baht (45 min to Patong), airport bus 100–170 (90 min); Grab is restricted at the terminal."
+    "푸켓공항: 공식 택시 800~1,000밧(파통 45분), 공항버스 100~170밧(1시간 30분). 그랩은 도착층 정문이 아니라 지정 픽업존에서 탑니다.",
+    "Phuket Airport: official taxi 800–1,000 baht (45 min to Patong), airport bus 100–170 (90 min). Grab picks up at the designated zone, not at the arrivals door."
    ],
    [
     "심야 도착은 호텔 픽업(1,000~1,200밧)이 가장 안전. 공항버스는 22시 전후 막차.",
@@ -5043,8 +4785,8 @@
     "Buy seafood at Rawai market and have it cooked — half of beach prices, but check the scale."
    ],
    [
-    "체인 판단: 파통 정글라 식당가·푸드코트는 정찰제로 초행자에게 안전. 리조트 다이닝은 3배.",
-    "Chains and food courts on Patong's Jungceylon strip are fixed-price and beginner-safe; resort dining triples it."
+    "체인 판단: 파통 정실론(Jungceylon) 식당가·푸드코트는 정찰제로 초행자에게 안전. 리조트 다이닝은 3배.",
+    "Chains: the Jungceylon food court in Patong is fixed-price and safe for a first trip; resort dining costs triple."
    ],
    [
     "아침은 호텔 조식 또는 로컬 카페 120밧. 커피는 편의점 35밧.",
@@ -5075,7 +4817,7 @@
     "Full day: Phi Phi tour (1,200–1,800 baht with pickup) or James Bond Island; take seasickness tablets early."
    ],
    [
-    "비 오는 날: 정글라·센트럴 몰, 타이 마사지 400밧. 5~10월 우기엔 배편 결항이 잦습니다.",
+    "비 오는 날: 정실론(Jungceylon)·센트럴 몰, 타이 마사지 400밧. 5~10월 우기엔 배편 결항이 잦습니다.",
     "Rainy day: Jungceylon or Central mall and a 400-baht Thai massage; boat trips are often cancelled in the May–October rains."
    ]
   ],
@@ -5085,8 +4827,8 @@
     "Thailand: submit the free TDAC within 3 days of arrival at tdac.immigration.go.th only (paid look-alikes are scams)"
    ],
    [
-    "한국 여권은 90일 무비자. 여권 잔여 6개월 이상, 왕복 항공권 소지",
-    "Korean passports are visa-free for 90 days; six months of passport validity and a return ticket"
+    "한국 여권은 60일 무비자. 여권 잔여 6개월 이상, 왕복 항공권 소지",
+    "Korean passports are visa-free for 60 days; six months of passport validity and a return ticket"
    ],
    [
     "입국심사에서 숙소 주소와 체류비를 물을 수 있음 — 예약 확인서를 휴대폰에 저장",
@@ -5096,8 +4838,8 @@
  },
  "guide": {
   "air": [
-   "푸켓공항: 스마트버스 ฿100(1시간30분) 또는 그랩 ฿600–900. 공항 택시 카르텔은 비쌉니다.",
-   "Phuket Airport: Smart Bus ฿100 (1h30) or Grab ฿600–900. The airport taxi cartel is expensive."
+   "푸켓공항: 스마트버스 ฿100(1시간30분), 공식 택시 ฿800–1,000. 그랩은 지정 픽업존.",
+   "Phuket Airport: Smart Bus ฿100 (1h30), official taxi ฿800–1,000; Grab uses the designated pickup zone."
   ],
   "tip": [
    "호텔·레스토랑 10% 서비스차지. 마사지 팁 ฿50–100.",

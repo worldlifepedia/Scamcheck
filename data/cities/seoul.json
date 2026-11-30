@@ -47,8 +47,8 @@
      "Repeated night surcharge"
     ],
     "h": [
-     "22시 이후 할증을 여러 번 붙인다",
-     "Adds the late surcharge more than once"
+     "22~23시 20%, 23~02시 40%, 02~04시 20% 할증을 붙인다",
+     "A 20% surcharge runs 22:00–23:00, 40% from 23:00 to 02:00 and 20% until 04:00"
     ],
     "f": [
      "앱 결제, 영수증 확인",
@@ -378,42 +378,6 @@
    "ph": []
   },
   {
-   "id": "seoul-airbus",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "공항버스·공항철도 1인",
-    "Airport bus or train, per person"
-   ],
-   "s": [
-    "공항 → 시내",
-    "Airport → city"
-   ],
-   "f": [
-    9500,
-    17000
-   ],
-   "cau": 26400,
-   "rip": 39100,
-   "tg": [
-    "고정 요금",
-    "Fixed fare"
-   ],
-   "tp": [
-    "공식 매표소·기계에서 산다.",
-    "Buy at the official counter or machine."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "인천공항→서울역 공항철도 직통 9,500원(43분), 일반 4,150원. 택시 65,000~80,000원. 티머니 카드 편의점 구매.",
-    "Incheon to Seoul Station: AREX express ₩9,500 (43 min), all-stop ₩4,150; taxi ₩65,000–80,000. Buy a T-money card at any convenience store."
-   ],
-   "std": 1,
-   "ph": []
-  },
-  {
    "id": "seoul-app5",
    "c": "taxi",
    "ic": "taxi",
@@ -524,42 +488,6 @@
    "ph": []
   },
   {
-   "id": "seoul-c063",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "공항철도 일반",
-    "AREX all-stop"
-   ],
-   "s": [
-    "공항",
-    "Airport"
-   ],
-   "f": [
-    9500,
-    9500
-   ],
-   "cau": 9500,
-   "rip": 9500,
-   "tg": [
-    "1회",
-    "One ride"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 1,
-   "wt": [
-    "인천공항→서울역 공항철도 직통 9,500원(43분), 일반 4,150원. 택시 65,000~80,000원. 티머니 카드 편의점 구매.",
-    "Incheon to Seoul Station: AREX express ₩9,500 (43 min), all-stop ₩4,150; taxi ₩65,000–80,000. Buy a T-money card at any convenience store."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "seoul-daypass",
    "c": "taxi",
    "ic": "taxi",
@@ -614,12 +542,12 @@
    "cau": 16000.0,
    "rip": 20800.0,
    "tg": [
-    "타기 전 흥정",
-    "Agree first"
+    "미터 기준",
+    "Meter fare"
    ],
    "tp": [
-    "짧은 구간일수록 부르는 값이 세다.",
-    "Short rides get the worst quotes."
+    "미터기·앱 요금 기준",
+    "Meter or app fare"
    ],
    "ph": [
     "toomuch"
@@ -682,6 +610,42 @@
    "tg": [
     "편도",
     "One way"
+   ],
+   "tp": [
+    "공식 요금·앱 견적 기준",
+    "Official fare or app quote"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 1,
+   "wt": [
+    "인천공항→서울역 공항철도 직통 9,500원(43분), 일반 4,150원. 택시 65,000~80,000원. 티머니 카드 편의점 구매.",
+    "Incheon to Seoul Station: AREX express ₩9,500 (43 min), all-stop ₩4,150; taxi ₩65,000–80,000. Buy a T-money card at any convenience store."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "seoul-c063",
+   "c": "taxi",
+   "ic": "train",
+   "n": [
+    "공항철도 일반",
+    "AREX all-stop"
+   ],
+   "s": [
+    "공항",
+    "Airport"
+   ],
+   "f": [
+    4150,
+    4150
+   ],
+   "cau": 4150,
+   "rip": 4150,
+   "tg": [
+    "1회",
+    "One ride"
    ],
    "tp": [
     "공식 요금·앱 견적 기준",
@@ -844,7 +808,7 @@
   {
    "id": "seoul-tangerine",
    "c": "fruit",
-   "ic": "food",
+   "ic": "fruit",
    "n": [
     "귤 1kg",
     "Tangerines, 1 kg"
@@ -882,7 +846,7 @@
   {
    "id": "seoul-apple",
    "c": "fruit",
-   "ic": "food",
+   "ic": "fruit",
    "n": [
     "사과 3개",
     "Apples, 3"
@@ -1251,44 +1215,6 @@
     "Gwangjang and Tongin markets are 30% under tourist restaurants."
    ],
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "seoul-chimaek",
-   "c": "dining",
-   "ic": "beer",
-   "n": [
-    "치킨+맥주 2인",
-    "Chicken and beer for two"
-   ],
-   "s": [
-    "치킨집",
-    "Chicken shop"
-   ],
-   "f": [
-    20000,
-    35000
-   ],
-   "cau": 54200,
-   "rip": 80500,
-   "tg": [
-    "1인분",
-    "Per person"
-   ],
-   "tp": [
-    "생맥 2,000~3,000원",
-    "Draft beer 2,000–3,000"
-   ],
-   "si": 0,
-   "im": "beer",
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "광장시장·통인시장이 관광지 식당보다 30% 쌉니다. 치킨은 체인(BBQ·교촌) 18,000~23,000원, 배달앱 할인 확인.",
-    "Gwangjang and Tongin markets run 30% under tourist restaurants; chicken chains (BBQ, Kyochon) are ₩18,000–23,000 — check delivery-app coupons."
-   ],
-   "v4": 1,
    "ph": []
   },
   {
@@ -1689,7 +1615,7 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "yakitori",
+   "im": null,
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -1890,44 +1816,6 @@
    "ph": []
   },
   {
-   "id": "seoul-c019",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "돌솥비빔밥",
-    "Dolsot bibimbap"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    11000,
-    15000
-   ],
-   "cau": 23200,
-   "rip": 34500,
-   "tg": [
-    "1인분",
-    "Per person"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "im": "rice",
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "광장시장·통인시장이 관광지 식당보다 30% 쌉니다.",
-    "Gwangjang and Tongin markets are 30% under tourist restaurants."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "seoul-c042",
    "c": "dining",
    "ic": "ice",
@@ -2043,7 +1931,7 @@
   {
    "id": "sel-myeongdong",
    "c": "dining",
-   "ic": "coffee",
+   "ic": "food",
    "n": [
     "명동 노점 스테이크",
     "Myeongdong street steak"
@@ -2059,8 +1947,8 @@
    "cau": 15000,
    "rip": 20000,
    "tg": [
-    "값 먼저",
-    "Ask first"
+    "1인분",
+    "Per person"
    ],
    "tp": [
     "골목 안쪽이 싸다",
@@ -2124,8 +2012,8 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "전통시장 한 끼",
-    "Market meal"
+    "시장 백반 한 끼",
+    "Market set meal"
    ],
    "s": [
     "시장",
@@ -2184,7 +2072,7 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "honey",
+   "im": null,
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -3174,7 +3062,7 @@
   {
    "id": "seoul-eomuk",
    "c": "dining",
-   "ic": "ice",
+   "ic": "food",
    "n": [
     "어묵 꼬치",
     "Fish-cake skewer"

@@ -337,15 +337,15 @@ def icon_for(it):
         if re.search(r"향|incense|차\b|tea|커피|coffee|원두", txt): return "gift"
         return "gift"
     if cat == "dining":
-        if re.search(r"커피|coffee|라떼|latte|에스프레소|espresso|아메리카노|americano|차\b|tea|말차|matcha", txt): return "coffee"
+        if re.search(r"커피|coffee|라떼|latte|에스프레소|espresso|아메리카노|americano|(?<![가-힣])차(?![가-힣])|\btea\b|말차|matcha", txt): return "coffee"
         if re.search(r"맥주|beer|사케|sake|소주|와인|wine|칵테일|cocktail|하이볼|위스키|whisky|럼|rum", txt): return "beer"
         if re.search(r"아이스크림|ice cream|젤라토|gelato|빙수|디저트|dessert|케이크|cake|푸딩|pudding|와플|waffle", txt): return "ice"
         return "food"
     # fruit / street-food category
-    if re.search(r"망고|mango|두리안|durian|코코넛|coconut|파인애플|pineapple|바나나|banana|수박|watermelon|딸기|strawberry|포도|grape|용과|dragon|파파야|papaya|오렌지|orange|과일|fruit|리치|lychee|람부탄|rambutan|망고스틴|mangosteen", txt): return "fruit"
+    if re.search(r"망고|mango|두리안|durian|코코넛|coconut|파인애플|pineapple|바나나|banana|수박|watermelon|딸기|strawberry|포도|grape|용과|dragon|파파야|papaya|오렌지|orange|과일|fruit|리치|lychee|람부탄|rambutan|망고스틴|mangosteen|귤|tangerine|사과|apple|배\b|pear|복숭아|peach|자두|plum", txt): return "fruit"
     if re.search(r"아이스크림|ice cream|젤라토|gelato|빙수|디저트|dessert|케이크|cake|와플|waffle|도넛|donut|쿠키|cookie|푸딩|pudding|타르트|tart", txt): return "ice"
     if re.search(r"맥주|beer|사케|sake|소주|와인|wine|칵테일|cocktail", txt): return "beer"
-    if re.search(r"커피|coffee|라떼|latte|차\b|tea", txt): return "coffee"
+    if re.search(r"커피|coffee|라떼|latte|(?<![가-힣])차(?![가-힣])|\btea\b", txt): return "coffee"
     return "food"
 
 

@@ -251,11 +251,11 @@
     "7 km, 25–45 min"
    ],
    "f": [
-    150000,
-    280000
+    120000,
+    180000
    ],
    "cau": 350000,
-   "rip": 450000,
+   "rip": 500000,
    "tg": [
     "그랩 15~25만",
     "Grab 150–250k"
@@ -340,42 +340,6 @@
    ],
    "si": 0,
    "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "떤선녓공항→1군 그랩 120,000~180,000동, 109번 버스 20,000동. 공항 택시 호객은 3배.",
-    "Tan Son Nhat to District 1 by Grab is VND 120,000–180,000; bus 109 costs 20,000. Airport touts charge triple."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "ho-chi-minh-c056",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "공항 택시",
-    "Airport taxi"
-   ],
-   "s": [
-    "공항",
-    "Airport"
-   ],
-   "f": [
-    200000,
-    300000
-   ],
-   "cau": 465000,
-   "rip": 690000,
-   "tg": [
-    "편도",
-    "One way"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "ng": 1,
    "fixed": 0,
    "wt": [
     "떤선녓공항→1군 그랩 120,000~180,000동, 109번 버스 20,000동. 공항 택시 호객은 3배.",
@@ -742,42 +706,6 @@
    "ph": []
   },
   {
-   "id": "ho-chi-minh-transit",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "지하철·버스 1회",
-    "Metro or bus, one ride"
-   ],
-   "s": [
-    "교통카드 기준",
-    "With transit card"
-   ],
-   "f": [
-    7000,
-    10000
-   ],
-   "cau": 18000.0,
-   "rip": 24000.0,
-   "tg": [
-    "교통카드",
-    "Transit card"
-   ],
-   "tp": [
-    "현금 승차는 더 비싸다.",
-    "Cash fares cost more."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "떤선녓공항→1군 그랩 120,000~180,000동, 109번 버스 20,000동. 공항 택시 호객은 3배.",
-    "Tan Son Nhat to District 1 by Grab is VND 120,000–180,000; bus 109 costs 20,000. Airport touts charge triple."
-   ],
-   "std": 1,
-   "ph": []
-  },
-  {
    "id": "ho-chi-minh-c058",
    "c": "taxi",
    "ic": "bus",
@@ -919,46 +847,6 @@
    ],
    "si": 0,
    "im": "rambutan",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
-    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "ho-chi-minh-banhkhot",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "반코트",
-    "Banh khot"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    34000,
-    56000
-   ],
-   "cau": 87000,
-   "rip": 129000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "한 접시에 5~7개",
-    "Five to seven per plate"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -1206,43 +1094,6 @@
    "v4": 1
   },
   {
-   "id": "ho-chi-minh-c023",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "쩨 3종",
-    "Che dessert, 3"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    20000,
-    35000
-   ],
-   "cau": 54000,
-   "rip": 80000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·마트 정찰가",
-    "Market scale price — fixed"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
-    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "ho-chi-minh-banana",
    "c": "fruit",
    "ic": "fruit",
@@ -1317,44 +1168,6 @@
     "벤탄시장보다 동바 시장·빈탄 마켓이 30% 쌉니다. 길거리 컵과일 20,000동.",
     "Dong Ba and Binh Thanh markets are 30% under Ben Thanh; street fruit cups VND 20,000."
    ],
-   "ph": []
-  },
-  {
-   "id": "ho-chi-minh-c041",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "수박 1kg",
-    "Watermelon, 1 kg"
-   ],
-   "s": [
-    "재래시장",
-    "Local market"
-   ],
-   "f": [
-    12000,
-    20000
-   ],
-   "cau": 31000,
-   "rip": 46000,
-   "tg": [
-    "1kg",
-    "Per kg"
-   ],
-   "tp": [
-    "시장·마트 정찰가",
-    "Market scale price — fixed"
-   ],
-   "si": 0,
-   "im": "watermelon",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "씨엔마트·서클K 정찰(생수 6,000동, 맥주 18,000). 1군 미니마트는 20% 비쌉니다.",
-    "Co.op Mart and Circle K are fixed-price (water VND 6,000, beer 18,000); District 1 minimarts add 20%."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -1469,44 +1282,6 @@
     "District 3 and 5 local diners are 40% under District 1."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "ho-chi-minh-c013",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "게 구이 1kg",
-    "Grilled crab, 1 kg"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    350000,
-    650000
-   ],
-   "cau": 1008000,
-   "rip": 1495000,
-   "tg": [
-    "1kg",
-    "Per kg"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "im": "seafood",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "3·5군 로컬 식당이 1군보다 40% 쌉니다.",
-    "District 3 and 5 local diners are 40% under District 1."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -2074,44 +1849,6 @@
    "ph": []
   },
   {
-   "id": "ho-chi-minh-c008",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "분짜",
-    "Bun cha"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    50000,
-    80000
-   ],
-   "cau": 124000,
-   "rip": 184000,
-   "tg": [
-    "1인분",
-    "Per person"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "im": "buncha",
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "3·5군 로컬 식당이 1군보다 40% 쌉니다.",
-    "District 3 and 5 local diners are 40% under District 1."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "ho-chi-minh-phobo",
    "c": "dining",
    "ic": "food",
@@ -2223,43 +1960,6 @@
     "Cafe coffee VND 30,000–45,000; Cong chain 35,000. Hotel coffee is triple."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "hcm-pho",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "쌀국수 한 그릇",
-    "Pho"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local shops"
-   ],
-   "f": [
-    40000,
-    70000
-   ],
-   "cau": 90000,
-   "rip": 120000,
-   "tg": [
-    "4~7만",
-    "40–70k"
-   ],
-   "tp": [
-    "소고기 6~7만",
-    "Beef 60–70k"
-   ],
-   "si": 2,
-   "im": "pho",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "1군 관광지 60,000~90,000동, 3·5군 로컬 30,000~45,000동. 벤탄시장 안은 관광가.",
-    "District 1 tourist spots VND 60,000–90,000; Districts 3 and 5 local shops VND 30,000–45,000. Inside Ben Thanh market is tourist-priced."
-   ],
    "ph": []
   },
   {
@@ -2376,122 +2076,6 @@
     "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
    ],
    "v4": 1
-  },
-  {
-   "id": "ho-chi-minh-caolau",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "까오러우",
-    "Cao lau"
-   ],
-   "s": [
-    "호이안 식당",
-    "Hoi An shop"
-   ],
-   "f": [
-    39000,
-    67000
-   ],
-   "cau": 104000,
-   "rip": 154000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "호이안에서만 먹는 면",
-    "Only really found in Hoi An"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "noodle",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
-    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "ho-chi-minh-miquang",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "미꽝",
-    "Mi quang"
-   ],
-   "s": [
-    "식당",
-    "Shop"
-   ],
-   "f": [
-    39000,
-    67000
-   ],
-   "cau": 104000,
-   "rip": 154000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "국물이 적은 면",
-    "Not much broth — that is normal"
-   ],
-   "si": 0,
-   "im": "miquang",
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "3·5군 로컬 식당이 1군보다 40% 쌉니다.",
-    "District 3 and 5 local diners are 40% under District 1."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "ho-chi-minh-bunchaca",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "분짜카",
-    "Bun cha ca"
-   ],
-   "s": [
-    "식당",
-    "Shop"
-   ],
-   "f": [
-    39000,
-    67000
-   ],
-   "cau": 104000,
-   "rip": 154000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "다낭식 생선 국수",
-    "Da Nang fish-cake noodles"
-   ],
-   "si": 0,
-   "im": "noodle",
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "3·5군 로컬 식당이 1군보다 40% 쌉니다.",
-    "District 3 and 5 local diners are 40% under District 1."
-   ],
-   "v4": 1,
-   "ph": []
   },
   {
    "id": "ho-chi-minh-bunthit",
@@ -2643,6 +2227,46 @@
     "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
    ],
    "ph": []
+  },
+  {
+   "id": "ho-chi-minh-banhkhot",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "반코트",
+    "Banh khot"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    34000,
+    56000
+   ],
+   "cau": 87000,
+   "rip": 129000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "한 접시에 5~7개",
+    "Five to seven per plate"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
+    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
+   ],
+   "v4": 1
   },
   {
    "id": "ho-chi-minh-banhcanh",
@@ -2837,44 +2461,6 @@
     "Dong Ba and Binh Thanh markets are 30% under Ben Thanh; street fruit cups VND 20,000."
    ],
    "v4": 1
-  },
-  {
-   "id": "ho-chi-minh-c024",
-   "c": "dining",
-   "ic": "fruit",
-   "n": [
-    "코코넛 아이스크림",
-    "Coconut ice cream"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    30000,
-    50000
-   ],
-   "cau": 78000,
-   "rip": 115000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "메뉴판 정찰가",
-    "Menu price — fixed"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "벤탄시장보다 동바 시장·빈탄 마켓이 30% 쌉니다. 길거리 컵과일 20,000동.",
-    "Dong Ba and Binh Thanh markets are 30% under Ben Thanh; street fruit cups VND 20,000."
-   ],
-   "v5": 1,
-   "ph": []
   },
   {
    "id": "hcm-beer",
@@ -3372,44 +2958,6 @@
     "District 3 and 5 local diners are 40% under District 1."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "ho-chi-minh-c025",
-   "c": "dining",
-   "ic": "coffee",
-   "n": [
-    "연유 커피",
-    "Condensed milk coffee"
-   ],
-   "s": [
-    "카페",
-    "Cafe"
-   ],
-   "f": [
-    25000,
-    35000
-   ],
-   "cau": 54000,
-   "rip": 80000,
-   "tg": [
-    "1잔",
-    "Per cup"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "im": "coffee",
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "카페 커피 30,000~45,000동, 카페 콩 35,000동. 호텔 커피는 3배.",
-    "Cafe coffee VND 30,000–45,000; Cong chain 35,000. Hotel coffee is triple."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -4019,43 +3567,6 @@
    "ph": []
   },
   {
-   "id": "ho-chi-minh-c042",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "베트남 원두 500g",
-    "Coffee beans, 500 g"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    120000,
-    220000
-   ],
-   "cau": 341000,
-   "rip": 506000,
-   "tg": [
-    "500g",
-    "Per 500 g"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "coffee",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "카페 커피 30,000~45,000동, 카페 콩 35,000동. 호텔 커피는 3배.",
-    "Cafe coffee VND 30,000–45,000; Cong chain 35,000. Hotel coffee is triple."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "ho-chi-minh-lotustea",
    "c": "gift",
    "ic": "gift",
@@ -4167,42 +3678,6 @@
     "Bargain at Ben Thanh; An Dong is closer to fixed price."
    ],
    "v4": 1
-  },
-  {
-   "id": "hcm-coffeebeans",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "원두 250g",
-    "Coffee beans 250 g"
-   ],
-   "s": [
-    "카페·시장",
-    "Cafe / market"
-   ],
-   "f": [
-    80000,
-    150000
-   ],
-   "cau": 200000,
-   "rip": 280000,
-   "tg": [
-    "8~15만",
-    "80–150k"
-   ],
-   "tp": [
-    "분쇄 요청 가능",
-    "They can grind it"
-   ],
-   "si": 2,
-   "im": "coffee",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "카페 커피 30,000~45,000동, 카페 콩 35,000동. 호텔 커피는 3배.",
-    "Cafe coffee VND 30,000–45,000; Cong chain 35,000. Hotel coffee is triple."
-   ],
-   "ph": []
   },
   {
    "id": "ho-chi-minh-pouch",
@@ -4504,43 +3979,6 @@
    "ph": []
   },
   {
-   "id": "ho-chi-minh-c054",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "커피 필터",
-    "Coffee filter"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    30000,
-    60000
-   ],
-   "cau": 93000,
-   "rip": 138000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "coffee",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "카페 커피 30,000~45,000동, 카페 콩 35,000동. 호텔 커피는 3배.",
-    "Cafe coffee VND 30,000–45,000; Cong chain 35,000. Hotel coffee is triple."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "ho-chi-minh-c044",
    "c": "gift",
    "ic": "gift",
@@ -4691,7 +4129,7 @@
    "c": "ticket",
    "ic": "ticket",
    "n": [
-    "꾸킹 클래스",
+    "쿠킹 클래스",
     "Cooking class"
    ],
    "s": [
@@ -4795,42 +4233,6 @@
    "ph": []
   },
   {
-   "id": "ho-chi-minh-c075",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "메콩 델타 1일",
-    "Mekong Delta day tour"
-   ],
-   "s": [
-    "투어·입장권",
-    "Tour / ticket"
-   ],
-   "f": [
-    350000,
-    600000
-   ],
-   "cau": 930000,
-   "rip": 1380000,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "메콩·꾸찌 투어는 온라인 예약이 20% 싸고 픽업 포함. 1일 투어 350,000~600,000동이 적정.",
-    "Mekong and Cu Chi tours are 20% cheaper online with pickup; a fair day tour is VND 350,000–600,000."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "ho-chi-minh-c066",
    "c": "ticket",
    "ic": "ticket",
@@ -4862,42 +4264,6 @@
    "wt": [
     "온라인 투어가 20% 싸고 픽업이 포함됩니다.",
     "Online tours are 20% less with pickup."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "ho-chi-minh-c076",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "꾸찌 지하터널",
-    "Cu Chi tunnels tour"
-   ],
-   "s": [
-    "투어·입장권",
-    "Tour / ticket"
-   ],
-   "f": [
-    300000,
-    450000
-   ],
-   "cau": 698000,
-   "rip": 1035000,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "메콩·꾸찌 투어는 온라인 예약이 20% 싸고 픽업 포함. 1일 투어 350,000~600,000동이 적정.",
-    "Mekong and Cu Chi tours are 20% cheaper online with pickup; a fair day tour is VND 350,000–600,000."
    ],
    "v5": 1,
    "ph": []
@@ -4936,43 +4302,6 @@
     "마사지 60분 250,000~400,000동, 1군은 500,000+. 3군 상점이 30% 쌉니다.",
     "Massage VND 250,000–400,000 an hour, 500,000+ in District 1; District 3 shops are 30% cheaper."
    ],
-   "ph": []
-  },
-  {
-   "id": "ho-chi-minh-c070",
-   "c": "ticket",
-   "ic": "massage",
-   "n": [
-    "발마사지 60분",
-    "Foot massage, 60 min"
-   ],
-   "s": [
-    "투어·입장권",
-    "Tour / ticket"
-   ],
-   "f": [
-    180000,
-    280000
-   ],
-   "cau": 434000,
-   "rip": 644000,
-   "tg": [
-    "60분",
-    "60 min"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "im": "massage",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "마사지 60분 250,000~400,000동, 1군은 500,000+. 3군 상점이 30% 쌉니다.",
-    "Massage VND 250,000–400,000 an hour, 500,000+ in District 1; District 3 shops are 30% cheaper."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -5017,7 +4346,7 @@
    "c": "ticket",
    "ic": "ticket",
    "n": [
-    "사이공 스카이덱",
+    "사이공 스카이덱(Bitexco)",
     "Saigon Skydeck"
    ],
    "s": [
@@ -5046,42 +4375,6 @@
     "Online tours are 20% less with pickup."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "ho-chi-minh-c065",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "비텍스코 전망대",
-    "Bitexco Skydeck"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    200000,
-    200000
-   ],
-   "cau": 200000,
-   "rip": 200000,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 1,
-   "wt": [
-    "온라인 투어가 20% 싸고 픽업이 포함됩니다.",
-    "Online tours are 20% less with pickup."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -5123,9 +4416,9 @@
   {
    "id": "hcm-warmuseum",
    "c": "ticket",
-   "ic": "gem",
+   "ic": "ticket",
    "n": [
-    "전쟁기념관",
+    "전쟁기념관(War Remnants Museum)",
     "War Remnants Museum"
    ],
    "s": [
@@ -5264,8 +4557,8 @@
     "E-visa: evisa.gov.vn only — 90 days, US$25 single / $50 multiple, 3 working days. Agent sites charge 2–3×."
    ],
    [
-    "220V, A/C형. 연중 25~35℃, 북부는 12~2월 10~20℃까지 내려가 겨울 옷이 필요합니다.",
-    "220V type A/C. 25–35°C most of the year, but the north drops to 10–20°C December–February — bring a jacket."
+    "220V, A/C형. 남부는 연중 25~35℃, 5~11월 우기에는 오후 소나기가 잦습니다.",
+    "220V type A/C. The south runs 25–35°C all year, with afternoon showers in the May–November rainy season."
    ],
    [
     "달러 소액권이 유용(입국 팁·투어). 동은 시장·노점에서 현금, 호텔·몰은 카드.",
@@ -5370,23 +4663,23 @@
   ],
   "entry": [
    [
-    "베트남: 한국 여권 45일 무비자(여권 6개월 이상). 45일 초과·재입국은 e-비자 필요",
-    "Vietnam: Korean passports get 45 days visa-free (6 months validity); longer stays need an e-visa"
+    "베트남: 한국 여권 45일 무비자(여권 6개월 이상), 입국마다 적용",
+    "Vietnam: 45 days visa-free for Korean passports (six months' validity), on each entry"
    ],
    [
     "e-비자: evisa.gov.vn 공식 포털에서 90일 단수 $25·복수 $50, 처리 3영업일",
     "E-visa: evisa.gov.vn only, 90 days, US$25 single / US$50 multiple, 3 working days"
    ],
    [
-    "도착 후 30일 내 재입국은 무비자 가능하지만, e-비자 없이 45일을 넘기면 과태료",
-    "Re-entry within 30 days is visa-free, but overstaying 45 days without an e-visa brings a fine"
+    "무비자 45일은 입국마다 새로 적용됩니다. 45일을 넘기려면 e-비자(90일)를 받아야 하고, 초과 체류는 벌금과 입국 거절 사유입니다.",
+    "The 45-day exemption resets on each entry; staying longer needs the 90-day e-visa, and overstaying brings a fine and can bar re-entry."
    ]
   ]
  },
  "guide": {
   "air": [
-   "탄손낫공항→1군: 그랩 150,000–250,000동, 109번 버스 20,000동.",
-   "Tan Son Nhat to District 1: Grab 150,000–250,000 VND, bus 109 for 20,000."
+   "탄손낫공항→1군: 그랩 120,000~180,000동, 109번 버스 20,000동.",
+   "Tan Son Nhat to District 1: Grab 120,000–180,000 VND, bus 109 for 20,000."
   ],
   "tip": [
    "팁 선택. 마사지 50,000동.",
