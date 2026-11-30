@@ -255,7 +255,7 @@ def merge_expand(c, rows):
         (key, cat, ic, ko, en, sk, se, lo, hi, tko, ten, pko, pen, im, ph, mlo, mhi) = r
         iid = "%s-%s" % (c["slug"], key)
         norm = re.sub(r"[^0-9a-z가-힣]", "", ko.lower())
-        if iid in have or norm in names:
+        if iid in have or norm in names or hi <= 0:
             continue
         lo, hi = rnd(lo), rnd(hi)
         if hi < lo:
