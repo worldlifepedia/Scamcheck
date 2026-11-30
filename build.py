@@ -601,7 +601,7 @@ def canon_name(n):
 
 
 QUAL = re.compile(r"(1인분|1인|1개|2인|60분|1시간|30분|500g|200g|100g|1kg|1병|1잔|1장|1세트|1팩|1통|1봉|관광지|현지가|정찰제|기념품|메뉴판|· 관광지)")
-KEEP_APART = [("택시", ""), ("발마사지", "마사지"), ("앱", "택시"), ("쌀국수 보", "쌀국수 가"), ("미고렝", "바미"),
+KEEP_APART = [("택시", ""), ("발마사지", "마사지"), ("48시간", "72시간"), ("24시간", "48시간"), ("24시간", "72시간"), ("앱", "택시"), ("쌀국수 보", "쌀국수 가"), ("미고렝", "바미"),
               ("칙킨", "사테"), ("슬링", "키트"), ("갈비", "닭갈비"), ("가든스", "온실"), ("택시", "버스")]
 
 
@@ -617,9 +617,16 @@ def _keep_apart(a, b):
     return False
 
 
+NUMTOK = re.compile(r"(\d+)\s*(시간|일|회|개|kg|g|ml|L|장|병|잔|인|명|팩|봉|송이|통|컵|마리|꼬치|접시|그릇|판)")
+
+
+def _nums(name):
+    return sorted(NUMTOK.findall(name))
+
+
 def cleanup(c):
     drop = DEDUPE.get(c["slug"], set())
-    out, seen, cores = [], set(), []
+    out, seen, cores = [], {}, []
     for it in c["items"]:
         if it["n"][0] in drop:
             continue
@@ -631,8 +638,10 @@ def cleanup(c):
             continue
         key = canon_name(it["n"][0])
         if key and key in seen:
-            continue
-        seen.add(key)
+            # "48시간권" and "72시간권" are different passes, not one item twice
+            if _nums(it["n"][0]) == _nums(seen[key]):
+                continue
+        seen[key] = it["n"][0]
         core = _core(it["n"][0])
         dup = None
         if core and len(core) >= 3:

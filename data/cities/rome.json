@@ -346,6 +346,34 @@
    "ph": []
   },
   {
+   "id": "rome-72h",
+   "c": "taxi",
+   "ic": "ticket",
+   "n": [
+    "72시간권",
+    "72-hour ticket"
+   ],
+   "s": [
+    "ATAC 통합권",
+    "ATAC 72-hour pass"
+   ],
+   "f": [
+    18,
+    18
+   ],
+   "cau": 18,
+   "rip": 18,
+   "tg": [
+    "3일",
+    "3 days"
+   ],
+   "tp": [
+    "루트 공식 요금",
+    "Official ATAC fare"
+   ],
+   "si": 0
+  },
+  {
    "id": "rome-app5",
    "c": "taxi",
    "ic": "taxi",
@@ -418,42 +446,6 @@
     "Fiumicino to Termini: Leonardo Express €14 (32 min), airport bus €7. A 100-minute city ticket is €1.5."
    ],
    "std": 1
-  },
-  {
-   "id": "rome-airbus",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "공항버스·공항철도 1인",
-    "Airport bus or train, per person"
-   ],
-   "s": [
-    "공항 → 시내",
-    "Airport → city"
-   ],
-   "f": [
-    7,
-    14
-   ],
-   "cau": 22.4,
-   "rip": 29.4,
-   "tg": [
-    "고정 요금",
-    "Fixed fare"
-   ],
-   "tp": [
-    "공식 매표소·기계에서 산다.",
-    "Buy at the official counter or machine."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "피우미치노→테르미니 레오나르도 익스프레스 14유로(32분), 공항버스 7유로. 시내 100분권 1.5유로.",
-    "Fiumicino to Termini: Leonardo Express €14 (32 min), airport bus €7. A 100-minute city ticket is €1.5."
-   ],
-   "std": 1,
-   "ph": []
   },
   {
    "id": "rome-c040",
@@ -3913,8 +3905,8 @@
     "Castel Romano designer outlet (1 hour by train, about €10 return)"
    ],
    [
-    "파스타·올리브 오일은 시장(캄포 데 피오리)이 마트보다 신선",
-    "Pasta and olive oil are fresher at Campo de' Fiori market"
+    "파스타·올리브 오일은 동네 식료품점(코프·코나드)이 시장보다 20~30% 쌉니다",
+    "Pasta and olive oil are 20-30% cheaper at Coop or Conad market"
    ]
   ],
   "sale": [
