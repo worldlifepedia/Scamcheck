@@ -2,7 +2,7 @@
 # ScamCheck v2.0 build: validate data, emit data.js / citylist / search index / static pages / sitemap
 import json, os, re, glob, html, shutil, sys, difflib
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "_build"))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
 try:
     import wherebuy
 except Exception as _e:  # pragma: no cover
