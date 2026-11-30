@@ -1,6 +1,6 @@
 /* ScamCheck v2 service worker — offline city packs */
-const V = "sc-v3-3";
-const SHELL = ["./", "index.html", "styles.css?v=3.0.3", "app.js?v=3.0.3", "store.js?v=3.0.3", "data.js?v=3.0.3", "map.js?v=3.0.3", "manifest.json", "favicon.svg", "data/citylist.json", "data/search.json"];
+const V = "sc-v3-4";
+const SHELL = ["./", "index.html", "styles.css?v=3.1.0", "app.js?v=3.1.0", "store.js?v=3.1.0", "data.js?v=3.1.0", "map.js?v=3.1.0", "fonts/NotoSansThai-subset.woff2", "manifest.json", "favicon.svg", "data/citylist.json", "data/search.json"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(V).then(c => c.addAll(SHELL).catch(() => { })).then(() => self.skipWaiting()));
 });
@@ -23,7 +23,7 @@ self.addEventListener("fetch", (e) => {
   }
   if (same) {
     e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(res => {
-      if (res.ok && (req.destination === "document" || req.destination === "script" || req.destination === "style" || req.destination === "image")) {
+      if (res.ok && (req.destination === "document" || req.destination === "script" || req.destination === "style" || req.destination === "image" || req.destination === "font")) {
         const cp = res.clone(); caches.open(V).then(c => c.put(req, cp));
       }
       return res;

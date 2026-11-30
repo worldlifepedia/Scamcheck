@@ -18,7 +18,7 @@
     ko: {
       home: "홈", search: "검색", searchPh: "도시·품목 검색 (예: 방콕 망고)", close: "닫기",
       heroTitle: "부른 값, 정상일까?", heroSub: "지도에서 도시를 고르면 공항 택시부터 바나나 한 송이까지, 2026 정상 시세가 바로 나옵니다.",
-      popular: "한국인이 많이 가는 곳", mapHint: "핀을 눌러 도시 미리보기 · 두 손가락으로 확대", allCities: "전체 도시", citiesBy: "도시별 시세", regions: { all: "전체", asia: "아시아", europe: "유럽", mena: "중동·아프리카", americas: "미주" },
+      popular: "한국인이 많이 가는 곳", mapHint: "핀을 눌러 도시 미리보기 · 두 손가락으로 확대", allCities: "전체 도시", citiesBy: "도시별 시세", regions: { all: "전체", asia: "아시아", europe: "유럽", mena: "중동", americas: "미주" },
       items: "개 품목", open: "열기", all: "전체", scamOnly: "🚨 바가지·스캠만", searchIn: "이 도시에서 검색 (예: 망고)",
       fair: "정상", negotiable: "네고 가능", rip: "바가지", fairTop: "정상 상한", caution: "흥정 시작",
       pricePh: "부른 값", verdictIdle: "숫자를 넣으면 바로 판정합니다", payFair: "그대로 내도 됩니다", payNego: "이 정도면 깎아보세요", payRip: "바가지입니다",
@@ -29,6 +29,10 @@
       newItem: "목록에 없는 품목 제보", newItemName: "품목 이름", newItemCat: "분류", mine: "내 제보",
       places: { airport: "공항", sight: "관광지 앞", street: "야시장·노점", market: "로컬 시장", mart: "마트·편의점", restaurant: "식당·카페" },
       units: ["1개", "1kg", "1인", "편도 1회", "1병", "1시간"], tags: { fair: "🟢 정가", nego: "🟡 흥정 성공", rip: "🔴 바가지", scam: "⚠️ 스캠 주의" },
+      tagShort: { fair: "🟢 정가", nego: "🟡 흥정", rip: "🔴 바가지", scam: "⚠️ 스캠" },
+      emptyRepTitle: "아직 유저 제보가 없어요", emptyRepSub: "위 시세로 샀다면 첫 현장 기록을 남겨 보세요!", reportNow: "제보하기",
+      quickTitle: "이럴 때 바로 켜세요", quickSub: "공항에 내리자마자, 계산대 앞에서, 야시장에서", quickAirport: "공항 택시 바가지", quickAirportSub: "수완나품 → 아속 정상 ฿350–580", quickDcc: "카드 DCC 함정", quickDccSub: "원화 결제 누르면 얼마 손해인지", quickBargain: "야시장 흥정", quickBargainSub: "망고 1kg ฿60–100, 반값 시작",
+      dccFairPay: "정상 결제라면", dccExtra: "추가로 내는 돈", dccRateNormal: "정상 환율", dccRipLine: "무조건 현지 통화 버튼을 누르세요",
       dcc: "DCC 계산기", dccSub: "카드 결제창에서 원화로 눌렀을 때 손해를 계산", dccLocal: "결제 금액 (현지 통화)", dccCharged: "카드에 찍힌 금액 (내 통화)",
       dccResult: "결과", dccFee: "초과 수수료", dccGood: "정상 범위", dccOk: "카드 수수료 범위", dccBad: "DCC 수수료 (손해)", dccRip: "바가지 수준", dccTip: "현지 통화로 결제하세요. 단말기의 KRW·USD 버튼을 누르지 않으면 됩니다.",
       dccSteps: "카드사 앱에서 ‘해외 원화결제 차단’을 켜 두면 강제 DCC도 막힙니다.", dccEmpty: "두 금액을 넣으면 초과율이 나옵니다",
@@ -46,7 +50,7 @@
     en: {
       home: "Home", search: "Search", searchPh: "Search city or item (e.g. Bangkok mango)", close: "Close",
       heroTitle: "Is that price normal?", heroSub: "Pick a city on the map and see 2026 fair prices — from airport taxis to a bunch of bananas.",
-      popular: "Most popular right now", mapHint: "Tap a pin for a preview · pinch to zoom", allCities: "All cities", citiesBy: "Prices by city", regions: { all: "All", asia: "Asia", europe: "Europe", mena: "Middle East & Africa", americas: "Americas" },
+      popular: "Most popular right now", mapHint: "Tap a pin for a preview · pinch to zoom", allCities: "All cities", citiesBy: "Prices by city", regions: { all: "All", asia: "Asia", europe: "Europe", mena: "Mideast", americas: "Americas" },
       items: "items", open: "Open", all: "All", scamOnly: "🚨 Overcharge only", searchIn: "Search in this city (e.g. mango)",
       fair: "Fair", negotiable: "Negotiable", rip: "Overcharged", fairTop: "Fair top", caution: "Bargain line",
       pricePh: "Quoted price", verdictIdle: "Type a price to judge it", payFair: "Pay it — this is normal", payNego: "Counter lower — start at the fair top", payRip: "Overcharged",
@@ -57,6 +61,10 @@
       newItem: "Report an item not listed", newItemName: "Item name", newItemCat: "Category", mine: "My report",
       places: { airport: "Airport", sight: "At a sight", street: "Night market / stall", market: "Local market", mart: "Mart / convenience", restaurant: "Restaurant / cafe" },
       units: ["1 pc", "1 kg", "per person", "one way", "1 bottle", "1 hour"], tags: { fair: "🟢 Fair", nego: "🟡 Bargained down", rip: "🔴 Overcharged", scam: "⚠️ Scam alert" },
+      tagShort: { fair: "🟢 Fair", nego: "🟡 Bargained", rip: "🔴 Overcharged", scam: "⚠️ Scam" },
+      emptyRepTitle: "No reports from travellers yet", emptyRepSub: "Paid around these prices? Leave the first field note for the next person.", reportNow: "Add a report",
+      quickTitle: "Open it when you need it", quickSub: "At the airport curb, at the card machine, in the night market", quickAirport: "Airport taxi scam", quickAirportSub: "Suvarnabhumi → Asok fair ฿350–580", quickDcc: "Card DCC trap", quickDccSub: "What pressing your own currency costs", quickBargain: "Night-market bargain", quickBargainSub: "Mango 1 kg ฿60–100, start lower",
+      dccFairPay: "If charged normally", dccExtra: "Extra you pay", dccRateNormal: "Fair rate", dccRipLine: "Always press the local-currency button",
       dcc: "DCC calculator", dccSub: "See what you lose when the card machine charges your home currency", dccLocal: "Local amount", dccCharged: "Amount charged (your currency)",
       dccResult: "Result", dccFee: "Extra fee", dccGood: "Normal", dccOk: "Card fee range", dccBad: "DCC markup (loss)", dccRip: "Overcharged",
       dccTip: "Always pay in the local currency. Do not press the KRW/USD button.", dccSteps: "Turn on ‘block home-currency billing’ in your card app to stop forced DCC.", dccEmpty: "Enter both amounts to see the markup",
@@ -172,9 +180,9 @@
     $("#heroTitle").textContent = t("heroTitle");
     $("#mapHint").textContent = t("mapHint"); $("#heroSub").textContent = t("heroSub");
     $("#homeSearchTxt").textContent = t("searchPh");
-    $("#quickTitle").textContent = t("popular"); $("#allCitiesBtn").textContent = t("allCities") + " " + (state.list ? state.list.length : 28);
+    $("#quickTitle").textContent = t("popular"); $("#allCitiesBtn").innerHTML = t("allCities") + " " + (state.list ? state.list.length : 28) + '<svg><use href="#i-chev"/></svg>';
     $("#citiesTitle").textContent = t("citiesBy");
-    renderRegions(); renderMap(); renderPop(); renderTools(); renderCityGroups(); renderGear($("#homeGear"), null);
+    renderRegions(); renderMap(); renderPop(); renderTools(); renderQuickStart(); renderCityGroups(); renderGear($("#homeGear"), null);
     renderHomeBar();
   }
 
@@ -196,6 +204,13 @@
   };
 
   let mk = 1, mx = 0, my = 0;
+  // Hand-picked, non-overlapping city labels for the world view (8–10 cities)
+  const MAJOR = {
+    "new-york": { dx: 0, dy: -13 }, "cancun": { dx: 0, dy: 15 },
+    "london": { dx: 0, dy: -15 }, "barcelona": { dx: 0, dy: 17 },
+    "dubai": { dx: 10, dy: 4 }, "delhi": { dx: 0, dy: -13 },
+    "bangkok": { dx: 0, dy: -13 }, "bali": { dx: 0, dy: 16 }, "tokyo": { dx: -2, dy: -13 },
+  };
   function renderMap(keepView) {
     if (!state.list) return;
     const land = $("#landPath"); if (!land.getAttribute("d")) land.setAttribute("d", MAP.land || "");
@@ -203,9 +218,10 @@
     const list = state.list.filter(c => state.region === "all" || c.region === state.region);
     list.forEach(c => {
       const p = proj(c.lng, c.lat);
+      const major = MAJOR[c.slug];
       const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
       g.setAttribute("class", "pin"); g.dataset.slug = c.slug;
-      g.innerHTML = `<circle class="pin-halo" cx="${p.x}" cy="${p.y}" r="10" fill="${c.accent}"/><circle class="pin-dot" cx="${p.x}" cy="${p.y}" r="4.4" fill="${c.accent}"/><text class="pin-label" x="${p.x}" y="${p.y - 14}" text-anchor="middle">${esc(c.name[state.lang === "ko" ? 0 : 1])}</text>`;
+      g.innerHTML = `<circle class="pin-halo" cx="${p.x}" cy="${p.y}" r="10" fill="${c.accent}"/><circle class="pin-dot" cx="${p.x}" cy="${p.y}" r="4.4" fill="${c.accent}"/><text class="pin-label${major ? " major" : ""}" data-px="${p.x}" data-py="${p.y}" data-dx="${major ? major.dx : 0}" data-dy="${major ? major.dy : -13}" x="${p.x}" y="${p.y - 14}" text-anchor="middle">${esc(c.name[state.lang === "ko" ? 0 : 1])}</text>`;
       g.addEventListener("click", (e) => { if (dragMoved) return; openPop(c, p); });
       pins.appendChild(g);
     });
@@ -236,7 +252,17 @@
   }
   function applyMap() {
     $("#mapG").setAttribute("transform", `translate(${mx} ${my}) scale(${mk})`);
-    $$(".pin-label").forEach(l => l.classList.toggle("show", mk >= 1.55));
+    const rect = $("#mapWrap").getBoundingClientRect();
+    const s = Math.max(rect.width / MAP.w, rect.height / MAP.h) * mk;
+    const showMajor = rect.width >= 620 || mk >= 1.8;
+    const fs = (rect.width >= 900 ? 10.8 : 10) / s;
+    $$(".pin-label").forEach(l => {
+      const px = +l.dataset.px, py = +l.dataset.py;
+      const dx = (+l.dataset.dx || 0) / s, dy = (+l.dataset.dy || -13) / s;
+      l.setAttribute("x", px + dx); l.setAttribute("y", py + dy);
+      l.setAttribute("font-size", fs + "px"); l.setAttribute("stroke-width", (2.4 / s) + "px");
+      l.classList.toggle("show", l.classList.contains("major") ? showMajor : mk >= 2.1);
+    });
   }
 
   function openPop(c, p) {
@@ -280,6 +306,48 @@
     b.className = "tool-card"; b.innerHTML = `<span class="tool-ico">📶</span><b>${t("offline")}</b><span>${t("offlineSub")}</span>`;
     b.onclick = () => { const c = state.list && state.list[0]; if (c) enterCity(c.slug); };
     box.append(a, b);
+  }
+
+  function renderQuickStart() {
+    const box = $("#quickStart"); if (!box) return;
+    const go = state.lang === "ko" ? "바로 열기" : "Open";
+    box.innerHTML = `<div class="qs-head"><h2>${esc(t("quickTitle"))}</h2><p>${esc(t("quickSub"))}</p></div>
+      <div class="qs-grid">
+        <button class="qs-card" data-qs="airport"><span class="qs-ico">🛬</span><b>${esc(t("quickAirport"))}</b><em>${esc(t("quickAirportSub"))}</em><span class="qs-go">${go} →</span></button>
+        <button class="qs-card" data-qs="dcc"><span class="qs-ico">💳</span><b>${esc(t("quickDcc"))}</b><em>${esc(t("quickDccSub"))}</em><span class="qs-go">${go} →</span></button>
+        <button class="qs-card" data-qs="bargain"><span class="qs-ico">🍢</span><b>${esc(t("quickBargain"))}</b><em>${esc(t("quickBargainSub"))}</em><span class="qs-go">${go} →</span></button>
+      </div>`;
+    box.querySelector('[data-qs="airport"]').onclick = () => openCityItem("bangkok", "bkk-airport-asok");
+    box.querySelector('[data-qs="dcc"]').onclick = () => openDcc();
+    box.querySelector('[data-qs="bargain"]').onclick = () => openCityItem("bangkok", "bkk-mango");
+  }
+
+  async function openCityItem(slug, id) {
+    try {
+      const pack = await loadCity(slug);
+      const it = pack.items.find(i => i.id === id);
+      if (it) openItem(pack, it);
+    } catch (e) {
+      toast(state.lang === "ko" ? "도시 정보를 불러오지 못했습니다" : "Could not load the city");
+    }
+  }
+
+  function openAllCities() {
+    if (!state.list) return;
+    const order = ["asia", "europe", "mena", "americas"];
+    const groups = {};
+    state.list.forEach(c => (groups[c.region] = groups[c.region] || []).push(c));
+    const body = order.filter(r => groups[r]).map(r => {
+      const rows = groups[r].map(c => {
+        const top = (c.top && c.top[0]) || null;
+        return `<button class="ac-row" data-slug="${c.slug}"><span class="ac-dot" style="background:${c.accent}"></span><span><span class="ac-n">${esc(c.name[state.lang === "ko" ? 0 : 1])}</span> <span class="ac-c">${esc(c.country[state.lang === "ko" ? 0 : 1])} ${c.count}${state.lang === "ko" ? "개" : ""}</span></span><span class="ac-p">${top ? esc(money(top.f[0], c.sym, c.cur)) + (top.f[1] !== top.f[0] ? "–" + fmtNum(top.f[1], c.cur) : "") : ""}</span><svg><use href="#i-chev"/></svg></button>`;
+      }).join("");
+      return `<div class="ac-reg">${esc(t("regions")[r])}</div><div class="ac-list">${rows}</div>`;
+    }).join("");
+    $("#sheetBody").innerHTML = `<div class="sheet-head"><span class="sh-ico" style="--ac:#0ea5a5"><svg><use href="#i-globe"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${esc(t("allCities"))} ${state.list.length}</h2><p>${esc(t("citiesBy"))}</p></div><button class="iconbtn" data-close><svg><use href="#i-close"/></svg></button></div>${body}`;
+    openSheet();
+    $("#sheetBody").querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    $("#sheetBody").querySelectorAll("[data-slug]").forEach(b => b.onclick = () => { closeSheet(); enterCity(b.dataset.slug); });
   }
 
   function renderCityGroups() {
@@ -329,12 +397,12 @@
     if (kr) {
       cards = KR_GEAR.map(g => `<a class="gear-card" href="${AFF.coupang(g.q)}" target="_blank" rel="sponsored noopener">
         <span class="gear-img icon"><svg><use href="#i-${g.ic}"/></svg></span>
-        <span class="gear-body"><b>${esc(g.n)}</b><em>${esc(g.d)}</em><span class="gear-price">${esc(g.p)}</span></span>
-        <span class="gear-cta">${t("coupangSee")} →</span></a>`).join("");
+        <span class="gear-body"><span class="gear-brand">Coupang</span><b>${esc(g.n)}</b><em>${esc(g.d)}</em><span class="gear-price">${esc(g.p)}</span></span>
+        <span class="gear-cta coupang">${t("coupangSee")} →</span></a>`).join("");
     } else {
       cards = products.map(p => `<a class="gear-card" href="${AFF.amazon(p.asin)}" target="_blank" rel="sponsored noopener">
-        <img class="gear-img" src="img/${p.id}.jpg" alt="" loading="lazy">
-        <span class="gear-body"><b>${esc(p.name[1])}</b><em>${esc(p.why[1])}</em><span class="gear-price">$${p.price} · ★${p.rating} (${p.reviews.toLocaleString("en-US")})</span></span>
+        <img class="gear-img" src="img/${p.id}.jpg" alt="${esc(p.name[1])}" loading="lazy" width="66" height="66">
+        <span class="gear-body"><span class="gear-brand">Amazon</span><b>${esc(p.name[1])}</b><em>${esc(p.why[1])}</em><span class="gear-price">$${p.price} · ★${p.rating} (${p.reviews.toLocaleString("en-US")})</span></span>
         <span class="gear-cta">${t("amazonSee")} →</span></a>`).join("");
     }
     if (!cards) { box.hidden = true; return; }
@@ -505,7 +573,8 @@
 
   function openItem(city, it) {
     const lg = state.lang, sym = city.sym, cur = city.cur;
-    const phrases = (it.ph && it.ph.length ? it.ph : ["toomuch"]).map(id => city.phr.find(p => p.id === id)).filter(Boolean);
+    const FALLBACK_PH = { taxi: "meter", fruit: "howmuch", dining: "howmuch", mart: "howmuch", gift: "cheap", ticket: "howmuch" };
+    const phrases = (it.ph && it.ph.length ? it.ph : [FALLBACK_PH[it.c] || "toomuch"]).map(id => city.phr.find(p => p.id === id)).filter(Boolean);
     if (!phrases.length) phrases.push({ loc: "—", rom: "", ko: "—", en: "—" });
     const reportList = S.reports(it.id);
     const srcs = (it.si != null && city.src[it.si] ? [city.src[it.si]] : city.src.slice(0, 2));
@@ -531,13 +600,13 @@
       </div>
       ${it.c === "taxi" ? taxiCompare(it, city) : ""}
       <div class="say">
-        <div class="say-head"><h3>${t("sayIt")}</h3><span>${esc(city.name[lg === "ko" ? 0 : 1])}</span></div>
-        ${phrases.slice(0, 2).map((p, idx) => `<div class="phrase" data-i="${idx}">
+        <div class="say-head"><h3>${t("sayIt")}</h3><span>${state.lang === "ko" ? "카드를 눌러 크게" : "Tap a card to enlarge"}</span></div>
+        ${phrases.slice(0, 2).map((p, idx) => `<button class="phrase" data-show="${idx}" aria-label="${esc(lg === "ko" ? p.ko : p.en)}">
           <div class="ph-loc">${esc(p.loc)}</div>
           <div class="ph-rom">${esc(p.rom)}</div>
           <div class="ph-mean">${esc(lg === "ko" ? p.ko : p.en)}</div>
-          <button class="pill show" data-show="${idx}">${t("showIt")} ↗</button>
-        </div>`).join("")}
+          <span class="ph-open"><svg><use href="#i-chev"/></svg></span>
+        </button>`).join("")}
       </div>
       ${it.note ? `<div class="warnline"><b>${t("rip")}</b> ${esc2(L(it.note))}</div>` : ""}
       <div class="tipbox"><span>💡</span><div><b>${t("tip")}</b><p>${esc2(L(it.tp))}</p></div></div>
@@ -560,6 +629,7 @@
       else showOffer(city, it.f[1], phrases[0]);
     };
     const rb = sheet.querySelector("[data-report]"); if (rb) rb.onclick = () => openReport(city, it);
+    const re = sheet.querySelector("[data-rep-empty]"); if (re) re.onclick = () => openReport(city, it);
     sheet.querySelectorAll("[data-flag]").forEach(b => b.onclick = () => {
       const n = S.flagReport(it.id, b.dataset.flag);
       toast(state.lang === "ko" ? (n >= 3 ? "허위 신고 3건 · 집계에서 제외했습니다" : "허위 신고로 표시했습니다") : (n >= 3 ? "3 flags · excluded from totals" : "Marked as fake"));
@@ -576,7 +646,7 @@
     return `<span class="rep-badge b-mid">${state.lang === "ko" ? "조금 높음" : "A bit high"}</span>`;
   }
   function reportRows(list, city, it) {
-    if (!list.length) return `<p class="rep-empty">${t("noReports")}</p>`;
+    if (!list.length) return `<div class="rep-empty-card"><span class="re-ico">📝</span><span class="re-txt"><b>${t("emptyRepTitle")}</b><em>${t("emptyRepSub")}</em></span><button class="re-btn" data-rep-empty>${t("reportNow")}</button></div>`;
     const valid = validReports(list, it);
     const med = medianOf(valid.map(r => r.price));
     const excluded = list.length - valid.length;
@@ -691,7 +761,7 @@
       <div class="fld"><span>${t("place")}</span><div class="chips" id="rPlace">${Object.keys(t("places")).map((p, i) => `<button class="chip${i === 0 ? " on" : ""}" data-place="${p}">${esc(t("places")[p])}</button>`).join("")}</div></div>
       <label class="fld"><span>${t("placeName")}</span><input id="rPlaceName" type="text" placeholder="${state.lang === "ko" ? "예: 아속역 앞" : "e.g. outside Asok station"}"></label>
       <div class="fld"><span>${t("unit")}</span><div class="chips" id="rUnit">${units.map((u, i) => `<button class="chip${i === 0 ? " on" : ""}" data-unit="${esc(u)}">${esc(u)}</button>`).join("")}</div></div>
-      <div class="fld"><span>${t("situation")}</span><div class="chips" id="rTag">${["fair", "nego", "rip", "scam"].map((k, i) => `<button class="chip tag-${k}${i === 0 ? " on" : ""}" data-tag="${k}">${t("tags")[k]}</button>`).join("")}</div></div>
+      <div class="fld"><span>${t("situation")}</span><div class="chips" id="rTag">${["fair", "nego", "rip", "scam"].map((k, i) => `<button class="chip tag-${k}${i === 0 ? " on" : ""}" data-tag="${k}">${t("tagShort")[k]}</button>`).join("")}</div></div>
       <label class="fld"><span>${t("memo")}</span><input id="rMemo" type="text" maxlength="90" placeholder="${t("memoPh")}"></label>
       <p class="rep-guide">${isNew ? "" : (state.lang === "ko" ? `정상 범위 ${range(it, city)} 밖의 값은 집계에서 제외됩니다 · 30초에 1건 · 제보는 위 검증 시세를 덮어쓰지 않습니다.` : `Values outside ${range(it, city)} are excluded · one report per 30 seconds · reports never overwrite the verified range above.`)}</p>
       <button class="btn-primary submit" id="rSubmit">${t("submit")}</button>
@@ -734,11 +804,19 @@
   }
 
   /* ---------- DCC ---------- */
-  function openDcc(city) {
-    const c = city || (state.list && state.list[0]) || { cur: "THB", sym: "฿", name: ["방콕", "Bangkok"], phr: [] };
+  function openDcc(city, homeMode) {
+    const fromHome = homeMode !== undefined ? homeMode : !city;
+    if (!city) {
+      const cached = state.packs["bangkok"];
+      if (cached) return openDcc(cached, true);
+      return loadCity("bangkok").then(p => openDcc(p, true)).catch(() => openDcc({ cur: "THB", sym: "฿", slug: "bangkok", name: ["방콕", "Bangkok"], phr: [] }, true));
+    }
+    const c = city;
     const h = homeC();
+    const cityOpts = fromHome && state.list ? state.list.map(x => `<option value="${x.slug}"${x.slug === c.slug ? " selected" : ""}>${esc(x.name[state.lang === "ko" ? 0 : 1])} · ${x.cur}</option>`).join("") : "";
     $("#sheetBody").innerHTML = `
-      <div class="sheet-head"><span class="sh-ico" style="--ac:#f97316"><svg><use href="#i-card"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${t("dcc")}</h2><p>${t("dccSub")}</p></div><button class="iconbtn" data-close><svg><use href="#i-close"/></svg></button></div>
+      <div class="sheet-head"><span class="sh-ico" style="--ac:#f97316"><svg><use href="#i-card"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${t("dcc")}</h2><p>${t("dccSub")}</p></div><button class="iconbtn" data-close aria-label="${t("close")}"><svg><use href="#i-close"/></svg></button></div>
+      ${fromHome ? `<label class="fld dcc-city"><span>${state.lang === "ko" ? "결제한 도시" : "City you paid in"}</span><select id="dccCity">${cityOpts}</select></label>` : ""}
       <div class="dcc-grid">
         <label class="fld"><span>${t("dccLocal")} (${c.cur})</span><div class="price-in"><b>${c.sym}</b><input id="dccLocal" type="text" inputmode="decimal" placeholder="0"></div></label>
         <label class="fld"><span>${t("dccCharged")} (${h.cur})</span><div class="price-in"><b>${h.sym}</b><input id="dccCharged" type="text" inputmode="decimal" placeholder="0"></div></label>
@@ -746,10 +824,18 @@
       <div class="dcc-out" id="dccOut"><span>${t("dccEmpty")}</span></div>
       <div class="dcc-steps">
         <p>${t("dccTip")}</p><p>${t("dccSteps")}</p>
-        ${c.phr && c.phr.find(p => p.id === "dcc") ? `<div class="phrase small"><div class="ph-loc">${esc(c.phr.find(p => p.id === "dcc").loc)}</div><div class="ph-rom">${esc(c.phr.find(p => p.id === "dcc").rom)}</div><div class="ph-mean">${esc(state.lang === "ko" ? c.phr.find(p => p.id === "dcc").ko : c.phr.find(p => p.id === "dcc").en)}</div></div>` : ""}
+        ${c.phr && c.phr.find(p => p.id === "dcc") ? `<button class="phrase small" id="dccPhrase"><div class="ph-loc">${esc(c.phr.find(p => p.id === "dcc").loc)}</div><div class="ph-rom">${esc(c.phr.find(p => p.id === "dcc").rom)}</div><div class="ph-mean">${esc(state.lang === "ko" ? c.phr.find(p => p.id === "dcc").ko : c.phr.find(p => p.id === "dcc").en)}</div><span class="ph-open"><svg><use href="#i-chev"/></svg></span></button>` : ""}
       </div>`;
     openSheet();
     $("#sheetBody").querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    if (fromHome) {
+      const sel = $("#dccCity");
+      if (sel) sel.onchange = () => {
+        const nx = state.list.find(x => x.slug === sel.value);
+        if (nx) { const pack = state.packs[nx.slug]; if (pack) openDcc(pack, true); else loadCity(nx.slug).then(p => openDcc(p, true)); }
+      };
+    }
+    const dp = $("#dccPhrase"); if (dp) dp.onclick = () => { const p = c.phr.find(x => x.id === "dcc"); if (p) showPhrase(p, c); };
     const calc = () => {
       const lv = parseFloat($("#dccLocal").value.replace(/[^0-9.]/g, ""));
       const cv = parseFloat($("#dccCharged").value.replace(/[^0-9.]/g, ""));
@@ -765,11 +851,11 @@
       out.className = "dcc-out " + kind;
       const loss = extra > 0 ? `${h.sym}${fmtNum(extra, h.cur)}` : `${h.sym}0`;
       out.innerHTML = `<div class="dcc-big">${pct > 0 ? "+" : ""}${pct.toFixed(1)}%</div><div class="dcc-label">${label}</div>
-        <div class="dcc-rows"><span>${t("dccFee")}</span><b>${extra >= 0 ? "+" : "-"}${h.sym}${fmtNum(Math.abs(extra), h.cur)}</b></div>
-        <div class="dcc-rows"><span>${state.lang === "ko" ? "지금 내 돈으로" : "Your loss"}</span><b>${loss}</b></div>
-        <div class="dcc-rows"><span>${state.lang === "ko" ? "정상이라면" : "Should be"}</span><b>${h.sym}${fmtNum(fair, h.cur)}</b></div>
+        <div class="dcc-rows"><span>${t("dccFairPay")}</span><b>${h.sym}${fmtNum(fair, h.cur)}</b></div>
+        <div class="dcc-rows"><span>${extra >= 0 ? t("dccExtra") : (state.lang === "ko" ? "정상보다 적음" : "Below fair")}</span><b style="color:${extra > 0 ? "#B91C1C" : "#116B37"}">${extra >= 0 ? "+" : "-"}${h.sym}${fmtNum(Math.abs(extra), h.cur)}</b></div>
         <div class="dcc-rows"><span>${state.lang === "ko" ? "적용 환율" : "Implied rate"}</span><b>1 ${c.cur} = ${fmtNum(cv / lv, h.cur)} ${h.cur}</b></div>
-        ${pct > 1 ? `<div class="dcc-warn">${state.lang === "ko" ? "무조건 현지 통화 버튼을 누르세요" : "Always press the local-currency button"}</div>` : ""}
+        <div class="dcc-rows"><span>${t("dccRateNormal")}</span><b>1 ${c.cur} = ${fmtNum(fair / lv, h.cur)} ${h.cur}</b></div>
+        ${pct > 1 ? `<div class="dcc-warn">${t("dccRipLine")}</div>` : ""}
         <button class="flash-mini" id="dccShow">📺 ${state.lang === "ko" ? "현지 통화로 결제해 주세요 (No DCC)" : "Charge in local currency (No DCC)"}</button>`;
       const db = $("#dccShow"); if (db) db.onclick = () => { const p = (c.phr || []).find(x => x.id === "dcc"); if (p) showPhrase(p, c); };
     };
@@ -906,7 +992,7 @@
   });
   $("#homeSearch").onclick = openSearch;
   $("#citySearchBtn").onclick = openSearch;
-  $("#allCitiesBtn").onclick = () => { const e = $("#citiesTitle"); if (e) e.scrollIntoView({ behavior: "smooth" }); };
+  $("#allCitiesBtn").onclick = openAllCities;
   $("#cityBack").onclick = () => { state.city = null; go("#/" + state.lang); showView("home"); renderHome(); };
   $("#cityQ").addEventListener("input", (e) => {
     state.q = e.target.value;
