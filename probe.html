@@ -1,8 +1,8 @@
-<!doctype html><meta charset="utf-8"><title>probe</title>
-<style>html,body{margin:0;background:#fff}iframe{border:0;display:block}</style>
-<script>
+<!doctype html><html><head><meta charset="utf-8"><title>probe</title>
+<style>html,body{margin:0;background:#fff}iframe{border:0;display:block}</style></head>
+<body><script>
 const q=new URLSearchParams(location.search), w=+(q.get("w")||375), h=+(q.get("h")||900), c=q.get("c")||"bangkok";
 const f=document.createElement("iframe");
 f.width=w; f.height=h; f.src="./index.html?v=probe#/ko/"+c;
 document.body.appendChild(f);
-</script>
+</script></body></html>
