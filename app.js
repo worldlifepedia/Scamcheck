@@ -710,6 +710,8 @@
     renderHomeBar();
     $("#cityQ").value = state.q;
     $("#cityQ").placeholder = t("searchIn");
+    const gjt = $("#guideJumpTxt"); if (gjt) gjt.textContent = t("guideJump");
+    $("#cityTopName").textContent = L(city.name);
   }
 
   function renderGuide(box, city) {
