@@ -638,3 +638,11 @@ body.in-city .city-sticky{top:56px}
 .linkbtn{min-height:44px}
 .iconbtn{width:44px;height:44px}
 .row{min-height:72px}
+
+/* v4.4 — practical guide sits after the list, with a jump link under the hero */
+.guide-jump{display:flex;align-items:center;gap:7px;width:100%;min-height:44px;margin-top:8px;padding:0 12px;border-radius:12px;background:#fff;border:1px solid var(--line);font-size:12px;font-weight:800;color:var(--ink2);box-shadow:var(--shadow-sm);text-align:left}
+.guide-jump span:first-child{font-size:14px}
+.guide-jump svg{width:14px;height:14px;margin-left:auto;color:#C0C8D4}
+.guide{margin-top:18px}
+.picker-head{flex-wrap:nowrap}
+.picker-title{flex:1;min-width:0}

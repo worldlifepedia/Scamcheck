@@ -105,6 +105,7 @@
       excludedN: (n) => `검증 대기·제외 ${n}건`, myReport: "내 제보",
       newItemPh: "예: 코코넛 아이스크림", placeNamePh: "예: 아속역 앞",
       guideShow: "자세히", guideHide: "접기",
+      guideJump: "현지 팁 · 환전 · 물값 한눈에",
       fixedBadge: "정찰제 · 메뉴판 가격", fixedNote: "부르는 값이 아니라 메뉴·정찰 가격입니다. 아래 팁과 주문 문장만 확인하세요.",
     },
     en: {
@@ -193,6 +194,7 @@
       excludedN: (n) => `${n} unverified excluded`, myReport: "My report",
       newItemPh: "e.g. coconut ice cream", placeNamePh: "e.g. outside Asok station",
       guideShow: "More", guideHide: "Less",
+      guideJump: "Local tips, money and water charges",
       fixedBadge: "Fixed price · as listed", fixedNote: "This is a listed menu or counter price, not a quote. Use the tip and the order phrase below.",
     }
   };
@@ -701,6 +703,8 @@
     $("#cityWarn").innerHTML = `<svg><use href="#i-alert"/></svg><span>${esc(L(city.warn))}</span>`;
     const cmeta = (state.list && state.list.find(x => x.slug === city.slug)) || city;
     $("#cityMetrics").innerHTML = renderMetrics(cmeta, false);
+    const gj = $("#guideJump");
+    if (gj) gj.onclick = () => { const g = $("#cityGuide"); if (g) g.scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth", block: "start" }); };
     renderGuide(city);
     renderChips(city);
     renderBody(city);
@@ -709,16 +713,11 @@
     $("#cityQ").placeholder = t("searchIn");
   }
 
-  function renderGuide(city) {
+  function renderGuide(box, city) {
     const g = city.guide || {};
     const rows = [["air", "🛬"], ["tip", "🍽️"], ["cash", "💳"], ["fx", "💱"], ["trap", "⚠️"]]
       .filter(([k]) => g[k]);
-    let box = $("#cityGuide");
-    if (!box) {
-      box = document.createElement("div");
-      box.id = "cityGuide"; box.className = "guide";
-      $("#cityWarn").after(box);
-    }
+    if (!box) return;
     if (!rows.length) { box.hidden = true; return; }
     box.hidden = false;
     const open = !!state.guideOpen;
@@ -726,7 +725,7 @@
     box.innerHTML = `<h2>${esc(t("cityGuide"))}</h2><div class="guide-rows">${shown.map(([k, em]) => `
       <div class="guide-row"><span class="gr-ico">${em}</span><div><b>${esc(t("g" + k.charAt(0).toUpperCase() + k.slice(1)))}</b><p>${esc(L(g[k]))}</p></div></div>`).join("")}</div>
       ${rows.length > 3 ? `<button class="guide-toggle" id="guideToggle">${open ? t("guideHide") : t("guideShow")} <svg><use href="#i-chev"/></svg></button>` : ""}`;
-    const gt = $("#guideToggle"); if (gt) gt.onclick = () => { state.guideOpen = !open; renderGuide(city); };
+    const gt = box.querySelector("#guideToggle"); if (gt) gt.onclick = () => { state.guideOpen = !open; renderGuide(box, city); };
   }
 
   function renderChips(city) {
@@ -836,6 +835,8 @@
       body.appendChild(add);
       const gear = document.createElement("div"); gear.className = "gear"; body.appendChild(gear); renderGear(gear, city);
     }
+    const guideBox = document.createElement("div"); guideBox.className = "guide"; guideBox.id = "cityGuide";
+    body.appendChild(guideBox); renderGuide(guideBox, city);
     const foot = document.createElement("p"); foot.className = "city-foot";
     foot.textContent = t("howNote");
     body.appendChild(foot);
