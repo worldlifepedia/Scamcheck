@@ -705,13 +705,16 @@
     $("#cityMetrics").innerHTML = renderMetrics(cmeta, false);
     const gj = $("#guideJump");
     if (gj) gj.onclick = () => { const g = $("#cityGuide"); if (g) g.scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth", block: "start" }); };
-    renderChips(city);
-    renderBody(city);
-    renderHomeBar();
     $("#cityQ").value = state.q;
     $("#cityQ").placeholder = t("searchIn");
-    const gjt = $("#guideJumpTxt"); if (gjt) gjt.textContent = t("guideJump");
+    const gjt0 = $("#guideJumpTxt"); if (gjt0) gjt0.textContent = t("guideJump");
+    renderChips(city);
+    renderBody(city);
+    try { renderHomeBar(); } catch (e) { console.warn("homebar", e); }
+    $("#cityQ").value = state.q;
+    $("#cityQ").placeholder = t("searchIn");
     $("#cityTopName").textContent = L(city.name);
+    const gjt = $("#guideJumpTxt"); if (gjt) gjt.textContent = t("guideJump");
   }
 
   function renderGuide(box, city) {
