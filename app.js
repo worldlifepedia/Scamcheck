@@ -958,10 +958,10 @@
       ? `<div class="sheet-photo"><img src="img/items/${esc(it.im)}-400.jpg" alt="" decoding="async">`
       : `<div class="sheet-photo icon"><span class="sheet-ico-big"><svg><use href="#i-${esc(it.ic || CAT_META[it.c].ic)}"/></svg></span>`;
     sheet.innerHTML = `
-      ${photo}<span class="sheet-photo-tag">${CAT_META[it.c].emoji} ${esc(catLabel(it.c))}${it.vl ? " · " + esc(venueLabel(it.vl)) : ""}</span>
+      ${photo}${it.im ? `<span class="sheet-photo-tag">${CAT_META[it.c].emoji} ${esc(catLabel(it.c))}${it.vl ? " · " + esc(venueLabel(it.vl)) : ""}</span>` : ""}
         <button class="iconbtn sheet-close" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
       <div class="sheet-head">
-        <div class="sh-txt"><h2 id="sheetTitle">${esc(L(it.n))}</h2><p>${esc(L(it.s))}</p></div>
+        <div class="sh-txt"><h2 id="sheetTitle">${esc(L(it.n))}</h2><p>${CAT_META[it.c].emoji} ${esc(catLabel(it.c))}${it.vl ? " · " + esc(venueLabel(it.vl)) : ""} · ${esc(L(it.s))}</p></div>
       </div>
       ${(it.ng || it.c === "taxi") ? `<div class="judge">
         <div class="judge-label"><span>${t("fairRange")}</span><b>${esc(range(it, city))} <em>${esc(homeAmt(it.f[0], cur))}</em></b></div>
@@ -989,7 +989,7 @@
           <span class="ph-open"><svg><use href="#i-chev"/></svg></span>
         </button>`).join("")}
       </div>
-      ${it.note ? `<div class="warnline"><b>${t("ripShort")}</b> ${esc(L(it.note))}</div>` : ""}
+      ${it.note && it.c !== "taxi" ? `<div class="warnline"><b>${t("ripShort")}</b> ${esc(L(it.note))}</div>` : ""}
       ${it.wt ? `<div class="buybox"><span class="bb-ico">${it.c === "taxi" ? "🚇" : "🛒"}</span><div><b>${esc(it.c === "taxi" ? t("howRide") : t("whereBuy"))}</b><p>${esc(L(it.wt))}</p></div></div>` : ""}
       <div class="tipbox"><span>💡</span><div><b>${t("tip")}</b><p>${esc(L(it.tp))}</p></div></div>
       ${affFor(city, it)}
