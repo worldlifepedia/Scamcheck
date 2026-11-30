@@ -1164,7 +1164,7 @@
       return `<div class="trow prac"><b>${esc(L(x.t))}</b><span>${esc(L(x.b))}</span>${href ? `<a class="tlink" href="${href}" target="_blank" rel="sponsored noopener">${esc(label)}<svg><use href="#i-chev"/></svg></a>` : ""}</div>`;
     }).join("");
     const practical = pr ? `<section class="tsec"><h3><span>💡</span>${esc(t("tipPractical"))}</h3><div class="trows">${pr}</div></section>` : "";
-    const body = $("sheetBody");
+    const body = $("#sheetBody");
     body.innerHTML = `
       <div class="sheet-head"><span class="sh-ico" style="--ac:${city.accent}"><svg><use href="#i-globe"/></svg></span>
         <div class="sh-txt"><h2 id="sheetTitle">${esc(t("tipsTitle"))}</h2><p>${esc(L(city.name))} · ${esc(t("tipsSub"))}</p></div>
@@ -1184,7 +1184,7 @@
   function openOffline() {
     const list = state.list || [];
     const cached = list.filter(c => S.pack(c.slug));
-    const body = $("sheetBody");
+    const body = $("#sheetBody");
     const rows = cached.length
       ? cached.map(c => `<span class="off-chip">${esc(L(c.name))}</span>`).join("")
       : `<p class="off-none">${esc(t("offlineNone"))}</p>`;
