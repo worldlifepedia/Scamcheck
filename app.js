@@ -1022,10 +1022,10 @@
     const kr = state.home === "KR" && state.lang === "ko";
     if (kr) {
       const g = KR_GEAR.find(x => x.id === key) || KR_GEAR[0];
-      return { href: g.u, img: g.img, brand: "Coupang", name: g.n, why: g.d, price: g.p, rate: g.r, cta: t("coupangSee") };
+      return { href: g.u, img: g.img, brand: "Coupang", name: g.n, why: g.d, price: g.p, rate: g.r, cta: state.lang === "ko" ? "보기" : "View" };
     }
     const m = M.products.find(x => x.id === key) || M.products[0];
-    return { href: AFF.amazon(m.asin), img: m.img, brand: "Amazon", name: state.lang === "ko" ? m.name[0] : m.name[1], why: state.lang === "ko" ? m.why[0] : m.why[1], price: "$" + m.price, rate: "★" + m.rating, cta: t("amazonSee") };
+    return { href: AFF.amazon(m.asin), img: m.img, brand: "Amazon", name: state.lang === "ko" ? m.name[0] : m.name[1], why: state.lang === "ko" ? m.why[0] : m.why[1], price: "$" + m.price, rate: "★" + m.rating, cta: state.lang === "ko" ? "보기" : "View" };
   }
   function mgCard(key, label) {
     const g = gearItem(key);

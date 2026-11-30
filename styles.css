@@ -660,3 +660,5 @@ body.in-city .city-sticky{top:56px}
 .mg-h{font-size:11px;font-weight:900;color:var(--muted);margin:16px 0 0;letter-spacing:-.1px}
 .mg-row{display:grid;gap:6px;margin-top:6px}
 .method .mg{margin-top:8px}
+.mg-c{padding:7px 9px}
+.mg b{font-size:11px}
