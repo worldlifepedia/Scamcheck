@@ -639,7 +639,9 @@
     const re = sheet.querySelector("[data-rep-empty]"); if (re) re.onclick = () => openReport(city, it);
     sheet.querySelectorAll("[data-flag]").forEach(b => b.onclick = () => {
       const n = S.flagReport(it.id, b.dataset.flag);
-      toast(state.lang === "ko" ? (n >= 3 ? "허위 신고 3건 · 집계에서 제외했습니다" : "허위 신고로 표시했습니다") : (n >= 3 ? "3 flags · excluded from totals" : "Marked as fake"));
+      toast(state.lang === "ko"
+        ? (n >= 3 ? "허위 신고 3건 · 집계에서 제외했습니다" : `허위 신고 ${n}/3건 · 3건이 모이면 집계에서 제외됩니다`)
+        : (n >= 3 ? "3 flags · excluded from totals" : `${n}/3 flags · excluded at 3`));
       openItem(city, it);
     });
     sheet.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
