@@ -439,6 +439,13 @@ main{max-width:1120px;margin:0 auto;padding:0 16px 80px}
 .showcard-close svg{width:20px;height:20px}
 .toast{position:fixed;left:50%;bottom:calc(26px + var(--safe-b));transform:translateX(-50%);z-index:200;background:#0B1220;color:#fff;font-size:12.5px;font-weight:700;padding:11px 16px;border-radius:99px;box-shadow:0 10px 30px rgba(0,0,0,.3);animation:fade .2s}
 
+/* larger local-language line on phones — readable from arm's length on the street */
+@media (max-width:480px){
+  .showcard-inner{padding:26px 16px}
+  .show-loc{font-size:clamp(36px,10.2vw,52px);line-height:1.35}
+  .show-rom{margin-top:14px}
+}
+
 /* doc pages (static SEO) */
 .doc-body{background:#fff}
 .doc-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);z-index:20}
