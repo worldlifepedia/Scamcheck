@@ -774,9 +774,9 @@ def page_shell(lang, title, desc, rel, canonical, body, jsonld="", hreflang=None
         for l, href in hreflang.items():
             hre += f'<link rel="alternate" hreflang="{l}" href="{href}">\n'
     og_img = og_img or (SITE + "/img/cities/bangkok.jpg")
-    footer_aff = ("ScamCheck · 데이터 기준 2026-11-30 · Amazon Associate로서 해당 구매에서 수수료를 받습니다. 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다."
+    footer_aff = ("ScamCheck · 데이터 기준 2026-12-01 · Amazon Associate로서 해당 구매에서 수수료를 받습니다. 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다."
                   if lang == "ko" else
-                  "ScamCheck · data as of 2026-11-30 · As an Amazon Associate I earn from qualifying purchases.")
+                  "ScamCheck · data as of 2026-12-01 · As an Amazon Associate I earn from qualifying purchases.")
     return f"""<!DOCTYPE html><html lang="{lang}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">

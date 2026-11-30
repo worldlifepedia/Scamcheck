@@ -22,7 +22,7 @@
       kicker: "2026 여행지 물가 · 바가지 판정",
       heroTitle: "부른 값, 정상일까?",
       heroSub: "공항 교통부터 야시장 망고 한 봉지까지, 2026년 정상 가격을 바로 보여드립니다. 숫자만 넣으면 3초에 답해요.",
-      facts: (n, c) => `<b>${c}개 도시</b> · <b>${n.toLocaleString("ko-KR")}개 품목</b> · 2026년 11월 기준`,
+      facts: (n, c) => `<b>${c}개 도시</b> · <b>${n.toLocaleString("ko-KR")}개 품목</b> · 2026년 12월 기준`,
       searchPh: "도시·음식 검색 (예: 방콕 망고)",
       pickTitle: "어디로 가세요?",
       pickSub: "도시를 고르면 공항 교통·한 끼·커피 시세부터 보여드립니다",
@@ -135,7 +135,7 @@
       kicker: "2026 travel prices · overcharge check",
       heroTitle: "Is that price normal?",
       heroSub: "From the airport ride to a bag of mangoes at the night market — see the 2026 fair price, then type what they quoted you.",
-      facts: (n, c) => `<b>${c} cities</b> · <b>${n.toLocaleString("en-US")} items</b> · checked Nov 2026`,
+      facts: (n, c) => `<b>${c} cities</b> · <b>${n.toLocaleString("en-US")} items</b> · checked Dec 2026`,
       searchPh: "Search city or food (e.g. Bangkok mango)",
       pickTitle: "Where are you going?",
       pickSub: "Pick a city to see airport transfer, one meal and coffee prices first",
@@ -838,10 +838,10 @@
     const ko = state.lang === "ko";
     const base = ko ? "ko/" : "en/";
     el.innerHTML = ko
-      ? `<p><b>ScamCheck</b> · 데이터 기준 2026-11-30 · <a href="${base}methodology/">데이터 기준</a> · <a href="${base}about/">소개</a> · <a href="${base}privacy/">개인정보</a> · <a href="${base}affiliate/">제휴 고지</a></p>
+      ? `<p><b>ScamCheck</b> · 데이터 기준 2026-12-01 · <a href="${base}methodology/">데이터 기준</a> · <a href="${base}about/">소개</a> · <a href="${base}privacy/">개인정보</a> · <a href="${base}affiliate/">제휴 고지</a></p>
          <p>환율은 <a href="https://open.er-api.com" target="_blank" rel="noopener noreferrer">open.er-api.com</a>의 공개 환율을 씁니다. 가격은 공개 요금표·현지 물가 자료를 교차한 범위이며 현장에서 달라질 수 있습니다.</p>
          <p>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. Amazon Associate로서 해당 구매에서 수수료를 받습니다.</p>`
-      : `<p><b>ScamCheck</b> · data as of 2026-11-30 · <a href="${base}methodology/">How the data works</a> · <a href="${base}about/">About</a> · <a href="${base}privacy/">Privacy</a> · <a href="${base}affiliate/">Affiliate notice</a></p>
+      : `<p><b>ScamCheck</b> · data as of 2026-12-01 · <a href="${base}methodology/">How the data works</a> · <a href="${base}about/">About</a> · <a href="${base}privacy/">Privacy</a> · <a href="${base}affiliate/">Affiliate notice</a></p>
          <p>Rates come from the public <a href="https://open.er-api.com" target="_blank" rel="noopener noreferrer">open.er-api.com</a> feed. Prices are ranges cross-checked against public tariffs and local price data and can differ on the ground.</p>
          <p>We take part in the Coupang Partners programme and the Amazon Associates programme and may earn a commission on qualifying purchases.</p>`;
   }
