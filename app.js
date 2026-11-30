@@ -650,7 +650,7 @@
   async function enterCity(slug, fromRoute) {
     const meta = state.list && state.list.find(c => c.slug === slug);
     if (!meta) return;
-    state.city = slug; state.cat = "all"; state.q = ""; state.scamOnly = false; state.collapsed = {};
+    state.city = slug; state.cat = "all"; state.q = ""; state.scamOnly = false; state.collapsed = {}; state.guideOpen = false;
     if (!fromRoute) go("#/" + state.lang + "/" + slug);
     showView("city");
     $("#cityTopName").textContent = L(meta.name);

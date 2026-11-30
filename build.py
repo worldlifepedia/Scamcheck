@@ -613,7 +613,7 @@ def lang_index(cities, lang):
         cards += (f'<a class="d-city" href="{c["countrySlug"]}/{c["slug"]}/"><b>{esc(c["name"][lang=="en"])}</b>'
                   f'<span>{len(c["items"])} items · {esc(money(top,c,lang))} {esc(top["n"][lang=="en"])}</span></a>')
     body = f"""<main class="doc-main"><h1>{esc(name)}</h1>
-<p class="d-quick">{"28개 도시, 1,400개 이상 품목의 2026 정상 시세와 바가지 기준. 도시를 고르면 택시 구간·과일·식당·마트·기념품·입장권까지 한 번에." if lang=="ko" else "28 cities, 1,400+ items with 2026 fair prices and overcharge thresholds."}</p>
+<p class="d-quick">{"%d개 도시, %s개 품목의 2026 정상 시세와 바가지 기준. 도시를 고르면 공항 교통·야시장·식당·기념품·투어까지 한 번에." % (len(cities), format(sum(len(c["items"]) for c in cities), ",")) if lang=="ko" else "%d cities, %s items with 2026 fair prices and overcharge thresholds." % (len(cities), format(sum(len(c["items"]) for c in cities), ","))}</p>
 <p><a class="d-cta" href="{rel}#/{lang}">{"지도에서 열기" if lang=="ko" else "Open the map"} →</a></p>
 <div class="d-grid">{cards}</div></main>"""
     outdir = os.path.join(ROOT, lang)
