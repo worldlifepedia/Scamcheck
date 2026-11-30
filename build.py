@@ -357,7 +357,7 @@ def add_venue_variants(c):
         if any(i["id"] == iid for i in c["items"]):
             continue
         c["items"].append({
-            "id": iid, "c": base["c"], "ic": base.get("ic"), "n": [base["n"][0] + " · 관광지 식당", base["n"][1] + " · tourist restaurant"],
+            "id": iid, "c": base["c"], "ic": base.get("ic"), "n": [base["n"][0] + " · 관광지", base["n"][1] + " · tourist"],
             "s": ["관광지·쇼핑몰 식당 · 1인", "Tourist / mall restaurant · per person"],
             "f": f, "cau": round(f[1] * 1.4, 2), "rip": round(f[1] * 1.9, 2),
             "tg": ["1인", "Per person"], "tp": ["같은 음식이 노점·로컬 식당에서는 절반 이하입니다", "The same dish costs half or less at a stall or local shop"],

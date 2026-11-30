@@ -27,7 +27,7 @@
       pickTitle: "어디로 가세요?",
       pickSub: "도시를 고르면 공항 교통·한 끼·커피 시세부터 보여드립니다",
       allCities: "도시 전체",
-      mapOpen: "지도에서 고르기", mapClose: "목록으로 보기",
+      mapOpen: "지도", mapClose: "목록",
       mapHint: "도시를 눌러 보기 · 두 손가락으로 확대",
       metricAir: "공항→시내", metricMeal: "한 끼 식사", metricCoffee: "커피 한 잔",
       metricNote: "정상 범위의 중간값 · 내 통화 환산",
@@ -116,7 +116,7 @@
       pickTitle: "Where are you going?",
       pickSub: "Pick a city to see airport transfer, one meal and coffee prices first",
       allCities: "All cities",
-      mapOpen: "Pick on the map", mapClose: "Back to list",
+      mapOpen: "Map", mapClose: "List",
       mapHint: "Tap a city · pinch to zoom",
       metricAir: "Airport → city", metricMeal: "One meal", metricCoffee: "Coffee",
       metricNote: "Midpoint of the fair range, in your currency",
@@ -313,6 +313,7 @@
     $("#pickTitle").textContent = t("pickTitle"); $("#pickSub").textContent = t("pickSub");
     $("#allCitiesBtn").innerHTML = t("allCities") + " " + (state.list ? state.list.length : 28) + '<svg><use href="#i-chev"/></svg>';
     $("#mapToggleTxt").textContent = state.mapOpen ? t("mapClose") : t("mapOpen");
+    $("#mapToggle").classList.toggle("on", state.mapOpen);
     renderHeroFacts(); renderRegions(); renderCityPicker(); renderQuickStart(); renderTools(); renderHow();
     renderMap();
     $("#mapCard").hidden = !state.mapOpen;
@@ -1386,6 +1387,7 @@
     $("#mapCard").classList.toggle("open", state.mapOpen);
     $("#mapToggle").classList.toggle("open", state.mapOpen);
     $("#mapToggleTxt").textContent = state.mapOpen ? t("mapClose") : t("mapOpen");
+    $("#mapToggle").classList.toggle("on", state.mapOpen);
     if (state.mapOpen) requestAnimationFrame(() => { fitRegion(state.list.filter(c => state.region === "all" || c.region === state.region)); $("#mapCard").scrollIntoView({ block: "center", behavior: "smooth" }); });
   };
   $("#cityQ").addEventListener("input", (e) => {

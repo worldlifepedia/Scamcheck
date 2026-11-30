@@ -11,7 +11,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="favicon.svg">
-<link rel="stylesheet" href="styles.css?v=4.2.0">
+<link rel="stylesheet" href="styles.css?v=4.2.1">
 </head>
 <body>
 
@@ -75,9 +75,10 @@
         <div class="picker-title"><h2 id="pickTitle">어디로 가세요?</h2><p id="pickSub">도시를 고르면 공항 교통·한 끼·커피 시세부터 나옵니다</p></div>
         <button class="linkbtn" id="allCitiesBtn">도시 전체 28<svg><use href="#i-chev"/></svg></button>
       </div>
-      <div class="chips scroll-lg" id="mapRegions"></div>
-      <div class="city-grid" id="cityGrid"></div>
-      <button class="map-toggle" id="mapToggle"><svg><use href="#i-pin"/></svg><span id="mapToggleTxt">지도에서 고르기</span><svg class="mt-chev"><use href="#i-chev"/></svg></button>
+      <div class="picker-actions">
+        <div class="chips scroll-lg" id="mapRegions"></div>
+        <button class="map-btn" id="mapToggle" aria-label="지도에서 고르기"><svg><use href="#i-pin"/></svg><span id="mapToggleTxt">지도</span></button>
+      </div>
       <div class="mapcard" id="mapCard" hidden>
         <div class="map-head">
           <div class="map-zoom"><button id="zoomOut" aria-label="축소">−</button><button id="zoomIn" aria-label="확대">+</button></div>
@@ -90,6 +91,7 @@
           <div class="map-pop" id="mapPop" hidden></div>
         </div>
       </div>
+      <div class="city-grid" id="cityGrid"></div>
     </section>
 
     <div class="qs" id="quickStart"></div>
@@ -156,9 +158,9 @@
 <div class="toast" id="toast" hidden></div>
 
 <script>window.__err=[];window.addEventListener("error",function(e){window.__err.push(e.message)});</script>
-<script src="data.js?v=4.2.0"></script>
-<script src="map.js?v=4.2.0"></script>
-<script src="store.js?v=4.2.0"></script>
-<script src="app.js?v=4.2.0"></script>
+<script src="data.js?v=4.2.1"></script>
+<script src="map.js?v=4.2.1"></script>
+<script src="store.js?v=4.2.1"></script>
+<script src="app.js?v=4.2.1"></script>
 </body>
 </html>
