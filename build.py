@@ -677,7 +677,7 @@ def load():
         PRICEY = re.compile(r"\d[\d,.]*\s*(밧|엔|원|동|루피|리라|디르함|파운드|달러|유로|페소|바트|AED|THB|JPY|KRW)|\d+\s*[~–-]\s*\d+")
         for it in c["items"]:
             tg = it.get("tg") or ["", ""]
-            if MODE.search(tg[0]) or PRICEY.search(tg[0]):
+            if MODE.search(tg[0]) or PRICEY.search(tg[0]) or True:
                 it["tg"] = [unit_of(it, c, 0), unit_of(it, c, 1)]
         if wherebuy:
             for it in c["items"]:
@@ -803,7 +803,7 @@ def won_range(it, c, lang=0):
     return f"약 {a:,}원" if a == b else f"약 {a:,}~{b:,}원"
 
 
-UNIT_RE = re.compile(r"(\d+(?:\.\d+)?\s?(?:kg|g|ml|L|l|개|장|병|잔|인분|인|명|팩|봉|미|입|벌|세트|송이|통|컵|회|일|시간|분|km|마리|꼬치|관|정|캔|접시|그릇|대|척))")
+UNIT_RE = re.compile(r"(\d+(?:\.\d+)?\s?(?:kg|g|ml|L|l|개|장|병|잔|인분|인|명|팩|봉|미|입|벌|세트|송이|통|컵|회|일|시간|분|km|마리|꼬치|관|정|캔|접시|그릇|판|대|척))")
 UNIT_BAD = re.compile(r"현지가|정찰|기념품 기본|점심 기준|카페 기준|흥정|미터|교통카드|정가|앱|타기 전|가격표|공식|무시|정식|전액|총액|^편도$|^왕복$|^카드$|\d+\s*[~–—-]\s*\d+|Fixed|Local price|Negotiable|Meter|Official|App price|As listed|Menu price", re.I)
 CAT_UNIT = {"taxi": ["편도", "One way"], "fruit": ["1개", "Each"], "dining": ["1인분", "Per person"],
             "gift": ["1개", "Each"], "ticket": ["1인", "Per person"]}
