@@ -146,7 +146,7 @@
     const chips = el("div", "chips");
     D.cities.filter(c => state.region === "all" || c.region === state.region).forEach(c => {
       const b = el("button", "chip" + (c.id === state.cityId ? " on" : ""), `<b>${c.name}</b><span>${c.cur}</span>`);
-      b.onclick = () => { state.cityId = c.id; state.itemId = null; state.cat = "all"; renderAll(); };
+      b.onclick = () => { state.cityId = c.id; state.itemId = null; state.cat = "all"; const j = $("#jInput"); if (j) j.value = ""; renderAll(); };
       chips.appendChild(b);
     });
     nav.appendChild(chips);
@@ -355,7 +355,7 @@
       const row = card(i, c);
       const cityTag = el("span", "c-city", c.name);
       row.querySelector(".c-name").prepend(cityTag);
-      row.onclick = () => { state.cityId = c.id; state.itemId = i.id; state.q = ""; renderAll(); openDetail(i, c); };
+      row.onclick = () => { state.cityId = c.id; state.itemId = i.id; state.q = ""; const j = $("#jInput"); if (j) j.value = ""; renderAll(); openDetail(i, c); };
       list.appendChild(row);
     });
     box.appendChild(list);
@@ -369,7 +369,8 @@
 
     if (state.q) {
       const s = renderSearchResults(state.q); s.classList.add("dyn");
-      main.insertBefore(s, main.children[1] || null);
+      const anchor = main.querySelector(".block") || $(".aff-note");
+      main.insertBefore(s, anchor);
       return;
     }
 
@@ -498,6 +499,7 @@
           b.onclick = () => {
             state.home = h.code; S.setPref("home", h.code);
             renderHeader(); renderAll(); closeSheet("#curWrap");
+            setTimeout(() => { const cr = $("#cRate"); if (cr) cr.textContent = ""; }, 0);
           };
           grid.appendChild(b);
         });

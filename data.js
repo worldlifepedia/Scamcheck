@@ -67,7 +67,7 @@ window.FP_DATA = {
           src:[{t:"AOT 공식",d:"2026.10",u:"https://suvarnabhumi.airportthai.co.th/service/transportation/detail/211"},{t:"2026 실측",d:"2026.10.12",u:"https://bangkok-airport-transfers.com/bangkok-airport-taxi/"}],seed:[{d:"2026.10",p:480,v:"fair"}]},
         {id:"bkk-tuktuk",cat:"scam",icon:"taxi",name:"툭툭 1~2km",sub:"카오산·차이나타운",fair:[60,120],caution:200,rip:300,ripNote:"300+ 요구",tag:"타기 전 흥정",tip:"20밧 “투어”는 보석상 쇼핑行",
           src:[{t:"Thaiger",d:"2025.10",u:"https://thethaiger.com/travel/thailand-travel/riding-thailands-iconic-tuk-tuks-a-local-guide-for-foreigners"}],seed:[{d:"2025.03",p:200,v:"over"}]},
-        {id:"bkk-grandpalace",cat:"scam",icon:"temple",name:"왕궁 입장료",sub:"왓 프라깨우 포함",fair:[500,500],caution:600,rip:800,ripNote:"투어 1,500+",tag:"정가 500",tip:"8:30–15:30. “문 닫음” 무시",
+        {id:"bkk-grandpalace",cat:"scam",top:3,icon:"temple",name:"왕궁 입장료",sub:"왓 프라깨우 포함",fair:[500,500],caution:600,rip:800,ripNote:"투어 1,500+",tag:"정가 500",tip:"8:30–15:30. “문 닫음” 무시",
           src:[{t:"왕궁 공식",d:"2026",u:"https://www.royalgrandpalace.th/en/visit/practical-information"}],seed:[{d:"2026",p:500,v:"fair"}]},
         {id:"bkk-boat",cat:"scam",icon:"boat",name:"짜오프라야 보트",sub:"사톤 ↔ 왕궁",fair:[18,18],caution:60,rip:400,ripNote:"롱테일 1,500–2,000",tag:"주황 깃발 18밧",tip:"Tha Chang(N9) 하차",
           src:[{t:"짜오프라야 공식",d:"2026.11.20",u:"https://www.chaophrayaexpressboat.com/chaophrayaexpressboat?lang=en"}],seed:[{d:"2026.11",p:18,v:"fair"}]},
