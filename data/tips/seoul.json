@@ -1,28 +1,227 @@
 {
  "stay": [
-  ["명동·을지로: 관광·쇼핑 도보권, 지하철 환승 최고", "Myeongdong and Euljiro: walk to shopping, best subway links"],
-  ["홍대·연남: 젊은 바·카페, 밤에도 활기", "Hongdae and Yeonnam: youth bars and cafes, lively late"],
-  ["강남·삼성: 업무지구, 조용하고 호텔 가성비", "Gangnam and Samseong: business district, quiet and good value"]
+  [
+   "명동·을지로: 관광·쇼핑 도보권, 지하철 환승 최고",
+   "Myeongdong and Euljiro: walk to shopping, best subway links"
+  ],
+  [
+   "홍대·연남: 젊은 바·카페, 밤에도 활기",
+   "Hongdae and Yeonnam: youth bars and cafes, lively late"
+  ],
+  [
+   "강남·삼성: 업무지구, 조용하고 호텔 가성비",
+   "Gangnam and Samseong: business district, quiet and good value"
+  ]
  ],
  "night": [
-  ["한강 야경(반포대교 20:00 무지개분수), 편의점 맥주", "Han River views and the Banpo Bridge rainbow fountain at 20:00"],
-  ["광장시장·을지로 노포는 22시 전후 마감, 홍대 클럽은 새벽까지", "Gwangjang and Euljiro close around 22:00; Hongdae clubs run to dawn"],
-  ["택시 심야 할증 20~40%, 카카오T로 호출", "Late-night taxis add 20–40%; hail with Kakao T"]
+  [
+   "한강 야경(반포대교 20:00 무지개분수), 편의점 맥주",
+   "Han River views and the Banpo Bridge rainbow fountain at 20:00"
+  ],
+  [
+   "광장시장·을지로 노포는 22시 전후 마감, 홍대 클럽은 새벽까지",
+   "Gwangjang and Euljiro close around 22:00; Hongdae clubs run to dawn"
+  ],
+  [
+   "택시 심야 할증 20~40%, 카카오T로 호출",
+   "Late-night taxis add 20–40%; hail with Kakao T"
+  ]
  ],
  "shop": [
-  ["명동·성수: 화장품·편집숍, 면세점 5,000원? 아니라 3만원 기준", "Myeongdong and Seongsu for cosmetics; duty-free needs a passport and minimum spend"],
-  ["동대문 DDP·동대문시장: 야간 도매·소매", "Dongdaemun DDP and market for late-night wholesale and retail"],
-  ["아울렛: 파주 프리미엄 아울렛(서울역 버스 1시간), 마리오 아울렛(가산)", "Paju Premium Outlets (1 hour by bus) or Mario Outlet in Gasan"]
+  [
+   "명동·성수: 화장품·편집숍, 면세점 5,000원? 아니라 3만원 기준",
+   "Myeongdong and Seongsu for cosmetics; duty-free needs a passport and minimum spend"
+  ],
+  [
+   "동대문 DDP·동대문시장: 야간 도매·소매",
+   "Dongdaemun DDP and market for late-night wholesale and retail"
+  ],
+  [
+   "아울렛: 파주 프리미엄 아울렛(서울역 버스 1시간), 마리오 아울렛(가산)",
+   "Paju Premium Outlets (1 hour by bus) or Mario Outlet in Gasan"
+  ]
  ],
  "sale": [
-  ["1월·7월 정기 세일, 코리아세일페스타 11월", "January and July sales; Korea Sale Festa in November"],
-  ["면세점은 3만 원 이상 구매 시 환급, 공항 인도장", "Duty-free refunds over KRW 30,000, collected at the airport"]
+  [
+   "1월·7월 정기 세일, 코리아세일페스타 11월",
+   "January and July sales; Korea Sale Festa in November"
+  ],
+  [
+   "면세점은 3만 원 이상 구매 시 환급, 공항 인도장",
+   "Duty-free refunds over KRW 30,000, collected at the airport"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 1만~3만 원, eSIM 사전 설치 가능", "Airport SIM KRW 10,000–30,000; eSIM also works"],"link":"airalo"},
-  {"ico":"🎟️","t":["궁·전망대","Palaces and towers"],"b":["경복궁 3,000원, 한복 착용 시 무료. N서울타워 21,000원", "Gyeongbokgung is KRW 3,000 and free in hanbok; N Seoul Tower KRW 21,000"],"link":"klookSeoul"},
-  {"ico":"🚇","t":["공항→시내","Airport to city"],"b":["AREX 일반 9,500원(53분), 직통 11,000원. 리무진 17,000원", "AREX all-stop KRW 9,500; express 11,000; limousine 17,000"]},
-  {"ico":"💵","t":["결제","Paying"],"b":["카드 대부분 가능, 노점은 현금. 티머니 카드 편의점 충전", "Cards work almost everywhere; stalls need cash; top up T-money at convenience stores"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["궁궐은 월요일 휴무(경복궁 화요일), 백화점 20:00 마감", "Palaces close Mondays (Gyeongbokgung Tuesdays); department stores at 20:00"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 1만~3만 원, eSIM 사전 설치 가능",
+    "Airport SIM KRW 10,000–30,000; eSIM also works"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "궁·전망대",
+    "Palaces and towers"
+   ],
+   "b": [
+    "경복궁 3,000원, 한복 착용 시 무료. N서울타워 21,000원",
+    "Gyeongbokgung is KRW 3,000 and free in hanbok; N Seoul Tower KRW 21,000"
+   ],
+   "link": "klookSeoul"
+  },
+  {
+   "ico": "🚇",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "AREX 일반 9,500원(53분), 직통 11,000원. 리무진 17,000원",
+    "AREX all-stop KRW 9,500; express 11,000; limousine 17,000"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "결제",
+    "Paying"
+   ],
+   "b": [
+    "카드 대부분 가능, 노점은 현금. 티머니 카드 편의점 충전",
+    "Cards work almost everywhere; stalls need cash; top up T-money at convenience stores"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "궁궐은 월요일 휴무(경복궁 화요일), 백화점 20:00 마감",
+    "Palaces close Mondays (Gyeongbokgung Tuesdays); department stores at 20:00"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "외국인은 e-Arrival Card(e-arrivalcard.go.kr) 무료 제출(도착 3일 전부터). K-ETA는 비자면제 국가만 별도.",
+   "Foreign visitors submit the free e-Arrival Card from 3 days before arrival; K-ETA is separate and applies to visa-waiver countries."
+  ],
+  [
+   "220V, C/F형. 서울 여름 25~33℃·장마, 겨울 -8~3℃. 미세먼지 심한 날은 마스크.",
+   "220V type C/F. Seoul summers 25–33°C with monsoon rain, winters -8–3°C; wear a mask on bad air days."
+  ],
+  [
+   "카드·모바일 결제가 거의 전부. 티머니 카드가 지하철·버스·편의점 공용.",
+   "Cards and mobile pay work almost everywhere; a T-money card covers subway, bus and convenience stores."
+  ],
+  [
+   "관광지 식당은 대개 정찰·부가세 포함. 팁은 없습니다.",
+   "Restaurant prices are fixed and include VAT; there is no tipping."
+  ]
+ ],
+ "emergency": [
+  [
+   "경찰 112 · 구급·소방 119(영어·중국어 통역).",
+   "Police 112 · ambulance/fire 119 with English and Chinese interpretation."
+  ],
+  [
+   "외국인종합안내센터 1345(24시간, 다국어).",
+   "Korea Travel Hotline 1345 (24h, multilingual)."
+  ],
+  [
+   "세브란스·아산병원·서울대병원 — 외국인 진료 센터.",
+   "Severance, Asan and Seoul National University hospitals run international clinics."
+  ]
+ ],
+ "depart": [
+  [
+   "외국인 택스리펀: 1회 15,000원 이상, 즉시환급 100만원 미만·총 500만원, 시내환급 600만원, 3개월 내 반출.",
+   "Foreign visitor tax refund: ₩15,000+ per purchase, immediate refund under ₩1 M per receipt and ₩5 M total, downtown refund up to ₩6 M, goods out within 3 months."
+  ],
+  [
+   "공항 키오스크에서 여권·영수증 스캔 후 환급. 물품은 위탁 전 제시.",
+   "Scan passport and receipts at the airport kiosk; show goods before baggage drop."
+  ],
+  [
+   "인천공항 3시간 전. 출국장 보안·출국심사 40~60분.",
+   "Arrive 3 hours early at Incheon; security and immigration take 40–60 minutes."
+  ],
+  [
+   "한국 출국 시 별도 면세 한도 없음, 도착지 규정을 따릅니다.",
+   "Korea imposes no exit duty-free limit; the destination's rules apply."
+  ]
+ ],
+ "arrive": [
+  [
+   "인천공항: 공항철도 직통 9,500원(43분, 05:20~22:40), 일반 4,150원. 심야버스 N6001이 24시 이후 운행.",
+   "Incheon: AREX express ₩9,500 (43 min, 05:20–22:40), all-stop ₩4,150; night bus N6001 runs after midnight."
+  ],
+  [
+   "김포공항은 지하철 5·9호선으로 시내 25분. 택시는 인천 65,000~80,000원, 김포 25,000원 선.",
+   "Gimpo is 25 minutes from town on lines 5 and 9; taxis run ₩65,000–80,000 from Incheon and about ₩25,000 from Gimpo."
+  ],
+  [
+   "유심은 공항 1층 통신사 부스(3일 15,000원~). eSIM이면 도착 즉시 데이터. 티머니 카드 편의점 구매.",
+   "SIMs at the arrivals-floor carrier booths (from ₩15,000 for three days); an eSIM gives data on landing. Buy a T-money card at any convenience store."
+  ],
+  [
+   "택시 호객은 공항 공식 승차장만 이용. 심야 할증 20%.",
+   "Use only the official taxi rank; there is a 20% late-night surcharge."
+  ]
+ ],
+ "eat": [
+  [
+   "광장시장(빈대떡·마약김밥)과 통인시장(엽전 도시락)이 관광지 식당보다 30% 쌉니다.",
+   "Gwangjang (mung-bean pancakes) and Tongin (coin lunchbox) markets are 30% under tourist restaurants."
+  ],
+  [
+   "한 끼는 김치찌개 9,000원, 삼겹살 1인 15,000~20,000원. 을지로 노포가 가성비.",
+   "A meal is ₩9,000 for kimchi stew and ₩15,000–20,000 a head for samgyeopsal; Euljiro's old shops are the value pick."
+  ],
+  [
+   "체인 판단: BBQ·교촌 치킨 18,000~23,000원, 김밥천국 3,500원 — 위생·정찰 안정. 배달앱 할인 확인.",
+   "Chains: BBQ and Kyochon chicken ₩18,000–23,000, Kimbap Cheonguk ₩3,500 — clean and fixed-price; check delivery-app coupons."
+  ],
+  [
+   "아침은 편의점 도시락 4,500원 또는 토스트 3,000원. 커피는 메가커피 1,500원.",
+   "Breakfast: convenience bento ₩4,500 or street toast ₩3,000; coffee at Mega Coffee ₩1,500."
+  ]
+ ],
+ "photo": [
+  [
+   "남산 팔각정은 무료 전망 — 케이블카 15,000원, 도보 40분. 일몰 후 30분이 최적.",
+   "Namsan's pavilion is a free viewpoint — cable car ₩15,000 or a 40-minute walk; best 30 minutes after sunset."
+  ],
+  [
+   "N서울타워 전망대 21,000원, 롯데월드타워 서울스카이 29,000원. 대안은 무료인 북악스카이웨이.",
+   "N Seoul Tower is ₩21,000 and Lotte World Tower's Seoul Sky ₩29,000; Bukak Skyway is free."
+  ],
+  [
+   "한강 야경은 반포대교 무지개분수(4~10월, 20시·21시) 또는 뚝섬한강공원. 무료.",
+   "Han River night shots: Banpo Bridge rainbow fountain (April–October, 20:00 and 21:00) or Ttukseom Park — free."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 경복궁(3,000원, 10시 수문장 교대) → 북촌한옥마을 → 인사동. 4시간.",
+   "Half day: Gyeongbokgung (₩3,000, guard change at 10:00) → Bukchon hanok village → Insadong. Four hours."
+  ],
+  [
+   "하루: 광장시장 아침 → 경복궁 → 북촌 → 익선동 → 저녁 한강. 지하철 1일권 충분.",
+   "Full day: Gwangjang breakfast → Gyeongbokgung → Bukchon → Ikseon-dong → Han River at night."
+  ],
+  [
+   "비 오는 날: 국립중앙박물관(무료)·리움미술관·동대문 DDP. 코엑스 아쿠아리움도 실내.",
+   "Rainy day: National Museum (free), Leeum Museum, Dongdaemun DDP, or the COEX aquarium."
+  ]
  ]
 }

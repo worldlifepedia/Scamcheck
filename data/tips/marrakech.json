@@ -1,27 +1,223 @@
 {
  "stay": [
-  ["메디나 리야드: 골목 분위기·테라스, 차량 진입 안 됨", "Medina riads: courtyard atmosphere, no car access"],
-  ["게리즈·히베라주: 현대식 호텔·수영장, 조용", "Guéliz and Hivernage: modern hotels and pools, quiet"],
-  ["메디나 골목 깊숙한 숙소는 밤 귀가 길 어두움 — 안내 요청", "Deep-medina stays mean dark walks home — ask the riad to guide you"]
+  [
+   "메디나 리야드: 골목 분위기·테라스, 차량 진입 안 됨",
+   "Medina riads: courtyard atmosphere, no car access"
+  ],
+  [
+   "게리즈·히베라주: 현대식 호텔·수영장, 조용",
+   "Guéliz and Hivernage: modern hotels and pools, quiet"
+  ],
+  [
+   "메디나 골목 깊숙한 숙소는 밤 귀가 길 어두움 — 안내 요청",
+   "Deep-medina stays mean dark walks home — ask the riad to guide you"
+  ]
  ],
  "night": [
-  ["쟈마 엘 프나 광장: 밤에 먹거리·공연, 사진 찍고 돈 요구하는 공연자 주의", "Jemaa el-Fna at night: food stalls and performers — some demand money after photos"],
-  ["게리즈 카페·바, 술 파는 곳은 호텔 중심", "Guéliz cafes and bars; alcohol is mostly in hotels"],
-  ["메디나 밤 골목은 호객·길 안내 사기 많음", "Medina lanes at night bring touts and fake guides"]
+  [
+   "쟈마 엘 프나 광장: 밤에 먹거리·공연, 사진 찍고 돈 요구하는 공연자 주의",
+   "Jemaa el-Fna at night: food stalls and performers — some demand money after photos"
+  ],
+  [
+   "게리즈 카페·바, 술 파는 곳은 호텔 중심",
+   "Guéliz cafes and bars; alcohol is mostly in hotels"
+  ],
+  [
+   "메디나 밤 골목은 호객·길 안내 사기 많음",
+   "Medina lanes at night bring touts and fake guides"
+  ]
  ],
  "shop": [
-  ["수크 세마린·카스바: 양탄자·가죽·램프, 40%부터 흥정", "Souk Semmarine and Kasbah for rugs, leather and lamps — open at 40%"],
-  ["게리즈 부티크·마조렐 거리: 정찰제 공예품", "Guéliz boutiques for fixed-price crafts"],
-  ["아울렛 없음. 아르간 오일은 협동조합 매장이 정품", "No outlets; buy argan oil at a cooperative"]
+  [
+   "수크 세마린·카스바: 양탄자·가죽·램프, 40%부터 흥정",
+   "Souk Semmarine and Kasbah for rugs, leather and lamps — open at 40%"
+  ],
+  [
+   "게리즈 부티크·마조렐 거리: 정찰제 공예품",
+   "Guéliz boutiques for fixed-price crafts"
+  ],
+  [
+   "아울렛 없음. 아르간 오일은 협동조합 매장이 정품",
+   "No outlets; buy argan oil at a cooperative"
+  ]
  ],
  "sale": [
-  ["1월·7월 세일, 라마단 전후 프로모션", "January and July sales, promotions around Ramadan"]
+  [
+   "1월·7월 세일, 라마단 전후 프로모션",
+   "January and July sales, promotions around Ramadan"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 100~200 MAD, eSIM 사전 설치 가능", "Airport SIM 100–200 MAD; eSIM also works"],"link":"airalo"},
-  {"ico":"🎟️","t":["마조렐·사막투어","Majorelle and desert tours"],"b":["마조렐 150 MAD, 사막 투어 600~1,500 MAD — 리야드 통해 예약이 안전", "Majorelle 150 MAD; desert tours 600–1,500 — book through your riad"],"link":"se3"},
-  {"ico":"🚕","t":["이동","Getting around"],"b":["쁘띠택시 30~60 MAD(시내), 흥정 필수. 공항 150~250 MAD", "Petit taxis 30–60 MAD in town, always negotiate; airport 150–250"]},
-  {"ico":"💵","t":["현금·흥정","Cash and bargaining"],"b":["카드 되는 곳 적음 — 디르함 현금. 가격은 처음의 40~50%부터", "Few places take cards — carry dirhams; open at 40–50% of the first price"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["금요일 오후 일부 상점 휴무, 쟈마 광장은 해질녘부터 활기", "Some shops close Friday afternoon; the square wakes at dusk"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 100~200 MAD, eSIM 사전 설치 가능",
+    "Airport SIM 100–200 MAD; eSIM also works"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "마조렐·사막투어",
+    "Majorelle and desert tours"
+   ],
+   "b": [
+    "마조렐 150 MAD, 사막 투어 600~1,500 MAD — 리야드 통해 예약이 안전",
+    "Majorelle 150 MAD; desert tours 600–1,500 — book through your riad"
+   ],
+   "link": "se3"
+  },
+  {
+   "ico": "🚕",
+   "t": [
+    "이동",
+    "Getting around"
+   ],
+   "b": [
+    "쁘띠택시 30~60 MAD(시내), 흥정 필수. 공항 150~250 MAD",
+    "Petit taxis 30–60 MAD in town, always negotiate; airport 150–250"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "현금·흥정",
+    "Cash and bargaining"
+   ],
+   "b": [
+    "카드 되는 곳 적음 — 디르함 현금. 가격은 처음의 40~50%부터",
+    "Few places take cards — carry dirhams; open at 40–50% of the first price"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "금요일 오후 일부 상점 휴무, 쟈마 광장은 해질녘부터 활기",
+    "Some shops close Friday afternoon; the square wakes at dusk"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "한국 여권 무비자 90일, 여권 6개월 이상.",
+   "Koreans are visa-free for 90 days with 6 months' validity."
+  ],
+  [
+   "입국카드는 기내에서 받아 미리 작성. 메디나에서 여권을 요구하는 '가이드'는 거절.",
+   "Fill the paper arrival card on the plane; refuse any 'guide' in the medina who asks for your passport."
+  ],
+  [
+   "220V, C/E형. 3~5월·9~11월이 적기(20~28℃), 7~8월 마라케시 40℃+, 겨울 밤 5℃.",
+   "220V type C/E. March–May and September–November are best (20–28°C); Marrakech hits 40°C+ in July–August and 5°C at night in winter."
+  ],
+  [
+   "현금(MAD)이 기본 — 시장·택시·리야드 팁. ATM은 시내 은행 앞이 안전.",
+   "Cash (MAD) is the norm for souks, taxis and riad tips; use ATMs at banks in town."
+  ]
+ ],
+ "emergency": [
+  [
+   "경찰 190 · 구급 15 · 왕립헌병 177.",
+   "Police 190 · ambulance 15 · royal gendarmerie 177."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주모로코 한국대사관(라바트).",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in Rabat."
+  ],
+  [
+   "Polyclinique du Sud(마라케시), CHU Ibn Rochd(카사블랑카) — 응급 진료.",
+   "Polyclinique du Sud (Marrakech) and CHU Ibn Rochd (Casablanca) handle emergencies."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT 20% 환급: 같은 매장 2,000MAD 이상, 여권, 3개월 내 반출. 공항 세관 확인 후 환급.",
+   "20% VAT refund: 2,000 MAD+ per store, passport, goods out within 3 months; customs check then refund."
+  ],
+  [
+   "마라케시 공항은 환급 창구가 작아 3시간 전 도착 권장. 환전 영수증 보관.",
+   "Marrakech's refund desk is small — arrive 3 hours early and keep exchange receipts."
+  ],
+  [
+   "공항 3시간 전. 시내→공항 택시 100~150MAD.",
+   "Arrive 3 hours early; a taxi to the airport is 100–150 MAD."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 아르간 오일은 액체 규정(위탁).",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; argan oil counts as liquid — check it in."
+  ]
+ ],
+ "arrive": [
+  [
+   "메나라공항: 택시 100~150MAD(정찰 표시), 시내버스 30MAD. 리야드 픽업은 200MAD 선.",
+   "Menara Airport: taxi 100–150 MAD (posted), city bus 30; a riad pickup is about 200."
+  ],
+  [
+   "리야드는 차가 못 들어가는 골목 안이 많습니다 — 픽업 지점을 미리 받으세요.",
+   "Many riads sit in alleys no car can enter — get a pickup point in advance."
+  ],
+  [
+   "eSIM 또는 공항 SIM(100~200MAD). 현금이 기본 — ATM은 시내 은행 앞.",
+   "Use an eSIM or airport SIM (100–200 MAD); cash is standard, and use ATMs at banks in town."
+  ],
+  [
+   "광장·수크에서 길 안내를 자처하는 사람은 팁을 요구합니다 — 리야드 지도나 구글맵 사용.",
+   "People offering to guide you in the square or souk want a tip — use your riad's map or Google Maps."
+  ]
+ ],
+ "eat": [
+  [
+   "제마 엘 프나 광장 식당은 2배. 메디나 골목 로컬 식당 타진 50MAD, 쿠스쿠스 60.",
+   "Jemaa el-Fna restaurants double it; medina back-street tajine is 50 MAD and couscous 60."
+  ],
+  [
+   "한 끼는 타진 50~80MAD, 하리라 수프 10, 민트티 10~15.",
+   "A meal is tajine at 50–80 MAD, harira soup 10, mint tea 10–15."
+  ],
+  [
+   "체인 판단: 메디나에 대형 체인은 거의 없음 — 리야드 조식이 가장 안전. 광장 노점은 야식용.",
+   "Chains barely exist in the medina — the riad breakfast is safest, and square stalls are for late snacks."
+  ],
+  [
+   "아침은 리야드 조식(빵·올리브·아몬드·민트티) 포함이 대부분.",
+   "Breakfast is usually included at the riad: bread, olives, almonds and mint tea."
+  ]
+ ],
+ "photo": [
+  [
+   "쿠투비아 모스크는 일몰 때 서쪽 정원에서 무료 — 마라케시 상징.",
+   "Koutoubia at sunset from the western gardens is free — the Marrakech icon."
+  ],
+  [
+   "마조렐 정원 150MAD, 오전 8시 오픈 직후가 인적 드묾. 이브 생 로랑 박물관 100.",
+   "Majorelle Garden is 150 MAD, quietest right at 08:00; the YSL Museum is 100."
+  ],
+  [
+   "리야드 루프탑에서 광장 야경 — 숙소 루프탑이면 무료. 18:30 이후.",
+   "Rooftop views over the square are free from your riad after 18:30."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 수크 → 바히아 궁전(70MAD) → 제마 엘 프나 저녁. 4시간.",
+   "Half day: souks → Bahia Palace (70) → Jemaa el-Fna at dusk. Four hours."
+  ],
+  [
+   "하루: 오전 마조렐 → 메디나 수크 → 오후 리야드 휴식 → 저녁 광장.",
+   "Full day: Majorelle in the morning → medina souks → riad rest → the square at night."
+  ],
+  [
+   "비 오는 날: 마조렐·이브 생 로랑 박물관·리야드. 우기는 11~3월 짧은 소나기.",
+   "Rainy day: Majorelle, the YSL Museum or the riad; the wet season is short showers November–March."
+  ]
  ]
 }

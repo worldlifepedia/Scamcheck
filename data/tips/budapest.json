@@ -1,27 +1,223 @@
 {
  "stay": [
-  ["5구·7구(유대인 지구): 관광·루인바 도보권, 밤 시끄러움", "District V and VII: walk to sights and ruin bars, loud at night"],
-  ["부다 언덕(1구): 조용하고 전망 좋음", "Buda side (District I): quiet with views"],
-  ["8구 일부는 밤 치안 주의 — 숙소 위치 확인", "Parts of District VIII are rough at night — check the exact address"]
+  [
+   "5구·7구(유대인 지구): 관광·루인바 도보권, 밤 시끄러움",
+   "District V and VII: walk to sights and ruin bars, loud at night"
+  ],
+  [
+   "부다 언덕(1구): 조용하고 전망 좋음",
+   "Buda side (District I): quiet with views"
+  ],
+  [
+   "8구 일부는 밤 치안 주의 — 숙소 위치 확인",
+   "Parts of District VIII are rough at night — check the exact address"
+  ]
  ],
  "night": [
-  ["루인바(7구): 맥주 800~1,500 HUF, 입장 무료인 곳 많음", "Ruin bars in District VII: beer 800–1,500 HUF, often free entry"],
-  ["도나우 야경 크루즈 6,000~10,000 HUF, 21시 이후 조명", "Danube night cruise 6,000–10,000 HUF; lights on after 21:00"],
-  ["택시는 Bolt 권장, 길에서 잡은 택시 바가지", "Use Bolt; street-hailed taxis overcharge"]
+  [
+   "루인바(7구): 맥주 800~1,500 HUF, 입장 무료인 곳 많음",
+   "Ruin bars in District VII: beer 800–1,500 HUF, often free entry"
+  ],
+  [
+   "도나우 야경 크루즈 6,000~10,000 HUF, 21시 이후 조명",
+   "Danube night cruise 6,000–10,000 HUF; lights on after 21:00"
+  ],
+  [
+   "택시는 Bolt 권장, 길에서 잡은 택시 바가지",
+   "Use Bolt; street-hailed taxis overcharge"
+  ]
  ],
  "shop": [
-  ["바치 거리·그레이트 마켓: 파프리카·토카이, 관광객 가격", "Váci utca and the Great Market Hall for paprika and Tokaji at tourist prices"],
-  ["아레나 몰·웨스트엔드: 정찰제", "Arena Mall and WestEnd for fixed prices"],
-  ["프리미엄 아울렛 부다페스트(버스 30분): 아울렛", "Premium Outlet Budapest (30 min by bus)"]
+  [
+   "바치 거리·그레이트 마켓: 파프리카·토카이, 관광객 가격",
+   "Váci utca and the Great Market Hall for paprika and Tokaji at tourist prices"
+  ],
+  [
+   "아레나 몰·웨스트엔드: 정찰제",
+   "Arena Mall and WestEnd for fixed prices"
+  ],
+  [
+   "프리미엄 아울렛 부다페스트(버스 30분): 아울렛",
+   "Premium Outlet Budapest (30 min by bus)"
+  ]
  ],
  "sale": [
-  ["1월·7월 정기 세일, 12월 크리스마스 마켓", "January and July sales; Christmas markets in December"]
+  [
+   "1월·7월 정기 세일, 12월 크리스마스 마켓",
+   "January and July sales; Christmas markets in December"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 3,000~5,000 HUF, eSIM 사전 설치 가능", "Airport SIM 3,000–5,000 HUF; eSIM also works"],"link":"airalo"},
-  {"ico":"♨️","t":["온천·국회","Baths and Parliament"],"b":["세체니 온천 6,500~9,000 HUF, 국회 투어 6,000~12,000 HUF — 온라인 예약", "Széchenyi baths 6,500–9,000 HUF, Parliament tour 6,000–12,000 — book online"],"link":"se3"},
-  {"ico":"🚌","t":["공항→시내","Airport to city"],"b":["100E 버스 2,200 HUF(40분), 택시 5,000~8,000 HUF", "Bus 100E is 2,200 HUF (40 min); taxi 5,000–8,000"]},
-  {"ico":"💵","t":["환전","Exchange"],"b":["'0% 수수료' 환전소도 환율 나쁨 — 은행·ATM. 유로 받는 곳은 불리한 환율", "Even '0% commission' counters give poor rates — use banks or ATMs; euro prices are worse"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["국회의사당은 예약 매진 잦음, 온천은 저녁 19시 이후 한산", "Parliament tours sell out; baths are quieter after 19:00"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 3,000~5,000 HUF, eSIM 사전 설치 가능",
+    "Airport SIM 3,000–5,000 HUF; eSIM also works"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "♨️",
+   "t": [
+    "온천·국회",
+    "Baths and Parliament"
+   ],
+   "b": [
+    "세체니 온천 6,500~9,000 HUF, 국회 투어 6,000~12,000 HUF — 온라인 예약",
+    "Széchenyi baths 6,500–9,000 HUF, Parliament tour 6,000–12,000 — book online"
+   ],
+   "link": "se3"
+  },
+  {
+   "ico": "🚌",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "100E 버스 2,200 HUF(40분), 택시 5,000~8,000 HUF",
+    "Bus 100E is 2,200 HUF (40 min); taxi 5,000–8,000"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "환전",
+    "Exchange"
+   ],
+   "b": [
+    "'0% 수수료' 환전소도 환율 나쁨 — 은행·ATM. 유로 받는 곳은 불리한 환율",
+    "Even '0% commission' counters give poor rates — use banks or ATMs; euro prices are worse"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "국회의사당은 예약 매진 잦음, 온천은 저녁 19시 이후 한산",
+    "Parliament tours sell out; baths are quieter after 19:00"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "솅겐 무비자 90일. ETIAS 미시행, EES 2026-04 시행.",
+   "Schengen visa-free 90 days. ETIAS not operating; EES live since April 2026."
+  ],
+  [
+   "헝가리는 유로 미사용 — HUF. '0% 수수료' 환전소도 환율이 나빠 ATM이 안전.",
+   "Hungary uses HUF, not euros; even '0% commission' exchanges are poor — use an ATM."
+  ],
+  [
+   "220V, C/F형. 6~8월 25~30℃, 겨울 -2~5℃. 부다페스트 관광세는 숙소에 포함되는 경우가 많습니다.",
+   "220V type C/F. 25–30°C June–August, -2–5°C in winter; Budapest's city tax is often included in the room rate."
+  ],
+  [
+   "국회의사당·온천은 온라인 예약이 현장보다 20~30% 쌉니다.",
+   "Book Parliament and the baths online for 20–30% less than the gate."
+  ]
+ ],
+ "emergency": [
+  [
+   "통합 112 · 구급 104 · 경찰 107.",
+   "112 unified · ambulance 104 · police 107."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주헝가리 한국대사관(부다페스트).",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in Budapest."
+  ],
+  [
+   "Semmelweis 대학병원, Péterfy 병원 — 외국인 응급 진료.",
+   "Semmelweis University Hospital and Péterfy treat foreign emergencies."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT 27% 환급: 같은 매장 55,001HUF 이상, 여권, 3개월 내 반출. 공항 세관 도장 후 환급.",
+   "27% VAT refund: 55,001 HUF+ per store, passport, goods out within 3 months; customs stamp then refund."
+  ],
+  [
+   "부다페스트 공항 환급 창구는 2A·2B 사이 — 위탁 전 세관 확인.",
+   "The refund desk sits between terminals 2A and 2B; get customs clearance before checking bags."
+  ],
+  [
+   "공항 3시간 전. 100E 버스로 시내 40분.",
+   "Arrive 3 hours early; bus 100E reaches town in 40 minutes."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 파프리카·토카이 와인은 위탁.",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; pack paprika and Tokaji in checked bags."
+  ]
+ ],
+ "arrive": [
+  [
+   "리스트 페렌츠공항: 100E 버스 1,500HUF(40분) → 데아크 광장. 택시 9,000~12,000HUF.",
+   "Liszt Ferenc Airport: bus 100E at 1,500 HUF (40 min) to Deák tér; taxi 9,000–12,000."
+  ],
+  [
+   "심야는 900 야간버스 또는 볼트. 공항 택시는 정찰제(9,000HUF 선).",
+   "At night use bus 900 or Bolt; airport taxis are fixed at about 9,000 HUF."
+  ],
+  [
+   "eSIM 또는 공항 SIM(3,000~6,000HUF). 24시간권 2,500HUF, 72시간 5,500.",
+   "Use an eSIM or airport SIM (3,000–6,000 HUF); a 24-hour pass is 2,500, 72 hours 5,500."
+  ],
+  [
+   "환전소 '0% 수수료'는 환율이 나쁩니다 — ATM·은행. 유로 받는 곳은 환율이 더 나쁩니다.",
+   "'0% commission' exchanges are poor — use an ATM or bank; euro pricing is worse still."
+  ]
+ ],
+ "eat": [
+  [
+   "그레이트 마켓 1층·유지부더 로컬 식당이 관광지의 절반. 굴라시 2,200HUF, 랑고시 1,500.",
+   "The Great Market Hall ground floor and Újlipótváros locals are half of tourist areas: goulash 2,200 HUF, lángos 1,500."
+  ],
+  [
+   "한 끼는 굴라시+빵 2,500HUF, 랑고시 1,800. 바치 거리는 2배.",
+   "A meal is goulash with bread at 2,500 or lángos at 1,800; Váci utca doubles it."
+  ],
+  [
+   "체인 판단: 루인 바는 음식보다 분위기값 — 음식은 동네 식당, 술은 루인 바가 정답.",
+   "Chains: ruin bars charge for atmosphere, so eat at a neighbourhood restaurant and drink at the ruin bar."
+  ],
+  [
+   "아침은 케이크+커피 1,500HUF(카페 문화). 커피 900~1,500.",
+   "Breakfast: cake and coffee for 1,500 HUF — the café culture; coffee 900–1,500."
+  ]
+ ],
+ "photo": [
+  [
+   "어부의 요새는 무료(야간 조명) — 20시 이후 부다성과 함께 최고.",
+   "Fisherman's Bastion is free and lit at night — best after 20:00 with Buda Castle."
+  ],
+  [
+   "겔레르트 언덕 자유의 여신상은 무료, 일몰 때 다뉴브 강 파노라마.",
+   "Gellért Hill's Liberty Statue is free, with a Danube panorama at sunset."
+  ],
+  [
+   "국회의사당 야경은 마르가렛 다리 동쪽 강변에서 무료. 21시 이후.",
+   "Parliament at night from the east bank by Margaret Bridge is free after 21:00."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 부다성(무료 구역) → 어부의 요새 → 마차시 성당(2,500HUF). 4시간.",
+   "Half day: Buda Castle (free areas) → Fisherman's Bastion → Matthias Church (2,500). Four hours."
+  ],
+  [
+   "하루: 오전 국회(12,000HUF, 예약) → 오후 안드라시 거리 → 저녁 루인 바.",
+   "Full day: Parliament (12,000, booked) → Andrássy Avenue → ruin bars at night."
+  ],
+  [
+   "비 오는 날: 세체니 온천(9,000HUF, 실내외), 중앙시장, 국립박물관.",
+   "Rainy day: Széchenyi baths (9,000, indoor and outdoor), the Great Market Hall or the National Museum."
+  ]
  ]
 }

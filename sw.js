@@ -2,7 +2,7 @@
    Network-first for HTML / JS / CSS / JSON so a new deploy is visible on the next open,
    cache-first only for images and fonts. skipWaiting + clients.claim so the phone swaps
    to the new version immediately. */
-const V = "sc-v6-1";
+const V = "sc-v6-4";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "store.js", "data.js", "map.js",
   "manifest.json", "favicon.svg", "data/citylist.json", "data/search.json",
   "fonts/NotoSansThai-subset.woff2"];

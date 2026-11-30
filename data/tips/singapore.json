@@ -1,28 +1,227 @@
 {
  "stay": [
-  ["클락키·차이나타운: 관광지 도보권, MRT 환승 편함", "Clarke Quay and Chinatown: walk to sights, easy MRT"],
-  ["부기스·리틀인디아: 가성비 호텔, 야시장 분위기", "Bugis and Little India: value hotels and market energy"],
-  ["마리나베이·오차드: 비싸지만 전망·쇼핑 최고", "Marina Bay and Orchard: expensive but best views and shopping"]
+  [
+   "클락키·차이나타운: 관광지 도보권, MRT 환승 편함",
+   "Clarke Quay and Chinatown: walk to sights, easy MRT"
+  ],
+  [
+   "부기스·리틀인디아: 가성비 호텔, 야시장 분위기",
+   "Bugis and Little India: value hotels and market energy"
+  ],
+  [
+   "마리나베이·오차드: 비싸지만 전망·쇼핑 최고",
+   "Marina Bay and Orchard: expensive but best views and shopping"
+  ]
  ],
  "night": [
-  ["클락키·로버트슨 키 바 거리, 22시 이후 활기", "Clarke Quay and Robertson Quay bars pick up after 22:00"],
-  ["가든스 바이 더 베이 라이트쇼 19:45·20:45 무료", "Gardens by the Bay light show 19:45 and 20:45, free"],
-  ["호커센터는 22시 전후 마감, 늦은 밤은 자프랑? 아니라 뉴턴이 편함", "Hawker centres close around 22:00; Newton is the late option"]
+  [
+   "클락키·로버트슨 키 바 거리, 22시 이후 활기",
+   "Clarke Quay and Robertson Quay bars pick up after 22:00"
+  ],
+  [
+   "가든스 바이 더 베이 라이트쇼 19:45·20:45 무료",
+   "Gardens by the Bay light show 19:45 and 20:45, free"
+  ],
+  [
+   "호커센터는 22시 전후 마감, 늦은 밤은 자프랑? 아니라 뉴턴이 편함",
+   "Hawker centres close around 22:00; Newton is the late option"
+  ]
  ],
  "shop": [
-  ["오차드로드: 면세·백화점, 주말 혼잡", "Orchard Road for tax-free and department stores, busy weekends"],
-  ["부기스 스트리트 마켓: 기념품·가성비", "Bugis Street Market for gifts and value"],
-  ["아울렛: IMM(주롱, MRT 30분) — 현지인 아울렛", "IMM in Jurong (30 min by MRT) is the local outlet"],
-  ["면세 환급은 100 SGD 이상, 공항에서 eTRS", "Tax refund over S$100 via eTRS at the airport"]
+  [
+   "오차드로드: 면세·백화점, 주말 혼잡",
+   "Orchard Road for tax-free and department stores, busy weekends"
+  ],
+  [
+   "부기스 스트리트 마켓: 기념품·가성비",
+   "Bugis Street Market for gifts and value"
+  ],
+  [
+   "아울렛: IMM(주롱, MRT 30분) — 현지인 아울렛",
+   "IMM in Jurong (30 min by MRT) is the local outlet"
+  ],
+  [
+   "면세 환급은 100 SGD 이상, 공항에서 eTRS",
+   "Tax refund over S$100 via eTRS at the airport"
+  ]
  ],
  "sale": [
-  ["GSS(대규모 세일) 6~8월, 11.11·12.12, 연말", "Great Singapore Sale June–August, 11.11, 12.12, year-end"]
+  [
+   "GSS(대규모 세일) 6~8월, 11.11·12.12, 연말",
+   "Great Singapore Sale June–August, 11.11, 12.12, year-end"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 12~30 SGD, eSIM 사전 설치 가능", "Airport SIM S$12–30; eSIM also works"],"link":"airalo"},
-  {"ico":"🎟️","t":["입장권","Tickets"],"b":["가든스 돔·MBS 스카이파크·유니버설은 온라인 예약이 10~20% 저렴", "Gardens domes, MBS SkyPark and Universal are 10–20% cheaper online"],"link":"se3"},
-  {"ico":"🚇","t":["공항→시내","Airport to city"],"b":["MRT 2~3 SGD(30분), 택시 25~40 SGD. 심야는 택시만", "MRT S$2–3 in 30 minutes; taxi S$25–40, the only option late at night"]},
-  {"ico":"💵","t":["현금·결제","Cash and cards"],"b":["호커센터는 현금·PayNow. 카드만 받는 곳은 3% 붙는 경우", "Hawker centres take cash or PayNow; some card-only spots add 3%"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["호커센터 인기집은 14시 이후 재료 소진. 일요일 일부 상점 휴무", "Popular hawker stalls sell out after 14:00; some shops close Sundays"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 12~30 SGD, eSIM 사전 설치 가능",
+    "Airport SIM S$12–30; eSIM also works"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "입장권",
+    "Tickets"
+   ],
+   "b": [
+    "가든스 돔·MBS 스카이파크·유니버설은 온라인 예약이 10~20% 저렴",
+    "Gardens domes, MBS SkyPark and Universal are 10–20% cheaper online"
+   ],
+   "link": "se3"
+  },
+  {
+   "ico": "🚇",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "MRT 2~3 SGD(30분), 택시 25~40 SGD. 심야는 택시만",
+    "MRT S$2–3 in 30 minutes; taxi S$25–40, the only option late at night"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "현금·결제",
+    "Cash and cards"
+   ],
+   "b": [
+    "호커센터는 현금·PayNow. 카드만 받는 곳은 3% 붙는 경우",
+    "Hawker centres take cash or PayNow; some card-only spots add 3%"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "호커센터 인기집은 14시 이후 재료 소진. 일요일 일부 상점 휴무",
+    "Popular hawker stalls sell out after 14:00; some shops close Sundays"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "한국 여권 무비자 90일, 여권 6개월 이상.",
+   "Koreans are visa-free for 90 days with 6 months' validity."
+  ],
+  [
+   "SG Arrival Card(SGAC)를 도착 3일 이내 eservices.ica.gov.sg 또는 MyICA 앱에서 무료 제출 — 비자가 아닙니다.",
+   "Submit the free SG Arrival Card within 3 days of arrival at eservices.ica.gov.sg or the MyICA app — it is not a visa."
+  ],
+  [
+   "230V, G형(영국식) — 한국 플러그 안 맞음, 어댑터 필수. 연중 26~32℃, 11~1월 우기.",
+   "230V type G (UK) — Korean plugs need an adapter. 26–32°C all year, wettest November–January."
+  ],
+  [
+   "벌금 국가: 지하철 음식·음료 반입, 껌 판매, 흡연 구역 위반 과태료가 큽니다. 리쿼 콘트롤로 22:30 이후 주류 판매 제한.",
+   "Fines are real: no food or drink on the MRT, no gum sales, strict smoking zones. Liquor control stops alcohol sales after 22:30."
+  ]
+ ],
+ "emergency": [
+  [
+   "경찰 999 · 구급·소방 995. 신고 시 위치(건물명·층)를 먼저.",
+   "Police 999 · ambulance/fire 995; give the building name and floor first."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주싱가포르 한국대사관.",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in Singapore."
+  ],
+  [
+   "라플스 병원·마운트 엘리자베스 — 외국인 응급실 운영, 비용은 높은 편(보험 확인).",
+   "Raffles Hospital and Mount Elizabeth run foreigner-friendly ERs; costs are high — call your insurer."
+  ]
+ ],
+ "depart": [
+  [
+   "GST 9% 환급: 같은 매장 100싱가포르달러 이상, 여권 제시, 2개월 내 반출. 공항 eTRS 키오스크에서 여권 스캔 후 환급.",
+   "9% GST refund: S$100+ per store, passport, goods out within 2 months; scan your passport at the airport eTRS kiosk."
+  ],
+  [
+   "환급은 카드 또는 공항 현금으로. 물품은 위탁 전 제시 요구될 수 있습니다.",
+   "Refunds go to card or airport cash; goods may need to be shown before baggage drop."
+  ],
+  [
+   "창이공항은 출국 3시간 전. 보안검색이 게이트에서 이뤄져 면세 쇼핑 후에도 액체 규정 확인.",
+   "Arrive 3 hours early at Changi; security is at the gate, so liquid rules still apply after duty-free shopping."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비.",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes."
+  ]
+ ],
+ "arrive": [
+  [
+   "창이공항: MRT 2.5싱가포르달러(50분, 05:30~23:30) → 시내. 공항 셔틀 9싱가포르달러, 택시 20~30.",
+   "Changi: MRT S$2.5 (50 min, 05:30–23:30) to town; airport shuttle S$9, taxi S$20–30."
+  ],
+  [
+   "MRT 막차 23:30 전후. 이후는 택시·그랩 25~40싱가포르달러(심야 할증 25%).",
+   "The MRT stops around 23:30; after that taxis and Grab run S$25–40 with a 25% night surcharge."
+  ],
+  [
+   "eSIM 또는 공항 1층 SIM(12~30싱가포르달러). 컨택리스 카드로 MRT 바로 탑승.",
+   "Use an eSIM or a level-1 SIM (S$12–30); contactless bank cards work directly on the MRT."
+  ],
+  [
+   "공항 입국장은 자동 출입국(eIACS) — 여권만 있으면 1분. SGAC 미제출 시 입국 거절.",
+   "Changi uses automated eIACS gates — passport only, under a minute; no SGAC means no entry."
+  ]
+ ],
+ "eat": [
+  [
+   "맥스웰·라우파삿·티옹바루 호커센터가 식당보다 40~60% 쌉니다. 칠리크랩만 식당 가격(60~90싱가포르달러).",
+   "Maxwell, Lau Pa Sat and Tiong Bahru hawker centres are 40–60% under restaurants; chilli crab is the restaurant exception at S$60–90."
+  ],
+  [
+   "한 끼는 치킨라이스 4~5싱가포르달러, 락사 5~7, 사테 10꼬치 7.",
+   "A meal is S$4–5 for chicken rice, S$5–7 for laksa, S$7 for ten satay sticks."
+  ],
+  [
+   "체인 판단: 야쿤 카야토스트 3싱가포르달러·토스트박스 2.5 — 로컬 아침으로 최적. 스타벅스 7은 비쌉니다.",
+   "Chains: Ya Kun kaya toast S$3 and Toast Box S$2.5 are the local breakfast; Starbucks at S$7 is expensive."
+  ],
+  [
+   "아침은 코피티암 코피 1.5싱가포르달러 + 카야토스트. 커피는 호커센터가 가장 쌉니다.",
+   "Breakfast: kopi at S$1.5 plus kaya toast in a kopitiam; hawker coffee is cheapest."
+  ]
+ ],
+ "photo": [
+  [
+   "마리나베이 샌즈 앞 보드워크는 무료 — 20시·21시 스펙트라 쇼. 30분 전 자리 잡기.",
+   "The Marina Bay Sands boardwalk is free, with the Spectra show at 20:00 and 21:00; claim a spot 30 minutes early."
+  ],
+  [
+   "가든스바이더베이 슈퍼트리 32싱가포르달러(온라인 28), OCBC 스카이웨이. 무료 대안은 머라이언 파크.",
+   "Gardens by the Bay's Supertree grove is S$32 (S$28 online) with the OCBC Skyway; Merlion Park is free."
+  ],
+  [
+   "야경은 풀러턴 호텔 1층 바에서 무료에 가깝게. 19:30~20:30이 하늘색과 조명 균형이 좋습니다.",
+   "Night shots from the Fullerton's ground-floor bar are nearly free; 19:30–20:30 balances sky and lights."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 마리나베이(머라이언) → 가든스바이더베이 → 차이나타운 점심. 4시간.",
+   "Half day: Marina Bay (Merlion) → Gardens by the Bay → lunch in Chinatown. Four hours."
+  ],
+  [
+   "하루: 오전 보타닉가든 → 점심 호커센터 → 오후 센토사(케이블카 35) → 저녁 마리나베이.",
+   "Full day: Botanic Gardens → hawker lunch → Sentosa (cable car S$35) → Marina Bay at night."
+  ],
+  [
+   "비 오는 날: 주얼 창이(폭포), 국립박물관, VivoCity. 모든 MRT 연결.",
+   "Rainy day: Jewel Changi's waterfall, the National Museum, or VivoCity — all on the MRT."
+  ]
  ]
 }

@@ -1,27 +1,223 @@
 {
  "stay": [
-  ["자말렉: 대사관·카페 지구, 밤에도 비교적 안전", "Zamalek: embassy district with cafes, relatively safe at night"],
-  ["기자(피라미드 뷰): 피라미드 조망, 시내 접근은 차로 30분", "Giza with pyramid views, 30 minutes from downtown by car"],
-  ["도키·다운타운: 저렴하지만 밤 소음·호객 많음", "Dokki and Downtown: cheap but noisy with touts"]
+  [
+   "자말렉: 대사관·카페 지구, 밤에도 비교적 안전",
+   "Zamalek: embassy district with cafes, relatively safe at night"
+  ],
+  [
+   "기자(피라미드 뷰): 피라미드 조망, 시내 접근은 차로 30분",
+   "Giza with pyramid views, 30 minutes from downtown by car"
+  ],
+  [
+   "도키·다운타운: 저렴하지만 밤 소음·호객 많음",
+   "Dokki and Downtown: cheap but noisy with touts"
+  ]
  ],
  "night": [
-  ["자말렉 카페·나일강변 산책, 22시 이후 여성 단독 이동 주의", "Zamalek cafes and the Nile promenade; women should avoid walking alone after 22:00"],
-  ["나일 디너 크루즈 600~1,200 EGP — 호텔 예약이 안전", "Nile dinner cruise 600–1,200 EGP — book via a hotel"],
-  ["칸 엘 칼릴리 야시장(22시 전후까지), 소매치기 주의", "Khan el-Khalili at night until about 22:00; watch for pickpockets"]
+  [
+   "자말렉 카페·나일강변 산책, 22시 이후 여성 단독 이동 주의",
+   "Zamalek cafes and the Nile promenade; women should avoid walking alone after 22:00"
+  ],
+  [
+   "나일 디너 크루즈 600~1,200 EGP — 호텔 예약이 안전",
+   "Nile dinner cruise 600–1,200 EGP — book via a hotel"
+  ],
+  [
+   "칸 엘 칼릴리 야시장(22시 전후까지), 소매치기 주의",
+   "Khan el-Khalili at night until about 22:00; watch for pickpockets"
+  ]
  ],
  "shop": [
-  ["칸 엘 칼릴리: 향수·상감 상자·파피루스, 50%부터 흥정", "Khan el-Khalili for perfume, inlaid boxes and papyrus — start at half"],
-  ["시티스타즈·몰 오브 이집트: 정찰제", "City Stars and Mall of Egypt for fixed prices"],
-  ["카이로 페스티벌 시티(30분): 아울렛·대형몰", "Cairo Festival City (30 min) for outlets and malls"]
+  [
+   "칸 엘 칼릴리: 향수·상감 상자·파피루스, 50%부터 흥정",
+   "Khan el-Khalili for perfume, inlaid boxes and papyrus — start at half"
+  ],
+  [
+   "시티스타즈·몰 오브 이집트: 정찰제",
+   "City Stars and Mall of Egypt for fixed prices"
+  ],
+  [
+   "카이로 페스티벌 시티(30분): 아울렛·대형몰",
+   "Cairo Festival City (30 min) for outlets and malls"
+  ]
  ],
  "sale": [
-  ["1월·7월 세일, 라마단 전후 야시장 할인", "January and July sales; Ramadan market discounts"]
+  [
+   "1월·7월 세일, 라마단 전후 야시장 할인",
+   "January and July sales; Ramadan market discounts"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 200~400 EGP, eSIM 사전 설치 가능", "Airport SIM 200–400 EGP; eSIM also works"],"link":"airalo"},
-  {"ico":"🎟️","t":["피라미드·박물관","Pyramids and museum"],"b":["기자 540~1,000 EGP, 이집트 박물관 550 EGP — 카드 결제 가능, 공식 창구만", "Giza 540–1,000 EGP, Egyptian Museum 550 — pay by card at official windows only"],"link":"se3"},
-  {"ico":"🚗","t":["공항→시내","Airport to city"],"b":["우버 250~450 EGP(40~60분), 공항 택시 흥정 필요. 지하철은 8~15 EGP", "Uber 250–450 EGP (40–60 min); airport taxis need bargaining; metro 8–15"]},
-  {"ico":"💵","t":["현금·팁","Cash and tips"],"b":["화장실·안내에도 5~20 EGP 팁 기대. 잔돈 없이 큰 지폐만 주면 거슬러주기 어려움", "Expect 5–20 EGP tips even for toilets and help; keep small notes"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["금요일 오전 상점 휴무, 박물관은 17시 마감. 여름엔 낮 관광 피하기", "Shops close Friday morning; museums shut at 17:00; avoid midday heat in summer"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 200~400 EGP, eSIM 사전 설치 가능",
+    "Airport SIM 200–400 EGP; eSIM also works"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "피라미드·박물관",
+    "Pyramids and museum"
+   ],
+   "b": [
+    "기자 540~1,000 EGP, 이집트 박물관 550 EGP — 카드 결제 가능, 공식 창구만",
+    "Giza 540–1,000 EGP, Egyptian Museum 550 — pay by card at official windows only"
+   ],
+   "link": "se3"
+  },
+  {
+   "ico": "🚗",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "우버 250~450 EGP(40~60분), 공항 택시 흥정 필요. 지하철은 8~15 EGP",
+    "Uber 250–450 EGP (40–60 min); airport taxis need bargaining; metro 8–15"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "현금·팁",
+    "Cash and tips"
+   ],
+   "b": [
+    "화장실·안내에도 5~20 EGP 팁 기대. 잔돈 없이 큰 지폐만 주면 거슬러주기 어려움",
+    "Expect 5–20 EGP tips even for toilets and help; keep small notes"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "금요일 오전 상점 휴무, 박물관은 17시 마감. 여름엔 낮 관광 피하기",
+    "Shops close Friday morning; museums shut at 17:00; avoid midday heat in summer"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "한국 여권: e-비자 visa2egypt.gov.eg 단수 $30·복수 $65, 또는 도착비자 $30 현금. 여권 6개월 이상.",
+   "Koreans need an e-visa at visa2egypt.gov.eg (US$30 single / $65 multiple) or a US$30 visa on arrival, passport valid 6 months."
+  ],
+  [
+   "카이로 공항 도착비자 자동발급기 $36(카드) — 공항 대행업자에게 돈 주지 마세요.",
+   "Cairo's visa machines take cards for $36 — do not pay airport agents."
+  ],
+  [
+   "220V, C/F형. 10~4월 20~28℃(적기), 5~9월 35~40℃. 사막·야간은 쌀쌀.",
+   "220V type C/F. 20–28°C October–April (best), 35–40°C May–September; desert nights are cold."
+  ],
+  [
+   "현금(EGP) 필수 — 입장권·팁·택시. 달러 소액권도 유용. 수돗물·얼음 금지.",
+   "Cash (EGP) is essential for tickets, tips and taxis; small dollar notes help. Avoid tap water and ice."
+  ]
+ ],
+ "emergency": [
+  [
+   "경찰 122 · 구급 123 · 관광경찰 126.",
+   "Police 122 · ambulance 123 · tourist police 126."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주이집트 한국대사관(카이로).",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in Cairo."
+  ],
+  [
+   "Dar Al Fouad, Cleopatra Hospital — 외국인 응급 진료.",
+   "Dar Al Fouad and Cleopatra Hospital treat foreign emergencies."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT 14% 환급: 같은 매장 1,500EGP 이상, 여권, 3개월 내 반출. 공항 환급 카운터(출국장 안).",
+   "14% VAT refund: 1,500 EGP+ per store, passport, goods out within 3 months; refund desk airside."
+  ],
+  [
+   "환급은 카드 또는 현금, 처리에 30분 이상. 물품은 위탁 전 제시.",
+   "Refunds take 30+ minutes by card or cash; show goods before baggage drop."
+  ],
+  [
+   "공항 3시간 전. 카이로 공항 보안·출국심사 60분 이상.",
+   "Arrive 3 hours early; Cairo security and immigration take 60+ minutes."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 향신료·견과는 검역 신고.",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; declare spices and nuts."
+  ]
+ ],
+ "arrive": [
+  [
+   "카이로공항: 우버·카림 250~350EGP(45분), 공항 택시 500+. 공항 와이파이는 SMS 인증이 필요합니다.",
+   "Cairo Airport: Uber or Careem 250–350 EGP (45 min), airport taxi 500+. Airport wifi needs SMS verification."
+  ],
+  [
+   "심야 도착이면 우버가 유일하게 안전한 선택 — 공항 호객은 3배.",
+   "For late arrivals Uber is the only safe choice; airport touts triple it."
+  ],
+  [
+   "eSIM을 미리 설치하는 게 가장 안전(현장 SIM은 여권·대기 필요). 환전은 공항 30%, 시내 은행 100%.",
+   "A pre-installed eSIM is safest (local SIMs need passport and queues); exchange about 30% at the airport, the rest at a town bank."
+  ],
+  [
+   "택시는 미터 요구 또는 우버. 관광지 '가이드'가 입장권을 사주겠다면 거절 — 2배입니다.",
+   "Insist on the meter or use Uber; refuse 'guides' offering to buy tickets — they double the price."
+  ]
+ ],
+ "eat": [
+  [
+   "코샤리 아부 타레크(다운타운) 60EGP가 기준점. 나일변 식당은 3배.",
+   "Koshari Abu Tarek downtown at 60 EGP is the benchmark; Nile-side restaurants triple it."
+  ],
+  [
+   "한 끼는 코샤리 60, 풀+타메야 40, 샤와르마 70.",
+   "A meal is koshari at 60, foul and taameya at 40, shawarma at 70."
+  ],
+  [
+   "체인 판단: 하르델라·쿠샤리 체인은 정찰·위생 안정. 호텔 뷔페는 400+.",
+   "Chains: Haldirams and koshari chains are fixed-price and clean; hotel buffets start at 400."
+  ],
+  [
+   "아침은 풀 메뎀메스 40EGP + 차이. 생수만, 얼음은 호텔·체인 카페만.",
+   "Breakfast: ful medames at 40 EGP with tea; drink bottled water only and take ice only at hotels."
+  ]
+ ],
+ "photo": [
+  [
+   "기자 피라미드는 오전 8시 개장 직후가 한산 — 700EGP. 오후엔 역광.",
+   "Giza is quietest right at 08:00 — 700 EGP; afternoons are backlit."
+  ],
+  [
+   "무카탐 언덕(성모 마리아 교회)은 무료 — 카이로 파노라마, 일몰 최적.",
+   "Muqattam Hill (Cave Church) is free with a Cairo panorama, best at sunset."
+  ],
+  [
+   "카이로 타워 200EGP, 19시 이후 야경. 나일 펠루카(1시간 200EGP)도 좋습니다.",
+   "Cairo Tower is 200 EGP for night views after 19:00; a one-hour Nile felucca is 200."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 기자 피라미드(3시간) → 스핑크스 → 점심 코샤리. 5시간.",
+   "Half day: Giza pyramids (three hours) → Sphinx → koshari lunch. Five hours."
+  ],
+  [
+   "하루: 오전 이집트 박물관(550EGP) → 오후 칸 엘 칼릴리 → 저녁 나일 펠루카.",
+   "Full day: Egyptian Museum (550) → Khan el-Khalili → Nile felucca at dusk."
+  ],
+  [
+   "비 오는 날(드묾): 대이집트박물관(1,200EGP)·칸 엘 칼릴리 실내. 모래바람이 더 잦습니다.",
+   "Rare rain: the Grand Egyptian Museum (1,200) and Khan el-Khalili's covered lanes; sandstorms are more common."
+  ]
  ]
 }

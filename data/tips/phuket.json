@@ -1,26 +1,211 @@
 {
  "stay": [
-  ["카타·카론: 가족·해변 중심, 조용함", "Kata and Karon: family beaches, calmer"],
-  ["방라·파통: 유흥·밤문화, 새벽까지 시끄러움", "Patong and Bangla: nightlife, loud until dawn"],
-  ["푸켓 올드타운: 카페·건축, 현지 물가", "Phuket Old Town: cafes, architecture, local prices"]
+  [
+   "카타·카론: 가족·해변 중심, 조용함",
+   "Kata and Karon: family beaches, calmer"
+  ],
+  [
+   "방라·파통: 유흥·밤문화, 새벽까지 시끄러움",
+   "Patong and Bangla: nightlife, loud until dawn"
+  ],
+  [
+   "푸켓 올드타운: 카페·건축, 현지 물가",
+   "Phuket Old Town: cafes, architecture, local prices"
+  ]
  ],
  "night": [
-  ["방라 로드: 버킷 300~500밧, 호객·바가지 많음 — 잔은 손에", "Bangla Road: buckets 300–500 baht with touts; keep your glass in hand"],
-  ["나이한·카타 야시장(주 2~3회)이 가격 착함", "Nai Harn and Kata night markets (2–3 times a week) are cheaper"],
-  ["해변 바는 자릿세·서비스료 10% 확인", "Beach bars add a seat charge or 10% service — check first"]
+  [
+   "방라 로드: 버킷 300~500밧, 호객·바가지 많음 — 잔은 손에",
+   "Bangla Road: buckets 300–500 baht with touts; keep your glass in hand"
+  ],
+  [
+   "나이한·카타 야시장(주 2~3회)이 가격 착함",
+   "Nai Harn and Kata night markets (2–3 times a week) are cheaper"
+  ],
+  [
+   "해변 바는 자릿세·서비스료 10% 확인",
+   "Beach bars add a seat charge or 10% service — check first"
+  ]
  ],
  "shop": [
-  ["센트럴 플로레스타·정션? 아니고 '센트럴 푸켓'이 무난", "Central Phuket is the easy mall"],
-  ["프리미엄 아울렛 푸켓: 방콕보다 작지만 브랜드 할인", "Premium Outlet Phuket is small but discounts brands"],
-  ["진주·조개 공예는 올드타운 전문점이 정품", "Buy pearls and shell crafts at Old Town specialists"]
+  [
+   "센트럴 플로레스타·정션? 아니고 '센트럴 푸켓'이 무난",
+   "Central Phuket is the easy mall"
+  ],
+  [
+   "프리미엄 아울렛 푸켓: 방콕보다 작지만 브랜드 할인",
+   "Premium Outlet Phuket is small but discounts brands"
+  ],
+  [
+   "진주·조개 공예는 올드타운 전문점이 정품",
+   "Buy pearls and shell crafts at Old Town specialists"
+  ]
  ],
  "sale": [
-  ["6~8월·12월 세일, 송크란 4월 프로모션", "June–August and December sales; Songkran promotions in April"]
+  [
+   "6~8월·12월 세일, 송크란 4월 프로모션",
+   "June–August and December sales; Songkran promotions in April"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 299~599밧, eSIM 사전 설치 가능", "Airport SIM 299–599 baht; eSIM also works"],"link":"airalo"},
-  {"ico":"🚐","t":["공항→해변","Airport to the beach"],"b":["공항 택시 800~1,200밧(정액권), 그랩 600~900밧. 송태우 50~100밧(시내)", "Airport taxi 800–1,200 baht (fixed voucher), Grab 600–900; songthaew 50–100 in town"]},
-  {"ico":"⛴️","t":["섬 이동","Island ferries"],"b":["피피 페리 400~600밧, 스피드보트 1,200~1,800밧. 우기엔 결항 잦음", "Phi Phi ferry 400–600 baht, speedboat 1,200–1,800; rough-season cancellations are common"]},
-  {"ico":"💵","t":["현금","Cash"],"b":["야시장·송태우는 현금. ATM 수수료 220밧 고정", "Markets and songthaews are cash; ATMs charge a flat 220 baht"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 299~599밧, eSIM 사전 설치 가능",
+    "Airport SIM 299–599 baht; eSIM also works"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🚐",
+   "t": [
+    "공항→해변",
+    "Airport to the beach"
+   ],
+   "b": [
+    "공항 택시 800~1,200밧(정액권), 그랩 600~900밧. 송태우 50~100밧(시내)",
+    "Airport taxi 800–1,200 baht (fixed voucher), Grab 600–900; songthaew 50–100 in town"
+   ]
+  },
+  {
+   "ico": "⛴️",
+   "t": [
+    "섬 이동",
+    "Island ferries"
+   ],
+   "b": [
+    "피피 페리 400~600밧, 스피드보트 1,200~1,800밧. 우기엔 결항 잦음",
+    "Phi Phi ferry 400–600 baht, speedboat 1,200–1,800; rough-season cancellations are common"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "현금",
+    "Cash"
+   ],
+   "b": [
+    "야시장·송태우는 현금. ATM 수수료 220밧 고정",
+    "Markets and songthaews are cash; ATMs charge a flat 220 baht"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "한국 여권 무비자 60일(2024-07 확대). 여권 잔여 6개월 이상, 귀국 항공권 지참.",
+   "Koreans get 60 days visa-free (extended July 2024); passport valid 6 months, carry a return ticket."
+  ],
+  [
+   "TDAC(태국 디지털 입국카드) 의무 — 도착 3일 전부터 tdac.immigration.go.th 에서 무료 제출. $20~90 받는 사칭 사이트가 입국자의 10%를 잡습니다.",
+   "Thailand Digital Arrival Card (TDAC) is mandatory — submit free at tdac.immigration.go.th within 3 days of arrival. Copycat sites charging $20–90 catch about 10% of arrivals."
+  ],
+  [
+   "연중 27~35℃, 5~10월 우기. 실내 냉방이 강해 얇은 긴팔이 필요합니다. 220V, A/B/C형 콘센트 — 한국 플러그 그대로 꽂힙니다.",
+   "27–35°C all year with rain May–Oct; air conditioning is fierce, so bring a light long-sleeve. 220V, type A/B/C sockets take Korean plugs as-is."
+  ],
+  [
+   "여행자보험은 팁·자릿세·렌터카 면책까지 확인. 병원비는 선불이 원칙이라 보험사 직불보증을 받아두면 편합니다.",
+   "Check that travel insurance covers moped rentals and hospital deposits; Thai hospitals ask for payment up front, so get a guarantee-of-payment letter."
+  ]
+ ],
+ "emergency": [
+  [
+   "경찰 191 · 구급 1669 · 관광경찰 1155(영어). 사고 시 현장 사진과 상대 차량 번호부터.",
+   "Police 191 · ambulance 1669 · tourist police 1155 (English). Photograph the scene and the other vehicle's plate first."
+  ],
+  [
+   "영사 도움은 외교부 영사콜센터 +82-2-3210-0404(24시간) 또는 주태국 한국대사관. 여권 분실 시 경찰 신고서가 먼저입니다.",
+   "Consular help: Korean Consular Call Center +82-2-3210-0404 (24h) or the Korean Embassy in Bangkok. For a lost passport, file a police report first."
+  ],
+  [
+   "국제진료: 방콕 병원(Bangkok Hospital), 범룽랏(Bumrungrad) — 통역·보험 청구 데스크 있음.",
+   "International care: Bangkok Hospital and Bumrungrad both have interpreters and insurance desks."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT 7% 환급: 같은 매장에서 2,000밧 이상, 총 5,000밧 이상, 여권 제시. 공항 VAT 환급 카운터에서 여권·영수증·물품 확인 후 수령.",
+   "7% VAT refund: 2,000 baht minimum per store and 5,000 total with your passport. At the airport refund counter show passport, receipts and goods."
+  ],
+  [
+   "수하물 위탁 전에 VAT 환급 카운터(세관 확인)를 먼저 들러야 합니다. 확인 도장이 없으면 환급 불가.",
+   "Visit the customs/refund desk before checking bags — without the stamp there is no refund."
+  ],
+  [
+   "공항은 국제선 3시간 전 도착. 수완나품은 출국장이 넓어 보안·출국심사에 40~60분 잡으세요.",
+   "Arrive 3 hours before an international flight; Suvarnabhumi security and immigration take 40–60 minutes."
+  ],
+  [
+   "한국 반입 면세: 1인 US$800, 주류 2L·$400, 담배 200개비, 향수 100㎖. 육류·과일·종자는 검역 대상.",
+   "Korea duty-free allowance: US$800 per person, 2 L / $400 alcohol, 200 cigarettes, 100 ml perfume. Meat, fruit and seeds are quarantine items."
+  ]
+ ],
+ "arrive": [
+  [
+   "푸켓공항: 공식 택시 800~1,000밧(파통 45분), 공항버스 100~170밧(1시간 30분). 그랩은 공항 진입 제한.",
+   "Phuket Airport: official taxi 800–1,000 baht (45 min to Patong), airport bus 100–170 (90 min); Grab is restricted at the terminal."
+  ],
+  [
+   "심야 도착은 호텔 픽업(1,000~1,200밧)이 가장 안전. 공항버스는 22시 전후 막차.",
+   "For late arrivals a hotel pickup (1,000–1,200) is safest; the airport bus stops around 22:00."
+  ],
+  [
+   "공항 SIM 299~599밧. eSIM 권장 — 섬 이동 중 데이터가 필요합니다.",
+   "Airport SIMs are 299–599 baht; an eSIM is better since you will need data between beaches."
+  ],
+  [
+   "파통·카론·카타는 서로 멀어 택시비가 큽니다 — 숙소 위치를 먼저 정하고 이동을 최소화하세요.",
+   "Patong, Karon and Kata are far apart and taxi fares add up — pick one base and minimise moving."
+  ]
+ ],
+ "eat": [
+  [
+   "나카 야시장(주말)과 카론 야시장이 해변 식당보다 40% 쌉니다. 1인 100~200밧.",
+   "Naka (weekends) and Karon night markets are 40% under beach restaurants, at 100–200 baht a head."
+  ],
+  [
+   "해산물은 라와이 시장에서 사서 조리 맡기기 — 해변 식당의 반값. 무게 확인 필수.",
+   "Buy seafood at Rawai market and have it cooked — half of beach prices, but check the scale."
+  ],
+  [
+   "체인 판단: 파통 정글라 식당가·푸드코트는 정찰제로 초행자에게 안전. 리조트 다이닝은 3배.",
+   "Chains and food courts on Patong's Jungceylon strip are fixed-price and beginner-safe; resort dining triples it."
+  ],
+  [
+   "아침은 호텔 조식 또는 로컬 카페 120밧. 커피는 편의점 35밧.",
+   "Breakfast is the hotel buffet or a local cafe at 120 baht; convenience coffee 35."
+  ]
+ ],
+ "photo": [
+  [
+   "프롬텝 곶 일몰 18:00~18:45 — 무료. 주차장에서 5분.",
+   "Promthep Cape sunset (18:00–18:45) is free, five minutes from the car park."
+  ],
+  [
+   "빅부다 200밧(사롱 대여 포함) — 17시 이후 조명. 파통·카타 파노라마.",
+   "Big Buddha is 200 baht including sarong hire, lit after 17:00, with a Patong–Kata panorama."
+  ],
+  [
+   "푸켓 올드타운(탈랑 거리)은 무료, 일요일 야시장(16:00~22:00)과 함께.",
+   "Phuket Old Town (Thalang Road) is free, best with the Sunday market 16:00–22:00."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 올드타운 → 센트럴 플로레스타 → 카타 해변. 4시간.",
+   "Half day: Old Town → Central Floresta → Kata beach. Four hours."
+  ],
+  [
+   "하루: 피피섬 투어(1,200~1,800밧, 픽업 포함) 또는 제임스본드섬. 배 멀미약 미리.",
+   "Full day: Phi Phi tour (1,200–1,800 baht with pickup) or James Bond Island; take seasickness tablets early."
+  ],
+  [
+   "비 오는 날: 정글라·센트럴 몰, 타이 마사지 400밧. 5~10월 우기엔 배편 결항이 잦습니다.",
+   "Rainy day: Jungceylon or Central mall and a 400-baht Thai massage; boat trips are often cancelled in the May–October rains."
+  ]
  ]
 }

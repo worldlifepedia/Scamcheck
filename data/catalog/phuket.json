@@ -1,490 +1,532 @@
 [
-[
-"팟타이",
-"Pad thai",
-"s",
-60,
-100
-],
-[
-"망고 스티키 라이스",
-"Mango sticky rice",
-"s",
-100,
-150
-],
-[
-"마사만 카레",
-"Massaman curry",
-"r",
-150,
-250
-],
-[
-"똠얌꿍",
-"Tom yum goong",
-"r",
-180,
-300
-],
-[
-"팟카파오",
-"Pad kra pao",
-"s",
-60,
-100
-],
-[
-"카오만가이",
-"Khao man gai",
-"s",
-50,
-80
-],
-[
-"카오소이",
-"Khao soi",
-"r",
-90,
-150
-],
-[
-"로티 마타바",
-"Roti mataba",
-"s",
-50,
-90
-],
-[
-"바나나 팬케이크",
-"Banana pancake",
-"s",
-40,
-70
-],
-[
-"해산물 볶음밥",
-"Seafood fried rice",
-"r",
-120,
-200
-],
-[
-"새우 구이 1kg",
-"Grilled prawns, 1 kg",
-"r",
-400,
-700,
-"1kg|Per kg",
-""
-],
-[
-"랍스터 1kg",
-"Lobster, 1 kg",
-"r",
-1200,
-2000,
-"1kg|Per kg",
-""
-],
-[
-"게 구이 1kg",
-"Grilled crab, 1 kg",
-"r",
-400,
-700,
-"1kg|Per kg",
-""
-],
-[
-"오징어 구이 1kg",
-"Grilled squid, 1 kg",
-"r",
-300,
-500,
-"1kg|Per kg",
-""
-],
-[
-"홍합 1kg",
-"Mussels, 1 kg",
-"r",
-150,
-250,
-"1kg|Per kg",
-""
-],
-[
-"조개 구이 1kg",
-"Grilled clams, 1 kg",
-"r",
-150,
-250,
-"1kg|Per kg",
-""
-],
-[
-"생선 구이 1마리",
-"Grilled fish",
-"r",
-250,
-450,
-"1마리|Per fish",
-""
-],
-[
-"똠카가이",
-"Tom kha gai",
-"r",
-150,
-250
-],
-[
-"팟씨유",
-"Pad see ew",
-"s",
-60,
-100
-],
-[
-"꽈이띠아오",
-"Noodle soup",
-"s",
-60,
-100
-],
-[
-"카놈 짠",
-"Kanom jean noodles",
-"r",
-60,
-100
-],
-[
-"사테 10꼬치",
-"Satay, 10",
-"s",
-80,
-140,
-"10꼬치|10 sticks",
-""
-],
-[
-"코코넛 아이스크림",
-"Coconut ice cream",
-"s",
-50,
-90
-],
-[
-"타이티",
-"Thai tea",
-"c",
-40,
-70
-],
-[
-"코코넛 셰이크",
-"Coconut shake",
-"c",
-50,
-90
-],
-[
-"수박 스무디",
-"Watermelon smoothie",
-"c",
-50,
-90
-],
-[
-"창 맥주",
-"Chang beer",
-"b",
-70,
-110,
-"1병|Bottle",
-""
-],
-[
-"싱하 맥주",
-"Singha beer",
-"b",
-80,
-120,
-"1병|Bottle",
-""
-],
-[
-"방라 로드 칵테일",
-"Bangla Road cocktail",
-"b",
-200,
-350
-],
-[
-"버킷 칵테일",
-"Bucket cocktail",
-"b",
-300,
-500,
-"1통|Per bucket",
-""
-],
-[
-"망고 1kg",
-"Mango, 1 kg",
-"m",
-80,
-140,
-"1kg|Per kg",
-""
-],
-[
-"망고스틴 1kg",
-"Mangosteen, 1 kg",
-"m",
-90,
-150,
-"1kg|Per kg",
-""
-],
-[
-"두리안 1kg",
-"Durian, 1 kg",
-"m",
-200,
-350,
-"1kg|Per kg",
-""
-],
-[
-"람부탄 1kg",
-"Rambutan, 1 kg",
-"m",
-60,
-100,
-"1kg|Per kg",
-""
-],
-[
-"파인애플 1개",
-"Pineapple",
-"m",
-40,
-70,
-"1개|Each",
-""
-],
-[
-"건망고 500g",
-"Dried mango, 500 g",
-"q",
-150,
-300,
-"500g|Per 500 g",
-""
-],
-[
-"캐슈넛 500g",
-"Cashews, 500 g",
-"q",
-200,
-350,
-"500g|Per 500 g",
-""
-],
-[
-"진주 귀걸이",
-"Pearl earrings",
-"q",
-500,
-2500
-],
-[
-"바틱 사롱",
-"Batik sarong",
-"q",
-200,
-500
-],
-[
-"조개 공예",
-"Shell craft",
-"q",
-100,
-300
-],
-[
-"타이 실크 스카프",
-"Thai silk scarf",
-"q",
-400,
-900
-],
-[
-"코끼리 바지",
-"Elephant pants",
-"q",
-150,
-300,
-"1벌|Per pair",
-""
-],
-[
-"자석 기념품",
-"Fridge magnet",
-"q",
-50,
-100
-],
-[
-"열쇠고리",
-"Keychain",
-"q",
-40,
-90
-],
-[
-"허브 밤",
-"Herbal balm",
-"q",
-80,
-150
-],
-[
-"코코넛 오일",
-"Coconut oil",
-"q",
-150,
-250,
-"1병|Bottle",
-""
-],
-[
-"공항 택시",
-"Airport taxi",
-"p",
-800,
-1200,
-"",
-""
-],
-[
-"그랩 5km",
-"Grab, 5 km",
-"x",
-150,
-250,
-"",
-""
-],
-[
-"쏭태우 1회",
-"Songthaew ride",
-"u",
-50,
-100,
-"1회|One ride",
-""
-],
-[
-"스쿠터 렌탈 1일",
-"Scooter rental",
-"u",
-250,
-400,
-"1일|Per day",
-""
-],
-[
-"푸켓-피피 페리",
-"Phuket-Phi Phi ferry",
-"u",
-400,
-600,
-"1회|One ride",
-""
-],
-[
-"피피 스피드보트",
-"Phi Phi speedboat",
-"u",
-1200,
-1800,
-"1회|One ride",
-""
-],
-[
-"피피 투어",
-"Phi Phi day tour",
-"k",
-1200,
-2500,
-"1인|Per person",
-""
-],
-[
-"제임스본드 투어",
-"James Bond island tour",
-"k",
-1500,
-2500,
-"1인|Per person",
-""
-],
-[
-"사이먼 카바레",
-"Simon cabaret show",
-"k",
-800,
-1200,
-"1인|Per person",
-""
-],
-[
-"스노클링 투어",
-"Snorkelling tour",
-"k",
-1500,
-3000,
-"1인|Per person",
-""
-],
-[
-"스쿠버 다이빙",
-"Scuba diving",
-"k",
-2500,
-4500,
-"1인|Per person",
-""
-],
-[
-"마사지 60분",
-"Massage, 60 min",
-"k",
-300,
-500,
-"60분|60 min",
-""
-],
-[
-"발마사지 60분",
-"Foot massage, 60 min",
-"k",
-250,
-450,
-"60분|60 min",
-""
-],
-[
-"짐 보관 1일",
-"Luggage storage",
-"t",
-100,
-200,
-"1일|Per day",
-""
-]
+ [
+  "팟타이",
+  "Pad thai",
+  "s",
+  60,
+  100
+ ],
+ [
+  "망고 스티키 라이스",
+  "Mango sticky rice",
+  "s",
+  100,
+  150
+ ],
+ [
+  "마사만 카레",
+  "Massaman curry",
+  "r",
+  150,
+  250
+ ],
+ [
+  "똠얌꿍",
+  "Tom yum goong",
+  "r",
+  180,
+  300
+ ],
+ [
+  "팟카파오",
+  "Pad kra pao",
+  "s",
+  60,
+  100
+ ],
+ [
+  "카오만가이",
+  "Khao man gai",
+  "s",
+  50,
+  80
+ ],
+ [
+  "카오소이",
+  "Khao soi",
+  "r",
+  90,
+  150
+ ],
+ [
+  "로티 마타바",
+  "Roti mataba",
+  "s",
+  50,
+  90
+ ],
+ [
+  "바나나 팬케이크",
+  "Banana pancake",
+  "s",
+  40,
+  70
+ ],
+ [
+  "해산물 볶음밥",
+  "Seafood fried rice",
+  "r",
+  120,
+  200
+ ],
+ [
+  "새우 구이 1kg",
+  "Grilled prawns, 1 kg",
+  "r",
+  400,
+  700,
+  "1kg|Per kg",
+  ""
+ ],
+ [
+  "랍스터 1kg",
+  "Lobster, 1 kg",
+  "r",
+  1200,
+  2000,
+  "1kg|Per kg",
+  ""
+ ],
+ [
+  "게 구이 1kg",
+  "Grilled crab, 1 kg",
+  "r",
+  400,
+  700,
+  "1kg|Per kg",
+  ""
+ ],
+ [
+  "오징어 구이 1kg",
+  "Grilled squid, 1 kg",
+  "r",
+  300,
+  500,
+  "1kg|Per kg",
+  ""
+ ],
+ [
+  "홍합 1kg",
+  "Mussels, 1 kg",
+  "r",
+  150,
+  250,
+  "1kg|Per kg",
+  ""
+ ],
+ [
+  "조개 구이 1kg",
+  "Grilled clams, 1 kg",
+  "r",
+  150,
+  250,
+  "1kg|Per kg",
+  ""
+ ],
+ [
+  "생선 구이 1마리",
+  "Grilled fish",
+  "r",
+  250,
+  450,
+  "1마리|Per fish",
+  ""
+ ],
+ [
+  "똠카가이",
+  "Tom kha gai",
+  "r",
+  150,
+  250
+ ],
+ [
+  "팟씨유",
+  "Pad see ew",
+  "s",
+  60,
+  100
+ ],
+ [
+  "꽈이띠아오",
+  "Noodle soup",
+  "s",
+  60,
+  100
+ ],
+ [
+  "카놈 짠",
+  "Kanom jean noodles",
+  "r",
+  60,
+  100
+ ],
+ [
+  "사테 10꼬치",
+  "Satay, 10",
+  "s",
+  80,
+  140,
+  "10꼬치|10 sticks",
+  ""
+ ],
+ [
+  "코코넛 아이스크림",
+  "Coconut ice cream",
+  "s",
+  50,
+  90
+ ],
+ [
+  "타이티",
+  "Thai tea",
+  "c",
+  40,
+  70
+ ],
+ [
+  "코코넛 셰이크",
+  "Coconut shake",
+  "c",
+  50,
+  90
+ ],
+ [
+  "수박 스무디",
+  "Watermelon smoothie",
+  "c",
+  50,
+  90
+ ],
+ [
+  "창 맥주",
+  "Chang beer",
+  "b",
+  70,
+  110,
+  "1병|Bottle",
+  ""
+ ],
+ [
+  "싱하 맥주",
+  "Singha beer",
+  "b",
+  80,
+  120,
+  "1병|Bottle",
+  ""
+ ],
+ [
+  "방라 로드 칵테일",
+  "Bangla Road cocktail",
+  "b",
+  200,
+  350
+ ],
+ [
+  "버킷 칵테일",
+  "Bucket cocktail",
+  "b",
+  300,
+  500,
+  "1통|Per bucket",
+  ""
+ ],
+ [
+  "망고 1kg",
+  "Mango, 1 kg",
+  "m",
+  80,
+  140,
+  "1kg|Per kg",
+  ""
+ ],
+ [
+  "망고스틴 1kg",
+  "Mangosteen, 1 kg",
+  "m",
+  90,
+  150,
+  "1kg|Per kg",
+  ""
+ ],
+ [
+  "두리안 1kg",
+  "Durian, 1 kg",
+  "m",
+  200,
+  350,
+  "1kg|Per kg",
+  ""
+ ],
+ [
+  "람부탄 1kg",
+  "Rambutan, 1 kg",
+  "m",
+  60,
+  100,
+  "1kg|Per kg",
+  ""
+ ],
+ [
+  "파인애플 1개",
+  "Pineapple",
+  "m",
+  40,
+  70,
+  "1개|Each",
+  ""
+ ],
+ [
+  "건망고 500g",
+  "Dried mango, 500 g",
+  "q",
+  150,
+  300,
+  "500g|Per 500 g",
+  ""
+ ],
+ [
+  "캐슈넛 500g",
+  "Cashews, 500 g",
+  "q",
+  200,
+  350,
+  "500g|Per 500 g",
+  ""
+ ],
+ [
+  "진주 귀걸이",
+  "Pearl earrings",
+  "q",
+  500,
+  2500
+ ],
+ [
+  "바틱 사롱",
+  "Batik sarong",
+  "q",
+  200,
+  500
+ ],
+ [
+  "조개 공예",
+  "Shell craft",
+  "q",
+  100,
+  300
+ ],
+ [
+  "타이 실크 스카프",
+  "Thai silk scarf",
+  "q",
+  400,
+  900
+ ],
+ [
+  "코끼리 바지",
+  "Elephant pants",
+  "q",
+  150,
+  300,
+  "1벌|Per pair",
+  ""
+ ],
+ [
+  "자석 기념품",
+  "Fridge magnet",
+  "q",
+  50,
+  100
+ ],
+ [
+  "열쇠고리",
+  "Keychain",
+  "q",
+  40,
+  90
+ ],
+ [
+  "허브 밤",
+  "Herbal balm",
+  "q",
+  80,
+  150
+ ],
+ [
+  "코코넛 오일",
+  "Coconut oil",
+  "q",
+  150,
+  250,
+  "1병|Bottle",
+  ""
+ ],
+ [
+  "공항 택시",
+  "Airport taxi",
+  "p",
+  800,
+  1200,
+  "",
+  ""
+ ],
+ [
+  "그랩 5km",
+  "Grab, 5 km",
+  "x",
+  150,
+  250,
+  "",
+  ""
+ ],
+ [
+  "쏭태우 1회",
+  "Songthaew ride",
+  "u",
+  50,
+  100,
+  "1회|One ride",
+  ""
+ ],
+ [
+  "스쿠터 렌탈 1일",
+  "Scooter rental",
+  "u",
+  250,
+  400,
+  "1일|Per day",
+  ""
+ ],
+ [
+  "푸켓-피피 페리",
+  "Phuket-Phi Phi ferry",
+  "u",
+  400,
+  600,
+  "1회|One ride",
+  ""
+ ],
+ [
+  "피피 스피드보트",
+  "Phi Phi speedboat",
+  "u",
+  1200,
+  1800,
+  "1회|One ride",
+  ""
+ ],
+ [
+  "피피 투어",
+  "Phi Phi day tour",
+  "k",
+  1200,
+  2500,
+  "1인|Per person",
+  ""
+ ],
+ [
+  "제임스본드 투어",
+  "James Bond island tour",
+  "k",
+  1500,
+  2500,
+  "1인|Per person",
+  ""
+ ],
+ [
+  "사이먼 카바레",
+  "Simon cabaret show",
+  "k",
+  800,
+  1200,
+  "1인|Per person",
+  ""
+ ],
+ [
+  "스노클링 투어",
+  "Snorkelling tour",
+  "k",
+  1500,
+  3000,
+  "1인|Per person",
+  ""
+ ],
+ [
+  "스쿠버 다이빙",
+  "Scuba diving",
+  "k",
+  2500,
+  4500,
+  "1인|Per person",
+  ""
+ ],
+ [
+  "마사지 60분",
+  "Massage, 60 min",
+  "k",
+  300,
+  500,
+  "60분|60 min",
+  ""
+ ],
+ [
+  "발마사지 60분",
+  "Foot massage, 60 min",
+  "k",
+  250,
+  450,
+  "60분|60 min",
+  ""
+ ],
+ [
+  "짐 보관 1일",
+  "Luggage storage",
+  "t",
+  100,
+  200,
+  "1일|Per day",
+  ""
+ ],
+ [
+  "시밀란 1일 투어",
+  "Similan Islands day tour",
+  "k",
+  1500,
+  2200
+ ],
+ [
+  "선셋 요트",
+  "Sunset yacht cruise",
+  "k",
+  1800,
+  2500
+ ],
+ [
+  "타이 쿠킹 클래스",
+  "Thai cooking class",
+  "k",
+  1200,
+  1600
+ ],
+ [
+  "올드타운 워킹 투어",
+  "Old Town walking tour",
+  "k",
+  600,
+  900
+ ],
+ [
+  "스파 2시간",
+  "Spa package, 2 hours",
+  "k",
+  1500,
+  2500
+ ],
+ [
+  "스쿠버 2회",
+  "Two-tank dive",
+  "k",
+  2500,
+  3500
+ ]
 ]

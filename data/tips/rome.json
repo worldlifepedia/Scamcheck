@@ -1,28 +1,227 @@
 {
  "stay": [
-  ["프라티·보르고: 바티칸 도보권, 조용하고 식당 좋음", "Prati and Borgo: walk to the Vatican, quiet with good food"],
-  ["트라스테베레: 로컬 식당·밤 분위기, 관광지에서 조금 벗어남", "Trastevere: local restaurants and night atmosphere"],
-  ["테르미니: 교통 중심, 밤 귀가 시 소매치기 주의", "Termini: transport hub, watch pickpockets at night"]
+  [
+   "프라티·보르고: 바티칸 도보권, 조용하고 식당 좋음",
+   "Prati and Borgo: walk to the Vatican, quiet with good food"
+  ],
+  [
+   "트라스테베레: 로컬 식당·밤 분위기, 관광지에서 조금 벗어남",
+   "Trastevere: local restaurants and night atmosphere"
+  ],
+  [
+   "테르미니: 교통 중심, 밤 귀가 시 소매치기 주의",
+   "Termini: transport hub, watch pickpockets at night"
+  ]
  ],
  "night": [
-  ["트라스테베레·캄포 데 피오리 저녁(21시 이후 붐빔), 하우스 와인 1잔 5유로", "Trastevere and Campo de' Fiori dinners after 21:00; house wine €5 a glass"],
-  ["스페인광장·판테온 야경, 23시 이후 골목 조심", "Spanish Steps and Pantheon at night; be careful in lanes after 23:00"],
-  ["관광지 테라스는 자릿세(coperto)·서비스료 확인", "Terrace tables add coperto and service — check the menu"]
+  [
+   "트라스테베레·캄포 데 피오리 저녁(21시 이후 붐빔), 하우스 와인 1잔 5유로",
+   "Trastevere and Campo de' Fiori dinners after 21:00; house wine €5 a glass"
+  ],
+  [
+   "스페인광장·판테온 야경, 23시 이후 골목 조심",
+   "Spanish Steps and Pantheon at night; be careful in lanes after 23:00"
+  ],
+  [
+   "관광지 테라스는 자릿세(coperto)·서비스료 확인",
+   "Terrace tables add coperto and service — check the menu"
+  ]
  ],
  "shop": [
-  ["비아 델 코르소·몬티: 정가·면세", "Via del Corso and Monti: full price and tax refunds"],
-  ["아울렛: 카스텔 로마노 디자이너 아울렛(기차 1시간, 왕복 약 10유로)", "Castel Romano designer outlet (1 hour by train, about €10 return)"],
-  ["파스타·올리브 오일은 시장(캄포 데 피오리)이 마트보다 신선", "Pasta and olive oil are fresher at Campo de' Fiori market"]
+  [
+   "비아 델 코르소·몬티: 정가·면세",
+   "Via del Corso and Monti: full price and tax refunds"
+  ],
+  [
+   "아울렛: 카스텔 로마노 디자이너 아울렛(기차 1시간, 왕복 약 10유로)",
+   "Castel Romano designer outlet (1 hour by train, about €10 return)"
+  ],
+  [
+   "파스타·올리브 오일은 시장(캄포 데 피오리)이 마트보다 신선",
+   "Pasta and olive oil are fresher at Campo de' Fiori market"
+  ]
  ],
  "sale": [
-  ["살디: 1월 초~2월, 7월 초~8월", "Saldi: early January–February, early July–August"],
-  ["1월 첫 주가 사이즈·재고 가장 많음", "The first week of January has the best stock"]
+  [
+   "살디: 1월 초~2월, 7월 초~8월",
+   "Saldi: early January–February, early July–August"
+  ],
+  [
+   "1월 첫 주가 사이즈·재고 가장 많음",
+   "The first week of January has the best stock"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 15~25유로, eSIM 사전 설치 가능", "Airport SIM €15–25; eSIM also works"],"link":"airalo"},
-  {"ico":"🎟️","t":["콜로세움·바티칸","Colosseum and Vatican"],"b":["콜로세움 18유로, 바티칸 20유로 — 공식 사이트 예약 필수. 바티칸은 일요일 휴관(월 마지막 일요일 예외)", "Colosseum €18, Vatican €20 — book official; the Vatican closes Sundays except the last one"],"link":"se3"},
-  {"ico":"🚆","t":["공항→시내","Airport to city"],"b":["레오나르도 익스프레스 14유로(32분), 치암피노 버스 7유로. 택시 정액 50~60유로", "Leonardo Express €14 (32 min), Ciampino bus €7, flat taxi €50–60"]},
-  {"ico":"💵","t":["현금·물값","Cash and water"],"b":["무료 식수대(nasoni) 물을 마시고, 식당 물은 유료(2~3유로). coperto 1~3유로", "Fill up at the nasoni fountains; restaurant water costs €2–3, plus €1–3 coperto"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["점심 13~16시 휴무 상점 많음. 일요일 슈퍼마켓 일부만 영업", "Many shops close 13:00–16:00; only some supermarkets open Sundays"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 15~25유로, eSIM 사전 설치 가능",
+    "Airport SIM €15–25; eSIM also works"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "콜로세움·바티칸",
+    "Colosseum and Vatican"
+   ],
+   "b": [
+    "콜로세움 18유로, 바티칸 20유로 — 공식 사이트 예약 필수. 바티칸은 일요일 휴관(월 마지막 일요일 예외)",
+    "Colosseum €18, Vatican €20 — book official; the Vatican closes Sundays except the last one"
+   ],
+   "link": "se3"
+  },
+  {
+   "ico": "🚆",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "레오나르도 익스프레스 14유로(32분), 치암피노 버스 7유로. 택시 정액 50~60유로",
+    "Leonardo Express €14 (32 min), Ciampino bus €7, flat taxi €50–60"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "현금·물값",
+    "Cash and water"
+   ],
+   "b": [
+    "무료 식수대(nasoni) 물을 마시고, 식당 물은 유료(2~3유로). coperto 1~3유로",
+    "Fill up at the nasoni fountains; restaurant water costs €2–3, plus €1–3 coperto"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "점심 13~16시 휴무 상점 많음. 일요일 슈퍼마켓 일부만 영업",
+    "Many shops close 13:00–16:00; only some supermarkets open Sundays"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "솅겐 무비자 90일, 여권 3개월 이상. ETIAS 미시행(2026-12), EES 생체등록 2026-04 시행.",
+   "Schengen visa-free 90 days, passport valid 3 months beyond stay. ETIAS not yet operating (Dec 2026); EES biometrics live since April 2026."
+  ],
+  [
+   "로마 숙박세 1박 €3~7(호텔 등급별) 별도. 성당·바티칸은 어깨·무릎 가리기 필수.",
+   "Rome adds a city tax of €3–7 a night by hotel class; churches and the Vatican require covered shoulders and knees."
+  ],
+  [
+   "220V, C/F/L형. 7~8월 32~38℃, 겨울 8~12℃. 8월 중순 Ferragosto에 상점이 닫습니다.",
+   "220V type C/F/L. 32–38°C in July–August, 8–12°C in winter; shops close around Ferragosto in mid-August."
+  ],
+  [
+   "관광지 소매치기·가짜 경찰 주의. 버스는 승차 전 표 개찰 필수(미개찰 과태료).",
+   "Beware pickpockets and fake police; validate bus tickets before boarding or face a fine."
+  ]
+ ],
+ "emergency": [
+  [
+   "통합 112 · 구급 118 · 경찰 113.",
+   "112 unified · ambulance 118 · police 113."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주이탈리아 한국대사관(로마).",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in Rome."
+  ],
+  [
+   "Policlinico Gemelli, Ospedale Fatebenefratelli — 외국인 응급 진료.",
+   "Policlinico Gemelli and Fatebenefratelli handle foreign emergencies."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT 22% 환급: 매장 최소 154.95유로 이상, 여권, 3개월 내 반출. 공항 세관 도장 후 환급 창구.",
+   "22% VAT refund: €154.95+ per store, passport, goods out within 3 months; customs stamp first, then the refund desk."
+  ],
+  [
+   "로마 피우미치노는 환급 창구가 붐비니 3시간 30분 전 도착 권장.",
+   "Fiumicino refund desks get crowded — arrive 3.5 hours early."
+  ],
+  [
+   "공항 3시간 전. 출국심사 30~50분.",
+   "Arrive 3 hours early; immigration takes 30–50 minutes."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 올리브오일은 위탁, 액체 100㎖ 규정 확인.",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; check olive oil in checked bags and the 100 ml liquid rule."
+  ]
+ ],
+ "arrive": [
+  [
+   "피우미치노: 레오나르도 익스프레스 14유로(32분), 공항버스 7유로(50분), 택시 정찰 55유로.",
+   "Fiumicino: Leonardo Express €14 (32 min), airport bus €7 (50 min), fixed taxi €55."
+  ],
+  [
+   "참피노: 기차 2.7유로 + 지하철. 심야는 택시 60유로 선.",
+   "Ciampino: train €2.7 plus metro; at night a taxi is about €60."
+  ],
+  [
+   "eSIM 또는 공항 SIM(15~30유로). 100분권 1.5유로, 24시간권 7유로.",
+   "Use an eSIM or airport SIM (€15–30); a 100-minute ticket is €1.5, a day pass €7."
+  ],
+  [
+   "버스·지하철 개찰 필수(미개찰 과태료 100유로+). 관광지 가짜 경찰 주의.",
+   "Validate bus and metro tickets or face a €100+ fine; beware fake police near sights."
+  ]
+ ],
+ "eat": [
+  [
+   "트라스테베레·테스타치오가 콜로세오 앞보다 30% 쌉니다. 파스타 10~13유로.",
+   "Trastevere and Testaccio are 30% under the Colosseum area; pasta €10–13."
+  ],
+  [
+   "한 끼는 피자 알 탈리오 5유로, 파스타 12유로 + 코페르토 2~3유로(자릿세).",
+   "A meal is pizza al taglio €5 or pasta €12 plus a €2–3 coperto cover charge."
+  ],
+  [
+   "체인 판단: 관광지 '메뉴 투어리스티코'는 피할 것. 동네 트라토리아가 정찰·품질 모두 낫습니다.",
+   "Chains: skip tourist menus; neighbourhood trattorias are both better and honestly priced."
+  ],
+  [
+   "아침은 코르네토 1.2유로 + 카푸치노 1.5(바에서 서서). 젤라토는 2.5~3.5.",
+   "Breakfast: cornetto €1.2 and cappuccino €1.5 standing at the bar; gelato €2.5–3.5."
+  ]
+ ],
+ "photo": [
+  [
+   "핀치오 언덕(보르게세 공원)은 무료 — 일몰 때 성 베드로 성당 돔이 정면.",
+   "Pincio Hill in Villa Borghese is free — at sunset St Peter's dome lines up dead centre."
+  ],
+  [
+   "콜로세오 야경은 콜로세오 광장 계단에서 무료, 21시 이후 조명.",
+   "The Colosseum at night from the piazza steps is free after 21:00."
+  ],
+  [
+   "자니콜로 언덕은 무료 로마 파노라마 — 낮보다 해질 무렵.",
+   "Janiculum Hill gives a free Rome panorama, better at dusk than midday."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 콜로세오(18유로) → 포로 로마노 → 판테온 → 트레비 분수. 4~5시간.",
+   "Half day: Colosseum (€18) → Forum → Pantheon → Trevi. Four to five hours."
+  ],
+  [
+   "하루: 오전 바티칸 박물관(20유로) → 오후 판테온·나보나 → 저녁 트라스테베레.",
+   "Full day: Vatican Museums (€20) → Pantheon and Navona → Trastevere at night."
+  ],
+  [
+   "비 오는 날: 바티칸·카피톨리니 미술관·판테온. 우산보다 방수 신발(돌바닥 미끄럼).",
+   "Rainy day: the Vatican, Capitoline Museums or the Pantheon; waterproof shoes matter on wet cobbles."
+  ]
  ]
 }

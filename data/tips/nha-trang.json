@@ -1,25 +1,200 @@
 {
  "stay": [
-  ["쩐푸 해변가: 리조트·식당 밀집, 야시장 도보권", "Tran Phu beachfront: resorts and restaurants, walk to the night market"],
-  ["시내(응우옌티엔 광장 북쪽): 현지 물가·시장 접근, 관광지보다 30% 저렴", "North of Nguyen Thien Thuat square: local prices, about 30% cheaper"],
-  ["빈펄 섬 숙소는 페리·케이블카 시간에 묶임 — 일정 짧으면 비추천", "Vinpearl island stays lock you to ferry and cable-car times — skip on short trips"]
+  [
+   "쩐푸 해변가: 리조트·식당 밀집, 야시장 도보권",
+   "Tran Phu beachfront: resorts and restaurants, walk to the night market"
+  ],
+  [
+   "시내(응우옌티엔 광장 북쪽): 현지 물가·시장 접근, 관광지보다 30% 저렴",
+   "North of Nguyen Thien Thuat square: local prices, about 30% cheaper"
+  ],
+  [
+   "빈펄 섬 숙소는 페리·케이블카 시간에 묶임 — 일정 짧으면 비추천",
+   "Vinpearl island stays lock you to ferry and cable-car times — skip on short trips"
+  ]
  ],
  "night": [
-  ["해변 야시장(18:00~): 해산물 꼬치·과일. 무게와 가격 먼저", "Beach night market from 18:00: seafood skewers and fruit — agree weight and price first"],
-  ["쩐푸 해변 산책로와 루프탑 바, 22시 이후 조용해짐", "Tran Phu promenade and rooftop bars quieten after 22:00"],
-  ["4섬 보트투어는 밤 술자리보다 낮이 낫고, 스노클링 장비 포함 확인", "The four-island boat tour suits daytime; confirm snorkel gear is included"]
+  [
+   "해변 야시장(18:00~): 해산물 꼬치·과일. 무게와 가격 먼저",
+   "Beach night market from 18:00: seafood skewers and fruit — agree weight and price first"
+  ],
+  [
+   "쩐푸 해변 산책로와 루프탑 바, 22시 이후 조용해짐",
+   "Tran Phu promenade and rooftop bars quieten after 22:00"
+  ],
+  [
+   "4섬 보트투어는 밤 술자리보다 낮이 낫고, 스노클링 장비 포함 확인",
+   "The four-island boat tour suits daytime; confirm snorkel gear is included"
+  ]
  ],
  "shop": [
-  ["담시장: 건해산물·커피·캐슈넛. 관광객 가격이니 30% 깎기", "Dam market for dried seafood, coffee and cashews — bargain down 30%"],
-  ["빈컴 플라자·롯데마트: 정찰제, 유심·기념품 한 번에", "Vincom Plaza and Lotte Mart: fixed prices for SIMs and gifts"],
-  ["아울렛은 없음. 제비집(옌사오)은 시장보다 전문점이 정품 보장", "No outlets; buy bird's nest at a specialist shop rather than the market"]
+  [
+   "담시장: 건해산물·커피·캐슈넛. 관광객 가격이니 30% 깎기",
+   "Dam market for dried seafood, coffee and cashews — bargain down 30%"
+  ],
+  [
+   "빈컴 플라자·롯데마트: 정찰제, 유심·기념품 한 번에",
+   "Vincom Plaza and Lotte Mart: fixed prices for SIMs and gifts"
+  ],
+  [
+   "아울렛은 없음. 제비집(옌사오)은 시장보다 전문점이 정품 보장",
+   "No outlets; buy bird's nest at a specialist shop rather than the market"
+  ]
  ],
  "sale": [
-  ["뗏(1~2월)과 6~8월 여름 할인, 11.11 온라인", "Tet (Jan–Feb) and June–August sales; 11.11 online"]
+  [
+   "뗏(1~2월)과 6~8월 여름 할인, 11.11 온라인",
+   "Tet (Jan–Feb) and June–August sales; 11.11 online"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항/시내 유심 150,000동대. eSIM 사전 설치가 가장 간편","SIMs run about 150,000 dong; a pre-installed eSIM is simplest"],"link":"airalo"},
-  {"ico":"🚕","t":["이동","Getting around"],"b":["그랩 3km 4~6만동. 오토바이 택시는 헬멧 필수, 짐은 작게","Grab is 40–60k for 3 km; motorbike taxis need a helmet and a small bag"]},
-  {"ico":"💵","t":["환전·현금","Money"],"b":["시내 금은방 환율이 공항보다 유리. 머드온천·섬투어는 현장 결제도 가능","Gold-shop rates beat the airport; mud baths and island tours take cash on site"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항/시내 유심 150,000동대. eSIM 사전 설치가 가장 간편",
+    "SIMs run about 150,000 dong; a pre-installed eSIM is simplest"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🚕",
+   "t": [
+    "이동",
+    "Getting around"
+   ],
+   "b": [
+    "그랩 3km 4~6만동. 오토바이 택시는 헬멧 필수, 짐은 작게",
+    "Grab is 40–60k for 3 km; motorbike taxis need a helmet and a small bag"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "환전·현금",
+    "Money"
+   ],
+   "b": [
+    "시내 금은방 환율이 공항보다 유리. 머드온천·섬투어는 현장 결제도 가능",
+    "Gold-shop rates beat the airport; mud baths and island tours take cash on site"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "한국 여권 무비자 45일(2023-08 확대), 여권 잔여 6개월 이상. 45일 초과·재입국은 e-비자 필요.",
+   "Koreans get 45 days visa-free (since Aug 2023) with 6 months' passport validity; longer stays or re-entry need an e-visa."
+  ],
+  [
+   "e-비자: evisa.gov.vn 공식만 — 90일 단수 $25·복수 $50, 처리 3영업일. 대행 사이트가 2~3배 받습니다.",
+   "E-visa: evisa.gov.vn only — 90 days, US$25 single / $50 multiple, 3 working days. Agent sites charge 2–3×."
+  ],
+  [
+   "220V, A/C형. 연중 25~35℃, 북부는 12~2월 10~20℃까지 내려가 겨울 옷이 필요합니다.",
+   "220V type A/C. 25–35°C most of the year, but the north drops to 10–20°C December–February — bring a jacket."
+  ],
+  [
+   "달러 소액권이 유용(입국 팁·투어). 동은 시장·노점에서 현금, 호텔·몰은 카드.",
+   "Small US dollar notes help (tips, tours); dong is cash for markets and stalls, cards work at hotels and malls."
+  ]
+ ],
+ "emergency": [
+  [
+   "경찰 113 · 구급 115 · 소방 114. 관광지 경찰은 영어 가능.",
+   "Police 113 · ambulance 115 · fire 114; tourist-area police speak some English."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주베트남 한국대사관(하노이)·총영사관(호치민·다낭).",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in Hanoi and consulates in Ho Chi Minh City and Da Nang."
+  ],
+  [
+   "국제진료: 하노이 Vinmec·Family Medical Practice, 호치민 FV Hospital, 다낭 Family Medical Practice.",
+   "International clinics: Vinmec and Family Medical Practice (Hanoi), FV Hospital (HCMC), Family Medical Practice (Da Nang)."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT 10% 환급: 한 매장 2,000,000동 이상, 총 5,000,000동 이상, 여권 제시. 공항 세관 확인 후 환급 카운터.",
+   "10% VAT refund: 2,000,000 dong minimum per store, 5,000,000 total, passport required; customs first, then the refund counter."
+  ],
+  [
+   "환급률은 8.5% 선(수수료 차감). 영수증과 물품을 위탁 전에 보여줘야 합니다.",
+   "The effective refund is about 8.5% after fees; show receipts and goods before checking bags."
+  ],
+  [
+   "공항 3시간 전. 하노이 노이바이·호치민 떤선녓 모두 출국심사 30~50분.",
+   "Arrive 3 hours early; immigration at Noi Bai and Tan Son Nhat takes 30–50 minutes."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 베트남 커피·과일은 검역 신고 대상.",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; Vietnamese coffee and fruit must be declared."
+  ]
+ ],
+ "arrive": [
+  [
+   "깜란공항은 시내 35km: 그랩 300,000~400,000동(45분), 공항 셔틀 65,000동(60분).",
+   "Cam Ranh Airport is 35 km out: Grab VND 300,000–400,000 (45 min) or the airport shuttle at 65,000 (60 min)."
+  ],
+  [
+   "셔틀 막차는 21시 전후. 심야는 그랩·호텔 픽업만.",
+   "The last shuttle leaves around 21:00; late arrivals need Grab or a hotel pickup."
+  ],
+  [
+   "시내 SIM 100,000~200,000동, eSIM 권장. 환전은 시내 금은방이 유리.",
+   "Town SIMs are VND 100,000–200,000; an eSIM is easier, and town gold shops give better exchange."
+  ],
+  [
+   "리조트가 섬처럼 떨어져 있는 곳이 많습니다 — 시내 중심 숙소면 식당·마사지가 도보권.",
+   "Many resorts sit isolated — a town-centre hotel puts restaurants and massage within walking distance."
+  ]
+ ],
+ "eat": [
+  [
+   "해산물은 쩌담 시장에서 사서 조리 맡기면 해변 식당의 반값. 1kg 시세 확인 필수.",
+   "Buy seafood at Xom Moi market and have it cooked for half of beach-restaurant prices; confirm the per-kilo rate."
+  ],
+  [
+   "한 끼는 반미 25,000동, 분짜 눼 40,000동, 해산물 1인 150,000~250,000동.",
+   "A meal is banh mi at 25,000, bun cha nem at 40,000, or seafood at VND 150,000–250,000 a head."
+  ],
+  [
+   "체인 판단: 하이랜드·카페 콩 40,000~55,000동으로 위생 안정. 해변 카페는 70,000+.",
+   "Chains: Highlands and Cong at VND 40,000–55,000 are clean; beach cafes charge 70,000+."
+  ],
+  [
+   "아침은 포 35,000동, 커피는 시내 카페 30,000동.",
+   "Breakfast pho at 35,000; town coffee at 30,000."
+  ]
+ ],
+ "photo": [
+  [
+   "쩐푸 해변 일출 05:30 — 무료. 나트랑 최고의 무료 포토존입니다.",
+   "Tran Phu beach sunrise at 05:30 is free — Nha Trang's best free photo spot."
+  ],
+  [
+   "포나가르 사원 30,000동, 오전 8시 전이 한산. 언덕에서 시내·바다 파노라마.",
+   "Po Nagar towers cost 30,000; before 08:00 is quiet, with a city-and-sea panorama from the hill."
+  ],
+  [
+   "혼쫑 곶 30,000동 일몰, 또는 빈펄 케이블카(850,000동) 야경.",
+   "Hon Chong promontory at sunset is 30,000, or the Vinpearl cable car (850,000) for night views."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 쩐푸 해변 → 포나가르 → 쩌담 시장. 4시간.",
+   "Half day: Tran Phu beach → Po Nagar → Xom Moi market. Four hours."
+  ],
+  [
+   "하루: 오전 섬 투어(스노클링 400,000동) → 오후 머드 스파(300,000동) → 저녁 해산물.",
+   "Full day: island snorkelling tour (400,000) → mud spa (300,000) → seafood dinner."
+  ],
+  [
+   "비 오는 날: 머드 스파·실내 카페·롯데마트. 10~12월 우기엔 섬 투어가 취소되기 쉽습니다.",
+   "Rainy day: mud spa, indoor cafes, Lotte Mart; island tours are often cancelled in the October–December rains."
+  ]
  ]
 }

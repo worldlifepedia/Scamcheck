@@ -1,28 +1,227 @@
 {
  "stay": [
-  ["미케비치·한강 다리 사이(안트엉·푹롱): 해변 도보권, 식당·마사지 밀집", "Between My Khe beach and the Han River (An Thuong): walk to the sand, food and massage nearby"],
-  ["한시장 쪽 시내: 시장·공항 접근 좋지만 밤에 시끄러움", "Around Han market: handy for the market and airport, noisy at night"],
-  ["호이안 숙소는 올드타운 도보권(밤 22시 이후 조용)", "In Hoi An stay within walking distance of the old town — quiet after 22:00"]
+  [
+   "미케비치·한강 다리 사이(안트엉·푹롱): 해변 도보권, 식당·마사지 밀집",
+   "Between My Khe beach and the Han River (An Thuong): walk to the sand, food and massage nearby"
+  ],
+  [
+   "한시장 쪽 시내: 시장·공항 접근 좋지만 밤에 시끄러움",
+   "Around Han market: handy for the market and airport, noisy at night"
+  ],
+  [
+   "호이안 숙소는 올드타운 도보권(밤 22시 이후 조용)",
+   "In Hoi An stay within walking distance of the old town — quiet after 22:00"
+  ]
  ],
  "night": [
-  ["한강 드래곤 브리지 불쇼: 토·일 21:00 (무료). 30분 전 도착", "Dragon Bridge fire show Sat–Sun 21:00, free — arrive 30 minutes early"],
-  ["호이안 랜턴 야경 + 안호이 야시장. 보트 사진은 값 먼저", "Hoi An lanterns and An Hoi night market; agree the boat photo price first"],
-  ["미케 해변 바는 해산물 무게·가격 확인 후 주문", "Beach bars: check seafood weight and price before ordering"]
+  [
+   "한강 드래곤 브리지 불쇼: 토·일 21:00 (무료). 30분 전 도착",
+   "Dragon Bridge fire show Sat–Sun 21:00, free — arrive 30 minutes early"
+  ],
+  [
+   "호이안 랜턴 야경 + 안호이 야시장. 보트 사진은 값 먼저",
+   "Hoi An lanterns and An Hoi night market; agree the boat photo price first"
+  ],
+  [
+   "미케 해변 바는 해산물 무게·가격 확인 후 주문",
+   "Beach bars: check seafood weight and price before ordering"
+  ]
  ],
  "shop": [
-  ["콘시장(Con Market): 과일·건어물·커피 최저가, 현지인 비중 높음", "Con market: cheapest fruit, dried goods and coffee, mostly locals"],
-  ["한시장은 관광객 가격 — 같은 물건 2~3배. 흥정 필수", "Han market is tourist-priced at 2–3x — always bargain"],
-  ["아울렛은 사실상 없음. 기념품은 호이안 수공예점·마블마운틴 조각마을", "No real outlets; crafts come from Hoi An workshops and the Marble Mountains carving village"]
+  [
+   "콘시장(Con Market): 과일·건어물·커피 최저가, 현지인 비중 높음",
+   "Con market: cheapest fruit, dried goods and coffee, mostly locals"
+  ],
+  [
+   "한시장은 관광객 가격 — 같은 물건 2~3배. 흥정 필수",
+   "Han market is tourist-priced at 2–3x — always bargain"
+  ],
+  [
+   "아울렛은 사실상 없음. 기념품은 호이안 수공예점·마블마운틴 조각마을",
+   "No real outlets; crafts come from Hoi An workshops and the Marble Mountains carving village"
+  ]
  ],
  "sale": [
-  ["뗏(설) 전후 1~2월 대규모 할인, 6~8월 여름 세일", "Tet sales Jan–Feb, summer sales June–August"],
-  ["11.11·12.12 온라인 세일은 배송이 베트남 내만", "11.11 and 12.12 online sales ship only inside Vietnam"]
+  [
+   "뗏(설) 전후 1~2월 대규모 할인, 6~8월 여름 세일",
+   "Tet sales Jan–Feb, summer sales June–August"
+  ],
+  [
+   "11.11·12.12 온라인 세일은 배송이 베트남 내만",
+   "11.11 and 12.12 online sales ship only inside Vietnam"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 150,000~250,000동(30일). eSIM은 사전 설치가 편하고 공항 호객을 피할 수 있음","Airport SIM 150,000–250,000 dong for 30 days; a pre-installed eSIM skips the airport touts"],"link":"airalo"},
-  {"ico":"🎟️","t":["바나힐·호이안 입장","Ba Na Hills and Hoi An"],"b":["바나힐은 공식 가격 90만~110만동, 온라인 예약이 대기 줄을 줄여줌. 호이안 옛거리 12만동은 현장 발권","Ba Na Hills is 900k–1.1M dong; booking online cuts the queue. Hoi An old town is 120k at the gate"],"link":"se3"},
-  {"ico":"🚕","t":["공항→시내","Airport to city"],"b":["그랩 10~15만동(미케), 공식 택시 줄 이용. 도착홀 호객은 3배","Grab 100–150k to My Khe, or the official taxi queue; arrival-hall touts charge triple"]},
-  {"ico":"💵","t":["환전·현금","Money"],"b":["공항보다 시내 금은방·은행이 1~2% 유리. 500,000동과 20,000동 색이 비슷하니 세어서 받기","Gold shops and banks in town beat the airport by 1–2%. The 500,000 and 20,000 notes look alike — count aloud"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["호이안 옛거리 입장권은 17:00 이후에도 판매하지만, 사찰·회관은 17:00 마감. 바나힐 케이블카 막차 17:00~18:00","Hoi An tickets sell into the evening, but assembly halls close at 17:00; the Ba Na cable car's last run is 17:00–18:00"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 150,000~250,000동(30일). eSIM은 사전 설치가 편하고 공항 호객을 피할 수 있음",
+    "Airport SIM 150,000–250,000 dong for 30 days; a pre-installed eSIM skips the airport touts"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "바나힐·호이안 입장",
+    "Ba Na Hills and Hoi An"
+   ],
+   "b": [
+    "바나힐은 공식 가격 90만~110만동, 온라인 예약이 대기 줄을 줄여줌. 호이안 옛거리 12만동은 현장 발권",
+    "Ba Na Hills is 900k–1.1M dong; booking online cuts the queue. Hoi An old town is 120k at the gate"
+   ],
+   "link": "se3"
+  },
+  {
+   "ico": "🚕",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "그랩 10~15만동(미케), 공식 택시 줄 이용. 도착홀 호객은 3배",
+    "Grab 100–150k to My Khe, or the official taxi queue; arrival-hall touts charge triple"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "환전·현금",
+    "Money"
+   ],
+   "b": [
+    "공항보다 시내 금은방·은행이 1~2% 유리. 500,000동과 20,000동 색이 비슷하니 세어서 받기",
+    "Gold shops and banks in town beat the airport by 1–2%. The 500,000 and 20,000 notes look alike — count aloud"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "호이안 옛거리 입장권은 17:00 이후에도 판매하지만, 사찰·회관은 17:00 마감. 바나힐 케이블카 막차 17:00~18:00",
+    "Hoi An tickets sell into the evening, but assembly halls close at 17:00; the Ba Na cable car's last run is 17:00–18:00"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "한국 여권 무비자 45일(2023-08 확대), 여권 잔여 6개월 이상. 45일 초과·재입국은 e-비자 필요.",
+   "Koreans get 45 days visa-free (since Aug 2023) with 6 months' passport validity; longer stays or re-entry need an e-visa."
+  ],
+  [
+   "e-비자: evisa.gov.vn 공식만 — 90일 단수 $25·복수 $50, 처리 3영업일. 대행 사이트가 2~3배 받습니다.",
+   "E-visa: evisa.gov.vn only — 90 days, US$25 single / $50 multiple, 3 working days. Agent sites charge 2–3×."
+  ],
+  [
+   "220V, A/C형. 연중 25~35℃, 북부는 12~2월 10~20℃까지 내려가 겨울 옷이 필요합니다.",
+   "220V type A/C. 25–35°C most of the year, but the north drops to 10–20°C December–February — bring a jacket."
+  ],
+  [
+   "달러 소액권이 유용(입국 팁·투어). 동은 시장·노점에서 현금, 호텔·몰은 카드.",
+   "Small US dollar notes help (tips, tours); dong is cash for markets and stalls, cards work at hotels and malls."
+  ]
+ ],
+ "emergency": [
+  [
+   "경찰 113 · 구급 115 · 소방 114. 관광지 경찰은 영어 가능.",
+   "Police 113 · ambulance 115 · fire 114; tourist-area police speak some English."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주베트남 한국대사관(하노이)·총영사관(호치민·다낭).",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in Hanoi and consulates in Ho Chi Minh City and Da Nang."
+  ],
+  [
+   "국제진료: 하노이 Vinmec·Family Medical Practice, 호치민 FV Hospital, 다낭 Family Medical Practice.",
+   "International clinics: Vinmec and Family Medical Practice (Hanoi), FV Hospital (HCMC), Family Medical Practice (Da Nang)."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT 10% 환급: 한 매장 2,000,000동 이상, 총 5,000,000동 이상, 여권 제시. 공항 세관 확인 후 환급 카운터.",
+   "10% VAT refund: 2,000,000 dong minimum per store, 5,000,000 total, passport required; customs first, then the refund counter."
+  ],
+  [
+   "환급률은 8.5% 선(수수료 차감). 영수증과 물품을 위탁 전에 보여줘야 합니다.",
+   "The effective refund is about 8.5% after fees; show receipts and goods before checking bags."
+  ],
+  [
+   "공항 3시간 전. 하노이 노이바이·호치민 떤선녓 모두 출국심사 30~50분.",
+   "Arrive 3 hours early; immigration at Noi Bai and Tan Son Nhat takes 30–50 minutes."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 베트남 커피·과일은 검역 신고 대상.",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; Vietnamese coffee and fruit must be declared."
+  ]
+ ],
+ "arrive": [
+  [
+   "다낭공항은 시내 15분: 그랩 150,000~250,000동. 공항 택시 호객 300,000+ — 그랩 픽업존 이용.",
+   "Da Nang Airport is 15 minutes from town: Grab IDR — VND 150,000–250,000. Airport touts ask 300,000+; use the Grab pickup zone."
+  ],
+  [
+   "심야 도착도 그랩이 잡힙니다. 호이안까지 350,000~450,000동(40분), 셔틀버스는 낮에만.",
+   "Grab works late; Hoi An is VND 350,000–450,000 (40 min), and shuttles run daytime only."
+  ],
+  [
+   "공항 SIM 150,000~250,000동(무제한 7일), eSIM 권장. 환전은 시내 금은방이 공항보다 2~3% 유리.",
+   "Airport SIMs are VND 150,000–250,000 for seven days; an eSIM is easier. Town gold shops beat the airport by 2–3% on exchange."
+  ],
+  [
+   "공항 입국장 '무료 택시' 권유는 커미션업자 — 그랩 또는 공식 택시 브랜드(마이린·비나선) 이용.",
+   "The 'free taxi' offers inside arrivals are commission agents — use Grab or official brands (Mai Linh, Vinasun)."
+  ]
+ ],
+ "eat": [
+  [
+   "하이쩌우·레주언 거리 로컬 식당이 미케비치보다 40% 쌉니다. 반미 25,000동, 미꽝 45,000.",
+   "Hai Chau and Le Duan local diners are 40% under My Khe; banh mi VND 25,000 and mi quang 45,000."
+  ],
+  [
+   "해산물은 쩐푸 해변보다 시내 '벱헨'·'박미안' 노점이 반값. 무게·시세 확인 후 주문.",
+   "Seafood at town stalls is half of Tran Phu beachfront; confirm weight and market price before ordering."
+  ],
+  [
+   "체인 판단: 카페 콩(35,000동)·하이랜드 커피가 위생·정찰 안정. 미케비치 카페는 60,000+.",
+   "Chains: Cong (VND 35,000) and Highlands Coffee are clean and fixed-price; My Khe cafes charge 60,000+."
+  ],
+  [
+   "아침은 포 30,000동 또는 반미. 커피는 카페 콩 코코넛 커피 45,000동.",
+   "Breakfast: pho for VND 30,000 or banh mi; coffee is Cong's coconut coffee at 45,000."
+  ]
+ ],
+ "photo": [
+  [
+   "용다리 불쇼는 토·일 21:00 — 무료. 20:30에 강변 자리 잡기.",
+   "The Dragon Bridge breathes fire at 21:00 on Saturdays and Sundays — free; claim a riverside spot by 20:30."
+  ],
+  [
+   "오행산(응우하인선) 40,000동, 아침 8시 전이 시원하고 한산. 정상에서 시내 파노라마.",
+   "Marble Mountains cost VND 40,000; before 08:00 is cool and quiet, with a city panorama from the top."
+  ],
+  [
+   "미케비치 일출은 05:30~06:30 — 무료. 호이안 등불은 19:30 이후 안호이강변.",
+   "My Khe sunrise is 05:30–06:30, free; Hoi An lanterns glow after 19:30 along the Hoai River."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 오행산 → 미케비치 → 한시장. 4시간. 이동은 그랩 30,000~50,000동.",
+   "Half day: Marble Mountains → My Khe beach → Han market. Four hours, with Grab rides at VND 30,000–50,000."
+  ],
+  [
+   "하루: 오전 바나힐(850,000동) → 오후 호이안(40분) → 저녁 호이안 야시장.",
+   "Full day: Ba Na Hills in the morning (850,000) → Hoi An in the afternoon (40 min) → Hoi An night market."
+  ],
+  [
+   "비 오는 날: 한시장·꼰시장 실내, 다낭 박물관(20,000동), 카페 콩에서 커피. 10~12월 우기가 길어 2일은 실내 대비.",
+   "Rainy day: Han and Con markets, the Da Nang Museum (20,000), or Cong coffee; the October–December rains are long, so plan two indoor days."
+  ]
  ]
 }

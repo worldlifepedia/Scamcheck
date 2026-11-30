@@ -1,26 +1,211 @@
 {
  "stay": [
-  ["하카타역 주변: 신칸센·공항 지하철 2정거장, 식당 밀집", "Around Hakata Station: shinkansen, two subway stops to the airport, lots of food"],
-  ["텐진: 쇼핑·야타이 도보권, 밤에도 활기", "Tenjin: shopping and yatai on foot, lively at night"],
-  ["나카스 강변 숙소는 야타이 소음 있음 — 22시 이후 조용한 방 요청", "Nakasu riverside rooms hear the yatai crowd — ask for a quiet side"]
+  [
+   "하카타역 주변: 신칸센·공항 지하철 2정거장, 식당 밀집",
+   "Around Hakata Station: shinkansen, two subway stops to the airport, lots of food"
+  ],
+  [
+   "텐진: 쇼핑·야타이 도보권, 밤에도 활기",
+   "Tenjin: shopping and yatai on foot, lively at night"
+  ],
+  [
+   "나카스 강변 숙소는 야타이 소음 있음 — 22시 이후 조용한 방 요청",
+   "Nakasu riverside rooms hear the yatai crowd — ask for a quiet side"
+  ]
  ],
  "night": [
-  ["나카스 야타이(18:00~): 라멘 900~1,300엔, 오뎅. 자리 잡기 전에 가격판 확인", "Nakasu yatai from 18:00: ramen ¥900–1,300 and oden; check the price board before sitting"],
-  ["텐진 니시도리·다이묘 골목의 작은 바, 1인 2,000~3,000엔", "Small bars in Tenjin Nishi-dori and Daimyo, ¥2,000–3,000 a head"],
-  ["야타이는 현금만인 곳 많음 — 만엔 지폐 준비", "Many yatai are cash only — bring smaller notes"]
+  [
+   "나카스 야타이(18:00~): 라멘 900~1,300엔, 오뎅. 자리 잡기 전에 가격판 확인",
+   "Nakasu yatai from 18:00: ramen ¥900–1,300 and oden; check the price board before sitting"
+  ],
+  [
+   "텐진 니시도리·다이묘 골목의 작은 바, 1인 2,000~3,000엔",
+   "Small bars in Tenjin Nishi-dori and Daimyo, ¥2,000–3,000 a head"
+  ],
+  [
+   "야타이는 현금만인 곳 많음 — 만엔 지폐 준비",
+   "Many yatai are cash only — bring smaller notes"
+  ]
  ],
  "shop": [
-  ["캐널시티·텐진 지하상가: 면세·드럭스토어", "Canal City and Tenjin Chikagai for tax-free and drugstores"],
-  ["마리노아시티(하카타역 버스 40분): 아울렛·대관람차", "Marinoa City (40 min by bus): outlets and a Ferris wheel"],
-  ["멘타이코는 하카타역 이치란? 아니고 '후쿠야' 같은 전문점이 포장에 강함", "Buy mentaiko at a specialist counter for proper packing"]
+  [
+   "캐널시티·텐진 지하상가: 면세·드럭스토어",
+   "Canal City and Tenjin Chikagai for tax-free and drugstores"
+  ],
+  [
+   "마리노아시티(하카타역 버스 40분): 아울렛·대관람차",
+   "Marinoa City (40 min by bus): outlets and a Ferris wheel"
+  ],
+  [
+   "멘타이코는 하카타역 이치란? 아니고 '후쿠야' 같은 전문점이 포장에 강함",
+   "Buy mentaiko at a specialist counter for proper packing"
+  ]
  ],
  "sale": [
-  ["1월 후쿠부쿠로, 7월 여름 세일, 12월 연말", "Lucky bags in January, summer sales in July, year-end in December"]
+  [
+   "1월 후쿠부쿠로, 7월 여름 세일, 12월 연말",
+   "Lucky bags in January, summer sales in July, year-end in December"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 3,000엔대, eSIM 사전 설치가 편함", "Airport SIMs around ¥3,000; an eSIM is easier"],"link":"airalo"},
-  {"ico":"🚇","t":["공항→시내","Airport to city"],"b":["후쿠오카 공항→하카타 지하철 260엔, 5분. 택시는 1,500~2,000엔", "Fukuoka Airport to Hakata: subway ¥260 in 5 minutes; taxi ¥1,500–2,000"]},
-  {"ico":"💵","t":["현금","Cash"],"b":["야타이·시장은 현금. 편의점 ATM은 7은행이 수수료 낮음", "Yatai and markets are cash; 7-Bank ATMs have the lowest fees"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["야타이는 비 오는 날 휴무 많음. 규슈 국립박물관은 월요일 휴관", "Yatai often close in rain; the Kyushu National Museum closes Mondays"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 3,000엔대, eSIM 사전 설치가 편함",
+    "Airport SIMs around ¥3,000; an eSIM is easier"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🚇",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "후쿠오카 공항→하카타 지하철 260엔, 5분. 택시는 1,500~2,000엔",
+    "Fukuoka Airport to Hakata: subway ¥260 in 5 minutes; taxi ¥1,500–2,000"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "현금",
+    "Cash"
+   ],
+   "b": [
+    "야타이·시장은 현금. 편의점 ATM은 7은행이 수수료 낮음",
+    "Yatai and markets are cash; 7-Bank ATMs have the lowest fees"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "야타이는 비 오는 날 휴무 많음. 규슈 국립박물관은 월요일 휴관",
+    "Yatai often close in rain; the Kyushu National Museum closes Mondays"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "한국 여권 무비자 90일. Visit Japan Web(vjw.digital.go.jp)에 여권·항공편·숙소를 등록하면 입국심사·세관 QR이 한 번에 나옵니다(무료).",
+   "Koreans are visa-free for 90 days. Register passport, flight and hotel on Visit Japan Web (vjw.digital.go.jp) for immigration and customs QR codes in one go — free."
+  ],
+  [
+   "겨울 0~10℃·여름 30℃+ 습함. 100V, A형 콘센트 — 한국 플러그는 모양이 같지만 100V라 고출력 기기는 약합니다.",
+   "Winters 0–10°C, summers 30°C+ and humid. 100V type A sockets — Korean plugs fit, but high-wattage devices run weak on 100V."
+  ],
+  [
+   "현금 사회가 여전히 강합니다(소규모 식당·신사·시장). 7-Eleven ATM이 해외카드에 가장 안정적.",
+   "Cash still matters (small eateries, shrines, markets). 7-Eleven ATMs are the most reliable for foreign cards."
+  ],
+  [
+   "여행자보험 + 렌터카·스키 장비 면책 확인. 병원은 외국인 진료 가능한 대학병원이 안전합니다.",
+   "Travel insurance should cover rental cars and ski gear; university hospitals with international clinics are safest for care."
+  ]
+ ],
+ "emergency": [
+  [
+   "경찰 110 · 화재·구급 119(영어 통역 연결). 여권 분실은 가까운 파출소(고반)에서 유실 신고서.",
+   "Police 110 · fire/ambulance 119 (English interpretation available). For a lost passport file a report at the nearest koban."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404(24시간), 주일 한국대사관(도쿄)·총영사관(오사카·후쿠오카·나고야).",
+   "Consular Call Center +82-2-3210-0404 (24h); Korean Embassy in Tokyo and consulates in Osaka, Fukuoka and Nagoya."
+  ],
+  [
+   "대형병원: 도쿄 세인트루크스·준텐도, 오사카 대학병원, 후쿠오카 규슈대학병원 — 외국인 창구 운영.",
+   "Major hospitals: St. Luke's and Juntendo (Tokyo), Osaka University Hospital, Kyushu University Hospital (Fukuoka) — all have international desks."
+  ]
+ ],
+ "depart": [
+  [
+   "2026-11-01 구매분부터 면세 방식 변경: 매장에서 세금 포함 결제 → 출국 때 세관 확인 후 환급. 위탁 전에 키오스크/세관에 들러야 합니다.",
+   "From purchases on 1 Nov 2026 tax-free works as a departure refund: pay tax in store, then get customs clearance at the airport before checking bags."
+  ],
+  [
+   "세관 키오스크에서 여권·구매 기록을 스캔하면 초록(통과)/빨강(검사)으로 나뉩니다. 빨강이면 물품 제시.",
+   "Scan passport and purchase record at the customs kiosk; green means cleared, red means inspection with the goods."
+  ],
+  [
+   "공항 3시간 전 도착. 나리타·간사이는 출국심사 대기가 길어 환급까지 40분을 잡으세요.",
+   "Arrive 3 hours before departure; Narita and Kansai immigration queues plus the refund step need about 40 minutes."
+  ],
+  [
+   "한국 반입 면세 US$800, 주류 2L·$400, 담배 200개비, 향수 100㎖. 일본산 과일·육류 반입 금지.",
+   "Korea allows US$800 duty-free, 2 L / $400 alcohol, 200 cigarettes, 100 ml perfume; Japanese fruit and meat are banned."
+  ]
+ ],
+ "arrive": [
+  [
+   "후쿠오카공항은 시내 5분: 지하철 2정거장 260엔 → 하카타역. 국제선은 셔틀버스로 국내선 터미널 이동 후 지하철.",
+   "Fukuoka Airport is five minutes from town: two subway stops, ¥260, to Hakata Station. International arrivals take a shuttle to the domestic terminal first."
+  ],
+  [
+   "지하철 막차 23:30 전후. 이후는 택시 1,500~2,500엔(하카타까지 15분).",
+   "The last subway runs around 23:30; after that a taxi to Hakata is ¥1,500–2,500 (15 min)."
+  ],
+  [
+   "공항·하카타역에 SIM 자판기, eSIM이 더 편합니다. 하야카켄(교통카드)은 지하철·버스 공용.",
+   "SIM vending machines are at the airport and Hakata Station, but eSIM is easier; the Hayakaken card covers subway and bus."
+  ],
+  [
+   "공항이 시내에 붙어 있어 택시 호객이 거의 없습니다 — 대신 하카타역 구내가 넓어 출구 확인 필수.",
+   "The airport sits in town, so taxi touts are rare; Hakata Station is large, so check your exit."
+  ]
+ ],
+ "eat": [
+  [
+   "나카스 야타이(포장마차)는 18시 이후, 1인 3,000~4,000엔(자릿세 포함). 하카타·텐진 야타이가 덜 붐빕니다.",
+   "Nakasu yatai open after 18:00 at ¥3,000–4,000 a head with seating charges; Hakata and Tenjin stalls are less crowded."
+  ],
+  [
+   "라멘은 하카타역 '하카타 잇푸도'·'신신' 700~900엔. 이치란은 1,200엔으로 관광가.",
+   "Ramen at Hakata Station's Ippudo or Shin-Shin is ¥700–900; Ichiran at ¥1,200 is tourist-priced."
+  ],
+  [
+   "체인 판단: 규동 스키야·우동 마루가메는 400~600엔으로 하카타에서도 평타 이상. 야타이는 비싸지만 분위기값.",
+   "Chains: Sukiya gyudon and Marugame udon at ¥400–600 are dependable even here; yatai cost more but you pay for the atmosphere."
+  ],
+  [
+   "아침은 하카타역 지하 '하카타 1번가' 또는 명란 도시락 1,000엔. 커피는 도토루 250엔.",
+   "Breakfast: Hakata 1-ban-gai under the station or a mentaiko bento at ¥1,000; coffee at Doutor ¥250."
+  ]
+ ],
+ "photo": [
+  [
+   "후쿠오카 타워 800엔(시사이드 모모치) — 19시 이후 라이트업. 무료 대안은 오호리 공원 호수변.",
+   "Fukuoka Tower is ¥800 at Seaside Momochi, lit after 19:00; Ohori Park's lakeside is the free alternative."
+  ],
+  [
+   "마이즈루 공원·후쿠오카성 터는 무료, 벚꽃·야경 모두 좋습니다.",
+   "Maizuru Park and the castle ruins are free and good for both blossom and night views."
+  ],
+  [
+   "야경은 미나토·모모치 해변에서. 20~21시가 반영이 가장 선명합니다.",
+   "Shoot the bay from Minato or Momochi beach; reflections are sharpest 20:00–21:00."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 하카타역 → 캐널시티 → 오호리 공원 → 텐진. 4시간.",
+   "Half day: Hakata Station → Canal City → Ohori Park → Tenjin. Four hours."
+  ],
+  [
+   "하루: 오전 다자이후(30분, 600엔) → 오후 하카타·나카스 야타이. 다자이후 텐만구 참배 후 우메가에모치.",
+   "Full day: Dazaifu in the morning (30 min, ¥600) → Hakata and Nakasu yatai at night; visit Tenmangu then eat umegae-mochi."
+  ],
+  [
+   "비 오는 날: 캐널시티·하카타역 지하 상점가(모두 지붕 있음), 규슈 국립박물관(400엔).",
+   "Rainy day: Canal City and the Hakata Station underground are covered; the Kyushu National Museum is ¥400."
+  ]
  ]
 }

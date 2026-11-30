@@ -2,6 +2,12 @@
 # ScamCheck v2.0 build: validate data, emit data.js / citylist / search index / static pages / sitemap
 import json, os, re, glob, html, shutil, sys, difflib
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "_build"))
+try:
+    import wherebuy
+except Exception as _e:  # pragma: no cover
+    print("WARN wherebuy not loaded:", _e); wherebuy = None
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
 CATS = ["taxi", "fruit", "dining", "gift", "ticket"]
@@ -214,9 +220,57 @@ IMG_RULES = [
     (r"건망고|dried mango", "driedmango"), (r"꿀|honey|잼|jam", "honey"),
     (r"말차|matcha|녹차|차\b|tea|홍차", "tea"), (r"라면|noodle cup|컵라면", "instant"),
     (r"유심|sim", "sim"), (r"마사지|massage", "massage"),
-    (r"입장권|티켓|ticket", "temple"),
     (r"과일|fruit", "fruitmarket"),
     (r"물|water", "water"),
+    # v7.0 — goods and sights that used to fall back to an icon (or to the wrong photo)
+    (r"부채|fan\b|folding fan", "fan"),
+    (r"젓가락|chopsticks", "chopsticks"),
+    (r"찻잔|다기|teacup", "teacup"),
+    (r"도자기|자기\b|pottery|ceramic", "pottery"),
+    (r"목각|목공예|wood ?carv", "woodcarving"),
+    (r"바틱|batik", "batik"),
+    (r"대추야자|dates?\b", "dates"),
+    (r"올리브|olive", "olive"),
+    (r"초콜릿|chocolate", "chocolate"),
+    (r"아르간|argan", "arganoil"),
+    (r"바구니|basket", "basket"),
+    (r"인형|marionette|puppet|닌교", "puppet"),
+    (r"비누|soap", "soap"),
+    (r"양초|candle", "candle"),
+    (r"주얼리|jewel|은 장신구|금 장신구|necklace|귀걸이", "jewelry"),
+    (r"에센셜|essential oil", "essentialoil"),
+    (r"석류|pomegranate", "pomegranate"),
+    (r"포멜로|pomelo", "pomelo"),
+    (r"패션프루트|passion ?fruit", "passionfruit"),
+    (r"롱안|longan", "longan"),
+    (r"잭프루트|jackfruit", "jackfruit"),
+    (r"스타프루트|star ?fruit|카람볼라", "starfruit"),
+    (r"타마린드|tamarind", "tamarind"),
+    (r"사탕수수|sugarcane", "sugarcane"),
+    (r"코코넛 ?워터|코코넛 ?주스|coconut water", "coconutwater"),
+    (r"스무디|smoothie", "smoothie"),
+    (r"샐러드|salad", "salad"),
+    (r"샌드위치|sandwich", "sandwich"),
+    (r"버거|햄버거|burger", "burger"),
+    (r"케이크|cake", "cake"),
+    (r"페이스트리|pastry|scone|스콘", "pastry"),
+    (r"훠궈|hot ?pot|샤브샤브", "hotpot"),
+    (r"만두|교자|gyoza|dumpling", "dumpling"),
+    (r"꼬치|skewer|사테|satay", "skewer"),
+    (r"밥\b|rice bowl|볶음밥|fried rice", "rice"),
+    (r"국수|noodle(?! cup)|누들", "noodle"),
+    (r"모스크|mosque|masjid", "masjid"),
+    (r"박물관|museum|미술관|gallery", "museum"),
+    (r"유람선|크루즈|cruise", "cruise"),
+    (r"온천|onsen|hot spring|노천탕", "hotspring"),
+    (r"스쿠버|diving|다이빙", "diving"),
+    (r"스노클|snorkel", "snorkeling"),
+    (r"카약|kayak|래프팅", "kayak"),
+    (r"케이블카|cable ?car|로프웨이", "cablecar"),
+    (r"동물원|zoo\b", "zoo"),
+    (r"수족관|아쿠아리움|aquarium", "aquarium"),
+    (r"경기장|stadium|아레나", "stadium"),
+    (r"스파|\bspa\b", "spa"),
 ]
 BEER_IMG = (r"맥주|비어|beer|하이볼|사이더", "beer")
 WINE_IMG = (r"사케|sake|소주|상그리아|sangria|카바|cava|와인|wine|베르무트|칵테일", "wine")
@@ -238,6 +292,21 @@ def img_for(it):
     for pat, key in IMG_RULES:
         if re.search(pat, txt):
             return key or ""
+    return ""
+
+
+def resolve_img(it):
+    """Use the stored key only when that file exists; otherwise re-match by name."""
+    def ok(key):
+        return key and os.path.exists(os.path.join(ROOT, "img", "items", str(key) + "-160.jpg"))
+    im = img_for(it)
+    if ok(im):
+        return im
+    if it.get("im"):
+        probe = dict(it); probe["im"] = ""
+        im2 = img_for(probe)
+        if ok(im2):
+            return im2
     return ""
 
 
@@ -614,15 +683,16 @@ def load():
             t["entry"] = ctry["entry"]
         c["tips"] = t
         for it in c["items"]:
-            im = img_for(it)
-            if im and not os.path.exists(os.path.join(ROOT, "img", "items", str(im) + "-160.jpg")):
-                im = ""
-            it["im"] = im
+            it["im"] = resolve_img(it)
             it["ic"] = icon_for(it)
         cleanup(c)
         classify(c)
         add_venue_variants(c)
         classify(c)
+        if wherebuy:
+            for it in c["items"]:
+                wt = wherebuy.pick(it["n"][0] + " " + it["n"][1], c["slug"], it["c"])
+                if wt: it["wt"] = wt
         cities.append(c)
     # region order: asia, europe, mena, americas; then popularity, then item count
     order = {"asia": 0, "europe": 1, "mena": 2, "americas": 3}

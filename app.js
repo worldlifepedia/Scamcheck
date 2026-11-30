@@ -26,6 +26,10 @@
       searchPh: "도시·음식 검색 (예: 방콕 망고)",
       pickTitle: "어디로 가세요?",
       pickSub: "도시를 고르면 공항 교통·한 끼·커피 시세부터 보여드립니다",
+      qbSearch: "검색", qbCard: "카드 결제", qbOffline: "오프라인", qbGuide: "가이드", qbScam: "스캠",
+      qbSearchAria: "도시·품목 검색 열기", qbCardAria: "카드 결제 계산기 열기", qbOfflineAria: "오프라인 저장 열기",
+      qbGuideAria: "이 도시 여행 가이드 열기", qbScamAria: "이 도시 바가지 품목만 보기",
+      priceNote: "가격은 2026년 현장 관측과 공식 요금표 기준입니다. 판정은 협상의 근거로 쓰세요.",
       allCities: "도시 전체",
       mapOpen: "지도", mapClose: "목록",
       mapHint: "도시를 눌러 보기 · 두 손가락으로 확대",
@@ -34,10 +38,6 @@
       items: "개 품목", itemsShort: "개",
       regions: { all: "전체", asia: "아시아", europe: "유럽", mena: "중동", americas: "미주" },
       popular: "한국인이 많이 가는 곳",
-      quickTitle: "이럴 때 바로 켜세요",
-      quickSub: "공항에 내리자마자, 야시장에서 값을 부를 때",
-      quickAirport: "공항 택시, 이 값이면 정상",
-      quickAirportSub: "방콕 수완나품 → 시내 ฿350–580",
       tipsTitle: "현지 팁",
       tipsSub: "입국·숙소·유흥·쇼핑·세일까지 한 장에",
       tipsJump: "현지 팁 · 입국 · 숙소 · 쇼핑 한눈에",
@@ -62,20 +62,7 @@
       offlineNeed: "와이파이에서 한 번만 눌러 두세요",
       offlineSize: (n) => `${n}개 도시 · 약 ${n * 40}KB`,
       iconNote: "전용 사진이 없는 품목은 종류 아이콘으로 표시합니다",
-      quickCard: "카드 단말기에 원화가 떴다면",
-      quickCardSub: "현지 통화로 눌렀을 때 아끼는 돈을 계산",
-      quickBargain: "야시장에서 망고 값을 부를 때",
-      quickBargainSub: "망고 1kg ฿60–100, 반값부터 시작",
       open: "열기", go: "바로 열기",
-      toolCard: "카드 결제, 현지통화로?",
-      toolCardSub: "원화(KRW)로 결제하라면 얼마나 더 내는지 바로 계산",
-      toolOffline: "데이터 없이 보기",
-      toolOfflineSub: "비행기 모드·해외 데이터 없이도 이 도시 시세와 문장이 열립니다",
-      howTitle: "이렇게 씁니다",
-      how1: "도시를 고르면 공항 교통·한 끼·커피 시세가 먼저 보입니다.",
-      how2: "품목을 눌러 상인이 부른 값을 넣으면 바로 판정합니다.",
-      how3: "초록이면 그대로, 노랑이면 정상 상한까지 깎고, 빨강이면 다시 부르세요.",
-      howNote: "가격은 2026년 현장 관측과 공식 요금표 기준입니다. 판정은 협상의 근거로 쓰세요.",
       cityGuide: "현지 실전 정보",
       gAir: "공항→시내", gTip: "팁·자릿세", gCash: "결제·현금", gFx: "환전", gTrap: "물값·주의",
       all: "전체", scamOnly: "🚨 바가지 주의만",
@@ -87,7 +74,7 @@
       fairRange: "정상 시세", sayIt: "이렇게 말하세요", showIt: "상대에게 보여주기",
       sayHint: "카드를 눌러 크게 보여주기",
       showVendor: "기사·상인에게 보여주기",
-      tip: "팁", sources: "출처·기준일",
+      tip: "팁", sources: "출처·기준일", whereBuy: "어디서 살까", howRide: "어떻게 탈까",
       reports: "최근 제보", noReports: "아직 제보가 없습니다.", report: "가격 제보", reportShort: "제보",
       reportTitle: "가격 제보", reportPrice: "내가 낸 값", place: "장소 유형", placeName: "세부 장소명 (선택)",
       unit: "수량·단위", situation: "상황", memo: "한 줄 메모 (선택)",
@@ -129,7 +116,12 @@
       excludedN: (n) => `검증 대기·제외 ${n}건`, myReport: "내 제보",
       newItemPh: "예: 코코넛 아이스크림", placeNamePh: "예: 아속역 앞",
       guideShow: "자세히", guideHide: "접기",
-      guideJump: "현지 팁 · 입국 · 숙소 · 쇼핑 한눈에",
+      guideJump: "여행 가이드 · 준비부터 출국까지",
+      guideTitle: "여행 가이드", guideSub: "준비부터 출국까지 한 번에",
+      tgPrep: "준비", tgArrive: "도착", tgStay: "숙소", tgEat: "먹거리", tgPhoto: "야경",
+      tgPlan: "동선", tgShop: "쇼핑", tgEmergency: "응급", tgDepart: "출국",
+      guideNote: "2026년 12월 확인 기준입니다. 규정·요금은 바뀔 수 있으니 출발 전 공식 사이트에서 한 번 더 확인하세요.",
+      guideEmpty: "이 항목은 준비 중입니다.",
       fixedBadge: "정찰제 · 메뉴판 가격", fixedNote: "부르는 값이 아니라 메뉴·정찰 가격입니다. 아래 팁과 주문 문장만 확인하세요.",
     },
     en: {
@@ -140,6 +132,10 @@
       searchPh: "Search city or food (e.g. Bangkok mango)",
       pickTitle: "Where are you going?",
       pickSub: "Pick a city to see airport transfer, one meal and coffee prices first",
+      qbSearch: "Search", qbCard: "Card", qbOffline: "Offline", qbGuide: "Guide", qbScam: "Scams",
+      qbSearchAria: "Search cities and items", qbCardAria: "Open the card payment calculator", qbOfflineAria: "Open offline saving",
+      qbGuideAria: "Open this city travel guide", qbScamAria: "Show only overpriced items in this city",
+      priceNote: "Prices are 2026 field observations and official tariffs. Use the verdict as leverage, not a guarantee.",
       allCities: "All cities",
       mapOpen: "Map", mapClose: "List",
       mapHint: "Tap a city · pinch to zoom",
@@ -148,10 +144,6 @@
       items: "items", itemsShort: "",
       regions: { all: "All", asia: "Asia", europe: "Europe", mena: "Middle East", americas: "Americas" },
       popular: "Most popular",
-      quickTitle: "Open it when you need it",
-      quickSub: "At the airport curb, in the night market",
-      quickAirport: "Airport taxi, is this normal?",
-      quickAirportSub: "Bangkok Suvarnabhumi → city ฿350–580",
       tipsTitle: "Local tips",
       tipsSub: "Entry, stays, nightlife, shopping and sales in one place",
       tipsJump: "Local tips · entry · stays · shopping",
@@ -176,20 +168,7 @@
       offlineNeed: "Tap once on Wi-Fi and you are set",
       offlineSize: (n) => `${n} cities · about ${n * 40}KB`,
       iconNote: "Items without a matching photo show a type icon",
-      quickCard: "Terminal offers your home currency?",
-      quickCardSub: "See what you lose if you tap it",
-      quickBargain: "Quoted a price for mangoes?",
-      quickBargainSub: "Mango 1 kg ฿60–100, start lower",
       open: "Open", go: "Open",
-      toolCard: "Card payment: local or home?",
-      toolCardSub: "See the hidden markup when a terminal offers to charge you in KRW or USD",
-      toolOffline: "Use it without data",
-      toolOfflineSub: "Prices and phrases open in airplane mode, no roaming needed",
-      howTitle: "How it works",
-      how1: "Pick a city — airport transfer, one meal and coffee appear first.",
-      how2: "Tap an item and type the price you were quoted.",
-      how3: "Green means pay it, yellow means counter to the fair top, red means walk away.",
-      howNote: "Ranges come from 2026 field checks and official tariffs. A verdict is a bargaining reference.",
       cityGuide: "Practical notes",
       gAir: "Airport → city", gTip: "Tipping", gCash: "Card & cash", gFx: "Money exchange", gTrap: "Water & traps",
       all: "All", scamOnly: "🚨 Overcharge only",
@@ -201,7 +180,7 @@
       fairRange: "Fair range", sayIt: "Say it like this", showIt: "Show this to them",
       sayHint: "Tap a card to enlarge",
       showVendor: "Show the driver / vendor",
-      tip: "Tip", sources: "Sources & check date",
+      tip: "Tip", sources: "Sources & check date", whereBuy: "Where to buy", howRide: "How to ride",
       reports: "Recent reports", noReports: "No reports yet.", report: "Report a price", reportShort: "Report",
       reportTitle: "Report a price", reportPrice: "What you paid", place: "Place type", placeName: "Place name (optional)",
       unit: "Quantity", situation: "Situation", memo: "One-line note (optional)",
@@ -242,7 +221,12 @@
       excludedN: (n) => `${n} unverified excluded`, myReport: "My report",
       newItemPh: "e.g. coconut ice cream", placeNamePh: "e.g. outside Asok station",
       guideShow: "More", guideHide: "Less",
-      guideJump: "Local tips · entry · stays · shopping",
+      guideJump: "Travel guide · planning to departure",
+      guideTitle: "Travel guide", guideSub: "everything from planning to departure",
+      tgPrep: "Before", tgArrive: "Arrival", tgStay: "Stay", tgEat: "Eat", tgPhoto: "Night",
+      tgPlan: "Route", tgShop: "Shop", tgEmergency: "Help", tgDepart: "Depart",
+      guideNote: "Checked December 2026. Rules and fares change — confirm on the official site before you fly.",
+      guideEmpty: "This section is being prepared.",
       fixedBadge: "Fixed price · as listed", fixedNote: "This is a listed menu or counter price, not a quote. Use the tip and the order phrase below.",
     }
   };
@@ -252,7 +236,7 @@
   const state = {
     lang: "ko", home: "KR", city: null, cat: "all", q: "", scamOnly: false,
     rates: Object.assign({}, FALLBACK_FX), fxLive: false, list: null, packs: {}, search: null,
-    collapsed: {}, region: "all", mapOpen: false, scamAll: false,
+    collapsed: {}, region: "all", mapOpen: false, scamAll: false, guideTab: "prep",
   };
   const homeC = () => M.homeCountries.find(h => h.code === state.home) || M.homeCountries[0];
   const rate = (cur) => state.rates[cur] || FALLBACK_FX[cur] || 1;
@@ -357,6 +341,7 @@
     $("#view-home").hidden = v !== "home";
     $("#view-city").hidden = v !== "city";
     document.body.classList.toggle("in-city", v === "city");
+    renderQuickBar();
     window.scrollTo({ top: 0, behavior: "instant" });
   }
 
@@ -373,7 +358,7 @@
     $("#allCitiesBtn").innerHTML = t("allCities") + " " + (state.list ? state.list.length : 28) + '<svg><use href="#i-chev"/></svg>';
     $("#mapToggleTxt").textContent = state.mapOpen ? t("mapClose") : t("mapOpen");
     $("#mapToggle").classList.toggle("on", state.mapOpen);
-    renderHeroFacts(); renderRegions(); renderCityPicker(); renderQuickStart(); renderTools(); renderHow();
+    renderHeroFacts(); renderRegions(); renderCityPicker(); renderQuickBar();
     renderMap();
     $("#mapCard").hidden = !state.mapOpen;
     $("#mapCard").classList.toggle("open", state.mapOpen);
@@ -416,43 +401,57 @@
     box.querySelectorAll("[data-slug]").forEach(b => b.onclick = () => enterCity(b.dataset.slug));
   }
 
-  function renderQuickStart() {
-    const box = $("#quickStart"); if (!box) return;
-    const go = t("go");
-    const items = [
-      { k: "airport", img: "img/items/taxi-160.jpg", ttl: t("quickAirport"), sub: t("quickAirportSub") },
-      { k: "card", img: "", ic: "card", ttl: t("quickCard"), sub: t("quickCardSub") },
-      { k: "bargain", img: "img/items/mango-160.jpg", ttl: t("quickBargain"), sub: t("quickBargainSub") },
+  /* ---------- floating quick bar ---------- */
+  // One bar for both views. Home keeps the three things you need before a city is
+  // chosen; the city bar jumps straight to that city's search, guide, scams and card.
+  function quickItems() {
+    if (state.city) return [
+      { k: "search", ic: "search", label: t("qbSearch"), aria: t("qbSearchAria") },
+      { k: "guide", ic: "globe", label: t("qbGuide"), aria: t("qbGuideAria") },
+      { k: "scam", ic: "alert", label: t("qbScam"), aria: t("qbScamAria") },
+      { k: "card", ic: "card", label: t("qbCard"), aria: t("qbCardAria") },
     ];
-    box.innerHTML = `<div class="qs-head"><h2>${esc(t("quickTitle"))}</h2><p>${esc(t("quickSub"))}</p></div>
-      <div class="qs-grid">${items.map(i => `<button class="qs-card" data-qs="${i.k}">
-        ${i.img ? `<img class="qs-photo" src="${i.img}" alt="" loading="lazy" width="64" height="64">` : `<span class="qs-photo qs-ico"><svg><use href="#i-${i.ic}"/></svg></span>`}
-        <span class="qs-txt"><b>${esc(i.ttl)}</b><em>${esc(i.sub)}</em></span>
-        <span class="qs-go">${esc(go)}<svg><use href="#i-chev"/></svg></span></button>`).join("")}</div>`;
-    box.querySelector('[data-qs="airport"]').onclick = () => openCityItem("bangkok", "bkk-airport-asok");
-    box.querySelector('[data-qs="card"]').onclick = () => openCard();
-    box.querySelector('[data-qs="bargain"]').onclick = () => openCityItem("bangkok", "bkk-mango");
+    return [
+      { k: "search", ic: "search", label: t("qbSearch"), aria: t("qbSearchAria") },
+      { k: "card", ic: "card", label: t("qbCard"), aria: t("qbCardAria") },
+      { k: "offline", ic: "plane", label: t("qbOffline"), aria: t("qbOfflineAria") },
+    ];
   }
-
-  function renderHow() {
-    $("#howSec").innerHTML = `<h2>${esc(t("howTitle"))}</h2><ol>
-      <li><b>1</b><span>${esc(t("how1"))}</span></li>
-      <li><b>2</b><span>${esc(t("how2"))}</span></li>
-      <li><b>3</b><span>${esc(t("how3"))}</span></li></ol>
-      <p class="how-note">${esc(t("howNote"))}</p>`;
+  function renderQuickBar() {
+    const bar = $("#quickBar"); if (!bar) return;
+    const items = quickItems();
+    bar.classList.toggle("in-city", !!state.city);
+    bar.innerHTML = items.map(i => `<button class="qb${i.k === "scam" && state.scamOnly ? " on" : ""}" data-qb="${i.k}" aria-label="${esc(i.aria)}"><span class="qb-ico"><svg><use href="#i-${i.ic}"/></svg></span><span class="qb-lbl">${esc(i.label)}</span></button>`).join("");
+    bar.querySelectorAll("[data-qb]").forEach(b => b.onclick = () => quickGo(b.dataset.qb));
   }
-
-  function renderTools() {
-    const box = $("#toolCards"); box.innerHTML = "";
-    const a = document.createElement("button");
-    a.className = "tool-card";
-    a.innerHTML = `<span class="tool-ico"><svg><use href="#i-card"/></svg></span><b>${esc(t("toolCard"))}</b><span class="tc-sub">${esc(t("toolCardSub"))}</span>`;
-    a.onclick = () => openCard();
-    const b = document.createElement("button");
-    b.className = "tool-card";
-    b.innerHTML = `<span class="tool-ico"><svg><use href="#i-plane"/></svg></span><b>${esc(t("toolOffline"))}</b><span class="tc-sub">${esc(t("toolOfflineSub"))}</span>`;
-    b.onclick = () => openOffline();
-    box.append(a, b);
+  async function cityPack() {
+    if (!state.city) return null;
+    if (state.packs[state.city]) return state.packs[state.city];
+    try { return await loadCity(state.city); } catch (_) { return null; }
+  }
+  async function quickGo(k) {
+    if (!state.city) {
+      if (k === "search") return openSearch();
+      if (k === "card") return openCard(null, true);
+      if (k === "offline") return openOffline();
+      return;
+    }
+    if (k === "search") return focusCitySearch();
+    if (k === "card") { const p = await cityPack(); if (p) openCard(p, false); return; }
+    if (k === "guide") { const p = await cityPack(); if (p) openTips(p); return; }
+    if (k === "scam") {
+      const p = await cityPack(); if (!p) return;
+      state.scamOnly = true; state.cat = "all"; state.q = "";
+      $("#cityQ").value = "";
+      renderChips(p); renderBody(p); renderQuickBar(); scrollToList();
+    }
+  }
+  function focusCitySearch() {
+    const sticky = $("#citySticky"), inp = $("#cityQ");
+    if (!sticky || !inp) return;
+    const y = sticky.getBoundingClientRect().top + window.scrollY - 8;
+    window.scrollTo({ top: y, behavior: reduceMotion() ? "auto" : "smooth" });
+    setTimeout(() => { try { inp.focus({ preventScroll: true }); } catch (_) { inp.focus(); } }, reduceMotion() ? 0 : 220);
   }
 
   /* ---------- map ---------- */
@@ -784,6 +783,7 @@
     $("#cityQ").placeholder = t("searchIn");
     $("#cityTopName").textContent = L(city.name);
     const gjt = $("#guideJumpTxt"); if (gjt) gjt.textContent = t("guideJump");
+    renderQuickBar();
   }
 
   function renderGuide(box, city) {
@@ -810,7 +810,7 @@
       b.onclick = () => {
         if (id === "scam") { state.scamOnly = !state.scamOnly; state.cat = "all"; }
         else { state.cat = id; state.scamOnly = false; }
-        renderChips(city); renderBody(city);
+        renderChips(city); renderBody(city); renderQuickBar();
         b.scrollIntoView({ inline: "nearest", block: "nearest", behavior: "smooth" });
         scrollToList();
       };
@@ -915,12 +915,11 @@
       const add = document.createElement("button"); add.className = "add-new"; add.textContent = t("newItem");
       add.onclick = () => openReport(city, null);
       body.appendChild(add);
-      const gear = document.createElement("div"); gear.className = "gear"; body.appendChild(gear); renderGear(gear, city);
     }
     const guideBox = document.createElement("div"); guideBox.className = "guide"; guideBox.id = "cityGuide";
     body.appendChild(guideBox); renderGuide(guideBox, city);
     const foot = document.createElement("p"); foot.className = "city-foot";
-    foot.textContent = t("howNote");
+    foot.textContent = t("priceNote");
     body.appendChild(foot);
   }
 
@@ -964,7 +963,7 @@
       <div class="sheet-head">
         <div class="sh-txt"><h2 id="sheetTitle">${esc(L(it.n))}</h2><p>${esc(L(it.s))}</p></div>
       </div>
-      ${it.ng ? `<div class="judge">
+      ${(it.ng || it.c === "taxi") ? `<div class="judge">
         <div class="judge-label"><span>${t("fairRange")}</span><b>${esc(range(it, city))} <em>${esc(homeAmt(it.f[0], cur))}</em></b></div>
         <label class="judge-in"><span>${sym}</span><input id="jIn" type="text" inputmode="decimal" autocomplete="off" placeholder="0"><em>${cur}</em></label>
         <div class="judge-home" id="jHome"></div>
@@ -991,6 +990,7 @@
         </button>`).join("")}
       </div>
       ${it.note ? `<div class="warnline"><b>${t("ripShort")}</b> ${esc(L(it.note))}</div>` : ""}
+      ${it.wt ? `<div class="buybox"><span class="bb-ico">${it.c === "taxi" ? "🚇" : "🛒"}</span><div><b>${esc(it.c === "taxi" ? t("howRide") : t("whereBuy"))}</b><p>${esc(L(it.wt))}</p></div></div>` : ""}
       <div class="tipbox"><span>💡</span><div><b>${t("tip")}</b><p>${esc(L(it.tp))}</p></div></div>
       ${affFor(city, it)}
       <div class="reports">
@@ -1182,32 +1182,55 @@
   /* ---------- local tips sheet ---------- */
   const AFF_LINK = { airalo: () => AFF.airalo, klook: () => AFF.klookJp, klookSeoul: () => AFF.klookSeoul, klookArex: () => AFF.klookArex, se3: () => "https://3ha.in/r/920036" };
   const AFF_NAME = { airalo: ["Airalo eSIM 보기", "Airalo eSIM"], klook: ["Klook 입장권 보기", "Klook tickets"], klookSeoul: ["Klook 서울 패스", "Klook Seoul pass"], klookArex: ["Klook 공항철도", "Klook airport rail"], se3: ["세시간전 최저가 보기", "3hoursahead deals"] };
-  function tipSection(ico, title, rows) {
-    if (!rows || !rows.length) return "";
-    return `<section class="tsec"><h3><span>${ico}</span><em>${esc(title)}</em></h3><div class="trows">${rows.map(r => `<div class="trow"><span>${esc(L(r))}</span></div>`).join("")}</div></section>`;
+  const GUIDE_TABS = [
+    { k: "prep", ico: "🧳" }, { k: "arrive", ico: "🛬" }, { k: "stay", ico: "🛏️" },
+    { k: "eat", ico: "🍜" }, { k: "photo", ico: "📸" }, { k: "plan", ico: "🗺️" },
+    { k: "shop", ico: "🛍️" }, { k: "emergency", ico: "🚑" }, { k: "depart", ico: "🛫" },
+  ];
+  function guideRows(tp, tab) {
+    const rows = [];
+    const add = (arr) => (arr || []).forEach(r => rows.push(r));
+    if (tab === "prep") add(tp.prep);
+    if (tab === "arrive") add(tp.arrive);
+    if (tab === "stay") add(tp.stay);
+    if (tab === "eat") add(tp.eat);
+    if (tab === "photo") { add(tp.photo); add(tp.night); }
+    if (tab === "plan") add(tp.plan);
+    if (tab === "shop") { add(tp.shop); add(tp.sale); }
+    if (tab === "emergency") add(tp.emergency);
+    if (tab === "depart") add(tp.depart);
+    return rows;
   }
   function openTips(city) {
     const tp = city.tips || {};
-    const pr = (tp.practical || []).map(x => {
+    const tab = state.guideTab && guideRows(tp, state.guideTab).length ? state.guideTab : "prep";
+    state.guideTab = tab;
+    const body = $("#sheetBody");
+    const prac = tab === "prep" ? (tp.practical || []).map(x => {
       const href = x.link && AFF_LINK[x.link] ? AFF_LINK[x.link]() : "";
       const label = x.link && AFF_NAME[x.link] ? AFF_NAME[x.link][state.lang === "ko" ? 0 : 1] : "";
       return `<div class="trow prac"><b>${esc(L(x.t))}</b><span>${esc(L(x.b))}</span>${href ? `<a class="tlink" href="${href}" target="_blank" rel="sponsored noopener">${esc(label)}<svg><use href="#i-chev"/></svg></a>` : ""}</div>`;
-    }).join("");
-    const practical = pr ? `<section class="tsec"><h3><span>💡</span>${esc(t("tipPractical"))}</h3><div class="trows">${pr}</div></section>` : "";
-    const body = $("#sheetBody");
+    }).join("") : "";
+    const rows = guideRows(tp, tab).map(r => `<li>${esc(L(r))}</li>`).join("");
     body.innerHTML = `
       <div class="sheet-head"><span class="sh-ico" style="--ac:${city.accent}"><svg><use href="#i-globe"/></svg></span>
-        <div class="sh-txt"><h2 id="sheetTitle">${esc(t("tipsTitle"))}</h2><p>${esc(L(city.name))} · ${esc(t("tipsSub"))}</p></div>
+        <div class="sh-txt"><h2 id="sheetTitle">${esc(t("guideTitle"))}</h2><p>${esc(L(city.name))} · ${esc(t("guideSub"))}</p></div>
         <button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
-      ${tipSection("🛂", t("tipEntry"), tp.entry)}
-      ${tipSection("🛏️", t("tipStay"), tp.stay)}
-      ${tipSection("🌙", t("tipNight"), tp.night)}
-      ${tipSection("🛍️", t("tipShop"), tp.shop)}
-      ${tipSection("🏷️", t("tipSale"), tp.sale)}
-      ${practical}
-      <p class="aff-note">${t("aff")}</p>`;
+      <div class="gtabs">${GUIDE_TABS.map(x => `<button class="gtab${x.k === tab ? " on" : ""}" data-gtab="${x.k}"><span>${x.ico}</span>${esc(t("tg" + x.k.charAt(0).toUpperCase() + x.k.slice(1)))}</button>`).join("")}</div>
+      <div class="gbody">
+        ${rows ? `<ul class="glist">${rows}</ul>` : `<p class="gempty">${esc(t("guideEmpty"))}</p>`}
+        ${prac ? `<div class="gsub">${esc(t("tipPractical"))}</div><div class="trows">${prac}</div>` : ""}
+        <p class="gnote">${esc(t("guideNote"))}</p>
+      </div>`;
     openSheet();
     body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    body.querySelectorAll("[data-gtab]").forEach(b => b.onclick = () => {
+      state.guideTab = b.dataset.gtab;
+      openTips(city);
+      const act = $("#sheetBody").querySelector(".gtab.on");
+      if (act) act.scrollIntoView({ inline: "center", block: "nearest" });
+      $("#sheet").scrollTop = 0;
+    });
   }
 
   /* ---------- offline sheet ---------- */
@@ -1610,6 +1633,7 @@
     $("#homeFlag").textContent = homeC().flag; $("#homeCur").textContent = homeC().cur;
     if (state.city) { const c = state.packs[state.city]; if (c) { renderCity(c); renderHomeBar(); } }
     else renderHome();
+    renderQuickBar();
     history.replaceState(null, "", "#/" + state.lang + "/" + (state.city || ""));
   });
   $("#homeSearch").onclick = openSearch;

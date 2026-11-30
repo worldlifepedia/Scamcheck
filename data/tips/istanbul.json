@@ -1,27 +1,223 @@
 {
  "stay": [
-  ["술탄아흐메트: 주요 사원·궁전 도보권, 밤 조용", "Sultanahmet: walk to the mosques and palace, quiet at night"],
-  ["베이올루·갈라타: 바·카페·밤문화, 골목 소음", "Beyoğlu and Galata: bars, cafes, nightlife and noise"],
-  ["카드쾨이·모다: 젊은 카페·현지 물가, 페리로 구시가 이동", "Kadıköy and Moda: young cafes, local prices, ferry to the old city"]
+  [
+   "술탄아흐메트: 주요 사원·궁전 도보권, 밤 조용",
+   "Sultanahmet: walk to the mosques and palace, quiet at night"
+  ],
+  [
+   "베이올루·갈라타: 바·카페·밤문화, 골목 소음",
+   "Beyoğlu and Galata: bars, cafes, nightlife and noise"
+  ],
+  [
+   "카드쾨이·모다: 젊은 카페·현지 물가, 페리로 구시가 이동",
+   "Kadıköy and Moda: young cafes, local prices, ferry to the old city"
+  ]
  ],
  "night": [
-  ["이스티클랄 거리(베이올루): 1잔 200~400 TL, 호객 많은 클럽 주의", "İstiklal Street: 200–400 TL a drink; skip clubs with touts"],
-  ["갈라타 탑·페리에서 보는 보스포루스 야경", "Bosphorus views from Galata Tower and the ferry"],
-  ["터키식 목욕탕은 밤 22시 이후 붐빔", "Hamams are busiest after 22:00"]
+  [
+   "이스티클랄 거리(베이올루): 1잔 200~400 TL, 호객 많은 클럽 주의",
+   "İstiklal Street: 200–400 TL a drink; skip clubs with touts"
+  ],
+  [
+   "갈라타 탑·페리에서 보는 보스포루스 야경",
+   "Bosphorus views from Galata Tower and the ferry"
+  ],
+  [
+   "터키식 목욕탕은 밤 22시 이후 붐빔",
+   "Hamams are busiest after 22:00"
+  ]
  ],
  "shop": [
-  ["그랜드바자르(일요일 휴무): 양탄자·도자기, 30~50% 흥정", "Grand Bazaar (closed Sundays): carpets and ceramics, bargain 30–50%"],
-  ["이스티니예 파크·조를루 센터: 정찰제 명품", "İstinye Park and Zorlu Center for fixed-price luxury"],
-  ["향신료 바자르: 차·로쿰, 시식 후 구매", "Spice Bazaar for tea and lokum — taste first"]
+  [
+   "그랜드바자르(일요일 휴무): 양탄자·도자기, 30~50% 흥정",
+   "Grand Bazaar (closed Sundays): carpets and ceramics, bargain 30–50%"
+  ],
+  [
+   "이스티니예 파크·조를루 센터: 정찰제 명품",
+   "İstinye Park and Zorlu Center for fixed-price luxury"
+  ],
+  [
+   "향신료 바자르: 차·로쿰, 시식 후 구매",
+   "Spice Bazaar for tea and lokum — taste first"
+  ]
  ],
  "sale": [
-  ["1월·7월 정기 세일, 11월 블랙프라이데이", "January and July sales; Black Friday in November"]
+  [
+   "1월·7월 정기 세일, 11월 블랙프라이데이",
+   "January and July sales; Black Friday in November"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 300~600 TL, eSIM 사전 설치가 훨씬 저렴", "Airport SIM 300–600 TL; an eSIM costs far less"],"link":"airalo"},
-  {"ico":"🎟️","t":["아야 소피아·톱카프","Hagia Sophia and Topkapı"],"b":["톱카프 2,000~3,500 TL, 지하궁 800~1,200 TL — 오전 9시 전 입장", "Topkapı 2,000–3,500 TL, Basilica Cistern 800–1,200 — enter before 09:00"],"link":"se3"},
-  {"ico":"🚌","t":["공항→시내","Airport to city"],"b":["하바이스트 버스 150~250 TL(60~90분), 택시 700~1,200 TL", "Havaist bus 150–250 TL (60–90 min); taxi 700–1,200"]},
-  {"ico":"💵","t":["결제","Paying"],"b":["Istanbulkart 1장으로 버스·페리·트램. 가게 카드 결제 시 수수료 붙는 곳 있음", "One Istanbulkart covers buses, ferries and trams; some shops add a card fee"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["사원은 하루 5회 기도시간 30~45분 폐쇄. 그랜드바자르 18:30 마감", "Mosques close 30–45 minutes at each of the five prayers; the Grand Bazaar shuts 18:30"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 300~600 TL, eSIM 사전 설치가 훨씬 저렴",
+    "Airport SIM 300–600 TL; an eSIM costs far less"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "아야 소피아·톱카프",
+    "Hagia Sophia and Topkapı"
+   ],
+   "b": [
+    "톱카프 2,000~3,500 TL, 지하궁 800~1,200 TL — 오전 9시 전 입장",
+    "Topkapı 2,000–3,500 TL, Basilica Cistern 800–1,200 — enter before 09:00"
+   ],
+   "link": "se3"
+  },
+  {
+   "ico": "🚌",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "하바이스트 버스 150~250 TL(60~90분), 택시 700~1,200 TL",
+    "Havaist bus 150–250 TL (60–90 min); taxi 700–1,200"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "결제",
+    "Paying"
+   ],
+   "b": [
+    "Istanbulkart 1장으로 버스·페리·트램. 가게 카드 결제 시 수수료 붙는 곳 있음",
+    "One Istanbulkart covers buses, ferries and trams; some shops add a card fee"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "사원은 하루 5회 기도시간 30~45분 폐쇄. 그랜드바자르 18:30 마감",
+    "Mosques close 30–45 minutes at each of the five prayers; the Grand Bazaar shuts 18:30"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "한국 여권 무비자 90일(180일 중 90일), 여권 6개월 이상.",
+   "Koreans are visa-free for 90 days in any 180, with 6 months' validity."
+  ],
+  [
+   "입국 시 여권 스탬프, 숙소 주소를 물을 수 있습니다. 이스탄불 공항 입국 줄이 길어 환승은 3시간 여유.",
+   "Expect a stamp and a hotel address question; Istanbul immigration is slow, so allow 3 hours for connections."
+  ],
+  [
+   "220V, C/F형. 6~8월 25~30℃, 겨울 5~10℃. 라마단 기간 낮 시간 식음료 제한(공공장소).",
+   "220V type C/F. 25–30°C June–August, 5–10°C in winter; during Ramadan eating in public by day is restricted."
+  ],
+  [
+   "그랜드바자르는 일요일 휴무. 관광지 '가이드'가 여권을 요구하면 거절.",
+   "The Grand Bazaar closes Sundays; refuse any 'guide' who asks for your passport."
+  ]
+ ],
+ "emergency": [
+  [
+   "통합 112 · 관광경찰 +90 212 527 4503.",
+   "112 unified · tourist police +90 212 527 4503."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주튀르키예 한국대사관(앙카라)·이스탄불 총영사관.",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in Ankara and Consulate in Istanbul."
+  ],
+  [
+   "Acıbadem, American Hospital Istanbul — 외국인 응급 진료.",
+   "Acıbadem and American Hospital Istanbul treat foreign emergencies."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT 20% 환급: 매장 최소 100TL 이상, 여권, 3개월 내 반출. 공항 세관 확인 후 환급.",
+   "20% VAT refund: 100 TL+ per store, passport, goods out within 3 months; customs check then refund."
+  ],
+  [
+   "이스탄불 공항은 환급 카운터가 출국장 안쪽 — 위탁 전 세관 확인.",
+   "At Istanbul the refund desk is airside; get customs clearance before checking bags."
+  ],
+  [
+   "공항 3시간 전. IST는 매우 넓어 게이트 이동 20분.",
+   "Arrive 3 hours early; IST is huge and gate walks take 20 minutes."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 터키 차·향신료는 검역 신고.",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; declare Turkish tea and spices."
+  ]
+ ],
+ "arrive": [
+  [
+   "이스탄불공항(IST): M11+메트로 40TL(60분), 하바이스트 버스 60~90TL, 택시 600~900TL.",
+   "Istanbul Airport: M11 plus metro 40 TL (60 min), Havaist bus 60–90, taxi 600–900."
+  ],
+  [
+   "사비하 괵첸(SAW): M4 메트로+마르마라이 50TL, 택시 500~700TL. 심야는 하바이스트.",
+   "Sabiha Gökçen: M4 plus Marmaray 50 TL, taxi 500–700; Havaist runs late."
+  ],
+  [
+   "eSIM 또는 공항 SIM(300~600TL). 이스탄불카르트 편의점·키오스크 구매(40TL).",
+   "Use an eSIM or airport SIM (300–600 TL); buy an Istanbulkart at a kiosk (40 TL)."
+  ],
+  [
+   "공항 택시 호객이 많습니다 — 공식 택시 줄(사리색)만, 미터 확인.",
+   "Airport taxi touts are common — use the official yellow rank and check the meter."
+  ]
+ ],
+ "eat": [
+  [
+   "카라쾨이·카드쾨이 로컬 식당이 술탄아흐메트의 절반. 케밥 100~150TL, 발릭 에크멕 80.",
+   "Karaköy and Kadıköy locals are half of Sultanahmet: kebab 100–150 TL, balık ekmek 80."
+  ],
+  [
+   "한 끼는 이스켄데르 180TL, 라흐마준 60, 피데 120. 그랜드바자르 안은 관광가.",
+   "A meal is İskender at 180 TL, lahmacun 60, pide 120; inside the Grand Bazaar is tourist-priced."
+  ],
+  [
+   "체인 판단: 시미트 사라이(시미트 15TL)·하프츠 무스타파 등 체인은 정찰. 관광지 식당 2배.",
+   "Chains: Simit Sarayı (simit 15 TL) and Hafız Mustafa are fixed-price; tourist restaurants double it."
+  ],
+  [
+   "아침은 시미트+차이 40TL. 커피는 터키커피 50TL, 차이는 20.",
+   "Breakfast: simit and çay for 40 TL; Turkish coffee 50, tea 20."
+  ]
+ ],
+ "photo": [
+  [
+   "갈라타 탑 주변 골목은 무료 — 18시 이후 골든아워에 금각만과 함께.",
+   "The alleys around Galata Tower are free — golden hour after 18:00 with the Horn behind."
+  ],
+  [
+   "쉴레이마니예 모스크 정원은 무료, 이스탄불 최고 전망 중 하나. 예배 시간 피하기.",
+   "Süleymaniye Mosque's garden is free and one of the best views in Istanbul; avoid prayer times."
+  ],
+  [
+   "보스포루스 크루즈 300~500TL(공식 선착장) — 일몰편이 최적.",
+   "Bosphorus cruises are 300–500 TL from the official pier; take the sunset departure."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 아야소피아 → 블루모스크 → 톱카프 궁전 → 그랜드바자르. 5시간.",
+   "Half day: Hagia Sophia → Blue Mosque → Topkapı → Grand Bazaar. Five hours."
+  ],
+  [
+   "하루: 술탄아흐메트 → 페리를 타고 카드쾨이 → 저녁 갈라타 다리.",
+   "Full day: Sultanahmet → ferry to Kadıköy → Galata Bridge at night."
+  ],
+  [
+   "비 오는 날: 톱카프 궁전·그랜드바자르·아야소피아 모두 실내. 하맘도 실내 체험.",
+   "Rainy day: Topkapı, the Grand Bazaar and Hagia Sophia are all indoors; a hamam is an indoor experience too."
+  ]
  ]
 }

@@ -1,28 +1,227 @@
 {
  "stay": [
-  ["코벤트가든·소호: 관광·극장 도보권, 밤에도 활기", "Covent Garden and Soho: walk to sights and theatres, lively at night"],
-  ["킹스크로스·패딩턴: 교통 편리, 가성비 호텔", "King's Cross and Paddington: easy transport and value hotels"],
-  ["사우스뱅크: 템스강 전망, 조용", "South Bank: river views, quieter"]
+  [
+   "코벤트가든·소호: 관광·극장 도보권, 밤에도 활기",
+   "Covent Garden and Soho: walk to sights and theatres, lively at night"
+  ],
+  [
+   "킹스크로스·패딩턴: 교통 편리, 가성비 호텔",
+   "King's Cross and Paddington: easy transport and value hotels"
+  ],
+  [
+   "사우스뱅크: 템스강 전망, 조용",
+   "South Bank: river views, quieter"
+  ]
  ],
  "night": [
-  ["소호·쇼디치 펍(파인트 5~7.5파운드), 23시 전후 마감", "Soho and Shoreditch pubs (£5–7.50 a pint) close around 23:00"],
-  ["브릭레인 카레 거리, 금·토 밤 붐빔", "Brick Lane curry houses peak Fri–Sat night"],
-  ["심야에는 나이트버스, 블랙캡 대신 Uber/ Bolt", "Use night buses late; Uber or Bolt instead of black cabs"]
+  [
+   "소호·쇼디치 펍(파인트 5~7.5파운드), 23시 전후 마감",
+   "Soho and Shoreditch pubs (£5–7.50 a pint) close around 23:00"
+  ],
+  [
+   "브릭레인 카레 거리, 금·토 밤 붐빔",
+   "Brick Lane curry houses peak Fri–Sat night"
+  ],
+  [
+   "심야에는 나이트버스, 블랙캡 대신 Uber/ Bolt",
+   "Use night buses late; Uber or Bolt instead of black cabs"
+  ]
  ],
  "shop": [
-  ["옥스퍼드 스트리트·리젠트 스트리트: 정가·면세", "Oxford and Regent Street: full price and tax refunds"],
-  ["버스터 빌리지(메릴본 기차 1시간): 아울렛 최대", "Bicester Village (1 hour by train from Marylebone): the big outlet"],
-  ["보로 마켓·캠든 마켓: 식료품·수공예, 주말 혼잡", "Borough and Camden markets for food and crafts, packed weekends"]
+  [
+   "옥스퍼드 스트리트·리젠트 스트리트: 정가·면세",
+   "Oxford and Regent Street: full price and tax refunds"
+  ],
+  [
+   "버스터 빌리지(메릴본 기차 1시간): 아울렛 최대",
+   "Bicester Village (1 hour by train from Marylebone): the big outlet"
+  ],
+  [
+   "보로 마켓·캠든 마켓: 식료품·수공예, 주말 혼잡",
+   "Borough and Camden markets for food and crafts, packed weekends"
+  ]
  ],
  "sale": [
-  ["박싱데이 12월 26일 — 연중 최대 할인, 아침 일찍", "Boxing Day 26 December — the biggest sales, go early"],
-  ["1월·7월 정기 세일, 8월 말 뱅크홀리데이", "January and July sales, August bank holiday"]
+  [
+   "박싱데이 12월 26일 — 연중 최대 할인, 아침 일찍",
+   "Boxing Day 26 December — the biggest sales, go early"
+  ],
+  [
+   "1월·7월 정기 세일, 8월 말 뱅크홀리데이",
+   "January and July sales, August bank holiday"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 15~30파운드, eSIM 사전 설치 가능", "Airport SIM £15–30; eSIM also works"],"link":"airalo"},
-  {"ico":"🎟️","t":["입장권","Tickets"],"b":["런던타워·런던아이·웨스트엔드 뮤지컬은 온라인 예약이 20~30% 저렴", "Tower, London Eye and West End shows are 20–30% cheaper online"],"link":"se3"},
-  {"ico":"🚇","t":["공항→시내","Airport to city"],"b":["히드로: 엘리자베스 라인 12~15파운드(35분). 히드로 익스프레스는 25파운드로 더 비쌈", "Heathrow: Elizabeth line £12–15 in 35 minutes; Heathrow Express costs more at £25"]},
-  {"ico":"💵","t":["결제","Paying"],"b":["컨택트리스 카드가 최저 — 일일 상한 자동 적용. 현금 거의 불필요", "Contactless cards get the daily cap automatically; cash is rarely needed"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["펍 주방은 21시 마감, 일요일은 20시. 대영박물관은 금요일 늦게까지", "Pub kitchens close at 21:00 (20:00 Sundays); the British Museum opens late Fridays"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 15~30파운드, eSIM 사전 설치 가능",
+    "Airport SIM £15–30; eSIM also works"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "입장권",
+    "Tickets"
+   ],
+   "b": [
+    "런던타워·런던아이·웨스트엔드 뮤지컬은 온라인 예약이 20~30% 저렴",
+    "Tower, London Eye and West End shows are 20–30% cheaper online"
+   ],
+   "link": "se3"
+  },
+  {
+   "ico": "🚇",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "히드로: 엘리자베스 라인 12~15파운드(35분). 히드로 익스프레스는 25파운드로 더 비쌈",
+    "Heathrow: Elizabeth line £12–15 in 35 minutes; Heathrow Express costs more at £25"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "결제",
+    "Paying"
+   ],
+   "b": [
+    "컨택트리스 카드가 최저 — 일일 상한 자동 적용. 현금 거의 불필요",
+    "Contactless cards get the daily cap automatically; cash is rarely needed"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "펍 주방은 21시 마감, 일요일은 20시. 대영박물관은 금요일 늦게까지",
+    "Pub kitchens close at 21:00 (20:00 Sundays); the British Museum opens late Fridays"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "한국 여권은 ETA 필수: gov.uk/eta 또는 UK ETA 앱에서 £20, 2년 유효. 대행 사이트가 £80~100 받습니다.",
+   "Koreans need an ETA: £20 via gov.uk/eta or the UK ETA app, valid two years. Agent sites charge £80–100."
+  ],
+  [
+   "환승이라도 입국심사를 통과하면 ETA 필요, 어린이도 각자 신청.",
+   "You need an ETA even for a landside transit, and every child needs one."
+  ],
+  [
+   "230V, G형(영국식) — 어댑터 필수. 6~8월 18~24℃, 겨울 2~8℃·비.",
+   "230V type G — bring an adapter. 18–24°C June–August, 2–8°C and wet in winter."
+  ],
+  [
+   "컨택리스 카드로 지하철·버스 탑승, 1일 상한 자동. 여행자보험은 NHS 부담금(£) 확인.",
+   "Tap a contactless card for Tube and bus with an automatic daily cap; check your insurance for NHS charges."
+  ]
+ ],
+ "emergency": [
+  [
+   "999 또는 112. 비응급 의료는 111.",
+   "999 or 112; for non-emergency medical advice call 111."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주영국 한국대사관(런던).",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in London."
+  ],
+  [
+   "St Thomas' Hospital, UCLH — 관광지에서 가까운 응급실.",
+   "St Thomas' and UCLH are the closest major ERs to the sights."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT 20% 환급: 2021년부터 공항 현금 환급 폐지 — 매장의 retail export(세금 제외 판매) 또는 우편 환급만 가능.",
+   "20% VAT refund: airport cash refunds ended in 2021 — use retail export (tax-free sale) at the shop or postal refund."
+  ],
+  [
+   "면세점 구매는 출국장에서 수령. 액체 100㎖ 규정은 면세품에도 적용될 수 있습니다.",
+   "Duty-free purchases are collected airside; the 100 ml liquid rule can still apply."
+  ],
+  [
+   "히드로는 출국 3시간 전. 보안 대기 30~60분.",
+   "At Heathrow arrive 3 hours early; security takes 30–60 minutes."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 육류·유제품 반입 금지.",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; meat and dairy are banned."
+  ]
+ ],
+ "arrive": [
+  [
+   "히드로: 지하철 피카딜리선 5.6파운드(1시간, 05:00~24:00), 히드로 익스프레스 25파운드(15분), 택시 60~90.",
+   "Heathrow: Piccadilly line £5.6 (about an hour, 05:00–24:00), Heathrow Express £25 (15 min), taxi £60–90."
+  ],
+  [
+   "개트윅: 개트윅 익스프레스 20파운드(30분), 남부철도 10파운드. 심야는 나이트버스.",
+   "Gatwick: Gatwick Express £20 (30 min) or Southern £10; night buses run late."
+  ],
+  [
+   "eSIM 또는 공항 SIM(10~30파운드). 컨택리스 카드 탑승, 1일 상한 자동(존1-2 8.9파운드).",
+   "Use an eSIM or airport SIM (£10–30); tap a contactless card and the daily cap (zones 1–2, £8.9) applies."
+  ],
+  [
+   "피카딜리선은 심야에 폐쇄 구간이 있습니다 — 24시간 노선(빅토리아·센트럴) 확인.",
+   "The Piccadilly line closes at night in places — check the 24-hour Victoria and Central lines."
+  ]
+ ],
+ "eat": [
+  [
+   "버러 마켓·브릭 레인이 관광지보다 30% 쌉니다. 피시앤칩스 12~16파운드.",
+   "Borough Market and Brick Lane are 30% under tourist areas; fish and chips £12–16."
+  ],
+  [
+   "한 끼는 펍 런치 스페셜 10~14파운드, 인도 커리 10~15. 코벤트가든은 2배.",
+   "A meal is a pub lunch special £10–14 or an Indian curry £10–15; Covent Garden doubles it."
+  ],
+  [
+   "체인 판단: 프리토 샌드위치 4파운드, 그레그스 2~3파운드 — 이동 중 최적. 식사는 펍이 낫습니다.",
+   "Chains: Pret sandwiches £4 and Greggs £2–3 are ideal on the move; for a sit-down meal a pub is better."
+  ],
+  [
+   "아침은 프리토 크루아상 2파운드 또는 호텔 조식. 커피는 프리토 3.5.",
+   "Breakfast: Pret croissant £2 or the hotel; coffee at Pret £3.5."
+  ]
+ ],
+ "photo": [
+  [
+   "스카이 가든(20 펜처치 스트리트)은 무료지만 온라인 예약 필수 — 3주 전 오픈.",
+   "Sky Garden at 20 Fenchurch Street is free but needs an online booking released three weeks ahead."
+  ],
+  [
+   "타워브리지 북쪽 강변은 무료 — 블루아워 21시(여름). 런던아이는 33파운드, 온라인 29.",
+   "The north bank by Tower Bridge is free at blue hour (21:00 in summer); the London Eye is £33, £29 online."
+  ],
+  [
+   "프림로즈 힐은 무료 스카이라인 — 일몰 30분 전. 대안은 그리니치 공원.",
+   "Primrose Hill gives a free skyline 30 minutes before sunset; Greenwich Park is the alternative."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 웨스트민스터 → 빅벤 → 사우스뱅크 → 버러 마켓. 4시간 도보.",
+   "Half day: Westminster → Big Ben → South Bank → Borough Market, four hours on foot."
+  ],
+  [
+   "하루: 대영박물관(무료) → 코벤트가든 → 타워브리지 → 스카이 가든.",
+   "Full day: British Museum (free) → Covent Garden → Tower Bridge → Sky Garden."
+  ],
+  [
+   "비 오는 날: 대영박물관·내셔널갤러리·V&A 모두 무료. 우산보다 방수 재킷.",
+   "Rainy day: the British Museum, National Gallery and V&A are all free; a waterproof jacket beats an umbrella."
+  ]
  ]
 }

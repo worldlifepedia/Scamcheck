@@ -1,28 +1,227 @@
 {
  "stay": [
-  ["수쿰빗(아속·푸롬): BTS·식당·마사지 밀집, 초행자에게 가장 편함", "Sukhumvit (Asok/Phrom Phong): BTS, food and massage on the doorstep — easiest first trip"],
-  ["카오산: 저렴하지만 밤새 음악·호객. 수면 중요하면 피할 것", "Khao San is cheap but loud all night — avoid if you need sleep"],
-  ["실롬·사톤: 업무지구라 조용하고 호텔 가성비 좋음", "Silom/Sathorn is quieter and good value"]
+  [
+   "수쿰빗(아속·푸롬): BTS·식당·마사지 밀집, 초행자에게 가장 편함",
+   "Sukhumvit (Asok/Phrom Phong): BTS, food and massage on the doorstep — easiest first trip"
+  ],
+  [
+   "카오산: 저렴하지만 밤새 음악·호객. 수면 중요하면 피할 것",
+   "Khao San is cheap but loud all night — avoid if you need sleep"
+  ],
+  [
+   "실롬·사톤: 업무지구라 조용하고 호텔 가성비 좋음",
+   "Silom/Sathorn is quieter and good value"
+  ]
  ],
  "night": [
-  ["야오와랏(차이나타운) 야시장 + 카오산 루프탑. 루프탑은 반바지·슬리퍼 입장 거절", "Yaowarat night market then a rooftop; rooftop bars refuse shorts and flip-flops"],
-  ["툭툭은 밤에 3~5배 부른다 — 그랩으로 이동", "Tuk-tuks charge 3–5x at night; use Grab"],
-  ["카오산·나나 쪽 바는 병값·자릿세 확인 후 주문", "In Khao San and Nana bars, confirm bottle and seat charges before ordering"]
+  [
+   "야오와랏(차이나타운) 야시장 + 카오산 루프탑. 루프탑은 반바지·슬리퍼 입장 거절",
+   "Yaowarat night market then a rooftop; rooftop bars refuse shorts and flip-flops"
+  ],
+  [
+   "툭툭은 밤에 3~5배 부른다 — 그랩으로 이동",
+   "Tuk-tuks charge 3–5x at night; use Grab"
+  ],
+  [
+   "카오산·나나 쪽 바는 병값·자릿세 확인 후 주문",
+   "In Khao San and Nana bars, confirm bottle and seat charges before ordering"
+  ]
  ],
  "shop": [
-  ["짜뚜짝 주말시장(토·일 09:00–18:00): 옷·기념품 최저가, 현금", "Chatuchak weekend market (Sat–Sun 9–18): cheapest clothes and gifts, cash only"],
-  ["아이콘시암·씨암 파라곤: 냉방·면세, 브랜드 정가", "IconSiam and Siam Paragon: air-conditioned, duty-free, full price"],
-  ["아울렛: 씨암 프리미엄 아울렛(방나, 그랩 30~40분·약 300밧) — 정오 전이 한산", "Siam Premium Outlets (Bang Na, 30–40 min by Grab, about 300 baht) — go before noon"]
+  [
+   "짜뚜짝 주말시장(토·일 09:00–18:00): 옷·기념품 최저가, 현금",
+   "Chatuchak weekend market (Sat–Sun 9–18): cheapest clothes and gifts, cash only"
+  ],
+  [
+   "아이콘시암·씨암 파라곤: 냉방·면세, 브랜드 정가",
+   "IconSiam and Siam Paragon: air-conditioned, duty-free, full price"
+  ],
+  [
+   "아울렛: 씨암 프리미엄 아울렛(방나, 그랩 30~40분·약 300밧) — 정오 전이 한산",
+   "Siam Premium Outlets (Bang Na, 30–40 min by Grab, about 300 baht) — go before noon"
+  ]
  ],
  "sale": [
-  ["연말 쇼핑 페스티벌 11~12월, 12.12, 1월 초 재고 정리", "Year-end shopping festival Nov–Dec, 12.12, January clearance"],
-  ["송크란(4월) 전후 프로모션, 6~8월 미드시즌 세일", "Songkran promotions in April; mid-season sales June–August"]
+  [
+   "연말 쇼핑 페스티벌 11~12월, 12.12, 1월 초 재고 정리",
+   "Year-end shopping festival Nov–Dec, 12.12, January clearance"
+  ],
+  [
+   "송크란(4월) 전후 프로모션, 6~8월 미드시즌 세일",
+   "Songkran promotions in April; mid-season sales June–August"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 299~599밧(7일 무제한). 도착 전 eSIM이면 줄 설 필요 없음 — 미리 설치하고 데이터만 켜기","Airport SIM 299–599 baht for 7 days; a pre-installed eSIM skips the queue"],"link":"airalo"},
-  {"ico":"🎟️","t":["입장권·투어","Tickets and tours"],"b":["왕궁·왓포는 공식 매표소 정가. 수상시장·아유타야 투어는 온라인 예약이 20~30% 싸고 픽업이 확실","Palace and Wat Pho are fixed price at the gate; floating market and Ayutthaya tours are 20–30% cheaper online with hotel pickup"],"link":"se3"},
-  {"ico":"🚇","t":["공항→시내","Airport to city"],"b":["수완나품: 에어포트 레일 링크 45밧 → 파야타이 환승. 택시는 1층 공식 줄, 미터+고속도로 톨 400~500밧","Suvarnabhumi: Airport Rail Link 45 baht; taxi from the Level 1 official queue with meter plus tolls, 400–500 baht"]},
-  {"ico":"💵","t":["환전·현금","Money"],"b":["공항 환전은 3~5% 손해. 시내 수퍼리치·바사타워가 유리. 시장은 현금, 카드 3% 붙는 곳 많음","Airport exchange costs 3–5%; SuperRich in town is better. Markets are cash, and many add 3% for cards"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["왕궁 08:30–15:30(입장 마감), 사원은 정오에 닫는 곳 있음. 짜뚜짝은 월~금 휴무","Grand Palace 08:30–15:30 last entry; some temples close at noon; Chatuchak is closed weekdays"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 299~599밧(7일 무제한). 도착 전 eSIM이면 줄 설 필요 없음 — 미리 설치하고 데이터만 켜기",
+    "Airport SIM 299–599 baht for 7 days; a pre-installed eSIM skips the queue"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "입장권·투어",
+    "Tickets and tours"
+   ],
+   "b": [
+    "왕궁·왓포는 공식 매표소 정가. 수상시장·아유타야 투어는 온라인 예약이 20~30% 싸고 픽업이 확실",
+    "Palace and Wat Pho are fixed price at the gate; floating market and Ayutthaya tours are 20–30% cheaper online with hotel pickup"
+   ],
+   "link": "se3"
+  },
+  {
+   "ico": "🚇",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "수완나품: 에어포트 레일 링크 45밧 → 파야타이 환승. 택시는 1층 공식 줄, 미터+고속도로 톨 400~500밧",
+    "Suvarnabhumi: Airport Rail Link 45 baht; taxi from the Level 1 official queue with meter plus tolls, 400–500 baht"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "환전·현금",
+    "Money"
+   ],
+   "b": [
+    "공항 환전은 3~5% 손해. 시내 수퍼리치·바사타워가 유리. 시장은 현금, 카드 3% 붙는 곳 많음",
+    "Airport exchange costs 3–5%; SuperRich in town is better. Markets are cash, and many add 3% for cards"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "왕궁 08:30–15:30(입장 마감), 사원은 정오에 닫는 곳 있음. 짜뚜짝은 월~금 휴무",
+    "Grand Palace 08:30–15:30 last entry; some temples close at noon; Chatuchak is closed weekdays"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "한국 여권 무비자 60일(2024-07 확대). 여권 잔여 6개월 이상, 귀국 항공권 지참.",
+   "Koreans get 60 days visa-free (extended July 2024); passport valid 6 months, carry a return ticket."
+  ],
+  [
+   "TDAC(태국 디지털 입국카드) 의무 — 도착 3일 전부터 tdac.immigration.go.th 에서 무료 제출. $20~90 받는 사칭 사이트가 입국자의 10%를 잡습니다.",
+   "Thailand Digital Arrival Card (TDAC) is mandatory — submit free at tdac.immigration.go.th within 3 days of arrival. Copycat sites charging $20–90 catch about 10% of arrivals."
+  ],
+  [
+   "연중 27~35℃, 5~10월 우기. 실내 냉방이 강해 얇은 긴팔이 필요합니다. 220V, A/B/C형 콘센트 — 한국 플러그 그대로 꽂힙니다.",
+   "27–35°C all year with rain May–Oct; air conditioning is fierce, so bring a light long-sleeve. 220V, type A/B/C sockets take Korean plugs as-is."
+  ],
+  [
+   "여행자보험은 팁·자릿세·렌터카 면책까지 확인. 병원비는 선불이 원칙이라 보험사 직불보증을 받아두면 편합니다.",
+   "Check that travel insurance covers moped rentals and hospital deposits; Thai hospitals ask for payment up front, so get a guarantee-of-payment letter."
+  ]
+ ],
+ "emergency": [
+  [
+   "경찰 191 · 구급 1669 · 관광경찰 1155(영어). 사고 시 현장 사진과 상대 차량 번호부터.",
+   "Police 191 · ambulance 1669 · tourist police 1155 (English). Photograph the scene and the other vehicle's plate first."
+  ],
+  [
+   "영사 도움은 외교부 영사콜센터 +82-2-3210-0404(24시간) 또는 주태국 한국대사관. 여권 분실 시 경찰 신고서가 먼저입니다.",
+   "Consular help: Korean Consular Call Center +82-2-3210-0404 (24h) or the Korean Embassy in Bangkok. For a lost passport, file a police report first."
+  ],
+  [
+   "국제진료: 방콕 병원(Bangkok Hospital), 범룽랏(Bumrungrad) — 통역·보험 청구 데스크 있음.",
+   "International care: Bangkok Hospital and Bumrungrad both have interpreters and insurance desks."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT 7% 환급: 같은 매장에서 2,000밧 이상, 총 5,000밧 이상, 여권 제시. 공항 VAT 환급 카운터에서 여권·영수증·물품 확인 후 수령.",
+   "7% VAT refund: 2,000 baht minimum per store and 5,000 total with your passport. At the airport refund counter show passport, receipts and goods."
+  ],
+  [
+   "수하물 위탁 전에 VAT 환급 카운터(세관 확인)를 먼저 들러야 합니다. 확인 도장이 없으면 환급 불가.",
+   "Visit the customs/refund desk before checking bags — without the stamp there is no refund."
+  ],
+  [
+   "공항은 국제선 3시간 전 도착. 수완나품은 출국장이 넓어 보안·출국심사에 40~60분 잡으세요.",
+   "Arrive 3 hours before an international flight; Suvarnabhumi security and immigration take 40–60 minutes."
+  ],
+  [
+   "한국 반입 면세: 1인 US$800, 주류 2L·$400, 담배 200개비, 향수 100㎖. 육류·과일·종자는 검역 대상.",
+   "Korea duty-free allowance: US$800 per person, 2 L / $400 alcohol, 200 cigarettes, 100 ml perfume. Meat, fruit and seeds are quarantine items."
+  ]
+ ],
+ "arrive": [
+  [
+   "수완나품: 공항철도 ARL ฿45(05:30~24:00, 30분) → 파야타이 환승. 미터 택시 ฿350~400+톨 ฿75, 1층 4~7번 게이트 공식 큐.",
+   "Suvarnabhumi: Airport Rail Link ฿45 (05:30–24:00, 30 min) to Phaya Thai. Meter taxi ฿350–400 plus ฿75 tolls from the official Level 1 gates 4–7."
+  ],
+  [
+   "돈므앙: SRT 레드라인 ฿33(06:00~24:00) → 방수에 환승. 심야 도착이면 그랩 ฿250~400이 호객 택시(฿600+)보다 안전합니다.",
+   "Don Mueang: SRT Red Line ฿33 (06:00–24:00) to Bang Sue. For late arrivals Grab at ฿250–400 beats tout taxis at ฿600+."
+  ],
+  [
+   "유심은 공항 299~599밧, 시내 AIS·트루 매장 199~399밧. eSIM을 미리 설치하면 입국장 줄을 건너뜁니다.",
+   "SIMs are 299–599 baht at the airport, 199–399 at AIS/True shops in town; a pre-installed eSIM skips the arrival-hall queue."
+  ],
+  [
+   "입국장 밖 '저렴한 투어·호텔' 호객은 대개 커미션업자. 공식 정보 데스크와 Grab 픽업존만 이용하세요.",
+   "Touts selling cheap tours or hotels outside arrivals work on commission; use the official information desk and the Grab pickup zone."
+  ]
+ ],
+ "eat": [
+  [
+   "야오와랏(차이나타운) 18시 이후 노점 거리 — 해산물·꼬치·망고밥. 1인 ฿150~300이면 충분.",
+   "Yaowarat (Chinatown) after 18:00 is a wall of stalls — seafood, skewers, mango sticky rice for ฿150–300 a head."
+  ],
+  [
+   "한 끼는 '꽌아하한'(카오산 근처) 또는 방람푸 야시장에서. 관광지 메뉴판 ฿250 식당보다 30% 쌉니다.",
+   "For a sit-down meal use Krua Ahaan or Bang Lamphu's night stalls — 30% under the ฿250 tourist menus."
+  ],
+  [
+   "체인 판단: MK·후지·스시로 같은 몰 체인은 1인 ฿300~500, 위생·정찰제 안전. 길거리 2배지만 첫 끼·아이 동반이면 체인이 낫습니다.",
+   "Chains: mall chains like MK, Fuji and Sushiro run ฿300–500 a head with reliable hygiene and fixed prices — double street food but better for a first meal or with kids."
+  ],
+  [
+   "아침은 로컬 '조크'(죽) ฿40~60 또는 호텔 조식. 커피는 카페아마존 ฿60~90, 편의점 컵커피 ฿25.",
+   "Breakfast: local jok (rice porridge) ฿40–60 or the hotel buffet; coffee at Café Amazon ฿60–90 or convenience cup coffee ฿25."
+  ]
+ ],
+ "photo": [
+  [
+   "왓아룬(새벽 사원)은 해질 무렵 동쪽 강변에서 — 무료. 차오프라야 페리 ฿15로 건너가면 정면 각도.",
+   "Wat Arun at sunset from the east bank is free; the ฿15 Chao Phraya ferry puts you straight on the postcard angle."
+  ],
+  [
+   "마하나콘 스카이워크 ฿880(16:00~). 방콕 최고 야경이지만 유리바닥 대기 20분. 대안은 킹파워 전망대 무료 구역.",
+   "Mahanakhon SkyWalk is ฿880 (from 16:00) for the best skyline, with a 20-minute glass-floor queue; King Power's free deck is the alternative."
+  ],
+  [
+   "카오산 루프탑(어반 리트리트 등)은 1잔 ฿350~450, 반바지·슬리퍼 입장 거절. 18:30 이전에 가야 자리가 있습니다.",
+   "Khao San rooftops (Urban Retreat and similar) charge ฿350–450 a drink and refuse shorts and flip-flops; arrive before 18:30 for a seat."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 왕궁(08:30 개장) → 왓포(30분 도보) → 차오프라야 페리 → 아이콘시암. 4시간이면 충분.",
+   "Half day: Grand Palace at 08:30 → Wat Pho (30-minute walk) → Chao Phraya ferry → IconSiam. Four hours covers it."
+  ],
+  [
+   "하루: 아침 왓아룬 → 점심 야오와랏 → 오후 짜뚜짝(주말만) → 저녁 루프탑. 평일엔 짜뚜짝 대신 아리·통로 지역 카페.",
+   "Full day: Wat Arun in the morning → lunch in Yaowarat → Chatuchak (weekends) → rooftop at night. On weekdays swap Chatuchak for Ari or Thonglor cafes."
+  ],
+  [
+   "비 오는 날: 아이콘시암·씨암 파라곤 몰 안에서 해결. 왓포 마사지스쿨에서 1시간 마사지 ฿480.",
+   "Rainy day: stay inside IconSiam or Siam Paragon; a one-hour massage at Wat Pho school is ฿480."
+  ]
  ]
 }

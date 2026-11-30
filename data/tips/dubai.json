@@ -1,28 +1,227 @@
 {
  "stay": [
-  ["두바이 마리나·JBR: 해변·식당, 산책 편함", "Dubai Marina and JBR: beach, restaurants and walks"],
-  ["다운타운: 부르즈 칼리파·몰 도보권, 가격 높음", "Downtown: walk to Burj Khalifa and the mall, expensive"],
-  ["데이라·부르두바이: 저렴하고 현지 분위기, 밤 붐빔", "Deira and Bur Dubai: cheap, local and busy at night"]
+  [
+   "두바이 마리나·JBR: 해변·식당, 산책 편함",
+   "Dubai Marina and JBR: beach, restaurants and walks"
+  ],
+  [
+   "다운타운: 부르즈 칼리파·몰 도보권, 가격 높음",
+   "Downtown: walk to Burj Khalifa and the mall, expensive"
+  ],
+  [
+   "데이라·부르두바이: 저렴하고 현지 분위기, 밤 붐빔",
+   "Deira and Bur Dubai: cheap, local and busy at night"
+  ]
  ],
  "night": [
-  ["마리나·다운타운 루프탑 바, 드레스코드·최소 주문 확인", "Marina and Downtown rooftops enforce dress codes and minimum spends"],
-  ["데이라 향신료·금 수크(21시 전후 마감)", "Deira spice and gold souks close around 21:00"],
-  ["라마단 기간 낮 시간 공공 식음료 제한", "During Ramadan eating and drinking in public by day is restricted"]
+  [
+   "마리나·다운타운 루프탑 바, 드레스코드·최소 주문 확인",
+   "Marina and Downtown rooftops enforce dress codes and minimum spends"
+  ],
+  [
+   "데이라 향신료·금 수크(21시 전후 마감)",
+   "Deira spice and gold souks close around 21:00"
+  ],
+  [
+   "라마단 기간 낮 시간 공공 식음료 제한",
+   "During Ramadan eating and drinking in public by day is restricted"
+  ]
  ],
  "shop": [
-  ["두바이몰·몰 오브 에미리트: 면세·브랜드", "Dubai Mall and Mall of the Emirates for duty-free brands"],
-  ["두바이 아울렛 몰(30분): 상시 할인", "Dubai Outlet Mall (30 min) for year-round discounts"],
-  ["금은 수크에서 무게·순도 확인, 카드 수수료 2~3%", "In the gold souk check weight and purity; cards add 2–3%"]
+  [
+   "두바이몰·몰 오브 에미리트: 면세·브랜드",
+   "Dubai Mall and Mall of the Emirates for duty-free brands"
+  ],
+  [
+   "두바이 아울렛 몰(30분): 상시 할인",
+   "Dubai Outlet Mall (30 min) for year-round discounts"
+  ],
+  [
+   "금은 수크에서 무게·순도 확인, 카드 수수료 2~3%",
+   "In the gold souk check weight and purity; cards add 2–3%"
+  ]
  ],
  "sale": [
-  ["두바이 쇼핑 페스티벌 12월~1월 — 최대 할인", "Dubai Shopping Festival December–January is the biggest"],
-  ["여름(7~8월) 인도어 세일, 11.11", "Indoor summer sales July–August, plus 11.11"]
+  [
+   "두바이 쇼핑 페스티벌 12월~1월 — 최대 할인",
+   "Dubai Shopping Festival December–January is the biggest"
+  ],
+  [
+   "여름(7~8월) 인도어 세일, 11.11",
+   "Indoor summer sales July–August, plus 11.11"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 50~100 AED, eSIM 사전 설치 가능", "Airport SIM 50–100 AED; eSIM also works"],"link":"airalo"},
-  {"ico":"🎟️","t":["부르즈 칼리파","Burj Khalifa"],"b":["124층 169 AED부터, 일몰 시간대는 2배 — 온라인 예약", "From 169 AED for floor 124; sunset slots cost double — book online"],"link":"se3"},
-  {"ico":"🚇","t":["공항→시내","Airport to city"],"b":["메트로 8.5 AED(30분), 택시 40~70 AED. Nol 카드 25 AED", "Metro 8.5 AED (30 min), taxi 40–70 AED; Nol card 25 AED"]},
-  {"ico":"💵","t":["결제","Paying"],"b":["카드 대부분 가능, 수크는 현금·흥정. 관광지 물 10 AED까지", "Cards work widely; souks are cash and bargaining. Water reaches 10 AED at sights"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["금요일 오전 일부 상점 휴무, 몰은 자정까지. 사막 투어는 15시 출발", "Some shops close Friday morning; malls stay open to midnight; desert tours leave at 15:00"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 50~100 AED, eSIM 사전 설치 가능",
+    "Airport SIM 50–100 AED; eSIM also works"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "부르즈 칼리파",
+    "Burj Khalifa"
+   ],
+   "b": [
+    "124층 169 AED부터, 일몰 시간대는 2배 — 온라인 예약",
+    "From 169 AED for floor 124; sunset slots cost double — book online"
+   ],
+   "link": "se3"
+  },
+  {
+   "ico": "🚇",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "메트로 8.5 AED(30분), 택시 40~70 AED. Nol 카드 25 AED",
+    "Metro 8.5 AED (30 min), taxi 40–70 AED; Nol card 25 AED"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "결제",
+    "Paying"
+   ],
+   "b": [
+    "카드 대부분 가능, 수크는 현금·흥정. 관광지 물 10 AED까지",
+    "Cards work widely; souks are cash and bargaining. Water reaches 10 AED at sights"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "금요일 오전 일부 상점 휴무, 몰은 자정까지. 사막 투어는 15시 출발",
+    "Some shops close Friday morning; malls stay open to midnight; desert tours leave at 15:00"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "한국 여권 무비자 90일, 여권 6개월 이상.",
+   "Koreans are visa-free for 90 days with 6 months' validity."
+  ],
+  [
+   "두바이 입국은 눈 스캔·생체등록 자동 — 여권만 제시.",
+   "Dubai does an automatic iris scan; just present your passport."
+  ],
+  [
+   "220V, G형. 5~9월 40℃+, 11~3월 20~28℃ — 야외 활동은 겨울이 적기.",
+   "220V type G. 40°C+ May–September, 20–28°C November–March — winter is the outdoor season."
+  ],
+  [
+   "라마단 기간 낮 시간 공공장소 식음료 제한. 공공장소 흡연·촬영(사람) 예절 주의.",
+   "During Ramadan eating and drinking in public by day is restricted; mind smoking and photographing people."
+  ]
+ ],
+ "emergency": [
+  [
+   "경찰 999 · 구급 998 · 소방 997.",
+   "Police 999 · ambulance 998 · fire 997."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주아랍에미리트 한국대사관(아부다비)·두바이 총영사관.",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in Abu Dhabi and Consulate in Dubai."
+  ],
+  [
+   "Mediclinic, American Hospital Dubai — 외국인 응급 진료(보험 직불 가능).",
+   "Mediclinic and American Hospital Dubai treat foreigners and bill insurers directly."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT 5% 환급: 매장 최소 250AED 이상, 여권, 2개월 내 반출. 공항 Planet 환급 키오스크.",
+   "5% VAT refund: 250 AED+ per store, passport, goods out within 2 months; Planet kiosk at the airport."
+  ],
+  [
+   "키오스크에서 여권 스캔 후 카드 환급. 물품은 위탁 전 제시.",
+   "Scan your passport at the kiosk for a card refund; show goods before baggage drop."
+  ],
+  [
+   "DXB는 출국 3시간 전. 3터미널이 매우 넓어 게이트까지 20~30분.",
+   "At DXB arrive 3 hours early; Terminal 3 is vast — 20–30 minutes to the gate."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 대추야자·향신료는 검역 신고.",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; declare dates and spices."
+  ]
+ ],
+ "arrive": [
+  [
+   "DXB: 메트로 레드라인 8AED(30분), 택시 60~80AED. 알막툼(DWC): 버스+메트로 10AED.",
+   "DXB: metro red line 8 AED (30 min), taxi 60–80; Al Maktoum (DWC): bus plus metro 10."
+  ],
+  [
+   "메트로 막차 24시(금요일 1시). 이후 택시 80~120AED, 우버.",
+   "The metro runs to midnight (01:00 Fridays); after that taxis are 80–120 AED."
+  ],
+  [
+   "eSIM 또는 공항 SIM(50~100AED). NOL 카드 25AED(잔액 포함).",
+   "Use an eSIM or airport SIM (50–100 AED); a NOL card is 25 including credit."
+  ],
+  [
+   "여름(5~9월) 낮 45℃ — 야외 이동은 아침·저녁으로. 몰과 메트로가 연결돼 있습니다.",
+   "Summer daytime hits 45°C — move outdoors in the morning and evening; malls link to the metro."
+  ]
+ ],
+ "eat": [
+  [
+   "카라마·데이라 로컬 식당이 몰 푸드코트보다 쌉니다. 샤와르마 12~20AED.",
+   "Karama and Deira locals undercut mall food courts: shawarma 12–20 AED."
+  ],
+  [
+   "한 끼는 만디 45AED, 알 우스타드 카밥 35, 후무스 20.",
+   "A meal is mandi at 45 AED, Al Ustad Special Kabab 35, hummus 20."
+  ],
+  [
+   "체인 판단: 알 말라(레바논 체인) 20~30AED, 샤케이크 25 — 위생·정찰. 호텔 뷔페는 150+.",
+   "Chains: Al Mallah (Lebanese) 20–30 AED and Shakeland 25 are clean and fixed-price; hotel buffets start at 150."
+  ],
+  [
+   "아침은 카르다멈 커피+대추야자 10AED 또는 호텔 조식.",
+   "Breakfast: qahwa with cardamom and dates for 10 AED, or the hotel buffet."
+  ]
+ ],
+ "photo": [
+  [
+   "부르즈 할리파 149AED(온라인 139), 일몰 30분 전 슬롯. 두바이몰 분수쇼는 무료(18~23시 30분 간격).",
+   "Burj Khalifa is 149 AED (139 online) for the 30 minutes before sunset; the Dubai Mall fountain show is free every 30 minutes 18:00–23:00."
+  ],
+  [
+   "두바이 프레임 50AED, 17시 이후가 덜 붐빕니다.",
+   "Dubai Frame is 50 AED and quieter after 17:00."
+  ],
+  [
+   "마리나 워크·JBR 해변은 무료 — 19시 이후 조명. 대안은 알 파히디 역사지구.",
+   "Marina Walk and JBR beach are free and lit after 19:00; Al Fahidi historical district is the alternative."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 알 파히디·골드 수크 → 아브라(1AED) → 스파이스 수크. 4시간.",
+   "Half day: Al Fahidi and Gold Souk → abra crossing (1 AED) → Spice Souk. Four hours."
+  ],
+  [
+   "하루: 올드 두바이 → 두바이몰·분수쇼 → 부르즈 할리파 야경.",
+   "Full day: Old Dubai → Dubai Mall and the fountain → Burj Khalifa at night."
+  ],
+  [
+   "비 오는 날(드묾): 몰 오브 에미리트·두바이몰 실내. 여름엔 몰이 곧 실내 도시.",
+   "Rare rain: Mall of the Emirates or Dubai Mall; in summer the malls are the indoor city."
+  ]
  ]
 }

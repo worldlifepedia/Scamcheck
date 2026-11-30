@@ -1,27 +1,223 @@
 {
  "stay": [
-  ["바이샤·시알두: 관광·식당 도보권, 밤 활기", "Baixa and Chiado: walk to sights and food, lively at night"],
-  ["알파마·그라사: 언덕 골목·전망, 계단 많음", "Alfama and Graça: hillside lanes with views, many stairs"],
-  ["프린시페 레알·에스트렐라: 조용하고 가성비", "Príncipe Real and Estrela: quiet and good value"]
+  [
+   "바이샤·시알두: 관광·식당 도보권, 밤 활기",
+   "Baixa and Chiado: walk to sights and food, lively at night"
+  ],
+  [
+   "알파마·그라사: 언덕 골목·전망, 계단 많음",
+   "Alfama and Graça: hillside lanes with views, many stairs"
+  ],
+  [
+   "프린시페 레알·에스트렐라: 조용하고 가성비",
+   "Príncipe Real and Estrela: quiet and good value"
+  ]
  ],
  "night": [
-  ["바이루 알투·핑카: 파두 바와 클럽, 2시 이후 클럽", "Bairro Alto and Pink Street for fado bars and clubs after 02:00"],
-  ["파두는 입장료+1인 1음료 25~50유로, 관광지 가격", "Fado houses charge €25–50 including one drink"],
-  ["트램 28번은 밤 소매치기 많음 — 낮에 타기", "Tram 28 has pickpockets at night — ride by day"]
+  [
+   "바이루 알투·핑카: 파두 바와 클럽, 2시 이후 클럽",
+   "Bairro Alto and Pink Street for fado bars and clubs after 02:00"
+  ],
+  [
+   "파두는 입장료+1인 1음료 25~50유로, 관광지 가격",
+   "Fado houses charge €25–50 including one drink"
+  ],
+  [
+   "트램 28번은 밤 소매치기 많음 — 낮에 타기",
+   "Tram 28 has pickpockets at night — ride by day"
+  ]
  ],
  "shop": [
-  ["아브니다 다 리베르다지·시알두: 정가·면세", "Avenida da Liberdade and Chiado for full price and tax refunds"],
-  ["프리포트 빌리지(버스 40분): 아울렛", "Freeport Lisboa Fashion Outlet (40 min by bus)"],
-  ["타임아웃 마켓: 한자리에서 로컬 음식·기념품", "Time Out Market for local food and gifts in one place"]
+  [
+   "아브니다 다 리베르다지·시알두: 정가·면세",
+   "Avenida da Liberdade and Chiado for full price and tax refunds"
+  ],
+  [
+   "프리포트 빌리지(버스 40분): 아울렛",
+   "Freeport Lisboa Fashion Outlet (40 min by bus)"
+  ],
+  [
+   "타임아웃 마켓: 한자리에서 로컬 음식·기념품",
+   "Time Out Market for local food and gifts in one place"
+  ]
  ],
  "sale": [
-  ["1월·7월 정기 세일, 11월 블랙프라이데이", "January and July sales; Black Friday in November"]
+  [
+   "1월·7월 정기 세일, 11월 블랙프라이데이",
+   "January and July sales; Black Friday in November"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 15~25유로, eSIM 사전 설치 가능", "Airport SIM €15–25; eSIM also works"],"link":"airalo"},
-  {"ico":"🎟️","t":["제로니무스·페나","Jerónimos and Pena"],"b":["제로니무스 18유로, 페나 궁전 20유로 — 온라인 시간 지정. 월요일 휴관", "Jerónimos €18, Pena €20 — timed online tickets; closed Mondays"],"link":"se3"},
-  {"ico":"🚇","t":["공항→시내","Airport to city"],"b":["메트로 1.85유로(20분), 택시 12~20유로. 비바 비아젬 카드 0.5유로", "Metro €1.85 (20 min), taxi €12–20; Viva Viagem card €0.50"]},
-  {"ico":"💵","t":["현금","Cash"],"b":["파스텔·트램은 현금, 카드 5유로 이하 거절하는 곳 있음", "Pastéis and trams take cash; some refuse cards under €5"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["관광지 주변 식당은 일요일 휴무 많음. 신트라는 월요일 궁전 휴관", "Many restaurants near sights close Sundays; Sintra palaces close Mondays"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 15~25유로, eSIM 사전 설치 가능",
+    "Airport SIM €15–25; eSIM also works"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "제로니무스·페나",
+    "Jerónimos and Pena"
+   ],
+   "b": [
+    "제로니무스 18유로, 페나 궁전 20유로 — 온라인 시간 지정. 월요일 휴관",
+    "Jerónimos €18, Pena €20 — timed online tickets; closed Mondays"
+   ],
+   "link": "se3"
+  },
+  {
+   "ico": "🚇",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "메트로 1.85유로(20분), 택시 12~20유로. 비바 비아젬 카드 0.5유로",
+    "Metro €1.85 (20 min), taxi €12–20; Viva Viagem card €0.50"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "현금",
+    "Cash"
+   ],
+   "b": [
+    "파스텔·트램은 현금, 카드 5유로 이하 거절하는 곳 있음",
+    "Pastéis and trams take cash; some refuse cards under €5"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "관광지 주변 식당은 일요일 휴무 많음. 신트라는 월요일 궁전 휴관",
+    "Many restaurants near sights close Sundays; Sintra palaces close Mondays"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "솅겐 무비자 90일, 여권 3개월 이상. ETIAS 미시행, EES 2026-04 시행.",
+   "Schengen visa-free 90 days, passport valid 3 months beyond stay. ETIAS not operating; EES live since April 2026."
+  ],
+  [
+   "리스본 관광세 1박 €2~4 별도. 포르투는 €2.",
+   "Lisbon adds a city tax of €2–4 a night; Porto €2."
+  ],
+  [
+   "220V, C/F형. 6~9월 25~32℃, 겨울 10~15℃·비. 언덕이 많아 편한 신발 필수.",
+   "220V type C/F. 25–32°C June–September, 10–15°C and wet in winter; the hills demand comfortable shoes."
+  ],
+  [
+   "트램 28번은 소매치기 최다 노선. 신트라·벨렝은 온라인 예약이 사실상 필수.",
+   "Tram 28 is the pickpocket hotspot; Sintra and Belém are effectively reservation-only in season."
+  ]
+ ],
+ "emergency": [
+  [
+   "통합 112. 관광 경찰(PSP)은 영어 가능.",
+   "112 unified; the PSP tourist police speak English."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주포르투갈 한국대사관(리스본).",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in Lisbon."
+  ],
+  [
+   "Hospital da Luz, Hospital de Santa Maria — 외국인 응급 진료.",
+   "Hospital da Luz and Santa Maria treat foreign emergencies."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT 23% 환급: 매장 최소 61.5유로 이상, 여권, 3개월 내 반출. 공항 전자 키오스크 후 세관 확인.",
+   "23% VAT refund: €61.5+ per store, passport, goods out within 3 months; electronic kiosk then customs at the airport."
+  ],
+  [
+   "리스본 공항은 환급 데스크가 출국장 안쪽 — 위탁 전 세관 확인을 먼저.",
+   "At Lisbon the refund desk is airside — get customs clearance before checking bags."
+  ],
+  [
+   "공항 3시간 전. 보안 대기 30~50분.",
+   "Arrive 3 hours early; security takes 30–50 minutes."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 정어리 통조림은 위탁 수하물로.",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; put sardine tins in checked bags."
+  ]
+ ],
+ "arrive": [
+  [
+   "리스본공항: 지하철 2유로(20분, 06:30~01:00) → 시내. 택시 12~18유로, 우버 8~12.",
+   "Lisbon Airport: metro €2 (20 min, 06:30–01:00) to town; taxi €12–18, Uber €8–12."
+  ],
+  [
+   "심야는 우버 또는 783번 버스. 지하철 막차 01:00.",
+   "At night use Uber or bus 783; the metro runs until 01:00."
+  ],
+  [
+   "eSIM 또는 공항 SIM(15~30유로). 비바 비아지 24시간권 6.8유로.",
+   "Use an eSIM or airport SIM (€15–30); a 24-hour Viva Viagem pass is €6.8."
+  ],
+  [
+   "트램 28번은 소매치기 최다 노선 — 가방 앞으로, 혼잡한 앞문 피하기.",
+   "Tram 28 is the pickpocket line — bag in front and avoid the crowded front door."
+  ]
+ ],
+ "eat": [
+  [
+   "알파마·바이샤 관광가는 2배. 카이스 두 소드레·그라사 로컬 식당이 12~18유로.",
+   "Alfama and Baixa are double; Cais do Sodré and Graça locals charge €12–18."
+  ],
+  [
+   "한 끼는 바칼라우 14유로, 정어리 구이 12, 프란세지냐 10.",
+   "A meal is bacalhau at €14, grilled sardines €12, francesinha €10."
+  ],
+  [
+   "체인 판단: Time Out 마켓은 편하지만 관광가 — 동네 파스텔라리아가 절반.",
+   "Chains: Time Out Market is convenient but tourist-priced; neighbourhood pastelarias are half."
+  ],
+  [
+   "아침은 파스텔 드 나타 1.5유로 + 비카 1. 브런치는 12~18.",
+   "Breakfast: pastel de nata €1.5 and a bica €1; brunch €12–18."
+  ]
+ ],
+ "photo": [
+  [
+   "미라도우루 다 세뇨라 두 몬테는 무료 — 리스본 최고 전망, 일몰 30분 전.",
+   "Miradouro da Senhora do Monte is free — Lisbon's best view, 30 minutes before sunset."
+  ],
+  [
+   "벨렝 탑·제로니무스는 오전 9시 전. 제로니무스 18유로(온라인).",
+   "Belém Tower and Jerónimos before 09:00; Jerónimos is €18 online."
+  ],
+  [
+   "LX 팩토리·카이스 두 소드레는 무료 야경 — 21시 이후 조명.",
+   "LX Factory and Cais do Sodré are free at night, lit after 21:00."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 알파마 → 카스텔루 → 바이샤 → 카이스 두 소드레. 4시간 도보(언덕).",
+   "Half day: Alfama → Castelo → Baixa → Cais do Sodré, four hilly hours on foot."
+  ],
+  [
+   "하루: 오전 벨렝(제로니무스·파스텔) → 오후 신트라(기차 40분) → 저녁 알파마.",
+   "Full day: Belém in the morning (Jerónimos, pastéis) → Sintra by train (40 min) → Alfama at night."
+  ],
+  [
+   "비 오는 날: 샤파르두 국립아줄레주 박물관(8유로)·칼루스트 굴벤키안(무료)·Time Out 마켓.",
+   "Rainy day: the National Tile Museum (€8), Calouste Gulbenkian (free) or Time Out Market."
+  ]
  ]
 }

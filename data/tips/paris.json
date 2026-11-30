@@ -1,28 +1,227 @@
 {
  "stay": [
-  ["르 마레·생제르맹: 중심 관광·식당, 가격 높음", "Le Marais and Saint-Germain: central sights and food, pricey"],
-  ["10·11구(캐널 생마르탱): 젊은 바·가성비, 밤에도 안전한 편", "10th/11th by Canal Saint-Martin: young bars and value, fairly safe at night"],
-  ["몽마르트르: 경치 좋지만 밤 소매치기·호객 주의", "Montmartre has views but pickpockets and touts at night"]
+  [
+   "르 마레·생제르맹: 중심 관광·식당, 가격 높음",
+   "Le Marais and Saint-Germain: central sights and food, pricey"
+  ],
+  [
+   "10·11구(캐널 생마르탱): 젊은 바·가성비, 밤에도 안전한 편",
+   "10th/11th by Canal Saint-Martin: young bars and value, fairly safe at night"
+  ],
+  [
+   "몽마르트르: 경치 좋지만 밤 소매치기·호객 주의",
+   "Montmartre has views but pickpockets and touts at night"
+  ]
  ],
  "night": [
-  ["센강변·퐁 데 자르 피크닉(와인 8~15유로), 22시 이후 조명", "Seine and Pont des Arts picnics (wine €8–15), lit up after 22:00"],
-  ["오베르캉프·바스티유 바 거리, 1잔 8~12유로", "Oberkampf and Bastille bars, €8–12 a glass"],
-  ["지하철 막차 01:15 전후, 심야 버스·택시 앱 확인", "Last metro around 01:15; check night buses and taxi apps"]
+  [
+   "센강변·퐁 데 자르 피크닉(와인 8~15유로), 22시 이후 조명",
+   "Seine and Pont des Arts picnics (wine €8–15), lit up after 22:00"
+  ],
+  [
+   "오베르캉프·바스티유 바 거리, 1잔 8~12유로",
+   "Oberkampf and Bastille bars, €8–12 a glass"
+  ],
+  [
+   "지하철 막차 01:15 전후, 심야 버스·택시 앱 확인",
+   "Last metro around 01:15; check night buses and taxi apps"
+  ]
  ],
  "shop": [
-  ["르 마레·샹젤리제: 정가·면세", "Le Marais and the Champs-Élysées: full price and tax refunds"],
-  ["아울렛: 라 발레 빌리지(RER A 발 디유역 40분, 셔틀·기차 약 8유로) — 평일 오전", "La Vallée Village (40 min via RER A to Val d'Europe, about €8) — weekday mornings"],
-  ["식료품·치즈는 모노프리·마르셰가 마트보다 신선", "Monoprix and street markets beat supermarkets for cheese"]
+  [
+   "르 마레·샹젤리제: 정가·면세",
+   "Le Marais and the Champs-Élysées: full price and tax refunds"
+  ],
+  [
+   "아울렛: 라 발레 빌리지(RER A 발 디유역 40분, 셔틀·기차 약 8유로) — 평일 오전",
+   "La Vallée Village (40 min via RER A to Val d'Europe, about €8) — weekday mornings"
+  ],
+  [
+   "식료품·치즈는 모노프리·마르셰가 마트보다 신선",
+   "Monoprix and street markets beat supermarkets for cheese"
+  ]
  ],
  "sale": [
-  ["겨울 솔드 1월 초~2월, 여름 솔드 6월 말~7월 (법정 세일 기간)", "Winter soldes early Jan–Feb, summer soldes late June–July (fixed by law)"],
-  ["1월 첫 주가 재고·사이즈 가장 많음", "The first week has the best stock and sizes"]
+  [
+   "겨울 솔드 1월 초~2월, 여름 솔드 6월 말~7월 (법정 세일 기간)",
+   "Winter soldes early Jan–Feb, summer soldes late June–July (fixed by law)"
+  ],
+  [
+   "1월 첫 주가 재고·사이즈 가장 많음",
+   "The first week has the best stock and sizes"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 15~30유로, eSIM 사전 설치가 편함", "Airport SIM €15–30; an eSIM is easier"],"link":"airalo"},
-  {"ico":"🎟️","t":["루브르·베르사유","Louvre and Versailles"],"b":["루브르 22유로, 베르사유 21~32유로 — 공식 사이트 날짜 지정 예약. 월요일 휴관", "Louvre €22, Versailles €21–32 — dated tickets on the official site; closed Mondays"],"link":"se3"},
-  {"ico":"🚇","t":["공항→시내","Airport to city"],"b":["CDG RER B 13유로(50분), 오를리버스 11.5유로. 택시 정액 55~75유로", "CDG RER B €13 (50 min), Orlybus €11.5, taxi flat €55–75"]},
-  {"ico":"💵","t":["현금·결제","Money"],"b":["카드 대부분 가능, 소액은 현금. 팁은 포함(service compris)", "Cards work nearly everywhere; tips are included"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["일요일 상점·식당 다수 휴무. 박물관은 화요일 휴관 많음", "Many shops and restaurants close Sundays; museums often close Tuesdays"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 15~30유로, eSIM 사전 설치가 편함",
+    "Airport SIM €15–30; an eSIM is easier"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "루브르·베르사유",
+    "Louvre and Versailles"
+   ],
+   "b": [
+    "루브르 22유로, 베르사유 21~32유로 — 공식 사이트 날짜 지정 예약. 월요일 휴관",
+    "Louvre €22, Versailles €21–32 — dated tickets on the official site; closed Mondays"
+   ],
+   "link": "se3"
+  },
+  {
+   "ico": "🚇",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "CDG RER B 13유로(50분), 오를리버스 11.5유로. 택시 정액 55~75유로",
+    "CDG RER B €13 (50 min), Orlybus €11.5, taxi flat €55–75"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "현금·결제",
+    "Money"
+   ],
+   "b": [
+    "카드 대부분 가능, 소액은 현금. 팁은 포함(service compris)",
+    "Cards work nearly everywhere; tips are included"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "일요일 상점·식당 다수 휴무. 박물관은 화요일 휴관 많음",
+    "Many shops and restaurants close Sundays; museums often close Tuesdays"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "솅겐 무비자 90일, 여권 3개월 이상 + 귀국 항공권. ETIAS 미시행(2026-12).",
+   "Schengen visa-free 90 days, passport valid 3 months beyond stay plus a return ticket. ETIAS not operating (Dec 2026)."
+  ],
+  [
+   "EES 생체등록 2026-04 전면 — 첫 입국 지문·얼굴 등록. 파리 관광세는 1박 €1~5 별도.",
+   "EES biometrics fully live since April 2026 at first entry; Paris adds a city tax of €1–5 a night."
+  ],
+  [
+   "220V, C/E형. 6~8월 25~30℃, 겨울 3~8℃·비 잦음. 8월 초중순 현지인 휴가로 동네 식당이 닫습니다.",
+   "220V type C/E. 25–30°C in June–August, 3–8°C and wet in winter. Many neighbourhood restaurants close in early-mid August."
+  ],
+  [
+   "지하철 소매치기 주의(1호선·샤틀레). 박물관은 온라인 시간 지정 예약이 사실상 필수.",
+   "Watch for pickpockets on line 1 and at Châtelet; timed online museum bookings are effectively mandatory."
+  ]
+ ],
+ "emergency": [
+  [
+   "통합 112 · SAMU(의료) 15 · 경찰 17. 영어 통역 연결 가능.",
+   "112 unified · SAMU medical 15 · police 17, with English interpretation."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주프랑스 한국대사관(파리).",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in Paris."
+  ],
+  [
+   "American Hospital of Paris, Hôpital Lariboisière — 외국인 응급 진료.",
+   "American Hospital of Paris and Lariboisière treat foreign emergencies."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT 20% 환급: 같은 매장 100.01유로 이상, 여권 제시, 3개월 내 반출. 공항 PABLO 키오스크에서 스캔 후 환급.",
+   "20% VAT refund: €100.01+ in one store, passport, goods out within 3 months; scan at the airport PABLO kiosk, then collect."
+  ],
+  [
+   "키오스크가 빨간불이면 세관 창구로. 물품은 위탁 전 제시.",
+   "If the kiosk shows red, go to the customs desk; show goods before baggage drop."
+  ],
+  [
+   "CDG는 출국 3시간 전. 2E 터미널은 보안·출국심사에 50분 이상.",
+   "At CDG arrive 3 hours early; Terminal 2E security and immigration take 50+ minutes."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 치즈·육류는 검역 신고.",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; declare cheese and meat."
+  ]
+ ],
+ "arrive": [
+  [
+   "CDG: RER B 11.8유로(35분, 04:50~23:50) → 샤틀레. 로아시버스 16유로, 택시 정찰 56~65유로.",
+   "CDG: RER B €11.8 (35 min, 04:50–23:50) to Châtelet; Roissybus €16; fixed taxi €56–65."
+  ],
+  [
+   "오를리: 오를리버스 14.5유로(35분), 트램 T7. 심야는 누아틸리엔 버스 N31·N131.",
+   "Orly: Orlybus €14.5 (35 min) or tram T7; at night use Noctilien N31/N131."
+  ],
+  [
+   "eSIM 또는 공항 SIM(20~40유로). 나비고 이지 1일 12유로, 5일 30유로.",
+   "Use an eSIM or airport SIM (€20–40); a Navigo Easy day pass is €12, five days €30."
+  ],
+  [
+   "지하철 1호선·샤틀레에서 소매치기 주의 — 가방 앞으로, 폰은 손에 들고 다니지 마세요.",
+   "Pickpockets work line 1 and Châtelet — bag in front, phone out of your hand."
+  ]
+ ],
+ "eat": [
+  [
+   "뤼 몽토르게이·마르셰 달리그르가 관광지보다 30% 쌉니다. 점심 포뮬 15~22유로.",
+   "Rue Montorgueil and Marché d'Aligre are 30% under tourist areas; the lunch formule is €15–22."
+  ],
+  [
+   "한 끼는 바게트 샌드위치 6~8유로, 비스트로 플라 14~18유로. 샹젤리제는 2배.",
+   "A baguette sandwich is €6–8 and a bistro plat €14–18; the Champs-Élysées doubles it."
+  ],
+  [
+   "체인 판단: 폴·브리오슈 도레는 3~5유로, 맛 평타. 동네 불랑제리가 10~20% 싸고 낫습니다.",
+   "Chains: Paul and Brioche Dorée at €3–5 are average; a neighbourhood boulangerie is 10–20% cheaper and better."
+  ],
+  [
+   "아침은 크루아상 1.3유로 + 에스프레소 2. 커피는 바에서 서서 마시면 30% 쌉니다.",
+   "Breakfast: croissant €1.3 plus espresso €2; standing at the bar saves 30%."
+  ]
+ ],
+ "photo": [
+  [
+   "트로카데로 광장은 에펠탑 정면 무료 — 일몰 후 1시간(21~23시 여름) 조명.",
+   "Trocadéro is the free head-on Eiffel view; the tower lights up an hour after sunset (21:00–23:00 in summer)."
+  ],
+  [
+   "몽마르트르 사크레쾨르 계단은 무료, 아침 8시 전이 한산. 뮤지엄패스 22유로는 5곳 이상이면 이득.",
+   "Montmartre's Sacré-Cœur steps are free and quiet before 08:00; the Museum Pass at €22 pays off from five sights."
+  ],
+  [
+   "센강 야경은 퐁 데 자르 또는 알렉상드르 3세 다리 — 무료, 21시 이후.",
+   "Seine night shots from Pont des Arts or Pont Alexandre III are free after 21:00."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 루브르(2시간) → 튈르리 정원 → 오랑주리 → 콩코르드. 4~5시간.",
+   "Half day: Louvre (two hours) → Tuileries → Orangerie → Concorde. Four to five hours."
+  ],
+  [
+   "하루: 오전 오르세 → 점심 마레 → 오후 노트르담·시테섬 → 저녁 에펠탑.",
+   "Full day: Orsay → Marais lunch → Notre-Dame and Île de la Cité → Eiffel Tower at night."
+  ],
+  [
+   "비 오는 날: 루브르·오르세·퐁피두, 또는 갤러리 라파예트 식품관. 박물관은 온라인 예약.",
+   "Rainy day: Louvre, Orsay, Pompidou or the Galeries Lafayette food hall; book museums online."
+  ]
  ]
 }

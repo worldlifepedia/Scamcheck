@@ -1,28 +1,227 @@
 {
  "stay": [
-  ["파하르간지: 저렴한 게스트하우스, 밤 호객·소음 많음", "Paharganj: cheap guesthouses, noisy with touts at night"],
-  ["카롤바그·하우스 카즈: 중급 호텔·식당 밀집, 가족에게 무난", "Karol Bagh and Hauz Khas: mid-range hotels and food, good for families"],
-  ["공항 근처 에어로시티: 새벽 비행편에 편함", "Aerocity near the airport suits early flights"]
+  [
+   "파하르간지: 저렴한 게스트하우스, 밤 호객·소음 많음",
+   "Paharganj: cheap guesthouses, noisy with touts at night"
+  ],
+  [
+   "카롤바그·하우스 카즈: 중급 호텔·식당 밀집, 가족에게 무난",
+   "Karol Bagh and Hauz Khas: mid-range hotels and food, good for families"
+  ],
+  [
+   "공항 근처 에어로시티: 새벽 비행편에 편함",
+   "Aerocity near the airport suits early flights"
+  ]
  ],
  "night": [
-  ["하우스 카즈 마을 바·루프탑, 23시 이후 귀가 시 우버", "Hauz Khas village bars and rooftops; take Uber home after 23:00"],
-  ["델리 하트·찬드니 초크 야시장(일요일 휴무 많음)", "Delhi Haat and Chandni Chowk markets (many closed Sundays)"],
-  ["여성 단독 여행자는 밤 22시 이후 메트로·골목 피하기", "Solo women should avoid the metro and lanes after 22:00"]
+  [
+   "하우스 카즈 마을 바·루프탑, 23시 이후 귀가 시 우버",
+   "Hauz Khas village bars and rooftops; take Uber home after 23:00"
+  ],
+  [
+   "델리 하트·찬드니 초크 야시장(일요일 휴무 많음)",
+   "Delhi Haat and Chandni Chowk markets (many closed Sundays)"
+  ],
+  [
+   "여성 단독 여행자는 밤 22시 이후 메트로·골목 피하기",
+   "Solo women should avoid the metro and lanes after 22:00"
+  ]
  ],
  "shop": [
-  ["델리 하트: 주(州)별 공예품 정찰제, 흥정 적음", "Delhi Haat: state crafts with fixed-ish prices"],
-  ["자나트 바자르·찬드니 초크: 향신료·직물, 흥정 필수", "Janpath and Chandni Chowk for spices and fabric — bargain"],
-  ["아울렛: DLF 엠포리오(구르가온, 메트로 40분) — 명품 아울렛", "DLF Emporio in Gurugram (40 min by metro) for luxury"],
-  ["타지마할 기념품은 아그라가 델리보다 30% 저렴", "Taj souvenirs are 30% cheaper in Agra than Delhi"]
+  [
+   "델리 하트: 주(州)별 공예품 정찰제, 흥정 적음",
+   "Delhi Haat: state crafts with fixed-ish prices"
+  ],
+  [
+   "자나트 바자르·찬드니 초크: 향신료·직물, 흥정 필수",
+   "Janpath and Chandni Chowk for spices and fabric — bargain"
+  ],
+  [
+   "아울렛: DLF 엠포리오(구르가온, 메트로 40분) — 명품 아울렛",
+   "DLF Emporio in Gurugram (40 min by metro) for luxury"
+  ],
+  [
+   "타지마할 기념품은 아그라가 델리보다 30% 저렴",
+   "Taj souvenirs are 30% cheaper in Agra than Delhi"
+  ]
  ],
  "sale": [
-  ["리퍼블릭데이 세일 1월, 6~7월 여름 세일, 디왈리 10~11월", "Republic Day sales in January, June–July summer sales, Diwali October–November"]
+  [
+   "리퍼블릭데이 세일 1월, 6~7월 여름 세일, 디왈리 10~11월",
+   "Republic Day sales in January, June–July summer sales, Diwali October–November"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 500~800루피(28일). eSIM이 여권 등록 없이 편함", "Airport SIM 500–800 INR for 28 days; an eSIM avoids passport registration"],"link":"airalo"},
-  {"ico":"🎟️","t":["타지마할","Taj Mahal"],"b":["공식 사이트에서 날짜 지정 예약(1,100루피+). 금요일 휴관", "Book a dated ticket online (INR 1,100+); closed Fridays"],"link":"se3"},
-  {"ico":"🚇","t":["공항→시내","Airport to city"],"b":["에어포트 익스프레스 60~110루피(20분), 우버 400~700루피", "Airport Express 60–110 INR in 20 minutes; Uber 400–700 INR"]},
-  {"ico":"💵","t":["현금·결제","Money"],"b":["작은 상점은 현금, 500루피 위조 지폐 주의. ATM은 은행 지점", "Small shops are cash; watch for fake 500s, use bank-branch ATMs"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["관공서·박물관은 월요일 휴관 많음. 오토릭샤는 22시 이후 요금 2배", "Many museums close Mondays; auto-rickshaws double after 22:00"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 500~800루피(28일). eSIM이 여권 등록 없이 편함",
+    "Airport SIM 500–800 INR for 28 days; an eSIM avoids passport registration"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "타지마할",
+    "Taj Mahal"
+   ],
+   "b": [
+    "공식 사이트에서 날짜 지정 예약(1,100루피+). 금요일 휴관",
+    "Book a dated ticket online (INR 1,100+); closed Fridays"
+   ],
+   "link": "se3"
+  },
+  {
+   "ico": "🚇",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "에어포트 익스프레스 60~110루피(20분), 우버 400~700루피",
+    "Airport Express 60–110 INR in 20 minutes; Uber 400–700 INR"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "현금·결제",
+    "Money"
+   ],
+   "b": [
+    "작은 상점은 현금, 500루피 위조 지폐 주의. ATM은 은행 지점",
+    "Small shops are cash; watch for fake 500s, use bank-branch ATMs"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "관공서·박물관은 월요일 휴관 많음. 오토릭샤는 22시 이후 요금 2배",
+    "Many museums close Mondays; auto-rickshaws double after 22:00"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "한국 여권: e-투어리스트 비자 indianvisaonline.gov.in — 30일 $25(4~6월 $10), 1년 $40, 5년 $80. 출발 4일 전까지 신청.",
+   "Koreans need an e-tourist visa at indianvisaonline.gov.in — 30 days $25 ($10 Apr–Jun), 1 year $40, 5 years $80; apply 4+ days ahead."
+  ],
+  [
+   "승인(GRANTED) 상태를 출력해 지참. 대행 사이트가 2~3배 받습니다.",
+   "Print the GRANTED status; agent sites charge 2–3×."
+  ],
+  [
+   "230V, C/D/M형 — 어댑터 필수, 전압 변동 잦음. 10~3월 20~28℃(적기), 4~6월 40℃+.",
+   "230V type C/D/M — adapter needed and voltage fluctuates. 20–28°C October–March (best), 40°C+ April–June."
+  ],
+  [
+   "수돗물·얼음 금지, 생수만. 델리 메트로는 여성 전용 칸 운영.",
+   "No tap water or ice — bottled only. Delhi Metro runs women-only carriages."
+  ]
+ ],
+ "emergency": [
+  [
+   "통합 112 · 경찰 100 · 구급 102.",
+   "112 unified · police 100 · ambulance 102."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주인도 한국대사관(뉴델리).",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in New Delhi."
+  ],
+  [
+   "Max Saket, Medanta — 외국인 응급 진료.",
+   "Max Saket and Medanta treat foreign emergencies."
+  ]
+ ],
+ "depart": [
+  [
+   "GST 환급: 매장에서 환급 서류 발급(여권 필요), 공항 GST 환급 카운터에서 처리. 최소 금액은 매장 안내 확인.",
+   "GST refund: get the refund form in store with your passport and process it at the airport GST counter; confirm the store minimum."
+  ],
+  [
+   "환급은 카드 결제분만 가능한 경우가 많습니다.",
+   "Refunds often apply only to card payments."
+  ],
+  [
+   "공항 3시간 전. 델리 IGI는 보안·출국심사 60분 이상.",
+   "Arrive 3 hours early; Delhi IGI security and immigration take 60+ minutes."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 향신료·차는 검역 신고.",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; declare spices and tea."
+  ]
+ ],
+ "arrive": [
+  [
+   "델리공항: 에어포트 익스프레스 60루피(20분, 04:45~23:30) → 뉴델리역. 우버 400~600루피.",
+   "Delhi Airport: Airport Express 60 rupees (20 min, 04:45–23:30) to New Delhi station; Uber 400–600."
+  ],
+  [
+   "심야 도착은 우버·올라만. 공항 택시 호객은 2배, '미터 고장' 핑계가 흔합니다.",
+   "Late arrivals: Uber or Ola only; airport touts double it and often claim the meter is broken."
+  ],
+  [
+   "eSIM을 미리 준비하거나 공항 SIM(여권·사진 필요, 30분).",
+   "Bring an eSIM or get an airport SIM (passport and photo, 30 minutes)."
+  ],
+  [
+   "수돗물·얼음 금지, 생수만. 여성은 메트로 1칸 여성 전용.",
+   "No tap water or ice — bottled only; the metro has women-only carriages."
+  ]
+ ],
+ "eat": [
+  [
+   "찬드니 초크·카림스가 기준점. 관광지 2배, 로컬 식당 150~300루피.",
+   "Chandni Chowk and Karim's are the benchmarks; tourist spots double it, local diners 150–300."
+  ],
+  [
+   "한 끼는 버터치킨 350루피, 비리아니 250, 차트 60.",
+   "A meal is butter chicken 350, biryani 250, chaat 60."
+  ],
+  [
+   "체인 판단: 할디람 150~250루피 — 위생 안정, 채식 다양. 호텔 레스토랑 1,200+.",
+   "Chains: Haldiram's 150–250 is clean with broad vegetarian choice; hotel restaurants start at 1,200."
+  ],
+  [
+   "아침은 파라타 80루피 또는 호텔. 차이는 15루피(끓인 것만).",
+   "Breakfast: paratha 80 or the hotel; chai 15 rupees, boiled only."
+  ]
+ ],
+ "photo": [
+  [
+   "후마윤 묘(600루피)은 일출 직후 무료에 가까운 한산함. 타지마할의 원형.",
+   "Humayun's Tomb (600) is almost empty right after sunrise — the prototype for the Taj Mahal."
+  ],
+  [
+   "로디 가든은 무료 — 10~3월 아침 조깅·새 사진. 인디아 게이트도 무료 야경.",
+   "Lodhi Garden is free, best October–March mornings; India Gate is free at night."
+  ],
+  [
+   "자마 마스지드 첨탑 300루피 — 구시가지 지붕 파노라마.",
+   "Jama Masjid's minaret is 300 rupees for an Old Delhi rooftop panorama."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 자마 마스지드 → 찬드니 초크 → 레드포트. 4시간.",
+   "Half day: Jama Masjid → Chandni Chowk → Red Fort. Four hours."
+  ],
+  [
+   "하루: 후마윤 묘 → 로디 가든 → 인디아 게이트 → 콘노트 플레이스.",
+   "Full day: Humayun's Tomb → Lodhi Garden → India Gate → Connaught Place."
+  ],
+  [
+   "비 오는 날: 국립박물관(무료)·악샤르담 사원(무료, 실내)·델리 하트. 7~9월 몬순.",
+   "Rainy day: the National Museum (free), Akshardham (free, indoor) or Delhi Haat; monsoon is July–September."
+  ]
  ]
 }

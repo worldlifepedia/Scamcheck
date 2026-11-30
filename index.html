@@ -7,11 +7,12 @@
 <title>ScamCheck — 여행지 정상 가격, 3초 판정</title>
 <meta name="description" content="28개 도시 1,700여 개 품목의 2026 정상 시세. 공항 교통, 한 끼 식사, 길거리 음식, 기념품까지. 부른 값이 정상인지 바로 판정하고 현지어로 말하세요.">
 <link rel="preconnect" href="https://open.er-api.com" crossorigin>
+<link rel="preload" href="fonts/NotoSansLatin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/NotoSansThai-subset.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="favicon.svg">
-<link rel="stylesheet" href="styles.css?v=6.2.0">
+<link rel="stylesheet" href="styles.css?v=6.4.1">
 </head>
 <body>
 
@@ -96,11 +97,6 @@
       <div class="city-grid" id="cityGrid"></div>
     </section>
 
-    <div class="qs" id="quickStart"></div>
-
-    <div class="tools" id="toolCards"></div>
-
-    <section class="how" id="howSec"></section>
   </section>
 
   <!-- CITY -->
@@ -135,6 +131,8 @@
 
 </main>
 
+<nav class="quickbar" id="quickBar" aria-label="빠른 메뉴"></nav>
+
 <!-- overlays -->
 <div class="sheet-wrap" id="sheetWrap" hidden>
   <div class="sheet-bg" data-close></div>
@@ -161,9 +159,9 @@
 <div class="toast" id="toast" hidden></div>
 
 <script>window.__err=[];window.addEventListener("error",function(e){window.__err.push(e.message)});</script>
-<script src="data.js?v=6.2.0"></script>
-<script src="map.js?v=6.2.0"></script>
-<script src="store.js?v=6.2.0"></script>
-<script src="app.js?v=6.2.0"></script>
+<script src="data.js?v=6.4.0"></script>
+<script src="map.js?v=6.4.0"></script>
+<script src="store.js?v=6.4.0"></script>
+<script src="app.js?v=6.4.1"></script>
 </body>
 </html>

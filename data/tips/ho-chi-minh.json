@@ -1,26 +1,212 @@
 {
  "stay": [
-  ["1군 벤탄·동코이: 관광지 도보권, 밤에도 활기. 호객·소매치기 주의", "District 1 Ben Thanh/Dong Khoi: walk to sights, lively at night, watch for touts and pickpockets"],
-  ["3군·7군: 조용하고 현지 물가, 그랩으로 10~15분", "District 3 and 7: quiet local prices, 10–15 minutes by Grab"],
-  ["부이비엔 거리 숙소는 새벽까지 소음", "Bui Vien stays are loud until dawn"]
+  [
+   "1군 벤탄·동코이: 관광지 도보권, 밤에도 활기. 호객·소매치기 주의",
+   "District 1 Ben Thanh/Dong Khoi: walk to sights, lively at night, watch for touts and pickpockets"
+  ],
+  [
+   "3군·7군: 조용하고 현지 물가, 그랩으로 10~15분",
+   "District 3 and 7: quiet local prices, 10–15 minutes by Grab"
+  ],
+  [
+   "부이비엔 거리 숙소는 새벽까지 소음",
+   "Bui Vien stays are loud until dawn"
+  ]
  ],
  "night": [
-  ["부이비엔 거리(맥주 2만~3만동)는 호객·바가지 많음 — 메뉴 가격 확인", "Bui Vien (beer 20–30k) has touts and inflated bills — check the menu"],
-  ["응우옌후에 산책로·비텍스코 전망대 야경, 사이공강 유람선", "Nguyen Hue promenade, Bitexco deck and Saigon River cruises"],
-  ["밤 시장(벤탄 야시장)은 22시 전후 마감", "Ben Thanh night market winds down around 22:00"]
+  [
+   "부이비엔 거리(맥주 2만~3만동)는 호객·바가지 많음 — 메뉴 가격 확인",
+   "Bui Vien (beer 20–30k) has touts and inflated bills — check the menu"
+  ],
+  [
+   "응우옌후에 산책로·비텍스코 전망대 야경, 사이공강 유람선",
+   "Nguyen Hue promenade, Bitexco deck and Saigon River cruises"
+  ],
+  [
+   "밤 시장(벤탄 야시장)은 22시 전후 마감",
+   "Ben Thanh night market winds down around 22:00"
+  ]
  ],
  "shop": [
-  ["벤탄시장: 기념품·커피, 처음 부르는 값의 40%부터", "Ben Thanh for gifts and coffee — open at 40% of the first price"],
-  ["사이공센터·빈컴센터: 정찰제·면세", "Saigon Centre and Vincom Center: fixed prices and tax refunds"],
-  ["아울렛은 없음. 칠보·실크는 동코이 거리 전문점", "No outlets; lacquer and silk are best on Dong Khoi"]
+  [
+   "벤탄시장: 기념품·커피, 처음 부르는 값의 40%부터",
+   "Ben Thanh for gifts and coffee — open at 40% of the first price"
+  ],
+  [
+   "사이공센터·빈컴센터: 정찰제·면세",
+   "Saigon Centre and Vincom Center: fixed prices and tax refunds"
+  ],
+  [
+   "아울렛은 없음. 칠보·실크는 동코이 거리 전문점",
+   "No outlets; lacquer and silk are best on Dong Khoi"
+  ]
  ],
  "sale": [
-  ["뗏 전후 1~2월, 6~8월 여름 세일, 11.11", "Tet sales Jan–Feb, summer June–August, 11.11"]
+  [
+   "뗏 전후 1~2월, 6~8월 여름 세일, 11.11",
+   "Tet sales Jan–Feb, summer June–August, 11.11"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 15만~25만동. eSIM 사전 설치가 호객을 피함", "Airport SIM 150–250k dong; an eSIM avoids the touts"],"link":"airalo"},
-  {"ico":"🎟️","t":["꾸찌·메콩 투어","Cu Chi and Mekong tours"],"b":["반일 투어 50만~80만동, 온라인 예약이 픽업 확실", "Half-day tours 500–800k dong; online booking confirms pickup"],"link":"se3"},
-  {"ico":"🚌","t":["공항→시내","Airport to city"],"b":["109번 버스 20,000동, 그랩 20만~30만동. 택시는 비엔송그룹?", "Bus 109 is 20,000 dong; Grab 200–300k; use only Mai Linh or Vinasun taxis"]},
-  {"ico":"💵","t":["환전·현금","Money"],"b":["시내 금은방 환율 유리. 호안끼엠? 아니고 벤탄 주변은 소매치기 주의", "Gold shops give better rates; keep bags zipped around Ben Thanh"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 15만~25만동. eSIM 사전 설치가 호객을 피함",
+    "Airport SIM 150–250k dong; an eSIM avoids the touts"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "꾸찌·메콩 투어",
+    "Cu Chi and Mekong tours"
+   ],
+   "b": [
+    "반일 투어 50만~80만동, 온라인 예약이 픽업 확실",
+    "Half-day tours 500–800k dong; online booking confirms pickup"
+   ],
+   "link": "se3"
+  },
+  {
+   "ico": "🚌",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "109번 버스 20,000동, 그랩 20만~30만동. 택시는 비엔송그룹?",
+    "Bus 109 is 20,000 dong; Grab 200–300k; use only Mai Linh or Vinasun taxis"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "환전·현금",
+    "Money"
+   ],
+   "b": [
+    "시내 금은방 환율 유리. 호안끼엠? 아니고 벤탄 주변은 소매치기 주의",
+    "Gold shops give better rates; keep bags zipped around Ben Thanh"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "한국 여권 무비자 45일(2023-08 확대), 여권 잔여 6개월 이상. 45일 초과·재입국은 e-비자 필요.",
+   "Koreans get 45 days visa-free (since Aug 2023) with 6 months' passport validity; longer stays or re-entry need an e-visa."
+  ],
+  [
+   "e-비자: evisa.gov.vn 공식만 — 90일 단수 $25·복수 $50, 처리 3영업일. 대행 사이트가 2~3배 받습니다.",
+   "E-visa: evisa.gov.vn only — 90 days, US$25 single / $50 multiple, 3 working days. Agent sites charge 2–3×."
+  ],
+  [
+   "220V, A/C형. 연중 25~35℃, 북부는 12~2월 10~20℃까지 내려가 겨울 옷이 필요합니다.",
+   "220V type A/C. 25–35°C most of the year, but the north drops to 10–20°C December–February — bring a jacket."
+  ],
+  [
+   "달러 소액권이 유용(입국 팁·투어). 동은 시장·노점에서 현금, 호텔·몰은 카드.",
+   "Small US dollar notes help (tips, tours); dong is cash for markets and stalls, cards work at hotels and malls."
+  ]
+ ],
+ "emergency": [
+  [
+   "경찰 113 · 구급 115 · 소방 114. 관광지 경찰은 영어 가능.",
+   "Police 113 · ambulance 115 · fire 114; tourist-area police speak some English."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주베트남 한국대사관(하노이)·총영사관(호치민·다낭).",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in Hanoi and consulates in Ho Chi Minh City and Da Nang."
+  ],
+  [
+   "국제진료: 하노이 Vinmec·Family Medical Practice, 호치민 FV Hospital, 다낭 Family Medical Practice.",
+   "International clinics: Vinmec and Family Medical Practice (Hanoi), FV Hospital (HCMC), Family Medical Practice (Da Nang)."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT 10% 환급: 한 매장 2,000,000동 이상, 총 5,000,000동 이상, 여권 제시. 공항 세관 확인 후 환급 카운터.",
+   "10% VAT refund: 2,000,000 dong minimum per store, 5,000,000 total, passport required; customs first, then the refund counter."
+  ],
+  [
+   "환급률은 8.5% 선(수수료 차감). 영수증과 물품을 위탁 전에 보여줘야 합니다.",
+   "The effective refund is about 8.5% after fees; show receipts and goods before checking bags."
+  ],
+  [
+   "공항 3시간 전. 하노이 노이바이·호치민 떤선녓 모두 출국심사 30~50분.",
+   "Arrive 3 hours early; immigration at Noi Bai and Tan Son Nhat takes 30–50 minutes."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 베트남 커피·과일은 검역 신고 대상.",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; Vietnamese coffee and fruit must be declared."
+  ]
+ ],
+ "arrive": [
+  [
+   "떤선녓공항: 그랩 120,000~180,000동(30분), 109번 버스 20,000동. 공항 택시 호객 3배.",
+   "Tan Son Nhat: Grab VND 120,000–180,000 (30 min) or bus 109 at 20,000; airport touts triple it."
+  ],
+  [
+   "심야 도착도 그랩 가능. 버스 109는 24시 전후 막차.",
+   "Grab works late; bus 109 stops around midnight."
+  ],
+  [
+   "공항 SIM 150,000~250,000동. 1군 환전소(항바이쯔엉)가 공항보다 2~3% 유리.",
+   "Airport SIMs are VND 150,000–250,000; District 1 exchange (Hung Vuong area) beats the airport by 2–3%."
+  ],
+  [
+   "1군 호텔은 골목 진입이 어려운 곳이 많습니다 — 픽업 지점 확인 필수.",
+   "Many District 1 hotels sit down alleys — confirm a pickup point."
+  ]
+ ],
+ "eat": [
+  [
+   "벤탄시장은 관광가. 3군·5군 로컬 식당이 40% 쌉니다. 반미 후인호아 60,000동.",
+   "Ben Thanh is tourist-priced; Districts 3 and 5 locals are 40% less. Banh mi Huynh Hoa is VND 60,000."
+  ],
+  [
+   "한 끼는 포 50,000동, 깜떰 60,000동. 벤탄 야시장은 야경·구경용.",
+   "A meal is pho at 50,000 or com tam at 60,000; Ben Thanh's night market is for looking, not value."
+  ],
+  [
+   "체인 판단: 카페 콩·하이랜드 45,000~60,000동, 푸롱·포24 60,000동 — 관광지 위생 안정. 길거리 30,000동이 맛은 낫습니다.",
+   "Chains: Cong and Highlands VND 45,000–60,000, Pho 24 at 60,000 — clean for tourists; street bowls at 30,000 taste better."
+  ],
+  [
+   "아침은 포·반미, 커피는 카페 콩 45,000동.",
+   "Breakfast is pho or banh mi; coffee at Cong for VND 45,000."
+  ]
+ ],
+ "photo": [
+  [
+   "비텍스코 파이낸셜 타워 전망대 250,000동 — 19시 이후 야경. 사이공강이 정면.",
+   "Bitexco Financial Tower's deck is VND 250,000, best after 19:00 with the Saigon River head-on."
+  ],
+  [
+   "호치민 시티홀·응우옌후에 거리 보행자 구역은 무료, 저녁 18시 이후 조명.",
+   "The City Hall and Nguyen Hue pedestrian street are free, lit after 18:00."
+  ],
+  [
+   "랜드마크81 전망대 400,000동은 가장 높지만 비쌉니다. 대안은 카페 루프탑 1잔 80,000동.",
+   "Landmark 81's deck is the highest at VND 400,000; a rooftop cafe gives a similar view for an 80,000 drink."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 통일궁(65,000동) → 전쟁증명박물관(40,000동) → 벤탄시장. 4시간.",
+   "Half day: Reunification Palace (65,000) → War Remnants Museum (40,000) → Ben Thanh. Four hours."
+  ],
+  [
+   "하루: 오전 꾸찌 지하터널(투어 350,000동) → 오후 1군 → 저녁 쩌런(차이나타운).",
+   "Full day: Cu Chi tunnels in the morning (VND 350,000 tour) → District 1 → Cho Lon (Chinatown) at night."
+  ],
+  [
+   "비 오는 날: 전쟁증명박물관·미술관(30,000동), 인도차이나 몰. 5~10월 오후 소나기 대비.",
+   "Rainy day: the War Remnants Museum, Fine Arts Museum (30,000) or Indochina Plaza; May–October brings afternoon downpours."
+  ]
  ]
 }

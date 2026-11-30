@@ -1,27 +1,223 @@
 {
  "stay": [
-  ["호텔존: 리조트·해변, 올인클루시브 중심", "Hotel Zone: resorts and beach, mostly all-inclusive"],
-  ["엘 센트로(시내): 현지 물가·식당, 페리·ADO 버스 접근", "El Centro: local prices and food, close to the ferry and ADO buses"],
-  ["푸에르토 모레로스: 조용한 해변, 시내까지 20분", "Puerto Morelos: quiet beach, 20 minutes from town"]
+  [
+   "호텔존: 리조트·해변, 올인클루시브 중심",
+   "Hotel Zone: resorts and beach, mostly all-inclusive"
+  ],
+  [
+   "엘 센트로(시내): 현지 물가·식당, 페리·ADO 버스 접근",
+   "El Centro: local prices and food, close to the ferry and ADO buses"
+  ],
+  [
+   "푸에르토 모레로스: 조용한 해변, 시내까지 20분",
+   "Puerto Morelos: quiet beach, 20 minutes from town"
+  ]
  ],
  "night": [
-  ["호텔존 나이트클럽(입장 500~1,500 MXN), 음료값 확인", "Hotel Zone clubs charge 500–1,500 MXN entry — confirm drink prices"],
-  ["엘 센트로 타코 거리·야시장(22시 전후 마감)", "El Centro taco streets and night market close around 22:00"],
-  ["해변 밤 산책은 호텔 구역 위주", "Walk the beach at night only in hotel sections"]
+  [
+   "호텔존 나이트클럽(입장 500~1,500 MXN), 음료값 확인",
+   "Hotel Zone clubs charge 500–1,500 MXN entry — confirm drink prices"
+  ],
+  [
+   "엘 센트로 타코 거리·야시장(22시 전후 마감)",
+   "El Centro taco streets and night market close around 22:00"
+  ],
+  [
+   "해변 밤 산책은 호텔 구역 위주",
+   "Walk the beach at night only in hotel sections"
+  ]
  ],
  "shop": [
-  ["라 이슬라 쇼핑몰·플라자 라스 아메리카스: 기념품·정찰제", "La Isla and Plaza Las Américas for gifts at fixed prices"],
-  ["5번가(플라야 델 카르멘): 흥정, 관광객 가격 2배", "Quinta Avenida in Playa del Carmen is double price — bargain"],
-  ["아울렛: 라 이슬라·말레콘 아메리카스에서 브랜드 할인", "La Isla and Malecón Américas have brand discounts"]
+  [
+   "라 이슬라 쇼핑몰·플라자 라스 아메리카스: 기념품·정찰제",
+   "La Isla and Plaza Las Américas for gifts at fixed prices"
+  ],
+  [
+   "5번가(플라야 델 카르멘): 흥정, 관광객 가격 2배",
+   "Quinta Avenida in Playa del Carmen is double price — bargain"
+  ],
+  [
+   "아울렛: 라 이슬라·말레콘 아메리카스에서 브랜드 할인",
+   "La Isla and Malecón Américas have brand discounts"
+  ]
  ],
  "sale": [
-  ["부엔 피네스(11월), 1월·7월 정기 세일", "Buen Fin in November, January and July sales"]
+  [
+   "부엔 피네스(11월), 1월·7월 정기 세일",
+   "Buen Fin in November, January and July sales"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 300~600 MXN, eSIM 사전 설치 가능", "Airport SIM 300–600 MXN; eSIM also works"],"link":"airalo"},
-  {"ico":"🎟️","t":["치첸이트사·세노테","Chichen Itza and cenotes"],"b":["치첸이트사 700~1,200 MXN(주립+연방 입장료 별도), 온라인 예약이 줄을 줄임", "Chichen Itza 700–1,200 MXN (state and federal fees); online booking cuts queues"],"link":"se3"},
-  {"ico":"🚌","t":["공항→시내","Airport to city"],"b":["ADO 버스 150~200 MXN(30분), 택시 400~600 MXN. 호텔 셔틀 사전 예약", "ADO bus 150–200 MXN (30 min), taxi 400–600; pre-book the hotel shuttle"]},
-  {"ico":"💵","t":["현금·팁","Cash and tips"],"b":["달러 받지만 환율 불리 — 페소 현금. 팁 10~15%", "They take dollars at poor rates — carry pesos; tips 10–15%"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["치첸이트사는 8~17시, 오전 10시 전이 덜 덥고 한산", "Chichen Itza runs 08:00–17:00; before 10:00 is cooler and quieter"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 300~600 MXN, eSIM 사전 설치 가능",
+    "Airport SIM 300–600 MXN; eSIM also works"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "치첸이트사·세노테",
+    "Chichen Itza and cenotes"
+   ],
+   "b": [
+    "치첸이트사 700~1,200 MXN(주립+연방 입장료 별도), 온라인 예약이 줄을 줄임",
+    "Chichen Itza 700–1,200 MXN (state and federal fees); online booking cuts queues"
+   ],
+   "link": "se3"
+  },
+  {
+   "ico": "🚌",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "ADO 버스 150~200 MXN(30분), 택시 400~600 MXN. 호텔 셔틀 사전 예약",
+    "ADO bus 150–200 MXN (30 min), taxi 400–600; pre-book the hotel shuttle"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "현금·팁",
+    "Cash and tips"
+   ],
+   "b": [
+    "달러 받지만 환율 불리 — 페소 현금. 팁 10~15%",
+    "They take dollars at poor rates — carry pesos; tips 10–15%"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "치첸이트사는 8~17시, 오전 10시 전이 덜 덥고 한산",
+    "Chichen Itza runs 08:00–17:00; before 10:00 is cooler and quieter"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "한국 여권 단독으로는 비자 필요 — 미국 유효 비자·영주권, 캐나다·일본·영국·솅겐 영주권, APEC 카드 중 하나가 있으면 무비자.",
+   "Koreans need a visa unless holding a valid US visa, residency in Canada/Japan/UK/Schengen, or an APEC card."
+  ],
+  [
+   "무비자 입국도 FMM(입국신고서) 작성 — 출국까지 보관, 분실 시 벌금.",
+   "Even visa-free visitors complete an FMM arrival form and keep it until departure; losing it brings a fine."
+  ],
+  [
+   "127V, A/B형 — 한국 220V 기기는 변압기 필요. 11~4월 25~30℃(적기), 5~10월 우기·허리케인.",
+   "127V type A/B — Korean 220V devices need a transformer. 25–30°C November–April (best); rain and hurricanes May–October."
+  ],
+  [
+   "칸쿤은 관광세 Visitax(킨타나로오주) 별도 요구 가능. 수돗물 금지.",
+   "Cancún may also charge the Quintana Roo Visitax; do not drink tap water."
+  ]
+ ],
+ "emergency": [
+  [
+   "통합 911. 관광지 경찰(관광 보조)은 영어 가능.",
+   "911 unified; tourist police in resort areas speak English."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주멕시코 한국대사관(멕시코시티).",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in Mexico City."
+  ],
+  [
+   "Hospiten Cancún, Hospital Galenia — 외국인 응급 진료(보험 직불).",
+   "Hospiten Cancún and Hospital Galenia treat foreigners and bill insurers directly."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT(IVA) 16% 환급: 매장 1,200MXN 이상, 여권, 3개월 내 반출. 공항 환급 카운터.",
+   "16% IVA refund: 1,200 MXN+ per store, passport, goods out within 3 months; airport refund desk."
+  ],
+  [
+   "FMM을 잃으면 출국 시 벌금 — 여권과 함께 보관하세요.",
+   "A lost FMM means a fine at departure — keep it with your passport."
+  ],
+  [
+   "공항 3시간 전. 칸쿤 공항은 출국장이 붐비니 3시간 30분 권장.",
+   "Arrive 3 hours early; Cancún's departure hall is crowded — 3.5 hours is safer."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 테킬라 1L까지 기내 반입 가능(면세).",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; up to 1 L of tequila can be carried duty-free."
+  ]
+ ],
+ "arrive": [
+  [
+   "칸쿤공항: ADO 버스 150MXN(30분) → 시내, 공항 셔틀 250~400, 택시 800+.",
+   "Cancún Airport: ADO bus 150 MXN (30 min) downtown, shared shuttle 250–400, taxi 800+."
+  ],
+  [
+   "호텔존 택시는 정찰제(200~300MXN) — 탑승 전 가격 확인. 야간 할증.",
+   "Hotel-zone taxis use fixed rates (200–300 MXN) — confirm before boarding; nights cost more."
+  ],
+  [
+   "eSIM 또는 공항 SIM(300~500MXN). 페소 현금이 기본, 달러 받지만 환율 나쁨.",
+   "Use an eSIM or airport SIM (300–500 MXN); pesos are standard — dollars are accepted at poor rates."
+  ],
+  [
+   "수돗물 금지, 얼음은 호텔·식당만. 관광세 Visitax 별도 요구 가능.",
+   "No tap water and ice only at hotels and restaurants; the Visitax tourist levy may be requested separately."
+  ]
+ ],
+ "eat": [
+  [
+   "메르카도 28·23의 타케리아가 호텔존의 1/3. 타코 25~40MXN.",
+   "Taquerías at Mercados 28 and 23 are a third of the hotel zone: tacos 25–40 MXN."
+  ],
+  [
+   "한 끼는 타코 4개 120MXN, 세비체 150, 과카몰리 80.",
+   "A meal is four tacos for 120, ceviche 150, guacamole 80."
+  ],
+  [
+   "체인 판단: 호텔존 상점은 관광가 — 시내 체인(옥소·포르투게사)이 정찰·저렴.",
+   "Chains: hotel-zone shops are tourist-priced; town chains (OXXO, Portugeza) are fixed and cheaper."
+  ],
+  [
+   "아침은 시내 코치니타 피빌 150MXN — 유카탄식. 커피는 40MXN.",
+   "Breakfast: cochinita pibil downtown at 150 MXN — Yucatecan; coffee 40."
+  ]
+ ],
+ "photo": [
+  [
+   "호텔존 해변은 무료(발코니 제외 공공 구역). 일출 06:00이 가장 깨끗합니다.",
+   "Hotel-zone beaches are free on public access; sunrise at 06:00 is cleanest."
+  ],
+  [
+   "이슬라 무헤레스 페리 300MXN 왕복(30분) — 섬 북쪽 플라야 노르테가 최고.",
+   "The Isla Mujeres ferry is 300 MXN return (30 min); Playa Norte on the north tip is the best beach."
+  ],
+  [
+   "세노테(이킬·숨바) 입장 150~350MXN — 오전 9시 전이 한산.",
+   "Cenotes (Ik Kil, Zumba) cost 150–350 MXN and are quiet before 09:00."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 시내 메르카도 28 → 팔라파스 공원 → 해변. 4시간.",
+   "Half day: Mercado 28 → Parque de las Palapas → beach. Four hours."
+  ],
+  [
+   "하루: 치첸이차(614MXN) + 세노테 + 발라돌리드 — 투어 1,200~1,800MXN.",
+   "Full day: Chichén Itzá (614) plus a cenote and Valladolid — tours 1,200–1,800."
+  ],
+  [
+   "비 오는 날: 라 리에라 파크(무료)·아쿠아리움·몰. 6~10월 허리케인 시즌 주의.",
+   "Rainy day: La Isla mall, the aquarium or a free park; June–October is hurricane season."
+  ]
  ]
 }

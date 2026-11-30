@@ -1,28 +1,227 @@
 {
  "stay": [
-  ["난바·신사이바시: 도톤보리 도보권, 쇼핑·식당 최고. 밤 소음 있음", "Namba/Shinsaibashi: walk to Dotonbori, best shopping and food, some night noise"],
-  ["우메다: 간사이공항·교토 접근 좋고 상대적으로 조용", "Umeda: easy for Kansai airport and Kyoto, quieter"],
-  ["니시나리·신세카이는 저렴하지만 밤 분위기 거칠고 호객 많음", "Nishinari and Shinsekai are cheap but rough at night with touts"]
+  [
+   "난바·신사이바시: 도톤보리 도보권, 쇼핑·식당 최고. 밤 소음 있음",
+   "Namba/Shinsaibashi: walk to Dotonbori, best shopping and food, some night noise"
+  ],
+  [
+   "우메다: 간사이공항·교토 접근 좋고 상대적으로 조용",
+   "Umeda: easy for Kansai airport and Kyoto, quieter"
+  ],
+  [
+   "니시나리·신세카이는 저렴하지만 밤 분위기 거칠고 호객 많음",
+   "Nishinari and Shinsekai are cheap but rough at night with touts"
+  ]
  ],
  "night": [
-  ["도톤보리·호젠지요코초: 22시 이후에도 먹거리. 간판 앞 사진은 사람 많은 시간 피하기", "Dotonbori and Hozenji Yokocho eat late; avoid peak hours for the sign photo"],
-  ["우라난바·아메무라 골목의 작은 바가 가격 착함", "Small bars in Ura-Namba and Amerikamura are better value"],
-  ["신세카이 쿠시카츠집은 소스 이중 찍기 금지 — 벌금 요구하는 집도 있음", "In Shinsekai kushikatsu bars never double-dip; some charge a penalty"]
+  [
+   "도톤보리·호젠지요코초: 22시 이후에도 먹거리. 간판 앞 사진은 사람 많은 시간 피하기",
+   "Dotonbori and Hozenji Yokocho eat late; avoid peak hours for the sign photo"
+  ],
+  [
+   "우라난바·아메무라 골목의 작은 바가 가격 착함",
+   "Small bars in Ura-Namba and Amerikamura are better value"
+  ],
+  [
+   "신세카이 쿠시카츠집은 소스 이중 찍기 금지 — 벌금 요구하는 집도 있음",
+   "In Shinsekai kushikatsu bars never double-dip; some charge a penalty"
+  ]
  ],
  "shop": [
-  ["신사이바시스지·루쿠아: 드럭스토어·패션 밀집, 면세 5,000엔", "Shinsaibashi-suji and Lucua for drugstores and fashion, tax-free over ¥5,000"],
-  ["아울렛: 린쿠 프리미엄 아울렛(난카이 공항선 40분, 760엔) — 공항 가는 날 오전에", "Rinku Premium Outlets (40 min, ¥760) — perfect the morning before a flight"],
-  ["구로몬 시장은 관광객 가격. 같은 건어물이 덴노지 마켓에서 30% 싸다", "Kuromon is tourist-priced; the same dried fish is about 30% less at Tennoji market"]
+  [
+   "신사이바시스지·루쿠아: 드럭스토어·패션 밀집, 면세 5,000엔",
+   "Shinsaibashi-suji and Lucua for drugstores and fashion, tax-free over ¥5,000"
+  ],
+  [
+   "아울렛: 린쿠 프리미엄 아울렛(난카이 공항선 40분, 760엔) — 공항 가는 날 오전에",
+   "Rinku Premium Outlets (40 min, ¥760) — perfect the morning before a flight"
+  ],
+  [
+   "구로몬 시장은 관광객 가격. 같은 건어물이 덴노지 마켓에서 30% 싸다",
+   "Kuromon is tourist-priced; the same dried fish is about 30% less at Tennoji market"
+  ]
  ],
  "sale": [
-  ["1월 후쿠부쿠로·재고 정리, 7월 여름 세일", "Fukubukuro in January, summer sales in July"],
-  ["3월·9월 이월 상품 할인, 12월 연말 프로모션", "March and September clearance, year-end promotions in December"]
+  [
+   "1월 후쿠부쿠로·재고 정리, 7월 여름 세일",
+   "Fukubukuro in January, summer sales in July"
+  ],
+  [
+   "3월·9월 이월 상품 할인, 12월 연말 프로모션",
+   "March and September clearance, year-end promotions in December"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 3,000엔대. eSIM 사전 설치가 공항 카운터 줄을 없앰","Airport SIMs are around ¥3,000; a pre-installed eSIM removes the counter queue"],"link":"airalo"},
-  {"ico":"🎟️","t":["USJ·주유패스","USJ and city passes"],"b":["유니버설 익스프레스 패스는 매진이 빠름 — 날짜 확정 후 바로 예약. 오사카 주유패스는 1일 3,600엔","Universal Express passes sell out — book once dates are fixed. The Osaka Amazing Pass is ¥3,600 a day"],"link":"klook"},
-  {"ico":"🚆","t":["공항→시내","Airport to city"],"b":["난카이 라피트 1,490엔(난바 38분), 공항 리무진 1,300~2,000엔. 택시는 15,000엔 이상","Nankai Rapi:t ¥1,490 (38 min to Namba); limousine bus ¥1,300–2,000; taxis exceed ¥15,000"]},
-  {"ico":"💵","t":["현금·교통카드","Cash and IC cards"],"b":["이코카·스이카 모두 사용 가능. 쿠시카츠·타코야키 노점은 현금", "ICOCA and Suica both work; kushikatsu and takoyaki stalls take cash"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["오코노미야키 인기집은 18시 이후 1시간 대기. 가이유칸은 20:00 마감(입장 19:00)","Popular okonomiyaki spots queue an hour after 18:00; Kaiyukan closes 20:00 with last entry 19:00"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 3,000엔대. eSIM 사전 설치가 공항 카운터 줄을 없앰",
+    "Airport SIMs are around ¥3,000; a pre-installed eSIM removes the counter queue"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "USJ·주유패스",
+    "USJ and city passes"
+   ],
+   "b": [
+    "유니버설 익스프레스 패스는 매진이 빠름 — 날짜 확정 후 바로 예약. 오사카 주유패스는 1일 3,600엔",
+    "Universal Express passes sell out — book once dates are fixed. The Osaka Amazing Pass is ¥3,600 a day"
+   ],
+   "link": "klook"
+  },
+  {
+   "ico": "🚆",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "난카이 라피트 1,490엔(난바 38분), 공항 리무진 1,300~2,000엔. 택시는 15,000엔 이상",
+    "Nankai Rapi:t ¥1,490 (38 min to Namba); limousine bus ¥1,300–2,000; taxis exceed ¥15,000"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "현금·교통카드",
+    "Cash and IC cards"
+   ],
+   "b": [
+    "이코카·스이카 모두 사용 가능. 쿠시카츠·타코야키 노점은 현금",
+    "ICOCA and Suica both work; kushikatsu and takoyaki stalls take cash"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "오코노미야키 인기집은 18시 이후 1시간 대기. 가이유칸은 20:00 마감(입장 19:00)",
+    "Popular okonomiyaki spots queue an hour after 18:00; Kaiyukan closes 20:00 with last entry 19:00"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "한국 여권 무비자 90일. Visit Japan Web(vjw.digital.go.jp)에 여권·항공편·숙소를 등록하면 입국심사·세관 QR이 한 번에 나옵니다(무료).",
+   "Koreans are visa-free for 90 days. Register passport, flight and hotel on Visit Japan Web (vjw.digital.go.jp) for immigration and customs QR codes in one go — free."
+  ],
+  [
+   "겨울 0~10℃·여름 30℃+ 습함. 100V, A형 콘센트 — 한국 플러그는 모양이 같지만 100V라 고출력 기기는 약합니다.",
+   "Winters 0–10°C, summers 30°C+ and humid. 100V type A sockets — Korean plugs fit, but high-wattage devices run weak on 100V."
+  ],
+  [
+   "현금 사회가 여전히 강합니다(소규모 식당·신사·시장). 7-Eleven ATM이 해외카드에 가장 안정적.",
+   "Cash still matters (small eateries, shrines, markets). 7-Eleven ATMs are the most reliable for foreign cards."
+  ],
+  [
+   "여행자보험 + 렌터카·스키 장비 면책 확인. 병원은 외국인 진료 가능한 대학병원이 안전합니다.",
+   "Travel insurance should cover rental cars and ski gear; university hospitals with international clinics are safest for care."
+  ]
+ ],
+ "emergency": [
+  [
+   "경찰 110 · 화재·구급 119(영어 통역 연결). 여권 분실은 가까운 파출소(고반)에서 유실 신고서.",
+   "Police 110 · fire/ambulance 119 (English interpretation available). For a lost passport file a report at the nearest koban."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404(24시간), 주일 한국대사관(도쿄)·총영사관(오사카·후쿠오카·나고야).",
+   "Consular Call Center +82-2-3210-0404 (24h); Korean Embassy in Tokyo and consulates in Osaka, Fukuoka and Nagoya."
+  ],
+  [
+   "대형병원: 도쿄 세인트루크스·준텐도, 오사카 대학병원, 후쿠오카 규슈대학병원 — 외국인 창구 운영.",
+   "Major hospitals: St. Luke's and Juntendo (Tokyo), Osaka University Hospital, Kyushu University Hospital (Fukuoka) — all have international desks."
+  ]
+ ],
+ "depart": [
+  [
+   "2026-11-01 구매분부터 면세 방식 변경: 매장에서 세금 포함 결제 → 출국 때 세관 확인 후 환급. 위탁 전에 키오스크/세관에 들러야 합니다.",
+   "From purchases on 1 Nov 2026 tax-free works as a departure refund: pay tax in store, then get customs clearance at the airport before checking bags."
+  ],
+  [
+   "세관 키오스크에서 여권·구매 기록을 스캔하면 초록(통과)/빨강(검사)으로 나뉩니다. 빨강이면 물품 제시.",
+   "Scan passport and purchase record at the customs kiosk; green means cleared, red means inspection with the goods."
+  ],
+  [
+   "공항 3시간 전 도착. 나리타·간사이는 출국심사 대기가 길어 환급까지 40분을 잡으세요.",
+   "Arrive 3 hours before departure; Narita and Kansai immigration queues plus the refund step need about 40 minutes."
+  ],
+  [
+   "한국 반입 면세 US$800, 주류 2L·$400, 담배 200개비, 향수 100㎖. 일본산 과일·육류 반입 금지.",
+   "Korea allows US$800 duty-free, 2 L / $400 alcohol, 200 cigarettes, 100 ml perfume; Japanese fruit and meat are banned."
+  ]
+ ],
+ "arrive": [
+  [
+   "간사이공항: 난카이 라피트 1,490엔(38분) 또는 공항급행 970엔(45분) → 난바. JR 하루카 3,000엔 → 신오사카.",
+   "Kansai Airport: Nankai Rapi:t ¥1,490 (38 min) or the airport express ¥970 (45 min) to Namba; JR Haruka ¥3,000 to Shin-Osaka."
+  ],
+  [
+   "막차 23:09(난바행). 이후는 리무진버스(1,800엔, 심야 2편) 또는 택시 18,000엔+.",
+   "The last Namba train leaves at 23:09; after that take the limousine bus (¥1,800, two late runs) or a ¥18,000+ taxi."
+  ],
+  [
+   "이코카·스이카 모두 사용 가능. 공항 1층 관광안내소에서 1일 패스 구매.",
+   "ICOCA and Suica both work; buy day passes at the arrivals-floor tourist desk."
+  ],
+  [
+   "난바역은 매우 넓어 출구를 미리 확인하세요(미도스지선 14번 출구가 도톤보리 방향).",
+   "Namba Station is huge — check your exit first (Midosuji line exit 14 heads to Dotonbori)."
+  ]
+ ],
+ "eat": [
+  [
+   "도톤보리보다 신세카이·우메다 지하가 맛·가격 모두 낫습니다. 쿠시카쓰 한 꼬치 150~250엔.",
+   "Shinsekai and the Umeda basement beat Dotonbori on both price and quality; kushikatsu runs ¥150–250 a skewer."
+  ],
+  [
+   "한 끼는 오코노미야키 900~1,300엔, 타코야키 6개 500엔. 점심 세트가 저녁보다 30% 쌉니다.",
+   "Okonomiyaki is ¥900–1,300 and takoyaki ¥500 for six; lunch sets are 30% under dinner."
+  ],
+  [
+   "체인 판단: 스시로·쿠라초밥 120~180엔, 이치란 라멘 1,200엔(관광가). 현지 체인 '카마타루' 600엔대가 가성비.",
+   "Chains: Sushiro and Kura at ¥120–180 a plate are fine; Ichiran at ¥1,200 is tourist-priced, while local chain Kamatakaru is around ¥600."
+  ],
+  [
+   "아침은 우메다 지하 '한큐 브런치' 또는 편의점. 커피는 도토루 250엔.",
+   "Breakfast: Hankyu Umeda basement or a convenience store; coffee at Doutor ¥250."
+  ]
+ ],
+ "photo": [
+  [
+   "우메다 스카이빌딩 공중정원 1,500엔, 18시 이후 야경. 아베노 하루카스 300 1,800엔은 더 높지만 실내.",
+   "Umeda Sky Building's rooftop garden is ¥1,500 and best after 18:00; Abeno Harukas 300 is ¥1,800, higher but indoors."
+  ],
+  [
+   "나카노시마 공원·텐만구 다리는 무료. 4월 벚꽃, 12월 일루미네이션 시즌이 좋습니다.",
+   "Nakanoshima Park and Tenmangu bridge are free — cherry blossom in April, illuminations in December."
+  ],
+  [
+   "도톤보리 글리코 간판은 글리코 앞 다리에서. 밤 20시 이후 사람이 가장 많으니 19시 이전 촬영.",
+   "The Glico sign is shot from the bridge in front of it; crowds peak after 20:00, so go before 19:00."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 오사카성(600엔) → 구로몬시장 점심 → 도톤보리 산책. 4시간.",
+   "Half day: Osaka Castle (¥600) → lunch at Kuromon market → walk Dotonbori. Four hours."
+  ],
+  [
+   "하루: 아침 우메다 → 오사카성 → 신세카이 → 저녁 도톤보리. 교통은 지하철 1일권 800엔.",
+   "Full day: Umeda in the morning → Osaka Castle → Shinsekai → Dotonbori at night; a subway day pass is ¥800."
+  ],
+  [
+   "비 오는 날: 교토 30분(한큐 400엔)으로 이동해 사찰·니시키 시장. 오사카는 우메다 지하가 전부 연결.",
+   "Rainy day: Kyoto is 30 minutes away (Hankyu ¥400) for temples and Nishiki market; in Osaka the Umeda underground is fully connected."
+  ]
  ]
 }

@@ -1,28 +1,227 @@
 {
  "stay": [
-  ["구시가지·말라스트라나: 관광 도보권, 밤 시끄러움", "Old Town and Malá Strana: walk to sights, noisy at night"],
-  ["비노흐라디·카를린: 현지 물가·교통 편리, 조용", "Vinohrady and Karlín: local prices, easy transport, quiet"],
-  ["프라하성 아래는 언덕·계단 많음 — 캐리어 주의", "Below the castle means hills and stairs — tough with a suitcase"]
+  [
+   "구시가지·말라스트라나: 관광 도보권, 밤 시끄러움",
+   "Old Town and Malá Strana: walk to sights, noisy at night"
+  ],
+  [
+   "비노흐라디·카를린: 현지 물가·교통 편리, 조용",
+   "Vinohrady and Karlín: local prices, easy transport, quiet"
+  ],
+  [
+   "프라하성 아래는 언덕·계단 많음 — 캐리어 주의",
+   "Below the castle means hills and stairs — tough with a suitcase"
+  ]
  ],
  "night": [
-  ["구시가지 광장·두칼니 거리(맥주 45~70 CZK), 관광지 가격 2배", "Old Town Square and Dlouhá (beer 45–70 CZK); tourist streets double"],
-  ["지즈코프·비노흐라디 로컬 펍이 절반 가격", "Žižkov and Vinohrady pubs are half the price"],
-  ["블랙라이트 연극·성당 클래식 공연 500~900 CZK", "Black-light theatre and church concerts 500–900 CZK"]
+  [
+   "구시가지 광장·두칼니 거리(맥주 45~70 CZK), 관광지 가격 2배",
+   "Old Town Square and Dlouhá (beer 45–70 CZK); tourist streets double"
+  ],
+  [
+   "지즈코프·비노흐라디 로컬 펍이 절반 가격",
+   "Žižkov and Vinohrady pubs are half the price"
+  ],
+  [
+   "블랙라이트 연극·성당 클래식 공연 500~900 CZK",
+   "Black-light theatre and church concerts 500–900 CZK"
+  ]
  ],
  "shop": [
-  ["바츨라프 광장: 기념품, 가격 높음", "Wenceslas Square for gifts at tourist prices"],
-  ["나 프리코페·팔라디움: 정찰제 쇼핑몰", "Na Příkopě and Palladium for fixed-price shopping"],
-  ["프라하 패션 아레나(버스 30분): 아울렛", "Prague Fashion Arena (30 min by bus) for outlets"],
-  ["보헤미안 유리·가넷은 전문점이 정품 보증", "Buy Bohemian glass and garnet at specialist shops"]
+  [
+   "바츨라프 광장: 기념품, 가격 높음",
+   "Wenceslas Square for gifts at tourist prices"
+  ],
+  [
+   "나 프리코페·팔라디움: 정찰제 쇼핑몰",
+   "Na Příkopě and Palladium for fixed-price shopping"
+  ],
+  [
+   "프라하 패션 아레나(버스 30분): 아울렛",
+   "Prague Fashion Arena (30 min by bus) for outlets"
+  ],
+  [
+   "보헤미안 유리·가넷은 전문점이 정품 보증",
+   "Buy Bohemian glass and garnet at specialist shops"
+  ]
  ],
  "sale": [
-  ["1월·7월 정기 세일, 12월 크리스마스 마켓", "January and July sales; Christmas markets in December"]
+  [
+   "1월·7월 정기 세일, 12월 크리스마스 마켓",
+   "January and July sales; Christmas markets in December"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 300~500 CZK, eSIM 사전 설치 가능", "Airport SIM 300–500 CZK; eSIM also works"],"link":"airalo"},
-  {"ico":"🎟️","t":["프라하성","Prague Castle"],"b":["회랑권 250~450 CZK, 성당 본당은 무료 구역. 오전 9시 전이 한산", "Circuit tickets 250–450 CZK; the cathedral nave has a free area — go before 09:00"],"link":"se3"},
-  {"ico":"🚌","t":["공항→시내","Airport to city"],"b":["119번 버스 100 CZK→메트로, 또는 공항 익스프레스 200 CZK. 택시 500~700 CZK", "Bus 119 for 100 CZK plus metro, or the AE bus at 200; taxi 500–700 CZK"]},
-  {"ico":"💵","t":["환전","Exchange"],"b":["'0% 수수료' 환전소는 환율이 나쁨 — 은행·ATM 이용. 유로 거스름돈 주의", "'0% commission' offices give poor rates — use banks or ATMs, and refuse euro change"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["천문시계 전망대는 일몰 1시간 전 마감, 유대인 지구는 토요일 휴무", "The clock-tower deck closes an hour before sunset; the Jewish quarter shuts Saturdays"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 300~500 CZK, eSIM 사전 설치 가능",
+    "Airport SIM 300–500 CZK; eSIM also works"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "프라하성",
+    "Prague Castle"
+   ],
+   "b": [
+    "회랑권 250~450 CZK, 성당 본당은 무료 구역. 오전 9시 전이 한산",
+    "Circuit tickets 250–450 CZK; the cathedral nave has a free area — go before 09:00"
+   ],
+   "link": "se3"
+  },
+  {
+   "ico": "🚌",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "119번 버스 100 CZK→메트로, 또는 공항 익스프레스 200 CZK. 택시 500~700 CZK",
+    "Bus 119 for 100 CZK plus metro, or the AE bus at 200; taxi 500–700 CZK"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "환전",
+    "Exchange"
+   ],
+   "b": [
+    "'0% 수수료' 환전소는 환율이 나쁨 — 은행·ATM 이용. 유로 거스름돈 주의",
+    "'0% commission' offices give poor rates — use banks or ATMs, and refuse euro change"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "천문시계 전망대는 일몰 1시간 전 마감, 유대인 지구는 토요일 휴무",
+    "The clock-tower deck closes an hour before sunset; the Jewish quarter shuts Saturdays"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "솅겐 무비자 90일. ETIAS 미시행, EES 2026-04 시행.",
+   "Schengen visa-free 90 days. ETIAS not operating; EES live since April 2026."
+  ],
+  [
+   "체코는 유로 미사용 — CZK 필요. 시내 '0% 수수료' 환전소는 실제 환율이 나쁩니다. ATM·은행 이용.",
+   "Czechia uses CZK, not euros; '0% commission' exchanges give poor rates — use an ATM or bank."
+  ],
+  [
+   "220V, C/E형. 6~8월 20~28℃, 겨울 -3~3℃. 프라하 관광세 1박 약 50CZK.",
+   "220V type C/E. 20–28°C June–August, -3–3°C in winter; Prague's city tax is about 50 CZK a night."
+  ],
+  [
+   "관광지 환전·택시 바가지가 유명합니다. Bolt 앱이 택시보다 30% 쌉니다.",
+   "Tourist-area exchange and taxi overcharging are notorious; Bolt is 30% under street taxis."
+  ]
+ ],
+ "emergency": [
+  [
+   "통합 112 · 구급 155 · 경찰 158.",
+   "112 unified · ambulance 155 · police 158."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주체코 한국대사관(프라하).",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in Prague."
+  ],
+  [
+   "Motol 대학병원, Na Homolce — 외국인 응급 진료.",
+   "Motol University Hospital and Na Homolce treat foreign emergencies."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT 21% 환급: 같은 매장 2,001CZK 이상, 여권, 3개월 내 반출. 공항 세관 도장 후 환급.",
+   "21% VAT refund: 2,001 CZK+ per store, passport, goods out within 3 months; customs stamp then refund."
+  ],
+  [
+   "프라하 공항은 환급 창구가 작아 3시간 전 도착 권장.",
+   "Prague's refund desk is small — arrive 3 hours early."
+  ],
+  [
+   "공항 3시간 전. 시내→공항 버스 119번+지하철 40CZK.",
+   "Arrive 3 hours early; bus 119 plus metro costs 40 CZK from town."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 체코 맥주는 위탁 20kg 한도 확인.",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; keep Czech beer within the 20 kg checked limit."
+  ]
+ ],
+ "arrive": [
+  [
+   "바츨라프 하벨공항: 119번 버스+지하철 40CZK(45분), 공항 익스프레스 100CZK, 택시 600~800CZK.",
+   "Václav Havel Airport: bus 119 plus metro 40 CZK (45 min), Airport Express 100, taxi 600–800."
+  ],
+  [
+   "심야는 공항버스 910 야간노선 또는 볼트 500CZK 선. 택시 호객은 2배.",
+   "At night take night bus 910 or Bolt for about 500 CZK; street taxis double it."
+  ],
+  [
+   "eSIM 또는 공항 SIM(300~500CZK). 24시간권 120CZK, 3일권 330CZK.",
+   "Use an eSIM or airport SIM (300–500 CZK); a 24-hour pass is 120, three days 330."
+  ],
+  [
+   "환전소 '0% 수수료'는 환율이 나쁩니다 — ATM 또는 은행. 광장 환전은 피하세요.",
+   "'0% commission' exchanges give bad rates — use an ATM or bank, and avoid the square."
+  ]
+ ],
+ "eat": [
+  [
+   "주지코프·빈오흐라디 펍이 구시가지의 절반. 굴라시 200~280CZK, 맥주 0.5L 60~90.",
+   "Žižkov and Vinohrady pubs are half of Old Town: goulash 200–280 CZK, beer 0.5 L at 60–90."
+  ],
+  [
+   "한 끼는 스비치코바 220CZK, 트르들로 60~90(관광지 150). 하블라스카 시장이 저렴.",
+   "A meal is svíčková at 220 CZK; trdelník 60–90 (150 tourist); Havelské market is cheaper."
+  ],
+  [
+   "체인 판단: 로칼·코젤 로클 스타일 체인 펍이 정찰·품질 안정. 관광지 광장 식당은 2배.",
+   "Chains: Lokál-style pub chains are fixed-price and reliable; square-side restaurants double it."
+  ],
+  [
+   "아침은 빵+햄 60CZK 또는 카페 세트 120. 커피 60~90CZK.",
+   "Breakfast: bread and ham for 60 CZK or a cafe set at 120; coffee 60–90."
+  ]
+ ],
+ "photo": [
+  [
+   "카를교는 새벽 6~7시가 인적 없이 최고. 낮에는 사실상 사진 불가 수준.",
+   "Charles Bridge is empty and photogenic at 06:00–07:00; by day it is almost impossible to shoot."
+  ],
+  [
+   "레트나 공원은 무료 — 블타바 강과 다리들이 한 장에. 일몰 30분 전.",
+   "Letná Park is free — the Vltava and its bridges in one frame, 30 minutes before sunset."
+  ],
+  [
+   "페트르진 전망대 210CZK 또는 도보 무료. 프라하성 야경은 21시 이후.",
+   "Petřín's lookout is 210 CZK or free on foot; Prague Castle is lit after 21:00."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 구시가지 광장 → 천문시계 → 카를교 → 말라스트라나. 4시간.",
+   "Half day: Old Town Square → Astronomical Clock → Charles Bridge → Malá Strana. Four hours."
+  ],
+  [
+   "하루: 프라하성(250CZK) → 성 비투스 대성당 → 황금소로 → 저녁 강변.",
+   "Full day: Prague Castle (250 CZK) → St Vitus → Golden Lane → riverside at night."
+  ],
+  [
+   "비 오는 날: 국립박물관·유대인 지구·카페. 프라하성은 실내 비중이 높아 비 와도 가능.",
+   "Rainy day: the National Museum, Jewish Quarter or cafés; Prague Castle is mostly indoors."
+  ]
  ]
 }

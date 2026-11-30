@@ -1,27 +1,223 @@
 {
  "stay": [
-  ["센트룸(운하 지대): 관광·도보 이동 최고, 가격 높고 좁음", "Centrum canal belt: walk everywhere, pricey and narrow"],
-  ["요르단·데 피프: 조용한 골목·카페, 현지 분위기", "Jordaan and De Pijp: quiet lanes and cafes, local feel"],
-  ["노르트·오스트: 가성비, 페리·트램으로 이동", "Noord and Oost: value stays, reachable by ferry or tram"]
+  [
+   "센트룸(운하 지대): 관광·도보 이동 최고, 가격 높고 좁음",
+   "Centrum canal belt: walk everywhere, pricey and narrow"
+  ],
+  [
+   "요르단·데 피프: 조용한 골목·카페, 현지 분위기",
+   "Jordaan and De Pijp: quiet lanes and cafes, local feel"
+  ],
+  [
+   "노르트·오스트: 가성비, 페리·트램으로 이동",
+   "Noord and Oost: value stays, reachable by ferry or tram"
+  ]
  ],
  "night": [
-  ["레이드세플레인·레멜란드 광장: 바·클럽 밀집, 자전거 도로 조심", "Leidseplein and Rembrandtplein for bars and clubs — watch the bike lanes"],
-  ["요르단 브라운 카페(맥주 5~8유로), 1시 전후 마감", "Jordaan brown cafes (beer €5–8) close around 01:00"],
-  ["운하변 밤 산책은 조명 좋은 구간 위주", "At night stay on lit canal stretches"]
+  [
+   "레이드세플레인·레멜란드 광장: 바·클럽 밀집, 자전거 도로 조심",
+   "Leidseplein and Rembrandtplein for bars and clubs — watch the bike lanes"
+  ],
+  [
+   "요르단 브라운 카페(맥주 5~8유로), 1시 전후 마감",
+   "Jordaan brown cafes (beer €5–8) close around 01:00"
+  ],
+  [
+   "운하변 밤 산책은 조명 좋은 구간 위주",
+   "At night stay on lit canal stretches"
+  ]
  ],
  "shop": [
-  ["칼버스트라트·하렘머: 패션·빈티지", "Kalverstraat and Haarlemmerstraat for fashion and vintage"],
-  ["바타비아 스타드(기차 1시간): 아울렛", "Batavia Stad (1 hour by train) for outlets"],
-  ["알버트 카위프 마켓(월~토): 치즈·기념품, 토요일 붐빔", "Albert Cuyp market (Mon–Sat) for cheese and gifts"]
+  [
+   "칼버스트라트·하렘머: 패션·빈티지",
+   "Kalverstraat and Haarlemmerstraat for fashion and vintage"
+  ],
+  [
+   "바타비아 스타드(기차 1시간): 아울렛",
+   "Batavia Stad (1 hour by train) for outlets"
+  ],
+  [
+   "알버트 카위프 마켓(월~토): 치즈·기념품, 토요일 붐빔",
+   "Albert Cuyp market (Mon–Sat) for cheese and gifts"
+  ]
  ],
  "sale": [
-  ["1월·7월 정기 세일, 4월 킹스데이 전후", "January and July sales; around King's Day in April"]
+  [
+   "1월·7월 정기 세일, 4월 킹스데이 전후",
+   "January and July sales; around King's Day in April"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 15~25유로, eSIM 사전 설치 가능", "Airport SIM €15–25; eSIM also works"],"link":"airalo"},
-  {"ico":"🎟️","t":["미술관","Museums"],"b":["국립미술관 25유로, 반 고흐 24유로 — 시간 지정 예약. 안네 프랑크는 2주 전 오픈", "Rijksmuseum €25, Van Gogh €24 — timed booking; Anne Frank tickets open two weeks ahead"],"link":"se3"},
-  {"ico":"🚆","t":["공항→시내","Airport to city"],"b":["스키폴 기차 5.6유로(17분), 버스 6.5유로. 택시 40~50유로", "Schiphol train €5.6 (17 min), bus €6.5; taxi €40–50"]},
-  {"ico":"🚲","t":["자전거","Bikes"],"b":["자전거 도로에 서 있으면 위험 — 빨간 길은 자전거 전용. 렌탈 12~20유로/일", "Never stand in the red bike lanes; rentals €12–20 a day"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["슈퍼마켓 20~22시 마감, 일요일 12시 이후 단축 영업", "Supermarkets close 20:00–22:00 and open late Sundays"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 15~25유로, eSIM 사전 설치 가능",
+    "Airport SIM €15–25; eSIM also works"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "미술관",
+    "Museums"
+   ],
+   "b": [
+    "국립미술관 25유로, 반 고흐 24유로 — 시간 지정 예약. 안네 프랑크는 2주 전 오픈",
+    "Rijksmuseum €25, Van Gogh €24 — timed booking; Anne Frank tickets open two weeks ahead"
+   ],
+   "link": "se3"
+  },
+  {
+   "ico": "🚆",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "스키폴 기차 5.6유로(17분), 버스 6.5유로. 택시 40~50유로",
+    "Schiphol train €5.6 (17 min), bus €6.5; taxi €40–50"
+   ]
+  },
+  {
+   "ico": "🚲",
+   "t": [
+    "자전거",
+    "Bikes"
+   ],
+   "b": [
+    "자전거 도로에 서 있으면 위험 — 빨간 길은 자전거 전용. 렌탈 12~20유로/일",
+    "Never stand in the red bike lanes; rentals €12–20 a day"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "슈퍼마켓 20~22시 마감, 일요일 12시 이후 단축 영업",
+    "Supermarkets close 20:00–22:00 and open late Sundays"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "솅겐 무비자 90일, 여권 3개월 이상. ETIAS 미시행, EES 2026-04 시행.",
+   "Schengen visa-free 90 days, passport valid 3 months beyond stay. ETIAS not operating; EES live since April 2026."
+  ],
+  [
+   "암스테르담 관광세가 유럽 최고 수준 — 1박 €12~15 별도. 숙소 요금에 포함 여부 확인.",
+   "Amsterdam's tourist tax is among Europe's highest at €12–15 a night; check whether it is already in the room rate."
+  ],
+  [
+   "220V, C/F형. 7~8월 20~25℃, 겨울 2~7℃·비 많음. 자전거 도로에 절대 서지 마세요.",
+   "220V type C/F. 20–25°C in July–August, 2–7°C and wet in winter; never stand in a bike lane."
+  ],
+  [
+   "'coffeeshop'은 대마 판매점, 커피는 'café'. 마트는 알버트 하인.",
+   "A coffeeshop sells cannabis — coffee is at a café; Albert Heijn is the supermarket."
+  ]
+ ],
+ "emergency": [
+  [
+   "통합 112. 비응급은 huisartsenpost(야간 의사).",
+   "112 unified; for non-emergency use the huisartsenpost (out-of-hours GP)."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주네덜란드 한국대사관(헤이그).",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in The Hague."
+  ],
+  [
+   "OLVG 병원, Amsterdam UMC — 외국인 응급 진료.",
+   "OLVG and Amsterdam UMC treat foreign emergencies."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT 21% 환급: 같은 매장 50유로 이상, 여권, 3개월 내 반출. 스키폴 환급 데스크에서 수령.",
+   "21% VAT refund: €50+ per store, passport, goods out within 3 months; collect at the Schiphol refund desk."
+  ],
+  [
+   "스키폴은 보안 후 환급 데스크가 있습니다. 물품은 위탁 전 세관 확인.",
+   "Schiphol's refund desk is after security; customs may inspect goods before baggage drop."
+  ],
+  [
+   "공항 3시간 전. 스키폴 보안 대기가 길어 2시간 30분 잡으세요.",
+   "Arrive 3 hours early; Schiphol security queues are long — allow 2.5 hours."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 치즈는 검역 신고.",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; declare cheese."
+  ]
+ ],
+ "arrive": [
+  [
+   "스키폴: 기차 6.6유로(17분, 24시간) → 중앙역. 공항 택시 40~50유로.",
+   "Schiphol: train €6.6 (17 min, around the clock) to Centraal; airport taxi €40–50."
+  ],
+  [
+   "심야 도착도 기차가 1시간 간격으로 다닙니다 — 네덜란드는 야간 열차가 강합니다.",
+   "Trains run hourly even at night — the Netherlands has strong night rail."
+  ],
+  [
+   "eSIM 또는 공항 SIM(10~20유로). GVB 1일권 9유로, 3일 21유로, 자전거 1일 12유로.",
+   "Use an eSIM or airport SIM (€10–20); GVB day pass €9, three days €21, bike rental €12 a day."
+  ],
+  [
+   "자전거 도로에 서 있으면 진짜로 칩니다 — 빨간 아스팔트는 보도가 아닙니다.",
+   "Standing in a bike lane really does get you hit — red asphalt is not a pavement."
+  ]
+ ],
+ "eat": [
+  [
+   "알버트 카위프 시장이 관광지보다 30% 쌉니다. 스트룹와플 2유로(관광지 5), 청어 4유로.",
+   "Albert Cuyp market is 30% under tourist shops: stroopwafels €2 (€5 tourist) and herring €4."
+  ],
+  [
+   "한 끼는 인도네시아 라이스타펠 15~20유로, 감자튀김 4유로, 브라운 카페 스낵 6~9유로.",
+   "A meal is rijsttafel at €15–20, fries €4, or brown-cafe snacks €6–9."
+  ],
+  [
+   "체인 판단: FEBO 자동판매기 크로켓 2~3유로 — 값·속도 최고, 맛은 평타. 알버트 하인 샌드위치 3유로.",
+   "Chains: FEBO's wall-mounted croquettes at €2–3 are fast and cheap with average taste; Albert Heijn sandwiches €3."
+  ],
+  [
+   "아침은 알버트 하인 빵+치즈 4유로. 커피는 카페 2.5~3.5유로(커피숍 아님).",
+   "Breakfast: Albert Heijn bread and cheese €4; coffee at a café €2.5–3.5 (not a coffeeshop)."
+  ]
+ ],
+ "photo": [
+  [
+   "운하 벨트(헤렌그라흐트)는 무료 — 21~22시 여름 블루아워, 다리 위가 최적.",
+   "The canal belt is free — blue hour 21:00–22:00 in summer, best from a bridge."
+  ],
+  [
+   "A'DAM 전망대 16.5유로(스윙 별도). 무료 대안은 NDSM 부두와 센트럴역 북쪽 페리.",
+   "A'DAM Lookout is €16.5 (swing extra); the NDSM wharf and the free ferry north of Centraal are alternatives."
+  ],
+  [
+   "국립미술관 정원·뮤지엄플레인은 무료, 봄 튤립 시즌(4월) 최적.",
+   "The Rijksmuseum gardens and Museumplein are free; April tulips are the best season."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 국립미술관 → 반 고흐 → 뮤지엄플레인 → 운하 산책. 4시간.",
+   "Half day: Rijksmuseum → Van Gogh → Museumplein → canal walk. Four hours."
+  ],
+  [
+   "하루: 요르단 → 안네 프랑크의 집(예약) → 아홉 개의 작은 거리 → 저녁 홍등가 외곽.",
+   "Full day: Jordaan → Anne Frank House (booked) → Nine Streets → evening outside the Red Light District."
+  ],
+  [
+   "비 오는 날: 미술관·쇼핑 아홉 개의 작은 거리·카페. 자전거 대신 트램.",
+   "Rainy day: museums, the Nine Streets and cafés; tram instead of bike."
+  ]
  ]
 }

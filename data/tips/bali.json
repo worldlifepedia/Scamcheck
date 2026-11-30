@@ -1,28 +1,222 @@
 {
  "stay": [
-  ["스미냑·창구: 카페·비치클럽, 젊은 여행자에게 최적", "Seminyak and Canggu: cafes and beach clubs, best for younger travellers"],
-  ["우붓: 논·요가·조용함, 시내까지 차로 1시간", "Ubud: rice fields and yoga, an hour from the airport"],
-  ["쿠타·레기안: 저렴하지만 붐비고 호객 많음", "Kuta and Legian: cheap but crowded with touts"]
+  [
+   "스미냑·창구: 카페·비치클럽, 젊은 여행자에게 최적",
+   "Seminyak and Canggu: cafes and beach clubs, best for younger travellers"
+  ],
+  [
+   "우붓: 논·요가·조용함, 시내까지 차로 1시간",
+   "Ubud: rice fields and yoga, an hour from the airport"
+  ],
+  [
+   "쿠타·레기안: 저렴하지만 붐비고 호객 많음",
+   "Kuta and Legian: cheap but crowded with touts"
+  ]
  ],
  "night": [
-  ["스미냑 비치클럽(선셋 17:30~18:30), 최소 주문 확인", "Seminyak beach clubs at sunset 17:30–18:30; check the minimum spend"],
-  ["짐바란 해산물은 무게·조리비 먼저 협의", "Jimbaran seafood: agree weight and cooking fee first"],
-  ["쿠타 밤거리는 오토바이 날치기 주의", "Kuta's night streets have motorbike snatch thefts"]
+  [
+   "스미냑 비치클럽(선셋 17:30~18:30), 최소 주문 확인",
+   "Seminyak beach clubs at sunset 17:30–18:30; check the minimum spend"
+  ],
+  [
+   "짐바란 해산물은 무게·조리비 먼저 협의",
+   "Jimbaran seafood: agree weight and cooking fee first"
+  ],
+  [
+   "쿠타 밤거리는 오토바이 날치기 주의",
+   "Kuta's night streets have motorbike snatch thefts"
+  ]
  ],
  "shop": [
-  ["우붓 시장: 사롱·목각, 오전이 덜 붐빔", "Ubud market for sarongs and carvings, quieter in the morning"],
-  ["스미냑 빌리지·비치워크: 정찰제·현대적", "Seminyak Village and Beachwalk: fixed prices, modern"],
-  ["아울렛: 발리 컬렉션? 아니고 '발리 갈레리아'가 기념품에 무난", "For gifts, Bali Galeria is the easiest one-stop shop"],
-  ["면세점은 공항 DFS — 시내보다 비쌈", "Airport DFS duty-free costs more than town"]
+  [
+   "우붓 시장: 사롱·목각, 오전이 덜 붐빔",
+   "Ubud market for sarongs and carvings, quieter in the morning"
+  ],
+  [
+   "스미냑 빌리지·비치워크: 정찰제·현대적",
+   "Seminyak Village and Beachwalk: fixed prices, modern"
+  ],
+  [
+   "아울렛: 발리 컬렉션? 아니고 '발리 갈레리아'가 기념품에 무난",
+   "For gifts, Bali Galeria is the easiest one-stop shop"
+  ],
+  [
+   "면세점은 공항 DFS — 시내보다 비쌈",
+   "Airport DFS duty-free costs more than town"
+  ]
  ],
  "sale": [
-  ["6~8월·12월~1월 세일, 11.11 온라인", "June–August and December–January sales, 11.11 online"]
+  [
+   "6~8월·12월~1월 세일, 11.11 온라인",
+   "June–August and December–January sales, 11.11 online"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 150,000~300,000루피아. eSIM 사전 설치가 편함", "Airport SIM 150,000–300,000 IDR; a pre-installed eSIM is easier"],"link":"airalo"},
-  {"ico":"🛂","t":["관광세·비자","Levy and visa"],"b":["관광세 150,000루피아를 Love Bali에서 미리 납부, e-VOA 500,000루피아", "Pay the IDR 150,000 levy on Love Bali and the IDR 500,000 e-VOA in advance"]},
-  {"ico":"🛵","t":["이동","Getting around"],"b":["스쿠터 70,000~120,000루피아/일, 국제면허 필요. 그랩은 일부 지역 진입 제한", "Scooters IDR 70,000–120,000 a day with an international licence; Grab is barred from some areas"]},
-  {"ico":"💵","t":["환전·현금","Money"],"b":["공항보다 시내 공인 환전소가 3~5% 유리. ATM은 은행 안쪽 기기 사용", "Authorised town exchangers beat the airport by 3–5%; use ATMs inside banks"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["사원은 사롱 착용 필수(대여 10,000~20,000루피아). 울루와투 원숭이는 소지품 조심", "Temples require a sarong (rental 10,000–20,000 IDR); watch belongings at Uluwatu"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 150,000~300,000루피아. eSIM 사전 설치가 편함",
+    "Airport SIM 150,000–300,000 IDR; a pre-installed eSIM is easier"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🛂",
+   "t": [
+    "관광세·비자",
+    "Levy and visa"
+   ],
+   "b": [
+    "관광세 150,000루피아를 Love Bali에서 미리 납부, e-VOA 500,000루피아",
+    "Pay the IDR 150,000 levy on Love Bali and the IDR 500,000 e-VOA in advance"
+   ]
+  },
+  {
+   "ico": "🛵",
+   "t": [
+    "이동",
+    "Getting around"
+   ],
+   "b": [
+    "스쿠터 70,000~120,000루피아/일, 국제면허 필요. 그랩은 일부 지역 진입 제한",
+    "Scooters IDR 70,000–120,000 a day with an international licence; Grab is barred from some areas"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "환전·현금",
+    "Money"
+   ],
+   "b": [
+    "공항보다 시내 공인 환전소가 3~5% 유리. ATM은 은행 안쪽 기기 사용",
+    "Authorised town exchangers beat the airport by 3–5%; use ATMs inside banks"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "사원은 사롱 착용 필수(대여 10,000~20,000루피아). 울루와투 원숭이는 소지품 조심",
+    "Temples require a sarong (rental 10,000–20,000 IDR); watch belongings at Uluwatu"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "한국 여권은 e-VOA 필요: evisa.imigrasi.gov.id 에서 500,000루피아(약 $32), 30일·1회 연장. 도착비자 창구도 가능.",
+   "Koreans need an e-VOA: IDR 500,000 (about US$32) at evisa.imigrasi.gov.id, 30 days, extendable once; visa-on-arrival desks also work."
+  ],
+  [
+   "발리 관광세 150,000루피아를 lovebali.baliprov.go.id 또는 Love Bali 앱에서 사전 납부 — 바우처 저장.",
+   "Bali levy IDR 150,000, prepay at lovebali.baliprov.go.id or the Love Bali app and keep the voucher."
+  ],
+  [
+   "입국카드+세관신고는 allindonesia.imigrasi.gov.id 에서 무료(통합). 220V, C/F형.",
+   "Arrival card plus customs is one free form at allindonesia.imigrasi.gov.id. 220V type C/F."
+  ],
+  [
+   "연중 26~32℃, 11~3월 우기. 자외선이 강해 자외선차단제·모기 기피제 필수.",
+   "26–32°C all year, rainy November–March; sunscreen and mosquito repellent are essentials."
+  ]
+ ],
+ "emergency": [
+  [
+   "경찰 110 · 구급 118. 발리 관광경찰 (0361) 754599.",
+   "Police 110 · ambulance 118; Bali tourist police (0361) 754599."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주인도네시아 한국대사관(자카르타)·발리 분관.",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in Jakarta with a Bali office."
+  ],
+  [
+   "BIMC 병원(쿠타·누사두아), 실로암 병원(자카르타) — 외국인 응급 대응.",
+   "BIMC Hospital (Kuta, Nusa Dua) and Siloam (Jakarta) handle foreign emergencies."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT 11% 환급: 같은 매장 500,000루피아 이상, 여권 제시. 공항 환급 카운터에서 1회 5,000,000루피아 한도.",
+   "11% VAT refund: IDR 500,000+ per store with passport; the airport counter caps one refund at IDR 5,000,000."
+  ],
+  [
+   "발리 출국은 응우라라이 공항 — 국제선 3시간 전. 저녁 출발편은 보안 대기가 깁니다.",
+   "Bali departs from Ngurah Rai — 3 hours before an international flight; evening departures queue long at security."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 커피·향신료는 1kg 이내 권장.",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; keep coffee and spices under 1 kg."
+  ]
+ ],
+ "arrive": [
+  [
+   "응우라라이공항: 그랩·고젝 150,000~250,000루피아(공항 밖 픽업존), 공항 택시 300,000+. 쿠타 20분, 우붓 1시간 30분.",
+   "Ngurah Rai: Grab and Gojek IDR 150,000–250,000 from the pickup zone outside, airport taxi 300,000+; Kuta 20 minutes, Ubud 1.5 hours."
+  ],
+  [
+   "심야 도착이면 우붓 이동은 피하고 쿠타·스미냑에서 1박 — 밤 길은 좁고 오토바이 사고가 잦습니다.",
+   "If you land late, sleep in Kuta or Seminyak rather than pushing to Ubud — the roads are narrow and motorbike accidents are common at night."
+  ],
+  [
+   "공항 SIM 150,000~300,000루피아, eSIM 권장. 환전은 공항보다 시내 공인 환전소(PT. 표기)가 3~5% 유리.",
+   "Airport SIMs are IDR 150,000–300,000; an eSIM is easier. Exchange in town at authorised counters (marked PT.) for 3–5% better rates."
+  ],
+  [
+   "발리 관광세 150,000루피아를 사전 납부하고 바우처를 저장하세요 — 공항에서 확인 요구가 있습니다.",
+   "Pay the IDR 150,000 Bali levy beforehand and save the voucher; it is checked at the airport."
+  ]
+ ],
+ "eat": [
+  [
+   "우붓 '와룽' 골목과 짜앙구 와룽이 25,000~45,000루피아. 관광지 레스토랑은 90,000+.",
+   "Warungs in Ubud and Canggu charge IDR 25,000–45,000; tourist restaurants start at 90,000."
+  ],
+  [
+   "한 끼는 나시고렝 30,000루피아, 바비굴링 45,000. 짐바란 해산물은 무게 확인 후.",
+   "Nasi goreng is IDR 30,000 and babi guling 45,000; at Jimbaran seafood confirm the weight first."
+  ],
+  [
+   "체인 판단: 발리에는 대형 체인이 적어 와룽이 곧 로컬. 관광지 카페(리볼버 등)는 80,000+지만 위생 안정.",
+   "Chains are rare in Bali, so warungs are the local standard; tourist cafes like Revolver charge 80,000+ but are reliably clean."
+  ],
+  [
+   "아침은 와룽 나시캄푸르 25,000루피아 또는 빌라 조식. 커피는 코피 발리 25,000.",
+   "Breakfast: nasi campur at a warung for 25,000 or the villa breakfast; coffee is kopi Bali at 25,000."
+  ]
+ ],
+ "photo": [
+  [
+   "따나롯 사원은 일몰 17:30~18:30, 입장 75,000루피아. 사람 많은 앞쪽보다 서쪽 언덕이 덜 붐빕니다.",
+   "Tanah Lot at sunset (17:30–18:30) costs IDR 75,000; the western slope is quieter than the crowded front."
+  ],
+  [
+   "뜨갈랄랑 라이스테라스 50,000루피아(아침 8시 전 무료 분위기), 스윙은 별도 200,000+.",
+   "Tegallalang rice terraces are IDR 50,000 (calm before 08:00); the swings cost 200,000+ extra."
+  ],
+  [
+   "우붓 캄푸한 능선은 무료 — 06:00 일출이 최적. 케착 댄스는 19:00, 100,000루피아.",
+   "The Campuhan ridge walk in Ubud is free and best at 06:00 sunrise; Kecak dance at 19:00 is IDR 100,000."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 우붓 왕궁 → 우붓 시장 → 캄푸한 능선 → 스파. 4시간.",
+   "Half day: Ubud Palace → Ubud market → Campuhan ridge → spa. Four hours."
+  ],
+  [
+   "하루: 오전 뜨갈랄랑 → 점심 우붓 → 오후 성수 사원 → 저녁 짜앙구. 기사 포함 600,000~800,000루피아.",
+   "Full day: Tegallalang → Ubud lunch → Tirta Empul → Canggu at night; a driver costs 600,000–800,000."
+  ],
+  [
+   "비 오는 날: 우붓 미술관(ARMA)·스파·요가 스튜디오. 해변은 파도가 높아 수영 금지.",
+   "Rainy day: ARMA museum, a spa or a yoga studio in Ubud; the beaches get dangerous surf."
+  ]
  ]
 }

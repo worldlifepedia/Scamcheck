@@ -1,26 +1,211 @@
 {
  "stay": [
-  ["호안끼엠 호수 북쪽 구시가지: 관광·식당·맥주거리 도보권, 밤 시끄러움", "Old Quarter north of Hoan Kiem: walk to everything, noisy at night"],
-  ["타이호·바딘: 조용하고 현지 물가, 호수 산책 좋음", "Tay Ho and Ba Dinh: quiet, local prices, good lake walks"],
-  ["기찻길 카페 골목 숙소는 소음·안전 규정 확인", "Check noise and safety rules before staying by the train-street cafes"]
+  [
+   "호안끼엠 호수 북쪽 구시가지: 관광·식당·맥주거리 도보권, 밤 시끄러움",
+   "Old Quarter north of Hoan Kiem: walk to everything, noisy at night"
+  ],
+  [
+   "타이호·바딘: 조용하고 현지 물가, 호수 산책 좋음",
+   "Tay Ho and Ba Dinh: quiet, local prices, good lake walks"
+  ],
+  [
+   "기찻길 카페 골목 숙소는 소음·안전 규정 확인",
+   "Check noise and safety rules before staying by the train-street cafes"
+  ]
  ],
  "night": [
-  ["따히엔 맥주거리(맥주 15,000~25,000동), 호안끼엠 야시장은 금~일 저녁", "Ta Hien beer street (15,000–25,000 dong); Hoan Kiem night market Fri–Sun evenings"],
-  ["호안끼엠 수상인형극 100,000~200,000동 — 공연 1시간 전 매표", "Water puppet show 100,000–200,000 dong; buy an hour ahead"],
-  ["밤 호수 주변 구두닦이·기념품 호객은 값 3배", "Shoe-shine and souvenir touts around the lake charge triple at night"]
+  [
+   "따히엔 맥주거리(맥주 15,000~25,000동), 호안끼엠 야시장은 금~일 저녁",
+   "Ta Hien beer street (15,000–25,000 dong); Hoan Kiem night market Fri–Sun evenings"
+  ],
+  [
+   "호안끼엠 수상인형극 100,000~200,000동 — 공연 1시간 전 매표",
+   "Water puppet show 100,000–200,000 dong; buy an hour ahead"
+  ],
+  [
+   "밤 호수 주변 구두닦이·기념품 호객은 값 3배",
+   "Shoe-shine and souvenir touts around the lake charge triple at night"
+  ]
  ],
  "shop": [
-  ["동쑤언 시장: 건어물·커피·기념품, 흥정 필수", "Dong Xuan market for dried goods, coffee and gifts — bargain"],
-  ["항가이·항박: 실크·칠보 공예품, 정찰제 상점 위주", "Hang Gai and Hang Bac for silk and lacquer, mostly fixed prices"],
-  ["아울렛은 없음. 커피 원두는 전문 로스터리가 신선", "No outlets; buy beans from a specialist roaster"]
+  [
+   "동쑤언 시장: 건어물·커피·기념품, 흥정 필수",
+   "Dong Xuan market for dried goods, coffee and gifts — bargain"
+  ],
+  [
+   "항가이·항박: 실크·칠보 공예품, 정찰제 상점 위주",
+   "Hang Gai and Hang Bac for silk and lacquer, mostly fixed prices"
+  ],
+  [
+   "아울렛은 없음. 커피 원두는 전문 로스터리가 신선",
+   "No outlets; buy beans from a specialist roaster"
+  ]
  ],
  "sale": [
-  ["뗏 전후 1~2월 세일, 6~7월 여름 할인", "Tet sales Jan–Feb, summer sales June–July"]
+  [
+   "뗏 전후 1~2월 세일, 6~7월 여름 할인",
+   "Tet sales Jan–Feb, summer sales June–July"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 150,000~250,000동, eSIM 사전 설치가 편함", "Airport SIM 150,000–250,000 dong; an eSIM is handier"],"link":"airalo"},
-  {"ico":"🚕","t":["공항→시내","Airport to city"],"b":["공항 택시 35만~45만동, 86번 버스 45,000동. 그랩이 분쟁 적음", "Airport taxi 350–450k dong, bus 86 is 45,000; Grab avoids arguments"]},
-  {"ico":"💵","t":["환전·현금","Money"],"b":["시내 금은방 환율이 공항보다 유리. 카드 3% 붙는 곳 많음", "Gold-shop rates beat the airport; many places add 3% for cards"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["문묘·호치민 묘소는 정오에 닫았다 오후 재개장. 묘소는 월·금 휴무", "Temple of Literature and the mausoleum close at noon; the mausoleum is shut Mon and Fri"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 150,000~250,000동, eSIM 사전 설치가 편함",
+    "Airport SIM 150,000–250,000 dong; an eSIM is handier"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🚕",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "공항 택시 35만~45만동, 86번 버스 45,000동. 그랩이 분쟁 적음",
+    "Airport taxi 350–450k dong, bus 86 is 45,000; Grab avoids arguments"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "환전·현금",
+    "Money"
+   ],
+   "b": [
+    "시내 금은방 환율이 공항보다 유리. 카드 3% 붙는 곳 많음",
+    "Gold-shop rates beat the airport; many places add 3% for cards"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "문묘·호치민 묘소는 정오에 닫았다 오후 재개장. 묘소는 월·금 휴무",
+    "Temple of Literature and the mausoleum close at noon; the mausoleum is shut Mon and Fri"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "한국 여권 무비자 45일(2023-08 확대), 여권 잔여 6개월 이상. 45일 초과·재입국은 e-비자 필요.",
+   "Koreans get 45 days visa-free (since Aug 2023) with 6 months' passport validity; longer stays or re-entry need an e-visa."
+  ],
+  [
+   "e-비자: evisa.gov.vn 공식만 — 90일 단수 $25·복수 $50, 처리 3영업일. 대행 사이트가 2~3배 받습니다.",
+   "E-visa: evisa.gov.vn only — 90 days, US$25 single / $50 multiple, 3 working days. Agent sites charge 2–3×."
+  ],
+  [
+   "220V, A/C형. 연중 25~35℃, 북부는 12~2월 10~20℃까지 내려가 겨울 옷이 필요합니다.",
+   "220V type A/C. 25–35°C most of the year, but the north drops to 10–20°C December–February — bring a jacket."
+  ],
+  [
+   "달러 소액권이 유용(입국 팁·투어). 동은 시장·노점에서 현금, 호텔·몰은 카드.",
+   "Small US dollar notes help (tips, tours); dong is cash for markets and stalls, cards work at hotels and malls."
+  ]
+ ],
+ "emergency": [
+  [
+   "경찰 113 · 구급 115 · 소방 114. 관광지 경찰은 영어 가능.",
+   "Police 113 · ambulance 115 · fire 114; tourist-area police speak some English."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주베트남 한국대사관(하노이)·총영사관(호치민·다낭).",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in Hanoi and consulates in Ho Chi Minh City and Da Nang."
+  ],
+  [
+   "국제진료: 하노이 Vinmec·Family Medical Practice, 호치민 FV Hospital, 다낭 Family Medical Practice.",
+   "International clinics: Vinmec and Family Medical Practice (Hanoi), FV Hospital (HCMC), Family Medical Practice (Da Nang)."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT 10% 환급: 한 매장 2,000,000동 이상, 총 5,000,000동 이상, 여권 제시. 공항 세관 확인 후 환급 카운터.",
+   "10% VAT refund: 2,000,000 dong minimum per store, 5,000,000 total, passport required; customs first, then the refund counter."
+  ],
+  [
+   "환급률은 8.5% 선(수수료 차감). 영수증과 물품을 위탁 전에 보여줘야 합니다.",
+   "The effective refund is about 8.5% after fees; show receipts and goods before checking bags."
+  ],
+  [
+   "공항 3시간 전. 하노이 노이바이·호치민 떤선녓 모두 출국심사 30~50분.",
+   "Arrive 3 hours early; immigration at Noi Bai and Tan Son Nhat takes 30–50 minutes."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 베트남 커피·과일은 검역 신고 대상.",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; Vietnamese coffee and fruit must be declared."
+  ]
+ ],
+ "arrive": [
+  [
+   "노이바이공항: 그랩 350,000~450,000동(45분), 86번 버스 45,000동(60분). 공항 택시 호객 2배.",
+   "Noi Bai: Grab VND 350,000–450,000 (45 min) or bus 86 at 45,000 (60 min); airport touts double it."
+  ],
+  [
+   "심야 도착은 그랩만. 버스 86번은 22시 이후 끊깁니다.",
+   "Late arrivals are Grab only — bus 86 stops after 22:00."
+  ],
+  [
+   "공항 SIM 150,000~250,000동, eSIM 권장. 시내 환전은 항찌엔·금은방이 유리.",
+   "Airport SIMs are VND 150,000–250,000; an eSIM is easier, and town gold shops give better exchange than the airport."
+  ],
+  [
+   "구시가지 호텔은 골목 안이 많아 차가 못 들어갑니다 — 호텔에 픽업 지점을 물어두세요.",
+   "Old Quarter hotels often sit down alleys cars cannot enter — ask the hotel for a pickup point."
+  ]
+ ],
+ "eat": [
+  [
+   "구시가지 '포 자 쿠옹'·'분짜 후엉리엔'이 기준점. 1인 60,000~100,000동.",
+   "In the Old Quarter, Pho Gia Truyen and Bun Cha Huong Lien are the benchmarks at VND 60,000–100,000 a head."
+  ],
+  [
+   "호안끼엠 호수변은 관광가 — 한 블록 안쪽으로 들어가면 40% 쌉니다.",
+   "The Hoan Kiem lakefront is tourist-priced; one block inland is 40% cheaper."
+  ],
+  [
+   "체인 판단: 카페 콩·하이랜드 커피는 35,000~55,000동으로 위생 안정. 길거리 커피 15,000동은 맛 대비 최고.",
+   "Chains: Cong and Highlands at VND 35,000–55,000 are reliably clean; street coffee at 15,000 is the best value."
+  ],
+  [
+   "아침은 포 40,000동, 점심은 분짜. 에그커피는 35,000동.",
+   "Breakfast pho VND 40,000, lunch bun cha, and egg coffee at 35,000."
+  ]
+ ],
+ "photo": [
+  [
+   "호안끼엠 호수·응옥선 사원은 무료, 일몰 17:30. 주말엔 호수가 보행자 거리.",
+   "Hoan Kiem lake and Ngoc Son temple are free at 17:30 sunset; the lake becomes pedestrian-only at weekends."
+  ],
+  [
+   "롱비엔 다리(1902년 철교)는 무료 — 17:00~18:00 빛이 좋습니다. 기차 시간 확인.",
+   "Long Bien bridge (1902) is free and best 17:00–18:00; check train times."
+  ],
+  [
+   "카페 루프탑(바딘 광장 근처)에서 1잔 60,000동으로 호수 야경. 노이바이는 별도.",
+   "A rooftop cafe near Ba Dinh gives the lake at night for VND 60,000 a drink."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 호찌민 묘소(07:30~10:30) → 문묘(30,000동) → 구시가지 산책. 4시간.",
+   "Half day: Ho Chi Minh mausoleum (07:30–10:30) → Temple of Literature (30,000) → Old Quarter walk. Four hours."
+  ],
+  [
+   "하루: 호안끼엠 → 문묘 → 점심 분짜 → 오후 하롱베이 방면? 무리 — 하노이 시내+야시장이 낫습니다.",
+   "Full day: Hoan Kiem → Temple of Literature → bun cha lunch → Old Quarter night market; Halong is too far for a day."
+  ],
+  [
+   "비 오는 날: 베트남 민족학박물관(40,000동), 국립미술관, 카페 콩. 실내 3시간 코스.",
+   "Rainy day: Museum of Ethnology (40,000), the Fine Arts Museum, or Cong coffee — a three-hour indoor route."
+  ]
  ]
 }

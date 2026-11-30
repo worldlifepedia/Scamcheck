@@ -1,28 +1,227 @@
 {
  "stay": [
-  ["시먼·타이베이역: MRT 환승·야시장 접근 최고, 초행자 추천", "Ximen and Taipei Main: best MRT links and night markets, ideal first trip"],
-  ["중산·다안: 카페·조용한 골목, 숙소 가성비 좋음", "Zhongshan and Daan: cafes, quiet lanes, good value"],
-  ["신이(101)는 비싸지만 전망·쇼핑 최고", "Xinyi (101) is pricey but best for views and shopping"]
+  [
+   "시먼·타이베이역: MRT 환승·야시장 접근 최고, 초행자 추천",
+   "Ximen and Taipei Main: best MRT links and night markets, ideal first trip"
+  ],
+  [
+   "중산·다안: 카페·조용한 골목, 숙소 가성비 좋음",
+   "Zhongshan and Daan: cafes, quiet lanes, good value"
+  ],
+  [
+   "신이(101)는 비싸지만 전망·쇼핑 최고",
+   "Xinyi (101) is pricey but best for views and shopping"
+  ]
  ],
  "night": [
-  ["스린 야시장(22시까지): 닭튀김·오이오믈렛. 라오허는 관광객 적고 현지인 많음", "Shilin night market until 22:00 for fried chicken and oyster omelette; Raohe is more local"],
-  ["신이 루프탑 바는 드레스코드 확인", "Xinyi rooftop bars enforce a dress code"],
-  ["야시장은 현금 위주, 100元 지폐 준비", "Night markets are mostly cash — carry 100 TWD notes"]
+  [
+   "스린 야시장(22시까지): 닭튀김·오이오믈렛. 라오허는 관광객 적고 현지인 많음",
+   "Shilin night market until 22:00 for fried chicken and oyster omelette; Raohe is more local"
+  ],
+  [
+   "신이 루프탑 바는 드레스코드 확인",
+   "Xinyi rooftop bars enforce a dress code"
+  ],
+  [
+   "야시장은 현금 위주, 100元 지폐 준비",
+   "Night markets are mostly cash — carry 100 TWD notes"
+  ]
  ],
  "shop": [
-  ["시먼딩·중산: 패션·드럭스토어, 5% 세금 환급 가능", "Ximen and Zhongshan for fashion and drugstores; 5% tax refund available"],
-  ["아울렛: 미쓰이 아울렛 린커우(공항 MRT 15분) — 출국 전 마지막 쇼핑", "Mitsui Outlet Linkou (15 min by airport MRT) — the last stop before flying"],
-  ["펑리수·차잎은 브랜드 전문점이 포장·보증 확실", "Buy pineapple cakes and tea at brand shops for proper packing"]
+  [
+   "시먼딩·중산: 패션·드럭스토어, 5% 세금 환급 가능",
+   "Ximen and Zhongshan for fashion and drugstores; 5% tax refund available"
+  ],
+  [
+   "아울렛: 미쓰이 아울렛 린커우(공항 MRT 15분) — 출국 전 마지막 쇼핑",
+   "Mitsui Outlet Linkou (15 min by airport MRT) — the last stop before flying"
+  ],
+  [
+   "펑리수·차잎은 브랜드 전문점이 포장·보증 확실",
+   "Buy pineapple cakes and tea at brand shops for proper packing"
+  ]
  ],
  "sale": [
-  ["11.11·12.12, 연말 세일, 7~8월 여름 할인", "11.11 and 12.12, year-end sales, July–August summer sales"],
-  ["춘절 전후(1~2월) 백화점 대규모 할인", "Department-store sales around Lunar New Year"]
+  [
+   "11.11·12.12, 연말 세일, 7~8월 여름 할인",
+   "11.11 and 12.12, year-end sales, July–August summer sales"
+  ],
+  [
+   "춘절 전후(1~2월) 백화점 대규모 할인",
+   "Department-store sales around Lunar New Year"
+  ]
  ],
  "practical": [
-  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 5일 300~600元, eSIM 사전 설치 가능", "Airport SIM 300–600 TWD for 5 days; eSIM works too"],"link":"airalo"},
-  {"ico":"🎟️","t":["입장권","Tickets"],"b":["101 전망대·고궁박물원은 온라인 예약이 입장 줄을 줄임. 마오콩 곤돌라 수요일 휴무", "Book 101 and the Palace Museum online to skip queues; Maokong gondola closes Mondays"],"link":"se3"},
-  {"ico":"🚇","t":["공항→시내","Airport to city"],"b":["공항 MRT 160元(타이베이역 40분), 공항버스 140元. 택시 1,000~1,300元", "Airport MRT 160 TWD (40 min), bus 140 TWD, taxi 1,000–1,300 TWD"]},
-  {"ico":"💵","t":["현금·이지카드","Cash and EasyCard"],"b":["이지카드는 편의점·MRT 겸용, 잔액 환불 가능. 야시장은 현금", "EasyCard covers MRT and convenience stores and is refundable; markets take cash"]},
-  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["야시장은 17시 이후 개장, 낮에는 텅 빔. 박물관은 월요일 휴관 많음", "Night markets open after 17:00 and are empty by day; museums often close Mondays"]}
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 5일 300~600元, eSIM 사전 설치 가능",
+    "Airport SIM 300–600 TWD for 5 days; eSIM works too"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "입장권",
+    "Tickets"
+   ],
+   "b": [
+    "101 전망대·고궁박물원은 온라인 예약이 입장 줄을 줄임. 마오콩 곤돌라 수요일 휴무",
+    "Book 101 and the Palace Museum online to skip queues; Maokong gondola closes Mondays"
+   ],
+   "link": "se3"
+  },
+  {
+   "ico": "🚇",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "공항 MRT 160元(타이베이역 40분), 공항버스 140元. 택시 1,000~1,300元",
+    "Airport MRT 160 TWD (40 min), bus 140 TWD, taxi 1,000–1,300 TWD"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "현금·이지카드",
+    "Cash and EasyCard"
+   ],
+   "b": [
+    "이지카드는 편의점·MRT 겸용, 잔액 환불 가능. 야시장은 현금",
+    "EasyCard covers MRT and convenience stores and is refundable; markets take cash"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "야시장은 17시 이후 개장, 낮에는 텅 빔. 박물관은 월요일 휴관 많음",
+    "Night markets open after 17:00 and are empty by day; museums often close Mondays"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "한국 여권 무비자 90일, 여권 6개월 이상 + 귀국 항공권.",
+   "Koreans are visa-free for 90 days with 6 months' validity and a return ticket."
+  ],
+  [
+   "TWAC(온라인 입국신고)를 도착 3일 전부터 twac.immigration.gov.tw 에서 무료 제출. 종이 신고서도 가능.",
+   "Submit the free TWAC online at twac.immigration.gov.tw from 3 days before arrival; paper forms still work."
+  ],
+  [
+   "110V, A/B형 — 한국 220V 기기는 변압기 필요. 연중 20~33℃, 6~9월 태풍 시즌.",
+   "110V type A/B — Korean 220V devices need a converter. 20–33°C year-round with typhoons June–September."
+  ],
+  [
+   "편의점·야시장은 현금, 대부분 카드·모바일 결제 가능. 이지카드가 교통·편의점 공용.",
+   "Cash for night markets and some stalls; cards and mobile pay work widely. EasyCard covers transport and convenience stores."
+  ]
+ ],
+ "emergency": [
+  [
+   "경찰 110 · 구급·소방 119. 영어 통역 연결 가능.",
+   "Police 110 · ambulance/fire 119, with English interpretation."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주타이베이 한국대표부.",
+   "Consular Call Center +82-2-3210-0404; Korean Mission in Taipei."
+  ],
+  [
+   "대만대학병원(NTU)·마창기념병원 — 외국인 진료 창구 운영.",
+   "NTU Hospital and Mackay Memorial Hospital have international patient desks."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT 5% 환급: 같은 날 같은 매장 2,000대만달러 이상, 여권 제시, 90일 내 반출. 공항 환급 카운터 또는 시내 환급(4%).",
+   "5% VAT refund: NT$2,000+ in one store on one day, passport, goods out within 90 days; airport counter or downtown refund at 4%."
+  ],
+  [
+   "환급 카운터는 출국장 안쪽, 위탁 전 세관 확인이 필요할 수 있습니다.",
+   "The refund desk is airside; customs may want to see goods before you check bags."
+  ],
+  [
+   "공항 2.5~3시간 전. 타오위안 MRT로 시내까지 35분.",
+   "Arrive 2.5–3 hours early; the Taoyuan MRT reaches town in 35 minutes."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 파인애플케이크는 육류·유제품 없으면 대개 OK.",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; pineapple cakes are usually fine without meat or dairy."
+  ]
+ ],
+ "arrive": [
+  [
+   "타오위안공항: MRT 공항선 150대만달러(35분, 06:00~23:00) → 타이베이역. 국광버스 125대만달러.",
+   "Taoyuan Airport: MRT airport line NT$150 (35 min, 06:00–23:00) to Taipei Main; the Kuo-Kuang bus is NT$125."
+  ],
+  [
+   "MRT 막차 24:00 전후. 이후는 공항버스(24시간) 또는 택시 1,000~1,300대만달러.",
+   "The MRT stops around midnight; after that take the 24-hour airport bus or a taxi at NT$1,000–1,300."
+  ],
+  [
+   "공항 SIM 300~500대만달러(무제한 5일). 이지카드 100대만달러 보증금 + 충전, 편의점·교통 공용.",
+   "Airport SIMs are NT$300–500 for five days of data; an EasyCard needs a NT$100 deposit and covers transit and stores."
+  ],
+  [
+   "타이베이역은 MRT·기차·고속철이 모두 얽혀 있습니다 — 호텔까지 도보 거리면 지하 표지판(Y)을 따라가세요.",
+   "Taipei Main mixes MRT, rail and high-speed rail; follow the Y signs for the underground walkways if your hotel is walkable."
+  ]
+ ],
+ "eat": [
+  [
+   "스린 야시장은 관광가, 현지인은 닝샤·난지창 야시장을 갑니다. 지파이 80~100대만달러.",
+   "Shilin is tourist-priced; locals use Ningxia and Nanjichang night markets. Chicken cutlet NT$80–100."
+  ],
+  [
+   "한 끼는 루러판(브레이즈드 포크 라이스) 120대만달러, 우육면 180. 융캉제·둥먼 지역이 맛집 밀집.",
+   "A meal of lu rou fan is NT$120 and beef noodles NT$180; Yongkang and Dongmen are the dense food streets."
+  ],
+  [
+   "체인 판단: 딘타이펑 200~300대만달러(관광가지만 위생·맛 안정), 50嵐 버블티 55~75. 야시장보다 2배지만 아이·어른 모두 무난.",
+   "Chains: Din Tai Fung at NT$200–300 is tourist-priced but reliable, and 50 Lan bubble tea NT$55–75 — double night-market prices but easy with kids."
+  ],
+  [
+   "아침은 두장(따뜻한 두유+유탸오) 60~80대만달러. 편의점 커피 45.",
+   "Breakfast: doujiang (hot soy milk with fried dough) NT$60–80; convenience coffee NT$45."
+  ]
+ ],
+ "photo": [
+  [
+   "샹산(코끼리산) 등산로는 무료 — 20분 오르면 101 파노라마. 일몰 40분 전 도착.",
+   "The Xiangshan (Elephant Mountain) trail is free — 20 minutes up for the 101 panorama; arrive 40 minutes before sunset."
+  ],
+  [
+   "타이베이101 전망대 600대만달러(온라인 550), 89층. 대안은 먼산 호텔 바(1잔 400)에서 무료 전망.",
+   "Taipei 101's observatory is NT$600 (NT$550 online) on floor 89; a drink at a Maokong or hotel bar gives the view for NT$400."
+  ],
+  [
+   "예류·주펀은 오전 10시 전이 한산. 주펀 석등은 18:30 점등 직후가 가장 예쁩니다.",
+   "Yehliu and Jiufen are quiet before 10:00; Jiufen's lanterns look best right after the 18:30 lighting."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 중정기념당(정시 위병 교대) → 융캉제 점심 → 다안 공원 → 101. 4시간.",
+   "Half day: Chiang Kai-shek Memorial (hourly guard change) → lunch in Yongkang → Daan Park → 101. Four hours."
+  ],
+  [
+   "하루: 오전 고궁박물원(350대만달러) → 오후 스린·베이터우 온천 → 저녁 야시장. MRT 1일권 150.",
+   "Full day: National Palace Museum (NT$350) → Beitou hot springs → night market; an MRT day pass is NT$150."
+  ],
+  [
+   "비 오는 날: 101 몰·신이 지하 상점가, 국립고궁박물원은 실내 3시간 코스. 타이베이 101 89층도 실내.",
+   "Rainy day: the 101 mall and Xinyi underground arcades; the National Palace Museum is three indoor hours, and so is the 101 observatory."
+  ]
  ]
 }
