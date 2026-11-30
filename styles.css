@@ -607,3 +607,12 @@ main{max-width:1120px;margin:0 auto;padding:0 14px calc(56px + var(--safe-b))}
 .guide-row b{display:block;font-size:10.5px;color:var(--ink);margin-bottom:1px;letter-spacing:-.1px}
 .guide-row p{color:var(--muted)}
 .gr-ico{flex:0 0 auto;width:17px;text-align:center;font-size:12px;line-height:1.4}
+
+/* v4.2 — city view owns the top bar, 44px chips, collapsible guide */
+body.in-city .top{display:none}
+body.in-city .city-top{top:0;padding-top:calc(6px + env(safe-area-inset-top,0px))}
+body.in-city .city-sticky{top:56px}
+.chip{min-height:44px;padding:0 14px}
+.scroll-lg .chip{min-height:44px}
+.guide-toggle{display:inline-flex;align-items:center;gap:2px;margin-top:8px;min-height:32px;font-size:11px;font-weight:800;color:var(--muted)}
+.guide-toggle svg{width:12px;height:12px;transform:rotate(90deg)}

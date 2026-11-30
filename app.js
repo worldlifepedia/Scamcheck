@@ -297,6 +297,7 @@
   function showView(v) {
     $("#view-home").hidden = v !== "home";
     $("#view-city").hidden = v !== "city";
+    document.body.classList.toggle("in-city", v === "city");
     window.scrollTo({ top: 0, behavior: "instant" });
   }
 
@@ -341,7 +342,7 @@
     const list = state.list.filter(c => state.region === "all" || c.region === state.region);
     box.innerHTML = list.map(c => {
       const ms = (c.m || []).slice(0, 3).map(m => {
-        const v = mid(m.f);
+        const v = m.f[1];
         const hv = h.cur === c.cur ? "" : conv(v, c.cur, h.cur);
         return `<span class="cc-metric"><span>${esc(L(m.n))}</span><b>${h.cur === c.cur ? esc(money(v, c.sym, c.cur)) : esc(h.sym + fmtNum(hv, h.cur))}</b></span>`;
       }).join("");
@@ -719,8 +720,12 @@
     }
     if (!rows.length) { box.hidden = true; return; }
     box.hidden = false;
-    box.innerHTML = `<h2>${esc(t("cityGuide"))}</h2><div class="guide-rows">${rows.map(([k, em]) => `
-      <div class="guide-row"><span class="gr-ico">${em}</span><div><b>${esc(t("g" + k.charAt(0).toUpperCase() + k.slice(1)))}</b><p>${esc(L(g[k]))}</p></div></div>`).join("")}</div>`;
+    const open = !!state.guideOpen;
+    const shown = open ? rows : rows.slice(0, 3);
+    box.innerHTML = `<h2>${esc(t("cityGuide"))}</h2><div class="guide-rows">${shown.map(([k, em]) => `
+      <div class="guide-row"><span class="gr-ico">${em}</span><div><b>${esc(t("g" + k.charAt(0).toUpperCase() + k.slice(1)))}</b><p>${esc(L(g[k]))}</p></div></div>`).join("")}</div>
+      ${rows.length > 3 ? `<button class="guide-toggle" id="guideToggle">${open ? t("guideHide") : t("guideShow")} <svg><use href="#i-chev"/></svg></button>` : ""}`;
+    const gt = $("#guideToggle"); if (gt) gt.onclick = () => { state.guideOpen = !open; renderGuide(city); };
   }
 
   function renderChips(city) {

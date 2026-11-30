@@ -258,8 +258,8 @@ def merge_expand(c, rows):
         if iid in have or norm in names:
             continue
         lo, hi = rnd(lo), rnd(hi)
-        if hi <= lo:
-            hi = lo + (1000 if c["cur"] in ("VND", "IDR") else (10 if c["cur"] == "JPY" else 1))
+        if hi < lo:
+            hi = lo
         cau, rip = max(rnd(hi * mlo), hi), max(rnd(hi * mhi), hi)
         c["items"].append({
             "id": iid, "c": cat, "ic": ic, "n": [ko, en], "s": [sk, se], "f": [lo, hi],
@@ -360,7 +360,7 @@ def add_venue_variants(c):
             "id": iid, "c": base["c"], "ic": base.get("ic"), "n": [base["n"][0] + " · 관광지 식당", base["n"][1] + " · tourist restaurant"],
             "s": ["관광지·쇼핑몰 식당 · 1인", "Tourist / mall restaurant · per person"],
             "f": f, "cau": round(f[1] * 1.4, 2), "rip": round(f[1] * 1.9, 2),
-            "tg": ["관광지 가격", "Tourist price"], "tp": ["같은 음식이 노점·로컬 식당에서는 절반 이하입니다", "The same dish costs half or less at a stall or local shop"],
+            "tg": ["1인", "Per person"], "tp": ["같은 음식이 노점·로컬 식당에서는 절반 이하입니다", "The same dish costs half or less at a stall or local shop"],
             "ph": base.get("ph", []), "si": 0, "im": base.get("im"), "v4": 1, "vl": "tourist", "ng": 0,
         })
     return c
