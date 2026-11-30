@@ -1,0 +1,28 @@
+{
+ "stay": [
+  ["미드타운: 관광지 도보권, 밤에도 사람 많음", "Midtown: walk to the sights, busy at night"],
+  ["로어이스트사이드·이스트빌리지: 바·식당, 젊은 분위기", "Lower East Side and East Village: bars and food, young crowd"],
+  ["브루클린(윌리엄스버그·다운타운): 가성비·전망, 맨해튼 20분", "Brooklyn (Williamsburg, Downtown): value and views, 20 minutes to Manhattan"]
+ ],
+ "night": [
+  ["타임스스퀘어는 사진만, 술은 LES·브루클린", "See Times Square, drink in the LES or Brooklyn"],
+  ["재즈바·코미디클럽은 1인 2음료 최소 주문", "Jazz bars and comedy clubs have a two-drink minimum"],
+  ["밤 지하철은 사람 많은 칸, 2시 이후 우버", "Ride the crowded subway car at night; use Uber after 02:00"]
+ ],
+ "shop": [
+  ["5번가·소호: 정가·면세(주소 배송은 주별 세금)", "Fifth Avenue and SoHo: full price and tax refunds for export"],
+  ["우드버리 커먼스(버스 1시간): 최대 아울렛", "Woodbury Common (1 hour by bus): the big outlet"],
+  ["트레이더조·커피는 현지 마트가 편함", "Trader Joe's and local delis beat tourist stores"]
+ ],
+ "sale": [
+  ["블랙프라이데이 11월 넷째 주, 사이버먼데이", "Black Friday late November, Cyber Monday"],
+  ["1월·7월 재고 정리, 노동절(9월) 세일", "January and July clearance; Labor Day sales in September"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 30~60달러, eSIM 사전 설치가 편함", "Airport SIM $30–60; an eSIM is easier"],"link":"airalo"},
+  {"ico":"🎟️","t":["전망대·뮤지컬","Observation decks and shows"],"b":["엣지·톱오브더록 40~50달러, 브로드웨이 80~250달러 — 온라인 예약이 저렴", "Edge and Top of the Rock $40–50, Broadway $80–250 — online is cheaper"],"link":"se3"},
+  {"ico":"🚇","t":["공항→시내","Airport to city"],"b":["JFK 에어트레인 8.5달러+지하철 2.9달러(60분), 택시 70~120달러", "JFK AirTrain $8.5 plus subway $2.9 (60 min); taxi $70–120"]},
+  {"ico":"💵","t":["팁·결제","Tips and paying"],"b":["식당 팁 18~20%, 바 1잔당 1~2달러. 세일즈택스는 표시가에 별도", "Restaurant tips 18–20%, $1–2 a drink; sales tax is added on top of the menu price"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["박물관은 10~17시, MoMA는 금요일 늦게. 브로드웨이는 월요일 휴연 많음", "Museums run 10–17:00 with late Fridays at MoMA; Broadway often dark Mondays"]}
+ ]
+}

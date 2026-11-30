@@ -1,0 +1,28 @@
+{
+ "stay": [
+  ["미케비치·한강 다리 사이(안트엉·푹롱): 해변 도보권, 식당·마사지 밀집", "Between My Khe beach and the Han River (An Thuong): walk to the sand, food and massage nearby"],
+  ["한시장 쪽 시내: 시장·공항 접근 좋지만 밤에 시끄러움", "Around Han market: handy for the market and airport, noisy at night"],
+  ["호이안 숙소는 올드타운 도보권(밤 22시 이후 조용)", "In Hoi An stay within walking distance of the old town — quiet after 22:00"]
+ ],
+ "night": [
+  ["한강 드래곤 브리지 불쇼: 토·일 21:00 (무료). 30분 전 도착", "Dragon Bridge fire show Sat–Sun 21:00, free — arrive 30 minutes early"],
+  ["호이안 랜턴 야경 + 안호이 야시장. 보트 사진은 값 먼저", "Hoi An lanterns and An Hoi night market; agree the boat photo price first"],
+  ["미케 해변 바는 해산물 무게·가격 확인 후 주문", "Beach bars: check seafood weight and price before ordering"]
+ ],
+ "shop": [
+  ["콘시장(Con Market): 과일·건어물·커피 최저가, 현지인 비중 높음", "Con market: cheapest fruit, dried goods and coffee, mostly locals"],
+  ["한시장은 관광객 가격 — 같은 물건 2~3배. 흥정 필수", "Han market is tourist-priced at 2–3x — always bargain"],
+  ["아울렛은 사실상 없음. 기념품은 호이안 수공예점·마블마운틴 조각마을", "No real outlets; crafts come from Hoi An workshops and the Marble Mountains carving village"]
+ ],
+ "sale": [
+  ["뗏(설) 전후 1~2월 대규모 할인, 6~8월 여름 세일", "Tet sales Jan–Feb, summer sales June–August"],
+  ["11.11·12.12 온라인 세일은 배송이 베트남 내만", "11.11 and 12.12 online sales ship only inside Vietnam"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 150,000~250,000동(30일). eSIM은 사전 설치가 편하고 공항 호객을 피할 수 있음","Airport SIM 150,000–250,000 dong for 30 days; a pre-installed eSIM skips the airport touts"],"link":"airalo"},
+  {"ico":"🎟️","t":["바나힐·호이안 입장","Ba Na Hills and Hoi An"],"b":["바나힐은 공식 가격 90만~110만동, 온라인 예약이 대기 줄을 줄여줌. 호이안 옛거리 12만동은 현장 발권","Ba Na Hills is 900k–1.1M dong; booking online cuts the queue. Hoi An old town is 120k at the gate"],"link":"se3"},
+  {"ico":"🚕","t":["공항→시내","Airport to city"],"b":["그랩 10~15만동(미케), 공식 택시 줄 이용. 도착홀 호객은 3배","Grab 100–150k to My Khe, or the official taxi queue; arrival-hall touts charge triple"]},
+  {"ico":"💵","t":["환전·현금","Money"],"b":["공항보다 시내 금은방·은행이 1~2% 유리. 500,000동과 20,000동 색이 비슷하니 세어서 받기","Gold shops and banks in town beat the airport by 1–2%. The 500,000 and 20,000 notes look alike — count aloud"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["호이안 옛거리 입장권은 17:00 이후에도 판매하지만, 사찰·회관은 17:00 마감. 바나힐 케이블카 막차 17:00~18:00","Hoi An tickets sell into the evening, but assembly halls close at 17:00; the Ba Na cable car's last run is 17:00–18:00"]}
+ ]
+}

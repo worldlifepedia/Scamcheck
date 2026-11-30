@@ -1,0 +1,28 @@
+{
+ "stay": [
+  ["스미냑·창구: 카페·비치클럽, 젊은 여행자에게 최적", "Seminyak and Canggu: cafes and beach clubs, best for younger travellers"],
+  ["우붓: 논·요가·조용함, 시내까지 차로 1시간", "Ubud: rice fields and yoga, an hour from the airport"],
+  ["쿠타·레기안: 저렴하지만 붐비고 호객 많음", "Kuta and Legian: cheap but crowded with touts"]
+ ],
+ "night": [
+  ["스미냑 비치클럽(선셋 17:30~18:30), 최소 주문 확인", "Seminyak beach clubs at sunset 17:30–18:30; check the minimum spend"],
+  ["짐바란 해산물은 무게·조리비 먼저 협의", "Jimbaran seafood: agree weight and cooking fee first"],
+  ["쿠타 밤거리는 오토바이 날치기 주의", "Kuta's night streets have motorbike snatch thefts"]
+ ],
+ "shop": [
+  ["우붓 시장: 사롱·목각, 오전이 덜 붐빔", "Ubud market for sarongs and carvings, quieter in the morning"],
+  ["스미냑 빌리지·비치워크: 정찰제·현대적", "Seminyak Village and Beachwalk: fixed prices, modern"],
+  ["아울렛: 발리 컬렉션? 아니고 '발리 갈레리아'가 기념품에 무난", "For gifts, Bali Galeria is the easiest one-stop shop"],
+  ["면세점은 공항 DFS — 시내보다 비쌈", "Airport DFS duty-free costs more than town"]
+ ],
+ "sale": [
+  ["6~8월·12월~1월 세일, 11.11 온라인", "June–August and December–January sales, 11.11 online"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 150,000~300,000루피아. eSIM 사전 설치가 편함", "Airport SIM 150,000–300,000 IDR; a pre-installed eSIM is easier"],"link":"airalo"},
+  {"ico":"🛂","t":["관광세·비자","Levy and visa"],"b":["관광세 150,000루피아를 Love Bali에서 미리 납부, e-VOA 500,000루피아", "Pay the IDR 150,000 levy on Love Bali and the IDR 500,000 e-VOA in advance"]},
+  {"ico":"🛵","t":["이동","Getting around"],"b":["스쿠터 70,000~120,000루피아/일, 국제면허 필요. 그랩은 일부 지역 진입 제한", "Scooters IDR 70,000–120,000 a day with an international licence; Grab is barred from some areas"]},
+  {"ico":"💵","t":["환전·현금","Money"],"b":["공항보다 시내 공인 환전소가 3~5% 유리. ATM은 은행 안쪽 기기 사용", "Authorised town exchangers beat the airport by 3–5%; use ATMs inside banks"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["사원은 사롱 착용 필수(대여 10,000~20,000루피아). 울루와투 원숭이는 소지품 조심", "Temples require a sarong (rental 10,000–20,000 IDR); watch belongings at Uluwatu"]}
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "stay": [
+  ["메디나 리야드: 골목 분위기·테라스, 차량 진입 안 됨", "Medina riads: courtyard atmosphere, no car access"],
+  ["게리즈·히베라주: 현대식 호텔·수영장, 조용", "Guéliz and Hivernage: modern hotels and pools, quiet"],
+  ["메디나 골목 깊숙한 숙소는 밤 귀가 길 어두움 — 안내 요청", "Deep-medina stays mean dark walks home — ask the riad to guide you"]
+ ],
+ "night": [
+  ["쟈마 엘 프나 광장: 밤에 먹거리·공연, 사진 찍고 돈 요구하는 공연자 주의", "Jemaa el-Fna at night: food stalls and performers — some demand money after photos"],
+  ["게리즈 카페·바, 술 파는 곳은 호텔 중심", "Guéliz cafes and bars; alcohol is mostly in hotels"],
+  ["메디나 밤 골목은 호객·길 안내 사기 많음", "Medina lanes at night bring touts and fake guides"]
+ ],
+ "shop": [
+  ["수크 세마린·카스바: 양탄자·가죽·램프, 40%부터 흥정", "Souk Semmarine and Kasbah for rugs, leather and lamps — open at 40%"],
+  ["게리즈 부티크·마조렐 거리: 정찰제 공예품", "Guéliz boutiques for fixed-price crafts"],
+  ["아울렛 없음. 아르간 오일은 협동조합 매장이 정품", "No outlets; buy argan oil at a cooperative"]
+ ],
+ "sale": [
+  ["1월·7월 세일, 라마단 전후 프로모션", "January and July sales, promotions around Ramadan"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 100~200 MAD, eSIM 사전 설치 가능", "Airport SIM 100–200 MAD; eSIM also works"],"link":"airalo"},
+  {"ico":"🎟️","t":["마조렐·사막투어","Majorelle and desert tours"],"b":["마조렐 150 MAD, 사막 투어 600~1,500 MAD — 리야드 통해 예약이 안전", "Majorelle 150 MAD; desert tours 600–1,500 — book through your riad"],"link":"se3"},
+  {"ico":"🚕","t":["이동","Getting around"],"b":["쁘띠택시 30~60 MAD(시내), 흥정 필수. 공항 150~250 MAD", "Petit taxis 30–60 MAD in town, always negotiate; airport 150–250"]},
+  {"ico":"💵","t":["현금·흥정","Cash and bargaining"],"b":["카드 되는 곳 적음 — 디르함 현금. 가격은 처음의 40~50%부터", "Few places take cards — carry dirhams; open at 40–50% of the first price"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["금요일 오후 일부 상점 휴무, 쟈마 광장은 해질녘부터 활기", "Some shops close Friday afternoon; the square wakes at dusk"]}
+ ]
+}

@@ -1,0 +1,486 @@
+[
+[
+"타파스 3접시",
+"Tapas, 3 plates",
+"r",
+12,
+22,
+"3접시|3 plates",
+""
+],
+[
+"핀초스 5개",
+"Pintxos, 5",
+"b",
+8,
+15,
+"5개|5 pcs",
+""
+],
+[
+"감바스",
+"Gambas al ajillo",
+"r",
+8,
+14
+],
+[
+"파타타스 브라바스",
+"Patatas bravas",
+"r",
+5,
+9
+],
+[
+"크로케타 4개",
+"Croquetas, 4",
+"t",
+6,
+10,
+"4개|4 pcs",
+""
+],
+[
+"가스파초 1그릇",
+"Gazpacho",
+"r",
+5,
+8,
+"1그릇|Per bowl",
+""
+],
+[
+"보카디요",
+"Bocadillo",
+"s",
+4,
+7
+],
+[
+"파암 암 토마케트",
+"Pa amb tomàquet",
+"r",
+3,
+6
+],
+[
+"토르티야",
+"Tortilla española",
+"r",
+5,
+9
+],
+[
+"피데우아",
+"Fideuà",
+"r",
+14,
+22
+],
+[
+"아로스 네그레",
+"Arròs negre",
+"r",
+16,
+26
+],
+[
+"에스칼리바다",
+"Escalivada",
+"r",
+8,
+14
+],
+[
+"크레마 카탈라나",
+"Crema catalana",
+"r",
+5,
+8
+],
+[
+"추로스",
+"Churros",
+"s",
+4,
+7
+],
+[
+"오르차타",
+"Horchata",
+"c",
+3,
+5
+],
+[
+"베르무트",
+"Vermut",
+"b",
+4,
+7
+],
+[
+"카바 1잔",
+"Cava, 1 glass",
+"b",
+4,
+8,
+"1잔|Per glass",
+""
+],
+[
+"상그리아 1잔",
+"Sangria, 1 glass",
+"b",
+5,
+9,
+"1잔|Per glass",
+""
+],
+[
+"클라라",
+"Clara beer",
+"b",
+3,
+5
+],
+[
+"수제 맥주",
+"Craft beer",
+"b",
+5,
+8
+],
+[
+"하몽 100g",
+"Jamón ibérico, 100 g",
+"m",
+5,
+12,
+"100g|Per 100 g",
+""
+],
+[
+"만체고 치즈",
+"Manchego cheese",
+"m",
+4,
+9,
+"100g|Per 100 g",
+""
+],
+[
+"올리브 오일 500ml",
+"Olive oil, 500 ml",
+"q",
+8,
+18,
+"500ml|Per bottle",
+""
+],
+[
+"카바 1병",
+"Cava bottle",
+"q",
+10,
+25,
+"1병|Bottle",
+""
+],
+[
+"투론 200g",
+"Turrón, 200 g",
+"q",
+6,
+12,
+"200g|Per 200 g",
+""
+],
+[
+"초콜릿 200g",
+"Chocolate, 200 g",
+"q",
+6,
+14,
+"200g|Per 200 g",
+""
+],
+[
+"에스파드리냐",
+"Espardenya shoes",
+"q",
+25,
+60,
+"1켤레|Per pair",
+""
+],
+[
+"부채",
+"Spanish fan",
+"q",
+10,
+35
+],
+[
+"도자기 그릇",
+"Ceramic bowl",
+"q",
+12,
+35
+],
+[
+"FCB 셔츠",
+"FC Barcelona shirt",
+"q",
+85,
+120
+],
+[
+"자석 기념품",
+"Fridge magnet",
+"q",
+4,
+8
+],
+[
+"엽서 5장",
+"Postcards, 5",
+"q",
+3,
+7,
+"5장|5 pcs",
+""
+],
+[
+"토트백",
+"Tote bag",
+"q",
+10,
+25
+],
+[
+"올리브 500g",
+"Olives, 500 g",
+"q",
+5,
+10,
+"500g|Per 500 g",
+""
+],
+[
+"토마토 1kg",
+"Tomatoes, 1 kg",
+"m",
+3,
+6,
+"1kg|Per kg",
+""
+],
+[
+"딸기 500g",
+"Strawberries, 500 g",
+"m",
+4,
+8,
+"500g|Per 500 g",
+""
+],
+[
+"복숭아 1kg",
+"Peaches, 1 kg",
+"m",
+4,
+7,
+"1kg|Per kg",
+""
+],
+[
+"포도 1kg",
+"Grapes, 1 kg",
+"m",
+3,
+6,
+"1kg|Per kg",
+""
+],
+[
+"시트론 1kg",
+"Citrons, 1 kg",
+"m",
+3,
+5,
+"1kg|Per kg",
+""
+],
+[
+"멜론 1통",
+"Melon",
+"m",
+3,
+6,
+"1통|Each",
+""
+],
+[
+"T캐주얼 10회",
+"T-casual 10 rides",
+"u",
+12,
+13,
+"10회|10 rides",
+""
+],
+[
+"메트로 1회",
+"Metro single",
+"u",
+2.65,
+2.65,
+"1회|One ride",
+""
+],
+[
+"시내버스",
+"City bus",
+"u",
+2.65,
+2.65,
+"1회|One ride",
+""
+],
+[
+"에어로버스",
+"Aerobús airport",
+"p",
+7.25,
+13,
+"1회|One ride",
+""
+],
+[
+"공항 택시",
+"Airport taxi",
+"p",
+25,
+40,
+"",
+""
+],
+[
+"렌페 자전거",
+"Bicing bike",
+"u",
+3,
+10,
+"1일|Per day",
+""
+],
+[
+"사그라다 파밀리아",
+"Sagrada Família",
+"t",
+26,
+26,
+"1인|Per person",
+""
+],
+[
+"구엘 공원",
+"Park Güell",
+"t",
+18,
+18,
+"1인|Per person",
+""
+],
+[
+"카사 바트요",
+"Casa Batlló",
+"t",
+29,
+35,
+"1인|Per person",
+""
+],
+[
+"라 페드레라",
+"La Pedrera",
+"t",
+28,
+28,
+"1인|Per person",
+""
+],
+[
+"캄프 누 투어",
+"Camp Nou tour",
+"t",
+28,
+35,
+"1인|Per person",
+""
+],
+[
+"피카소 미술관",
+"Picasso Museum",
+"t",
+15,
+15,
+"1인|Per person",
+""
+],
+[
+"MNAC",
+"MNAC museum",
+"t",
+12,
+12,
+"1인|Per person",
+""
+],
+[
+"몬주익 케이블카",
+"Montjuïc cable car",
+"t",
+12,
+15,
+"1인|Per person",
+""
+],
+[
+"플라멩코 쇼",
+"Flamenco show",
+"k",
+25,
+45,
+"1인|Per person",
+""
+],
+[
+"타파스 투어",
+"Tapas food tour",
+"k",
+60,
+90,
+"1인|Per person",
+""
+],
+[
+"라 로카 빌리지 셔틀",
+"La Roca Village shuttle",
+"k",
+20,
+25,
+"왕복|Round trip",
+""
+],
+[
+"짐 보관 1일",
+"Luggage locker",
+"t",
+5,
+9,
+"1일|Per day",
+""
+]
+]

@@ -1,0 +1,11 @@
+[
+{"t":["메디나 가짜 가이드","Medina fake guide"],"h":["길을 안내한다며 300디르함을 요구하고 쇼핑 상점으로 끌고 간다","Leads you to shops then demands MAD 300"],"f":["공인 가이드·지도 앱","Use official guides or a map app"]},
+{"t":["헤나 강매","Henna hard sell"],"h":["손에 헤나를 그려놓고 200디르함을 요구한다","Draws henna then demands MAD 200"],"f":["손 빼고 거절","Pull your hand back and refuse"]},
+{"t":["뱀·원숭이 사진","Snake charmer photo"],"h":["사진을 찍은 뒤 100~300디르함을 요구한다","Charges MAD 100–300 after a photo"],"f":["찍기 전에 값 확인","Agree before shooting"]},
+{"t":["향신료 저울","Spice scale"],"h":["무게를 부풀리고 고급품이라며 3배를 받는다","Inflated weight and 3x 'premium' prices"],"f":["저울 확인, 다른 가게 비교","Watch the scale and compare shops"]},
+{"t":["쁘띠택시 흥정","Petit taxi bargaining"],"h":["미터 없이 3배를 부른다","No meter, triple fare"],"f":["30~60디르함, 출발 전 합의","MAD 30–60, agree before leaving"]},
+{"t":["ATM 수수료","ATM fee"],"h":["관광지 ATM 수수료·환율 불리","Tourist ATMs charge fees and poor rates"],"f":["은행 ATM","Use bank ATMs"]},
+{"t":["양탄자 강매","Carpet hard sell"],"h":["차 한 잔 후 수천 디르함 카펫을 강매한다","Tea then a multi-thousand-dirham carpet pitch"],"f":["차 거절, 자리 떠나기","Refuse tea and leave"]},
+{"t":["아르간 가품","Fake argan oil"],"h":["향료 섞은 오일을 정품이라며 판다","Perfumed oil sold as pure argan"],"f":["협동조합 매장","Buy at a cooperative"]},
+{"t":["환전 수수료","Exchange commission"],"h":["수수료 0%라며 환율을 나쁘게 준다","'0% commission' with a poor rate"],"f":["은행·ATM","Use banks or ATMs"]}
+]

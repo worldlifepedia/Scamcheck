@@ -1,0 +1,681 @@
+[
+[
+"미케 반미",
+"My Khe banh mi",
+"s",
+18000,
+30000
+],
+[
+"호이안 반미",
+"Hoi An banh mi",
+"s",
+20000,
+35000
+],
+[
+"후에 분보",
+"Bun bo Hue",
+"r",
+40000,
+60000
+],
+[
+"반쎄오 2개",
+"Banh xeo, 2 pieces",
+"r",
+40000,
+70000
+],
+[
+"고이꾸온 3개",
+"Goi cuon, 3 rolls",
+"s",
+25000,
+40000
+],
+[
+"넴느엉 꼬치 5개",
+"Nem nuong skewers, 5",
+"s",
+30000,
+50000
+],
+[
+"껌가 호이안",
+"Hoi An chicken rice",
+"r",
+40000,
+65000
+],
+[
+"까오러우",
+"Cao lau",
+"r",
+40000,
+60000,
+"",
+""
+],
+[
+"미꽝",
+"Mi Quang",
+"r",
+35000,
+55000
+],
+[
+"반깐 6개",
+"Banh can, 6 pieces",
+"s",
+25000,
+40000
+],
+[
+"반베오 6개",
+"Banh beo, 6 pieces",
+"s",
+20000,
+35000
+],
+[
+"반뜨롱",
+"Banh trang nuong",
+"s",
+20000,
+35000
+],
+[
+"바인 쌔다이",
+"Banh xeo chay",
+"s",
+20000,
+30000
+],
+[
+"쌀국수 남오",
+"Pho with rare beef",
+"r",
+45000,
+65000
+],
+[
+"국물 쌀국수",
+"Pho broth noodles",
+"r",
+40000,
+60000
+],
+[
+"분짜 한 셋",
+"Bun cha set",
+"r",
+50000,
+75000
+],
+[
+"해산물 굴 6개",
+"Grilled oysters, 6",
+"s",
+60000,
+100000,
+"6개|6 pcs",
+"선착장 노점이 싸다",
+"Cheapest at the fishing harbour"
+],
+[
+"조개 구이 1kg",
+"Grilled clams, 1 kg",
+"r",
+120000,
+200000,
+"1kg|Per kg",
+"무게 먼저 확인",
+"Weigh them first"
+],
+[
+"새우 구이 1kg",
+"Grilled prawns, 1 kg",
+"r",
+280000,
+450000,
+"1kg|Per kg",
+""
+],
+[
+"오징어 구이 1kg",
+"Grilled squid, 1 kg",
+"r",
+220000,
+350000,
+"1kg|Per kg",
+""
+],
+[
+"돼지 바비큐 1kg",
+"Roast pork belly, 1 kg",
+"r",
+150000,
+250000,
+"1kg|Per kg",
+""
+],
+[
+"닭구이 반마리",
+"Grilled chicken, half",
+"r",
+120000,
+180000,
+"반마리|Half bird",
+""
+],
+[
+"해물 볶음면",
+"Seafood fried noodles",
+"r",
+55000,
+85000
+],
+[
+"해물 볶음밥",
+"Seafood fried rice",
+"r",
+55000,
+90000
+],
+[
+"미케 해변 해산물",
+"My Khe beach seafood",
+"h",
+150000,
+350000,
+"1인분|Per person",
+""
+],
+[
+"쩨 3종",
+"Che dessert, 3 kinds",
+"s",
+20000,
+35000
+],
+[
+"코코넛 아이스크림",
+"Coconut ice cream",
+"s",
+30000,
+50000
+],
+[
+"당코 코코넛",
+"Fresh coconut",
+"s",
+15000,
+25000,
+"1개|Each",
+""
+],
+[
+"망고 스무디",
+"Mango smoothie",
+"c",
+30000,
+50000
+],
+[
+"아보카도 스무디",
+"Avocado smoothie",
+"c",
+35000,
+55000
+],
+[
+"소금 커피",
+"Salt coffee",
+"c",
+30000,
+45000,
+"",
+"다낭 유행 커피",
+"Da Nang's own salted coffee"
+],
+[
+"연유 커피",
+"Condensed milk coffee",
+"c",
+20000,
+35000
+],
+[
+"코코넛 커피",
+"Coconut coffee",
+"c",
+35000,
+55000
+],
+[
+"베트남 요거트 커피",
+"Yogurt coffee",
+"c",
+30000,
+45000
+],
+[
+"사탕수수 주스",
+"Sugarcane juice",
+"s",
+10000,
+20000
+],
+[
+"생맥주 1잔",
+"Fresh beer, 1 glass",
+"b",
+10000,
+20000
+],
+[
+"라루 맥주",
+"Larue beer",
+"b",
+15000,
+25000,
+"1병|Bottle",
+""
+],
+[
+"타이거 맥주",
+"Tiger beer",
+"b",
+20000,
+30000,
+"1병|Bottle",
+""
+],
+[
+"건망고 500g",
+"Dried mango, 500 g",
+"q",
+120000,
+200000,
+"500g|Per 500 g",
+""
+],
+[
+"캐슈넛 500g",
+"Cashews, 500 g",
+"q",
+150000,
+250000,
+"500g|Per 500 g",
+""
+],
+[
+"베트남 원두 500g",
+"Vietnamese coffee beans, 500 g",
+"q",
+120000,
+220000,
+"500g|Per 500 g",
+""
+],
+[
+"코코넛 오일",
+"Coconut oil",
+"q",
+150000,
+280000,
+"1병|Bottle",
+""
+],
+[
+"피시소스 500ml",
+"Fish sauce, 500 ml",
+"q",
+45000,
+80000,
+"500ml|Per bottle",
+""
+],
+[
+"라이스페이퍼",
+"Rice paper",
+"q",
+30000,
+50000,
+"1팩|Per pack",
+""
+],
+[
+"카사바 칩",
+"Cassava chips",
+"q",
+60000,
+120000,
+"1팩|Per pack",
+""
+],
+[
+"논라 모자",
+"Non la hat",
+"q",
+120000,
+250000,
+"1개|Each",
+""
+],
+[
+"아오자이 세트",
+"Ao dai, made to order",
+"q",
+500000,
+1200000,
+"1벌|Per set",
+""
+],
+[
+"견과류 믹스 500g",
+"Nut mix, 500 g",
+"q",
+180000,
+280000,
+"500g|Per 500 g",
+""
+],
+[
+"향 꾸러미",
+"Incense bundle",
+"q",
+50000,
+100000
+],
+[
+"자석 기념품",
+"Fridge magnet",
+"q",
+20000,
+40000
+],
+[
+"엽서 5장",
+"Postcards, 5",
+"q",
+20000,
+35000,
+"5장|5 pcs",
+""
+],
+[
+"호텔 수영장 커피",
+"Hotel pool coffee",
+"h",
+50000,
+80000
+],
+[
+"시내 그랩 3km",
+"Grab, 3 km",
+"x",
+40000,
+65000,
+"",
+"",
+""
+],
+[
+"그랩카 5km",
+"GrabCar, 5 km",
+"x",
+70000,
+110000,
+"",
+"",
+""
+],
+[
+"시내버스 1회",
+"City bus, one ride",
+"u",
+8000,
+15000,
+"1회|One ride",
+""
+],
+[
+"공항버스 12번",
+"Airport bus 12",
+"u",
+12000,
+20000,
+"1회|One ride",
+""
+],
+[
+"다낭-호이안 버스",
+"Da Nang-Hoi An bus",
+"u",
+30000,
+50000,
+"1회|One ride",
+""
+],
+[
+"자전거 렌탈 1일",
+"Bicycle rental, 1 day",
+"u",
+50000,
+90000,
+"1일|Per day",
+""
+],
+[
+"바이크 렌탈 1일",
+"Motorbike rental, 1 day",
+"u",
+120000,
+180000,
+"1일|Per day",
+"여권 맡기지 말 것",
+"Never leave your passport"
+],
+[
+"한강 유람선",
+"Han River cruise",
+"k",
+120000,
+220000,
+"1인|Per person",
+""
+],
+[
+"대리석 산 입장",
+"Marble Mountains entry",
+"t",
+40000,
+60000,
+"1인|Per person",
+""
+],
+[
+"호이안 옛거리 입장",
+"Hoi An old town ticket",
+"t",
+120000,
+180000,
+"1인|Per person",
+""
+],
+[
+"미선 유적 입장",
+"My Son Sanctuary entry",
+"t",
+150000,
+220000,
+"1인|Per person",
+""
+],
+[
+"바나힐 케이블카",
+"Ba Na Hills cable car",
+"t",
+900000,
+1100000,
+"1인|Per person",
+"케빈? 아니고 케이블카 포함",
+"Cable car included; food is not"
+],
+[
+"호이안 바구니배",
+"Hoi An basket boat",
+"k",
+150000,
+250000,
+"1인|Per person",
+""
+],
+[
+"호이안 랜턴 만들기",
+"Hoi An lantern class",
+"k",
+150000,
+280000,
+"1인|Per person",
+""
+],
+[
+"스노클링 투어",
+"Snorkelling day tour",
+"k",
+600000,
+1000000,
+"1인|Per person",
+""
+],
+[
+"꾸킹 클래스",
+"Cooking class",
+"k",
+500000,
+900000,
+"1인|Per person",
+""
+],
+[
+"마사지 60분",
+"Massage, 60 min",
+"k",
+200000,
+350000,
+"60분|60 min",
+""
+],
+[
+"발마사지 60분",
+"Foot massage, 60 min",
+"k",
+150000,
+250000,
+"60분|60 min",
+""
+],
+[
+"한시장 커피 원두",
+"Han market coffee stall",
+"m",
+400000,
+700000,
+"1kg|Per kg",
+"시장은 2배 부른다",
+"Han market quotes double"
+],
+[
+"용과 1kg",
+"Dragon fruit, 1 kg",
+"m",
+20000,
+35000,
+"1kg|Per kg",
+""
+],
+[
+"람부탄 1kg",
+"Rambutan, 1 kg",
+"m",
+30000,
+50000,
+"1kg|Per kg",
+""
+],
+[
+"망고스틴 1kg",
+"Mangosteen, 1 kg",
+"m",
+40000,
+70000,
+"1kg|Per kg",
+""
+],
+[
+"리치 1kg",
+"Lychee, 1 kg",
+"m",
+35000,
+60000,
+"1kg|Per kg",
+""
+],
+[
+"잭프루트 1kg",
+"Jackfruit, 1 kg",
+"m",
+30000,
+50000,
+"1kg|Per kg",
+""
+],
+[
+"두리안 1kg",
+"Durian, 1 kg",
+"m",
+80000,
+150000,
+"1kg|Per kg",
+""
+],
+[
+"파파야 1kg",
+"Papaya, 1 kg",
+"m",
+20000,
+30000,
+"1kg|Per kg",
+""
+],
+[
+"구아바 1kg",
+"Guava, 1 kg",
+"m",
+25000,
+40000,
+"1kg|Per kg",
+""
+],
+[
+"포멜로 1개",
+"Pomelo",
+"m",
+25000,
+40000,
+"1개|Each",
+""
+],
+[
+"수박 1kg",
+"Watermelon, 1 kg",
+"m",
+12000,
+20000,
+"1kg|Per kg",
+""
+]
+]

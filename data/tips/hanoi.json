@@ -1,0 +1,26 @@
+{
+ "stay": [
+  ["호안끼엠 호수 북쪽 구시가지: 관광·식당·맥주거리 도보권, 밤 시끄러움", "Old Quarter north of Hoan Kiem: walk to everything, noisy at night"],
+  ["타이호·바딘: 조용하고 현지 물가, 호수 산책 좋음", "Tay Ho and Ba Dinh: quiet, local prices, good lake walks"],
+  ["기찻길 카페 골목 숙소는 소음·안전 규정 확인", "Check noise and safety rules before staying by the train-street cafes"]
+ ],
+ "night": [
+  ["따히엔 맥주거리(맥주 15,000~25,000동), 호안끼엠 야시장은 금~일 저녁", "Ta Hien beer street (15,000–25,000 dong); Hoan Kiem night market Fri–Sun evenings"],
+  ["호안끼엠 수상인형극 100,000~200,000동 — 공연 1시간 전 매표", "Water puppet show 100,000–200,000 dong; buy an hour ahead"],
+  ["밤 호수 주변 구두닦이·기념품 호객은 값 3배", "Shoe-shine and souvenir touts around the lake charge triple at night"]
+ ],
+ "shop": [
+  ["동쑤언 시장: 건어물·커피·기념품, 흥정 필수", "Dong Xuan market for dried goods, coffee and gifts — bargain"],
+  ["항가이·항박: 실크·칠보 공예품, 정찰제 상점 위주", "Hang Gai and Hang Bac for silk and lacquer, mostly fixed prices"],
+  ["아울렛은 없음. 커피 원두는 전문 로스터리가 신선", "No outlets; buy beans from a specialist roaster"]
+ ],
+ "sale": [
+  ["뗏 전후 1~2월 세일, 6~7월 여름 할인", "Tet sales Jan–Feb, summer sales June–July"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 150,000~250,000동, eSIM 사전 설치가 편함", "Airport SIM 150,000–250,000 dong; an eSIM is handier"],"link":"airalo"},
+  {"ico":"🚕","t":["공항→시내","Airport to city"],"b":["공항 택시 35만~45만동, 86번 버스 45,000동. 그랩이 분쟁 적음", "Airport taxi 350–450k dong, bus 86 is 45,000; Grab avoids arguments"]},
+  {"ico":"💵","t":["환전·현금","Money"],"b":["시내 금은방 환율이 공항보다 유리. 카드 3% 붙는 곳 많음", "Gold-shop rates beat the airport; many places add 3% for cards"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["문묘·호치민 묘소는 정오에 닫았다 오후 재개장. 묘소는 월·금 휴무", "Temple of Literature and the mausoleum close at noon; the mausoleum is shut Mon and Fri"]}
+ ]
+}

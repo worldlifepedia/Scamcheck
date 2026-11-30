@@ -1,0 +1,28 @@
+{
+ "stay": [
+  ["코벤트가든·소호: 관광·극장 도보권, 밤에도 활기", "Covent Garden and Soho: walk to sights and theatres, lively at night"],
+  ["킹스크로스·패딩턴: 교통 편리, 가성비 호텔", "King's Cross and Paddington: easy transport and value hotels"],
+  ["사우스뱅크: 템스강 전망, 조용", "South Bank: river views, quieter"]
+ ],
+ "night": [
+  ["소호·쇼디치 펍(파인트 5~7.5파운드), 23시 전후 마감", "Soho and Shoreditch pubs (£5–7.50 a pint) close around 23:00"],
+  ["브릭레인 카레 거리, 금·토 밤 붐빔", "Brick Lane curry houses peak Fri–Sat night"],
+  ["심야에는 나이트버스, 블랙캡 대신 Uber/ Bolt", "Use night buses late; Uber or Bolt instead of black cabs"]
+ ],
+ "shop": [
+  ["옥스퍼드 스트리트·리젠트 스트리트: 정가·면세", "Oxford and Regent Street: full price and tax refunds"],
+  ["버스터 빌리지(메릴본 기차 1시간): 아울렛 최대", "Bicester Village (1 hour by train from Marylebone): the big outlet"],
+  ["보로 마켓·캠든 마켓: 식료품·수공예, 주말 혼잡", "Borough and Camden markets for food and crafts, packed weekends"]
+ ],
+ "sale": [
+  ["박싱데이 12월 26일 — 연중 최대 할인, 아침 일찍", "Boxing Day 26 December — the biggest sales, go early"],
+  ["1월·7월 정기 세일, 8월 말 뱅크홀리데이", "January and July sales, August bank holiday"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 15~30파운드, eSIM 사전 설치 가능", "Airport SIM £15–30; eSIM also works"],"link":"airalo"},
+  {"ico":"🎟️","t":["입장권","Tickets"],"b":["런던타워·런던아이·웨스트엔드 뮤지컬은 온라인 예약이 20~30% 저렴", "Tower, London Eye and West End shows are 20–30% cheaper online"],"link":"se3"},
+  {"ico":"🚇","t":["공항→시내","Airport to city"],"b":["히드로: 엘리자베스 라인 12~15파운드(35분). 히드로 익스프레스는 25파운드로 더 비쌈", "Heathrow: Elizabeth line £12–15 in 35 minutes; Heathrow Express costs more at £25"]},
+  {"ico":"💵","t":["결제","Paying"],"b":["컨택트리스 카드가 최저 — 일일 상한 자동 적용. 현금 거의 불필요", "Contactless cards get the daily cap automatically; cash is rarely needed"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["펍 주방은 21시 마감, 일요일은 20시. 대영박물관은 금요일 늦게까지", "Pub kitchens close at 21:00 (20:00 Sundays); the British Museum opens late Fridays"]}
+ ]
+}

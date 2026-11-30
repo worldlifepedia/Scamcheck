@@ -1,0 +1,28 @@
+{
+ "stay": [
+  ["시먼·타이베이역: MRT 환승·야시장 접근 최고, 초행자 추천", "Ximen and Taipei Main: best MRT links and night markets, ideal first trip"],
+  ["중산·다안: 카페·조용한 골목, 숙소 가성비 좋음", "Zhongshan and Daan: cafes, quiet lanes, good value"],
+  ["신이(101)는 비싸지만 전망·쇼핑 최고", "Xinyi (101) is pricey but best for views and shopping"]
+ ],
+ "night": [
+  ["스린 야시장(22시까지): 닭튀김·오이오믈렛. 라오허는 관광객 적고 현지인 많음", "Shilin night market until 22:00 for fried chicken and oyster omelette; Raohe is more local"],
+  ["신이 루프탑 바는 드레스코드 확인", "Xinyi rooftop bars enforce a dress code"],
+  ["야시장은 현금 위주, 100元 지폐 준비", "Night markets are mostly cash — carry 100 TWD notes"]
+ ],
+ "shop": [
+  ["시먼딩·중산: 패션·드럭스토어, 5% 세금 환급 가능", "Ximen and Zhongshan for fashion and drugstores; 5% tax refund available"],
+  ["아울렛: 미쓰이 아울렛 린커우(공항 MRT 15분) — 출국 전 마지막 쇼핑", "Mitsui Outlet Linkou (15 min by airport MRT) — the last stop before flying"],
+  ["펑리수·차잎은 브랜드 전문점이 포장·보증 확실", "Buy pineapple cakes and tea at brand shops for proper packing"]
+ ],
+ "sale": [
+  ["11.11·12.12, 연말 세일, 7~8월 여름 할인", "11.11 and 12.12, year-end sales, July–August summer sales"],
+  ["춘절 전후(1~2월) 백화점 대규모 할인", "Department-store sales around Lunar New Year"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 5일 300~600元, eSIM 사전 설치 가능", "Airport SIM 300–600 TWD for 5 days; eSIM works too"],"link":"airalo"},
+  {"ico":"🎟️","t":["입장권","Tickets"],"b":["101 전망대·고궁박물원은 온라인 예약이 입장 줄을 줄임. 마오콩 곤돌라 수요일 휴무", "Book 101 and the Palace Museum online to skip queues; Maokong gondola closes Mondays"],"link":"se3"},
+  {"ico":"🚇","t":["공항→시내","Airport to city"],"b":["공항 MRT 160元(타이베이역 40분), 공항버스 140元. 택시 1,000~1,300元", "Airport MRT 160 TWD (40 min), bus 140 TWD, taxi 1,000–1,300 TWD"]},
+  {"ico":"💵","t":["현금·이지카드","Cash and EasyCard"],"b":["이지카드는 편의점·MRT 겸용, 잔액 환불 가능. 야시장은 현금", "EasyCard covers MRT and convenience stores and is refundable; markets take cash"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["야시장은 17시 이후 개장, 낮에는 텅 빔. 박물관은 월요일 휴관 많음", "Night markets open after 17:00 and are empty by day; museums often close Mondays"]}
+ ]
+}

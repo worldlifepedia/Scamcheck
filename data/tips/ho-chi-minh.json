@@ -1,0 +1,26 @@
+{
+ "stay": [
+  ["1군 벤탄·동코이: 관광지 도보권, 밤에도 활기. 호객·소매치기 주의", "District 1 Ben Thanh/Dong Khoi: walk to sights, lively at night, watch for touts and pickpockets"],
+  ["3군·7군: 조용하고 현지 물가, 그랩으로 10~15분", "District 3 and 7: quiet local prices, 10–15 minutes by Grab"],
+  ["부이비엔 거리 숙소는 새벽까지 소음", "Bui Vien stays are loud until dawn"]
+ ],
+ "night": [
+  ["부이비엔 거리(맥주 2만~3만동)는 호객·바가지 많음 — 메뉴 가격 확인", "Bui Vien (beer 20–30k) has touts and inflated bills — check the menu"],
+  ["응우옌후에 산책로·비텍스코 전망대 야경, 사이공강 유람선", "Nguyen Hue promenade, Bitexco deck and Saigon River cruises"],
+  ["밤 시장(벤탄 야시장)은 22시 전후 마감", "Ben Thanh night market winds down around 22:00"]
+ ],
+ "shop": [
+  ["벤탄시장: 기념품·커피, 처음 부르는 값의 40%부터", "Ben Thanh for gifts and coffee — open at 40% of the first price"],
+  ["사이공센터·빈컴센터: 정찰제·면세", "Saigon Centre and Vincom Center: fixed prices and tax refunds"],
+  ["아울렛은 없음. 칠보·실크는 동코이 거리 전문점", "No outlets; lacquer and silk are best on Dong Khoi"]
+ ],
+ "sale": [
+  ["뗏 전후 1~2월, 6~8월 여름 세일, 11.11", "Tet sales Jan–Feb, summer June–August, 11.11"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 15만~25만동. eSIM 사전 설치가 호객을 피함", "Airport SIM 150–250k dong; an eSIM avoids the touts"],"link":"airalo"},
+  {"ico":"🎟️","t":["꾸찌·메콩 투어","Cu Chi and Mekong tours"],"b":["반일 투어 50만~80만동, 온라인 예약이 픽업 확실", "Half-day tours 500–800k dong; online booking confirms pickup"],"link":"se3"},
+  {"ico":"🚌","t":["공항→시내","Airport to city"],"b":["109번 버스 20,000동, 그랩 20만~30만동. 택시는 비엔송그룹?", "Bus 109 is 20,000 dong; Grab 200–300k; use only Mai Linh or Vinasun taxis"]},
+  {"ico":"💵","t":["환전·현금","Money"],"b":["시내 금은방 환율 유리. 호안끼엠? 아니고 벤탄 주변은 소매치기 주의", "Gold shops give better rates; keep bags zipped around Ben Thanh"]}
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "stay": [
+  ["자말렉: 대사관·카페 지구, 밤에도 비교적 안전", "Zamalek: embassy district with cafes, relatively safe at night"],
+  ["기자(피라미드 뷰): 피라미드 조망, 시내 접근은 차로 30분", "Giza with pyramid views, 30 minutes from downtown by car"],
+  ["도키·다운타운: 저렴하지만 밤 소음·호객 많음", "Dokki and Downtown: cheap but noisy with touts"]
+ ],
+ "night": [
+  ["자말렉 카페·나일강변 산책, 22시 이후 여성 단독 이동 주의", "Zamalek cafes and the Nile promenade; women should avoid walking alone after 22:00"],
+  ["나일 디너 크루즈 600~1,200 EGP — 호텔 예약이 안전", "Nile dinner cruise 600–1,200 EGP — book via a hotel"],
+  ["칸 엘 칼릴리 야시장(22시 전후까지), 소매치기 주의", "Khan el-Khalili at night until about 22:00; watch for pickpockets"]
+ ],
+ "shop": [
+  ["칸 엘 칼릴리: 향수·상감 상자·파피루스, 50%부터 흥정", "Khan el-Khalili for perfume, inlaid boxes and papyrus — start at half"],
+  ["시티스타즈·몰 오브 이집트: 정찰제", "City Stars and Mall of Egypt for fixed prices"],
+  ["카이로 페스티벌 시티(30분): 아울렛·대형몰", "Cairo Festival City (30 min) for outlets and malls"]
+ ],
+ "sale": [
+  ["1월·7월 세일, 라마단 전후 야시장 할인", "January and July sales; Ramadan market discounts"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 200~400 EGP, eSIM 사전 설치 가능", "Airport SIM 200–400 EGP; eSIM also works"],"link":"airalo"},
+  {"ico":"🎟️","t":["피라미드·박물관","Pyramids and museum"],"b":["기자 540~1,000 EGP, 이집트 박물관 550 EGP — 카드 결제 가능, 공식 창구만", "Giza 540–1,000 EGP, Egyptian Museum 550 — pay by card at official windows only"],"link":"se3"},
+  {"ico":"🚗","t":["공항→시내","Airport to city"],"b":["우버 250~450 EGP(40~60분), 공항 택시 흥정 필요. 지하철은 8~15 EGP", "Uber 250–450 EGP (40–60 min); airport taxis need bargaining; metro 8–15"]},
+  {"ico":"💵","t":["현금·팁","Cash and tips"],"b":["화장실·안내에도 5~20 EGP 팁 기대. 잔돈 없이 큰 지폐만 주면 거슬러주기 어려움", "Expect 5–20 EGP tips even for toilets and help; keep small notes"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["금요일 오전 상점 휴무, 박물관은 17시 마감. 여름엔 낮 관광 피하기", "Shops close Friday morning; museums shut at 17:00; avoid midday heat in summer"]}
+ ]
+}

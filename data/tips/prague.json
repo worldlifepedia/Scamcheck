@@ -1,0 +1,28 @@
+{
+ "stay": [
+  ["구시가지·말라스트라나: 관광 도보권, 밤 시끄러움", "Old Town and Malá Strana: walk to sights, noisy at night"],
+  ["비노흐라디·카를린: 현지 물가·교통 편리, 조용", "Vinohrady and Karlín: local prices, easy transport, quiet"],
+  ["프라하성 아래는 언덕·계단 많음 — 캐리어 주의", "Below the castle means hills and stairs — tough with a suitcase"]
+ ],
+ "night": [
+  ["구시가지 광장·두칼니 거리(맥주 45~70 CZK), 관광지 가격 2배", "Old Town Square and Dlouhá (beer 45–70 CZK); tourist streets double"],
+  ["지즈코프·비노흐라디 로컬 펍이 절반 가격", "Žižkov and Vinohrady pubs are half the price"],
+  ["블랙라이트 연극·성당 클래식 공연 500~900 CZK", "Black-light theatre and church concerts 500–900 CZK"]
+ ],
+ "shop": [
+  ["바츨라프 광장: 기념품, 가격 높음", "Wenceslas Square for gifts at tourist prices"],
+  ["나 프리코페·팔라디움: 정찰제 쇼핑몰", "Na Příkopě and Palladium for fixed-price shopping"],
+  ["프라하 패션 아레나(버스 30분): 아울렛", "Prague Fashion Arena (30 min by bus) for outlets"],
+  ["보헤미안 유리·가넷은 전문점이 정품 보증", "Buy Bohemian glass and garnet at specialist shops"]
+ ],
+ "sale": [
+  ["1월·7월 정기 세일, 12월 크리스마스 마켓", "January and July sales; Christmas markets in December"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 300~500 CZK, eSIM 사전 설치 가능", "Airport SIM 300–500 CZK; eSIM also works"],"link":"airalo"},
+  {"ico":"🎟️","t":["프라하성","Prague Castle"],"b":["회랑권 250~450 CZK, 성당 본당은 무료 구역. 오전 9시 전이 한산", "Circuit tickets 250–450 CZK; the cathedral nave has a free area — go before 09:00"],"link":"se3"},
+  {"ico":"🚌","t":["공항→시내","Airport to city"],"b":["119번 버스 100 CZK→메트로, 또는 공항 익스프레스 200 CZK. 택시 500~700 CZK", "Bus 119 for 100 CZK plus metro, or the AE bus at 200; taxi 500–700 CZK"]},
+  {"ico":"💵","t":["환전","Exchange"],"b":["'0% 수수료' 환전소는 환율이 나쁨 — 은행·ATM 이용. 유로 거스름돈 주의", "'0% commission' offices give poor rates — use banks or ATMs, and refuse euro change"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["천문시계 전망대는 일몰 1시간 전 마감, 유대인 지구는 토요일 휴무", "The clock-tower deck closes an hour before sunset; the Jewish quarter shuts Saturdays"]}
+ ]
+}

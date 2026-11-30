@@ -1,0 +1,28 @@
+{
+ "stay": [
+  ["난바·신사이바시: 도톤보리 도보권, 쇼핑·식당 최고. 밤 소음 있음", "Namba/Shinsaibashi: walk to Dotonbori, best shopping and food, some night noise"],
+  ["우메다: 간사이공항·교토 접근 좋고 상대적으로 조용", "Umeda: easy for Kansai airport and Kyoto, quieter"],
+  ["니시나리·신세카이는 저렴하지만 밤 분위기 거칠고 호객 많음", "Nishinari and Shinsekai are cheap but rough at night with touts"]
+ ],
+ "night": [
+  ["도톤보리·호젠지요코초: 22시 이후에도 먹거리. 간판 앞 사진은 사람 많은 시간 피하기", "Dotonbori and Hozenji Yokocho eat late; avoid peak hours for the sign photo"],
+  ["우라난바·아메무라 골목의 작은 바가 가격 착함", "Small bars in Ura-Namba and Amerikamura are better value"],
+  ["신세카이 쿠시카츠집은 소스 이중 찍기 금지 — 벌금 요구하는 집도 있음", "In Shinsekai kushikatsu bars never double-dip; some charge a penalty"]
+ ],
+ "shop": [
+  ["신사이바시스지·루쿠아: 드럭스토어·패션 밀집, 면세 5,000엔", "Shinsaibashi-suji and Lucua for drugstores and fashion, tax-free over ¥5,000"],
+  ["아울렛: 린쿠 프리미엄 아울렛(난카이 공항선 40분, 760엔) — 공항 가는 날 오전에", "Rinku Premium Outlets (40 min, ¥760) — perfect the morning before a flight"],
+  ["구로몬 시장은 관광객 가격. 같은 건어물이 덴노지 마켓에서 30% 싸다", "Kuromon is tourist-priced; the same dried fish is about 30% less at Tennoji market"]
+ ],
+ "sale": [
+  ["1월 후쿠부쿠로·재고 정리, 7월 여름 세일", "Fukubukuro in January, summer sales in July"],
+  ["3월·9월 이월 상품 할인, 12월 연말 프로모션", "March and September clearance, year-end promotions in December"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 3,000엔대. eSIM 사전 설치가 공항 카운터 줄을 없앰","Airport SIMs are around ¥3,000; a pre-installed eSIM removes the counter queue"],"link":"airalo"},
+  {"ico":"🎟️","t":["USJ·주유패스","USJ and city passes"],"b":["유니버설 익스프레스 패스는 매진이 빠름 — 날짜 확정 후 바로 예약. 오사카 주유패스는 1일 3,600엔","Universal Express passes sell out — book once dates are fixed. The Osaka Amazing Pass is ¥3,600 a day"],"link":"klook"},
+  {"ico":"🚆","t":["공항→시내","Airport to city"],"b":["난카이 라피트 1,490엔(난바 38분), 공항 리무진 1,300~2,000엔. 택시는 15,000엔 이상","Nankai Rapi:t ¥1,490 (38 min to Namba); limousine bus ¥1,300–2,000; taxis exceed ¥15,000"]},
+  {"ico":"💵","t":["현금·교통카드","Cash and IC cards"],"b":["이코카·스이카 모두 사용 가능. 쿠시카츠·타코야키 노점은 현금", "ICOCA and Suica both work; kushikatsu and takoyaki stalls take cash"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["오코노미야키 인기집은 18시 이후 1시간 대기. 가이유칸은 20:00 마감(입장 19:00)","Popular okonomiyaki spots queue an hour after 18:00; Kaiyukan closes 20:00 with last entry 19:00"]}
+ ]
+}

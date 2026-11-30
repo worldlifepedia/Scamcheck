@@ -1,0 +1,28 @@
+{
+ "stay": [
+  ["에이샴플레: 가우디 명소·쇼핑·지하철 편리, 초행자 최적", "Eixample: Gaudí sights, shopping and metro — best first trip"],
+  ["그라시아·산트 안토니: 로컬 바·광장, 밤에도 비교적 안전", "Gràcia and Sant Antoni: local bars and squares, relatively safe at night"],
+  ["라발·람블라스 남쪽은 밤 소매치기·호객 많음 — 숙소 비추천", "Raval and lower La Rambla have pickpockets and touts at night — avoid staying there"]
+ ],
+ "night": [
+  ["엘 보른·바르셀로네타 바 거리, 1잔 4~8유로", "El Born and Barceloneta bars, €4–8 a glass"],
+  ["몬주익 분수쇼(목~일 21:00 전후, 무료), 시즌 확인", "Montjuïc fountain show Thu–Sun around 21:00, free in season"],
+  ["람블라스에서 길에서 파는 맥주·공연은 바가지 — 가게에서", "Street-sold beer and shows on La Rambla are overpriced; buy inside"]
+ ],
+ "shop": [
+  ["파세이그 데 그라시아·엘 코르트 잉글레스: 정가·면세", "Passeig de Gràcia and El Corte Inglés for full price and tax refunds"],
+  ["아울렛: 라 로카 빌리지 — 셔틀 왕복 약 20유로(40분), 또는 FGC+R6 기차", "La Roca Village: shuttle about €20 return (40 min), or FGC plus R6 train"],
+  ["보케리아 시장은 관광객 가격 — 현지인은 산트 안토니 시장", "La Boqueria is tourist-priced; locals use Sant Antoni market"]
+ ],
+ "sale": [
+  ["레바하스: 1~2월·7~8월 (스페인 전국 정기 세일)", "Rebaixas: January–February and July–August nationwide"],
+  ["1월 첫 주·7월 1일이 재고 가장 많음", "The first week of January and 1 July have the best stock"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 15~25유로, eSIM 사전 설치 가능", "Airport SIM €15–25; eSIM also works"],"link":"airalo"},
+  {"ico":"🎟️","t":["사그라다·구엘","Sagrada and Güell"],"b":["사그라다 26유로, 구엘 공원 18유로 — 공식 사이트 날짜 지정. 당일 매표는 매진", "Sagrada €26, Park Güell €18 — dated official tickets; same-day often sells out"],"link":"se3"},
+  {"ico":"🚌","t":["공항→시내","Airport to city"],"b":["에어로버스 7.25유로(35분), T-casual 10회 12유로. 택시 25~40유로", "Aerobús €7.25 (35 min), T-casual 10 rides €12, taxi €25–40"]},
+  {"ico":"💵","t":["소매치기 대비","Pickpockets"],"b":["람블라스·지하철·해변에서 가방 앞으로, 폰은 테이블 위에 두지 않기", "On La Rambla, the metro and the beach keep bags in front and phones off tables"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["점심 14~17시 상점 휴무, 저녁은 21시 이후. 일요일 대부분 휴무", "Shops close 14:00–17:00 and dinner starts after 21:00; most close Sundays"]}
+ ]
+}

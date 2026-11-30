@@ -1,0 +1,25 @@
+{
+ "stay": [
+  ["쩐푸 해변가: 리조트·식당 밀집, 야시장 도보권", "Tran Phu beachfront: resorts and restaurants, walk to the night market"],
+  ["시내(응우옌티엔 광장 북쪽): 현지 물가·시장 접근, 관광지보다 30% 저렴", "North of Nguyen Thien Thuat square: local prices, about 30% cheaper"],
+  ["빈펄 섬 숙소는 페리·케이블카 시간에 묶임 — 일정 짧으면 비추천", "Vinpearl island stays lock you to ferry and cable-car times — skip on short trips"]
+ ],
+ "night": [
+  ["해변 야시장(18:00~): 해산물 꼬치·과일. 무게와 가격 먼저", "Beach night market from 18:00: seafood skewers and fruit — agree weight and price first"],
+  ["쩐푸 해변 산책로와 루프탑 바, 22시 이후 조용해짐", "Tran Phu promenade and rooftop bars quieten after 22:00"],
+  ["4섬 보트투어는 밤 술자리보다 낮이 낫고, 스노클링 장비 포함 확인", "The four-island boat tour suits daytime; confirm snorkel gear is included"]
+ ],
+ "shop": [
+  ["담시장: 건해산물·커피·캐슈넛. 관광객 가격이니 30% 깎기", "Dam market for dried seafood, coffee and cashews — bargain down 30%"],
+  ["빈컴 플라자·롯데마트: 정찰제, 유심·기념품 한 번에", "Vincom Plaza and Lotte Mart: fixed prices for SIMs and gifts"],
+  ["아울렛은 없음. 제비집(옌사오)은 시장보다 전문점이 정품 보장", "No outlets; buy bird's nest at a specialist shop rather than the market"]
+ ],
+ "sale": [
+  ["뗏(1~2월)과 6~8월 여름 할인, 11.11 온라인", "Tet (Jan–Feb) and June–August sales; 11.11 online"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항/시내 유심 150,000동대. eSIM 사전 설치가 가장 간편","SIMs run about 150,000 dong; a pre-installed eSIM is simplest"],"link":"airalo"},
+  {"ico":"🚕","t":["이동","Getting around"],"b":["그랩 3km 4~6만동. 오토바이 택시는 헬멧 필수, 짐은 작게","Grab is 40–60k for 3 km; motorbike taxis need a helmet and a small bag"]},
+  {"ico":"💵","t":["환전·현금","Money"],"b":["시내 금은방 환율이 공항보다 유리. 머드온천·섬투어는 현장 결제도 가능","Gold-shop rates beat the airport; mud baths and island tours take cash on site"]}
+ ]
+}

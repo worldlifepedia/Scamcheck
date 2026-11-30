@@ -1,0 +1,712 @@
+[
+[
+"팟카파오 무쌉 1접시",
+"Pad kra pao, holy basil",
+"s",
+60,
+90
+],
+[
+"쏨땀 1접시",
+"Som tam",
+"s",
+50,
+80
+],
+[
+"꽈이띠아오 1그릇",
+"Kuay teow noodle soup",
+"s",
+50,
+80
+],
+[
+"보트누들 1그릇",
+"Boat noodles",
+"s",
+50,
+80
+],
+[
+"카오만가이 1접시",
+"Khao man gai",
+"s",
+50,
+70
+],
+[
+"무핑 꼬치 1개",
+"Moo ping skewer",
+"s",
+20,
+40,
+"1꼬치|Per skewer",
+""
+],
+[
+"사이크록 1개",
+"Sai krok isan sausage",
+"s",
+15,
+25,
+"1개|Each",
+""
+],
+[
+"가이양 반마리",
+"Gai yang, half chicken",
+"s",
+90,
+150,
+"반마리|Half",
+""
+],
+[
+"카오니아오 1팩",
+"Sticky rice",
+"s",
+15,
+25,
+"1팩|Per pack",
+""
+],
+[
+"로티 1장",
+"Roti",
+"s",
+30,
+50,
+"1장|Each",
+""
+],
+[
+"칸놈크록 6개",
+"Kanom krok, 6",
+"s",
+20,
+35,
+"6개|6 pcs",
+""
+],
+[
+"튀긴 곤충 한 봉",
+"Fried insects",
+"s",
+30,
+60,
+"1봉|Per bag",
+""
+],
+[
+"푸팟퐁커리",
+"Crab curry",
+"r",
+250,
+450
+],
+[
+"똠얌꿍 1인",
+"Tom yum goong",
+"r",
+150,
+280
+],
+[
+"똠카가이 1인",
+"Tom kha gai",
+"r",
+120,
+200
+],
+[
+"카오소이",
+"Khao soi",
+"r",
+80,
+130
+],
+[
+"팟씨유",
+"Pad see ew",
+"s",
+60,
+90
+],
+[
+"카이짠 1접시",
+"Kai jiao omelette",
+"s",
+50,
+80
+],
+[
+"네아우볶음밥",
+"Beef fried rice",
+"s",
+70,
+110
+],
+[
+"똠얌 볶음밥",
+"Tom yum fried rice",
+"s",
+80,
+120
+],
+[
+"나암 담은 쌀국수",
+"Thai rice noodle bowl",
+"s",
+50,
+80
+],
+[
+"짜오 응아 1그릇",
+"Chao nga",
+"r",
+60,
+90
+],
+[
+"망고 셰이크",
+"Mango shake",
+"c",
+50,
+80
+],
+[
+"타이 아이스 커피",
+"Thai iced coffee",
+"c",
+50,
+80
+],
+[
+"오렌지 주스",
+"Fresh orange juice",
+"s",
+40,
+70
+],
+[
+"코코넛 워터",
+"Coconut water",
+"s",
+40,
+70
+],
+[
+"수박 스무디",
+"Watermelon smoothie",
+"c",
+50,
+80
+],
+[
+"창 맥주",
+"Chang beer",
+"b",
+60,
+90,
+"1병|Bottle",
+""
+],
+[
+"레오 맥주",
+"Leo beer",
+"b",
+70,
+100,
+"1병|Bottle",
+""
+],
+[
+"싱하 맥주",
+"Singha beer",
+"b",
+80,
+120,
+"1병|Bottle",
+""
+],
+[
+"수제 맥주 1파인트",
+"Craft beer, 1 pint",
+"b",
+150,
+250
+],
+[
+"상솜 1병",
+"Sangsom rum",
+"b",
+300,
+450,
+"1병|Bottle",
+""
+],
+[
+"타이 위스키 1병",
+"Thai whisky",
+"b",
+250,
+400,
+"1병|Bottle",
+""
+],
+[
+"망고 1kg",
+"Mango, 1 kg",
+"m",
+80,
+140,
+"1kg|Per kg",
+""
+],
+[
+"망고스틴 1kg",
+"Mangosteen, 1 kg",
+"m",
+80,
+150,
+"1kg|Per kg",
+""
+],
+[
+"람부탄 1kg",
+"Rambutan, 1 kg",
+"m",
+50,
+100,
+"1kg|Per kg",
+""
+],
+[
+"용과 1kg",
+"Dragon fruit, 1 kg",
+"m",
+50,
+90,
+"1kg|Per kg",
+""
+],
+[
+"포멜로 1개",
+"Pomelo",
+"m",
+60,
+100,
+"1개|Each",
+""
+],
+[
+"롱콩 1kg",
+"Longkong, 1 kg",
+"m",
+80,
+150,
+"1kg|Per kg",
+""
+],
+[
+"잭프루트 1kg",
+"Jackfruit, 1 kg",
+"m",
+60,
+100,
+"1kg|Per kg",
+""
+],
+[
+"로즈애플 1kg",
+"Rose apple, 1 kg",
+"m",
+60,
+100,
+"1kg|Per kg",
+""
+],
+[
+"두리안 1kg",
+"Durian, 1 kg",
+"m",
+200,
+350,
+"1kg|Per kg",
+""
+],
+[
+"파인애플 1개",
+"Pineapple",
+"m",
+40,
+80,
+"1개|Each",
+""
+],
+[
+"수박 1kg",
+"Watermelon, 1 kg",
+"m",
+30,
+60,
+"1kg|Per kg",
+""
+],
+[
+"보라빙수",
+"Bualoi shaved ice",
+"s",
+60,
+100
+],
+[
+"탑팀크롭",
+"Tub tim krob",
+"s",
+40,
+60
+],
+[
+"타이 팬케이크",
+"Thai pancake",
+"s",
+30,
+50
+],
+[
+"건망고 500g",
+"Dried mango, 500 g",
+"q",
+150,
+300,
+"500g|Per 500 g",
+""
+],
+[
+"캐슈넛 500g",
+"Cashews, 500 g",
+"q",
+200,
+350,
+"500g|Per 500 g",
+""
+],
+[
+"타이티 잎 200g",
+"Thai tea leaves, 200 g",
+"q",
+120,
+200,
+"200g|Per 200 g",
+""
+],
+[
+"코코넛 오일",
+"Coconut oil",
+"q",
+150,
+250,
+"1병|Bottle",
+""
+],
+[
+"허브 밤",
+"Herbal balm",
+"q",
+80,
+150,
+"1개|Each",
+""
+],
+[
+"향 꾸러미",
+"Incense bundle",
+"q",
+80,
+150
+],
+[
+"실크 스카프",
+"Silk scarf",
+"q",
+400,
+900
+],
+[
+"코끼리 바지",
+"Elephant pants",
+"q",
+150,
+300,
+"1벌|Per pair",
+""
+],
+[
+"무에타이 반바지",
+"Muay Thai shorts",
+"q",
+400,
+800,
+"1벌|Per pair",
+""
+],
+[
+"툭툭 자석",
+"Tuk-tuk magnet",
+"q",
+50,
+100
+],
+[
+"열쇠고리",
+"Keychain",
+"q",
+30,
+80
+],
+[
+"도자기 찻잔",
+"Celadon cup",
+"q",
+250,
+600,
+"1개|Each",
+""
+],
+[
+"벤자롱 접시",
+"Benjarong plate",
+"q",
+500,
+1500,
+"1개|Each",
+""
+],
+[
+"태국 부적",
+"Thai amulet",
+"q",
+200,
+1000,
+"1개|Each",
+""
+],
+[
+"BTS 1회권",
+"BTS ride",
+"u",
+17,
+62,
+"1회|One ride",
+""
+],
+[
+"MRT 1회권",
+"MRT ride",
+"u",
+17,
+45,
+"1회|One ride",
+""
+],
+[
+"에어포트 레일 링크",
+"Airport Rail Link",
+"u",
+45,
+45,
+"1회|One ride",
+""
+],
+[
+"시티버스 1회",
+"City bus",
+"u",
+15,
+25,
+"1회|One ride",
+""
+],
+[
+"짜오프라야 페리",
+"Chao Phraya ferry",
+"u",
+15,
+20,
+"1회|One ride",
+""
+],
+[
+"모터사이 택시 3km",
+"Motorbike taxi, 3 km",
+"x",
+30,
+60,
+"",
+""
+],
+[
+"툭툭 3km",
+"Tuk-tuk, 3 km",
+"x",
+100,
+150,
+"",
+"값은 타기 전에",
+"Agree before you ride"
+],
+[
+"그랩 5km",
+"Grab, 5 km",
+"x",
+120,
+180,
+"",
+""
+],
+[
+"그랩바이크 5km",
+"GrabBike, 5 km",
+"x",
+40,
+60,
+"",
+""
+],
+[
+"BTS 1일권",
+"BTS one-day pass",
+"u",
+150,
+150,
+"1일|Per day",
+""
+],
+[
+"라빗 카드",
+"Rabbit card",
+"u",
+100,
+300,
+"1장|Card",
+""
+],
+[
+"왓포 입장",
+"Wat Pho entry",
+"t",
+300,
+300,
+"1인|Per person",
+""
+],
+[
+"왓아룬 입장",
+"Wat Arun entry",
+"t",
+200,
+200,
+"1인|Per person",
+""
+],
+[
+"짐톰슨 하우스",
+"Jim Thompson House",
+"t",
+200,
+200,
+"1인|Per person",
+""
+],
+[
+"수상시장 투어",
+"Floating market tour",
+"k",
+800,
+1500,
+"1인|Per person",
+""
+],
+[
+"아유타야 투어",
+"Ayutthaya day tour",
+"k",
+1200,
+2500,
+"1인|Per person",
+""
+],
+[
+"무에타이 경기장",
+"Muay Thai stadium",
+"k",
+1500,
+2500,
+"1인|Per person",
+""
+],
+[
+"디너 크루즈",
+"Dinner cruise",
+"k",
+1200,
+2500,
+"1인|Per person",
+""
+],
+[
+"타이 요리 클래스",
+"Thai cooking class",
+"k",
+1200,
+2500,
+"1인|Per person",
+""
+],
+[
+"코끼리 보호소",
+"Elephant sanctuary",
+"k",
+2500,
+4000,
+"1인|Per person",
+""
+],
+[
+"오일 마사지 60분",
+"Oil massage, 60 min",
+"k",
+500,
+800,
+"60분|60 min",
+""
+],
+[
+"발 마사지 60분",
+"Foot massage, 60 min",
+"k",
+300,
+500,
+"60분|60 min",
+""
+],
+[
+"사원 복장 대여",
+"Temple cover-up rental",
+"q",
+100,
+200,
+"1벌|Per set",
+""
+],
+[
+"공항 라운지",
+"Airport lounge",
+"p",
+900,
+1500,
+"1인|Per person",
+""
+]
+]

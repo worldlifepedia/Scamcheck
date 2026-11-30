@@ -1,0 +1,27 @@
+{
+ "stay": [
+  ["센트룸(운하 지대): 관광·도보 이동 최고, 가격 높고 좁음", "Centrum canal belt: walk everywhere, pricey and narrow"],
+  ["요르단·데 피프: 조용한 골목·카페, 현지 분위기", "Jordaan and De Pijp: quiet lanes and cafes, local feel"],
+  ["노르트·오스트: 가성비, 페리·트램으로 이동", "Noord and Oost: value stays, reachable by ferry or tram"]
+ ],
+ "night": [
+  ["레이드세플레인·레멜란드 광장: 바·클럽 밀집, 자전거 도로 조심", "Leidseplein and Rembrandtplein for bars and clubs — watch the bike lanes"],
+  ["요르단 브라운 카페(맥주 5~8유로), 1시 전후 마감", "Jordaan brown cafes (beer €5–8) close around 01:00"],
+  ["운하변 밤 산책은 조명 좋은 구간 위주", "At night stay on lit canal stretches"]
+ ],
+ "shop": [
+  ["칼버스트라트·하렘머: 패션·빈티지", "Kalverstraat and Haarlemmerstraat for fashion and vintage"],
+  ["바타비아 스타드(기차 1시간): 아울렛", "Batavia Stad (1 hour by train) for outlets"],
+  ["알버트 카위프 마켓(월~토): 치즈·기념품, 토요일 붐빔", "Albert Cuyp market (Mon–Sat) for cheese and gifts"]
+ ],
+ "sale": [
+  ["1월·7월 정기 세일, 4월 킹스데이 전후", "January and July sales; around King's Day in April"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 15~25유로, eSIM 사전 설치 가능", "Airport SIM €15–25; eSIM also works"],"link":"airalo"},
+  {"ico":"🎟️","t":["미술관","Museums"],"b":["국립미술관 25유로, 반 고흐 24유로 — 시간 지정 예약. 안네 프랑크는 2주 전 오픈", "Rijksmuseum €25, Van Gogh €24 — timed booking; Anne Frank tickets open two weeks ahead"],"link":"se3"},
+  {"ico":"🚆","t":["공항→시내","Airport to city"],"b":["스키폴 기차 5.6유로(17분), 버스 6.5유로. 택시 40~50유로", "Schiphol train €5.6 (17 min), bus €6.5; taxi €40–50"]},
+  {"ico":"🚲","t":["자전거","Bikes"],"b":["자전거 도로에 서 있으면 위험 — 빨간 길은 자전거 전용. 렌탈 12~20유로/일", "Never stand in the red bike lanes; rentals €12–20 a day"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["슈퍼마켓 20~22시 마감, 일요일 12시 이후 단축 영업", "Supermarkets close 20:00–22:00 and open late Sundays"]}
+ ]
+}

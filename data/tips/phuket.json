@@ -1,0 +1,26 @@
+{
+ "stay": [
+  ["카타·카론: 가족·해변 중심, 조용함", "Kata and Karon: family beaches, calmer"],
+  ["방라·파통: 유흥·밤문화, 새벽까지 시끄러움", "Patong and Bangla: nightlife, loud until dawn"],
+  ["푸켓 올드타운: 카페·건축, 현지 물가", "Phuket Old Town: cafes, architecture, local prices"]
+ ],
+ "night": [
+  ["방라 로드: 버킷 300~500밧, 호객·바가지 많음 — 잔은 손에", "Bangla Road: buckets 300–500 baht with touts; keep your glass in hand"],
+  ["나이한·카타 야시장(주 2~3회)이 가격 착함", "Nai Harn and Kata night markets (2–3 times a week) are cheaper"],
+  ["해변 바는 자릿세·서비스료 10% 확인", "Beach bars add a seat charge or 10% service — check first"]
+ ],
+ "shop": [
+  ["센트럴 플로레스타·정션? 아니고 '센트럴 푸켓'이 무난", "Central Phuket is the easy mall"],
+  ["프리미엄 아울렛 푸켓: 방콕보다 작지만 브랜드 할인", "Premium Outlet Phuket is small but discounts brands"],
+  ["진주·조개 공예는 올드타운 전문점이 정품", "Buy pearls and shell crafts at Old Town specialists"]
+ ],
+ "sale": [
+  ["6~8월·12월 세일, 송크란 4월 프로모션", "June–August and December sales; Songkran promotions in April"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 299~599밧, eSIM 사전 설치 가능", "Airport SIM 299–599 baht; eSIM also works"],"link":"airalo"},
+  {"ico":"🚐","t":["공항→해변","Airport to the beach"],"b":["공항 택시 800~1,200밧(정액권), 그랩 600~900밧. 송태우 50~100밧(시내)", "Airport taxi 800–1,200 baht (fixed voucher), Grab 600–900; songthaew 50–100 in town"]},
+  {"ico":"⛴️","t":["섬 이동","Island ferries"],"b":["피피 페리 400~600밧, 스피드보트 1,200~1,800밧. 우기엔 결항 잦음", "Phi Phi ferry 400–600 baht, speedboat 1,200–1,800; rough-season cancellations are common"]},
+  {"ico":"💵","t":["현금","Cash"],"b":["야시장·송태우는 현금. ATM 수수료 220밧 고정", "Markets and songthaews are cash; ATMs charge a flat 220 baht"]}
+ ]
+}

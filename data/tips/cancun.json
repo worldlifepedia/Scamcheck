@@ -1,0 +1,27 @@
+{
+ "stay": [
+  ["호텔존: 리조트·해변, 올인클루시브 중심", "Hotel Zone: resorts and beach, mostly all-inclusive"],
+  ["엘 센트로(시내): 현지 물가·식당, 페리·ADO 버스 접근", "El Centro: local prices and food, close to the ferry and ADO buses"],
+  ["푸에르토 모레로스: 조용한 해변, 시내까지 20분", "Puerto Morelos: quiet beach, 20 minutes from town"]
+ ],
+ "night": [
+  ["호텔존 나이트클럽(입장 500~1,500 MXN), 음료값 확인", "Hotel Zone clubs charge 500–1,500 MXN entry — confirm drink prices"],
+  ["엘 센트로 타코 거리·야시장(22시 전후 마감)", "El Centro taco streets and night market close around 22:00"],
+  ["해변 밤 산책은 호텔 구역 위주", "Walk the beach at night only in hotel sections"]
+ ],
+ "shop": [
+  ["라 이슬라 쇼핑몰·플라자 라스 아메리카스: 기념품·정찰제", "La Isla and Plaza Las Américas for gifts at fixed prices"],
+  ["5번가(플라야 델 카르멘): 흥정, 관광객 가격 2배", "Quinta Avenida in Playa del Carmen is double price — bargain"],
+  ["아울렛: 라 이슬라·말레콘 아메리카스에서 브랜드 할인", "La Isla and Malecón Américas have brand discounts"]
+ ],
+ "sale": [
+  ["부엔 피네스(11월), 1월·7월 정기 세일", "Buen Fin in November, January and July sales"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 300~600 MXN, eSIM 사전 설치 가능", "Airport SIM 300–600 MXN; eSIM also works"],"link":"airalo"},
+  {"ico":"🎟️","t":["치첸이트사·세노테","Chichen Itza and cenotes"],"b":["치첸이트사 700~1,200 MXN(주립+연방 입장료 별도), 온라인 예약이 줄을 줄임", "Chichen Itza 700–1,200 MXN (state and federal fees); online booking cuts queues"],"link":"se3"},
+  {"ico":"🚌","t":["공항→시내","Airport to city"],"b":["ADO 버스 150~200 MXN(30분), 택시 400~600 MXN. 호텔 셔틀 사전 예약", "ADO bus 150–200 MXN (30 min), taxi 400–600; pre-book the hotel shuttle"]},
+  {"ico":"💵","t":["현금·팁","Cash and tips"],"b":["달러 받지만 환율 불리 — 페소 현금. 팁 10~15%", "They take dollars at poor rates — carry pesos; tips 10–15%"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["치첸이트사는 8~17시, 오전 10시 전이 덜 덥고 한산", "Chichen Itza runs 08:00–17:00; before 10:00 is cooler and quieter"]}
+ ]
+}

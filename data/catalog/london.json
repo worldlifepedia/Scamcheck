@@ -1,0 +1,415 @@
+[
+[
+"피시앤칩스",
+"Fish and chips",
+"r",
+12,
+20
+],
+[
+"풀 잉글리시",
+"Full English breakfast",
+"r",
+12,
+18
+],
+[
+"파이 앤 매시",
+"Pie and mash",
+"r",
+8,
+14
+],
+[
+"뱅거스 앤 매시",
+"Bangers and mash",
+"r",
+12,
+18
+],
+[
+"선데이 로스트",
+"Sunday roast",
+"r",
+18,
+28
+],
+[
+"치킨 티카 마살라",
+"Chicken tikka masala",
+"r",
+12,
+20
+],
+[
+"브릭레인 카레",
+"Brick Lane curry",
+"r",
+14,
+25
+],
+[
+"잭킷 포테이토",
+"Jacket potato",
+"s",
+6,
+10
+],
+[
+"콘위시 파스티",
+"Cornish pasty",
+"s",
+5,
+9
+],
+[
+"애프터눈 티",
+"Afternoon tea",
+"r",
+35,
+75,
+"1인|Per person",
+""
+],
+[
+"스콘",
+"Scone",
+"c",
+4,
+7
+],
+[
+"스티키 토피 푸딩",
+"Sticky toffee pudding",
+"r",
+8,
+12
+],
+[
+"아메리카노",
+"Americano",
+"c",
+3.5,
+5
+],
+[
+"플랫 화이트",
+"Flat white",
+"c",
+4,
+5.5
+],
+[
+"펍 파인트",
+"Pub pint",
+"b",
+5,
+7.5,
+"1파인트|Per pint",
+""
+],
+[
+"Pimm's",
+"Pimm's cup",
+"b",
+7,
+10
+],
+[
+"진 토닉",
+"Gin and tonic",
+"b",
+9,
+14
+],
+[
+"버러 마켓 치즈",
+"Borough cheese",
+"m",
+5,
+12,
+"100g|Per 100 g",
+""
+],
+[
+"사과 1kg",
+"Apples, 1 kg",
+"m",
+3,
+5,
+"1kg|Per kg",
+""
+],
+[
+"딸기 400g",
+"Strawberries, 400 g",
+"m",
+4,
+7,
+"400g|Per 400 g",
+""
+],
+[
+"숏브레드",
+"Shortbread",
+"q",
+4,
+9
+],
+[
+"브리티시 티 100g",
+"British tea, 100 g",
+"q",
+5,
+12,
+"100g|Per 100 g",
+""
+],
+[
+"HP 소스",
+"HP sauce",
+"q",
+3,
+5,
+"1병|Bottle",
+""
+],
+[
+"머스터드",
+"English mustard",
+"q",
+3,
+6,
+"1병|Bottle",
+""
+],
+[
+"축구 셔츠",
+"Football shirt",
+"q",
+60,
+110
+],
+[
+"우산",
+"Umbrella",
+"q",
+15,
+40
+],
+[
+"트위드 모자",
+"Tweed cap",
+"q",
+30,
+80
+],
+[
+"리버티 프린트",
+"Liberty print scarf",
+"q",
+40,
+120
+],
+[
+"토트백",
+"Tote bag",
+"q",
+12,
+30
+],
+[
+"엽서 5장",
+"Postcards, 5",
+"q",
+4,
+9,
+"5장|5 pcs",
+""
+],
+[
+"자석 기념품",
+"Fridge magnet",
+"q",
+4,
+8
+],
+[
+"열쇠고리",
+"Keychain",
+"q",
+5,
+10
+],
+[
+"초콜릿 200g",
+"Chocolate, 200 g",
+"q",
+6,
+14,
+"200g|Per 200 g",
+""
+],
+[
+"런던 지하철 1회",
+"Tube ride",
+"u",
+2.8,
+5.6,
+"1회|One ride",
+""
+],
+[
+"런던 버스",
+"London bus",
+"u",
+1.75,
+1.75,
+"1회|One ride",
+""
+],
+[
+"컨택트리스 일일한도",
+"Contactless daily cap",
+"u",
+8.9,
+8.9,
+"1일|Per day",
+""
+],
+[
+"히드로 익스프레스",
+"Heathrow Express",
+"p",
+25,
+32,
+"1회|One ride",
+""
+],
+[
+"엘리자베스 라인",
+"Elizabeth line",
+"p",
+12,
+15,
+"1회|One ride",
+""
+],
+[
+"개트윅 익스프레스",
+"Gatwick Express",
+"p",
+20,
+25,
+"1회|One ride",
+""
+],
+[
+"공항 택시",
+"Airport taxi",
+"p",
+60,
+110,
+"",
+""
+],
+[
+"런던타워",
+"Tower of London",
+"t",
+35,
+40,
+"1인|Per person",
+""
+],
+[
+"런던아이",
+"London Eye",
+"t",
+29,
+40,
+"1인|Per person",
+""
+],
+[
+"웨스트민스터 사원",
+"Westminster Abbey",
+"t",
+30,
+30,
+"1인|Per person",
+""
+],
+[
+"세인트폴 성당",
+"St Paul's Cathedral",
+"t",
+25,
+25,
+"1인|Per person",
+""
+],
+[
+"큐 왕립식물원",
+"Kew Gardens",
+"t",
+18,
+22,
+"1인|Per person",
+""
+],
+[
+"윈저성",
+"Windsor Castle",
+"t",
+30,
+33,
+"1인|Per person",
+""
+],
+[
+"해리포터 스튜디오",
+"Harry Potter Studio",
+"k",
+53,
+60,
+"1인|Per person",
+""
+],
+[
+"웨스트엔드 뮤지컬",
+"West End show",
+"k",
+30,
+100,
+"1인|Per person",
+""
+],
+[
+"옥스퍼드 당일투어",
+"Oxford day tour",
+"k",
+60,
+90,
+"1인|Per person",
+""
+],
+[
+"마사지 60분",
+"Massage, 60 min",
+"k",
+50,
+90,
+"60분|60 min",
+""
+],
+[
+"짐 보관 1일",
+"Luggage locker",
+"t",
+6,
+12,
+"1일|Per day",
+""
+]
+]

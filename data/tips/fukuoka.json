@@ -1,0 +1,26 @@
+{
+ "stay": [
+  ["하카타역 주변: 신칸센·공항 지하철 2정거장, 식당 밀집", "Around Hakata Station: shinkansen, two subway stops to the airport, lots of food"],
+  ["텐진: 쇼핑·야타이 도보권, 밤에도 활기", "Tenjin: shopping and yatai on foot, lively at night"],
+  ["나카스 강변 숙소는 야타이 소음 있음 — 22시 이후 조용한 방 요청", "Nakasu riverside rooms hear the yatai crowd — ask for a quiet side"]
+ ],
+ "night": [
+  ["나카스 야타이(18:00~): 라멘 900~1,300엔, 오뎅. 자리 잡기 전에 가격판 확인", "Nakasu yatai from 18:00: ramen ¥900–1,300 and oden; check the price board before sitting"],
+  ["텐진 니시도리·다이묘 골목의 작은 바, 1인 2,000~3,000엔", "Small bars in Tenjin Nishi-dori and Daimyo, ¥2,000–3,000 a head"],
+  ["야타이는 현금만인 곳 많음 — 만엔 지폐 준비", "Many yatai are cash only — bring smaller notes"]
+ ],
+ "shop": [
+  ["캐널시티·텐진 지하상가: 면세·드럭스토어", "Canal City and Tenjin Chikagai for tax-free and drugstores"],
+  ["마리노아시티(하카타역 버스 40분): 아울렛·대관람차", "Marinoa City (40 min by bus): outlets and a Ferris wheel"],
+  ["멘타이코는 하카타역 이치란? 아니고 '후쿠야' 같은 전문점이 포장에 강함", "Buy mentaiko at a specialist counter for proper packing"]
+ ],
+ "sale": [
+  ["1월 후쿠부쿠로, 7월 여름 세일, 12월 연말", "Lucky bags in January, summer sales in July, year-end in December"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 3,000엔대, eSIM 사전 설치가 편함", "Airport SIMs around ¥3,000; an eSIM is easier"],"link":"airalo"},
+  {"ico":"🚇","t":["공항→시내","Airport to city"],"b":["후쿠오카 공항→하카타 지하철 260엔, 5분. 택시는 1,500~2,000엔", "Fukuoka Airport to Hakata: subway ¥260 in 5 minutes; taxi ¥1,500–2,000"]},
+  {"ico":"💵","t":["현금","Cash"],"b":["야타이·시장은 현금. 편의점 ATM은 7은행이 수수료 낮음", "Yatai and markets are cash; 7-Bank ATMs have the lowest fees"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["야타이는 비 오는 날 휴무 많음. 규슈 국립박물관은 월요일 휴관", "Yatai often close in rain; the Kyushu National Museum closes Mondays"]}
+ ]
+}

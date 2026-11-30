@@ -1,0 +1,28 @@
+{
+ "stay": [
+  ["클락키·차이나타운: 관광지 도보권, MRT 환승 편함", "Clarke Quay and Chinatown: walk to sights, easy MRT"],
+  ["부기스·리틀인디아: 가성비 호텔, 야시장 분위기", "Bugis and Little India: value hotels and market energy"],
+  ["마리나베이·오차드: 비싸지만 전망·쇼핑 최고", "Marina Bay and Orchard: expensive but best views and shopping"]
+ ],
+ "night": [
+  ["클락키·로버트슨 키 바 거리, 22시 이후 활기", "Clarke Quay and Robertson Quay bars pick up after 22:00"],
+  ["가든스 바이 더 베이 라이트쇼 19:45·20:45 무료", "Gardens by the Bay light show 19:45 and 20:45, free"],
+  ["호커센터는 22시 전후 마감, 늦은 밤은 자프랑? 아니라 뉴턴이 편함", "Hawker centres close around 22:00; Newton is the late option"]
+ ],
+ "shop": [
+  ["오차드로드: 면세·백화점, 주말 혼잡", "Orchard Road for tax-free and department stores, busy weekends"],
+  ["부기스 스트리트 마켓: 기념품·가성비", "Bugis Street Market for gifts and value"],
+  ["아울렛: IMM(주롱, MRT 30분) — 현지인 아울렛", "IMM in Jurong (30 min by MRT) is the local outlet"],
+  ["면세 환급은 100 SGD 이상, 공항에서 eTRS", "Tax refund over S$100 via eTRS at the airport"]
+ ],
+ "sale": [
+  ["GSS(대규모 세일) 6~8월, 11.11·12.12, 연말", "Great Singapore Sale June–August, 11.11, 12.12, year-end"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 12~30 SGD, eSIM 사전 설치 가능", "Airport SIM S$12–30; eSIM also works"],"link":"airalo"},
+  {"ico":"🎟️","t":["입장권","Tickets"],"b":["가든스 돔·MBS 스카이파크·유니버설은 온라인 예약이 10~20% 저렴", "Gardens domes, MBS SkyPark and Universal are 10–20% cheaper online"],"link":"se3"},
+  {"ico":"🚇","t":["공항→시내","Airport to city"],"b":["MRT 2~3 SGD(30분), 택시 25~40 SGD. 심야는 택시만", "MRT S$2–3 in 30 minutes; taxi S$25–40, the only option late at night"]},
+  {"ico":"💵","t":["현금·결제","Cash and cards"],"b":["호커센터는 현금·PayNow. 카드만 받는 곳은 3% 붙는 경우", "Hawker centres take cash or PayNow; some card-only spots add 3%"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["호커센터 인기집은 14시 이후 재료 소진. 일요일 일부 상점 휴무", "Popular hawker stalls sell out after 14:00; some shops close Sundays"]}
+ ]
+}

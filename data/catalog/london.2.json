@@ -1,0 +1,294 @@
+[
+[
+"보로 마켓 치즈 토스티",
+"Borough cheese toastie",
+"n",
+7,
+12
+],
+[
+"보로 마켓 굴 3개",
+"Borough oysters, 3",
+"n",
+9,
+15,
+"3개|3 pcs",
+""
+],
+[
+"포크 파이",
+"Pork pie",
+"s",
+4,
+7
+],
+[
+"스카치 에그",
+"Scotch egg",
+"s",
+4,
+7
+],
+[
+"젤리드 일",
+"Jellied eels",
+"s",
+6,
+10
+],
+[
+"솔트 비프 베이글",
+"Salt beef beigel",
+"s",
+8,
+12
+],
+[
+"팔라펠 랩",
+"Falafel wrap",
+"s",
+6,
+9
+],
+[
+"할루미 랩",
+"Halloumi wrap",
+"s",
+7,
+11
+],
+[
+"저크 치킨",
+"Jerk chicken",
+"s",
+8,
+13
+],
+[
+"사모사 2개",
+"Samosa, 2",
+"s",
+3,
+6,
+"2개|2 pcs",
+""
+],
+[
+"칩 버티",
+"Chip butty",
+"s",
+4,
+6
+],
+[
+"크럼펫",
+"Crumpet",
+"c",
+3,
+5
+],
+[
+"베이크웰 타르트",
+"Bakewell tart",
+"c",
+3,
+6
+],
+[
+"이튼 메스",
+"Eton mess",
+"c",
+5,
+8
+],
+[
+"밀리언aire 쇼트브레드",
+"Millionaire shortbread",
+"c",
+3,
+6
+],
+[
+"퓨지 200g",
+"Fudge, 200 g",
+"q",
+4,
+8,
+"200g|Per 200 g",
+""
+],
+[
+"토피 200g",
+"Toffee, 200 g",
+"q",
+4,
+8,
+"200g|Per 200 g",
+""
+],
+[
+"마멀레이드",
+"Marmalade",
+"q",
+4,
+7,
+"1병|Bottle",
+""
+],
+[
+"체다 치즈 200g",
+"Cheddar, 200 g",
+"q",
+4,
+8,
+"200g|Per 200 g",
+""
+],
+[
+"런던 드라이 진",
+"London dry gin",
+"q",
+25,
+45,
+"1병|Bottle",
+""
+],
+[
+"영국 에일 1병",
+"British ale",
+"q",
+3,
+6,
+"1병|Bottle",
+""
+],
+[
+"사이다 1병",
+"Cider",
+"b",
+4,
+7,
+"1병|Bottle",
+""
+],
+[
+"엘더플라워 소다",
+"Elderflower soda",
+"c",
+3,
+5
+],
+[
+"샌드위치? 아님",
+"Sandwich (premium)",
+"s",
+5,
+9
+],
+[
+"해ampton 코트",
+"Hampton Court Palace",
+"t",
+27,
+30,
+"1인|Per person",
+""
+],
+[
+"템스 크루즈",
+"Thames cruise",
+"k",
+15,
+25,
+"1인|Per person",
+""
+],
+[
+"더 샤드 전망대",
+"The Shard view",
+"t",
+32,
+40,
+"1인|Per person",
+""
+],
+[
+"매드ام 투소",
+"Madame Tussauds",
+"t",
+35,
+45,
+"1인|Per person",
+""
+],
+[
+"런던 던전",
+"London Dungeon",
+"t",
+30,
+40,
+"1인|Per person",
+""
+],
+[
+"스톤헨지 투어",
+"Stonehenge tour",
+"k",
+60,
+90,
+"1인|Per person",
+""
+],
+[
+"바스 당일투어",
+"Bath day tour",
+"k",
+60,
+90,
+"1인|Per person",
+""
+],
+[
+"코츠월드 투어",
+"Cotswolds tour",
+"k",
+70,
+100,
+"1인|Per person",
+""
+],
+[
+"아스널 스타디움 투어",
+"Arsenal stadium tour",
+"t",
+30,
+40,
+"1인|Per person",
+""
+],
+[
+"그리니치 관측소",
+"Greenwich observatory",
+"t",
+18,
+20,
+"1인|Per person",
+""
+],
+[
+"커티 사크",
+"Cutty Sark",
+"t",
+18,
+18,
+"1인|Per person",
+""
+],
+[
+"포테이토? no",
+"Pie shop lunch",
+"r",
+8,
+12
+]
+]

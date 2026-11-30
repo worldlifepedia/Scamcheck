@@ -1,0 +1,28 @@
+{
+ "stay": [
+  ["신주쿠: JR·지하철 중심, 밤에도 편리. 가부키초 안쪽은 호객·소음", "Shinjuku: best transport and late food; the Kabukicho core is noisy with touts"],
+  ["시부야·에비스: 젊은 상권·카페. 아사쿠사·우에노는 저렴하고 정감 있음", "Shibuya/Ebisu for youth and cafes; Asakusa/Ueno for cheaper, calmer stays"],
+  ["도쿄역·니혼바시: 신칸센·공항 접근 최고, 가격 높음", "Tokyo Station/Nihonbashi: best for shinkansen and airports, priciest"]
+ ],
+ "night": [
+  ["오모이데요코초·논베이(시부야): 좁은 골목 이자카야, 자릿세 확인", "Omoide Yokocho and Nonbei Yokocho: tiny izakayas, check the otoshi charge"],
+  ["롯폰기·가부키초는 길에서 말 거는 사람 무시 — 따라가지 말 것", "In Roppongi and Kabukicho ignore anyone soliciting you on the street"],
+  ["아사쿠사·야나카 골목의 로컬 이자카야가 가격·분위기 모두 낫다", "Local izakayas in Asakusa and Yanaka are cheaper and friendlier"]
+ ],
+ "shop": [
+  ["긴자·오모테산도: 정가·면세, 시부야 파르코·하라주쿠는 젊은 브랜드", "Ginza and Omotesando for full-price and tax-free; Shibuya Parco and Harajuku for young brands"],
+  ["아울렛: 미쓰이 아울렛 파크 오다이바(도쿄텔레포트 30분), 마쿠하리 프리미엄 아울렛(도쿄역 버스 60분·1,300엔)", "Mitsui Outlet Park Odaiba (30 min) or Makuhari Premium Outlets (60 min by bus, ¥1,300)"],
+  ["돈키호테·다이소는 5,000엔 이상이면 면세 — 여권 지참", "Don Quijote and Daiso are tax-free over ¥5,000 with your passport"]
+ ],
+ "sale": [
+  ["1월 1~3일 후쿠부쿠로(복권 가방) — 아침 일찍, 인기 매장은 줄", "Fukubukuro lucky bags Jan 1–3 — go early, popular shops queue"],
+  ["여름 세일 7월, 겨울 세일 1월, 골든위크(5월) 프로모션", "Summer sales July, winter January, Golden Week promotions in May"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 3,000~5,000엔. eSIM을 미리 설치하면 도착 후 바로 지도·번역 사용","Airport SIM ¥3,000–5,000; an eSIM installed before you fly works the moment you land"],"link":"airalo"},
+  {"ico":"🎟️","t":["입장권 미리 예약","Book tickets early"],"b":["디즈니·USJ·팀랩·시부야스카이는 날짜지정권이 필수에 가까움. 공식/정식 판매처에서 예약","Disney, TeamLab and Shibuya Sky are effectively date-timed; book through official sellers"],"link":"klook"},
+  {"ico":"🚄","t":["공항→시내","Airport to city"],"b":["하네다: 모노레일 500엔. 나리타: 스카이라이너 2,580엔(게이세이) 또는 리무진 버스 1,300~3,200엔","Haneda: monorail ¥500. Narita: Skyliner ¥2,580 or limousine bus ¥1,300–3,200"]},
+  {"ico":"💵","t":["현금·교통카드","Cash and IC cards"],"b":["스이카·파스모는 모바일 발급 가능. 소규모 식당·사찰은 현금만인 곳 있음","Suica/Pasmo work in Apple Wallet; small eateries and temples can be cash only"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["백화점은 20:00 마감, 식당 라스트오더 21:00 전. 츠키지 시장은 일요일·수요일 휴무","Department stores close at 20:00 and last orders are before 21:00; Tsukiji is closed Sundays and some Wednesdays"]}
+ ]
+}

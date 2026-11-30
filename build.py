@@ -220,10 +220,15 @@ IMG_RULES = [
 ]
 BEER_IMG = (r"맥주|비어|beer|하이볼|사이더", "beer")
 WINE_IMG = (r"사케|sake|소주|상그리아|sangria|카바|cava|와인|wine|베르무트|칵테일", "wine")
-CAT_IMG = {"taxi": "taxi", "fruit": "streetfood", "dining": "streetfood", "mart": "convenience", "gift": "market", "ticket": "temple"}
 
 
 def img_for(it):
+    """A photo only when it truly shows this item. No category fallbacks.
+
+    v5.0: the old fallback painted one street-food photo on every unmatched item
+    (gazpacho, croquetas and bocadillo all got the hot-dog cart). Items without
+    their own photo now get a type icon instead.
+    """
     if it.get("im"):
         return it["im"]
     txt = (it["n"][0] + " " + it["n"][1]).lower()
@@ -232,8 +237,133 @@ def img_for(it):
             return key
     for pat, key in IMG_RULES:
         if re.search(pat, txt):
-            return key or CAT_IMG.get(it["c"], "market")
-    return CAT_IMG.get(it["c"], "market")
+            return key or ""
+    return ""
+
+
+def icon_for(it):
+    """Type icon used when the item has no photo of its own."""
+    txt = (it["n"][0] + " " + it["n"][1]).lower()
+    cat = it["c"]
+    if cat == "taxi":
+        if re.search(r"페리|ferry|보트|boat|크루즈|cruise|유람선|수상택시|water taxi|아브라|abra|갠트|gondola", txt): return "boat"
+        if re.search(r"바이크|bike|자전거|bicycle|오토바이|스쿠터|scooter", txt): return "bike"
+        if re.search(r"지하철|메트로|metro|subway|기차|train|철도|rail|트램|tram|bts|mrt|공항철도|airport rail|케이블카|cable car|모노레일", txt): return "train"
+        if re.search(r"버스|bus|셔틀|shuttle|송태우|songthaew|미니밴|minivan|코치|coach|버너|van\b", txt): return "bus"
+        if re.search(r"공항|airport", txt) and not re.search(r"버스|bus|철도|rail", txt): return "taxi"
+        return "taxi"
+    if cat == "ticket":
+        if re.search(r"마사지|massage|스파|spa|온천|sauna|사우나", txt): return "massage"
+        if re.search(r"투어|tour|크루즈|cruise|보트|boat|페리|ferry|승마|horse", txt): return "boat" if re.search(r"보트|boat|페리|ferry|크루즈|cruise", txt) else "ticket"
+        if re.search(r"박물관|museum|미술관|gallery|전시|exhibition", txt): return "gem"
+        if re.search(r"사원|신사|temple|shrine|궁|palace|성당|cathedral|basilica|교회|church|유적|ruins|요새|castle", txt): return "temple"
+        return "ticket"
+    if cat == "gift":
+        if re.search(r"향|incense|차\b|tea|커피|coffee|원두", txt): return "gift"
+        return "gift"
+    if cat == "dining":
+        if re.search(r"커피|coffee|라떼|latte|에스프레소|espresso|아메리카노|americano|차\b|tea|말차|matcha", txt): return "coffee"
+        if re.search(r"맥주|beer|사케|sake|소주|와인|wine|칵테일|cocktail|하이볼|위스키|whisky|럼|rum", txt): return "beer"
+        if re.search(r"아이스크림|ice cream|젤라토|gelato|빙수|디저트|dessert|케이크|cake|푸딩|pudding|와플|waffle", txt): return "ice"
+        return "food"
+    # fruit / street-food category
+    if re.search(r"망고|mango|두리안|durian|코코넛|coconut|파인애플|pineapple|바나나|banana|수박|watermelon|딸기|strawberry|포도|grape|용과|dragon|파파야|papaya|오렌지|orange|과일|fruit|리치|lychee|람부탄|rambutan|망고스틴|mangosteen", txt): return "fruit"
+    if re.search(r"아이스크림|ice cream|젤라토|gelato|빙수|디저트|dessert|케이크|cake|와플|waffle|도넛|donut|쿠키|cookie|푸딩|pudding|타르트|tart", txt): return "ice"
+    if re.search(r"맥주|beer|사케|sake|소주|와인|wine|칵테일|cocktail", txt): return "beer"
+    if re.search(r"커피|coffee|라떼|latte|차\b|tea", txt): return "coffee"
+    return "food"
+
+
+# ---- v5.0 city catalogue -------------------------------------------------
+# data/catalog/<slug>.json holds hand-curated local items:
+#   [ko name, en name, venue, fair_low, fair_high, unit?, img?, tip_ko?, tip_en?]
+# venue letter picks the subtitle, category and venue level.
+VENUE = {
+    "s": (["길거리·노점", "Street stall"], "fruit", "street", ["1개", "Each"]),
+    "n": (["야시장", "Night market"], "fruit", "street", ["1개", "Each"]),
+    "m": (["재래시장", "Local market"], "fruit", "street", ["1kg", "Per kg"]),
+    "f": (["푸드트럭", "Food truck"], "fruit", "street", ["1개", "Each"]),
+    "r": (["로컬 식당", "Local restaurant"], "dining", "local", ["1인분", "Per person"]),
+    "c": (["카페", "Cafe"], "dining", "local", ["1잔", "Per cup"]),
+    "b": (["바·이자카야", "Bar / izakaya"], "dining", "local", ["1인분", "Per person"]),
+    "g": (["식료품점", "Grocery"], "dining", "local", ["1개", "Each"]),
+    "t": (["관광지", "At the sights"], "ticket", "tourist", ["1인", "Per person"]),
+    "p": (["공항", "Airport"], "taxi", "tourist", ["편도", "One way"]),
+    "h": (["호텔·리조트", "Hotel / resort"], "dining", "tourist", ["1인분", "Per person"]),
+    "q": (["상점·기념품", "Shop / souvenir"], "gift", "local", ["1개", "Each"]),
+    "d": (["백화점", "Department store"], "gift", "local", ["1개", "Each"]),
+    "x": (["택시", "Taxi"], "taxi", "", ["편도", "One way"]),
+    "u": (["대중교통", "Public transport"], "taxi", "", ["1인", "Per person"]),
+    "v": (["배·페리", "Boat / ferry"], "taxi", "", ["1인", "Per person"]),
+    "k": (["투어·입장권", "Tour / ticket"], "ticket", "tourist", ["1인", "Per person"]),
+}
+VENUE_TIP = {
+    "street": ["현지인 표준가, 흥정 가능", "Local norm; haggling is normal"],
+    "local": ["메뉴판·현지 표준가", "Menu price, local norm"],
+    "tourist": ["관광지 기준, 2배까지 부른다", "Sightseeing premium, up to 2x"],
+    "": ["공식 요금·앱 견적 기준", "Official fare or app quote"],
+}
+CATALOG_FALLBACK_TIP = {
+    "fruit": VENUE_TIP["street"], "dining": VENUE_TIP["local"],
+    "ticket": VENUE_TIP["tourist"], "gift": ["시장·상점가 기준", "Market or shop price"],
+    "taxi": VENUE_TIP[""],
+}
+
+
+def merge_catalog(c, rows):
+    have = {i["id"] for i in c["items"]}
+    names = {re.sub(r"[^0-9a-z가-힣]", "", i["n"][0].lower()) for i in c["items"]}
+    def rnd(v):
+        if c["cur"] in ("VND", "IDR"):
+            return int(round(v / 1000.0) * 1000)
+        if c["cur"] == "KRW":
+            return int(round(v / 100.0) * 100)
+        if c["cur"] == "JPY":
+            return int(round(v / 10.0) * 10)
+        if c["cur"] in ("EUR", "SGD", "USD", "GBP"):
+            return round(v * 2) / 2
+        return float(round(v))
+    added = 0
+    for idx, r in enumerate(rows):
+        ko, en, ven = r[0], r[1], r[2]
+        lo, hi = float(r[3]), float(r[4])
+        if ven not in VENUE:
+            die(f"catalog {c['slug']}: bad venue {ven!r} on {ko}")
+        sub, cat, vl, unit = VENUE[ven]
+        norm = re.sub(r"[^0-9a-z가-힣]", "", ko.lower())
+        if norm in names or hi <= 0:
+            continue
+        unit_pair = unit
+        img = ""
+        tip = None
+        rest = list(r[5:])
+        if rest and isinstance(rest[0], str):
+            if "|" in rest[0]:
+                a, b = rest[0].split("|", 1)
+                unit_pair = [a.strip(), b.strip()]
+            elif rest[0]:
+                img = rest[0]
+            rest = rest[1:]
+        if len(rest) >= 2 and rest[0] and rest[1]:
+            tip = [rest[0], rest[1]]
+        lo, hi = rnd(lo), rnd(hi)
+        if hi < lo:
+            hi = lo
+        cau, rip = max(rnd(hi * 1.55), hi), max(rnd(hi * 2.3), hi)
+        iid = "%s-c%03d" % (c["slug"], idx)
+        while iid in have:
+            iid += "x"
+        it = {
+            "id": iid, "c": cat, "n": [ko, en], "s": list(sub), "f": [lo, hi],
+            "cau": cau, "rip": rip, "tg": list(unit_pair),
+            "tp": tip or list(CATALOG_FALLBACK_TIP[cat]),
+            "ph": [], "si": 0, "vl": vl, "v5": 1,
+        }
+        if img:
+            it["im"] = img
+        c["items"].append(it)
+        have.add(iid); names.add(norm); added += 1
+    return c, added
 
 
 def merge_expand(c, rows):
@@ -366,7 +496,7 @@ def add_venue_variants(c):
     return c
 
 
-BANNED_ITEM = re.compile(r"선크림|진통제|보건용 마스크|손소독|물티슈|휴대용 티슈|여행용 어댑터|모기 기피|계산서 자릿수|\bbill\b|dinner for two|2인|장바구니|shopping haul|쇼핑 목록", re.I)
+BANNED_ITEM = re.compile(r"선크림|진통제|보건용 마스크|손소독|물티슈|휴대용 티슈|여행용 어댑터|모기 기피|계산서 자릿수|\bbill\b|dinner for two|장바구니|shopping haul|쇼핑 목록", re.I)
 RENAME = {"껐m가(닭밥)": "껌가(닭밥)", " pork chop rice": "Pork chop rice", "Pork chop rice": "Pork chop rice"}
 DROP_NAME = re.compile(r"^샌드위치$|^Sandwich$|^타미야 샌드위치$|^팔라펠 샌드위치$|^Falafel sandwich$|델리 샌드위치|파스트라미 샌드위치|Deli sandwich|Pastrami sandwich", re.I)
 
@@ -379,8 +509,11 @@ def canon_name(n):
 
 
 def cleanup(c):
+    drop = DEDUPE.get(c["slug"], set())
     out, seen = [], set()
     for it in c["items"]:
+        if it["n"][0] in drop:
+            continue
         for k, v in RENAME.items():
             if it["n"][0] == k:
                 it["n"][0] = v
@@ -396,12 +529,35 @@ def cleanup(c):
     return c
 
 
+DEDUPE = {}
+_pd = os.path.join(DATA, "dedupe.json")
+if os.path.exists(_pd):
+    _raw = json.load(open(_pd, encoding="utf-8"))
+    DEDUPE = {k: set(v) for k, v in _raw.items() if not k.startswith("_")}
+
+
 def load():
     meta = json.load(open(os.path.join(DATA, "meta.json"), encoding="utf-8"))
     std = json.load(open(os.path.join(DATA, "std.json"), encoding="utf-8"))
     prices = json.load(open(os.path.join(DATA, "std-prices.json"), encoding="utf-8"))
     expand = json.load(open(os.path.join(DATA, "expand-v4.json"), encoding="utf-8"))
     guides = json.load(open(os.path.join(DATA, "guides.json"), encoding="utf-8"))
+    tips = {}
+    tips_dir = os.path.join(DATA, "tips")
+    if os.path.isdir(tips_dir):
+        for p in glob.glob(os.path.join(tips_dir, "*.json")):
+            tips[os.path.basename(p)[:-5]] = json.load(open(p, encoding="utf-8"))
+    scams = {}
+    scam_dir = os.path.join(DATA, "scams")
+    if os.path.isdir(scam_dir):
+        for p in glob.glob(os.path.join(scam_dir, "*.json")):
+            scams[os.path.basename(p)[:-5]] = json.load(open(p, encoding="utf-8"))
+    catalog_dir = os.path.join(DATA, "catalog")
+    catalog = {}
+    if os.path.isdir(catalog_dir):
+        for p in glob.glob(os.path.join(catalog_dir, "*.json")):
+            slug_key = os.path.basename(p).split(".")[0]
+            catalog[slug_key] = catalog.get(slug_key, []) + json.load(open(p, encoding="utf-8"))
     local2 = {}
     l2p = os.path.join(DATA, "local2.json")
     if os.path.exists(l2p):
@@ -414,13 +570,23 @@ def load():
         for r in local2.get(raw["slug"], []):
             rows.append(list(r) + [1.55, 2.3] if len(r) == 15 else list(r))
         raw = merge_expand(merge_std(raw, std, prices), rows)
+        raw, ncat = merge_catalog(raw, catalog.get(raw["slug"], []))
         c = merge_derived(raw, prices)
+        if c["slug"] in scams:
+            c["safety"]["methods"] = scams[c["slug"]]
+        c["safety"]["count"] = len(c["safety"].get("methods") or [])
         c["guide"] = guides.get(c["slug"], {})
+        t = dict(tips.get(c["slug"], {}))
+        ctry = tips.get("_" + c["countrySlug"], {})
+        if ctry.get("entry") and not t.get("entry"):
+            t["entry"] = ctry["entry"]
+        c["tips"] = t
         for it in c["items"]:
-            it["im"] = img_for(it)
-            if not os.path.exists(os.path.join(ROOT, "img", "items", str(it["im"]) + "-160.jpg")):
-                alt = CAT_IMG.get(it["c"], "market")
-                it["im"] = alt if os.path.exists(os.path.join(ROOT, "img", "items", alt + "-160.jpg")) else "market"
+            im = img_for(it)
+            if im and not os.path.exists(os.path.join(ROOT, "img", "items", str(im) + "-160.jpg")):
+                im = ""
+            it["im"] = im
+            it["ic"] = icon_for(it)
         cleanup(c)
         classify(c)
         add_venue_variants(c)

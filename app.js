@@ -105,7 +105,7 @@
       excludedN: (n) => `검증 대기·제외 ${n}건`, myReport: "내 제보",
       newItemPh: "예: 코코넛 아이스크림", placeNamePh: "예: 아속역 앞",
       guideShow: "자세히", guideHide: "접기",
-      guideJump: "현지 팁 · 환전 · 물값 한눈에",
+      guideJump: "현지 팁 · 입국 · 숙소 · 쇼핑 한눈에",
       fixedBadge: "정찰제 · 메뉴판 가격", fixedNote: "부르는 값이 아니라 메뉴·정찰 가격입니다. 아래 팁과 주문 문장만 확인하세요.",
     },
     en: {
@@ -128,6 +128,30 @@
       quickSub: "At the airport curb, in the night market",
       quickAirport: "Airport taxi, is this normal?",
       quickAirportSub: "Bangkok Suvarnabhumi → city ฿350–580",
+      tipsTitle: "Local tips",
+      tipsSub: "Entry, stays, nightlife, shopping and sales in one place",
+      tipsJump: "Local tips · entry · stays · shopping",
+      tipEntry: "Before you fly · entry rules",
+      tipStay: "Where to stay",
+      tipNight: "Evening, views, nightlife",
+      tipShop: "Shopping and outlets",
+      tipSale: "Sale seasons",
+      tipPractical: "Money, SIM, tickets",
+      tipSee: "Open",
+      scamHead: "Main scams in this city",
+      scamMore: "more",
+      scamLess: "Show less",
+      scamAll: "All methods and gear",
+      offlineTitle: "Use it without data",
+      offlineSub: "Saved cities open in airplane mode",
+      offlineCached: "Cities saved offline",
+      offlineNone: "No city saved yet",
+      offlineSave: "Save all 28 cities",
+      offlineSaving: "Saving…",
+      offlineDone: "Saved",
+      offlineNeed: "Tap once on Wi-Fi and you are set",
+      offlineSize: (n) => `${n} cities · about ${n * 40}KB`,
+      iconNote: "Items without a matching photo show a type icon",
       quickCard: "Terminal offers your home currency?",
       quickCardSub: "See what you lose if you tap it",
       quickBargain: "Quoted a price for mangoes?",
@@ -194,7 +218,7 @@
       excludedN: (n) => `${n} unverified excluded`, myReport: "My report",
       newItemPh: "e.g. coconut ice cream", placeNamePh: "e.g. outside Asok station",
       guideShow: "More", guideHide: "Less",
-      guideJump: "Local tips, money and water charges",
+      guideJump: "Local tips · entry · stays · shopping",
       fixedBadge: "Fixed price · as listed", fixedNote: "This is a listed menu or counter price, not a quote. Use the tip and the order phrase below.",
     }
   };
@@ -204,7 +228,7 @@
   const state = {
     lang: "ko", home: "KR", city: null, cat: "all", q: "", scamOnly: false,
     rates: Object.assign({}, FALLBACK_FX), fxLive: false, list: null, packs: {}, search: null,
-    collapsed: {}, region: "all", mapOpen: false,
+    collapsed: {}, region: "all", mapOpen: false, scamAll: false,
   };
   const homeC = () => M.homeCountries.find(h => h.code === state.home) || M.homeCountries[0];
   const rate = (cur) => state.rates[cur] || FALLBACK_FX[cur] || 1;
@@ -217,9 +241,18 @@
     return v.toLocaleString(state.lang === "ko" ? "ko-KR" : "en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec });
   }
   function money(n, sym, cur) { return sym + fmtNum(n, cur); }
+  // VND/IDR/HUF/CLP run into the millions; a compact "k" keeps the range from
+  // being clipped on a 360px row ("₫50,000–75,..." was the v4.4.6 bug).
+  const BIG_CUR = { VND: 1, IDR: 1, HUF: 1, CLP: 1 };
+  function shortNum(n, cur) {
+    if (!BIG_CUR[cur] || n < 10000) return fmtNum(n, cur);
+    const k = Math.round(n / 1000);
+    return fmtNum(k, cur) + "k";
+  }
   function range(it, c) {
     const [a, b] = it.f;
-    return a === b ? money(a, c.sym, c.cur) : money(a, c.sym, c.cur) + "–" + fmtNum(b, c.cur);
+    if (a === b) return money(a, c.sym, c.cur);
+    return c.sym + shortNum(a, c.cur) + "–" + shortNum(b, c.cur);
   }
   function homeAmt(amt, cur) {
     const h = homeC();
@@ -364,12 +397,12 @@
     const go = t("go");
     const items = [
       { k: "airport", img: "img/items/taxi-160.jpg", ttl: t("quickAirport"), sub: t("quickAirportSub") },
-      { k: "card", img: "img/items/terminal-160.jpg", ttl: t("quickCard"), sub: t("quickCardSub") },
+      { k: "card", img: "", ic: "card", ttl: t("quickCard"), sub: t("quickCardSub") },
       { k: "bargain", img: "img/items/mango-160.jpg", ttl: t("quickBargain"), sub: t("quickBargainSub") },
     ];
     box.innerHTML = `<div class="qs-head"><h2>${esc(t("quickTitle"))}</h2><p>${esc(t("quickSub"))}</p></div>
       <div class="qs-grid">${items.map(i => `<button class="qs-card" data-qs="${i.k}">
-        <img class="qs-photo" src="${i.img}" alt="" loading="lazy" width="64" height="64">
+        ${i.img ? `<img class="qs-photo" src="${i.img}" alt="" loading="lazy" width="64" height="64">` : `<span class="qs-photo qs-ico"><svg><use href="#i-${i.ic}"/></svg></span>`}
         <span class="qs-txt"><b>${esc(i.ttl)}</b><em>${esc(i.sub)}</em></span>
         <span class="qs-go">${esc(go)}<svg><use href="#i-chev"/></svg></span></button>`).join("")}</div>`;
     box.querySelector('[data-qs="airport"]').onclick = () => openCityItem("bangkok", "bkk-airport-asok");
@@ -394,7 +427,7 @@
     const b = document.createElement("button");
     b.className = "tool-card";
     b.innerHTML = `<span class="tool-ico"><svg><use href="#i-plane"/></svg></span><b>${esc(t("toolOffline"))}</b><span class="tc-sub">${esc(t("toolOfflineSub"))}</span>`;
-    b.onclick = () => { const c = state.list && state.list.find(x => x.slug === "bangkok"); if (c) openCityItem("bangkok", "bkk-mango"); };
+    b.onclick = () => openOffline();
     box.append(a, b);
   }
 
@@ -424,6 +457,7 @@
 
   function renderMap(keepView, animate) {
     if (!state.list) return;
+    const hint = $("#mapHint"); if (hint) hint.textContent = t("mapHint");
     const land = $("#landPath"); if (!land.getAttribute("d")) land.setAttribute("d", MAP.land || "");
     const pins = $("#pins"); pins.innerHTML = "";
     const list = state.list.filter(c => state.region === "all" || c.region === state.region);
@@ -519,6 +553,17 @@
     });
     mapPts.forEach(p => { p.group = groups.find(gr => gr.members.indexOf(p) >= 0); });
     mapPts.forEach(p => p.g.classList.toggle("in-group", p.group.members.length > 1));
+    mapPts.forEach(p => {
+      const c = state.list.find(x => x.slug === p.slug);
+      if (!c) return;
+      p.g.style.pointerEvents = "all";
+      p.g.style.cursor = "pointer";
+      p.g.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        if (dragMoved) return;
+        onPinTap(c);
+      });
+    });
 
     // cluster badges replace overlapping labels on narrow screens
     const cl = $("#clusterLabels"); if (cl) cl.innerHTML = "";
@@ -704,7 +749,7 @@
     const cmeta = (state.list && state.list.find(x => x.slug === city.slug)) || city;
     $("#cityMetrics").innerHTML = renderMetrics(cmeta, false);
     const gj = $("#guideJump");
-    if (gj) gj.onclick = () => { const g = $("#cityGuide"); if (g) g.scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth", block: "start" }); };
+    if (gj) gj.onclick = () => openTips(city);
     $("#cityQ").value = state.q;
     $("#cityQ").placeholder = t("searchIn");
     const gjt0 = $("#guideJumpTxt"); if (gjt0) gjt0.textContent = t("guideJump");
@@ -815,6 +860,7 @@
       safety.onclick = () => openSafety(city);
       utils.append(card, safety);
       body.appendChild(utils);
+      body.appendChild(scamSection(city));
 
       CATS.forEach(cat => {
         const arr = city.items.filter(i => i.c === cat);
@@ -850,9 +896,11 @@
     const b = document.createElement("button"); b.className = "row" + (it.mine ? " mine" : "");
     const top = it.top === 1 ? `<span class="row-top">TOP</span>` : "";
     const scam = it.scam ? `<span class="row-scam">⚠</span>` : "";
-    const im = it.im || CAT_META[it.c].ic;
-    b.innerHTML = `<img class="row-img" src="img/items/${esc(im)}-160.jpg" alt="" loading="lazy" decoding="async" width="48" height="48">
-      <span class="row-main"><span class="row-name">${esc(L(it.n))}${top}${scam}</span><span class="row-sub">${esc(L(it.s) || catLabel(it.c))}</span><span class="row-tag">${it.vl ? `<i class="ven v-${it.vl}">${esc(venueLabel(it.vl))}</i>` : ""}<i>${esc(L(it.tg))}</i></span></span>
+    const pic = it.im
+      ? `<img class="row-img" src="img/items/${esc(it.im)}-160.jpg" alt="" loading="lazy" decoding="async" width="48" height="48">`
+      : `<span class="row-ico"><svg><use href="#i-${esc(it.ic || CAT_META[it.c].ic)}"/></svg></span>`;
+    b.innerHTML = `${pic}
+      <span class="row-main"><span class="row-name">${esc(L(it.n))}${top}${scam}</span><span class="row-sub">${esc(L(it.s) || catLabel(it.c))}</span><span class="row-tag">${it.vl ? `<i class="ven v-${it.vl}">${esc(venueLabel(it.vl))}</i>` : ""}<i class="tg">${esc(L(it.tg))}</i></span></span>
       <span class="row-price"><b>${esc(range(it, city))}</b><em>${esc(homeAmt(it.f[0], city.cur))}</em></span>
       <svg class="row-chev"><use href="#i-chev"/></svg>`;
     b.onclick = () => openItem(city, it);
@@ -875,9 +923,11 @@
     const reportList = S.reports(it.id);
     const srcs = (it.si != null && city.src[it.si] ? [city.src[it.si]] : city.src.slice(0, 2));
     const sheet = $("#sheetBody");
-    const im = it.im || CAT_META[it.c].ic;
+    const photo = it.im
+      ? `<div class="sheet-photo"><img src="img/items/${esc(it.im)}-400.jpg" alt="" decoding="async">`
+      : `<div class="sheet-photo icon"><span class="sheet-ico-big"><svg><use href="#i-${esc(it.ic || CAT_META[it.c].ic)}"/></svg></span>`;
     sheet.innerHTML = `
-      <div class="sheet-photo"><img src="img/items/${esc(im)}-400.jpg" alt="" decoding="async"><span class="sheet-photo-tag">${CAT_META[it.c].emoji} ${esc(catLabel(it.c))}${it.vl ? " · " + esc(venueLabel(it.vl)) : ""}</span>
+      ${photo}<span class="sheet-photo-tag">${CAT_META[it.c].emoji} ${esc(catLabel(it.c))}${it.vl ? " · " + esc(venueLabel(it.vl)) : ""}</span>
         <button class="iconbtn sheet-close" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
       <div class="sheet-head">
         <div class="sh-txt"><h2 id="sheetTitle">${esc(L(it.n))}</h2><p>${esc(L(it.s))}</p></div>
@@ -891,8 +941,8 @@
           <div class="g-labels"><span>0</span><span class="gl-fair">${t("fair")} ${esc(money(it.f[1], sym, cur))}</span><span class="gl-rip">${t("ripShort")} ${esc(money(it.rip, sym, cur))}</span></div>
         </div>
         <div class="verdict" id="verdict"><span class="v-chip">—</span><span class="v-main">${t("verdictIdle")}</span><span class="v-sub"></span></div>
-        <div class="judge-meta">${t("fairTop")} ${esc(money(it.f[1], sym, cur))} · ${t("caution")} ${esc(money(it.cau, sym, cur))} · ${t("ripShort")} ${esc(money(it.rip, sym, cur))}</div>
-        <button class="flash-btn" id="showJudge"><span>📺</span>${t("showVendor")}</button>
+        <div class="judge-meta">${state.lang === "ko" ? `정상 ${esc(range(it, city))} · ${esc(money(it.f[1], sym, cur))} 넘으면 비쌈` : `Fair ${esc(range(it, city))} · above ${esc(money(it.f[1], sym, cur))} is too much`}</div>
+        <button class="flash-btn" id="showJudge"><svg class="fb-ico"><use href="#i-chat"/></svg>${t("showVendor")}</button>
       </div>` : `<div class="fixed-price">
         <div class="fp-head"><span class="fp-badge">${t("fixedBadge")}</span><span>${it.vl ? esc(venueLabel(it.vl)) : esc(catLabel(it.c))}</span></div>
         <div class="fp-value"><span>${t("fairRange")}</span><b>${esc(range(it, city))}</b><em>${esc(homeAmt(it.f[0], cur))}</em></div>
@@ -928,7 +978,7 @@
       const v = parseFloat(($("#jIn").value || "").replace(/[^0-9.]/g, ""));
       const kind = verdictOf(it, v);
       if (kind === "fair" || !kind) showPhrase(phrases[0], city);
-      else showOffer(city, it.f[1], phrases[0]);
+      else showOffer(city, it.f[1], it);
     };
     const rb = sheet.querySelector("[data-report]"); if (rb) rb.onclick = () => openReport(city, it);
     const re = sheet.querySelector("[data-rep-empty]"); if (re) re.onclick = () => openReport(city, it);
@@ -990,7 +1040,8 @@
       const m = map[kind];
       vd.querySelector(".v-chip").textContent = m[0];
       vd.querySelector(".v-main").textContent = m[2];
-      vd.querySelector(".v-sub").textContent = kind === "fair" ? "" : (state.lang === "ko" ? "적정 상한 " : "fair top ") + m[3];
+      const gap = kind === "fair" ? "" : (v - it.f[1]);
+      vd.querySelector(".v-sub").textContent = kind === "fair" ? "" : (state.lang === "ko" ? `정상 상한 ${m[3]} · ${fmtNum(gap, city.cur)} ${city.cur} 차이` : `Fair top ${m[3]} · ${fmtNum(gap, city.cur)} ${city.cur} over`);
     }
   }
 
@@ -1042,7 +1093,7 @@
     const methods = city.safety.methods.map(m => {
       const key = gearKeyFor(m);
       let gear = "";
-      if (key && !used.has(key)) { used.add(key); gear = mgCard(key, lg === "ko" ? "이 방법에 맞는 준비물" : "Gear for this risk"); }
+      if (key && !used.has(key)) { used.add(key); gear = mgCard(key, lg === "ko" ? "이 수법엔 이게 좋아요" : "This one helps here"); }
       return `<div class="method"><b>${esc(L(m.t))}</b><span>${esc(L(m.h))}</span><em>→ ${esc(L(m.f))}</em>${gear}</div>`;
     }).join("");
     const rest = (state.home === "KR" && lg === "ko" ? KR_GEAR.map(g => g.id) : M.products.map(g => g.id)).filter(id => !used.has(id)).slice(0, 3);
@@ -1058,6 +1109,113 @@
     $("#sheetBody").querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
   }
 
+
+  /* ---------- city scams (visible, not hidden in a sheet) ---------- */
+  const GEAR_LABEL = { wrist: ["손목 스트랩", "Wrist strap"], sling: ["슬링백", "Sling bag"], belt: ["복대 여권지갑", "Money belt"] };
+  function gearMini(key) {
+    const g = gearItem(key);
+    const lab = GEAR_LABEL[key] ? (GEAR_LABEL[key][state.lang === "ko" ? 0 : 1]) : (state.lang === "ko" ? "준비물" : "Gear");
+    return `<a class="mg-mini" href="${g.href}" target="_blank" rel="sponsored noopener"><b>${esc(lab)}</b><span>${esc(g.brand)} · ${esc(g.price)}</span><svg><use href="#i-chev"/></svg></a>`;
+  }
+  function scamSection(city) {
+    const ms = (city.safety && city.safety.methods) || [];
+    const box = document.createElement("section");
+    if (!ms.length) return box;
+    box.className = "scam-sec";
+    const open = !!state.scamAll;
+    const shown = open ? ms : ms.slice(0, 3);
+    const used = new Set();
+    const rows = shown.map((m) => {
+      const key = gearKeyFor(m);
+      let gear = "";
+      if (key && !used.has(key)) { used.add(key); gear = gearMini(key); }
+      return `<div class="scam-row"><b>${esc(L(m.t))}</b><span>${esc(L(m.h))}</span><em>${esc(L(m.f))}</em>${gear}</div>`;
+    }).join("");
+    box.innerHTML = `<div class="scam-top"><span class="scam-ico"><svg><use href="#i-shield"/></svg></span>
+        <span class="scam-tt"><b>${esc(t("scamHead"))} ${ms.length}${state.lang === "ko" ? "건" : ""}</b><em>${esc(L(city.safety.note))}</em></span></div>
+      <div class="scam-list">${rows}</div>
+      <div class="scam-acts">
+        ${ms.length > 3 ? `<button class="scam-more" id="scamMore">${open ? esc(t("scamLess")) : `${ms.length - 3}${state.lang === "ko" ? "건" : " "}${esc(t("scamMore"))}`}<svg class="${open ? "up" : ""}"><use href="#i-chev"/></svg></button>` : ""}
+        <button class="scam-all" id="scamAll">${esc(t("scamAll"))}<svg><use href="#i-chev"/></svg></button>
+      </div>`;
+    const more = box.querySelector("#scamMore");
+    if (more) more.onclick = () => { state.scamAll = !state.scamAll; renderBody(city); };
+    const all = box.querySelector("#scamAll");
+    if (all) all.onclick = () => openSafety(city);
+    return box;
+  }
+
+  /* ---------- local tips sheet ---------- */
+  const AFF_LINK = { airalo: () => AFF.airalo, klook: () => AFF.klookJp, klookSeoul: () => AFF.klookSeoul, klookArex: () => AFF.klookArex, se3: () => "https://3ha.in/r/920036" };
+  const AFF_NAME = { airalo: ["Airalo eSIM 보기", "Airalo eSIM"], klook: ["Klook 입장권 보기", "Klook tickets"], klookSeoul: ["Klook 서울 패스", "Klook Seoul pass"], klookArex: ["Klook 공항철도", "Klook airport rail"], se3: ["세시간전 최저가 보기", "3hoursahead deals"] };
+  function tipSection(ico, title, rows) {
+    if (!rows || !rows.length) return "";
+    return `<section class="tsec"><h3><span>${ico}</span>${esc(title)}</h3><div class="trows">${rows.map(r => `<div class="trow"><b>${esc(L(r[0]))}</b><span>${esc(L(r[1]))}</span></div>`).join("")}</div></section>`;
+  }
+  function openTips(city) {
+    const tp = city.tips || {};
+    const pr = (tp.practical || []).map(x => {
+      const href = x.link && AFF_LINK[x.link] ? AFF_LINK[x.link]() : "";
+      const label = x.link && AFF_NAME[x.link] ? AFF_NAME[x.link][state.lang === "ko" ? 0 : 1] : "";
+      return `<div class="trow prac"><b>${esc(L(x.t))}</b><span>${esc(L(x.b))}</span>${href ? `<a class="tlink" href="${href}" target="_blank" rel="sponsored noopener">${esc(label)}<svg><use href="#i-chev"/></svg></a>` : ""}</div>`;
+    }).join("");
+    const practical = pr ? `<section class="tsec"><h3><span>💡</span>${esc(t("tipPractical"))}</h3><div class="trows">${pr}</div></section>` : "";
+    const body = $("sheetBody");
+    body.innerHTML = `
+      <div class="sheet-head"><span class="sh-ico" style="--ac:${city.accent}"><svg><use href="#i-globe"/></svg></span>
+        <div class="sh-txt"><h2 id="sheetTitle">${esc(t("tipsTitle"))}</h2><p>${esc(L(city.name))} · ${esc(t("tipsSub"))}</p></div>
+        <button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
+      ${tipSection("🛂", t("tipEntry"), tp.entry)}
+      ${tipSection("🛏️", t("tipStay"), tp.stay)}
+      ${tipSection("🌙", t("tipNight"), tp.night)}
+      ${tipSection("🛍️", t("tipShop"), tp.shop)}
+      ${tipSection("🏷️", t("tipSale"), tp.sale)}
+      ${practical}
+      <p class="aff-note">${t("aff")}</p>`;
+    openSheet();
+    body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+  }
+
+  /* ---------- offline sheet ---------- */
+  function openOffline() {
+    const list = state.list || [];
+    const cached = list.filter(c => S.pack(c.slug));
+    const body = $("sheetBody");
+    const rows = cached.length
+      ? cached.map(c => `<span class="off-chip">${esc(L(c.name))}</span>`).join("")
+      : `<p class="off-none">${esc(t("offlineNone"))}</p>`;
+    body.innerHTML = `
+      <div class="sheet-head"><span class="sh-ico" style="--ac:#38bdf8"><svg><use href="#i-plane"/></svg></span>
+        <div class="sh-txt"><h2 id="sheetTitle">${esc(t("offlineTitle"))}</h2><p>${esc(t("offlineSub"))}</p></div>
+        <button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
+      <div class="off-stat"><b>${cached.length}<span>/${list.length}</span></b><em>${esc(t("offlineCached"))}</em><small>${esc(t("offlineSize")(cached.length))}</small></div>
+      <div class="off-chips">${rows}</div>
+      <button class="btn-primary off-save" id="offSave">${esc(t("offlineSave"))}</button>
+      <p class="aff-note">${esc(t("offlineNeed"))}</p>`;
+    openSheet();
+    body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    const btn = $("#offSave");
+    btn.onclick = async () => {
+      btn.disabled = true; btn.textContent = t("offlineSaving");
+      let ok = 0;
+      for (const c of list) {
+        try {
+          const r = await fetch("packs/" + c.slug + ".json", { cache: "no-cache" });
+          if (r.ok) { S.setPack(c.slug, await r.json()); ok++; }
+        } catch (e) { }
+        btn.textContent = `${t("offlineSaving")} ${ok}/${list.length}`;
+      }
+      try {
+        const cl = await fetch("data/citylist.json", { cache: "no-cache" });
+        if (cl.ok) S.setCitylist(await cl.json());
+      } catch (e) { }
+      btn.textContent = `${t("offlineDone")} · ${ok}/${list.length}`;
+      btn.disabled = false;
+      toast(`${t("offlineDone")} · ${ok}/${list.length}`);
+      openOffline();
+    };
+  }
+
   /* ---------- phrases ---------- */
   function showPhrase(p, city) {
     $("#showInner").innerHTML = `<div class="show-lang">${esc(L(city.name))}</div>
@@ -1068,15 +1226,25 @@
     $("#showCard").hidden = false;
     document.body.classList.add("locked");
   }
-  function showOffer(city, amt, fallback) {
-    const o = city.offer;
+  function offerPhrase(city, it, amtTxt) {
+    // Vendor-facing: one number in the local phrase, then what it means.
+    const cat = it ? it.c : "gift";
+    const LR = offer_phr[city.slug] || city.offer || {};
+    const local = (LR[cat] || LR.gift || "%s").replace("%s", amtTxt);
+    return local;
+  }
+  const offer_phr = {
+    // local "I will pay X" phrasing per category; "%s" is the number.
+    bangkok: { taxi: "ไป %s บาทได้ไหม", dining: "ราคา %s บาทได้ไหม", fruit: "ซื้อ %s บาทได้ไหม", gift: "ซื้อ %s บาทได้ไหม", ticket: "ราคา %s บาทได้ไหม" },
+  };
+  function showOffer(city, amt, it) {
     const amtTxt = fmtNum(amt, city.cur);
-    const loc = o ? o.loc.replace("%s", amtTxt) : (fallback ? fallback.loc : amtTxt);
-    const rom = o ? o.rom.replace("%s", amtTxt) : "";
-    const mean = state.lang === "ko" ? `${amtTxt} ${city.cur}면 사겠습니다` : `I will pay ${amtTxt} ${city.cur}`;
+    const cat = it ? it.c : "gift";
+    const ko = { taxi: `${amtTxt} ${city.cur}에 갈 수 있어요`, dining: `${amtTxt} ${city.cur}에 해 주세요`, fruit: `${amtTxt} ${city.cur}이면 살게요`, gift: `${amtTxt} ${city.cur}이면 살게요`, ticket: `${amtTxt} ${city.cur}에 해 주세요` }[cat] || `${amtTxt} ${city.cur}`;
+    const loc = offerPhrase(city, it, amtTxt);
+    const back = state.lang === "ko" ? ko : { taxi: `${amtTxt} ${city.cur}, right?`, dining: `${amtTxt} ${city.cur}, please`, fruit: `${amtTxt} ${city.cur} and I will take it`, gift: `${amtTxt} ${city.cur} and I will take it`, ticket: `${amtTxt} ${city.cur}, please` }[cat];
     $("#showInner").innerHTML = `<div class="show-lang">${esc(L(city.name))} · ${esc(city.cur)}</div>
-      <div class="show-loc">${esc(loc)}</div><div class="show-rom">${esc(rom)}</div><div class="show-mean">${esc(mean)}</div>
-      <div class="show-foot">${state.lang === "ko" ? "정상 상한 가격을 크게 보여주세요" : "Show your counter-offer"}</div>`;
+      <div class="show-loc">${esc(loc)}</div><div class="show-mean">${esc(back)}</div>`;
     $("#showCard").hidden = false;
     document.body.classList.add("locked");
   }
@@ -1353,7 +1521,7 @@
       }
       if (!dragging) return;
       if (!captured) {
-        if (Math.abs(e.clientX - sx) + Math.abs(e.clientY - sy) <= 6) return;
+        if (Math.abs(e.clientX - sx) + Math.abs(e.clientY - sy) < 8) return;
         dragMoved = true;
         try { svg.setPointerCapture(e.pointerId); captured = true; } catch (_) { }
       }

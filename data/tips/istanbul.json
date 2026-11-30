@@ -1,0 +1,27 @@
+{
+ "stay": [
+  ["술탄아흐메트: 주요 사원·궁전 도보권, 밤 조용", "Sultanahmet: walk to the mosques and palace, quiet at night"],
+  ["베이올루·갈라타: 바·카페·밤문화, 골목 소음", "Beyoğlu and Galata: bars, cafes, nightlife and noise"],
+  ["카드쾨이·모다: 젊은 카페·현지 물가, 페리로 구시가 이동", "Kadıköy and Moda: young cafes, local prices, ferry to the old city"]
+ ],
+ "night": [
+  ["이스티클랄 거리(베이올루): 1잔 200~400 TL, 호객 많은 클럽 주의", "İstiklal Street: 200–400 TL a drink; skip clubs with touts"],
+  ["갈라타 탑·페리에서 보는 보스포루스 야경", "Bosphorus views from Galata Tower and the ferry"],
+  ["터키식 목욕탕은 밤 22시 이후 붐빔", "Hamams are busiest after 22:00"]
+ ],
+ "shop": [
+  ["그랜드바자르(일요일 휴무): 양탄자·도자기, 30~50% 흥정", "Grand Bazaar (closed Sundays): carpets and ceramics, bargain 30–50%"],
+  ["이스티니예 파크·조를루 센터: 정찰제 명품", "İstinye Park and Zorlu Center for fixed-price luxury"],
+  ["향신료 바자르: 차·로쿰, 시식 후 구매", "Spice Bazaar for tea and lokum — taste first"]
+ ],
+ "sale": [
+  ["1월·7월 정기 세일, 11월 블랙프라이데이", "January and July sales; Black Friday in November"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 300~600 TL, eSIM 사전 설치가 훨씬 저렴", "Airport SIM 300–600 TL; an eSIM costs far less"],"link":"airalo"},
+  {"ico":"🎟️","t":["아야 소피아·톱카프","Hagia Sophia and Topkapı"],"b":["톱카프 2,000~3,500 TL, 지하궁 800~1,200 TL — 오전 9시 전 입장", "Topkapı 2,000–3,500 TL, Basilica Cistern 800–1,200 — enter before 09:00"],"link":"se3"},
+  {"ico":"🚌","t":["공항→시내","Airport to city"],"b":["하바이스트 버스 150~250 TL(60~90분), 택시 700~1,200 TL", "Havaist bus 150–250 TL (60–90 min); taxi 700–1,200"]},
+  {"ico":"💵","t":["결제","Paying"],"b":["Istanbulkart 1장으로 버스·페리·트램. 가게 카드 결제 시 수수료 붙는 곳 있음", "One Istanbulkart covers buses, ferries and trams; some shops add a card fee"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["사원은 하루 5회 기도시간 30~45분 폐쇄. 그랜드바자르 18:30 마감", "Mosques close 30–45 minutes at each of the five prayers; the Grand Bazaar shuts 18:30"]}
+ ]
+}

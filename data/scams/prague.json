@@ -1,0 +1,11 @@
+[
+{"t":["환전 사기","Exchange scam"],"h":["수수료 0%라며 환율을 15% 나쁘게 준다","'0% commission' with a 15% worse rate"],"f":["은행·ATM, 유로 거스름돈 거절","Use banks or ATMs and refuse euro change"]},
+{"t":["택시 바가지","Taxi overcharge"],"h":["공항에서 1,200 CZK를 부른다","Quotes CZK 1,200 from the airport"],"f":["공항버스 119·Bolt","Bus 119 or Bolt"]},
+{"t":["구시가지 노점 가격","Old Town stall prices"],"h":["트르델니크 250 CZK, 광장에서 3배","Trdelník at CZK 250, triple on the square"],"f":["골목 가게, 가격판 확인","Buy in side streets with price boards"]},
+{"t":["구시가지 광장 공연","Old Town square performers"],"h":["사진을 찍은 뒤 돈을 요구한다","Demands money after photos"],"f":["찍기 전에 확인, 무시","Check first or ignore"]},
+{"t":["가품·기념품","Fake souvenirs"],"h":["보헤미안 유리라며 가짜를 판다","Fake 'Bohemian glass'"],"f":["전문점·공식 매장","Buy at specialist shops"]},
+{"t":["ATM 수수료","ATM fee"],"h":["관광지 ATM이 높은 수수료와 나쁜 환율","Tourist ATMs charge high fees and poor rates"],"f":["은행 ATM","Use bank ATMs"]},
+{"t":["클럽 입장료","Club entry"],"h":["입장료를 부풀리고 최소 주문을 붙인다","Inflated entry and minimum spend"],"f":["가격 먼저 확인","Confirm the price"]},
+{"t":["DCC 원화 결제","Dynamic currency conversion"],"h":["카드 단말기가 원화 결제를 권한다","Home-currency checkout adds a markup"],"f":["CZK 결제","Choose koruna"]},
+{"t":["마리오네트 가격","Marionette pricing"],"h":["값 표시 없이 3배를 부른다","No display, triple price"],"f":["가격판 있는 가게","Buy where prices are shown"]}
+]

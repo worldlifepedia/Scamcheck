@@ -1,0 +1,28 @@
+{
+ "stay": [
+  ["명동·을지로: 관광·쇼핑 도보권, 지하철 환승 최고", "Myeongdong and Euljiro: walk to shopping, best subway links"],
+  ["홍대·연남: 젊은 바·카페, 밤에도 활기", "Hongdae and Yeonnam: youth bars and cafes, lively late"],
+  ["강남·삼성: 업무지구, 조용하고 호텔 가성비", "Gangnam and Samseong: business district, quiet and good value"]
+ ],
+ "night": [
+  ["한강 야경(반포대교 20:00 무지개분수), 편의점 맥주", "Han River views and the Banpo Bridge rainbow fountain at 20:00"],
+  ["광장시장·을지로 노포는 22시 전후 마감, 홍대 클럽은 새벽까지", "Gwangjang and Euljiro close around 22:00; Hongdae clubs run to dawn"],
+  ["택시 심야 할증 20~40%, 카카오T로 호출", "Late-night taxis add 20–40%; hail with Kakao T"]
+ ],
+ "shop": [
+  ["명동·성수: 화장품·편집숍, 면세점 5,000원? 아니라 3만원 기준", "Myeongdong and Seongsu for cosmetics; duty-free needs a passport and minimum spend"],
+  ["동대문 DDP·동대문시장: 야간 도매·소매", "Dongdaemun DDP and market for late-night wholesale and retail"],
+  ["아울렛: 파주 프리미엄 아울렛(서울역 버스 1시간), 마리오 아울렛(가산)", "Paju Premium Outlets (1 hour by bus) or Mario Outlet in Gasan"]
+ ],
+ "sale": [
+  ["1월·7월 정기 세일, 코리아세일페스타 11월", "January and July sales; Korea Sale Festa in November"],
+  ["면세점은 3만 원 이상 구매 시 환급, 공항 인도장", "Duty-free refunds over KRW 30,000, collected at the airport"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 1만~3만 원, eSIM 사전 설치 가능", "Airport SIM KRW 10,000–30,000; eSIM also works"],"link":"airalo"},
+  {"ico":"🎟️","t":["궁·전망대","Palaces and towers"],"b":["경복궁 3,000원, 한복 착용 시 무료. N서울타워 21,000원", "Gyeongbokgung is KRW 3,000 and free in hanbok; N Seoul Tower KRW 21,000"],"link":"klookSeoul"},
+  {"ico":"🚇","t":["공항→시내","Airport to city"],"b":["AREX 일반 9,500원(53분), 직통 11,000원. 리무진 17,000원", "AREX all-stop KRW 9,500; express 11,000; limousine 17,000"]},
+  {"ico":"💵","t":["결제","Paying"],"b":["카드 대부분 가능, 노점은 현금. 티머니 카드 편의점 충전", "Cards work almost everywhere; stalls need cash; top up T-money at convenience stores"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["궁궐은 월요일 휴무(경복궁 화요일), 백화점 20:00 마감", "Palaces close Mondays (Gyeongbokgung Tuesdays); department stores at 20:00"]}
+ ]
+}

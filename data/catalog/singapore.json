@@ -1,0 +1,537 @@
+[
+[
+"치킨라이스 1접시",
+"Chicken rice",
+"r",
+5,
+7
+],
+[
+"락사 1그릇",
+"Laksa",
+"r",
+5,
+8
+],
+[
+"차퀘이티아오",
+"Char kway teow",
+"r",
+5,
+8
+],
+[
+"호키엔미",
+"Hokkien mee",
+"r",
+6,
+9
+],
+[
+"바쿠테 1인",
+"Bak kut teh",
+"r",
+8,
+14,
+"1인|Per person",
+""
+],
+[
+"로티 프라타 2장",
+"Roti prata, 2",
+"s",
+4,
+7,
+"2장|2 pcs",
+""
+],
+[
+"카야 토스트",
+"Kaya toast set",
+"c",
+4,
+6
+],
+[
+"생선머리 카레",
+"Fish head curry",
+"r",
+25,
+40
+],
+[
+"나시 르막",
+"Nasi lemak",
+"s",
+5,
+8
+],
+[
+"미 고렝",
+"Mee goreng",
+"s",
+5,
+7
+],
+[
+"오이 오믈렛",
+"Oyster omelette",
+"s",
+6,
+10
+],
+[
+"차이 포",
+"Carrot cake",
+"s",
+4,
+6
+],
+[
+"사테 10꼬치",
+"Satay, 10 sticks",
+"n",
+8,
+15,
+"10꼬치|10 sticks",
+""
+],
+[
+"칙킨 사테 10꼬치",
+"Chicken satay, 10",
+"n",
+8,
+12,
+"10꼬치|10 sticks",
+""
+],
+[
+"춘권 3개",
+"Spring rolls, 3",
+"s",
+4,
+7,
+"3개|3 pcs",
+""
+],
+[
+"완탕면",
+"Wonton noodles",
+"r",
+5,
+8
+],
+[
+"로락",
+"Lor mee",
+"r",
+5,
+8
+],
+[
+"콩지",
+"Congee",
+"r",
+4,
+7
+],
+[
+"치킨 콩지",
+"Chicken congee",
+"r",
+5,
+8
+],
+[
+"해산물 볶음",
+"Seafood hor fun",
+"r",
+8,
+14
+],
+[
+"칠리크랩 1kg",
+"Chili crab, 1 kg",
+"r",
+70,
+110,
+"1kg|Per kg",
+"무게 먼저 확인",
+"Weigh it first"
+],
+[
+"페퍼크랩 1kg",
+"Pepper crab, 1 kg",
+"r",
+70,
+110,
+"1kg|Per kg",
+""
+],
+[
+"망고 1kg",
+"Mango, 1 kg",
+"m",
+8,
+14,
+"1kg|Per kg",
+""
+],
+[
+"망고스틴 1kg",
+"Mangosteen, 1 kg",
+"m",
+8,
+15,
+"1kg|Per kg",
+""
+],
+[
+"두리안 1kg",
+"Durian, 1 kg",
+"m",
+15,
+28,
+"1kg|Per kg",
+"현지인 단골 노점이 싸다",
+"Locals' regular stalls are cheapest"
+],
+[
+"람부탄 1kg",
+"Rambutan, 1 kg",
+"m",
+6,
+10,
+"1kg|Per kg",
+""
+],
+[
+"드래곤프루트 1kg",
+"Dragon fruit, 1 kg",
+"m",
+6,
+10,
+"1kg|Per kg",
+""
+],
+[
+"잭프루트 1kg",
+"Jackfruit, 1 kg",
+"m",
+6,
+10,
+"1kg|Per kg",
+""
+],
+[
+"코코넛 1개",
+"Fresh coconut",
+"s",
+3,
+5,
+"1개|Each",
+""
+],
+[
+"첸돌",
+"Chendol",
+"s",
+3,
+5
+],
+[
+"아이스 카창",
+"Ice kachang",
+"s",
+3,
+5
+],
+[
+"테 타릭",
+"Teh tarik",
+"c",
+2,
+3
+],
+[
+"코피",
+"Kopi",
+"c",
+1.5,
+3
+],
+[
+"싱가포르 슬링",
+"Singapore Sling",
+"b",
+25,
+35
+],
+[
+"타이거 맥주",
+"Tiger beer",
+"b",
+8,
+12,
+"1병|Bottle",
+""
+],
+[
+"크래프트 맥주",
+"Craft beer",
+"b",
+12,
+18
+],
+[
+"바쿠와 500g",
+"Bak kwa, 500 g",
+"q",
+20,
+38,
+"500g|Per 500 g",
+""
+],
+[
+"카야 잼",
+"Kaya jam",
+"q",
+5,
+8,
+"1병|Bottle",
+""
+],
+[
+"테 타릭 믹스",
+"Teh tarik mix",
+"q",
+5,
+9
+],
+[
+"머라이언 자석",
+"Merlion magnet",
+"q",
+6,
+12
+],
+[
+"열쇠고리",
+"Keychain",
+"q",
+5,
+10
+],
+[
+"엽서 5장",
+"Postcards, 5",
+"q",
+6,
+10,
+"5장|5 pcs",
+""
+],
+[
+"페라나칸 타일",
+"Peranakan tile",
+"q",
+15,
+40,
+"1개|Each",
+""
+],
+[
+"난양 커피 원두",
+"Nanyang coffee beans",
+"q",
+10,
+20,
+"1팩|Per pack",
+""
+],
+[
+"오키드 향수",
+"Orchid perfume",
+"q",
+20,
+45
+],
+[
+"바틱 파우치",
+"Batik pouch",
+"q",
+8,
+18
+],
+[
+"MRT 1회",
+"MRT ride",
+"u",
+1.2,
+2.8,
+"1회|One ride",
+""
+],
+[
+"시내버스",
+"City bus",
+"u",
+1,
+2,
+"1회|One ride",
+""
+],
+[
+"관광패스 3일",
+"Singapore Tourist Pass",
+"u",
+25,
+35,
+"3일|3 days",
+""
+],
+[
+"공항 MRT",
+"Airport MRT",
+"p",
+2,
+3,
+"1회|One ride",
+""
+],
+[
+"공항 택시",
+"Airport taxi",
+"p",
+25,
+40,
+"",
+""
+],
+[
+"그랩 5km",
+"Grab, 5 km",
+"x",
+8,
+14,
+"",
+""
+],
+[
+"택시 기본요금",
+"Taxi flag fall",
+"x",
+4.6,
+5.5,
+"",
+""
+],
+[
+"가든스 바이 더 베이",
+"Gardens by the Bay domes",
+"t",
+32,
+53,
+"1인|Per person",
+""
+],
+[
+"마리나베이 샌즈 스카이파크",
+"MBS SkyPark",
+"t",
+32,
+36,
+"1인|Per person",
+""
+],
+[
+"유니버설 스튜디오",
+"Universal Studios",
+"t",
+88,
+98,
+"1일|Per day",
+""
+],
+[
+"싱가포르 동물원",
+"Singapore Zoo",
+"t",
+51,
+55,
+"1인|Per person",
+""
+],
+[
+"나이트 사파리",
+"Night Safari",
+"t",
+55,
+60,
+"1인|Per person",
+""
+],
+[
+"플라이어",
+"Singapore Flyer",
+"t",
+40,
+45,
+"1인|Per person",
+""
+],
+[
+"리버 크루즈",
+"River cruise",
+"k",
+28,
+35,
+"1인|Per person",
+""
+],
+[
+"센토사 케이블카",
+"Sentosa cable car",
+"t",
+35,
+40,
+"1인|Per person",
+""
+],
+[
+"아트사이언스 뮤지엄",
+"ArtScience Museum",
+"t",
+25,
+32,
+"1인|Per person",
+""
+],
+[
+"마사지 60분",
+"Massage, 60 min",
+"k",
+70,
+120,
+"60분|60 min",
+""
+],
+[
+"호커 투어",
+"Hawker food tour",
+"k",
+60,
+100,
+"1인|Per person",
+""
+],
+[
+"꾸킹 클래스",
+"Cooking class",
+"k",
+90,
+150,
+"1인|Per person",
+""
+]
+]

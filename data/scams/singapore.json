@@ -1,0 +1,11 @@
+[
+{"t":["관광지 레스토랑 서비스료+세금","Service charge plus GST"],"h":["메뉴 가격에 10% 서비스료와 9% 세금이 붙어 20% 더 나온다","Menu prices add 10% service and 9% GST"],"f":["'++' 표시 확인, 총액 계산","Look for '++' and budget for the total"]},
+{"t":["택시 할증","Taxi surcharges"],"h":["피크 25%, 심야 50% 할증이 붙는다","Peak 25% and midnight 50% surcharges"],"f":["앱 호출로 총액 확인","Use an app to see the total"]},
+{"t":["심림스퀘어 전자제품","Sim Lim electronics"],"h":["정품이라며 리퍼·가품을 정가에 판다","Refurbished or fake goods sold as new at full price"],"f":["공식 매장·체인점 이용","Buy at official brand stores"]},
+{"t":["관광지 사진 요금","Photo fee"],"h":["머라이언·센토사에서 사진 후 요금을 요구한다","Charges after a photo at the Merlion or Sentosa"],"f":["찍기 전에 값 확인","Agree before shooting"]},
+{"t":["환전 수수료","Exchange commission"],"h":["공항 환전이 3% 손해, 수수료 별도","Airport exchange costs about 3% plus commission"],"f":["시내 환전소·카드 결제","Use town exchangers or pay by card"]},
+{"t":["클럽 드링크","Club drink scam"],"h":["병값·자릿세를 부풀려 2배를 청구한다","Inflated bottle and table charges"],"f":["주문 전 가격 확인, 영수증","Confirm prices and keep receipts"]},
+{"t":["명소 티켓 리셀","Attraction ticket resale"],"h":["정가보다 비싼 리셀 티켓, 취소 불가","Resold tickets above face value with no refund"],"f":["공식 사이트·정식 판매처","Buy official or from authorised sellers"]},
+{"t":["호커센터 자리 판매","Hawker seat selling"],"h":["빈자리를 돈 받고 양보하는 척하며 요금을 요구한다","Someone 'gives up' a seat then asks for money"],"f":["티슈 팩 예약 문화만, 돈 요구 거절","A tissue packet reserves a seat; refuse money requests"]},
+{"t":["공항 택시 정액","Airport taxi flat fare"],"h":["MRT 2달러 거리를 60달러에 부른다","Charges S$60 for a S$2 MRT ride"],"f":["MRT·공식 택시 줄 이용","Take the MRT or the official taxi queue"]}
+]

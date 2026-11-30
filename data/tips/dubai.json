@@ -1,0 +1,28 @@
+{
+ "stay": [
+  ["두바이 마리나·JBR: 해변·식당, 산책 편함", "Dubai Marina and JBR: beach, restaurants and walks"],
+  ["다운타운: 부르즈 칼리파·몰 도보권, 가격 높음", "Downtown: walk to Burj Khalifa and the mall, expensive"],
+  ["데이라·부르두바이: 저렴하고 현지 분위기, 밤 붐빔", "Deira and Bur Dubai: cheap, local and busy at night"]
+ ],
+ "night": [
+  ["마리나·다운타운 루프탑 바, 드레스코드·최소 주문 확인", "Marina and Downtown rooftops enforce dress codes and minimum spends"],
+  ["데이라 향신료·금 수크(21시 전후 마감)", "Deira spice and gold souks close around 21:00"],
+  ["라마단 기간 낮 시간 공공 식음료 제한", "During Ramadan eating and drinking in public by day is restricted"]
+ ],
+ "shop": [
+  ["두바이몰·몰 오브 에미리트: 면세·브랜드", "Dubai Mall and Mall of the Emirates for duty-free brands"],
+  ["두바이 아울렛 몰(30분): 상시 할인", "Dubai Outlet Mall (30 min) for year-round discounts"],
+  ["금은 수크에서 무게·순도 확인, 카드 수수료 2~3%", "In the gold souk check weight and purity; cards add 2–3%"]
+ ],
+ "sale": [
+  ["두바이 쇼핑 페스티벌 12월~1월 — 최대 할인", "Dubai Shopping Festival December–January is the biggest"],
+  ["여름(7~8월) 인도어 세일, 11.11", "Indoor summer sales July–August, plus 11.11"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 50~100 AED, eSIM 사전 설치 가능", "Airport SIM 50–100 AED; eSIM also works"],"link":"airalo"},
+  {"ico":"🎟️","t":["부르즈 칼리파","Burj Khalifa"],"b":["124층 169 AED부터, 일몰 시간대는 2배 — 온라인 예약", "From 169 AED for floor 124; sunset slots cost double — book online"],"link":"se3"},
+  {"ico":"🚇","t":["공항→시내","Airport to city"],"b":["메트로 8.5 AED(30분), 택시 40~70 AED. Nol 카드 25 AED", "Metro 8.5 AED (30 min), taxi 40–70 AED; Nol card 25 AED"]},
+  {"ico":"💵","t":["결제","Paying"],"b":["카드 대부분 가능, 수크는 현금·흥정. 관광지 물 10 AED까지", "Cards work widely; souks are cash and bargaining. Water reaches 10 AED at sights"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["금요일 오전 일부 상점 휴무, 몰은 자정까지. 사막 투어는 15시 출발", "Some shops close Friday morning; malls stay open to midnight; desert tours leave at 15:00"]}
+ ]
+}

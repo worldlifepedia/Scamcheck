@@ -1,0 +1,27 @@
+{
+ "stay": [
+  ["5구·7구(유대인 지구): 관광·루인바 도보권, 밤 시끄러움", "District V and VII: walk to sights and ruin bars, loud at night"],
+  ["부다 언덕(1구): 조용하고 전망 좋음", "Buda side (District I): quiet with views"],
+  ["8구 일부는 밤 치안 주의 — 숙소 위치 확인", "Parts of District VIII are rough at night — check the exact address"]
+ ],
+ "night": [
+  ["루인바(7구): 맥주 800~1,500 HUF, 입장 무료인 곳 많음", "Ruin bars in District VII: beer 800–1,500 HUF, often free entry"],
+  ["도나우 야경 크루즈 6,000~10,000 HUF, 21시 이후 조명", "Danube night cruise 6,000–10,000 HUF; lights on after 21:00"],
+  ["택시는 Bolt 권장, 길에서 잡은 택시 바가지", "Use Bolt; street-hailed taxis overcharge"]
+ ],
+ "shop": [
+  ["바치 거리·그레이트 마켓: 파프리카·토카이, 관광객 가격", "Váci utca and the Great Market Hall for paprika and Tokaji at tourist prices"],
+  ["아레나 몰·웨스트엔드: 정찰제", "Arena Mall and WestEnd for fixed prices"],
+  ["프리미엄 아울렛 부다페스트(버스 30분): 아울렛", "Premium Outlet Budapest (30 min by bus)"]
+ ],
+ "sale": [
+  ["1월·7월 정기 세일, 12월 크리스마스 마켓", "January and July sales; Christmas markets in December"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 3,000~5,000 HUF, eSIM 사전 설치 가능", "Airport SIM 3,000–5,000 HUF; eSIM also works"],"link":"airalo"},
+  {"ico":"♨️","t":["온천·국회","Baths and Parliament"],"b":["세체니 온천 6,500~9,000 HUF, 국회 투어 6,000~12,000 HUF — 온라인 예약", "Széchenyi baths 6,500–9,000 HUF, Parliament tour 6,000–12,000 — book online"],"link":"se3"},
+  {"ico":"🚌","t":["공항→시내","Airport to city"],"b":["100E 버스 2,200 HUF(40분), 택시 5,000~8,000 HUF", "Bus 100E is 2,200 HUF (40 min); taxi 5,000–8,000"]},
+  {"ico":"💵","t":["환전","Exchange"],"b":["'0% 수수료' 환전소도 환율 나쁨 — 은행·ATM. 유로 받는 곳은 불리한 환율", "Even '0% commission' counters give poor rates — use banks or ATMs; euro prices are worse"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["국회의사당은 예약 매진 잦음, 온천은 저녁 19시 이후 한산", "Parliament tours sell out; baths are quieter after 19:00"]}
+ ]
+}

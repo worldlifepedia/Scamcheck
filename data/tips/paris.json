@@ -1,0 +1,28 @@
+{
+ "stay": [
+  ["르 마레·생제르맹: 중심 관광·식당, 가격 높음", "Le Marais and Saint-Germain: central sights and food, pricey"],
+  ["10·11구(캐널 생마르탱): 젊은 바·가성비, 밤에도 안전한 편", "10th/11th by Canal Saint-Martin: young bars and value, fairly safe at night"],
+  ["몽마르트르: 경치 좋지만 밤 소매치기·호객 주의", "Montmartre has views but pickpockets and touts at night"]
+ ],
+ "night": [
+  ["센강변·퐁 데 자르 피크닉(와인 8~15유로), 22시 이후 조명", "Seine and Pont des Arts picnics (wine €8–15), lit up after 22:00"],
+  ["오베르캉프·바스티유 바 거리, 1잔 8~12유로", "Oberkampf and Bastille bars, €8–12 a glass"],
+  ["지하철 막차 01:15 전후, 심야 버스·택시 앱 확인", "Last metro around 01:15; check night buses and taxi apps"]
+ ],
+ "shop": [
+  ["르 마레·샹젤리제: 정가·면세", "Le Marais and the Champs-Élysées: full price and tax refunds"],
+  ["아울렛: 라 발레 빌리지(RER A 발 디유역 40분, 셔틀·기차 약 8유로) — 평일 오전", "La Vallée Village (40 min via RER A to Val d'Europe, about €8) — weekday mornings"],
+  ["식료품·치즈는 모노프리·마르셰가 마트보다 신선", "Monoprix and street markets beat supermarkets for cheese"]
+ ],
+ "sale": [
+  ["겨울 솔드 1월 초~2월, 여름 솔드 6월 말~7월 (법정 세일 기간)", "Winter soldes early Jan–Feb, summer soldes late June–July (fixed by law)"],
+  ["1월 첫 주가 재고·사이즈 가장 많음", "The first week has the best stock and sizes"]
+ ],
+ "practical": [
+  {"ico":"📶","t":["유심·eSIM","SIM / eSIM"],"b":["공항 유심 15~30유로, eSIM 사전 설치가 편함", "Airport SIM €15–30; an eSIM is easier"],"link":"airalo"},
+  {"ico":"🎟️","t":["루브르·베르사유","Louvre and Versailles"],"b":["루브르 22유로, 베르사유 21~32유로 — 공식 사이트 날짜 지정 예약. 월요일 휴관", "Louvre €22, Versailles €21–32 — dated tickets on the official site; closed Mondays"],"link":"se3"},
+  {"ico":"🚇","t":["공항→시내","Airport to city"],"b":["CDG RER B 13유로(50분), 오를리버스 11.5유로. 택시 정액 55~75유로", "CDG RER B €13 (50 min), Orlybus €11.5, taxi flat €55–75"]},
+  {"ico":"💵","t":["현금·결제","Money"],"b":["카드 대부분 가능, 소액은 현금. 팁은 포함(service compris)", "Cards work nearly everywhere; tips are included"]},
+  {"ico":"⏰","t":["영업시간 함정","Hours that catch you"],"b":["일요일 상점·식당 다수 휴무. 박물관은 화요일 휴관 많음", "Many shops and restaurants close Sundays; museums often close Tuesdays"]}
+ ]
+}

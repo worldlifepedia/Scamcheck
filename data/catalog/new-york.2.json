@@ -1,0 +1,294 @@
+[
+[
+"베이컨 에그 샌드위치",
+"Bacon egg and cheese",
+"s",
+6,
+10
+],
+[
+"쵸프트 치즈",
+"Chopped cheese",
+"s",
+8,
+12
+],
+[
+"크니시",
+"Knish",
+"s",
+5,
+8
+],
+[
+"바이알리",
+"Bialy",
+"s",
+3,
+5
+],
+[
+"타말레",
+"Tamale cart",
+"s",
+5,
+8
+],
+[
+"아레파",
+"Arepa",
+"s",
+8,
+12
+],
+[
+"도사",
+"Dosa",
+"s",
+8,
+12
+],
+[
+"만두 6개",
+"Dumplings, 6",
+"s",
+6,
+10,
+"6개|6 pcs",
+""
+],
+[
+"샤오롱바오 6개",
+"Soup dumplings, 6",
+"s",
+12,
+18,
+"6개|6 pcs",
+""
+],
+[
+"옥소테일 1인",
+"Oxtail plate",
+"s",
+15,
+25,
+"1인|Per person",
+""
+],
+[
+"치킨 오버 라이스",
+"Chicken over rice",
+"s",
+10,
+14
+],
+[
+"엠파나다 2개",
+"Empanadas, 2",
+"s",
+4,
+6,
+"2개|2 pcs",
+""
+],
+[
+"팔라펠 플래터",
+"Falafel platter",
+"s",
+8,
+12
+],
+[
+"블랙 앤 화이트 쿠키",
+"Black and white cookie",
+"c",
+3,
+5
+],
+[
+"카놀리",
+"Cannoli",
+"c",
+4,
+6
+],
+[
+"레인보우 베이글",
+"Rainbow bagel",
+"c",
+6,
+9
+],
+[
+"크로넛",
+"Cronut",
+"c",
+6,
+8
+],
+[
+"젤라토",
+"Gelato",
+"c",
+6,
+9
+],
+[
+"보데가 아이스커피",
+"Bodega iced coffee",
+"c",
+4,
+6
+],
+[
+"스트리트 프레첼?",
+"Street pretzel",
+"s",
+4,
+6
+],
+[
+"Citi Bike 30분",
+"Citi Bike, 30 min",
+"u",
+4,
+5,
+"30분|30 min",
+""
+],
+[
+"NYC 페리",
+"NYC Ferry",
+"u",
+4,
+5,
+"1회|One ride",
+""
+],
+[
+"PATH 1회",
+"PATH train",
+"u",
+3,
+3,
+"1회|One ride",
+""
+],
+[
+"LIRR 1회",
+"LIRR ride",
+"u",
+10,
+20,
+"1회|One ride",
+""
+],
+[
+"루스벨트 트램",
+"Roosevelt tram",
+"u",
+2.9,
+2.9,
+"1회|One ride",
+""
+],
+[
+"구겐하임",
+"Guggenheim",
+"t",
+25,
+25,
+"1인|Per person",
+""
+],
+[
+"휘트니",
+"Whitney Museum",
+"t",
+30,
+30,
+"1인|Per person",
+""
+],
+[
+"자연사 박물관",
+"Natural History Museum",
+"t",
+28,
+28,
+"1인|Per person",
+""
+],
+[
+"엣지 전망대",
+"Edge observation deck",
+"t",
+40,
+48,
+"1인|Per person",
+""
+],
+[
+"서밋 원",
+"Summit One Vanderbilt",
+"t",
+42,
+52,
+"1인|Per person",
+""
+],
+[
+"9/11 박물관",
+"9/11 Museum",
+"t",
+33,
+36,
+"1인|Per person",
+""
+],
+[
+"인트레피드",
+"Intrepid Museum",
+"t",
+36,
+38,
+"1인|Per person",
+""
+],
+[
+"서클 라인",
+"Circle Line cruise",
+"k",
+40,
+45,
+"1인|Per person",
+""
+],
+[
+"캐네기 홀",
+"Carnegie Hall",
+"k",
+40,
+100,
+"1인|Per person",
+""
+],
+[
+"양키스 경기",
+"Yankee game",
+"k",
+40,
+200,
+"1인|Per person",
+""
+],
+[
+"재즈 클럽",
+"Jazz club cover",
+"k",
+30,
+60,
+"1인|Per person",
+""
+]
+]
