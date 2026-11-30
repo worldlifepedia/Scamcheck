@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#0a0c10">
 <title>ScamCheck — Real Street Prices & Scam Alerts</title>
 <meta name="description" content="ScamCheck — 18개 도시 실제 정상가·바가지 기준·소매치기 수법. 숫자만 넣으면 3초 판정.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230a0c10'/%3E%3Cpath d='M32 10l16 7v13c0 10-6.8 17.6-16 21-9.2-3.4-16-11-16-21V17l16-7z' fill='none' stroke='%23f5a524' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M24 33l6 6 11-12' fill='none' stroke='%23f5a524' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -52,6 +53,8 @@
     <p class="ch-warn" id="cityWarn"><svg class="ic"><use href="#i-alert"/></svg><span></span></p>
   </section>
 
+  <button class="homebar" id="homeBar" aria-label="내 나라 기준가 변경"></button>
+
   <!-- 판독기 -->
   <section class="judge" id="judge">
     <div class="j-top">
@@ -70,6 +73,7 @@
       </div>
       <div class="g-mark" id="gMark"></div>
       <div class="g-scale"><span id="gLo">0</span><span id="gHi">2,000</span></div>
+      <div class="g-legend"><i class="lg-good">정상</i><i class="lg-meh">흥정</i><i class="lg-bad">바가지</i></div>
     </div>
     <div class="verdict v-idle" id="verdict">
       <span class="v-chip" id="vChip">대기</span>

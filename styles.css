@@ -284,14 +284,18 @@ html[data-theme="light"] .g-mark{background:#111;box-shadow:0 0 0 2px #fff}
 /* desktop */
 @media (min-width:900px){
   .cities, .top{position:static}
-  main{max-width:980px;padding:20px 24px 60px;display:grid;grid-template-columns:420px 1fr;gap:18px 24px;align-items:start}
-  .cityhead{grid-column:1/-1;padding-bottom:0}
-  .judge{grid-column:1;position:sticky;top:20px}
+  .top{padding-left:max(16px,calc((100% - 1080px)/2));padding-right:max(16px,calc((100% - 1080px)/2))}
+  .cities{padding-left:max(0px,calc((100% - 1080px)/2));padding-right:max(0px,calc((100% - 1080px)/2))}
+  main{max-width:1080px;padding:20px 24px 60px;display:grid;grid-template-columns:400px 1fr;gap:16px 28px;align-items:start}
+  .cityhead{grid-column:1;padding-bottom:0}
+  .homebar{grid-column:1;margin:4px 0 8px}
+  .judge{grid-column:1;position:sticky;top:18px}
   .block{grid-column:2;margin-top:0}
   .block + .block{margin-top:18px}
   .aff-note{grid-column:1/-1;max-width:none}
   .sheet{border-radius:22px;margin-bottom:24px}
   .sheet-wrap{align-items:center}
+  .gauge{margin-top:14px}
 }
 
 /* 숫자 전용: 기기별 세리프 폴백 방지 */
@@ -300,3 +304,15 @@ html[data-theme="light"] .g-mark{background:#111;box-shadow:0 0 0 2px #fff}
   font-feature-settings:"tnum" 1;
   font-variant-numeric:tabular-nums;
 }
+
+/* home baseline bar */
+.homebar{display:flex;align-items:center;gap:6px;width:100%;margin:2px 0 10px;padding:8px 10px;border-radius:11px;background:var(--card);border:1px solid var(--line);font-size:11px;color:var(--dim);text-align:left}
+.homebar .hb-flag{font-size:13px;line-height:1}
+.homebar b{color:var(--txt);font-weight:800;font-size:11.5px}
+.homebar em{font-style:normal;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1}
+.homebar .hb-edit{font-weight:800;color:var(--accent);font-size:10.5px;white-space:nowrap}
+/* gauge legend */
+.g-legend{display:flex;gap:8px;font-size:9.5px;font-weight:800;margin-top:2px}
+.g-legend i{font-style:normal;display:flex;align-items:center;gap:3px;color:var(--dim)}
+.g-legend i::before{content:"";width:6px;height:6px;border-radius:2px;background:currentColor}
+.g-legend .lg-good{color:var(--good)} .g-legend .lg-meh{color:var(--meh)} .g-legend .lg-bad{color:var(--bad)}

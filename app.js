@@ -167,6 +167,16 @@
     return c.items.find(i => i.id === state.itemId) || c.items.find(i => i.top === 1) || c.items[0];
   }
 
+  function renderHomeBar() {
+    const h = homeC();
+    const b = h.base || {};
+    const bits = [];
+    if (b.coffee) bits.push(`커피 ${h.sym}${fmt(b.coffee, h.cur)}`);
+    if (b.meal) bits.push(`한 끼 ${h.sym}${fmt(b.meal, h.cur)}`);
+    if (b.taxi) bits.push(`택시 ${h.sym}${fmt(b.taxi, h.cur)}`);
+    $("#homeBar").innerHTML = `<b>${h.short} 기준</b><em>${bits.join(" · ")}</em><span class="hb-edit">변경</span>`;
+  }
+
   function renderJudge() {
     const c = city(), it = basisItem();
     $("#basisName").textContent = it.name;
@@ -527,7 +537,7 @@
 
   /* ---------- boot ---------- */
   function renderAll() {
-    renderHeader(); renderCityNav(); renderCity(); renderJudge(); renderBody();
+    renderHeader(); renderCityNav(); renderCity(); renderHomeBar(); renderJudge(); renderBody();
   }
 
   function init() {
@@ -540,6 +550,7 @@
       applyTheme(next); S.setPref("theme", next);
     };
     $("#curBtn").onclick = openHome;
+    $("#homeBar").onclick = openHome;
     $("#jInput").addEventListener("input", updateVerdict);
     $("#jInput").addEventListener("focus", (e) => setTimeout(() => e.target.scrollIntoView({ block: "center", behavior: "smooth" }), 120));
     renderAll();
