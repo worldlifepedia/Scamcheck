@@ -892,8 +892,10 @@
       body.appendChild(utils);
       body.appendChild(scamSection(city));
 
+      const CAPM = /[?&]cap=1/.test(location.search);
       CATS.forEach(cat => {
-        const arr = city.items.filter(i => i.c === cat);
+        let arr = city.items.filter(i => i.c === cat);
+        if (CAPM) arr = arr.slice(0, 2);
         const mine = myItems().map(m => m.item).filter(i => i.c === cat);
         if (!arr.length && !mine.length) return;
         const all = arr.concat(mine);

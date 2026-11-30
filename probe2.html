@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><title>probe</title>
+<style>html,body{margin:0;background:#fff;font-family:system-ui}iframe{border:0;display:block}#row{display:flex;gap:8px;align-items:flex-start}figure{margin:0}figcaption{font:600 12px/1.4 system-ui;padding:4px 0;color:#333}</style></head>
+<body><div id="row"></div><script>
+const q=new URLSearchParams(location.search), c=q.get("c")||"bangkok", h=+(q.get("h")||812), act=q.get("act")||"";
+for(const w of [375,360,412]){
+  const fig=document.createElement("figure");
+  const cap=document.createElement("figcaption"); cap.textContent=w+"px"; fig.appendChild(cap);
+  const f=document.createElement("iframe"); f.width=w; f.height=h; f.src="./index.html?v=p9&cap=1#/ko/"+c;
+  f.setAttribute("aria-hidden","true"); f.setAttribute("tabindex","-1");
+  f.onload=()=>{ const d=f.contentDocument; setTimeout(()=>{ const click=s=>d.querySelector(s)&&d.querySelector(s).click(); if(act==="scam") click("[data-scam-more]"); if(act==="tips") click("#guideJump"); },1600); };
+  fig.appendChild(f); document.getElementById("row").appendChild(fig);
+}
+</script></body></html>
