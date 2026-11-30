@@ -672,6 +672,13 @@ def load():
         classify(c)
         if v71:
             v71.apply(c)
+        # the unit tag must be a unit, not a pricing mode or a repeated price
+        MODE = re.compile(r"현지가|정찰제|고정 요금|앱 고정가|타기 전|미터|기념품 기본|점심 기준|카페 기준|교통카드|공식 요금|정가|무시|전액|흥정", re.I)
+        PRICEY = re.compile(r"\d[\d,.]*\s*(밧|엔|원|동|루피|리라|디르함|파운드|달러|유로|페소|바트|AED|THB|JPY|KRW)|\d+\s*[~–-]\s*\d+")
+        for it in c["items"]:
+            tg = it.get("tg") or ["", ""]
+            if MODE.search(tg[0]) or PRICEY.search(tg[0]):
+                it["tg"] = [unit_of(it, c, 0), unit_of(it, c, 1)]
         if wherebuy:
             for it in c["items"]:
                 wt = wherebuy.pick(it["n"][0] + " " + it["n"][1], c["slug"], it["c"])
@@ -802,14 +809,23 @@ CAT_UNIT = {"taxi": ["편도", "One way"], "fruit": ["1개", "Each"], "dining": 
             "gift": ["1개", "Each"], "ticket": ["1인", "Per person"]}
 
 
+UNIT_EN = {"1인": "Per person", "1인분": "Per person", "1개": "Each", "1잔": "Per cup", "1병": "Per bottle",
+           "1장": "Each", "1회": "One ride", "1일": "Per day", "1대": "One car", "1척": "One boat",
+           "1벌": "One set", "1팩": "One pack", "1세트": "One set", "1송이": "One", "1통": "One",
+           "1컵": "One cup", "1kg": "Per kg", "1마리": "Each", "1꼬치": "Each skewer", "1접시": "One plate",
+           "1그릇": "One bowl", "1관": "Each", "1캔": "One can", "1정": "Each", "1봉": "One pack",
+           "1미": "Each", "1입": "Each", "1명": "Per person"}
+
+
 def unit_of(it, c, lang=0):
     """A real unit: from the item name first, then the unit field, then category."""
     m = UNIT_RE.findall(it["n"][0])
     if m:
-        return m[-1].strip().replace(" ", "")
+        u = m[-1].strip().replace(" ", "")
+        return UNIT_EN.get(u, u) if lang else u
     t = ((it.get("tg") or ["", ""])[lang] or "").strip()
-    if t and len(t) <= 12 and not UNIT_BAD.search(t) and not re.search(r"\d[\d,]*\s*(밧|엔|원|동|루피|리라|디르함|파운드|달러|유로|페소|바트)", t):
-        return t
+    if t and len(t) <= 12 and not UNIT_BAD.search(t) and not re.search(r"[¥฿₩₫€£$]|\d[\d,]*\s*(밧|엔|원|동|루피|리라|디르함|파운드|달러|유로|페소|바트)", t):
+        return UNIT_EN.get(t, t) if lang else t
     return CAT_UNIT[it["c"]][lang]
 
 
