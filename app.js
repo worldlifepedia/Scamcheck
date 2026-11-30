@@ -593,7 +593,7 @@
     $("#gMark").style.left = (isFinite(v) && v > 0 ? pos : 0) + "%";
     $("#gMark").classList.toggle("show", isFinite(v) && v > 0);
     const g = $("#gauge");
-    if (g) { g.style.setProperty("--fair", (it.f[1] / max) * 100 + "%"); g.style.setProperty("--rip", (it.rip / max) * 100 + "%"); }
+    if (g) { g.style.setProperty("--pos-fair", (it.f[1] / max) * 100 + "%"); g.style.setProperty("--pos-rip", (it.rip / max) * 100 + "%"); }
     const vd = $("#verdict");
     const kind = verdictOf(it, v);
     vd.className = "verdict" + (kind ? " v-" + kind : "");
