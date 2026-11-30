@@ -705,7 +705,6 @@
     $("#cityMetrics").innerHTML = renderMetrics(cmeta, false);
     const gj = $("#guideJump");
     if (gj) gj.onclick = () => { const g = $("#cityGuide"); if (g) g.scrollIntoView({ behavior: reduceMotion() ? "auto" : "smooth", block: "start" }); };
-    renderGuide(city);
     renderChips(city);
     renderBody(city);
     renderHomeBar();
@@ -717,7 +716,7 @@
     const g = city.guide || {};
     const rows = [["air", "🛬"], ["tip", "🍽️"], ["cash", "💳"], ["fx", "💱"], ["trap", "⚠️"]]
       .filter(([k]) => g[k]);
-    if (!box) return;
+    if (!box || !box.nodeType) return;
     if (!rows.length) { box.hidden = true; return; }
     box.hidden = false;
     const open = !!state.guideOpen;
