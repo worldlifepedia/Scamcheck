@@ -19,7 +19,7 @@
       home: "홈", search: "검색", searchPh: "도시·품목 검색 (예: 방콕 망고)", close: "닫기",
       heroTitle: "부른 값, 정상일까?", heroSub: "지도에서 도시를 고르면 공항 택시부터 바나나 한 송이까지, 2026 정상 시세가 바로 나옵니다.",
       popular: "한국인이 많이 가는 곳", mapHint: "핀을 눌러 도시 미리보기 · 두 손가락으로 확대", allCities: "전체 도시", citiesBy: "도시별 시세", regions: { all: "전체", asia: "아시아", europe: "유럽", mena: "중동", americas: "미주" },
-      items: "개 품목", open: "열기", all: "전체", scamOnly: "🚨 바가지·스캠만", searchIn: "이 도시에서 검색 (예: 망고)",
+      items: "개 품목", open: "열기", all: "전체", scamOnly: "🚨 바가지·스캠만", nearby: "이 근처 도시", pickCity: "하나를 고르세요", searchIn: "이 도시에서 검색 (예: 망고)",
       fair: "정상", negotiable: "네고 가능", rip: "바가지", fairTop: "정상 상한", caution: "흥정 시작",
       pricePh: "부른 값", verdictIdle: "숫자를 넣으면 바로 판정합니다", payFair: "그대로 내도 됩니다", payNego: "이 정도면 깎아보세요", payRip: "바가지입니다",
       fairRange: "정상 시세", sayIt: "현지어로 이렇게 말하세요", showIt: "상대에게 보여주기", tip: "팁", sources: "출처·기준일",
@@ -51,7 +51,7 @@
       home: "Home", search: "Search", searchPh: "Search city or item (e.g. Bangkok mango)", close: "Close",
       heroTitle: "Is that price normal?", heroSub: "Pick a city on the map and see 2026 fair prices — from airport taxis to a bunch of bananas.",
       popular: "Most popular right now", mapHint: "Tap a pin for a preview · pinch to zoom", allCities: "All cities", citiesBy: "Prices by city", regions: { all: "All", asia: "Asia", europe: "Europe", mena: "Mideast", americas: "Americas" },
-      items: "items", open: "Open", all: "All", scamOnly: "🚨 Overcharge only", searchIn: "Search in this city (e.g. mango)",
+      items: "items", open: "Open", all: "All", scamOnly: "🚨 Overcharge only", nearby: "Cities here", pickCity: "pick one", searchIn: "Search in this city (e.g. mango)",
       fair: "Fair", negotiable: "Negotiable", rip: "Overcharged", fairTop: "Fair top", caution: "Bargain line",
       pricePh: "Quoted price", verdictIdle: "Type a price to judge it", payFair: "Pay it — this is normal", payNego: "Counter lower — start at the fair top", payRip: "Overcharged",
       fairRange: "Fair range", sayIt: "Say it in the local language", showIt: "Show this to them", tip: "Tip", sources: "Sources & check date",
@@ -196,7 +196,7 @@
       const b = document.createElement("button");
       b.className = "mchip" + (state.region === r ? " on" : "");
       b.textContent = t("regions")[r] || r;
-      b.onclick = () => { state.region = r; renderRegions(); renderMap(); };
+      b.onclick = () => { state.region = r; renderRegions(); renderMap(false, true); };
       box.appendChild(b);
     });
   }
@@ -207,7 +207,7 @@
     return { x: ((lng + 180) / 360) * W, y: ((m(TOP) - m(lat)) / (m(TOP) - m(BOT))) * MAP.h };
   };
 
-  let mk = 1, mx = 0, my = 0;
+  let mk = 1, mx = 0, my = 0, mapAnim = 0, mapPts = [];
   // Hand-picked, non-overlapping city labels for the world view (8–10 cities)
   const MAJOR = {
     "new-york": { dx: 0, dy: -13 }, "cancun": { dx: 0, dy: 15 },
@@ -215,7 +215,22 @@
     "dubai": { dx: 10, dy: 4 }, "delhi": { dx: 0, dy: -13 },
     "bangkok": { dx: 0, dy: -13 }, "bali": { dx: 0, dy: 16 }, "tokyo": { dx: -2, dy: -13 },
   };
-  function renderMap(keepView) {
+  // screen text measurement, cached (keeps label layout cheap during pan/zoom)
+  const measureText = (() => {
+    const cv = document.createElement("canvas"), ctx = cv.getContext("2d"), cache = new Map();
+    return (txt, fs) => {
+      const key = fs.toFixed(1) + "|" + txt;
+      let v = cache.get(key);
+      if (v == null) {
+        ctx.font = `800 ${fs}px "Noto Sans KR","Noto Sans Thai",system-ui,sans-serif`;
+        v = ctx.measureText(txt).width; cache.set(key, v);
+      }
+      return v;
+    };
+  })();
+  const reduceMotion = () => !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+
+  function renderMap(keepView, animate) {
     if (!state.list) return;
     const land = $("#landPath"); if (!land.getAttribute("d")) land.setAttribute("d", MAP.land || "");
     const pins = $("#pins"); pins.innerHTML = "";
@@ -225,48 +240,173 @@
       const major = MAJOR[c.slug];
       const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
       g.setAttribute("class", "pin"); g.dataset.slug = c.slug;
-      g.innerHTML = `<circle class="pin-halo" cx="${p.x}" cy="${p.y}" r="10" fill="${c.accent}"/><circle class="pin-dot" cx="${p.x}" cy="${p.y}" r="4.4" fill="${c.accent}"/><text class="pin-label${major ? " major" : ""}" data-px="${p.x}" data-py="${p.y}" data-dx="${major ? major.dx : 0}" data-dy="${major ? major.dy : -13}" x="${p.x}" y="${p.y - 14}" text-anchor="middle">${esc(c.name[state.lang === "ko" ? 0 : 1])}</text>`;
-      g.addEventListener("click", (e) => { if (dragMoved) return; openPop(c, p); });
+      g.innerHTML = `<circle class="pin-hit" cx="${p.x}" cy="${p.y}" r="6"/>` +
+        `<circle class="pin-halo" cx="${p.x}" cy="${p.y}" r="10" fill="${c.accent}"/>` +
+        `<circle class="pin-dot" cx="${p.x}" cy="${p.y}" r="4.4" fill="${c.accent}"/>` +
+        `<text class="pin-label${major ? " major" : ""}" data-dx="${major ? major.dx : 0}" data-dy="${major ? major.dy : -13}" text-anchor="middle">${esc(c.name[state.lang === "ko" ? 0 : 1])}</text>`;
+      g.addEventListener("click", () => { if (dragMoved) return; onPinTap(c); });
       pins.appendChild(g);
     });
-    if (!keepView) fitRegion(list);
-    applyMap();
+    hideMapPop();
+    if (!keepView) fitRegion(list, !!animate); else applyMap();
   }
 
-  function fitRegion(list) {
-    if (!list.length) return;
+  function regionTarget(list) {
+    const rect = $("#mapWrap").getBoundingClientRect();
+    const w = rect.width || 375, h = rect.height || 240;
+    const sc = Math.max(w / MAP.w, h / MAP.h);
     const pts = list.map(c => proj(c.lng, c.lat));
     const xs = pts.map(p => p.x), ys = pts.map(p => p.y);
     const minX = Math.min(...xs), maxX = Math.max(...xs), minY = Math.min(...ys), maxY = Math.max(...ys);
-    const w = Math.max(maxX - minX, 120), h = Math.max(maxY - minY, 90);
-    const rect = $("#mapWrap").getBoundingClientRect();
-    const ratio = (rect.width || 375) / (rect.height || 260);
-    let k = Math.min((MAP.w * 0.8) / w, (MAP.h * 0.7) / h / (ratio > 1 ? ratio * 0.72 : 1));
-    k = Math.max(1, Math.min(k, 7));
     const cx = (minX + maxX) / 2, cy = (minY + maxY) / 2;
-    mx = MAP.w / 2 - cx * k; my = MAP.h / 2 - cy * k;
-    clampMap();
+    // "All" keeps the whole world in frame — only re-centre it.
+    if (state.region === "all" || list.length < 2) return { k: 1, x: MAP.w / 2 - cx, y: MAP.h / 2 - cy };
+    const bw = Math.max(maxX - minX, 24), bh = Math.max(maxY - minY, 24);
+    const padX = Math.min(64, w * 0.09), padY = Math.min(46, h * 0.12);
+    let k = Math.min((w - padX * 2) / (bw * sc), (h - padY * 2) / (bh * sc));
+    k = Math.max(1, Math.min(k, 9));
+    return { k, x: MAP.w / 2 - cx * k, y: MAP.h / 2 - cy * k };
+  }
+
+  function fitRegion(list, animate) {
+    if (!list.length) return;
+    const from = { k: mk, x: mx, y: my };
+    const t = regionTarget(list);
+    mk = t.k; mx = t.x; my = t.y; clampMap();
+    const to = { k: mk, x: mx, y: my };
+    if (animate) animateMapTo(from, to); else applyMap();
+  }
+
+  function animateMapTo(from, to) {
+    cancelAnimationFrame(mapAnim); mapAnim = 0;
+    const still = Math.abs(from.k - to.k) < 0.005 && Math.abs(from.x - to.x) < 1 && Math.abs(from.y - to.y) < 1;
+    if (reduceMotion() || still) { applyMap(); return; }
+    const dur = 520, t0 = performance.now(), ease = (p) => 1 - Math.pow(1 - p, 3);
+    const step = (now) => {
+      const p = Math.min(1, (now - t0) / dur), e = ease(p);
+      mk = from.k + (to.k - from.k) * e;
+      mx = from.x + (to.x - from.x) * e;
+      my = from.y + (to.y - from.y) * e;
+      applyMap();
+      mapAnim = p < 1 ? requestAnimationFrame(step) : 0;
+    };
+    mapAnim = requestAnimationFrame(step);
   }
 
   function clampMap() {
-    const pad = 80;
     mk = Math.max(1, Math.min(mk, 9));
     mx = Math.min(MAP.w * 0.55, Math.max(-MAP.w * (mk - 0.55), mx));
     my = Math.min(MAP.h * 0.55, Math.max(-MAP.h * (mk - 0.55), my));
   }
+
+  function mapGeom() {
+    const rect = $("#mapWrap").getBoundingClientRect();
+    const sc = Math.max(rect.width / MAP.w, rect.height / MAP.h) || 0.4;
+    return { rect, sc, offX: (rect.width - MAP.w * sc) / 2, offY: (rect.height - MAP.h * sc) / 2 };
+  }
+  const toScreen = (geo, x, y) => ({ x: geo.offX + (x * mk + mx) * geo.sc, y: geo.offY + (y * mk + my) * geo.sc });
+  const toUser = (geo, sx, sy) => ({ x: ((sx - geo.offX) / geo.sc - mx) / mk, y: ((sy - geo.offY) / geo.sc - my) / mk });
+
   function applyMap() {
     $("#mapG").setAttribute("transform", `translate(${mx} ${my}) scale(${mk})`);
-    const rect = $("#mapWrap").getBoundingClientRect();
-    const s = Math.max(rect.width / MAP.w, rect.height / MAP.h) * mk;
+    const geo = mapGeom(), rect = geo.rect;
+    const s = geo.sc * mk;
+    const fs = rect.width >= 900 ? 10.5 : (rect.width < 430 ? 9 : 9.6);   // label size on screen, px
+    const showLabels = mk >= 1.4;
     const showMajor = rect.width >= 620 || mk >= 1.8;
-    const fs = (rect.width >= 900 ? 10.8 : 10) / s;
-    $$(".pin-label").forEach(l => {
-      const px = +l.dataset.px, py = +l.dataset.py;
-      const dx = (+l.dataset.dx || 0) / s, dy = (+l.dataset.dy || -13) / s;
-      l.setAttribute("x", px + dx); l.setAttribute("y", py + dy);
-      l.setAttribute("font-size", fs + "px"); l.setAttribute("stroke-width", (2.4 / s) + "px");
-      l.classList.toggle("show", l.classList.contains("major") ? showMajor : mk >= 2.1);
+    const dotR = 4.4 / s, haloR = 10 / s, hitR = 15 / s;
+
+    mapPts = $$("#pins .pin").map(gEl => {
+      const dot = gEl.querySelector(".pin-dot");
+      const x = +dot.getAttribute("cx"), y = +dot.getAttribute("cy");
+      const lab = gEl.querySelector(".pin-label");
+      dot.setAttribute("r", dotR); dot.setAttribute("stroke-width", 2 / s);
+      gEl.querySelector(".pin-halo").setAttribute("r", haloR);
+      gEl.querySelector(".pin-hit").setAttribute("r", hitR);
+      const sp = toScreen(geo, x, y);
+      return { g: gEl, slug: gEl.dataset.slug, x, y, sx: sp.x, sy: sp.y, label: lab, major: lab.classList.contains("major"), group: null };
     });
+
+    // group pins that sit on top of each other at this zoom — a tap opens a chooser
+    const groups = [];
+    mapPts.forEach(p => {
+      let best = null, bd = 26;
+      groups.forEach(gr => { const d = Math.hypot(gr.cx - p.sx, gr.cy - p.sy); if (d < bd) { bd = d; best = gr; } });
+      if (!best) { best = { members: [], cx: p.sx, cy: p.sy }; groups.push(best); }
+      best.members.push(p);
+      best.cx = best.members.reduce((a, m) => a + m.sx, 0) / best.members.length;
+      best.cy = best.members.reduce((a, m) => a + m.sy, 0) / best.members.length;
+    });
+    mapPts.forEach(p => { p.group = groups.find(gr => gr.members.indexOf(p) >= 0); });
+    mapPts.forEach(p => p.g.classList.toggle("in-group", p.group.members.length > 1));
+
+    // labels: place each one on the first free spot around its pin (declutter)
+    const placed = [];
+    const queryW = Math.min(240, rect.width * 0.42);
+    const order = mapPts.slice().sort((a, b) => (b.major - a.major) || (a.sx - b.sx));
+    order.forEach(p => {
+      const lab = p.label;
+      const show = p.major ? (showMajor || showLabels) : showLabels;
+      let box = null;
+      if (show) {
+        const txt = lab.textContent;
+        let w = measureText(txt, fs) + 3;
+        w = Math.min(w, queryW);
+        const h = fs + 3;
+        const base = [+lab.dataset.dx || 0, +lab.dataset.dy || -13];
+        const cands = [base, [0, -13], [0, 15], [0, -24], [0, 26], [0, -35], [0, 37],
+          [18, -5], [-18, -5], [18, 10], [-18, 10], [24, -16], [-24, -16]];
+        for (const [dx, dy] of cands) {
+          const cxp = p.sx + dx, cyp = p.sy + dy;
+          const b = { x: cxp - w / 2, y: cyp - h / 2, w, h };
+          if (b.x < 2 || b.y < 2 || b.x + b.w > rect.width - 2 || b.y + b.h > rect.height - 2) continue;
+          if (placed.some(o => b.x < o.x + o.w && o.x < b.x + b.w && b.y < o.y + o.h && o.y < b.y + b.h)) continue;
+          if (mapPts.some(o => o !== p && Math.abs(o.sx - cxp) < w / 2 + 5 && Math.abs(o.sy - cyp) < h / 2 + 5)) continue;
+          box = b; break;
+        }
+      }
+      if (box) {
+        const u = toUser(geo, box.x + box.w / 2, box.y + box.h / 2 + fs * 0.34);
+        lab.setAttribute("x", u.x); lab.setAttribute("y", u.y);
+        lab.setAttribute("font-size", (fs / s) + "px");
+        lab.setAttribute("stroke-width", (2.6 / s) + "px");
+        lab.classList.add("show");
+        placed.push(box);
+      } else lab.classList.remove("show");
+    });
+  }
+
+  function placePop(pop, sx, sy) {
+    const wrap = $("#mapWrap").getBoundingClientRect();
+    const pw = Math.min(300, wrap.width - 24);
+    pop.style.width = pw + "px";
+    const ph = pop.offsetHeight || 190;
+    pop.style.left = Math.max(8, Math.min(wrap.width - pw - 8, sx - pw / 2)) + "px";
+    pop.style.top = Math.max(8, Math.min(wrap.height - ph - 8, sy - 12)) + "px";
+  }
+  function hideMapPop() { const pop = $("#mapPop"); if (pop) { pop.hidden = true; pop.innerHTML = ""; } }
+
+  function onPinTap(c) {
+    const p = mapPts.find(x => x.slug === c.slug);
+    if (!p) return;
+    if (p.group && p.group.members.length > 1) openClusterPop(p.group); else openPop(c, p);
+  }
+
+  function openClusterPop(group) {
+    const rows = group.members.map(m => state.list.find(c => c.slug === m.slug)).filter(Boolean)
+      .sort((a, b) => (b.count || 0) - (a.count || 0));
+    const pop = $("#mapPop");
+    pop.innerHTML = `<button class="pop-x" aria-label="${t("close")}">✕</button>
+      <div class="pop-head"><b>${t("nearby")}</b><span class="pop-en">${t("pickCity")}</span></div>
+      <div class="pop-list">${rows.map(c => `<button class="pop-city" data-slug="${c.slug}">
+        <span class="pop-dot" style="background:${c.accent}"></span>
+        <span class="pc-n">${esc(c.name[state.lang === "ko" ? 0 : 1])}</span>
+        <span class="pc-en">${esc(c.country[state.lang === "ko" ? 0 : 1])} · ${c.count} ${t("items")}</span>
+        <svg><use href="#i-chev"/></svg></button>`).join("")}</div>`;
+    pop.hidden = false;
+    pop.querySelector(".pop-x").onclick = hideMapPop;
+    pop.querySelectorAll(".pop-city").forEach(b => b.onclick = () => { hideMapPop(); enterCity(b.dataset.slug); });
+    placePop(pop, group.cx, group.cy);
   }
 
   function openPop(c, p) {
@@ -277,15 +417,9 @@
       <div class="pop-rows">${top.map(i => `<div class="pop-row"><span>${esc(i.n[state.lang === "ko" ? 0 : 1])}</span><b>${money(i.f[0], c.sym, c.cur)}${i.f[1] !== i.f[0] ? "–" + fmtNum(i.f[1], c.cur) : ""}</b></div>`).join("")}</div>
       <button class="btn-primary pop-go">${esc(c.name[state.lang === "ko" ? 0 : 1])} ${esc(t("open"))} →</button>`;
     pop.hidden = false;
-    pop.querySelector(".pop-x").onclick = () => { pop.hidden = true; };
+    pop.querySelector(".pop-x").onclick = hideMapPop;
     pop.querySelector(".pop-go").onclick = () => enterCity(c.slug);
-    const wrap = $("#mapWrap").getBoundingClientRect();
-    const sx = ((p.x * mk + mx) / MAP.w) * wrap.width;
-    const sy = ((p.y * mk + my) / MAP.h) * wrap.height;
-    const pw = Math.min(300, wrap.width - 24);
-    pop.style.left = Math.max(12, Math.min(wrap.width - pw - 12, sx - pw / 2)) + "px";
-    pop.style.top = Math.max(8, Math.min(wrap.height - 190, sy - 8)) + "px";
-    pop.style.width = pw + "px";
+    placePop(pop, p.sx, p.sy);
   }
 
   function renderPop() {
@@ -982,9 +1116,11 @@
     let dragging = false, sx = 0, sy = 0, ox = 0, oy = 0, pinch = null;
     const toSvg = (e) => { const r = svg.getBoundingClientRect(); return { x: (e.clientX - r.left) / r.width * MAP.w, y: (e.clientY - r.top) / r.height * MAP.h }; };
     svg.addEventListener("pointerdown", (e) => {
+      cancelAnimationFrame(mapAnim); mapAnim = 0;
       dragging = true; dragMoved = false; sx = e.clientX; sy = e.clientY; ox = mx; oy = my;
       svg.setPointerCapture(e.pointerId);
     });
+    svg.addEventListener("click", (e) => { if (!dragMoved && !e.target.closest(".pin")) hideMapPop(); });
     svg.addEventListener("pointermove", (e) => {
       if (!dragging) return;
       const r = svg.getBoundingClientRect();
@@ -1016,7 +1152,7 @@
     }
     $("#zoomIn").onclick = () => { const r = svg.getBoundingClientRect(); zoomAt(r.left + r.width / 2, r.top + r.height / 2, 1.35); };
     $("#zoomOut").onclick = () => { const r = svg.getBoundingClientRect(); zoomAt(r.left + r.width / 2, r.top + r.height / 2, 1 / 1.35); };
-    window.addEventListener("resize", () => { if (state.list && !state.city) fitRegion(state.list.filter(c => state.region === "all" || c.region === state.region)), applyMap(); });
+    window.addEventListener("resize", () => { if (state.list && !state.city) fitRegion(state.list.filter(c => state.region === "all" || c.region === state.region)); });
   })();
 
   /* ---------- top bar ---------- */
