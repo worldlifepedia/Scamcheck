@@ -1,34 +1,616 @@
 {
-"id":"newyork","slug":"newyork","region":"americas","country":["미국","United States"],"countrySlug":"united-states",
-"name":["뉴욕","New York"],"cur":"USD","sym":"$","accent":"#4dabf7","lat":40.7128,"lng":-74.006,
-"warn":["JFK 택시는 정액 $70 + 톨 — “$150”은 사기","JFK taxi is a flat $70 plus tolls; “$150” is a scam"],
-"safety":{"level":"보통","note":["지하철 소매치기·폰 낚아채기. 밤엔 사람 많은 역 이용.","Subway pickpockets and phone snatches. Use busy stations at night."],
-"methods":[
-{"t":["지하철 문 앞 폰","Subway door phone"],"h":["문 닫힐 때 낚아채기","Snatch as doors close"],"f":["폰 주머니에","Phone in a pocket"]},
-{"t":["가짜 티켓","Fake tickets"],"h":["공연·관광 티켓 리셀","Show and sight resale"],"f":["공식 사이트","Official site"]}]},
-"offer":{"loc":"I can pay $%s","rom":"","ko":"%s달러면 살게요","en":"I will pay $%s"},
-"phr":[
-{"id":"toomuch","loc":"That's too expensive","rom":"","ko":"너무 비싸요","en":"That is too expensive"},
-{"id":"dcc","loc":"Charge me in dollars, please","rom":"","ko":"달러로 결제해 주세요","en":"Charge me in dollars"}],
-"src":[
-{"t":"NYC TLC 택시 요금","d":"2026","u":"https://www.nyc.gov/site/tlc/passengers/taxi-fare.page"},
-{"t":"MTA 요금","d":"2026","u":"https://www.mta.info/fares"},
-{"t":"Numbeo 뉴욕","d":"2026.11","u":"https://www.numbeo.com/cost-of-living/in/New-York"}],
-"items":[
-{"id":"nyc-jfk","c":"taxi","ic":"taxi","n":["JFK → 맨해튼","JFK → Manhattan"],"s":["정액+톨","Flat plus tolls"],"f":[70,90],"cau":110,"rip":140,"note":["호객 $150+","Touts $150+"],"tg":["정액 $70","$70 flat"],"tp":["공식 택시 승강장만","Official taxi stand only"],"si":0,"top":1},
-{"id":"nyc-airtrain","c":"taxi","ic":"train","n":["에어트레인+지하철","AirTrain plus subway"],"s":["1인","Per person"],"f":[11,14],"cau":18,"rip":24,"tg":["$11~14","$11–14"],"tp":["OMNY 사용","Use OMNY"],"si":0},
-{"id":"nyc-pizza","c":"fruit","ic":"food","n":["피자 1조각","Pizza slice"],"s":["슬라이스샵","Slice shop"],"f":[3.5,5],"cau":7,"rip":9,"tg":["$3.5~5","$3.5–5"],"tp":["관광지 $6","Tourist spots $6"],"si":2,"top":2},
-{"id":"nyc-bagel","c":"fruit","ic":"food","n":["베이글+크림치즈","Bagel with cream cheese"],"s":["델리","Deli"],"f":[3,5],"cau":7,"rip":9,"tg":["$3~5","$3–5"],"tp":["관광지 $6","Tourist spots $6"],"si":2},
-{"id":"nyc-deli","c":"fruit","ic":"food","n":["델리 샌드위치","Deli sandwich"],"s":["1개","Each"],"f":[10,15],"cau":19,"rip":25,"tg":["$10~15","$10–15"],"tp":["관광지 $18","Tourist spots $18"],"si":2},
-{"id":"nyc-halal","c":"fruit","ic":"food","n":["할랄 카트 1접시","Halal cart plate"],"s":["거리 카트","Street cart"],"f":[8,12],"cau":15,"rip":19,"tg":["$8~12","$8–12"],"tp":["밥+고기+소스","Rice, meat, sauce"],"si":2},
-{"id":"nyc-pastrami","c":"dining","ic":"food","n":["파스트라미 샌드위치","Pastrami sandwich"],"s":["델리","Deli"],"f":[22,30],"cau":36,"rip":45,"tg":["$22~30","$22–30"],"tp":["2인이 나눠 먹기","Share it"],"si":2},
-{"id":"nyc-hotdog","c":"dining","ic":"snack","n":["핫도그","Hot dog"],"s":["카트","Cart"],"f":[2,4],"cau":6,"rip":8,"tg":["$2~4","$2–4"],"tp":["센트럴파크 $4","Central Park $4"],"si":2},
-{"id":"nyc-cheesecake","c":"dining","ic":"ice","n":["치즈케이크 1조각","Cheesecake slice"],"s":["1조각","Per slice"],"f":[8,12],"cau":15,"rip":19,"tg":["$8~12","$8–12"],"tp":["관광지 $14","Tourist spots $14"],"si":2},
-{"id":"nyc-met","c":"ticket","ic":"museum","n":["메트로폴리탄 미술관","The Met"],"s":["성인","Adult"],"f":[30,30],"cau":40,"rip":50,"tg":["정가 $30","$30 fixed"],"tp":["공식 사이트","Official site"],"si":0},
-{"id":"nyc-moma","c":"ticket","ic":"museum","n":["MoMA","MoMA"],"s":["성인","Adult"],"f":[30,30],"cau":40,"rip":50,"tg":["정가 $30","$30 fixed"],"tp":["금요일 무료 시간","Free Friday hours"],"si":0},
-{"id":"nyc-empire","c":"ticket","ic":"ticket","n":["엠파이어 스테이트 전망대","Empire State Observatory"],"s":["성인 86층","Adult 86th floor"],"f":[44,44],"cau":55,"rip":70,"tg":["정가 $44","$44 fixed"],"tp":["공식 사이트","Official site"],"si":0},
-{"id":"nyc-broadway","c":"ticket","ic":"ticket","n":["브로드웨이 뮤지컬","Broadway show"],"s":["1인","Per person"],"f":[100,200],"cau":280,"rip":380,"note":["리셀 $400+","Resale $400+"],"tg":["공식 박스오피스","Official box office"],"tp":["TKTS 당일 할인","TKTS same-day"],"si":0,"scam":1},
-{"id":"nyc-magnet","c":"gift","ic":"gift","n":["자석 3개","Magnets, 3"],"s":["기념품점","Souvenir shop"],"f":[6,10],"cau":14,"rip":18,"tg":["$6~10","$6–10"],"tp":["공항 $12","Airport $12"],"si":0},
-{"id":"nyc-uber","c":"taxi","ic":"taxi","n":["맨해튼 우버 5km","Uber, 5 km"],"s":["1대","Per car"],"f":[15,25],"cau":32,"rip":40,"tg":["$15~25","$15–25"],"tp":["러시아워 2배","Double at rush hour"],"si":0}
-]
+ "id": "newyork",
+ "slug": "newyork",
+ "region": "americas",
+ "country": [
+  "미국",
+  "United States"
+ ],
+ "countrySlug": "united-states",
+ "name": [
+  "뉴욕",
+  "New York"
+ ],
+ "cur": "USD",
+ "sym": "$",
+ "accent": "#4dabf7",
+ "lat": 40.7128,
+ "lng": -74.006,
+ "warn": [
+  "JFK 택시는 정액 $70 + 톨 — “$150”은 사기",
+  "JFK taxi is a flat $70 plus tolls; “$150” is a scam"
+ ],
+ "safety": {
+  "level": "보통",
+  "note": [
+   "지하철 소매치기·폰 낚아채기. 밤엔 사람 많은 역 이용.",
+   "Subway pickpockets and phone snatches. Use busy stations at night."
+  ],
+  "methods": [
+   {
+    "t": [
+     "지하철 문 앞 폰",
+     "Subway door phone"
+    ],
+    "h": [
+     "문 닫힐 때 낚아채기",
+     "Snatch as doors close"
+    ],
+    "f": [
+     "폰 주머니에",
+     "Phone in a pocket"
+    ]
+   },
+   {
+    "t": [
+     "가짜 티켓",
+     "Fake tickets"
+    ],
+    "h": [
+     "공연·관광 티켓 리셀",
+     "Show and sight resale"
+    ],
+    "f": [
+     "공식 사이트",
+     "Official site"
+    ]
+   }
+  ]
+ },
+ "offer": {
+  "loc": "I can pay $%s",
+  "rom": "",
+  "ko": "%s달러면 살게요",
+  "en": "I will pay $%s"
+ },
+ "phr": [
+  {
+   "id": "toomuch",
+   "loc": "That's too expensive",
+   "rom": "",
+   "ko": "너무 비싸요",
+   "en": "That is too expensive"
+  },
+  {
+   "id": "dcc",
+   "loc": "Charge me in dollars, please",
+   "rom": "",
+   "ko": "달러로 결제해 주세요",
+   "en": "Charge me in dollars"
+  }
+ ],
+ "src": [
+  {
+   "t": "NYC TLC 택시 요금",
+   "d": "2026",
+   "u": "https://www.nyc.gov/site/tlc/passengers/taxi-fare.page"
+  },
+  {
+   "t": "MTA 요금",
+   "d": "2026",
+   "u": "https://www.mta.info/fares"
+  },
+  {
+   "t": "Numbeo 뉴욕",
+   "d": "2026.11",
+   "u": "https://www.numbeo.com/cost-of-living/in/New-York"
+  }
+ ],
+ "items": [
+  {
+   "id": "nyc-jfk",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "JFK → 맨해튼",
+    "JFK → Manhattan"
+   ],
+   "s": [
+    "정액+톨",
+    "Flat plus tolls"
+   ],
+   "f": [
+    70,
+    90
+   ],
+   "cau": 110,
+   "rip": 140,
+   "note": [
+    "호객 $150+",
+    "Touts $150+"
+   ],
+   "tg": [
+    "정액 $70",
+    "$70 flat"
+   ],
+   "tp": [
+    "공식 택시 승강장만",
+    "Official taxi stand only"
+   ],
+   "si": 0,
+   "top": 1
+  },
+  {
+   "id": "nyc-airtrain",
+   "c": "taxi",
+   "ic": "train",
+   "n": [
+    "에어트레인+지하철",
+    "AirTrain plus subway"
+   ],
+   "s": [
+    "1인",
+    "Per person"
+   ],
+   "f": [
+    11,
+    14
+   ],
+   "cau": 18,
+   "rip": 24,
+   "tg": [
+    "$11~14",
+    "$11–14"
+   ],
+   "tp": [
+    "OMNY 사용",
+    "Use OMNY"
+   ],
+   "si": 0
+  },
+  {
+   "id": "nyc-pizza",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "피자 1조각",
+    "Pizza slice"
+   ],
+   "s": [
+    "슬라이스샵",
+    "Slice shop"
+   ],
+   "f": [
+    3.5,
+    5
+   ],
+   "cau": 7,
+   "rip": 9,
+   "tg": [
+    "$3.5~5",
+    "$3.5–5"
+   ],
+   "tp": [
+    "관광지 $6",
+    "Tourist spots $6"
+   ],
+   "si": 2,
+   "top": 2
+  },
+  {
+   "id": "nyc-bagel",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "베이글+크림치즈",
+    "Bagel with cream cheese"
+   ],
+   "s": [
+    "델리",
+    "Deli"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "cau": 7,
+   "rip": 9,
+   "tg": [
+    "$3~5",
+    "$3–5"
+   ],
+   "tp": [
+    "관광지 $6",
+    "Tourist spots $6"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nyc-deli",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "델리 샌드위치",
+    "Deli sandwich"
+   ],
+   "s": [
+    "1개",
+    "Each"
+   ],
+   "f": [
+    10,
+    15
+   ],
+   "cau": 19,
+   "rip": 25,
+   "tg": [
+    "$10~15",
+    "$10–15"
+   ],
+   "tp": [
+    "관광지 $18",
+    "Tourist spots $18"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nyc-halal",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "할랄 카트 1접시",
+    "Halal cart plate"
+   ],
+   "s": [
+    "거리 카트",
+    "Street cart"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "cau": 15,
+   "rip": 19,
+   "tg": [
+    "$8~12",
+    "$8–12"
+   ],
+   "tp": [
+    "밥+고기+소스",
+    "Rice, meat, sauce"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nyc-pastrami",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "파스트라미 샌드위치",
+    "Pastrami sandwich"
+   ],
+   "s": [
+    "델리",
+    "Deli"
+   ],
+   "f": [
+    22,
+    30
+   ],
+   "cau": 36,
+   "rip": 45,
+   "tg": [
+    "$22~30",
+    "$22–30"
+   ],
+   "tp": [
+    "2인이 나눠 먹기",
+    "Share it"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nyc-hotdog",
+   "c": "dining",
+   "ic": "snack",
+   "n": [
+    "핫도그",
+    "Hot dog"
+   ],
+   "s": [
+    "카트",
+    "Cart"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "cau": 6,
+   "rip": 8,
+   "tg": [
+    "$2~4",
+    "$2–4"
+   ],
+   "tp": [
+    "센트럴파크 $4",
+    "Central Park $4"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nyc-cheesecake",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "치즈케이크 1조각",
+    "Cheesecake slice"
+   ],
+   "s": [
+    "1조각",
+    "Per slice"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "cau": 15,
+   "rip": 19,
+   "tg": [
+    "$8~12",
+    "$8–12"
+   ],
+   "tp": [
+    "관광지 $14",
+    "Tourist spots $14"
+   ],
+   "si": 2
+  },
+  {
+   "id": "nyc-met",
+   "c": "ticket",
+   "ic": "museum",
+   "n": [
+    "메트로폴리탄 미술관",
+    "The Met"
+   ],
+   "s": [
+    "성인",
+    "Adult"
+   ],
+   "f": [
+    30,
+    30
+   ],
+   "cau": 40,
+   "rip": 50,
+   "tg": [
+    "정가 $30",
+    "$30 fixed"
+   ],
+   "tp": [
+    "공식 사이트",
+    "Official site"
+   ],
+   "si": 0
+  },
+  {
+   "id": "nyc-moma",
+   "c": "ticket",
+   "ic": "museum",
+   "n": [
+    "MoMA",
+    "MoMA"
+   ],
+   "s": [
+    "성인",
+    "Adult"
+   ],
+   "f": [
+    30,
+    30
+   ],
+   "cau": 40,
+   "rip": 50,
+   "tg": [
+    "정가 $30",
+    "$30 fixed"
+   ],
+   "tp": [
+    "금요일 무료 시간",
+    "Free Friday hours"
+   ],
+   "si": 0
+  },
+  {
+   "id": "nyc-empire",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "엠파이어 스테이트 전망대",
+    "Empire State Observatory"
+   ],
+   "s": [
+    "성인 86층",
+    "Adult 86th floor"
+   ],
+   "f": [
+    44,
+    44
+   ],
+   "cau": 55,
+   "rip": 70,
+   "tg": [
+    "정가 $44",
+    "$44 fixed"
+   ],
+   "tp": [
+    "공식 사이트",
+    "Official site"
+   ],
+   "si": 0
+  },
+  {
+   "id": "nyc-broadway",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "브로드웨이 뮤지컬",
+    "Broadway show"
+   ],
+   "s": [
+    "1인",
+    "Per person"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "cau": 280,
+   "rip": 380,
+   "note": [
+    "리셀 $400+",
+    "Resale $400+"
+   ],
+   "tg": [
+    "공식 박스오피스",
+    "Official box office"
+   ],
+   "tp": [
+    "TKTS 당일 할인",
+    "TKTS same-day"
+   ],
+   "si": 0,
+   "scam": 1
+  },
+  {
+   "id": "nyc-magnet",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "자석 3개",
+    "Magnets, 3"
+   ],
+   "s": [
+    "기념품점",
+    "Souvenir shop"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "cau": 14,
+   "rip": 18,
+   "tg": [
+    "$6~10",
+    "$6–10"
+   ],
+   "tp": [
+    "공항 $12",
+    "Airport $12"
+   ],
+   "si": 0
+  },
+  {
+   "id": "nyc-uber",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "맨해튼 우버 5km",
+    "Uber, 5 km"
+   ],
+   "s": [
+    "1대",
+    "Per car"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "cau": 32,
+   "rip": 40,
+   "tg": [
+    "$15~25",
+    "$15–25"
+   ],
+   "tp": [
+    "러시아워 2배",
+    "Double at rush hour"
+   ],
+   "si": 0
+  },
+  {
+   "id": "nyc-centralboat",
+   "c": "ticket",
+   "ic": "boat",
+   "n": [
+    "센트럴파크 보트 1시간",
+    "Central Park boat, 1 h"
+   ],
+   "s": [
+    "1척",
+    "Per boat"
+   ],
+   "f": [
+    25,
+    35
+   ],
+   "cau": 45,
+   "rip": 60,
+   "tg": [
+    "$25~35",
+    "$25–35"
+   ],
+   "tp": [
+    "현장 결제",
+    "Pay on site"
+   ],
+   "si": 0
+  },
+  {
+   "id": "nyc-brewery",
+   "c": "dining",
+   "ic": "beer",
+   "n": [
+    "브루클린 브루어리 1잔",
+    "Brooklyn brewery beer"
+   ],
+   "s": [
+    "1잔",
+    "Per glass"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "cau": 16,
+   "rip": 22,
+   "tg": [
+    "$8~12",
+    "$8–12"
+   ],
+   "tp": [
+    "관광지 $14",
+    "Tourist spots $14"
+   ],
+   "si": 0
+  },
+  {
+   "id": "nyc-bike",
+   "c": "ticket",
+   "ic": "taxi",
+   "n": [
+    "브루클린 자전거 렌트 1시간",
+    "Brooklyn bike rental, 1 h"
+   ],
+   "s": [
+    "1대",
+    "Per bike"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "cau": 55,
+   "rip": 75,
+   "tg": [
+    "$25~40",
+    "$25–40"
+   ],
+   "tp": [
+    "헬멧 포함 확인",
+    "Check helmet included"
+   ],
+   "si": 0
+  }
+ ]
 }

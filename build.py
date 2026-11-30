@@ -34,6 +34,28 @@ DERIVED = [
     ("mask", "mart", "shield", ["보건용 마스크 5매", "Face masks, 5"], ["편의점·약국", "Store / pharmacy"], 4.0, 7.0, ["5매", "5 pcs"], ["미세먼지·혼잡", "Dust and crowds"]),
 ]
 
+KEYWORDS = {
+ "app5": ["그랩", "앱 택시", "볼트", "우버"], "meter5": ["미터 택시"],
+ "airbus": ["공항버스", "공항철도", "에어로버스", "리무진"], "transit": ["지하철", "메트로", "트램", "시내버스"],
+ "daypass": ["1일권", "10회권"], "water": ["생수"], "water15": ["생수 1.5", "생수 2"],
+ "soda": ["콜라"], "beer711": ["편의점 맥주", "창·싱하", "맥주 (편의점)"], "ramen": ["컵라면"],
+ "sandwich": ["샌드위치"], "milk": ["우유"], "yogurt": ["요거트"], "sunscreen": ["선크림"],
+ "mosquito": ["모기"], "sim": ["유심"], "laundry": ["세탁"], "umbrella": ["우산"],
+ "coffee": ["아메리카노"], "meal": ["로컬 한 끼"], "beerbar": ["바 맥주"], "magnet": ["자석"],
+ "snack": ["편의점 과자"], "short2": ["짧은 구간"], "locker": ["짐 보관"], "aircoffee": ["공항 커피"],
+ "icecoffee": ["아이스커피"], "nighttaxi": ["심야 택시"], "tissue": ["티슈"], "wipes": ["물티슈"],
+ "sanitizer": ["손소독"], "chocolate": ["초콜릿"], "icecream": ["아이스크림"], "energy": ["에너지드링크"],
+ "soymilk": ["두유"], "adapter": ["어댑터"], "painkiller": ["진통제"], "mask": ["마스크"],
+}
+
+def dup(c, key):
+    keys = KEYWORDS.get(key, [])
+    if not keys: return False
+    for i in c["items"]:
+        n = i["n"][0]
+        if any(k in n for k in keys): return True
+    return False
+
 DERIVED2 = [
     ("locker", "ticket", "clock", ["짐 보관소 1일", "Luggage locker, 1 day"], ["역·공항", "Station / airport"], 3.2, 4.6, ["1일", "1 day"], ["큰 캐리어는 2배", "Large cases cost double"], "coffee"),
     ("aircoffee", "dining", "coffee", ["공항 커피", "Airport coffee"], ["출국장", "Departures"], 1.2, 1.6, ["1잔", "Per cup"], ["시내의 1.5~2배", "1.5–2× the city price"], "coffee"),
@@ -46,7 +68,7 @@ def merge_derived(c, prices):
     base = (pr.get("water") or [0, 0])[1]
     for k, cat, ic, n, s, fl, fh, tg, tp, src in DERIVED2:
         iid = f"{c['slug']}-{k}"
-        if iid in {i['id'] for i in c['items']}: continue
+        if iid in {i['id'] for i in c['items']} or dup(c, k): continue
         b = (pr.get(src) or [0, 0])[1]
         if not b: continue
         lo, hi = b * fl, b * fh
@@ -57,7 +79,7 @@ def merge_derived(c, prices):
     have = {i["id"] for i in c["items"]}
     for k, cat, ic, n, s, fl, fh, tg, tp in DERIVED:
         iid = f"{c['slug']}-{k}"
-        if iid in have: continue
+        if iid in have or dup(c, k): continue
         lo, hi = base * fl, base * fh
         if c["cur"] in ("VND", "IDR", "KRW", "JPY", "HUF", "EGP", "INR", "CZK"):
             lo, hi = round(lo / 10) * 10, round(hi / 10) * 10
@@ -70,7 +92,7 @@ def merge_std(c, std, prices):
     have = {i["id"] for i in c["items"]}
     for t in std:
         k = t["k"]
-        if k not in pr: continue
+        if k not in pr or dup(c, k): continue
         lo, hi = pr[k]
         if hi <= 0: continue
         iid = f"{c['slug']}-{k}"

@@ -87,7 +87,7 @@
   /* ---------- format ---------- */
   function fmtNum(n, cur) {
     const v = Number(n) || 0;
-    const dec = NO_DEC.has(cur) ? 0 : (Math.abs(v % 1) > 0.001 ? 2 : 0);
+    const dec = NO_DEC.has(cur) ? 0 : (v > 0 && v < 20 && Math.abs(v % 1) > 0.001 ? 2 : 0);
     return v.toLocaleString(state.lang === "ko" ? "ko-KR" : "en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec });
   }
   function money(n, sym, cur) { return sym + fmtNum(n, cur); }
@@ -377,7 +377,7 @@
 
   function renderCity(city) {
     const lg = state.lang;
-    $("#cityTopCount").textContent = city.items.length + myItems().length + " " + t("items");
+    $("#cityTopCount").textContent = city.items.length + myItems().length + (state.lang === "ko" ? "개 품목" : " items");
     $("#cityName").textContent = city.name[lg === "ko" ? 0 : 1];
     renderChips(city);
     renderBody(city);
@@ -522,7 +522,7 @@
         <div class="judge-home" id="jHome"></div>
         <div class="gauge" id="gauge">
           <div class="g-track"><i class="z-fair"></i><i class="z-nego"></i><i class="z-rip"></i><b class="g-mark" id="gMark"></b></div>
-          <div class="g-labels"><span>${esc(money(0, sym, cur))}</span><span class="gl-fair">${t("fair")} ${esc(money(it.f[1], sym, cur))}</span><span class="gl-rip">${t("rip")} ${esc(money(it.rip, sym, cur))}</span></div>
+          <div class="g-labels"><span>0</span><span class="gl-fair">${t("fair")} ${esc(money(it.f[1], sym, cur))}</span><span class="gl-rip">${t("rip")} ${esc(money(it.rip, sym, cur))}</span></div>
         </div>
         <div class="verdict" id="verdict"><span class="v-chip">—</span><span class="v-main">${t("verdictIdle")}</span><span class="v-sub"></span></div>
         <div class="judge-meta">${t("fairTop")} ${esc(money(it.f[1], sym, cur))} · ${t("caution")} ${esc(money(it.cau, sym, cur))} · ${t("rip")} ${esc(money(it.rip, sym, cur))}</div>
@@ -667,7 +667,8 @@
 
   function taxiCompare(it, city) {
     if (it.f[0] === it.f[1] && !it.note) return "";
-    const tout = it.note ? L(it.note) : money(it.rip, city.sym, city.cur) + "+";
+    let tout = it.note ? L(it.note) : money(it.rip, city.sym, city.cur) + "+";
+    if (/^[0-9]/.test(tout)) tout = city.sym + tout;
     return `<div class="cmp">
       <div class="cmp-col good"><span>${state.lang === "ko" ? "공식 앱·미터" : "App / meter"}</span><b>${esc(range(it, city))}</b><em>${state.lang === "ko" ? "이 안이면 정상" : "Normal range"}</em></div>
       <div class="cmp-vs">VS</div>

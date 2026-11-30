@@ -1,38 +1,688 @@
 {
-"id":"cairo","slug":"cairo","region":"mena","country":["이집트","Egypt"],"countrySlug":"egypt",
-"name":["카이로","Cairo"],"cur":"EGP","sym":"E£","accent":"#e0a458","lat":30.0444,"lng":31.2357,
-"warn":["“미터 고장”은 거의 항상 거짓말 — 우버·케림으로","“The meter is broken” is almost always a lie — use Uber or Careem"],
-"safety":{"level":"주의","note":["과청구·호객이 많고 “walking ATM” 접근이 있다. 야간 이동은 앱 차량만.","Heavy overcharging and “walking ATM” approaches. Use app cars at night."],
-"methods":[
-{"t":["호객 택시","Tout taxi"],"h":["공항 안 “taxi?” = 2~3배","“Taxi?” inside arrivals is 2–3×"],"f":["우버·케림","Uber or Careem"]},
-{"t":["미터 고장 멘트","Broken meter"],"h":["정액 500 요구","Asks a flat 500"],"f":["미터 또는 내리기","Meter or get out"]},
-{"t":["walking ATM","Walking ATM"],"h":["친절한 척 접근해 돈 요구","Friendly approach then a money ask"],"f":["대화 중단","End the conversation"]}]},
-"offer":{"loc":"أدفع %s جنيه","rom":"adfa3 %s gineh","ko":"%s파운드면 살게요","en":"I will pay %s pounds"},
-"phr":[
-{"id":"meter","loc":"شغّل العداد لو سمحت","rom":"shaghghil el-3addad law samaht","ko":"미터기 켜 주세요","en":"Please turn on the meter"},
-{"id":"toomuch","loc":"ده غالي أوي","rom":"da ghali awi","ko":"너무 비싸요","en":"Too expensive"},
-{"id":"cheap","loc":"ينفع أقل؟","rom":"yenfa3 a2all?","ko":"조금 깎아 주세요","en":"Can you lower it?"},
-{"id":"dcc","loc":"احسبها بالجنيه المصري","rom":"e7sebha bel-gineh el-masri","ko":"이집트 파운드로 결제해 주세요","en":"Charge me in Egyptian pounds"}],
-"src":[
-{"t":"카이로 공항→시내 2026","d":"2026.11.09","u":"https://www.wheretospot.com/post/cairo-airport-to-downtown-zamalek-giza-2026"},
-{"t":"이집트 공항·택시 요금","d":"2026.09","u":"https://thisis-egypt.com/guides/egypt-airport-transfers-and-taxis"},
-{"t":"Numbeo 카이로","d":"2026.11","u":"https://www.numbeo.com/cost-of-living/in/Cairo"}],
-"items":[
-{"id":"cai-airport","c":"taxi","ic":"taxi","n":["공항 → 다운타운","Airport → Downtown"],"s":["약 20km","20 km"],"f":[250,400],"cau":550,"rip":750,"note":["정액 800 요구","Flat 800 asks"],"tg":["우버 250~400","Uber 250–400"],"tp":["T2는 게이트 7, T3는 B5","T2 gate 7, T3 spot B5"],"si":0,"top":1},
-{"id":"cai-airport-giza","c":"taxi","ic":"taxi","n":["공항 → 기자 피라미드","Airport → Giza"],"s":["약 40km, 60~120분","40 km, 60–120 min"],"f":[300,500],"cau":700,"rip":950,"tg":["300~500","300–500"],"tp":["교통 정체 심함","Traffic is heavy"],"si":0},
-{"id":"cai-uber","c":"taxi","ic":"taxi","n":["우버 10km","Uber, 10 km"],"s":["1대","Per car"],"f":[100,180],"cau":240,"rip":320,"tg":["100~180","100–180"],"tp":["케림과 비교","Compare Careem"],"si":0},
-{"id":"cai-koshary","c":"fruit","ic":"food","n":["코샤리 1그릇","Koshary"],"s":["로컬 식당","Local shop"],"f":[60,100],"cau":140,"rip":190,"tg":["60~100","60–100"],"tp":["관광지 150","Tourist spots 150"],"si":1,"top":2},
-{"id":"cai-falafel","c":"fruit","ic":"food","n":["타미야 샌드위치","Falafel sandwich"],"s":["노점","Stall"],"f":[15,30],"cau":45,"rip":65,"tg":["15~30","15–30"],"tp":["아침에 먹는다","Breakfast food"],"si":1},
-{"id":"cai-mango","c":"fruit","ic":"coffee","n":["망고 주스","Mango juice"],"s":["1잔","Per glass"],"f":[40,70],"cau":95,"rip":130,"tg":["40~70","40–70"],"tp":["관광지 100","Tourist spots 100"],"si":1},
-{"id":"cai-pyramids","c":"ticket","ic":"temple","n":["기자 피라미드 입장","Giza pyramids entry"],"s":["외국인","Foreign adult"],"f":[700,900],"cau":1100,"rip":1500,"note":["“추가 입장료” 요구","“Extra entry fee” asks"],"tg":["공식 매표소","Official ticket office"],"tp":["현장 카드 결제 가능","Cards accepted at the gate"],"si":1,"scam":1,"top":3},
-{"id":"cai-camel","c":"ticket","ic":"camel","n":["낙타 30분","Camel ride, 30 min"],"s":["1인","Per person"],"f":[300,600],"cau":900,"rip":1200,"note":["내릴 때 추가 요구","Extra demand on dismount"],"tg":["타기 전 전액 합의","Agree the full price first"],"tp":["사진 값 별도 확인","Ask about photo fees"],"si":1,"scam":1},
-{"id":"cai-museum","c":"ticket","ic":"museum","n":["이집트 박물관","Egyptian Museum"],"s":["외국인","Foreign adult"],"f":[550,550],"cau":700,"rip":900,"tg":["정가 550","550 fixed"],"tp":["오전이 한적","Mornings are quiet"],"si":1},
-{"id":"cai-perfume","c":"gift","ic":"bottle","n":["향수 오일 30ml","Perfume oil 30 ml"],"s":["칸 엘 칼릴리","Khan el-Khalili"],"f":[200,500],"cau":700,"rip":1000,"tg":["200~500","200–500"],"tp":["부른 값의 30%부터","Open at 30%"],"si":2},
-{"id":"cai-papyrus","c":"gift","ic":"art","n":["파피루스 그림","Papyrus painting"],"s":["1장","Each"],"f":[100,300],"cau":450,"rip":650,"note":["“박물관” 사칭","Fake “museum” shops"],"tg":["공방에서 사라","Buy at a workshop"],"tp":["진짜 파피루스 확인","Ask for real papyrus"],"si":2,"scam":1},
-{"id":"cai-scarf","c":"gift","ic":"shirt","n":["면 스카프","Cotton scarf"],"s":["1장","Each"],"f":[150,400],"cau":550,"rip":800,"tg":["150~400","150–400"],"tp":["칸 엘 칼릴리 흥정","Bargain at Khan"],"si":2},
-{"id":"cai-massage","c":"ticket","ic":"massage","n":["마사지 60분","Massage, 60 min"],"s":["호텔·스파","Hotel spa"],"f":[300,500],"cau":650,"rip":850,"tg":["300~500","300–500"],"tp":["팁 50","Tip 50"],"si":2},
-{"id":"cai-water","c":"mart","ic":"water","n":["생수 1.5L","Water 1.5 L"],"s":["마트","Store"],"f":[10,15],"cau":22,"rip":30,"tg":["10~15","10–15"],"tp":["관광지 25","Tourist spots 25"],"si":0},
-{"id":"cai-sim","c":"mart","ic":"sim","n":["관광 유심","Tourist SIM"],"s":["공항·보다폰","Airport"],"f":[150,350],"cau":450,"rip":600,"tg":["150~350","150–350"],"tp":["여권 등록","Passport registration"],"si":0},
-{"id":"cai-tout","c":"taxi","ic":"taxi","n":["공항 안 “taxi?” 호객","“Taxi?” inside arrivals"],"s":["터미널 안","Inside the terminal"],"f":[500,900],"cau":1100,"rip":1500,"note":["정상의 2~3배","2–3× normal"],"tg":["무시","Ignore"],"tp":["공식 승강장·앱만","Official rank or app"],"si":0,"scam":1}
-]
+ "id": "cairo",
+ "slug": "cairo",
+ "region": "mena",
+ "country": [
+  "이집트",
+  "Egypt"
+ ],
+ "countrySlug": "egypt",
+ "name": [
+  "카이로",
+  "Cairo"
+ ],
+ "cur": "EGP",
+ "sym": "E£",
+ "accent": "#e0a458",
+ "lat": 30.0444,
+ "lng": 31.2357,
+ "warn": [
+  "“미터 고장”은 거의 항상 거짓말 — 우버·케림으로",
+  "“The meter is broken” is almost always a lie — use Uber or Careem"
+ ],
+ "safety": {
+  "level": "주의",
+  "note": [
+   "과청구·호객이 많고 “walking ATM” 접근이 있다. 야간 이동은 앱 차량만.",
+   "Heavy overcharging and “walking ATM” approaches. Use app cars at night."
+  ],
+  "methods": [
+   {
+    "t": [
+     "호객 택시",
+     "Tout taxi"
+    ],
+    "h": [
+     "공항 안 “taxi?” = 2~3배",
+     "“Taxi?” inside arrivals is 2–3×"
+    ],
+    "f": [
+     "우버·케림",
+     "Uber or Careem"
+    ]
+   },
+   {
+    "t": [
+     "미터 고장 멘트",
+     "Broken meter"
+    ],
+    "h": [
+     "정액 500 요구",
+     "Asks a flat 500"
+    ],
+    "f": [
+     "미터 또는 내리기",
+     "Meter or get out"
+    ]
+   },
+   {
+    "t": [
+     "walking ATM",
+     "Walking ATM"
+    ],
+    "h": [
+     "친절한 척 접근해 돈 요구",
+     "Friendly approach then a money ask"
+    ],
+    "f": [
+     "대화 중단",
+     "End the conversation"
+    ]
+   }
+  ]
+ },
+ "offer": {
+  "loc": "أدفع %s جنيه",
+  "rom": "adfa3 %s gineh",
+  "ko": "%s파운드면 살게요",
+  "en": "I will pay %s pounds"
+ },
+ "phr": [
+  {
+   "id": "meter",
+   "loc": "شغّل العداد لو سمحت",
+   "rom": "shaghghil el-3addad law samaht",
+   "ko": "미터기 켜 주세요",
+   "en": "Please turn on the meter"
+  },
+  {
+   "id": "toomuch",
+   "loc": "ده غالي أوي",
+   "rom": "da ghali awi",
+   "ko": "너무 비싸요",
+   "en": "Too expensive"
+  },
+  {
+   "id": "cheap",
+   "loc": "ينفع أقل؟",
+   "rom": "yenfa3 a2all?",
+   "ko": "조금 깎아 주세요",
+   "en": "Can you lower it?"
+  },
+  {
+   "id": "dcc",
+   "loc": "احسبها بالجنيه المصري",
+   "rom": "e7sebha bel-gineh el-masri",
+   "ko": "이집트 파운드로 결제해 주세요",
+   "en": "Charge me in Egyptian pounds"
+  }
+ ],
+ "src": [
+  {
+   "t": "카이로 공항→시내 2026",
+   "d": "2026.11.09",
+   "u": "https://www.wheretospot.com/post/cairo-airport-to-downtown-zamalek-giza-2026"
+  },
+  {
+   "t": "이집트 공항·택시 요금",
+   "d": "2026.09",
+   "u": "https://thisis-egypt.com/guides/egypt-airport-transfers-and-taxis"
+  },
+  {
+   "t": "Numbeo 카이로",
+   "d": "2026.11",
+   "u": "https://www.numbeo.com/cost-of-living/in/Cairo"
+  }
+ ],
+ "items": [
+  {
+   "id": "cai-airport",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "공항 → 다운타운",
+    "Airport → Downtown"
+   ],
+   "s": [
+    "약 20km",
+    "20 km"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "cau": 550,
+   "rip": 750,
+   "note": [
+    "정액 800 요구",
+    "Flat 800 asks"
+   ],
+   "tg": [
+    "우버 250~400",
+    "Uber 250–400"
+   ],
+   "tp": [
+    "T2는 게이트 7, T3는 B5",
+    "T2 gate 7, T3 spot B5"
+   ],
+   "si": 0,
+   "top": 1
+  },
+  {
+   "id": "cai-airport-giza",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "공항 → 기자 피라미드",
+    "Airport → Giza"
+   ],
+   "s": [
+    "약 40km, 60~120분",
+    "40 km, 60–120 min"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "cau": 700,
+   "rip": 950,
+   "tg": [
+    "300~500",
+    "300–500"
+   ],
+   "tp": [
+    "교통 정체 심함",
+    "Traffic is heavy"
+   ],
+   "si": 0
+  },
+  {
+   "id": "cai-uber",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "우버 10km",
+    "Uber, 10 km"
+   ],
+   "s": [
+    "1대",
+    "Per car"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "cau": 240,
+   "rip": 320,
+   "tg": [
+    "100~180",
+    "100–180"
+   ],
+   "tp": [
+    "케림과 비교",
+    "Compare Careem"
+   ],
+   "si": 0
+  },
+  {
+   "id": "cai-koshary",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "코샤리 1그릇",
+    "Koshary"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local shop"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "cau": 140,
+   "rip": 190,
+   "tg": [
+    "60~100",
+    "60–100"
+   ],
+   "tp": [
+    "관광지 150",
+    "Tourist spots 150"
+   ],
+   "si": 1,
+   "top": 2
+  },
+  {
+   "id": "cai-falafel",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "타미야 샌드위치",
+    "Falafel sandwich"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "cau": 45,
+   "rip": 65,
+   "tg": [
+    "15~30",
+    "15–30"
+   ],
+   "tp": [
+    "아침에 먹는다",
+    "Breakfast food"
+   ],
+   "si": 1
+  },
+  {
+   "id": "cai-mango",
+   "c": "fruit",
+   "ic": "coffee",
+   "n": [
+    "망고 주스",
+    "Mango juice"
+   ],
+   "s": [
+    "1잔",
+    "Per glass"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "cau": 95,
+   "rip": 130,
+   "tg": [
+    "40~70",
+    "40–70"
+   ],
+   "tp": [
+    "관광지 100",
+    "Tourist spots 100"
+   ],
+   "si": 1
+  },
+  {
+   "id": "cai-pyramids",
+   "c": "ticket",
+   "ic": "temple",
+   "n": [
+    "기자 피라미드 입장",
+    "Giza pyramids entry"
+   ],
+   "s": [
+    "외국인",
+    "Foreign adult"
+   ],
+   "f": [
+    700,
+    900
+   ],
+   "cau": 1100,
+   "rip": 1500,
+   "note": [
+    "“추가 입장료” 요구",
+    "“Extra entry fee” asks"
+   ],
+   "tg": [
+    "공식 매표소",
+    "Official ticket office"
+   ],
+   "tp": [
+    "현장 카드 결제 가능",
+    "Cards accepted at the gate"
+   ],
+   "si": 1,
+   "scam": 1,
+   "top": 3
+  },
+  {
+   "id": "cai-camel",
+   "c": "ticket",
+   "ic": "camel",
+   "n": [
+    "낙타 30분",
+    "Camel ride, 30 min"
+   ],
+   "s": [
+    "1인",
+    "Per person"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "cau": 900,
+   "rip": 1200,
+   "note": [
+    "내릴 때 추가 요구",
+    "Extra demand on dismount"
+   ],
+   "tg": [
+    "타기 전 전액 합의",
+    "Agree the full price first"
+   ],
+   "tp": [
+    "사진 값 별도 확인",
+    "Ask about photo fees"
+   ],
+   "si": 1,
+   "scam": 1
+  },
+  {
+   "id": "cai-museum",
+   "c": "ticket",
+   "ic": "museum",
+   "n": [
+    "이집트 박물관",
+    "Egyptian Museum"
+   ],
+   "s": [
+    "외국인",
+    "Foreign adult"
+   ],
+   "f": [
+    550,
+    550
+   ],
+   "cau": 700,
+   "rip": 900,
+   "tg": [
+    "정가 550",
+    "550 fixed"
+   ],
+   "tp": [
+    "오전이 한적",
+    "Mornings are quiet"
+   ],
+   "si": 1
+  },
+  {
+   "id": "cai-perfume",
+   "c": "gift",
+   "ic": "bottle",
+   "n": [
+    "향수 오일 30ml",
+    "Perfume oil 30 ml"
+   ],
+   "s": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "f": [
+    200,
+    500
+   ],
+   "cau": 700,
+   "rip": 1000,
+   "tg": [
+    "200~500",
+    "200–500"
+   ],
+   "tp": [
+    "부른 값의 30%부터",
+    "Open at 30%"
+   ],
+   "si": 2
+  },
+  {
+   "id": "cai-papyrus",
+   "c": "gift",
+   "ic": "art",
+   "n": [
+    "파피루스 그림",
+    "Papyrus painting"
+   ],
+   "s": [
+    "1장",
+    "Each"
+   ],
+   "f": [
+    100,
+    300
+   ],
+   "cau": 450,
+   "rip": 650,
+   "note": [
+    "“박물관” 사칭",
+    "Fake “museum” shops"
+   ],
+   "tg": [
+    "공방에서 사라",
+    "Buy at a workshop"
+   ],
+   "tp": [
+    "진짜 파피루스 확인",
+    "Ask for real papyrus"
+   ],
+   "si": 2,
+   "scam": 1
+  },
+  {
+   "id": "cai-scarf",
+   "c": "gift",
+   "ic": "shirt",
+   "n": [
+    "면 스카프",
+    "Cotton scarf"
+   ],
+   "s": [
+    "1장",
+    "Each"
+   ],
+   "f": [
+    150,
+    400
+   ],
+   "cau": 550,
+   "rip": 800,
+   "tg": [
+    "150~400",
+    "150–400"
+   ],
+   "tp": [
+    "칸 엘 칼릴리 흥정",
+    "Bargain at Khan"
+   ],
+   "si": 2
+  },
+  {
+   "id": "cai-massage",
+   "c": "ticket",
+   "ic": "massage",
+   "n": [
+    "마사지 60분",
+    "Massage, 60 min"
+   ],
+   "s": [
+    "호텔·스파",
+    "Hotel spa"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "cau": 650,
+   "rip": 850,
+   "tg": [
+    "300~500",
+    "300–500"
+   ],
+   "tp": [
+    "팁 50",
+    "Tip 50"
+   ],
+   "si": 2
+  },
+  {
+   "id": "cai-water",
+   "c": "mart",
+   "ic": "water",
+   "n": [
+    "생수 1.5L",
+    "Water 1.5 L"
+   ],
+   "s": [
+    "마트",
+    "Store"
+   ],
+   "f": [
+    10,
+    15
+   ],
+   "cau": 22,
+   "rip": 30,
+   "tg": [
+    "10~15",
+    "10–15"
+   ],
+   "tp": [
+    "관광지 25",
+    "Tourist spots 25"
+   ],
+   "si": 0
+  },
+  {
+   "id": "cai-sim",
+   "c": "mart",
+   "ic": "sim",
+   "n": [
+    "관광 유심",
+    "Tourist SIM"
+   ],
+   "s": [
+    "공항·보다폰",
+    "Airport"
+   ],
+   "f": [
+    150,
+    350
+   ],
+   "cau": 450,
+   "rip": 600,
+   "tg": [
+    "150~350",
+    "150–350"
+   ],
+   "tp": [
+    "여권 등록",
+    "Passport registration"
+   ],
+   "si": 0
+  },
+  {
+   "id": "cai-tout",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "공항 안 “taxi?” 호객",
+    "“Taxi?” inside arrivals"
+   ],
+   "s": [
+    "터미널 안",
+    "Inside the terminal"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "cau": 1100,
+   "rip": 1500,
+   "note": [
+    "정상의 2~3배",
+    "2–3× normal"
+   ],
+   "tg": [
+    "무시",
+    "Ignore"
+   ],
+   "tp": [
+    "공식 승강장·앱만",
+    "Official rank or app"
+   ],
+   "si": 0,
+   "scam": 1
+  },
+  {
+   "id": "cai-feluccia",
+   "c": "ticket",
+   "ic": "boat",
+   "n": [
+    "펠루카 30분",
+    "Felucca, 30 min"
+   ],
+   "s": [
+    "1척",
+    "Per boat"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "cau": 900,
+   "rip": 1200,
+   "tg": [
+    "300~600",
+    "300–600"
+   ],
+   "tp": [
+    "타기 전 전액 합의",
+    "Agree the full price"
+   ],
+   "si": 2
+  },
+  {
+   "id": "cai-basbousa",
+   "c": "gift",
+   "ic": "snack",
+   "n": [
+    "바스부사 500g",
+    "Basbousa 500 g"
+   ],
+   "s": [
+    "1팩",
+    "Per pack"
+   ],
+   "f": [
+    80,
+    150
+   ],
+   "cau": 220,
+   "rip": 300,
+   "tg": [
+    "80~150",
+    "80–150"
+   ],
+   "tp": [
+    "제과점이 싸다",
+    "Bakeries are cheaper"
+   ],
+   "si": 2
+  },
+  {
+   "id": "cai-teaset",
+   "c": "gift",
+   "ic": "tea",
+   "n": [
+    "칸 엘 칼릴리 차 세트",
+    "Khan tea set"
+   ],
+   "s": [
+    "1세트",
+    "Per set"
+   ],
+   "f": [
+    100,
+    250
+   ],
+   "cau": 350,
+   "rip": 500,
+   "tg": [
+    "100~250",
+    "100–250"
+   ],
+   "tp": [
+    "부른 값의 40%부터",
+    "Open at 40%"
+   ],
+   "si": 2
+  }
+ ]
 }

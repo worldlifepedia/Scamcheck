@@ -464,6 +464,90 @@
     "Double at rush hour"
    ],
    "si": 0
+  },
+  {
+   "id": "lon-oyster",
+   "c": "taxi",
+   "ic": "card",
+   "n": [
+    "오이스터 카드 보증금",
+    "Oyster card deposit"
+   ],
+   "s": [
+    "1장",
+    "Per card"
+   ],
+   "f": [
+    7,
+    7
+   ],
+   "cau": 10,
+   "rip": 15,
+   "tg": [
+    "£7 보증금",
+    "£7 deposit"
+   ],
+   "tp": [
+    "잔액 환불 가능",
+    "Refundable balance"
+   ],
+   "si": 0
+  },
+  {
+   "id": "lon-camden",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "캠던 마켓 점심",
+    "Camden Market lunch"
+   ],
+   "s": [
+    "1인",
+    "Per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "cau": 16,
+   "rip": 22,
+   "tg": [
+    "£8~12",
+    "£8–12"
+   ],
+   "tp": [
+    "현금 받는 곳 많음",
+    "Many are cash only"
+   ],
+   "si": 2
+  },
+  {
+   "id": "lon-towerbridge",
+   "c": "ticket",
+   "ic": "museum",
+   "n": [
+    "타워브리지 전시관",
+    "Tower Bridge exhibition"
+   ],
+   "s": [
+    "성인",
+    "Adult"
+   ],
+   "f": [
+    13,
+    13
+   ],
+   "cau": 18,
+   "rip": 24,
+   "tg": [
+    "정가 £13",
+    "£13 fixed"
+   ],
+   "tp": [
+    "온라인 £13",
+    "Online £13"
+   ],
+   "si": 2
   }
  ]
 }
