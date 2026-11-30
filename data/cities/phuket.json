@@ -1,0 +1,42 @@
+{
+"id":"phuket","slug":"phuket","region":"asia","country":["태국","Thailand"],"countrySlug":"thailand",
+"name":["푸켓","Phuket"],"cur":"THB","sym":"฿","accent":"#f6a623","lat":7.8804,"lng":98.3923,
+"warn":["공항 택시 정액 게시판(파통 800밧)을 먼저 찍어라","Photograph the posted airport fare board (Patong 800 baht) first"],
+"safety":{"level":"주의","note":["택시 카르텔과 젯스키 보증금 분쟁이 실제 다발.","Taxi cartels and jetski deposit disputes are common."],
+"methods":[
+{"t":["택시 카르텔","Taxi cartel"],"h":["구역 고정 500밧, 앱 차량 승차 거부","Fixed 500 baht per zone; app cars refused"],"f":["게시판·그랩","Posted board or Grab"]},
+{"t":["젯스키 흠집","Jetski damage"],"h":["반납 때 수리비 수백 달러 요구","Hundreds of dollars for “damage”"],"f":["타기 전 4면 영상","Film all four sides first"]},
+{"t":["스쿠터 보증금","Scooter deposit"],"h":["여권 맡기고 반납 때 깎기","Passport held, deposit deducted"],"f":["여권 대신 현금","Cash deposit, never the passport"]}]},
+"offer":{"loc":"ผมจ่ายได้ %s บาท","rom":"phǒm jàai dâi %s bâat","ko":"%s밧이면 살게요","en":"I will pay %s baht"},
+"phr":[
+{"id":"meter","loc":"เปิดมิเตอร์ด้วยครับ","rom":"bpòet mí-dtêr dûai kráp","ko":"미터기 켜 주세요","en":"Please turn on the meter"},
+{"id":"toomuch","loc":"แพงเกินไปครับ","rom":"phaeng koen bpai kráp","ko":"너무 비싸요","en":"Too expensive"},
+{"id":"cheap","loc":"ลดหน่อยได้ไหมครับ","rom":"lót nòi dâi mǎi kráp","ko":"조금 깎아 주세요","en":"Can you lower it?"},
+{"id":"howmuch","loc":"เท่าไหร่ครับ","rom":"thâo rài kráp","ko":"얼마예요?","en":"How much?"},
+{"id":"dcc","loc":"คิดเป็นเงินบาทนะครับ","rom":"kít bpen ngern bâat ná kráp","ko":"바트로 결제해 주세요","en":"Charge me in baht"},
+{"id":"no","loc":"ไม่เป็นไรครับ","rom":"mâi bpen rai kráp","ko":"괜찮습니다","en":"No, thank you"}],
+"src":[
+{"t":"AOT 푸켓 리무진 요금","d":"2026.10","u":"https://phuket.airportthai.co.th/"},
+{"t":"공항→해변 2026","d":"2026.11.13","u":"https://thaipedia.asia/en/questions/phuket-airport-to-patong-kata-karon/"},
+{"t":"푸켓 택시·그랩","d":"2026.11.06","u":"https://phuket-times.com/news/phuket-airport-transfer"},
+{"t":"GOV.UK 태국","d":"2026.11","u":"https://www.gov.uk/foreign-travel-advice/thailand/safety-and-security"}],
+"items":[
+{"id":"hkt-patong","c":"taxi","ic":"taxi","n":["공항 → 파통","Airport → Patong"],"s":["약 37km, 45~60분","37 km, 45–60 min"],"f":[700,900],"cau":1200,"rip":1800,"note":["정액 1,500–3,500 요구","Flat 1,500–3,500 asks"],"tg":["리무진 800","Limousine 800"],"tp":["도착홀 카운터에서 선불","Prepay at the arrivals counter"],"si":0,"top":1},
+{"id":"hkt-kata","c":"taxi","ic":"taxi","n":["공항 → 카타·카론","Airport → Kata / Karon"],"s":["약 45km","45 km"],"f":[900,1200],"cau":1500,"rip":2200,"tg":["리무진 1,000","Limousine 1,000"],"tp":["카론은 카타와 같은 존","Karon shares the Kata zone"],"si":0},
+{"id":"hkt-town","c":"taxi","ic":"taxi","n":["공항 → 푸켓타운","Airport → Phuket Town"],"s":["약 31km","31 km"],"f":[600,800],"cau":1000,"rip":1500,"tg":["리무진 650","Limousine 650"],"tp":["스마트버스 100밧","Smart Bus 100 baht"],"si":0},
+{"id":"hkt-tuktuk","c":"taxi","ic":"taxi","n":["툭툭 3km","Tuk-tuk, 3 km"],"s":["파통·카타","Patong / Kata"],"f":[200,400],"cau":600,"rip":800,"note":["500밧 고정 요구","Fixed 500 asks"],"tg":["타기 전 흥정","Agree first"],"tp":["짧아도 300밧 부른다","Even short rides start at 300"],"si":1,"scam":1,"top":3},
+{"id":"hkt-mango","c":"fruit","ic":"fruit","n":["망고 1kg","Mango, 1 kg"],"s":["시장·노점","Market"],"f":[80,120],"cau":160,"rip":220,"tg":["1kg 80~120","80–120/kg"],"tp":["관광지 150","Tourist strips 150"],"si":1},
+{"id":"hkt-coconut","c":"fruit","ic":"fruit","n":["코코넛 1개","Fresh coconut"],"s":["해변·노점","Beach stalls"],"f":[40,60],"cau":80,"rip":120,"tg":["40~60밧","40–60"],"tp":["해변 80","Beach 80"],"si":1},
+{"id":"hkt-pineapple","c":"fruit","ic":"fruit","n":["파인애플 1개","Pineapple"],"s":["노점","Stalls"],"f":[40,60],"cau":80,"rip":120,"tg":["40~60밧","40–60"],"tp":["깎아 달라고 하기","Ask them to peel it"],"si":1},
+{"id":"hkt-padthai","c":"fruit","ic":"food","n":["팟타이","Pad Thai"],"s":["노점·식당","Stalls"],"f":[80,120],"cau":160,"rip":220,"tg":["80~120밧","80–120"],"tp":["파통 150","Patong 150"],"si":1},
+{"id":"hkt-seafood","c":"fruit","ic":"food","n":["해산물 1kg","Seafood, 1 kg"],"s":["라와이·반자안","Rawai"],"f":[250,450],"cau":600,"rip":900,"tg":["1kg 250~450","250–450/kg"],"tp":["무게 달기 전 가격","Agree price before weighing"],"si":1},
+{"id":"hkt-bangla","c":"dining","ic":"beer","n":["방라로드 맥주","Bangla Road beer"],"s":["1병","Per bottle"],"f":[90,150],"cau":220,"rip":300,"tg":["90~150밧","90–150"],"tp":["버킷 300~500","Buckets 300–500"],"si":1},
+{"id":"hkt-bucket","c":"dining","ic":"bar","n":["칵테일 버킷","Cocktail bucket"],"s":["1통","Per bucket"],"f":[250,400],"cau":550,"rip":750,"tg":["250~400밧","250–400"],"tp":["술 세고 계산서 확인","Check the pour and the bill"],"si":1},
+{"id":"hkt-batik","c":"gift","ic":"shirt","n":["바틱 셔츠","Batik shirt"],"s":["시장","Market"],"f":[300,600],"cau":900,"rip":1300,"tg":["300~600밧","300–600"],"tp":["관광지 800","Tourist spots 800"],"si":1},
+{"id":"hkt-shell","c":"gift","ic":"gift","n":["조개 공예","Shell craft"],"s":["시장","Market"],"f":[100,300],"cau":450,"rip":650,"tg":["100~300밧","100–300"],"tp":["수출 금지 품목 확인","Check export rules"],"si":1},
+{"id":"hkt-jetski","c":"ticket","ic":"boat","n":["젯스키 30분","Jetski, 30 min"],"s":["1대","Per jet ski"],"f":[1500,2500],"cau":3500,"rip":5000,"note":["보증금 3,000~10,000 분쟁","Deposit disputes 3,000–10,000"],"tg":["4면 영상","Film all sides"],"tp":["타기 전 흠집 전부 촬영","Film every scratch first"],"si":1,"scam":1,"top":2},
+{"id":"hkt-massage","c":"ticket","ic":"massage","n":["마사지 60분","Massage, 60 min"],"s":["파통·카타","Patong / Kata"],"f":[400,600],"cau":800,"rip":1100,"tg":["400~600밧","400–600"],"tp":["가격표 먼저","See the price board"],"si":1},
+{"id":"hkt-phiphi","c":"ticket","ic":"boat","n":["피피섬 투어","Phi Phi tour"],"s":["1인, 점심 포함","Per person"],"f":[1200,1800],"cau":2300,"rip":3000,"tg":["1,200~1,800밧","1,200–1,800"],"tp":["입장료 포함 확인","Confirm park fees"],"si":1},
+{"id":"hkt-scooter","c":"ticket","ic":"taxi","n":["스쿠터 렌트 1일","Scooter rental, 1 day"],"s":["1대","Per bike"],"f":[300,500],"cau":700,"rip":1000,"note":["여권 요구·흠집 차감","Passport asks, scratch charges"],"tg":["여권 대신 현금","Cash, not passport"],"tp":["국제면허 필요","IDP required"],"si":1,"scam":1}
+]
+}

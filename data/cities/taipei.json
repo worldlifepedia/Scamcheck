@@ -1,0 +1,550 @@
+{
+ "id": "taipei",
+ "slug": "taipei",
+ "region": "asia",
+ "country": [
+  "대만",
+  "Taiwan"
+ ],
+ "countrySlug": "taiwan",
+ "name": [
+  "타이베이",
+  "Taipei"
+ ],
+ "cur": "TWD",
+ "sym": "NT$",
+ "accent": "#ffd166",
+ "lat": 25.033,
+ "lng": 121.5654,
+ "warn": [
+  "야시장은 가격표 있는 노점만. 택시는 미터 확인",
+  "Buy only where prices are posted; check the taxi meter"
+ ],
+ "safety": {
+  "level": "양호",
+  "note": [
+   "치안 양호. 야시장 소매치기와 택시 미터 정도.",
+   "Very safe. Watch for market pickpockets and taxi meters."
+  ],
+  "methods": [
+   {
+    "t": [
+     "택시 미터 거부",
+     "Meter refusal"
+    ],
+    "h": [
+     "“정액 300” 요구",
+     "Asks a flat 300"
+    ],
+    "f": [
+     "미터 켜달라고",
+     "Ask for the meter"
+    ]
+   },
+   {
+    "t": [
+     "야시장 소매치기",
+     "Night-market pickpocket"
+    ],
+    "h": [
+     "인파에서 지퍼",
+     "Zip pulls in crowds"
+    ],
+    "f": [
+     "가방 앞으로",
+     "Bag in front"
+    ]
+   }
+  ]
+ },
+ "offer": {
+  "loc": "%s元可以嗎",
+  "rom": "%s yuán kěyǐ ma",
+  "ko": "%s위안이면 살게요",
+  "en": "I will pay %s NT"
+ },
+ "phr": [
+  {
+   "id": "meter",
+   "loc": "請跳表",
+   "rom": "qǐng tiào biǎo",
+   "ko": "미터기 켜 주세요",
+   "en": "Please use the meter"
+  },
+  {
+   "id": "toomuch",
+   "loc": "太貴了",
+   "rom": "tài guì le",
+   "ko": "너무 비싸요",
+   "en": "Too expensive"
+  },
+  {
+   "id": "cheap",
+   "loc": "可以便宜一點嗎",
+   "rom": "kěyǐ piányi yīdiǎn ma",
+   "ko": "조금 깎아 주세요",
+   "en": "Can you lower it?"
+  },
+  {
+   "id": "dcc",
+   "loc": "請用台幣結帳",
+   "rom": "qǐng yòng táibì jiézhàng",
+   "ko": "대만달러로 결제해 주세요",
+   "en": "Charge me in NT dollars"
+  }
+ ],
+ "src": [
+  {
+   "t": "타오위안 공항 MRT",
+   "d": "2026",
+   "u": "https://www.tymetro.com.tw/tymetro-new/en/index.php"
+  },
+  {
+   "t": "타이베이 물가",
+   "d": "2026.11",
+   "u": "https://www.numbeo.com/cost-of-living/in/Taipei"
+  },
+  {
+   "t": "야시장 가이드",
+   "d": "2026",
+   "u": "https://www.travel.taipei/en/"
+  }
+ ],
+ "items": [
+  {
+   "id": "tpe-airport",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "타오위안 → 시내",
+    "Taoyuan Airport → city"
+   ],
+   "s": [
+    "약 40km",
+    "40 km"
+   ],
+   "f": [
+    1000,
+    1400
+   ],
+   "cau": 1800,
+   "rip": 2500,
+   "note": [
+    "정액 2,500 요구",
+    "Flat 2,500 asks"
+   ],
+   "tg": [
+    "미터 1,000~1,400",
+    "Meter 1,000–1,400"
+   ],
+   "tp": [
+    "공항 MRT 160元",
+    "Airport MRT NT$160"
+   ],
+   "ph": [
+    "meter"
+   ],
+   "si": 0,
+   "top": 1
+  },
+  {
+   "id": "tpe-mrt",
+   "c": "taxi",
+   "ic": "train",
+   "n": [
+    "공항 MRT → 타이베이역",
+    "Airport MRT"
+   ],
+   "s": [
+    "1인, 35분",
+    "Per person"
+   ],
+   "f": [
+    160,
+    160
+   ],
+   "cau": 200,
+   "rip": 260,
+   "tg": [
+    "정가 160元",
+    "NT$160 fixed"
+   ],
+   "tp": [
+    "T1·T2 지하",
+    "Basement of T1/T2"
+   ],
+   "si": 0
+  },
+  {
+   "id": "tpe-beefnoodle",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "牛肉麵 한 그릇",
+    "Beef noodle soup"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local shops"
+   ],
+   "f": [
+    180,
+    280
+   ],
+   "cau": 350,
+   "rip": 450,
+   "tg": [
+    "180~280元",
+    "NT$180–280"
+   ],
+   "tp": [
+    "관광지 350",
+    "Tourist spots 350"
+   ],
+   "si": 1,
+   "top": 2
+  },
+  {
+   "id": "tpe-oyster",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "오이스터 오믈렛",
+    "Oyster omelette"
+   ],
+   "s": [
+    "야시장",
+    "Night market"
+   ],
+   "f": [
+    70,
+    120
+   ],
+   "cau": 160,
+   "rip": 220,
+   "tg": [
+    "70~120元",
+    "NT$70–120"
+   ],
+   "tp": [
+    "값 붙은 노점",
+    "Posted prices only"
+   ],
+   "si": 2
+  },
+  {
+   "id": "tpe-tofu",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "스팅키 두부",
+    "Stinky tofu"
+   ],
+   "s": [
+    "야시장",
+    "Night market"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "cau": 140,
+   "rip": 200,
+   "tg": [
+    "60~100元",
+    "NT$60–100"
+   ],
+   "tp": [
+    "줄 긴 집",
+    "Follow the queue"
+   ],
+   "si": 2
+  },
+  {
+   "id": "tpe-bubbletea",
+   "c": "fruit",
+   "ic": "coffee",
+   "n": [
+    "버블티",
+    "Bubble tea"
+   ],
+   "s": [
+    "1컵",
+    "Per cup"
+   ],
+   "f": [
+    55,
+    90
+   ],
+   "cau": 120,
+   "rip": 160,
+   "tg": [
+    "55~90元",
+    "NT$55–90"
+   ],
+   "tp": [
+    "체인 60元",
+    "Chains NT$60"
+   ],
+   "si": 2
+  },
+  {
+   "id": "tpe-chicken",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "지파이",
+    "Fried chicken"
+   ],
+   "s": [
+    "야시장",
+    "Night market"
+   ],
+   "f": [
+    70,
+    120
+   ],
+   "cau": 160,
+   "rip": 220,
+   "tg": [
+    "70~120元",
+    "NT$70–120"
+   ],
+   "tp": [
+    "관광지 150",
+    "Tourist spots 150"
+   ],
+   "si": 2
+  },
+  {
+   "id": "tpe-mangoice",
+   "c": "fruit",
+   "ic": "ice",
+   "n": [
+    "망고 빙수",
+    "Mango shaved ice"
+   ],
+   "s": [
+    "1인",
+    "Per bowl"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "cau": 320,
+   "rip": 420,
+   "tg": [
+    "150~250元",
+    "NT$150–250"
+   ],
+   "tp": [
+    "여름 300",
+    "Summer 300"
+   ],
+   "si": 2
+  },
+  {
+   "id": "tpe-pineapple",
+   "c": "gift",
+   "ic": "food",
+   "n": [
+    "펑리수 6개",
+    "Pineapple cakes, 6"
+   ],
+   "s": [
+    "치아더·선니힐스",
+    "Chia Te"
+   ],
+   "f": [
+    228,
+    345
+   ],
+   "cau": 420,
+   "rip": 550,
+   "tg": [
+    "6개 228~345",
+    "NT$228–345"
+   ],
+   "tp": [
+    "치아더 6개 228元",
+    "Chia Te NT$228"
+   ],
+   "si": 1,
+   "top": 3
+  },
+  {
+   "id": "tpe-tea",
+   "c": "gift",
+   "ic": "tea",
+   "n": [
+    "우롱차 잎 150g",
+    "Oolong tea 150 g"
+   ],
+   "s": [
+    "차 상점",
+    "Tea shops"
+   ],
+   "f": [
+    300,
+    800
+   ],
+   "cau": 1100,
+   "rip": 1600,
+   "tg": [
+    "300~800元",
+    "NT$300–800"
+   ],
+   "tp": [
+    "시음 후 구매",
+    "Taste before buying"
+   ],
+   "si": 1
+  },
+  {
+   "id": "tpe-101",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "타이베이 101 전망대",
+    "Taipei 101 observatory"
+   ],
+   "s": [
+    "성인",
+    "Adult"
+   ],
+   "f": [
+    600,
+    600
+   ],
+   "cau": 800,
+   "rip": 1100,
+   "tg": [
+    "정가 600元",
+    "NT$600 fixed"
+   ],
+   "tp": [
+    "해질 무렵",
+    "Go at sunset"
+   ],
+   "si": 1
+  },
+  {
+   "id": "tpe-palace",
+   "c": "ticket",
+   "ic": "museum",
+   "n": [
+    "국립고궁박물원",
+    "National Palace Museum"
+   ],
+   "s": [
+    "성인",
+    "Adult"
+   ],
+   "f": [
+    350,
+    350
+   ],
+   "cau": 450,
+   "rip": 600,
+   "tg": [
+    "정가 350元",
+    "NT$350 fixed"
+   ],
+   "tp": [
+    "주말 붐빔",
+    "Crowded weekends"
+   ],
+   "si": 1
+  },
+  {
+   "id": "tpe-hotspring",
+   "c": "ticket",
+   "ic": "massage",
+   "n": [
+    "온천 개인탕 1시간",
+    "Private hot spring, 1 h"
+   ],
+   "s": [
+    "1실",
+    "Per room"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "cau": 1300,
+   "rip": 1800,
+   "tg": [
+    "500~900元",
+    "NT$500–900"
+   ],
+   "tp": [
+    "베이터우·신베이투",
+    "Beitou"
+   ],
+   "si": 1
+  },
+  {
+   "id": "tpe-massage",
+   "c": "ticket",
+   "ic": "massage",
+   "n": [
+    "마사지 60분",
+    "Massage, 60 min"
+   ],
+   "s": [
+    "시내",
+    "City"
+   ],
+   "f": [
+    600,
+    1000
+   ],
+   "cau": 1300,
+   "rip": 1800,
+   "tg": [
+    "600~1,000元",
+    "NT$600–1,000"
+   ],
+   "tp": [
+    "팁 별도",
+    "Tip extra"
+   ],
+   "si": 1
+  },
+  {
+   "id": "tpe-fruit",
+   "c": "gift",
+   "ic": "fruit",
+   "n": [
+    "야시장 과일 컵",
+    "Night-market fruit cup"
+   ],
+   "s": [
+    "1컵",
+    "Per cup"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "cau": 120,
+   "rip": 180,
+   "note": [
+    "무게 속이기",
+    "Scale tricks"
+   ],
+   "tg": [
+    "50~80元",
+    "NT$50–80"
+   ],
+   "tp": [
+    "달아서 주는 집",
+    "Weighed in front of you"
+   ],
+   "si": 2,
+   "scam": 1
+  }
+ ]
+}

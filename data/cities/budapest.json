@@ -1,0 +1,38 @@
+{
+"id":"budapest","slug":"budapest","region":"europe","country":["헝가리","Hungary"],"countrySlug":"hungary",
+"name":["부다페스트","Budapest"],"cur":"HUF","sym":"Ft","accent":"#9b8cff","lat":47.4979,"lng":19.0402,
+"warn":["포린트 자릿수를 속인다 — 계산서의 0 개수를 세라","Forint zeroes get confused — count them on the bill"],
+"safety":{"level":"보통","note":["관광지 소매치기와 택시 과청구. 밤에는 루인바 주변에서 지갑 조심.","Pickpockets at sights and taxi overcharging. Watch wallets near ruin bars."],
+"methods":[
+{"t":["택시 과청구","Taxi overcharge"],"h":["정액 30,000Ft 요구","Asks a flat 30,000"],"f":["Főtaxi·Bolt 미터","Főtaxi or Bolt meter"]},
+{"t":["자릿수 속임","Zero trick"],"h":["10,000을 100,000으로","10,000 becomes 100,000"],"f":["0 개수 세기","Count the zeroes"]},
+{"t":["환전 마진","Exchange margin"],"h":["“0% 수수료”에 나쁜 환율","“0% fee” with a bad rate"],"f":["공식 환전소","Official exchange"]}]},
+"offer":{"loc":"%s forintért megveszem","rom":"%s forintért megveszem","ko":"%s포린트면 살게요","en":"I will pay %s forint"},
+"phr":[
+{"id":"meter","loc":"Kérem, kapcsolja be a taxiórát","rom":"kérem, kapcsolja be a taxiórát","ko":"미터기 켜 주세요","en":"Please turn on the meter"},
+{"id":"toomuch","loc":"Ez túl drága","rom":"ez túl drága","ko":"너무 비싸요","en":"Too expensive"},
+{"id":"cheap","loc":"Lehet olcsóbb?","rom":"lehet olcsóbb","ko":"조금 깎아 주세요","en":"Can it be cheaper?"},
+{"id":"dcc","loc":"Forintban szeretnék fizetni","rom":"forintban szeretnék fizetni","ko":"포린트로 결제해 주세요","en":"I want to pay in forint"}],
+"src":[
+{"t":"BKK 택시 요금","d":"2026.08","u":"https://bkk.hu/en/travel-information/taxi-services/information-about-taxi-services.12132/"},
+{"t":"부다페스트 공항→시내","d":"2026.11.19","u":"https://hungaryunlocked.com/budapest-airport-to-city-center-local-guide/"},
+{"t":"Numbeo 부다페스트","d":"2026.11","u":"https://www.numbeo.com/cost-of-living/in/Budapest"}],
+"items":[
+{"id":"bud-airport","c":"taxi","ic":"taxi","n":["공항 → 데아크 광장","Airport → Deák tér"],"s":["약 25km","25 km"],"f":[13500,16500],"cau":20000,"rip":26000,"note":["정액 30,000 요구","Flat 30,000 asks"],"tg":["공항 기본 2,100","Airport base 2,100"],"tp":["100E 버스 2,500Ft","Bus 100E is 2,500"],"si":0,"top":1},
+{"id":"bud-100e","c":"taxi","ic":"bus","n":["100E 공항버스","100E airport bus"],"s":["1인, 40분","Per person"],"f":[2500,2500],"cau":3500,"rip":4500,"tg":["정가 2,500","2,500 fixed"],"tp":["칼빈·데아크 정차","Stops at Kálvin and Deák"],"si":0},
+{"id":"bud-tram","c":"taxi","ic":"train","n":["트램 1회","Tram single"],"s":["1회","Single"],"f":[450,450],"cau":600,"rip":800,"tg":["정가 450","450 fixed"],"tp":["24시간권 2,500","24h pass 2,500"],"si":0},
+{"id":"bud-goulash","c":"fruit","ic":"food","n":["굴라시 수프","Goulash soup"],"s":["식당","Restaurant"],"f":[2500,4000],"cau":5500,"rip":7000,"tg":["2,500~4,000","2,500–4,000"],"tp":["관광지 5,000","Tourist spots 5,000"],"si":1,"top":2},
+{"id":"bud-chimney","c":"fruit","ic":"snack","n":["쿠르토시칼라치","Chimney cake"],"s":["노점","Stall"],"f":[1000,1800],"cau":2500,"rip":3200,"tg":["1,000~1,800","1,000–1,800"],"tp":["관광지 2,500","Tourist spots 2,500"],"si":1},
+{"id":"bud-langos","c":"fruit","ic":"food","n":["랑고시","Lángos"],"s":["노점·식당","Stall"],"f":[1500,2500],"cau":3200,"rip":4200,"tg":["1,500~2,500","1,500–2,500"],"tp":["치즈·사워크림 추가","Cheese and sour cream extra"],"si":1},
+{"id":"bud-beer","c":"dining","ic":"beer","n":["루인바 맥주 1잔","Ruin bar beer"],"s":["1잔","Per glass"],"f":[1200,1800],"cau":2400,"rip":3200,"tg":["1,200~1,800","1,200–1,800"],"tp":["관광지 2,000","Tourist spots 2,000"],"si":1},
+{"id":"bud-coffee","c":"dining","ic":"coffee","n":["카페 커피","Cafe coffee"],"s":["카페","Cafe"],"f":[800,1200],"cau":1600,"rip":2100,"tg":["800~1,200","800–1,200"],"tp":["유명 카페 1,800","Famous cafes 1,800"],"si":1},
+{"id":"bud-marketlunch","c":"dining","ic":"food","n":["그레이트 마켓 점심","Great Market lunch"],"s":["1인","Per person"],"f":[2500,4000],"cau":5200,"rip":6500,"tg":["2,500~4,000","2,500–4,000"],"tp":["2층 푸드코트","Upstairs food court"],"si":1},
+{"id":"bud-szechenyi","c":"ticket","ic":"massage","n":["세체니 온천 1일","Széchenyi bath"],"s":["성인","Adult"],"f":[9000,12000],"cau":15000,"rip":19000,"tg":["9,000~12,000","9,000–12,000"],"tp":["온라인 할인","Cheaper online"],"si":1},
+{"id":"bud-boat","c":"ticket","ic":"boat","n":["다뉴브 야경 보트","Danube night cruise"],"s":["1인, 1시간","Per person"],"f":[4000,6000],"cau":7500,"rip":9000,"tg":["4,000~6,000","4,000–6,000"],"tp":["공식 선착장","Official dock"],"si":1},
+{"id":"bud-paprika","c":"gift","ic":"spice","n":["파프리카 100g","Paprika 100 g"],"s":["마켓","Market"],"f":[500,1000],"cau":1400,"rip":1900,"tg":["100g 500~1,000","500–1,000"],"tp":["그레이트 마켓","Great Market Hall"],"si":1},
+{"id":"bud-tokaji","c":"gift","ic":"bottle","n":["토카이 500ml","Tokaji 500 ml"],"s":["1병","Per bottle"],"f":[3000,6000],"cau":8000,"rip":10500,"tg":["3,000~6,000","3,000–6,000"],"tp":["공항 2배","Airport doubles"],"si":1},
+{"id":"bud-taxi3","c":"taxi","ic":"taxi","n":["시내 택시 3km","City taxi, 3 km"],"s":["1대","Per car"],"f":[3000,4500],"cau":6000,"rip":8000,"tg":["3,000~4,500","3,000–4,500"],"tp":["모든 회사 동일 요금","Same tariff for all"],"si":0},
+{"id":"bud-exchange","c":"ticket","ic":"wallet","n":["‘0% 수수료’ 환전","“0% fee” exchange"],"s":["관광지","Tourist strip"],"f":[100,300],"cau":500,"rip":800,"note":["나쁜 환율로 손해","Bad rate costs more"],"tg":["공식 환전소","Official exchange"],"tp":["환율 먼저 확인","Compare the rate"],"si":1,"scam":1},
+{"id":"bud-zero","c":"dining","ic":"food","n":["계산서 자릿수 속임","Bill zero trick"],"s":["관광지 식당","Tourist restaurant"],"f":[5000,10000],"cau":15000,"rip":25000,"note":["10,000을 100,000으로","10,000 becomes 100,000"],"tg":["0 개수 세기","Count the zeroes"],"tp":["결제 전 계산서 확인","Read the bill first"],"si":1,"scam":1}
+]
+}

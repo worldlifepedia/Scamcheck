@@ -1,0 +1,36 @@
+{
+"id":"paris","slug":"paris","region":"europe","country":["프랑스","France"],"countrySlug":"france",
+"name":["파리","Paris"],"cur":"EUR","sym":"€","accent":"#6ea8ff","lat":48.8566,"lng":2.3522,
+"warn":["공항 택시는 무조건 정액 €56/€65","Airport taxis are a flat €56 or €65 — always"],
+"safety":{"level":"높음","note":["메트로 문 닫힐 때 폰·지갑이 가장 많이 사라진다.","Phones and wallets vanish when metro doors close."],
+"methods":[
+{"t":["문 닫힐 때 낚아채기","Door grab"],"h":["1·4·9호선 문 앞","Lines 1, 4, 9"],"f":["문에서 떨어져","Stay off the doors"]},
+{"t":["청원서 클립보드","Petition clipboard"],"h":["루브르·에펠 서명 유도","At the Louvre and Eiffel"],"f":["멈추지 않기","Keep walking"]},
+{"t":["RER B 짐 랙","RER B luggage"],"h":["문 닫히며 캐리어","Bags by the door"],"f":["캐리어 무릎 사이","Between your knees"]}]},
+"offer":{"loc":"Je peux payer %s euros","rom":"je peux payer %s euros","ko":"%s유로면 살게요","en":"I will pay €%s"},
+"phr":[
+{"id":"meter","loc":"Le compteur, s'il vous plaît","rom":"le compteur, s'il vous plaît","ko":"미터기 켜 주세요","en":"The meter, please"},
+{"id":"toomuch","loc":"C'est trop cher","rom":"c'est trop cher","ko":"너무 비싸요","en":"Too expensive"},
+{"id":"cheap","loc":"Vous pouvez baisser le prix ?","rom":"vous pouvez baisser le prix","ko":"조금 깎아 주세요","en":"Can you lower it?"},
+{"id":"dcc","loc":"Débitez en euros, s'il vous plaît","rom":"débitez en euros, s'il vous plaît","ko":"유로로 결제해 주세요","en":"Charge me in euros"}],
+"src":[
+{"t":"2026 파리 관보 택시 정액","d":"2025.12.24","u":"https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053228231"},
+{"t":"루브르 공식","d":"2026.09","u":"https://www.louvre.fr/en/visit/tickets-and-prices"},
+{"t":"파리 물가 2026","d":"2026.11","u":"https://parisauthority.com/en/articles/prix-a-paris"}],
+"items":[
+{"id":"par-cdg","c":"taxi","ic":"taxi","n":["CDG → 파리","CDG → Paris"],"s":["우안 €56·좌안 €65","Right bank €56 / left €65"],"f":[56,65],"cau":75,"rip":90,"note":["€100+ 요구","€100+ asks"],"tg":["정액 고정","Flat fixed"],"tp":["짐·인원 할증 없음","No luggage or person surcharge"],"si":0,"top":1},
+{"id":"par-orly","c":"taxi","ic":"bus","n":["오를리 → 시내","Orly → centre"],"s":["오를리버스 1인","Orlybus per person"],"f":[11.5,14],"cau":20,"rip":30,"tg":["€11.5~14","€11.5–14"],"tp":["택시 정액 €36","Taxi fixed €36"],"si":0},
+{"id":"par-croissant","c":"fruit","ic":"food","n":["크루아상 1개","Croissant"],"s":["빵집","Bakery"],"f":[1.2,1.8],"cau":2.5,"rip":3.5,"tg":["€1.2~1.8","€1.2–1.8"],"tp":["관광지 €2.5","Tourist spots €2.5"],"si":2,"top":2},
+{"id":"par-baguette","c":"fruit","ic":"food","n":["바게트 트라디숑","Baguette tradition"],"s":["1개","Each"],"f":[1.1,1.5],"cau":2,"rip":3,"tg":["€1.1~1.5","€1.1–1.5"],"tp":["빵집 정가 1.2~1.4","Bakery 1.2–1.4"],"si":2},
+{"id":"par-macaron","c":"fruit","ic":"snack","n":["마카롱 1개","Macaron"],"s":["파티스리","Patisserie"],"f":[2.2,3.5],"cau":4.5,"rip":6,"tg":["€2.2~3.5","€2.2–3.5"],"tp":["관광지 €4","Tourist spots €4"],"si":2},
+{"id":"par-cafe","c":"dining","ic":"coffee","n":["카페 커피","Cafe coffee"],"s":["바 vs 테라스","Bar vs terrace"],"f":[1.5,2.5],"cau":5,"rip":6.5,"note":["테라스 €4.5–6","Terrace €4.5–6"],"tg":["바에 서서","Stand at the bar"],"tp":["물은 카라프 무료","Tap water is free"],"si":2},
+{"id":"par-steak","c":"dining","ic":"food","n":["스테이크 프리트","Steak frites"],"s":["비스트로","Bistro"],"f":[18,28],"cau":35,"rip":45,"tg":["€18~28","€18–28"],"tp":["점심 플랑 15~20","Lunch set 15–20"],"si":2},
+{"id":"par-croque","c":"dining","ic":"food","n":["크로크무슈","Croque monsieur"],"s":["카페","Cafe"],"f":[8,12],"cau":15,"rip":19,"tg":["€8~12","€8–12"],"tp":["관광지 €14","Tourist spots €14"],"si":2},
+{"id":"par-macarons-box","c":"gift","ic":"gift","n":["마카롱 6개 상자","Macaron box of 6"],"s":["라뒤레 등","Ladurée"],"f":[18,30],"cau":38,"rip":48,"tg":["€18~30","€18–30"],"tp":["공항 40","Airport 40"],"si":2},
+{"id":"par-perfume","c":"gift","ic":"bottle","n":["향수 50ml","Perfume 50 ml"],"s":["백화점","Department store"],"f":[60,120],"cau":150,"rip":190,"tg":["€60~120","€60–120"],"tp":["면세 환급","Tax refund"],"si":2},
+{"id":"par-louvre","c":"ticket","ic":"museum","n":["루브르 입장","Louvre"],"s":["비EU 성인","Non-EU adult"],"f":[22,32],"cau":40,"rip":55,"note":["리셀 수수료","Resale fees"],"tg":["비EU €32","Non-EU €32"],"tp":["공식 ticket.louvre.fr","Official site only"],"si":1,"scam":1},
+{"id":"par-eiffel","c":"ticket","ic":"ticket","n":["에펠탑 정상","Eiffel Tower summit"],"s":["성인","Adult"],"f":[29,36],"cau":45,"rip":60,"note":["리셀 60+","Resale 60+"],"tg":["€29~36","€29–36"],"tp":["공식 사이트만","Official site only"],"si":1,"scam":1},
+{"id":"par-orsay","c":"ticket","ic":"museum","n":["오르세 미술관","Musée d'Orsay"],"s":["성인","Adult"],"f":[16,16],"cau":22,"rip":30,"tg":["정가 €16","€16 fixed"],"tp":["목요일 야간 개장","Late Thursday"],"si":1},
+{"id":"par-terrace","c":"dining","ic":"coffee","n":["테라스 커피","Terrace coffee"],"s":["관광지 테라스","Tourist terrace"],"f":[4.5,6],"cau":8,"rip":10,"note":["바 값의 3~4배","3–4× the bar price"],"tg":["바 €1.5","Bar €1.5"],"tp":["같은 커피, 자리값","Same coffee, seat price"],"si":2}
+]
+}

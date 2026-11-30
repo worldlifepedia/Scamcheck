@@ -1,0 +1,47 @@
+{
+"id":"tokyo","slug":"tokyo","region":"asia","country":["일본","Japan"],"countrySlug":"japan",
+"name":["도쿄","Tokyo"],"cur":"JPY","sym":"¥","accent":"#ff5d8f","lat":35.6762,"lng":139.6503,
+"warn":["가부키초에서 길에서 말 거는 바는 전부 위험","Any bar that solicits you on the street in Kabukicho is a risk"],
+"safety":{"level":"양호","note":["소매치는 드물다. 리스크는 밤 유흥과 공항 택시 요금.","Pickpocketing is rare. The risks are nightlife and airport taxis."],
+"methods":[
+{"t":["가부키초 호객","Kabukicho tout"],"h":["길에서 말 거는 바는 차지 폭탄","Street bars add huge charges"],"f":["따라가지 않기","Do not follow"]},
+{"t":["오토시·차지","Otoshi charge"],"h":["앉으면 자동 안주+좌석비","Seating charge appears on the bill"],"f":["차지 먼저 질문","Ask about charges"]},
+{"t":["공항 정액 택시","Airport flat taxi"],"h":["나리타 31,500엔 요구","Narita flat ¥31,500"],"f":["전철·리무진버스","Train or limousine bus"]}]},
+"offer":{"loc":"%s円でいいですか","rom":"%s en de ii desu ka","ko":"%s엔이면 살게요","en":"I will pay %s yen"},
+"phr":[
+{"id":"meter","loc":"メーターを使ってください","rom":"mētā o tsukatte kudasai","ko":"미터기 켜 주세요","en":"Please use the meter"},
+{"id":"toomuch","loc":"高すぎます","rom":"taka sugimasu","ko":"너무 비싸요","en":"That is too expensive"},
+{"id":"cheap","loc":"安くできますか","rom":"yasuku dekimasu ka","ko":"조금 깎아 주세요","en":"Can you lower it?"},
+{"id":"howmuch","loc":"いくらですか","rom":"ikura desu ka","ko":"얼마예요?","en":"How much?"},
+{"id":"dcc","loc":"日本円でお願いします","rom":"nihon-en de onegaishimasu","ko":"엔화로 결제해 주세요","en":"Charge me in yen"},
+{"id":"no","loc":"大丈夫です","rom":"daijōbu desu","ko":"괜찮습니다","en":"No, thank you"}],
+"src":[
+{"t":"나리타 공항 택시 정액","d":"2026.04","u":"https://www.narita-airport.jp/en/access/taxi/"},
+{"t":"도쿄 교통·요금 2026","d":"2026.11","u":"https://www.tokyometro.jp/lang_en/ticket/index.html"},
+{"t":"경시청 호객 단속 보도","d":"2026.11","u":"https://japanecho.com/guides/shinjuku-overcharging-scams/"},
+{"t":"Numbeo 도쿄","d":"2026.11","u":"https://www.numbeo.com/cost-of-living/in/Tokyo"}],
+"items":[
+{"id":"tyo-narita","c":"taxi","ic":"train","n":["나리타 → 신주쿠","Narita → Shinjuku"],"s":["스카이라이너 41분","Skyliner 41 min"],"f":[2580,3140],"cau":5000,"rip":20000,"note":["정액 택시 31,500엔","Flat taxi ¥31,500"],"tg":["2,580엔","¥2,580"],"tp":["스카이라이너+JR","Skyliner plus JR"],"si":0,"top":1},
+{"id":"tyo-haneda-shinjuku","c":"taxi","ic":"taxi","n":["하네다 → 신주쿠","Haneda → Shinjuku"],"s":["약 25km","25 km"],"f":[7000,9000],"cau":11000,"rip":14000,"tg":["7,000~9,000엔","¥7,000–9,000"],"tp":["리무진버스 1,400엔","Limousine bus ¥1,400"],"ph":["meter"],"si":1},
+{"id":"tyo-haneda-shibuya","c":"taxi","ic":"taxi","n":["하네다 → 시부야","Haneda → Shibuya"],"s":["약 20km","20 km"],"f":[6000,8000],"cau":10000,"rip":13000,"tg":["6,000~8,000엔","¥6,000–8,000"],"tp":["전철 490엔","Train ¥490"],"ph":["meter"],"si":1},
+{"id":"tyo-shibuya-sky","c":"ticket","ic":"ticket","n":["시부야 스카이","Shibuya Sky"],"s":["성인","Adult"],"f":[2500,3000],"cau":3500,"rip":4500,"note":["리셀 5,000엔","Resale ¥5,000"],"tg":["2,500~3,000엔","¥2,500–3,000"],"tp":["공식 온라인 예매","Book official online"],"si":1},
+{"id":"tyo-ramen","c":"fruit","ic":"food","n":["라멘 1그릇","Ramen"],"s":["1그릇","Per bowl"],"f":[900,1300],"cau":1600,"rip":2000,"tg":["900~1,300엔","¥900–1,300"],"tp":["식권기 선결제","Ticket machine first"],"si":3,"top":2},
+{"id":"tyo-tamagoyaki","c":"fruit","ic":"food","n":["츠키지 타마고야키 1개","Tsukiji tamagoyaki"],"s":["1개","Per skewer"],"f":[150,300],"cau":400,"rip":550,"tg":["150~300엔","¥150–300"],"tp":["줄 긴 집이 신선","The queue means fresh"],"si":3},
+{"id":"tyo-onigiri","c":"fruit","ic":"food","n":["편의점 오니기리","Convenience onigiri"],"s":["1개","Per piece"],"f":[150,220],"cau":300,"rip":400,"tg":["150~220엔","¥150–220"],"tp":["참치마요 180엔","Tuna mayo about ¥180"],"si":3},
+{"id":"tyo-bento","c":"fruit","ic":"food","n":["편의점 도시락","Convenience bento"],"s":["1개","Per box"],"f":[500,700],"cau":900,"rip":1200,"tg":["500~700엔","¥500–700"],"tp":["저녁 8시 이후 할인","Discounted after 20:00"],"si":3},
+{"id":"tyo-melonpan","c":"fruit","ic":"snack","n":["멜론빵","Melon pan"],"s":["1개","Per piece"],"f":[200,300],"cau":400,"rip":550,"tg":["200~300엔","¥200–300"],"tp":["갓 나온 집","Buy it fresh"],"si":3},
+{"id":"tyo-matcha-ice","c":"fruit","ic":"ice","n":["말차 아이스크림","Matcha ice cream"],"s":["1개","Per cone"],"f":[300,450],"cau":600,"rip":800,"tg":["300~450엔","¥300–450"],"tp":["관광지 600엔","Sightseeing spots ¥600"],"si":3},
+{"id":"tyo-ichiran","c":"dining","ic":"food","n":["이치란 라멘","Ichiran ramen"],"s":["1그릇","Per bowl"],"f":[1000,1300],"cau":1600,"rip":2000,"tg":["1,000~1,300엔","¥1,000–1,300"],"tp":["추가 면 210엔","Extra noodles ¥210"],"si":3},
+{"id":"tyo-izakaya","c":"dining","ic":"bar","n":["이자카야 오토시","Izakaya table charge"],"s":["1인","Per person"],"f":[300,500],"cau":700,"rip":1000,"tg":["300~500엔","¥300–500"],"tp":["앉기 전에 확인","Ask before sitting"],"si":3},
+{"id":"tyo-craftbeer","c":"dining","ic":"beer","n":["크래프트 맥주 1잔","Craft beer"],"s":["300ml","300 ml"],"f":[800,1200],"cau":1500,"rip":1900,"tg":["800~1,200엔","¥800–1,200"],"tp":["하이볼 500엔","Highball about ¥500"],"si":3},
+{"id":"tyo-kabukicho","c":"dining","ic":"bar","n":["가부키초 바 1인","Kabukicho bar"],"s":["2~3잔","2–3 drinks"],"f":[3000,4500],"cau":8000,"rip":20000,"note":["피해 최대 960만엔","Reports up to ¥9.6m"],"tg":["호객 무시","Ignore touts"],"tp":["오토시 값 먼저 질문","Ask about otoshi first"],"si":2,"scam":1,"top":3},
+{"id":"tyo-donpen","c":"gift","ic":"medicine","n":["동전파스 (로이히)","Roihi pain patches"],"s":["78매","78 patches"],"f":[700,1200],"cau":1500,"rip":2000,"tg":["700~1,200엔","¥700–1,200"],"tp":["돈키호테 면세","Tax-free at Don Quijote"],"si":3},
+{"id":"tyo-konjac","c":"gift","ic":"snack","n":["곤약젤리 1팩","Konjac jelly"],"s":["1팩","Per pack"],"f":[100,180],"cau":250,"rip":350,"tg":["100~180엔","¥100–180"],"tp":["기내 반입 가능","Fine in carry-on"],"si":3},
+{"id":"tyo-kitkat","c":"gift","ic":"snack","n":["기타카트 1봉","KitKat"],"s":["1봉","Per bag"],"f":[200,400],"cau":550,"rip":700,"tg":["200~400엔","¥200–400"],"tp":["공항 500엔","Airport ¥500"],"si":3},
+{"id":"tyo-tenugui","c":"gift","ic":"shirt","n":["텐구이 수건","Tenugui towel"],"s":["1장","Each"],"f":[1000,2000],"cau":2800,"rip":3800,"tg":["1,000~2,000엔","¥1,000–2,000"],"tp":["아사쿠사 전문점","Specialty shops in Asakusa"],"si":3},
+{"id":"tyo-donki","c":"gift","ic":"shop","n":["돈키호테 과자 세트","Don Quijote snack set"],"s":["1세트","Per set"],"f":[1000,2000],"cau":2500,"rip":3200,"tg":["1,000~2,000엔","¥1,000–2,000"],"tp":["5,000엔 이상 면세","Tax-free over ¥5,000"],"si":3},
+{"id":"tyo-teamlab","c":"ticket","ic":"ticket","n":["팀랩 입장","teamLab ticket"],"s":["성인","Adult"],"f":[3200,4800],"cau":5500,"rip":7000,"tg":["3,200~4,800엔","¥3,200–4,800"],"tp":["공식 사이트 시간 지정","Timed entry on the official site"],"si":1},
+{"id":"tyo-ghibli","c":"ticket","ic":"museum","n":["지브리 미술관","Ghibli Museum"],"s":["성인","Adult"],"f":[1000,1000],"cau":1500,"rip":3000,"note":["리셀 3,000엔","Resale ¥3,000"],"tg":["정가 1,000엔","¥1,000 fixed"],"tp":["월 10일 발매, 이름 기재","Monthly sale, named ticket"],"si":1,"scam":1},
+{"id":"tyo-disney","c":"ticket","ic":"ticket","n":["도쿄 디즈니 1일권","Tokyo Disney 1-day"],"s":["성인","Adult"],"f":[7900,10900],"cau":12000,"rip":15000,"tg":["7,900~10,900엔","¥7,900–10,900"],"tp":["공식 앱 날짜 지정","Date-specific on the official app"],"si":1}
+]
+}

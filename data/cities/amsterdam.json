@@ -1,0 +1,35 @@
+{
+"id":"amsterdam","slug":"amsterdam","region":"europe","country":["네덜란드","Netherlands"],"countrySlug":"netherlands",
+"name":["암스테르담","Amsterdam"],"cur":"EUR","sym":"€","accent":"#ff9f68","lat":52.3676,"lng":4.9041,
+"warn":["Damrak 기념품점 스트룹와플 €12 — 시장은 €2.5","Damrak charges €12 for a stroopwafel; the market is €2.5"],
+"safety":{"level":"보통","note":["도시는 안전. 지갑이 문제 — 센트럴~Damrak, 레이드세플레인.","The city is safe; wallets are the issue around Centraal and Leidseplein."],
+"methods":[
+{"t":["관광 스트리트 가격","Tourist-street pricing"],"h":["기념품점 3~6배","Souvenir shops 3–6×"],"f":["시장·마트로","Market or supermarket"]},
+{"t":["공항 택시 정액","Airport flat quote"],"h":["“정액 €60”","“Flat €60”"],"f":["기차 €6","Train €6"]}]},
+"offer":{"loc":"Ik kan €%s betalen","rom":"ik kan %s euro betalen","ko":"%s유로면 살게요","en":"I will pay €%s"},
+"phr":[
+{"id":"toomuch","loc":"Dat is te duur","rom":"dat is te duur","ko":"너무 비싸요","en":"Too expensive"},
+{"id":"cheap","loc":"Kan het goedkoper?","rom":"kan het goedkoper","ko":"조금 깎아 주세요","en":"Can it be cheaper?"},
+{"id":"dcc","loc":"Rekent u in euro's, alstublieft","rom":"rekent u in euro's","ko":"유로로 결제해 주세요","en":"Charge me in euros"}],
+"src":[
+{"t":"GVB 요금","d":"2026","u":"https://www.gvb.nl/en"},
+{"t":"스키폴 공항 교통","d":"2026","u":"https://www.schiphol.nl/en/"},
+{"t":"현지 물가 가이드","d":"2026","u":"https://www.hiddenholland.com/amsterdam-tourist-traps/"}],
+"items":[
+{"id":"ams-schiphol","c":"taxi","ic":"taxi","n":["스키폴 → 시내","Schiphol → centre"],"s":["약 17km","17 km"],"f":[45,60],"cau":75,"rip":95,"note":["정액 €100","Flat €100"],"tg":["미터 확인","Check the meter"],"tp":["기차 €6, 15분","Train €6, 15 min"],"si":0,"top":1},
+{"id":"ams-train","c":"taxi","ic":"train","n":["스키폴 기차 → 센트럴","Schiphol train"],"s":["1인, 15분","Per person"],"f":[6,7],"cau":10,"rip":14,"tg":["€6~7","€6–7"],"tp":["자동발권기 카드만","Card-only machines"],"si":0},
+{"id":"ams-stroop","c":"fruit","ic":"snack","n":["스트룹와플 1개","Stroopwafel"],"s":["시장 vs Damrak","Market vs Damrak"],"f":[1.5,3],"cau":5,"rip":7,"note":["Damrak €10–13","Damrak €10–13"],"tg":["시장 2~3","Market 2–3"],"tp":["알버트 카윕 시장","Albert Cuyp market"],"si":1,"top":2},
+{"id":"ams-cheese","c":"fruit","ic":"food","n":["기념품 치즈 1kg","Cheese, 1 kg"],"s":["관광점 vs 치즈상","Tourist shop vs cheesemonger"],"f":[18,30],"cau":35,"rip":45,"tg":["€18~30","€18–30"],"tp":["전문점이 저렴","Cheesemongers are cheaper"],"si":1},
+{"id":"ams-bitterballen","c":"fruit","ic":"food","n":["비터발렌 8개","Bitterballen, 8"],"s":["스낵바","Snack bar"],"f":[8,12],"cau":15,"rip":19,"tg":["€8~12","€8–12"],"tp":["관광지 €14","Tourist spots €14"],"si":1},
+{"id":"ams-herring","c":"fruit","ic":"food","n":["하링 1개","Herring"],"s":["노점","Stall"],"f":[4,6],"cau":8,"rip":11,"tg":["€4~6","€4–6"],"tp":["양파·피클 포함","Onion and pickles included"],"si":1},
+{"id":"ams-pancake","c":"dining","ic":"food","n":["네덜란드 팬케이크","Dutch pancake"],"s":["1장","Per pancake"],"f":[12,18],"cau":22,"rip":28,"tg":["€12~18","€12–18"],"tp":["관광지 €20","Tourist spots €20"],"si":1},
+{"id":"ams-appeltaart","c":"dining","ic":"coffee","n":["애플파이 1조각","Apple pie"],"s":["카페","Cafe"],"f":[6,9],"cau":12,"rip":15,"tg":["€6~9","€6–9"],"tp":["휘핑 포함","Whipped cream included"],"si":1},
+{"id":"ams-bike","c":"ticket","ic":"taxi","n":["자전거 렌트 1일","Bike rental, 1 day"],"s":["1대","Per bike"],"f":[12,20],"cau":26,"rip":34,"tg":["€12~20","€12–20"],"tp":["잠금장치 확인","Check the lock"],"si":1},
+{"id":"ams-canal","c":"ticket","ic":"boat","n":["운하 크루즈 1시간","Canal cruise, 1 h"],"s":["1인","Per person"],"f":[18,25],"cau":32,"rip":40,"tg":["€18~25","€18–25"],"tp":["공식 선착장","Official dock"],"si":1},
+{"id":"ams-vangogh","c":"ticket","ic":"museum","n":["반고흐 미술관","Van Gogh Museum"],"s":["성인","Adult"],"f":[24,24],"cau":32,"rip":42,"tg":["정가 €24","€24 fixed"],"tp":["시간 지정 예약","Timed entry"],"si":1},
+{"id":"ams-annefrank","c":"ticket","ic":"museum","n":["안네 프랑크 하우스","Anne Frank House"],"s":["성인","Adult"],"f":[16,16],"cau":24,"rip":32,"note":["리셀 3배","Resale 3×"],"tg":["정가 €16","€16 fixed"],"tp":["매주 화요일 6주 전 오픈","Tickets six weeks ahead"],"si":1,"scam":1},
+{"id":"ams-rijks","c":"ticket","ic":"museum","n":["국립미술관","Rijksmuseum"],"s":["성인","Adult"],"f":[25,25],"cau":32,"rip":40,"tg":["정가 €25","€25 fixed"],"tp":["온라인 예약","Book online"],"si":1},
+{"id":"ams-tulip","c":"gift","ic":"gift","n":["튤립 구근 20개","Tulip bulbs, 20"],"s":["시장","Market"],"f":[10,20],"cau":28,"rip":36,"tg":["€10~20","€10–20"],"tp":["수출 검역 스탬프","Export stamp needed"],"si":1},
+{"id":"ams-clogs","c":"gift","ic":"gift","n":["나막신 1켤레","Wooden shoes"],"s":["기념품점","Souvenir shop"],"f":[15,30],"cau":40,"rip":52,"tg":["€15~30","€15–30"],"tp":["Damrak 2배","Damrak doubles it"],"si":1}
+]
+}

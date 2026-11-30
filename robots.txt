@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://worldlifepedia.github.io/Scamcheck/sitemap.xml

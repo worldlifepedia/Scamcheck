@@ -1,0 +1,35 @@
+{
+"id":"singapore","slug":"singapore","region":"asia","country":["싱가포르","Singapore"],"countrySlug":"singapore",
+"name":["싱가포르","Singapore"],"cur":"SGD","sym":"S$","accent":"#f78fb3","lat":1.3521,"lng":103.8198,
+"warn":["호커센터는 S$5, 관광지 레스토랑은 S$25 — 같은 치킨라이스","Hawker rice is S$5; a tourist restaurant charges S$25"],
+"safety":{"level":"양호","note":["치안 최상위. 리스크는 관광지 식당 값과 택시 할증.","Very safe. Watch restaurant prices and taxi surcharges."],
+"methods":[
+{"t":["관광지 식당","Tourist restaurant"],"h":["봉사료 10%+세금 9%","10% service plus 9% tax"],"f":["호커센터로","Eat at a hawker centre"]},
+{"t":["택시 할증","Taxi surcharge"],"h":["러시아워·CBD 할증","Peak-hour and CBD surcharges"],"f":["앱 요금 확인","Check the app price"]}]},
+"offer":{"loc":"S$%s can?","rom":"S$%s can?","ko":"%s달러면 살게요","en":"I will pay S$%s"},
+"phr":[
+{"id":"toomuch","loc":"Too expensive","rom":"too expensive","ko":"너무 비싸요","en":"Too expensive"},
+{"id":"cheap","loc":"Can cheaper?","rom":"can cheaper?","ko":"조금 깎아 주세요","en":"Can you lower it?"},
+{"id":"dcc","loc":"Charge in Singapore dollars, please","rom":"","ko":"싱가포르달러로 결제해 주세요","en":"Charge me in SGD"}],
+"src":[
+{"t":"LTA 택시 요금","d":"2026","u":"https://www.lta.gov.sg/content/ltagov/en/getting_around/taxis_private_hire_cars/taxi_fares.html"},
+{"t":"Numbeo 싱가포르","d":"2026.11","u":"https://www.numbeo.com/cost-of-living/in/Singapore"},
+{"t":"Visit Singapore","d":"2026","u":"https://www.visitsingapore.com/"}],
+"items":[
+{"id":"sin-changi","c":"taxi","ic":"taxi","n":["창이공항 → 시내","Changi → city"],"s":["약 20km","20 km"],"f":[25,40],"cau":50,"rip":70,"note":["정액 70 요구","Flat 70 asks"],"tg":["미터+할증","Meter plus surcharge"],"tp":["공항 할증 S$8 포함","Includes S$8 airport fee"],"ph":["toomuch"],"si":0,"top":1},
+{"id":"sin-chickenrice","c":"fruit","ic":"food","n":["치킨라이스","Chicken rice"],"s":["호커센터","Hawker centre"],"f":[4,8],"cau":12,"rip":18,"tg":["S$4~8","S$4–8"],"tp":["관광지 20","Tourist spots 20"],"si":1,"top":2},
+{"id":"sin-laksa","c":"fruit","ic":"food","n":["락사","Laksa"],"s":["호커센터","Hawker centre"],"f":[5,9],"cau":14,"rip":20,"tg":["S$5~9","S$5–9"],"tp":["차이나타운 8","Chinatown 8"],"si":1},
+{"id":"sin-chilicrab","c":"fruit","ic":"food","n":["칠리크랩 1kg","Chili crab, 1 kg"],"s":["시푸드 레스토랑","Seafood restaurant"],"f":[80,120],"cau":150,"rip":200,"tg":["1kg S$80~120","S$80–120/kg"],"tp":["무게 먼저 확인","Confirm weight"],"si":1},
+{"id":"sin-kaya","c":"dining","ic":"coffee","n":["카야 토스트 세트","Kaya toast set"],"s":["카페","Cafe"],"f":[5,8],"cau":11,"rip":15,"tg":["S$5~8","S$5–8"],"tp":["커피+반숙란 포함","Includes coffee and eggs"],"si":1},
+{"id":"sin-teh","c":"dining","ic":"tea","n":["테 타릭","Teh tarik"],"s":["호커센터","Hawker centre"],"f":[2,4],"cau":6,"rip":9,"tg":["S$2~4","S$2–4"],"tp":["코피 1.5","Kopi about 1.5"],"si":1},
+{"id":"sin-bkt","c":"dining","ic":"food","n":["바쿠테","Bak kut teh"],"s":["1인","Per person"],"f":[8,15],"cau":20,"rip":28,"tg":["S$8~15","S$8–15"],"tp":["리필 무료인 집","Free refills often"],"si":1},
+{"id":"sin-sling","c":"dining","ic":"bar","n":["싱가포르 슬링","Singapore Sling"],"s":["라플스 호텔","Raffles"],"f":[39,39],"cau":45,"rip":55,"tg":["정가 S$39","S$39 fixed"],"tp":["바에서 주문","Order at the bar"],"si":1},
+{"id":"sin-twg","c":"gift","ic":"tea","n":["TWG 티 50g","TWG tea 50 g"],"s":["1캔","Per tin"],"f":[20,40],"cau":55,"rip":70,"tg":["S$20~40","S$20–40"],"tp":["공항 면세","Tax-free at the airport"],"si":1},
+{"id":"sin-bakkwa","c":"gift","ic":"food","n":["바쿠와 500g","Bak kwa 500 g"],"s":["1팩","Per pack"],"f":[30,50],"cau":65,"rip":85,"tg":["S$30~50","S$30–50"],"tp":["명절엔 줄","Queues at festivals"],"si":1},
+{"id":"sin-mbs","c":"ticket","ic":"ticket","n":["마리나베이샌즈 전망대","MBS SkyPark"],"s":["성인","Adult"],"f":[32,32],"cau":40,"rip":50,"tg":["정가 S$32","S$32 fixed"],"tp":["공식 사이트 예약","Book official"],"si":1},
+{"id":"sin-gardens","c":"ticket","ic":"temple","n":["가든스 바이 더 베이","Gardens by the Bay"],"s":["온실 2곳","Two conservatories"],"f":[32,32],"cau":40,"rip":50,"tg":["정가 S$32","S$32 fixed"],"tp":["야간 라이트쇼 무료","Night show is free"],"si":1},
+{"id":"sin-cablecar","c":"ticket","ic":"boat","n":["센토사 케이블카","Sentosa cable car"],"s":["왕복","Round trip"],"f":[35,35],"cau":45,"rip":55,"tg":["정가 S$35","S$35 fixed"],"tp":["스카이패스 포함","Sky pass included"],"si":1},
+{"id":"sin-uss","c":"ticket","ic":"ticket","n":["유니버설 스튜디오","Universal Studios"],"s":["성인 1일","Adult 1 day"],"f":[83,83],"cau":95,"rip":120,"tg":["정가 S$83","S$83 fixed"],"tp":["공식 앱 날짜 지정","Date-specific on the app"],"si":1},
+{"id":"sin-massage","c":"ticket","ic":"massage","n":["마사지 60분","Massage, 60 min"],"s":["시내","City"],"f":[80,150],"cau":190,"rip":250,"tg":["S$80~150","S$80–150"],"tp":["팁 별도","Tip extra"],"si":1}
+]
+}

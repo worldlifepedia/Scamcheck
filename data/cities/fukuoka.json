@@ -1,0 +1,45 @@
+{
+"id":"fukuoka","slug":"fukuoka","region":"asia","country":["일본","Japan"],"countrySlug":"japan",
+"name":["후쿠오카","Fukuoka"],"cur":"JPY","sym":"¥","accent":"#ef6c6c","lat":33.5904,"lng":130.4017,
+"warn":["야타이엔 값이 붙어 있지 않다 — 주문 전에 전부 물어라","Yatai stalls often have no prices — ask before ordering"],
+"safety":{"level":"양호","note":["치안은 좋다. 리스크는 야타이 계산과 심야 택시 정도.","Very safe. The risks are yatai bills and late-night taxis."],
+"methods":[
+{"t":["야타이 오토시","Yatai table charge"],"h":["앉으면 자동 안주·좌석비","A seating charge appears on the bill"],"f":["“오토시 있나요?” 먼저","Ask about otoshi first"]},
+{"t":["택시 정액 요구","Flat taxi quote"],"h":["공항에서 5,000엔 요구","Asks ¥5,000 from the airport"],"f":["미터만, 1,500~2,400엔","Meter only, ¥1,500–2,400"]},
+{"t":["관광지 식당","Tourist restaurant"],"h":["하카타역 앞 2배 가격","Double prices by Hakata Station"],"f":["한 블록 안쪽","One block away"]}]},
+"offer":{"loc":"%s円でいいですか","rom":"%s en de ii desu ka","ko":"%s엔이면 살게요","en":"I will pay %s yen"},
+"phr":[
+{"id":"meter","loc":"メーターを使ってください","rom":"mētā o tsukatte kudasai","ko":"미터기 켜 주세요","en":"Please use the meter"},
+{"id":"toomuch","loc":"高すぎます","rom":"taka sugimasu","ko":"너무 비싸요","en":"That is too expensive"},
+{"id":"cheap","loc":"安くできますか","rom":"yasuku dekimasu ka","ko":"조금 깎아 주세요","en":"Can you lower it?"},
+{"id":"howmuch","loc":"いくらですか","rom":"ikura desu ka","ko":"얼마예요?","en":"How much?"},
+{"id":"dcc","loc":"日本円でお願いします","rom":"nihon-en de onegaishimasu","ko":"엔화(현지 통화)로 결제해 주세요","en":"Charge me in yen"},
+{"id":"no","loc":"大丈夫です","rom":"daijōbu desu","ko":"괜찮습니다","en":"No, thank you"}],
+"src":[
+{"t":"후쿠야마 택시협회 요금","d":"2026.07.01","u":"https://www.taxi-fukcty.or.jp/charge/"},
+{"t":"후쿠오카 공항 2026","d":"2026.10","u":"https://www.airporttransferportal.com/airport-guides/fuk"},
+{"t":"공항→하카타·텐진","d":"2026.10.07","u":"https://nexttripnotes.com/en/guides/fukuoka-airport-hakata-tenjin/"},
+{"t":"Numbeo 후쿠오카","d":"2026.11","u":"https://www.numbeo.com/cost-of-living/in/Fukuoka"}],
+"items":[
+{"id":"fuk-airport-hakata","c":"taxi","ic":"taxi","n":["공항 → 하카타역","Airport → Hakata Station"],"s":["약 5km, 10~15분","5 km, 10–15 min"],"f":[1500,2000],"cau":2600,"rip":3500,"note":["정액 5,000엔 요구","¥5,000 flat asks"],"tg":["미터 1,500~2,000","Meter 1,500–2,000"],"tp":["22시~5시 20% 할증","20% surcharge 22:00–05:00"],"ph":["meter"],"si":0,"top":1},
+{"id":"fuk-airport-tenjin","c":"taxi","ic":"taxi","n":["공항 → 텐진","Airport → Tenjin"],"s":["약 7km","7 km"],"f":[2400,2900],"cau":3500,"rip":4500,"tg":["2,400~2,900엔","¥2,400–2,900"],"tp":["지하철 260엔이면 5분","Subway is ¥260 and 5 min"],"ph":["meter"],"si":0},
+{"id":"fuk-subway","c":"taxi","ic":"train","n":["공항 지하철 → 하카타","Airport subway → Hakata"],"s":["1인, 5분","Per person"],"f":[260,260],"cau":350,"rip":500,"tg":["정가 260엔","¥260 fixed"],"tp":["국제선은 셔틀버스로 국내선 이동","International terminal: shuttle to domestic"],"si":0},
+{"id":"fuk-dazaifu","c":"taxi","ic":"taxi","n":["시내 → 다자이후","City → Dazaifu"],"s":["약 20km","20 km"],"f":[3500,5000],"cau":6000,"rip":8000,"tg":["3,500~5,000엔","¥3,500–5,000"],"tp":["전철 600엔","Train about ¥600"],"si":3},
+{"id":"fuk-yatai-ramen","c":"fruit","ic":"food","n":["야타이 라멘","Yatai ramen"],"s":["1그릇","Per bowl"],"f":[900,1200],"cau":1500,"rip":2000,"tg":["900~1,200엔","¥900–1,200"],"tp":["값 붙은 야타이를 골라라","Pick a stall with prices posted"],"si":2,"top":2},
+{"id":"fuk-yatai-oden","c":"fruit","ic":"food","n":["야타이 오뎅 1개","Yatai oden skewer"],"s":["1개","Per skewer"],"f":[200,400],"cau":500,"rip":700,"tg":["200~400엔","¥200–400"],"tp":["개수 세어 계산서 확인","Count skewers against the bill"],"si":2},
+{"id":"fuk-mentaiko","c":"fruit","ic":"food","n":["명란 1팩","Mentaiko pack"],"s":["100~150g","100–150 g"],"f":[500,1000],"cau":1400,"rip":1800,"tg":["500~1,000엔","¥500–1,000"],"tp":["하카타역 이치반가이","Hakata Station Ichibangai"],"si":2},
+{"id":"fuk-torimon","c":"fruit","ic":"snack","n":["토리몬 1개","Torimon"],"s":["하카타 명과","Hakata sweet"],"f":[150,220],"cau":280,"rip":350,"tg":["150~220엔","¥150–220"],"tp":["공항 250엔","Airport ¥250"],"si":2},
+{"id":"fuk-strawberry","c":"fruit","ic":"fruit","n":["딸기 1팩","Strawberries, 1 pack"],"s":["마트·시장","Mart"],"f":[500,900],"cau":1200,"rip":1600,"tg":["500~900엔","¥500–900"],"tp":["아마오 1팩 900엔","Amaou about ¥900"],"si":3},
+{"id":"fuk-matcha","c":"dining","ic":"coffee","n":["말차 라떼","Matcha latte"],"s":["카페","Cafe"],"f":[500,650],"cau":800,"rip":1000,"tg":["500~650엔","¥500–650"],"tp":["야메차 전문점이 진하다","Specialty tea shops are stronger"],"si":3},
+{"id":"fuk-ramen","c":"dining","ic":"food","n":["하카타 라멘 (체인)","Hakata ramen"],"s":["1그릇","Per bowl"],"f":[900,1100],"cau":1400,"rip":1800,"tg":["900~1,100엔","¥900–1,100"],"tp":["카에다마 150엔","Extra noodles about ¥150"],"si":3},
+{"id":"fuk-bar","c":"dining","ic":"beer","n":["텐진 바 1잔","Tenjin bar drink"],"s":["1잔","Per drink"],"f":[800,1400],"cau":1800,"rip":2500,"tg":["800~1,400엔","¥800–1,400"],"tp":["차지 있는 바 확인","Check for a table charge"],"si":3},
+{"id":"fuk-hakatadoll","c":"gift","ic":"gift","n":["하카타 인형","Hakata doll"],"s":["소형","Small"],"f":[2000,5000],"cau":7000,"rip":10000,"tg":["2,000~5,000엔","¥2,000–5,000"],"tp":["하카타역 앞 공방","Workshops near Hakata Station"],"si":3},
+{"id":"fuk-hakataori","c":"gift","ic":"shirt","n":["하카타 직물 소품","Hakata-ori accessory"],"s":["1개","Each"],"f":[1500,4000],"cau":5500,"rip":8000,"tg":["1,500~4,000엔","¥1,500–4,000"],"tp":["천 조각이면 1,000엔","Fabric scraps from ¥1,000"],"si":3},
+{"id":"fuk-ume","c":"gift","ic":"food","n":["우메보시 1팩","Umeboshi pack"],"s":["마트","Mart"],"f":[400,800],"cau":1100,"rip":1500,"tg":["400~800엔","¥400–800"],"tp":["기내 반입 가능","Fine in carry-on"],"si":3},
+{"id":"fuk-tower","c":"ticket","ic":"ticket","n":["후쿠오카 타워","Fukuoka Tower"],"s":["1인","Per person"],"f":[800,800],"cau":1000,"rip":1300,"tg":["정가 800엔","¥800"],"tp":["야경 시간대 추천","Go for the night view"],"si":3},
+{"id":"fuk-ohori","c":"ticket","ic":"boat","n":["오호리 공원 보트","Ohori Park boat"],"s":["30분","30 min"],"f":[1000,1500],"cau":2000,"rip":2600,"tg":["1,000~1,500엔","¥1,000–1,500"],"tp":["현장 발권","Buy on site"],"si":3},
+{"id":"fuk-massage","c":"ticket","ic":"massage","n":["마사지 60분","Massage, 60 min"],"s":["텐진","Tenjin"],"f":[4000,7000],"cau":9000,"rip":12000,"tg":["4,000~7,000엔","¥4,000–7,000"],"tp":["한국어 안내 있는 곳도","Some places speak Korean"],"si":3},
+{"id":"fuk-yatai-otoshi","c":"dining","ic":"bar","n":["야타이 좌석비(오토시)","Yatai seating charge"],"s":["1인","Per person"],"f":[300,500],"cau":700,"rip":1000,"note":["메뉴에 없이 붙는다","Added without a menu line"],"tg":["먼저 물어라","Ask first"],"tp":["앉기 전에 “오토시 있나요?”","Ask before sitting"],"si":2,"scam":1},
+{"id":"fuk-yatai-cash","c":"dining","ic":"bar","n":["야타이 계산","Yatai bill"],"s":["2인 3~4잔","2 people"],"f":[3000,5000],"cau":7000,"rip":10000,"note":["항목 없이 총액만 부름","A lump sum with no item list"],"tg":["항목별 확인","Check each item"],"tp":["현금만 받는 곳 많다","Many are cash only"],"si":2,"scam":1}
+]
+}

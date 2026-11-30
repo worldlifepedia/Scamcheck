@@ -1,0 +1,38 @@
+{
+"id":"delhi","slug":"delhi","region":"asia","country":["인도","India"],"countrySlug":"india",
+"name":["델리·아그라","Delhi & Agra"],"cur":"INR","sym":"₹","accent":"#f4a261","lat":28.6139,"lng":77.209,
+"warn":["“Tourist Office” 사칭 여행사가 가장 큰 함정 — 정부 사무소는 무료 상담만","Fake “tourist offices” are the biggest trap — government offices only advise, free"],
+"safety":{"level":"주의","note":["호객·바가지가 많다. 여성 여행자는 시선·접근이 잦아 밤 이동 주의.","Heavy touting. Women get frequent attention; take care at night."],
+"methods":[
+{"t":["가짜 관광안내소","Fake tourist office"],"h":["콘노트 플레이스에서 고가 투어 판매","Sells costly tours in Connaught Place"],"f":["정부 사무소는 무료","Government offices are free"]},
+{"t":["투크투크 미터 거부","Tuk-tuk meter refusal"],"h":["정액 500 요구","Asks a flat 500"],"f":["우버·올라","Uber or Ola"]},
+{"t":["“호텔 문 닫았다”","“Hotel is closed”"],"h":["다른 호텔로 유도","Diverts to another hotel"],"f":["예약 확인서 보여주기","Show your booking"]}]},
+"offer":{"loc":"%s rupaye mein lunga","rom":"%s rupaye mein lunga","ko":"%s루피면 살게요","en":"I will pay %s rupees"},
+"phr":[
+{"id":"meter","loc":"मीटर से चलिए","rom":"meter se chaliye","ko":"미터기로 가 주세요","en":"Please use the meter"},
+{"id":"toomuch","loc":"बहुत महंगा है","rom":"bahut mehanga hai","ko":"너무 비싸요","en":"Too expensive"},
+{"id":"cheap","loc":"कम कर दीजिए","rom":"kam kar dijiye","ko":"조금 깎아 주세요","en":"Lower it a little"},
+{"id":"dcc","loc":"रुपये में काटिए","rom":"rupaye mein kaatiye","ko":"루피로 결제해 주세요","en":"Charge me in rupees"}],
+"src":[
+{"t":"델리 공항 프리페이드 택시","d":"2026.10","u":"https://afteryouland.com/delhi/"},
+{"t":"타지마할 공식 요금","d":"2026.10.15","u":"https://www.tajmahal.gov.in/ticketing.aspx"},
+{"t":"Numbeo 델리","d":"2026.11","u":"https://www.numbeo.com/cost-of-living/in/New-Delhi"}],
+"items":[
+{"id":"del-airport","c":"taxi","ic":"taxi","n":["공항 → 콘노트 플레이스","Airport → Connaught Place"],"s":["프리페이드","Prepaid"],"f":[470,545],"cau":700,"rip":900,"note":["호객 1,000+","Touts 1,000+"],"tg":["영수증 정액","Printed fixed fare"],"tp":["경찰 감독 카운터","Police-supervised counter"],"si":0,"top":1},
+{"id":"del-metro","c":"taxi","ic":"train","n":["공항 메트로 → 뉴델리역","Airport Express"],"s":["1인, 25분","Per person"],"f":[60,80],"cau":110,"rip":150,"tg":["60~80","60–80"],"tp":["T3 지하","T3 basement"],"si":0},
+{"id":"del-tuktuk","c":"taxi","ic":"taxi","n":["투크투크 5km","Tuk-tuk, 5 km"],"s":["1대","Per ride"],"f":[100,200],"cau":300,"rip":450,"tg":["100~200","100–200"],"tp":["미터 또는 앱","Meter or app"],"si":0},
+{"id":"del-thali","c":"fruit","ic":"food","n":["탈리 1접시","Thali"],"s":["로컬 식당","Local restaurant"],"f":[150,300],"cau":400,"rip":550,"tg":["150~300","150–300"],"tp":["관광지 400","Tourist spots 400"],"si":2,"top":2},
+{"id":"del-chai","c":"fruit","ic":"tea","n":["차이 1잔","Chai"],"s":["노점","Stall"],"f":[10,20],"cau":30,"rip":45,"tg":["10~20","10–20"],"tp":["관광지 30","Tourist spots 30"],"si":2},
+{"id":"del-samosa","c":"fruit","ic":"snack","n":["사모사 1개","Samosa"],"s":["노점","Stall"],"f":[20,30],"cau":45,"rip":65,"tg":["20~30","20–30"],"tp":["갓 튀긴 집","Fresh-fried"],"si":2},
+{"id":"del-mango","c":"fruit","ic":"fruit","n":["망고 1kg","Mango, 1 kg"],"s":["시장","Market"],"f":[80,150],"cau":200,"rip":300,"tg":["1kg 80~150","80–150/kg"],"tp":["5~7월 제철","Season May–Jul"],"si":2},
+{"id":"del-water","c":"mart","ic":"water","n":["생수 1L","Water 1 L"],"s":["마트","Store"],"f":[20,30],"cau":45,"rip":65,"tg":["20~30","20–30"],"tp":["뚜껑 봉인 확인","Check the seal"],"si":0},
+{"id":"del-taj","c":"ticket","ic":"temple","n":["타지마할 입장","Taj Mahal"],"s":["외국인, 본묘 +200","Foreign, mausoleum +200"],"f":[1100,1100],"cau":1400,"rip":1900,"note":["리셀·가이드 사칭","Resale and fake guides"],"tg":["정가 1,100","1,100 fixed"],"tp":["금요일 휴무","Closed Fridays"],"si":1,"scam":1,"top":3},
+{"id":"del-agrafort","c":"ticket","ic":"museum","n":["아그라성 입장","Agra Fort"],"s":["외국인","Foreign adult"],"f":[650,650],"cau":800,"rip":1000,"tg":["정가 650","650 fixed"],"tp":["타지와 같은 날 가능","Same-day with Taj"],"si":1},
+{"id":"del-touroffice","c":"ticket","ic":"alert","n":["‘Tourist Office’ 투어","“Tourist office” tour"],"s":["콘노트 플레이스","Connaught Place"],"f":[1000,3000],"cau":4000,"rip":6000,"note":["정부 사무소는 투어 판매 안 함","Government offices do not sell tours"],"tg":["사칭 주의","Name-check it"],"tp":["공식 관광청에서 확인","Verify at the official tourist board"],"si":0,"scam":1},
+{"id":"del-scarf","c":"gift","ic":"shirt","n":["면 스카프","Cotton scarf"],"s":["시장","Market"],"f":[300,800],"cau":1100,"rip":1500,"tg":["300~800","300–800"],"tp":["부른 값의 40%부터","Open at 40%"],"si":2},
+{"id":"del-spice","c":"gift","ic":"spice","n":["향신료 100g","Spices 100 g"],"s":["스파이스 마켓","Spice market"],"f":[50,150],"cau":200,"rip":280,"tg":["100g 50~150","50–150"],"tp":["무게 확인","Watch the scale"],"si":2},
+{"id":"del-massage","c":"ticket","ic":"massage","n":["아유르베다 마사지 60분","Ayurvedic massage"],"s":["1인","Per person"],"f":[800,1500],"cau":1900,"rip":2500,"tg":["800~1,500","800–1,500"],"tp":["여성 테라피스트 요청 가능","Request a female therapist"],"si":2},
+{"id":"del-uber","c":"taxi","ic":"taxi","n":["우버 10km","Uber, 10 km"],"s":["1대","Per car"],"f":[150,300],"cau":380,"rip":500,"tg":["150~300","150–300"],"tp":["올라와 비교","Compare Ola"],"si":0},
+{"id":"del-aksHardham","c":"ticket","ic":"temple","n":["악샤르담 사원","Akshardham"],"s":["무료, 보안검색","Free entry"],"f":[1,1],"cau":2,"rip":3,"tg":["무료","Free"],"tp":["전자기기 반입 금지","No electronics"],"si":2}
+]
+}

@@ -1,0 +1,37 @@
+{
+"id":"istanbul","slug":"istanbul","region":"europe","country":["튀르키예","Türkiye"],"countrySlug":"turkiye",
+"name":["이스탄불","Istanbul"],"cur":"TRY","sym":"₺","accent":"#4dd6c1","lat":41.0082,"lng":28.9784,
+"warn":["로쿰은 ‘100g 가격’으로 부른다 — kg로 물어라","Lokum is quoted per 100 g — ask for the kilo price"],
+"safety":{"level":"보통","note":["T1 트램과 바자르 좁은 골목이 주 무대. 폭력은 드물다.","Tram T1 and bazaar alleys are the main stage. Violence is rare."],
+"methods":[
+{"t":["T1 트램 밀치기","Tram T1 push"],"h":["문 열 때 밀고 지갑","Push at the doors"],"f":["문에서 떨어져","Stay off the doors"]},
+{"t":["구두닦이 브러시","Shoe-shine brush"],"h":["떨어뜨린 붓 주우면 유료","Pick up the dropped brush, pay"],"f":["줍지 말고 지나가기","Walk on"]},
+{"t":["바자르 압박","Bazaar crush"],"h":["좁은 골목 인파 압박","Crowd pressure in alleys"],"f":["지퍼 앞으로","Zip in front"]}]},
+"offer":{"loc":"%s lira olur mu?","rom":"%s lira olur mu","ko":"%s리라면 살게요","en":"Would %s lira work?"},
+"phr":[
+{"id":"meter","loc":"Taksimetreyi açın lütfen","rom":"taksimetreyi açın lütfen","ko":"미터기 켜 주세요","en":"Please turn on the meter"},
+{"id":"toomuch","loc":"Çok pahalı","rom":"çok pahalı","ko":"너무 비싸요","en":"Too expensive"},
+{"id":"cheap","loc":"İndirim yapar mısınız?","rom":"indirim yapar mısınız","ko":"조금 깎아 주세요","en":"Can you discount?"},
+{"id":"dcc","loc":"Lütfen Türk lirası olarak çekin","rom":"lütfen Türk lirası olarak çekin","ko":"리라로 결제해 주세요","en":"Charge me in lira"}],
+"src":[
+{"t":"이스탄불시 택시 요금","d":"2026.07","u":"https://calculatetaxifare.com/taxi/istanbul/"},
+{"t":"보스포루스 시립 페리","d":"2026.10","u":"https://nomadistanbul.com/kb/bosphorus-cruise/"},
+{"t":"이스탄불 물가 2026","d":"2026.11","u":"https://sini.istanbul/guides/istanbul-food-prices-guide"}],
+"items":[
+{"id":"ist-airport","c":"taxi","ic":"taxi","n":["IST → 술탄아흐메트","IST → Sultanahmet"],"s":["약 50km","50 km"],"f":[2000,2800],"cau":3300,"rip":4500,"note":["정액 4,000+","Flat 4,000+"],"tg":["71.94 시작","71.94 flag fall"],"tp":["심야 할증 없음","No night surcharge"],"si":0,"top":1},
+{"id":"ist-havaist","c":"taxi","ic":"bus","n":["하바이스트 공항버스","Havaist airport bus"],"s":["1인","Per person"],"f":[150,250],"cau":320,"rip":420,"tg":["150~250","150–250"],"tp":["술탄아흐메트행","To Sultanahmet"],"si":0},
+{"id":"ist-lokum","c":"fruit","ic":"food","n":["터키쉬 딜라이트 1kg","Turkish delight, 1 kg"],"s":["그랜드바자르","Grand Bazaar"],"f":[400,700],"cau":900,"rip":1500,"note":["100g 단위 트릭","Per-100g trick"],"tg":["kg로 물어라","Ask per kilo"],"tp":["시식 후 100g 계산서","Taste, then per-100g bill"],"si":1,"top":2},
+{"id":"ist-pistachio","c":"fruit","ic":"food","n":["안테프 피스타치오 1kg","Antep pistachio, 1 kg"],"s":["스파이스 바자르","Spice Bazaar"],"f":[900,1200],"cau":1500,"rip":1800,"tg":["900~1,200","900–1,200"],"tp":["벌크로 사라","Buy in bulk"],"si":1},
+{"id":"ist-simit","c":"fruit","ic":"food","n":["시미트 1개","Simit"],"s":["노점","Stalls"],"f":[10,20],"cau":30,"rip":45,"tg":["10~20","10–20"],"tp":["관광지 30","Tourist spots 30"],"si":1},
+{"id":"ist-kebab","c":"fruit","ic":"food","n":["케밥 1인","Kebab"],"s":["로컬 식당","Local shop"],"f":[200,350],"cau":450,"rip":600,"tg":["200~350","200–350"],"tp":["광장 뷰 2배","Square views double"],"si":1},
+{"id":"ist-ayran","c":"fruit","ic":"water","n":["아이란 1잔","Ayran"],"s":["식당·마트","Shop"],"f":[15,30],"cau":45,"rip":60,"tg":["15~30","15–30"],"tp":["마트 15","Store 15"],"si":1},
+{"id":"ist-tea","c":"dining","ic":"coffee","n":["차 1잔","Çay"],"s":["동네 차집","Local tea house"],"f":[20,35],"cau":50,"rip":70,"tg":["20~35","20–35"],"tp":["해안 60","Waterfront 60"],"si":1},
+{"id":"ist-esnaf","c":"dining","ic":"food","n":["에스나프 점심","Esnaf lunch"],"s":["수프+메인","Soup plus main"],"f":[300,650],"cau":900,"rip":1200,"tg":["300~650","300–650"],"tp":["블루모스크 뷰 2배","Blue Mosque view doubles"],"si":1},
+{"id":"ist-baklava","c":"dining","ic":"snack","n":["바클라바 1kg","Baklava, 1 kg"],"s":["카라쾨이","Karaköy"],"f":[500,900],"cau":1200,"rip":1600,"tg":["500~900","500–900"],"tp":["무게로 판다","Sold by weight"],"si":1},
+{"id":"ist-bosphorus","c":"ticket","ic":"boat","n":["보스포루스 크루즈","Bosphorus cruise"],"s":["2시간","2 h"],"f":[340,640],"cau":900,"rip":1500,"note":["디너 €55+","Dinner cruise €55+"],"tg":["시립 페리","City ferry"],"tp":["Şehir Hatları 14:40","City ferry 14:40"],"si":1},
+{"id":"ist-hagia","c":"ticket","ic":"temple","n":["아야 소피아 입장","Hagia Sophia"],"s":["외국인","Foreign visitor"],"f":[1400,1400],"cau":1800,"rip":2500,"tg":["정가 1,400","1,400 fixed"],"tp":["공식 매표소","Official ticket office"],"si":1},
+{"id":"ist-basilica","c":"ticket","ic":"temple","n":["지하 궁전","Basilica Cistern"],"s":["외국인","Foreign visitor"],"f":[1300,1300],"cau":1700,"rip":2200,"tg":["정가 1,300","1,300 fixed"],"tp":["온라인 예약","Book online"],"si":1},
+{"id":"ist-spice","c":"gift","ic":"spice","n":["향신료 100g","Spices 100 g"],"s":["스파이스 바자르","Spice Bazaar"],"f":[40,100],"cau":140,"rip":200,"tg":["100g 40~100","40–100"],"tp":["무게 확인","Watch the scale"],"si":1},
+{"id":"ist-carpet","c":"gift","ic":"gift","n":["카펫 1장","Carpet"],"s":["1장","Each"],"f":[3000,10000],"cau":15000,"rip":22000,"note":["“차 한 잔” 상담 함정","“Tea” sales trap"],"tg":["공식 상점","Licensed shops"],"tp":["충동 구매 금지","Never buy on impulse"],"si":1,"scam":1}
+]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ScamCheck — 여행지 정상 가격",
+  "short_name": "ScamCheck",
+  "description": "28개 도시 1,400개 품목의 2026 정상 시세와 바가지 판정, 현지어 대응 문장.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F6F8",
+  "theme_color": "#FFFFFF",
+  "lang": "ko",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

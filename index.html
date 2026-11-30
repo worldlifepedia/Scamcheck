@@ -1,92 +1,139 @@
 <!DOCTYPE html>
-<html lang="ko" data-theme="auto">
+<html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0a0c10">
-<title>ScamCheck — Real Street Prices & Scam Alerts</title>
-<meta name="description" content="ScamCheck — 18개 도시 실제 정상가·바가지 기준·소매치기 수법. 숫자만 넣으면 3초 판정.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230a0c10'/%3E%3Cpath d='M32 10l16 7v13c0 10-6.8 17.6-16 21-9.2-3.4-16-11-16-21V17l16-7z' fill='none' stroke='%23f5a524' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M24 33l6 6 11-12' fill='none' stroke='%23f5a524' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css?v=1.0.2">
+<meta name="theme-color" content="#ffffff">
+<title>ScamCheck — 여행지 정상 가격, 3초 판정</title>
+<meta name="description" content="28개 도시 1,500개 품목의 2026 정상 시세. 공항 택시부터 바나나·망고·로띠, 마트 생필품, 기념품까지. 부른 값이 정상인지 바로 판정하고 현지어로 말하세요.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon.svg">
+<link rel="stylesheet" href="styles.css?v=2.0.0">
 </head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-  <symbol id="i-taxi" viewBox="0 0 24 24"><path d="M5 16v-3l2-5h10l2 5v3M5 16h14M7 16v2M17 16v2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="13" r="1" fill="currentColor"/><circle cx="16" cy="13" r="1" fill="currentColor"/><path d="M8 8h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
-  <symbol id="i-boat" viewBox="0 0 24 24"><path d="M4 16h16l-2.5 3H6.5L4 16Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M7 16V9h10v7M12 9V5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
-  <symbol id="i-temple" viewBox="0 0 24 24"><path d="M12 3 4 8h16L12 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M6 8v9M18 8v9M10 8v9M14 8v9M4 20h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
-  <symbol id="i-food" viewBox="0 0 24 24"><path d="M4 11h16a8 8 0 0 1-16 0Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M3 20h18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M8 7c0-1 1-1.5 1-2.5M12 7c0-1 1-1.5 1-2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
-  <symbol id="i-market" viewBox="0 0 24 24"><path d="M4 9h16l-1 11H5L4 9Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M4 9 6 4h12l2 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 13v3M15 13v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
-  <symbol id="i-bar" viewBox="0 0 24 24"><path d="M5 4h14l-7 8-7-8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 12v8M8 20h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
-  <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M4 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4V8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 8v8" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 3"/></symbol>
-  <symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M5 10h14M9 20l2-4M15 20l-2-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="9" cy="13" r="1" fill="currentColor"/><circle cx="15" cy="13" r="1" fill="currentColor"/></symbol>
-  <symbol id="i-museum" viewBox="0 0 24 24"><path d="M12 3 3 8h18L12 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M6 8v10M10 8v10M14 8v10M18 8v10M3 20h18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
-  <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M5 8h11v6a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M16 9h2a2.5 2.5 0 0 1 0 5h-2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 21h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
-  <symbol id="i-ice" viewBox="0 0 24 24"><path d="M6 10h12l-1.2 8.5a2 2 0 0 1-2 1.5H9.2a2 2 0 0 1-2-1.5L6 10Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 10V7a3 3 0 0 1 6 0v3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 3v1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-  <symbol id="i-beer" viewBox="0 0 24 24"><path d="M6 8h11v11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M17 10h2a2 2 0 0 1 0 5h-2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M6 8a6 6 0 0 1 11 0" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
-  <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 6l1.5-2h5L16 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
-  <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M14.5 9.5c-.6-.8-1.5-1.2-2.5-1.2-1.5 0-2.5.7-2.5 1.8 0 1 .8 1.5 2.4 1.9 1.7.4 2.6.9 2.6 2 0 1.1-1 1.9-2.6 1.9-1.1 0-2.1-.4-2.7-1.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
-  <symbol id="i-massage" viewBox="0 0 24 24"><circle cx="8" cy="7" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 20c0-4 2-6.5 5-6.5s5 2.5 5 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M15 11c2.2.6 3.5 2.4 3.5 4.6V20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
-  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.2-2.9 7.4-7 9-4.1-1.6-7-4.8-7-9V6l7-3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2.8 20h18.4L12 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 9v5M12 17v.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+<symbol id="i-taxi" viewBox="0 0 24 24"><path d="M5 16v-3l2-5h10l2 5v3M5 16h14M7 16v2M17 16v2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8.5" cy="13" r="1" fill="currentColor"/><circle cx="15.5" cy="13" r="1" fill="currentColor"/><path d="M9 8h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-bus" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 11h16M7 21v-2M17 21v-2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="14" r="1" fill="currentColor"/><circle cx="16" cy="14" r="1" fill="currentColor"/></symbol>
+<symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M5 10h14M9 20l2-4M15 20l-2-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="9" cy="13" r="1" fill="currentColor"/><circle cx="15" cy="13" r="1" fill="currentColor"/></symbol>
+<symbol id="i-plane" viewBox="0 0 24 24"><path d="M3 13l18-7-7 18-2.5-7.5L3 13Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+<symbol id="i-boat" viewBox="0 0 24 24"><path d="M4 16h16l-2.5 3H6.5L4 16Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M7 16V9h10v7M12 9V4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-fruit" viewBox="0 0 24 24"><path d="M12 8c3.5-2 6.5.3 6.5 3.7 0 3.6-2.9 7.3-6.5 7.3S5.5 15.3 5.5 11.7C5.5 8.3 8.5 6 12 8Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 8c0-2 1-3.5 3-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-food" viewBox="0 0 24 24"><path d="M4 11h16a8 8 0 0 1-16 0Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M3 20h18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M8 7c0-1 1-1.5 1-2.5M12 7c0-1 1-1.5 1-2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+<symbol id="i-snack" viewBox="0 0 24 24"><path d="M7 8h10l1.5 12h-13L7 8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 8c0-2 1.3-3.5 3-3.5S15 6 15 8" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="14" r="1.4" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+<symbol id="i-coffee" viewBox="0 0 24 24"><path d="M5 8h11v6a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M16 9h2a2.5 2.5 0 0 1 0 5h-2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 21h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-tea" viewBox="0 0 24 24"><path d="M5 9h11v5a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V9Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M16 10h2a2 2 0 0 1 0 4h-2M12 6V3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-beer" viewBox="0 0 24 24"><path d="M6 8h11v11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M17 10h2a2 2 0 0 1 0 5h-2M6 8a6 6 0 0 1 11 0" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+<symbol id="i-bar" viewBox="0 0 24 24"><path d="M5 4h14l-7 8-7-8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 12v8M8 20h8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-water" viewBox="0 0 24 24"><path d="M9 3h6v3l2 4v9a2 2 0 0 1-2 2h-6a2 2 0 0 1-2-2v-9l2-4V3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M7 12h10" stroke="currentColor" stroke-width="1.5"/></symbol>
+<symbol id="i-market" viewBox="0 0 24 24"><path d="M4 9h16l-1 11H5L4 9Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M4 9 6 4h12l2 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 13v3M15 13v3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-gift" viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4 13h16M12 9v11M8 9c-2 0-3-1-3-2.5S6 4 8 4s4 2 4 5M16 9c2 0 3-1 3-2.5S18 4 16 4s-4 2-4 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-ticket" viewBox="0 0 24 24"><path d="M4 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4V8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 8v8" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 3"/></symbol>
+<symbol id="i-massage" viewBox="0 0 24 24"><circle cx="8" cy="7" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 20c0-4 2-6.5 5-6.5s5 2.5 5 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M15 11c2.2.6 3.5 2.4 3.5 4.6V20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 6l1.5-2h5L16 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+<symbol id="i-sim" viewBox="0 0 24 24"><path d="M6 4a2 2 0 0 1 2-2h6l4 4v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><rect x="9" y="10" width="6" height="7" rx="1" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-mosquito" viewBox="0 0 24 24"><ellipse cx="12" cy="13" rx="3" ry="6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9 9 5 6M15 9l4-3M9 14l-4 2M15 14l4 2M12 7V4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="i-temple" viewBox="0 0 24 24"><path d="M12 3 4 8h16L12 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M6 8v9M18 8v9M10 8v9M14 8v9M4 20h16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-museum" viewBox="0 0 24 24"><path d="M12 3 3 8h18L12 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M6 8v10M10 8v10M14 8v10M18 8v10M3 20h18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-ice" viewBox="0 0 24 24"><path d="M6 10h12l-1.2 8.5a2 2 0 0 1-2 1.5H9.2a2 2 0 0 1-2-1.5L6 10Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 10V7a3 3 0 0 1 6 0v3" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l1 12H4L5 8Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+<symbol id="i-shirt" viewBox="0 0 24 24"><path d="M8 4 4 7l2 4 2-1v10h8V10l2 1 2-4-4-3-2 2h-4L8 4Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 10h18M7 15h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.2-2.9 7.4-7 9-4.1-1.6-7-4.8-7-9V6l7-3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 10h18M16 14h2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-laundry" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="14" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M7 7h.01M10 7h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+<symbol id="i-umbrella" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 18 0H3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 12v6a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+<symbol id="i-spice" viewBox="0 0 24 24"><path d="M8 4h8l-1 5H9L8 4Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9 9h6l1.5 10h-9L9 9Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M10 13h4" stroke="currentColor" stroke-width="1.5"/></symbol>
+<symbol id="i-gem" viewBox="0 0 24 24"><path d="M7 4h10l4 6-9 10L3 10l4-6Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M3 10h18M9 4l3 16M15 4l-3 16" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
+<symbol id="i-medicine" viewBox="0 0 24 24"><rect x="3" y="8" width="12" height="8" rx="4" transform="rotate(-45 9 12)" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9 9l6 6M15 9l-6 6" stroke="currentColor" stroke-width="1.4"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3 12h18M12 3c2.5 2.4 3.8 5.4 3.8 9S14.5 18.6 12 21c-2.5-2.4-3.8-5.4-3.8-9S9.5 5.4 12 3Z" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2.8 20h18.4L12 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 9v5M12 17v.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+<symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 12V5.5a1.5 1.5 0 0 1 3 0V11M11 11V4.5a1.5 1.5 0 0 1 3 0V11M14 11V6.5a1.5 1.5 0 0 1 3 0V13c0 3.9-2.4 7-6 7s-6-2.6-6-6v-3a1.4 1.4 0 0 1 2.8 0V12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </defs></svg>
 
-<header class="top">
-  <div class="brand"><span class="dot"></span>Scam<em>Check</em></div>
+<header class="top" id="top">
+  <button class="brand" id="brandBtn" aria-label="ScamCheck 홈"><span class="brand-mark"><svg><use href="#i-shield"/></svg></span>Scam<span>Check</span></button>
   <div class="top-actions">
-    <span class="fx" id="fxLabel">환율</span>
-    <button class="btn-cur" id="curBtn" aria-label="기준 통화 변경"><span id="curSymbol">₩</span><b id="curCode">KRW</b></button>
-    <button class="btn-ico" id="themeBtn" aria-label="테마"><span id="themeIco">◐</span></button>
+    <button class="pill" id="homeBtn"><span id="homeFlag">🇰🇷</span><span id="homeCur">KRW</span></button>
+    <div class="langsw" id="langSw"><button data-lang="ko">KO</button><button data-lang="en">EN</button></div>
   </div>
 </header>
 
-<nav class="cities" id="cityNav" aria-label="도시 선택"></nav>
+<main id="app">
 
-<main>
-  <!-- 도시 헤더 -->
-  <section class="cityhead" id="cityHead">
-    <div class="ch-line">
-      <h1 id="cityName">방콕</h1>
-      <span class="ch-en" id="cityEn">Bangkok</span>
-      <span class="ch-cur" id="cityCur">THB</span>
+  <!-- HOME -->
+  <section class="view" id="view-home">
+    <div class="hero">
+      <h1 id="heroTitle">부른 값, 정상일까?</h1>
+      <p id="heroSub">지도에서 도시를 고르면 택시비부터 바나나 한 송이까지, 2026 정상 시세가 바로 나옵니다.</p>
+      <button class="searchbar" id="homeSearch"><svg><use href="#i-search"/></svg><span id="homeSearchTxt">도시·품목 검색 (예: 방콕 망고)</span></button>
     </div>
-    <p class="ch-warn" id="cityWarn"><svg class="ic"><use href="#i-alert"/></svg><span></span></p>
-  </section>
 
-  <button class="homebar" id="homeBar" aria-label="내 나라 기준가 변경"></button>
-
-  <!-- 판독기 -->
-  <section class="judge" id="judge">
-    <div class="j-top">
-      <span class="j-q">이 가격, 내도 되나?</span>
-      <span class="j-basis" id="basisName">공항 택시</span>
-    </div>
-    <label class="j-inwrap">
-      <span class="j-cur" id="jCur">฿</span>
-      <input id="jInput" class="j-input" type="text" inputmode="numeric" autocomplete="off" placeholder="0" aria-label="가격 입력">
-      <span class="j-unit" id="jUnit">THB</span>
-    </label>
-    <div class="j-home" id="jHome">≈ ₩0</div>
-    <div class="gauge" id="gauge">
-      <div class="g-track">
-        <div class="g-zone g-good"></div><div class="g-zone g-meh"></div><div class="g-zone g-bad"></div>
+    <div class="mapcard">
+      <div class="map-head">
+        <div class="map-regions" id="mapRegions"></div>
+        <div class="map-zoom">
+          <button id="zoomOut" aria-label="축소">−</button><button id="zoomIn" aria-label="확대">+</button>
+        </div>
       </div>
-      <div class="g-mark" id="gMark"></div>
-      <div class="g-scale"><span id="gLo">0</span><span id="gHi">2,000</span></div>
-      <div class="g-legend"><i class="lg-good">정상</i><i class="lg-meh">흥정</i><i class="lg-bad">바가지</i></div>
+      <div class="map-wrap" id="mapWrap">
+        <svg class="worldmap" id="worldmap" viewBox="0 0 1000 501" preserveAspectRatio="xMidYMid slice" role="img" aria-label="세계 지도">
+          <g id="mapG"><path id="landPath" class="land" d=""/><g id="pins"></g></g>
+        </svg>
+        <div class="map-hint" id="mapHint">핀을 눌러 도시 미리보기 · 두 손가락으로 확대</div>
+        <div class="map-pop" id="mapPop" hidden></div>
+      </div>
     </div>
-    <div class="verdict v-idle" id="verdict">
-      <span class="v-chip" id="vChip">대기</span>
-      <span class="v-main" id="vMain">숫자를 넣어라</span>
-      <span class="v-sub" id="vSub"></span>
+
+    <div class="quick">
+      <div class="quick-head"><h2 id="quickTitle">한국인이 많이 가는 곳</h2><button class="linkbtn" id="allCitiesBtn">전체 도시 28</button></div>
+      <div class="chips" id="popChips"></div>
     </div>
-    <div class="j-items" id="basisPicker" role="tablist" aria-label="품목 선택"></div>
+
+    <div class="tools" id="toolCards"></div>
+
+    <div class="cities-sec">
+      <h2 id="citiesTitle">도시별 시세</h2>
+      <div id="cityGroups"></div>
+    </div>
+
+    <div class="gear" id="homeGear"></div>
   </section>
 
-  <p class="aff-note">ScamCheck · Real Street Prices &amp; Scam Alerts — 2026-11-30 기준 · As an Amazon Associate I earn from qualifying purchases.</p>
+  <!-- CITY -->
+  <section class="view" id="view-city" hidden>
+    <div class="city-top" id="cityTop">
+      <button class="iconbtn" id="cityBack" aria-label="뒤로"><svg><use href="#i-back"/></svg></button>
+      <div class="city-top-mid"><span id="cityTopName">방콕</span><span id="cityTopCount"></span></div>
+      <button class="iconbtn" id="citySearchBtn" aria-label="검색"><svg><use href="#i-search"/></svg></button>
+    </div>
+    <div class="city-hero" id="cityHero">
+      <div class="city-hero-line"><h1 id="cityName">방콕</h1><span class="city-en" id="cityEn">Bangkok</span><span class="city-cur" id="cityCur">THB</span></div>
+      <div class="city-warn" id="cityWarn"></div>
+      <div class="homebar" id="homeBar"></div>
+    </div>
+    <div class="city-sticky" id="citySticky">
+      <div class="city-search"><svg><use href="#i-search"/></svg><input id="cityQ" type="search" autocomplete="off" placeholder="이 도시에서 검색 (예: 망고)"></div>
+      <div class="chips scroll" id="catChips"></div>
+    </div>
+    <div class="city-body" id="cityBody"></div>
+  </section>
+
+  <!-- DOC VIEW for about/privacy etc.? not needed in app -->
+
 </main>
 
-<!-- 품목 상세 시트 -->
+<!-- overlays -->
 <div class="sheet-wrap" id="sheetWrap" hidden>
   <div class="sheet-bg" data-close></div>
   <section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
@@ -95,46 +142,26 @@
   </section>
 </div>
 
-<!-- 제보 시트 -->
-<div class="sheet-wrap" id="reportWrap" hidden>
+<div class="sheet-wrap" id="searchWrap" hidden>
   <div class="sheet-bg" data-close></div>
-  <section class="sheet sheet-sm" id="reportSheet" role="dialog" aria-modal="true" aria-labelledby="rTitle">
+  <section class="sheet sheet-full" role="dialog" aria-modal="true">
     <div class="sheet-grab"></div>
-    <div class="r-head">
-      <span class="r-city" id="rCity"></span>
-      <h3 id="rTitle">가격 제보</h3>
-    </div>
-    <label class="r-inwrap">
-      <span id="rCur">฿</span>
-      <input id="rInput" class="r-input" type="text" inputmode="numeric" autocomplete="off" placeholder="0" aria-label="내가 낸 가격">
-    </label>
-    <div class="r-home" id="rHome">≈ ₩0</div>
-    <div class="r-tags" id="rTags">
-      <button class="r-tag" data-tag="fair"><b>정상</b><span>이 정도면 OK</span></button>
-      <button class="r-tag" data-tag="over"><b>비쌌다</b><span>조금 바가지</span></button>
-      <button class="r-tag" data-tag="rip"><b>바가지</b><span>완전 사기</span></button>
-    </div>
-    <button class="r-submit" id="rSubmit" disabled>제보 남기기</button>
-    <p class="r-note">이 브라우저에만 저장됩니다 · 서버 전송 없음</p>
+    <div class="search-top"><svg><use href="#i-search"/></svg><input id="globalQ" type="search" autocomplete="off" placeholder="도시·품목 검색"><button class="iconbtn" data-close aria-label="닫기"><svg><use href="#i-close"/></svg></button></div>
+    <div id="searchResults" class="search-results"></div>
   </section>
 </div>
 
-<!-- 기준 통화 시트 -->
-<div class="sheet-wrap" id="curWrap" hidden>
-  <div class="sheet-bg" data-close></div>
-  <section class="sheet sheet-sm" role="dialog" aria-modal="true">
-    <div class="sheet-grab"></div>
-    <h3 class="c-title">내 기준 통화</h3>
-    <p class="c-sub">모든 도시 가격 옆에 이 통화로 환산해 보여줍니다.</p>
-    <div class="cur-grid" id="curGrid"></div>
-    <p class="c-rate" id="cRate"></p>
-  </section>
+<div class="showcard" id="showCard" hidden>
+  <button class="showcard-close" id="showClose" aria-label="닫기"><svg><use href="#i-close"/></svg></button>
+  <div class="showcard-inner" id="showInner"></div>
 </div>
 
 <div class="toast" id="toast" hidden></div>
 
-<script src="data.js?v=1.0.2"></script>
-<script src="store.js?v=1.0.2"></script>
-<script src="app.js?v=1.0.2"></script>
+<script>window.__err=[];window.addEventListener("error",function(e){window.__err.push(e.message)});</script>
+<script src="data.js?v=2.0.0"></script>
+<script src="map.js?v=2.0.0"></script>
+<script src="store.js?v=2.0.0"></script>
+<script src="app.js?v=2.0.0"></script>
 </body>
 </html>

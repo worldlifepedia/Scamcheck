@@ -1,0 +1,37 @@
+{
+"id":"seoul","slug":"seoul","region":"asia","country":["대한민국","South Korea"],"countrySlug":"south-korea",
+"name":["서울","Seoul"],"cur":"KRW","sym":"₩","accent":"#2dd4bf","lat":37.5665,"lng":126.978,
+"warn":["광장시장은 ‘가격’보다 ‘정량’이 함정","At Gwangjang market the portion, not the price, is the trap"],
+"safety":{"level":"양호","note":["소매치는 거의 없다. 리스크는 심야 택시와 관광지 가격.","Almost no pickpocketing. Risks are late-night taxis and tourist pricing."],
+"methods":[
+{"t":["심야 할증 이중","Double night surcharge"],"h":["미터에 40% 포함인데 또 요구","40% already in the meter"],"f":["미터·영수증 확인","Check the meter"]},
+{"t":["콜밴 호객","Call-van tout"],"h":["터미널 안 “택시?” = 불법","“Taxi?” inside the terminal is illegal"],"f":["지정 승강장만","Official stand only"]},
+{"t":["시장 정량","Market portion"],"h":["가격표는 있는데 양이 다름","Posted price, smaller portion"],"f":["조각 수·g 확인","Count pieces or weigh"]}]},
+"offer":{"loc":"%s원이면 살게요","rom":"%s won-imyeon salgeyo","ko":"%s원이면 살게요","en":"I will pay %s won"},
+"phr":[
+{"id":"meter","loc":"미터기 켜 주세요","rom":"miteogi kyeo juseyo","ko":"미터기 켜 주세요","en":"Please turn on the meter"},
+{"id":"toomuch","loc":"너무 비싸요","rom":"neomu bissayo","ko":"너무 비싸요","en":"Too expensive"},
+{"id":"cheap","loc":"조금 깎아 주세요","rom":"jogeum kkakka juseyo","ko":"조금 깎아 주세요","en":"Can you lower it?"},
+{"id":"dcc","loc":"원화로 결제해 주세요","rom":"wonhwa-ro gyeoljehae juseyo","ko":"원화로 결제해 주세요","en":"Charge me in won"}],
+"src":[
+{"t":"서울시 택시 요금","d":"2026.10.14","u":"https://news.seoul.go.kr/traffic/archives/1659"},
+{"t":"인천공항 교통","d":"2026.11","u":"https://airport.kr/ap_en/1514/subview.do"},
+{"t":"Numbeo 서울","d":"2026.11","u":"https://www.numbeo.com/cost-of-living/in/Seoul"}],
+"items":[
+{"id":"sel-icn","c":"taxi","ic":"taxi","n":["인천공항 → 서울","Incheon Airport → Seoul"],"s":["미터·통행료 별도","Meter plus tolls"],"f":[55000,75000],"cau":90000,"rip":110000,"note":["콜밴 130,000+","Call vans 130,000+"],"tg":["터미널 호객 무시","Ignore terminal touts"],"tp":["지정 승강장·미터만","Official stand, meter only"],"si":0,"top":1},
+{"id":"sel-night","c":"taxi","ic":"taxi","n":["심야 택시 강남 → 홍대","Late-night taxi Gangnam → Hongdae"],"s":["23~02시 40%","40% 23:00–02:00"],"f":[16000,21000],"cau":25000,"rip":30000,"note":["미터 위 재할증","Extra surcharge on top"],"tg":["미터에 포함","Already in the meter"],"tp":["“40% 더”는 이중징수","Asking 40% more is double-charging"],"si":0},
+{"id":"sel-gwangjang","c":"fruit","ic":"food","n":["광장시장 모둠전","Gwangjang modumjeon"],"s":["빈대떡+완자","Mung-bean pancake"],"f":[12000,15000],"cau":18000,"rip":22000,"tg":["조각 수 확인","Count the pieces"],"tp":["600g 정량 표시","600 g posted"],"si":1,"top":2},
+{"id":"sel-yukhoe","c":"fruit","ic":"food","n":["광장시장 육회","Gwangjang yukhoe"],"s":["200~300g","200–300 g"],"f":[19000,28000],"cau":32000,"rip":38000,"tg":["g 먼저","Ask for grams"],"tp":["부촌육회 21,000","Buchon 21,000"],"si":1},
+{"id":"sel-gimbap","c":"fruit","ic":"food","n":["마약김밥 1줄","Mayak gimbap"],"s":["광장시장","Gwangjang"],"f":[4000,6000],"cau":8000,"rip":10000,"tg":["4~6천원","4,000–6,000"],"tp":["3줄 12,000","Three rolls 12,000"],"si":1},
+{"id":"sel-tteok","c":"fruit","ic":"food","n":["떡볶이 1인","Tteokbokki"],"s":["분식","Snack bar"],"f":[4000,7000],"cau":9000,"rip":12000,"tg":["4~7천원","4,000–7,000"],"tp":["관광지 8,000","Tourist spots 8,000"],"si":1},
+{"id":"sel-hotteok","c":"fruit","ic":"snack","n":["호떡 1개","Hotteok"],"s":["명동·남대문","Myeongdong"],"f":[2000,3000],"cau":4000,"rip":5000,"tg":["2~3천원","2,000–3,000"],"tp":["명동 4,000","Myeongdong 4,000"],"si":1},
+{"id":"sel-ginseng","c":"gift","ic":"spice","n":["홍삼 정 1병","Red ginseng extract"],"s":["약국·마트","Pharmacy"],"f":[20000,50000],"cau":70000,"rip":90000,"tg":["2~5만","20,000–50,000"],"tp":["공항 면세","Tax-free at the airport"],"si":2},
+{"id":"sel-kim","c":"gift","ic":"food","n":["김 세트","Gim gift set"],"s":["마트","Mart"],"f":[15000,30000],"cau":40000,"rip":55000,"tg":["1.5~3만","15,000–30,000"],"tp":["명절 세트 5만","Holiday sets 50,000"],"si":2},
+{"id":"sel-soju","c":"gift","ic":"bottle","n":["소주 1병","Soju"],"s":["편의점","Store"],"f":[1500,2500],"cau":3500,"rip":5000,"tg":["1,500~2,500","1,500–2,500"],"tp":["식당 5,000","Restaurants 5,000"],"si":2},
+{"id":"sel-gyeongbok","c":"ticket","ic":"temple","n":["경복궁 입장","Gyeongbokgung"],"s":["성인","Adult"],"f":[3000,3000],"cau":5000,"rip":8000,"tg":["정가 3,000","3,000 fixed"],"tp":["한복 입으면 무료","Free with hanbok"],"si":0},
+{"id":"sel-nseoul","c":"ticket","ic":"ticket","n":["N서울타워 전망대","N Seoul Tower"],"s":["성인","Adult"],"f":[16000,21000],"cau":26000,"rip":32000,"tg":["16,000~21,000","16,000–21,000"],"tp":["온라인 할인","Cheaper online"],"si":0},
+{"id":"sel-hanbok","c":"ticket","ic":"shirt","n":["한복 대여 2시간","Hanbok rental, 2 h"],"s":["1인","Per person"],"f":[15000,30000],"cau":45000,"rip":60000,"tg":["1.5~3만","15,000–30,000"],"tp":["궁 무료입장 포함","Includes palace entry"],"si":0},
+{"id":"sel-jjim","c":"ticket","ic":"massage","n":["찜질방 1회","Jjimjilbang"],"s":["1인","Per person"],"f":[12000,15000],"cau":20000,"rip":25000,"tg":["1.2~1.5만","12,000–15,000"],"tp":["수건·복 포함","Towel and clothes included"],"si":0},
+{"id":"sel-myeongdong","c":"fruit","ic":"food","n":["명동 노점 스테이크","Myeongdong street steak"],"s":["1컵","Per cup"],"f":[8000,12000],"cau":15000,"rip":20000,"note":["양 적고 값 높음","Small portion, high price"],"tg":["값 먼저","Ask first"],"tp":["골목 안쪽이 싸다","Side streets are cheaper"],"si":1,"scam":1}
+]
+}

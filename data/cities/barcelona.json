@@ -1,0 +1,37 @@
+{
+"id":"barcelona","slug":"barcelona","region":"europe","country":["스페인","Spain"],"countrySlug":"spain",
+"name":["바르셀로나","Barcelona"],"cur":"EUR","sym":"€","accent":"#ff6b6b","lat":41.3874,"lng":2.1686,
+"warn":["람블라스 사진 메뉴 = 냉동 파에야","Photo menus on La Rambla mean frozen paella"],
+"safety":{"level":"높음","note":["유럽 최고 수준 소매치기. 수법마다 경찰 애칭이 있다.","Europe's worst pickpocketing; every trick has a police nickname."],
+"methods":[
+{"t":["la mancha","La mancha"],"h":["케첩·새똥 묻히고 닦아주는 척","Spills something and “helps” clean"],"f":["가방 먼저 잡기","Hold your bag first"]},
+{"t":["el tapón","El tapón"],"h":["에스컬레이터 앞 갑자기 멈춤","Stops dead at the escalator"],"f":["간격 두기","Keep distance"]},
+{"t":["el tirón","El tirón"],"h":["메트로 문 닫힐 때 가방","Bag grab as doors close"],"f":["가방 앞으로","Bag in front"]}]},
+"offer":{"loc":"Puedo pagar %s euros","rom":"puedo pagar %s euros","ko":"%s유로면 살게요","en":"I will pay €%s"},
+"phr":[
+{"id":"meter","loc":"Ponga el taxímetro, por favor","rom":"ponga el taxímetro, por favor","ko":"미터기 켜 주세요","en":"Please use the meter"},
+{"id":"toomuch","loc":"Es demasiado caro","rom":"es demasiado caro","ko":"너무 비싸요","en":"Too expensive"},
+{"id":"cheap","loc":"¿Puede bajar el precio?","rom":"puede bajar el precio","ko":"조금 깎아 주세요","en":"Can you lower it?"},
+{"id":"dcc","loc":"Cóbrame en euros, por favor","rom":"cóbrame en euros, por favor","ko":"유로로 결제해 주세요","en":"Charge me in euros"}],
+"src":[
+{"t":"IMET 택시 요금","d":"2026","u":"https://taxi.amb.cat/usuaris/tarifes-del-taxi"},
+{"t":"사그라다 공식","d":"2026.11","u":"https://sagradafamilia.org/en/sagrada-familia-ticket"},
+{"t":"바르셀로나 물가","d":"2026.10","u":"https://www.traveldojo.com/barcelona/costs/"}],
+"items":[
+{"id":"bcn-airport","c":"taxi","ic":"taxi","n":["엘 프랫 → 시내","El Prat → centre"],"s":["미터·최소 €21","Meter, €21 minimum"],"f":[27,40],"cau":50,"rip":70,"note":["정액 €70 요구","Flat €70 asks"],"tg":["미터만","Meter only"],"tp":["공항 할증 €4.60","Airport surcharge €4.60"],"si":0,"top":1},
+{"id":"bcn-aerobus","c":"taxi","ic":"bus","n":["에어로버스 1인","Aerobús"],"s":["공항 → 광장","Airport → Plaça"],"f":[7,7],"cau":10,"rip":14,"tg":["정가 €7","€7 fixed"],"tp":["현장 발권","Buy on board"],"si":0},
+{"id":"bcn-sagrada","c":"ticket","ic":"temple","n":["사그라다 파밀리아","Sagrada Família"],"s":["성인 기본","Adult basic"],"f":[26,26],"cau":36,"rip":60,"note":["리셀 €70–100","Resale €70–100"],"tg":["공식 €26","Official €26"],"tp":["이름 기재·리셀 취소","Named ticket, resale void"],"si":1,"scam":1,"top":2},
+{"id":"bcn-parkguell","c":"ticket","ic":"temple","n":["구엘 공원","Park Güell"],"s":["성인","Adult"],"f":[18,18],"cau":25,"rip":35,"tg":["정가 €18","€18 fixed"],"tp":["시간 지정 예약","Timed entry"],"si":1},
+{"id":"bcn-batllo","c":"ticket","ic":"museum","n":["카사 바트요","Casa Batlló"],"s":["성인","Adult"],"f":[35,35],"cau":45,"rip":55,"tg":["정가 €35","€35 fixed"],"tp":["공식 사이트","Official site"],"si":1},
+{"id":"bcn-paella","c":"fruit","ic":"food","n":["파에야 1인","Paella"],"s":["골목 vs 람블라스","Side street vs Rambla"],"f":[18,25],"cau":30,"rip":38,"note":["냉동·사진 메뉴","Frozen, photo menus"],"tg":["사진 메뉴 피해","Avoid photo menus"],"tp":["30분 걸려야 진짜","Real paella takes 30 min"],"si":2,"top":3},
+{"id":"bcn-tapas","c":"fruit","ic":"food","n":["타파스 1접시","Tapas plate"],"s":["바","Bar"],"f":[3,6],"cau":8,"rip":11,"tg":["€3~6","€3–6"],"tp":["관광지 €8","Tourist spots €8"],"si":2},
+{"id":"bcn-sangria","c":"dining","ic":"bar","n":["상그리아 1잔","Sangria"],"s":["바","Bar"],"f":[4,8],"cau":10,"rip":14,"tg":["€4~8","€4–8"],"tp":["람블라스 €9","Rambla €9"],"si":2},
+{"id":"bcn-vermut","c":"dining","ic":"bar","n":["베르무트 1잔","Vermut"],"s":["바","Bar"],"f":[3,5],"cau":7,"rip":9,"tg":["€3~5","€3–5"],"tp":["점심 전에 마신다","Drunk before lunch"],"si":2},
+{"id":"bcn-churros","c":"dining","ic":"snack","n":["추러스 1접시","Churros"],"s":["추레리아","Churrería"],"f":[4,6],"cau":8,"rip":11,"tg":["€4~6","€4–6"],"tp":["초콜릿 포함","Includes chocolate"],"si":2},
+{"id":"bcn-juice","c":"dining","ic":"coffee","n":["보케리아 주스","Boqueria juice"],"s":["1컵","Per cup"],"f":[3,5],"cau":7,"rip":9,"tg":["€3~5","€3–5"],"tp":["입구 5, 안쪽 3","€5 at the entrance, €3 inside"],"si":2},
+{"id":"bcn-jamon","c":"gift","ic":"food","n":["하몬 100g","Jamón 100 g"],"s":["시장·상점","Market"],"f":[8,15],"cau":20,"rip":28,"tg":["100g €8~15","€8–15/100g"],"tp":["슬라이스 요청","Ask them to slice"],"si":2},
+{"id":"bcn-espadrilles","c":"gift","ic":"shirt","n":["에스파드리유","Espadrilles"],"s":["1켤레","Per pair"],"f":[25,60],"cau":80,"rip":110,"tg":["€25~60","€25–60"],"tp":["람블라스 2배","Rambla doubles it"],"si":2},
+{"id":"bcn-cava","c":"gift","ic":"bottle","n":["카바 1병","Cava"],"s":["마트","Supermarket"],"f":[8,15],"cau":22,"rip":30,"tg":["€8~15","€8–15"],"tp":["공항 2배","Airport doubles it"],"si":2},
+{"id":"bcn-metro","c":"taxi","ic":"train","n":["지하철 10회권","T-casual 10 rides"],"s":["개당 €1.3","€1.30 per ride"],"f":[13,13],"cau":16,"rip":20,"tg":["10회 €13","€13 for 10"],"tp":["1회권 €2.55","Single €2.55"],"si":1}
+]
+}

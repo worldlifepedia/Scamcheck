@@ -1,0 +1,469 @@
+{
+ "id": "london",
+ "slug": "london",
+ "region": "europe",
+ "country": [
+  "영국",
+  "United Kingdom"
+ ],
+ "countrySlug": "united-kingdom",
+ "name": [
+  "런던",
+  "London"
+ ],
+ "cur": "GBP",
+ "sym": "£",
+ "accent": "#8b93ff",
+ "lat": 51.5074,
+ "lng": -0.1278,
+ "warn": [
+  "택시는 블랙캡 미터만. “정액 £80”은 바가지",
+  "Black cabs use the meter only; a “flat £80” is overcharging"
+ ],
+ "safety": {
+  "level": "보통",
+  "note": [
+   "소매치기 다발. 폰은 손에 들지 말고 가방은 앞으로.",
+   "Pickpocketing is common. Keep your phone away and your bag in front."
+  ],
+  "methods": [
+   {
+    "t": [
+     "폰 낚아채기",
+     "Phone snatch"
+    ],
+    "h": [
+     "오토바이·러시아워 문 앞",
+     "Motorbikes, rush-hour doors"
+    ],
+    "f": [
+     "폰 주머니",
+     "Phone in a pocket"
+    ]
+   },
+   {
+    "t": [
+     "가짜 경찰",
+     "Fake police"
+    ],
+    "h": [
+     "지갑 검사 요구",
+     "Asks to inspect your wallet"
+    ],
+    "f": [
+     "신분증 보여달라",
+     "Ask for ID"
+    ]
+   },
+   {
+    "t": [
+     "클립보드 서명",
+     "Clipboard petition"
+    ],
+    "h": [
+     "서명 유도 후 지갑",
+     "Sign here, then a wallet goes"
+    ],
+    "f": [
+     "멈추지 않기",
+     "Do not stop"
+    ]
+   }
+  ]
+ },
+ "offer": {
+  "loc": "I can pay £%s",
+  "rom": "",
+  "ko": "%s파운드면 살게요",
+  "en": "I will pay £%s"
+ },
+ "phr": [
+  {
+   "id": "meter",
+   "loc": "Please use the meter",
+   "rom": "",
+   "ko": "미터기 켜 주세요",
+   "en": "Please use the meter"
+  },
+  {
+   "id": "toomuch",
+   "loc": "That's too expensive",
+   "rom": "",
+   "ko": "너무 비싸요",
+   "en": "That is too expensive"
+  },
+  {
+   "id": "dcc",
+   "loc": "Charge me in pounds, please",
+   "rom": "",
+   "ko": "파운드로 결제해 주세요",
+   "en": "Charge me in pounds"
+  }
+ ],
+ "src": [
+  {
+   "t": "TfL 택시·요금",
+   "d": "2026",
+   "u": "https://tfl.gov.uk/modes/taxis-and-minicabs/"
+  },
+  {
+   "t": "Met Police 소매치기",
+   "d": "2026",
+   "u": "https://www.met.police.uk/advice/advice-and-information/robbery-theft/pickpocketing/"
+  },
+  {
+   "t": "Numbeo 런던",
+   "d": "2026.11",
+   "u": "https://www.numbeo.com/cost-of-living/in/London"
+  }
+ ],
+ "items": [
+  {
+   "id": "lon-heathrow",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "히드로 → 시내",
+    "Heathrow → centre"
+   ],
+   "s": [
+    "블랙캡 미터",
+    "Black cab meter"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "cau": 110,
+   "rip": 140,
+   "note": [
+    "정액 £150",
+    "Flat £150"
+   ],
+   "tg": [
+    "미터만",
+    "Meter only"
+   ],
+   "tp": [
+    "히드로 익스프레스 £27",
+    "Heathrow Express £27"
+   ],
+   "si": 0,
+   "top": 1
+  },
+  {
+   "id": "lon-hex",
+   "c": "taxi",
+   "ic": "train",
+   "n": [
+    "히드로 익스프레스",
+    "Heathrow Express"
+   ],
+   "s": [
+    "1인, 15분",
+    "Per person"
+   ],
+   "f": [
+    27,
+    32
+   ],
+   "cau": 40,
+   "rip": 50,
+   "tg": [
+    "사전 £27",
+    "Advance £27"
+   ],
+   "tp": [
+    "미리 예약이 싸다",
+    "Booking ahead is cheaper"
+   ],
+   "si": 0
+  },
+  {
+   "id": "lon-fish",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "피시앤칩스",
+    "Fish and chips"
+   ],
+   "s": [
+    "펍·전문점",
+    "Pub"
+   ],
+   "f": [
+    12,
+    18
+   ],
+   "cau": 22,
+   "rip": 28,
+   "tg": [
+    "£12~18",
+    "£12–18"
+   ],
+   "tp": [
+    "관광지 £20",
+    "Tourist spots £20"
+   ],
+   "si": 2,
+   "top": 2
+  },
+  {
+   "id": "lon-pub",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "펍 점심",
+    "Pub lunch"
+   ],
+   "s": [
+    "1인",
+    "Per person"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "cau": 26,
+   "rip": 35,
+   "tg": [
+    "£12~20",
+    "£12–20"
+   ],
+   "tp": [
+    "선데이 로스트 £18",
+    "Sunday roast £18"
+   ],
+   "si": 2
+  },
+  {
+   "id": "lon-tea",
+   "c": "dining",
+   "ic": "tea",
+   "n": [
+    "애프터눈 티",
+    "Afternoon tea"
+   ],
+   "s": [
+    "1인",
+    "Per person"
+   ],
+   "f": [
+    35,
+    60
+   ],
+   "cau": 75,
+   "rip": 95,
+   "tg": [
+    "£35~60",
+    "£35–60"
+   ],
+   "tp": [
+    "호텔 £70",
+    "Hotels £70"
+   ],
+   "si": 2
+  },
+  {
+   "id": "lon-cheese",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "보로 마켓 치즈 200g",
+    "Borough cheese 200 g"
+   ],
+   "s": [
+    "시장",
+    "Market"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "cau": 20,
+   "rip": 28,
+   "tg": [
+    "£8~15",
+    "£8–15"
+   ],
+   "tp": [
+    "시식 후 구매",
+    "Taste first"
+   ],
+   "si": 2
+  },
+  {
+   "id": "lon-eye",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "런던아이",
+    "London Eye"
+   ],
+   "s": [
+    "성인",
+    "Adult"
+   ],
+   "f": [
+    29,
+    35
+   ],
+   "cau": 42,
+   "rip": 55,
+   "tg": [
+    "£29~35",
+    "£29–35"
+   ],
+   "tp": [
+    "온라인 £29",
+    "Online £29"
+   ],
+   "si": 2
+  },
+  {
+   "id": "lon-tower",
+   "c": "ticket",
+   "ic": "museum",
+   "n": [
+    "타워 오브 런던",
+    "Tower of London"
+   ],
+   "s": [
+    "성인",
+    "Adult"
+   ],
+   "f": [
+    35,
+    35
+   ],
+   "cau": 45,
+   "rip": 55,
+   "tg": [
+    "정가 £35",
+    "£35 fixed"
+   ],
+   "tp": [
+    "공식 사이트",
+    "Official site"
+   ],
+   "si": 2
+  },
+  {
+   "id": "lon-westend",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "웨스트엔드 뮤지컬",
+    "West End show"
+   ],
+   "s": [
+    "1인",
+    "Per person"
+   ],
+   "f": [
+    40,
+    80
+   ],
+   "cau": 110,
+   "rip": 150,
+   "note": [
+    "리셀 £150",
+    "Resale £150"
+   ],
+   "tg": [
+    "공식 박스오피스",
+    "Official box office"
+   ],
+   "tp": [
+    "당일 TKTS 할인",
+    "TKTS same-day deals"
+   ],
+   "si": 2,
+   "scam": 1
+  },
+  {
+   "id": "lon-shortbread",
+   "c": "gift",
+   "ic": "food",
+   "n": [
+    "쇼트브레드 1통",
+    "Shortbread tin"
+   ],
+   "s": [
+    "1통",
+    "Per tin"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "cau": 14,
+   "rip": 18,
+   "tg": [
+    "£5~10",
+    "£5–10"
+   ],
+   "tp": [
+    "공항 £12",
+    "Airport £12"
+   ],
+   "si": 2
+  },
+  {
+   "id": "lon-magnet",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "자석 3개",
+    "Magnets, 3"
+   ],
+   "s": [
+    "기념품점",
+    "Souvenir shop"
+   ],
+   "f": [
+    9,
+    15
+   ],
+   "cau": 20,
+   "rip": 26,
+   "tg": [
+    "3개 £9~15",
+    "£9–15"
+   ],
+   "tp": [
+    "시장이 싸다",
+    "Markets are cheaper"
+   ],
+   "si": 2
+  },
+  {
+   "id": "lon-uber",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "시내 우버 5km",
+    "Uber, 5 km"
+   ],
+   "s": [
+    "1대",
+    "Per car"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "cau": 26,
+   "rip": 34,
+   "tg": [
+    "£12~20",
+    "£12–20"
+   ],
+   "tp": [
+    "러시아워 2배",
+    "Double at rush hour"
+   ],
+   "si": 0
+  }
+ ]
+}

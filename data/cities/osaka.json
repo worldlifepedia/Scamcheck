@@ -1,0 +1,44 @@
+{
+"id":"osaka","slug":"osaka","region":"asia","country":["일본","Japan"],"countrySlug":"japan",
+"name":["오사카","Osaka"],"cur":"JPY","sym":"¥","accent":"#ff8fab","lat":34.6937,"lng":135.5023,
+"warn":["도톤보리 호객 식당은 메뉴판 가격과 계산서가 다르다","Dotonbori tout restaurants charge more than the menu"],
+"safety":{"level":"양호","note":["치안 양호. 리스크는 유흥가 호객과 택시 요금.","Very safe. The risks are nightlife touts and taxi fares."],
+"methods":[
+{"t":["도톤보리 호객","Dotonbori tout"],"h":["길에서 붙잡는 식당은 값이 다르다","Restaurants that grab you charge differently"],"f":["2층·골목 간판집","Upper-floor or side-street shops"]},
+{"t":["이자카야 오토시","Izakaya charge"],"h":["자동 안주·좌석비","Automatic appetiser and seating fee"],"f":["차지 확인","Ask about the charge"]},
+{"t":["택시 정액","Flat taxi"],"h":["간사이공항 25,000엔 요구","¥25,000 flat quote"],"f":["난카이 1,490엔","Nankai line ¥1,490"]}]},
+"offer":{"loc":"%s円でいいですか","rom":"%s en de ii desu ka","ko":"%s엔이면 살게요","en":"I will pay %s yen"},
+"phr":[
+{"id":"meter","loc":"メーターを使ってください","rom":"mētā o tsukatte kudasai","ko":"미터기 켜 주세요","en":"Please use the meter"},
+{"id":"toomuch","loc":"高すぎます","rom":"taka sugimasu","ko":"너무 비싸요","en":"Too expensive"},
+{"id":"cheap","loc":"安くできますか","rom":"yasuku dekimasu ka","ko":"조금 깎아 주세요","en":"Can you lower it?"},
+{"id":"howmuch","loc":"いくらですか","rom":"ikura desu ka","ko":"얼마예요?","en":"How much?"},
+{"id":"dcc","loc":"日本円でお願いします","rom":"nihon-en de onegaishimasu","ko":"엔화로 결제해 주세요","en":"Charge me in yen"},
+{"id":"no","loc":"大丈夫です","rom":"daijōbu desu","ko":"괜찮습니다","en":"No, thank you"}],
+"src":[
+{"t":"간사이 공항 교통","d":"2026.11","u":"https://www.kansai-airport.or.jp/en/access/"},
+{"t":"오사카 메트로 요금","d":"2026","u":"https://subway.osakametro.co.jp/en/guide/fare/"},
+{"t":"오사카 물가","d":"2026.11","u":"https://www.numbeo.com/cost-of-living/in/Osaka"},
+{"t":"일본 안전 안내","d":"2026.11","u":"https://www.gov.uk/foreign-travel-advice/japan/safety-and-security"}],
+"items":[
+{"id":"osa-kansai-namba","c":"taxi","ic":"taxi","n":["간사이공항 → 난바","Kansai Airport → Namba"],"s":["약 45km","45 km"],"f":[15000,20000],"cau":24000,"rip":30000,"note":["정액 30,000엔","Flat ¥30,000"],"tg":["난카이 1,490엔","Nankai ¥1,490"],"tp":["라피트 38분","Rapi:t 38 min"],"si":0,"top":1},
+{"id":"osa-kansai-umeda","c":"taxi","ic":"taxi","n":["간사이공항 → 우메다","Kansai Airport → Umeda"],"s":["약 55km","55 km"],"f":[16000,22000],"cau":26000,"rip":33000,"tg":["16,000~22,000엔","¥16,000–22,000"],"tp":["리무진버스 1,800엔","Limousine bus ¥1,800"],"si":0},
+{"id":"osa-shinosaka","c":"taxi","ic":"taxi","n":["신오사카 → 난바","Shin-Osaka → Namba"],"s":["약 8km","8 km"],"f":[3000,4000],"cau":5000,"rip":7000,"tg":["3,000~4,000엔","¥3,000–4,000"],"tp":["지하철 290엔","Subway ¥290"],"ph":["meter"],"si":1},
+{"id":"osa-takoyaki","c":"fruit","ic":"food","n":["타코야키 8개","Takoyaki, 8 pieces"],"s":["도톤보리·신세카이","Dotonbori"],"f":[500,700],"cau":900,"rip":1200,"tg":["500~700엔","¥500–700"],"tp":["관광지 900엔","Tourist spots ¥900"],"si":2,"top":2},
+{"id":"osa-okonomiyaki","c":"fruit","ic":"food","n":["오코노미야키 1장","Okonomiyaki"],"s":["로컬 식당","Local shops"],"f":[900,1500],"cau":1800,"rip":2400,"tg":["900~1,500엔","¥900–1,500"],"tp":["점심 세트 1,000엔","Lunch set about ¥1,000"],"si":2},
+{"id":"osa-kushikatsu","c":"fruit","ic":"food","n":["쿠시카츠 1개","Kushikatsu skewer"],"s":["신세카이","Shinsekai"],"f":[150,250],"cau":320,"rip":450,"tg":["1개 150~250엔","¥150–250"],"tp":["소스 두 번 찍기 금지","No double dipping"],"si":2},
+{"id":"osa-butaman","c":"fruit","ic":"snack","n":["551 부타만 2개","551 pork bun, 2"],"s":["난바","Namba"],"f":[200,260],"cau":350,"rip":450,"tg":["1개 100~130엔","¥100–130 each"],"tp":["줄 서서 먹는 게 정상","Queuing is normal"],"si":2},
+{"id":"osa-ikayaki","c":"fruit","ic":"food","n":["이카야키","Ikayaki"],"s":["도톤보리","Dotonbori"],"f":[500,700],"cau":900,"rip":1200,"tg":["500~700엔","¥500–700"],"tp":["현금만 받는 곳 많다","Many are cash only"],"si":2},
+{"id":"osa-ramen","c":"dining","ic":"food","n":["라멘 1그릇","Ramen"],"s":["난바·우메다","Namba"],"f":[900,1200],"cau":1500,"rip":1900,"tg":["900~1,200엔","¥900–1,200"],"tp":["식권기 선결제","Ticket machine first"],"si":2},
+{"id":"osa-tachinomi","c":"dining","ic":"bar","n":["서서 마시는 바 1잔","Standing bar drink"],"s":["텐마·난바","Tenma"],"f":[500,800],"cau":1100,"rip":1500,"tg":["500~800엔","¥500–800"],"tp":["안주 300엔","Snacks about ¥300"],"si":2},
+{"id":"osa-craftbeer","c":"dining","ic":"beer","n":["크래프트 맥주 1잔","Craft beer"],"s":["난바","Namba"],"f":[700,1000],"cau":1300,"rip":1700,"tg":["700~1,000엔","¥700–1,000"],"tp":["하이볼 450엔","Highball ¥450"],"si":2},
+{"id":"osa-knife","c":"gift","ic":"shop","n":["쿠로몬 시장 칼","Kuromon kitchen knife"],"s":["1자루","Each"],"f":[3000,8000],"cau":11000,"rip":15000,"tg":["3,000~8,000엔","¥3,000–8,000"],"tp":["각인 무료인 집","Free engraving often"],"si":1},
+{"id":"osa-takoyakipan","c":"gift","ic":"gift","n":["타코야키 팬","Takoyaki pan"],"s":["1개","Each"],"f":[1500,3000],"cau":4000,"rip":5500,"tg":["1,500~3,000엔","¥1,500–3,000"],"tp":["도톤보리 3,000엔","Dotonbori ¥3,000"],"si":1},
+{"id":"osa-castle","c":"ticket","ic":"museum","n":["오사카성 입장","Osaka Castle"],"s":["1인","Per person"],"f":[600,600],"cau":900,"rip":1300,"tg":["정가 600엔","¥600 fixed"],"tp":["주말 줄 길다","Long queues at weekends"],"si":1},
+{"id":"osa-kaiyukan","c":"ticket","ic":"ticket","n":["가이유칸 수족관","Kaiyukan aquarium"],"s":["성인","Adult"],"f":[2700,2700],"cau":3300,"rip":4000,"tg":["정가 2,700엔","¥2,700 fixed"],"tp":["온라인 100엔 할인","¥100 off online"],"si":1},
+{"id":"osa-usj","c":"ticket","ic":"ticket","n":["유니버설 1일권","Universal 1-day"],"s":["성인","Adult"],"f":[8600,10400],"cau":12000,"rip":15000,"note":["리셀 15,000엔","Resale ¥15,000"],"tg":["8,600~10,400엔","¥8,600–10,400"],"tp":["공식 앱 날짜 지정","Date-specific on the app"],"si":1},
+{"id":"osa-spaworld","c":"ticket","ic":"massage","n":["스파월드 입장","Spa World"],"s":["성인 3시간","Adult"],"f":[1500,2400],"cau":3000,"rip":3800,"tg":["1,500~2,400엔","¥1,500–2,400"],"tp":["수건 대여 포함 확인","Check towel rental"],"si":1},
+{"id":"osa-dotonbori-tout","c":"dining","ic":"bar","n":["도톤보리 호객 식당","Dotonbori tout restaurant"],"s":["2인 저녁","Dinner for two"],"f":[2500,4000],"cau":7000,"rip":10000,"note":["메뉴판과 계산서 불일치","Menu and bill differ"],"tg":["호객 무시","Ignore the tout"],"tp":["간판 있는 집으로","Go where the prices are posted"],"si":2,"scam":1},
+{"id":"osa-otosh","c":"dining","ic":"bar","n":["이자카야 좌석비","Izakaya seating charge"],"s":["1인","Per person"],"f":[300,500],"cau":700,"rip":1000,"tg":["300~500엔","¥300–500"],"tp":["앉기 전에 확인","Ask before sitting"],"si":2}
+]
+}

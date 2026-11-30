@@ -1,0 +1,37 @@
+{
+"id":"cancun","slug":"cancun","region":"americas","country":["멕시코","Mexico"],"countrySlug":"mexico",
+"name":["칸쿤","Cancún"],"cur":"MXN","sym":"MX$","accent":"#2a9d8f","lat":21.1619,"lng":-86.8515,
+"warn":["공항 택시는 존별 정액, 카운터에서 선불 — 밖에서 흥정 금지","Airport taxis are zone-priced and prepaid at the counter — never haggle outside"],
+"safety":{"level":"보통","note":["관광지 과청구와 젯스키·렌터카 보증금 분쟁. 밤에는 5th Ave 중심으로.","Overcharging and jetski/rental deposit disputes. Stay on 5th Ave at night."],
+"methods":[
+{"t":["공항 택시 흥정","Airport taxi haggle"],"h":["1,200~1,700페소 요구","Asks 1,200–1,700 pesos"],"f":["카운터 정액","Prepay at the counter"]},
+{"t":["젯스키 보증금","Jetski deposit"],"h":["수리비 수백 달러","Hundreds of dollars for damage"],"f":["4면 영상","Film all sides"]},
+{"t":["Visitax 사칭","Fake Visitax"],"h":["공항에서 550페소 요구","Asks 550 at the airport"],"f":["공식 285페소","Official 285"]}]},
+"offer":{"loc":"¿Acepta %s pesos?","rom":"acepta %s pesos","ko":"%s페소면 살게요","en":"Will you take %s pesos?"},
+"phr":[
+{"id":"toomuch","loc":"Es demasiado caro","rom":"es demasiado caro","ko":"너무 비싸요","en":"Too expensive"},
+{"id":"cheap","loc":"¿Puede bajar el precio?","rom":"puede bajar el precio","ko":"조금 깎아 주세요","en":"Can you lower it?"},
+{"id":"dcc","loc":"Cóbrame en pesos, por favor","rom":"cóbrame en pesos","ko":"페소로 결제해 주세요","en":"Charge me in pesos"}],
+"src":[
+{"t":"칸쿤 공항 택시 2026","d":"2026.11.03","u":"https://www.ttandmore.com/blog/cancun-airport-taxi-prices-2026/"},
+{"t":"Visitax 공식","d":"2026","u":"https://visitax.gob.mx/sitio/"},
+{"t":"가짜 Visitax 보도","d":"2026.10","u":"https://viewfromthewing.com/cancun-tax-collectors-confronted-at-the-airport/"}],
+"items":[
+{"id":"cun-airport","c":"taxi","ic":"taxi","n":["공항 → 호텔존","Airport → Hotel Zone"],"s":["1대, 존별 정액","Per car, by zone"],"f":[600,1200],"cau":1500,"rip":1900,"note":["1,200~1,700 요구","Asks 1,200–1,700"],"tg":["카운터 선불","Prepay at the counter"],"tp":["호텔 이름·km 지점 말하기","Give the hotel and km marker"],"si":0,"top":1},
+{"id":"cun-ado","c":"taxi","ic":"bus","n":["ADO 버스 → 시내","ADO bus to downtown"],"s":["1인","Per person"],"f":[250,400],"cau":500,"rip":650,"tg":["250~400","250–400"],"tp":["터미널에서 탑승","Departs from the terminal"],"si":0},
+{"id":"cun-taxi-city","c":"taxi","ic":"taxi","n":["호텔존 → 다운타운","Hotel Zone → downtown"],"s":["1대","Per car"],"f":[200,400],"cau":550,"rip":750,"tg":["200~400","200–400"],"tp":["정액 협의","Agree a flat fare"],"si":0},
+{"id":"cun-taco","c":"fruit","ic":"food","n":["타코 3개","Tacos, 3"],"s":["타코리아","Taqueria"],"f":[30,60],"cau":85,"rip":120,"tg":["30~60","30–60"],"tp":["관광지 80","Tourist spots 80"],"si":1,"top":2},
+{"id":"cun-marquesita","c":"fruit","ic":"snack","n":["마르케시타 1개","Marquesita"],"s":["광장 노점","Plaza stall"],"f":[50,80],"cau":110,"rip":150,"tg":["50~80","50–80"],"tp":["치즈+누텔라","Cheese and Nutella"],"si":1},
+{"id":"cun-ceviche","c":"fruit","ic":"food","n":["세비체 1접시","Ceviche"],"s":["식당","Restaurant"],"f":[150,250],"cau":320,"rip":420,"tg":["150~250","150–250"],"tp":["관광지 300","Tourist spots 300"],"si":1},
+{"id":"cun-beer","c":"dining","ic":"beer","n":["맥주 1병","Beer"],"s":["마트·바","Mart / bar"],"f":[30,60],"cau":85,"rip":120,"tg":["30~60","30–60"],"tp":["바 70","Bars 70"],"si":1},
+{"id":"cun-coco","c":"dining","ic":"fruit","n":["코코 프리오","Coco frío"],"s":["해변 노점","Beach stall"],"f":[40,60],"cau":85,"rip":110,"tg":["40~60","40–60"],"tp":["해변 80","Beach 80"],"si":1},
+{"id":"cun-visitax","c":"ticket","ic":"ticket","n":["Visitax 1인","Visitax"],"s":["1인 1회","Per person"],"f":[285,293],"cau":350,"rip":550,"note":["공항 550 요구","550 asked at the airport"],"tg":["공식 285","Official 285"],"tp":["visitax.gob.mx에서 직접","Pay on the official portal"],"si":1,"scam":1,"top":3},
+{"id":"cun-tulum","c":"ticket","ic":"temple","n":["툴룸 유적 입장","Tulum ruins"],"s":["외국인","Foreign adult"],"f":[95,100],"cau":140,"rip":190,"tg":["정가 95","95 fixed"],"tp":["오전 일찍","Go early"],"si":1},
+{"id":"cun-chichen","c":"ticket","ic":"temple","n":["치첸이차 당일 투어","Chichen Itza day tour"],"s":["1인","Per person"],"f":[1200,1800],"cau":2200,"rip":2800,"tg":["1,200~1,800","1,200–1,800"],"tp":["입장료 포함 확인","Check entry included"],"si":1},
+{"id":"cun-jetski","c":"ticket","ic":"boat","n":["젯스키 30분","Jetski, 30 min"],"s":["1대","Per jet ski"],"f":[1200,2000],"cau":2500,"rip":3500,"note":["보증금 분쟁","Deposit disputes"],"tg":["4면 영상","Film all sides"],"tp":["타기 전 흠집 촬영","Film every scratch"],"si":1,"scam":1},
+{"id":"cun-massage","c":"ticket","ic":"massage","n":["마사지 60분","Massage, 60 min"],"s":["해변·스파","Beach / spa"],"f":[600,1000],"cau":1300,"rip":1700,"tg":["600~1,000","600–1,000"],"tp":["팁 100","Tip 100"],"si":1},
+{"id":"cun-sombrero","c":"gift","ic":"shirt","n":["솜브레로 1개","Sombrero"],"s":["시장","Market"],"f":[200,400],"cau":550,"rip":750,"tg":["200~400","200–400"],"tp":["부른 값의 50%부터","Open at 50%"],"si":1},
+{"id":"cun-vanilla","c":"gift","ic":"bottle","n":["바닐라 100ml","Vanilla 100 ml"],"s":["마트·시장","Market"],"f":[100,200],"cau":280,"rip":380,"tg":["100~200","100–200"],"tp":["합성 바닐린 확인","Check for real vanilla"],"si":1},
+{"id":"cun-beachclub","c":"dining","ic":"bar","n":["비치클럽 최소 소비","Beach club minimum"],"s":["1인","Per person"],"f":[300,600],"cau":800,"rip":1100,"note":["선베드 값 별도","Lounger fee extra"],"tg":["최소 소비 확인","Ask the minimum"],"tp":["입장 전 물어라","Ask before sitting"],"si":1,"scam":1}
+]
+}

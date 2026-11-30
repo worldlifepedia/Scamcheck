@@ -1,0 +1,38 @@
+{
+"id":"hanoi","slug":"hanoi","region":"asia","country":["베트남","Vietnam"],"countrySlug":"vietnam",
+"name":["하노이","Hanoi"],"cur":"VND","sym":"₫","accent":"#ffa94d","lat":21.0278,"lng":105.8342,
+"warn":["공항 “택시” 호객은 3배 — 그랩·86번 버스만","Airport taxi touts charge triple — use Grab or bus 86"],
+"safety":{"level":"보통","note":["폭력은 드물고 대부분 몇 달러 과청구. 오토바이 가방 낚아채기 주의.","Mostly a few dollars of overcharging. Watch motorbike bag snatches."],
+"methods":[
+{"t":["공항 택시 호객","Airport tout"],"h":["정액 3배, 고속 미터","Triple flat, fast meter"],"f":["그랩·86번 버스","Grab or bus 86"]},
+{"t":["지폐 바꿔치기","Note swap"],"h":["500k를 20k로 바꿔 셈","Swaps 500k for 20k"],"f":["소리 내어 세기","Count aloud"]},
+{"t":["오토바이 스낵","Motorbike snatch"],"h":["도로 쪽 폰·가방","Phones on the road side"],"f":["안쪽으로 들기","Keep it inside"]}]},
+"offer":{"loc":"Tôi trả %s đồng được không?","rom":"tôi trả %s đồng được không","ko":"%s동이면 살게요","en":"I will pay %s dong"},
+"phr":[
+{"id":"meter","loc":"Bật đồng hồ giúp tôi nhé","rom":"bật đồng hồ giúp tôi nhé","ko":"미터기 켜 주세요","en":"Please turn on the meter"},
+{"id":"toomuch","loc":"Đắt quá","rom":"đắt quá","ko":"너무 비싸요","en":"Too expensive"},
+{"id":"cheap","loc":"Bớt một chút được không?","rom":"bớt một chút được không","ko":"조금 깎아 주세요","en":"Can you lower it?"},
+{"id":"dcc","loc":"Tính bằng tiền Việt nhé","rom":"tính bằng tiền Việt nhé","ko":"동으로 결제해 주세요","en":"Charge me in dong"}],
+"src":[
+{"t":"노이바이 공항 교통","d":"2026","u":"https://www.hanoiairportonline.com/"},
+{"t":"하노이 물가 2026","d":"2026.10","u":"https://thedylanharris.com/hanoi-first-time/"},
+{"t":"Numbeo 하노이","d":"2026.11","u":"https://www.numbeo.com/cost-of-living/in/Hanoi"}],
+"items":[
+{"id":"han-airport","c":"taxi","ic":"taxi","n":["노이바이 → 구시가지","Noi Bai → Old Quarter"],"s":["약 35km","35 km"],"f":[250000,400000],"cau":500000,"rip":700000,"note":["호객 700,000+","Touts 700,000+"],"tg":["그랩 25~40만","Grab 250–400k"],"tp":["버스 86번 45,000동","Bus 86 is 45,000"],"ph":["meter"],"si":0,"top":1},
+{"id":"han-bus86","c":"taxi","ic":"bus","n":["공항버스 86번","Airport bus 86"],"s":["1인, 55분","Per person"],"f":[45000,45000],"cau":60000,"rip":90000,"tg":["정가 45,000","45,000 fixed"],"tp":["호안끼엠 하차","Stops at Hoan Kiem"],"si":0},
+{"id":"han-cyclo","c":"taxi","ic":"taxi","n":["시클로 30분","Cyclo, 30 min"],"s":["1대","Per cyclo"],"f":[100000,150000],"cau":200000,"rip":300000,"tg":["10~15만","100–150k"],"tp":["타기 전 흥정","Agree first"],"si":1},
+{"id":"han-buncha","c":"fruit","ic":"food","n":["분짜","Bun cha"],"s":["로컬 식당","Local shops"],"f":[40000,70000],"cau":90000,"rip":120000,"tg":["4~7만","40–70k"],"tp":["점심에 먹는다","Lunch dish"],"si":1,"top":2},
+{"id":"han-pho","c":"fruit","ic":"food","n":["쌀국수 한 그릇","Pho"],"s":["로컬 식당","Local shops"],"f":[40000,70000],"cau":90000,"rip":120000,"tg":["4~7만","40–70k"],"tp":["소고기 6만","Beef 60k"],"si":1},
+{"id":"han-eggcoffee","c":"fruit","ic":"coffee","n":["에그커피","Egg coffee"],"s":["카페 장","Cafe Giang"],"f":[25000,50000],"cau":65000,"rip":90000,"tg":["2.5~5만","25–50k"],"tp":["카페 장 35,000","Cafe Giang 35,000"],"si":1},
+{"id":"han-banhmi","c":"fruit","ic":"food","n":["반미 1개","Banh mi"],"s":["길거리","Street stalls"],"f":[25000,50000],"cau":70000,"rip":100000,"tg":["2.5~5만","25–50k"],"tp":["줄 서는 로컬 집","Follow the local queue"],"si":1},
+{"id":"han-beerhoi","c":"dining","ic":"beer","n":["비아 호이 1잔","Bia hoi"],"s":["노점·비어홀","Street bars"],"f":[10000,20000],"cau":30000,"rip":45000,"tg":["1~2만","10–20k"],"tp":["타 호이 15,000","Ta Hien 15,000"],"si":1},
+{"id":"han-mango","c":"fruit","ic":"fruit","n":["망고 1kg","Mango, 1 kg"],"s":["동쑤언 시장","Dong Xuan market"],"f":[25000,45000],"cau":70000,"rip":100000,"tg":["1kg 25~45k","25–45k/kg"],"tp":["시장 밖이 싸다","Cheaper outside the market"],"si":1},
+{"id":"han-longan","c":"fruit","ic":"fruit","n":["롱안 1kg","Longan, 1 kg"],"s":["시장","Market"],"f":[30000,50000],"cau":75000,"rip":110000,"tg":["1kg 3~5만","30–50k/kg"],"tp":["7~8월 제철","Season Jul–Aug"],"si":1},
+{"id":"han-waterpuppet","c":"ticket","ic":"ticket","n":["수상인형극","Water puppet show"],"s":["1인","Per person"],"f":[150000,200000],"cau":260000,"rip":350000,"tg":["15~20만","150–200k"],"tp":["공식 극장","Official theatre"],"si":1},
+{"id":"han-temple","c":"ticket","ic":"temple","n":["문묘 입장","Temple of Literature"],"s":["1인","Per person"],"f":[70000,70000],"cau":100000,"rip":140000,"tg":["정가 7만","70k fixed"],"tp":["아침이 한적","Mornings are quiet"],"si":1},
+{"id":"han-silk","c":"gift","ic":"shirt","n":["실크 스카프","Silk scarf"],"s":["항가이 거리","Hang Gai"],"f":[200000,500000],"cau":700000,"rip":1000000,"tg":["20~50만","200–500k"],"tp":["40%부터 흥정","Open at 40%"],"si":1},
+{"id":"han-conical","c":"gift","ic":"shirt","n":["논라 1개","Conical hat"],"s":["시장·거리","Market"],"f":[50000,100000],"cau":150000,"rip":220000,"tg":["5~10만","50–100k"],"tp":["관광지 15만","Tourist spots 150k"],"si":1},
+{"id":"han-coffee","c":"gift","ic":"coffee","n":["원두 250g","Coffee beans 250 g"],"s":["카페·시장","Cafe"],"f":[80000,150000],"cau":200000,"rip":280000,"tg":["8~15만","80–150k"],"tp":["분쇄 요청","They can grind"],"si":1},
+{"id":"han-massage","c":"ticket","ic":"massage","n":["마사지 60분","Massage, 60 min"],"s":["구시가지","Old Quarter"],"f":[200000,400000],"cau":550000,"rip":750000,"tg":["20~40만","200–400k"],"tp":["팁 5만","Tip 50k"],"si":1}
+]
+}

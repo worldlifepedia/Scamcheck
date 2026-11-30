@@ -1,0 +1,38 @@
+{
+"id":"rome","slug":"rome","region":"europe","country":["이탈리아","Italy"],"countrySlug":"italy",
+"name":["로마","Rome"],"cur":"EUR","sym":"€","accent":"#ff7a45","lat":41.9028,"lng":12.4964,
+"warn":["서서 마시면 €1.2, 앉으면 €4 — 같은 커피","Standing €1.20, seated €4 — same coffee"],
+"safety":{"level":"높음","note":["이탈리아 소매치기 1위 도시. 테르미니와 64번 버스가 작전 지역.","Italy's pickpocket capital. Termini and bus 64 are hotspots."],
+"methods":[
+{"t":["발권기 도와주기","Ticket-machine help"],"h":["조작하는 척하며 핀을 봄","Watches your PIN"],"f":["혼자, 키패드 가리기","Alone, cover the keypad"]},
+{"t":["64번 버스 압박","Bus 64 crush"],"h":["문 앞 3인조가 밀고 지갑","Three at the door"],"f":["A선+도보","Metro A and walk"]},
+{"t":["A선 문 닫힐 때","Metro door grab"],"h":["밀치고 가방","Push and grab"],"f":["문에서 떨어져","Stay off the doors"]}]},
+"offer":{"loc":"Posso pagare %s euro","rom":"posso pagare %s euro","ko":"%s유로면 살게요","en":"I will pay €%s"},
+"phr":[
+{"id":"meter","loc":"Usi il tassametro, per favore","rom":"usi il tassametro, per favore","ko":"미터기 켜 주세요","en":"Please use the meter"},
+{"id":"toomuch","loc":"È troppo caro","rom":"è troppo caro","ko":"너무 비싸요","en":"Too expensive"},
+{"id":"cheap","loc":"Può farmi uno sconto?","rom":"può farmi uno sconto","ko":"조금 깎아 주세요","en":"Can you give a discount?"},
+{"id":"dcc","loc":"Addebiti in euro, per favore","rom":"addebiti in euro, per favore","ko":"유로로 결제해 주세요","en":"Charge me in euros"}],
+"src":[
+{"t":"로마시 택시 요금","d":"2026.07","u":"https://romamobilita.it/muoversi-a-roma/taxi/"},
+{"t":"콜로세움 공식","d":"2026.10","u":"https://colosseo.it/en/tickets/colosseum-roman-forum-palatine/"},
+{"t":"에스프레소 가격 조사","d":"2026.10","u":"https://roma.corriere.it/"},
+{"t":"Numbeo 로마","d":"2026.11","u":"https://www.numbeo.com/cost-of-living/in/Rome"}],
+"items":[
+{"id":"rom-fco","c":"taxi","ic":"taxi","n":["피우미치노 → 시내","Fiumicino → centre"],"s":["성벽 안 정액","Fixed inside the walls"],"f":[55,55],"cau":65,"rip":80,"note":["€80+ 요구","€80+ asks"],"tg":["정액 €55","€55 fixed"],"tp":["모든 할증 포함·영수증","All surcharges included"],"si":0,"top":1},
+{"id":"rom-ciampino","c":"taxi","ic":"bus","n":["차암피노 → 테르미니","Ciampino → Termini"],"s":["버스 1인","Bus per person"],"f":[7,10],"cau":15,"rip":22,"tg":["€7~10","€7–10"],"tp":["택시 정액 €31","Taxi fixed €31"],"si":0},
+{"id":"rom-espresso","c":"fruit","ic":"coffee","n":["에스프레소","Espresso"],"s":["바 vs 테이블","Bar vs table"],"f":[1.2,1.5],"cau":2.5,"rip":4,"note":["테라스 €5–8","Terrace €5–8"],"tg":["서서 마셔라","Stand at the bar"],"tp":["banco €1.19 평균","Bar average €1.19"],"si":2,"top":2},
+{"id":"rom-pizza","c":"fruit","ic":"food","n":["피자 알 탈리오 1조각","Pizza al taglio"],"s":["1조각","Per slice"],"f":[2.5,4],"cau":5,"rip":7,"tg":["€2.5~4","€2.5–4"],"tp":["무게로 파는 집 확인","Some sell by weight"],"si":2},
+{"id":"rom-suppli","c":"fruit","ic":"food","n":["수플리 1개","Supplì"],"s":["프리터리아","Fry shop"],"f":[2,3],"cau":4,"rip":5.5,"tg":["€2~3","€2–3"],"tp":["관광지 €4","Tourist spots €4"],"si":2},
+{"id":"rom-gelato","c":"fruit","ic":"ice","n":["젤라토 스몰컵","Gelato small cup"],"s":["2가지 맛","Two flavours"],"f":[2.5,4],"cau":5,"rip":6.5,"tg":["€2.5~4","€2.5–4"],"tp":["광장 두 블록 뒤","Two blocks from the square"],"si":2},
+{"id":"rom-carbonara","c":"dining","ic":"food","n":["카르보나라 1접시","Carbonara"],"s":["트라토리아","Trattoria"],"f":[12,18],"cau":22,"rip":30,"tg":["€12~18","€12–18"],"tp":["점심 메뉴가 싸다","Lunch menu is cheaper"],"si":3},
+{"id":"rom-aperitivo","c":"dining","ic":"bar","n":["아페리티보 1잔","Aperitivo"],"s":["바","Bar"],"f":[8,12],"cau":15,"rip":20,"tg":["€8~12","€8–12"],"tp":["안주 포함","Includes snacks"],"si":3},
+{"id":"rom-leather","c":"gift","ic":"bag","n":["가죽 가방","Leather bag"],"s":["1개","Each"],"f":[80,200],"cau":280,"rip":380,"tg":["€80~200","€80–200"],"tp":["Made in Italy 표기","Check the label"],"si":3},
+{"id":"rom-limoncello","c":"gift","ic":"bottle","n":["리몬첼로 500ml","Limoncello 500 ml"],"s":["1병","Per bottle"],"f":[12,20],"cau":28,"rip":38,"tg":["€12~20","€12–20"],"tp":["공항 2배","Airport doubles it"],"si":3},
+{"id":"rom-coffee-beans","c":"gift","ic":"coffee","n":["원두 250g","Coffee beans 250 g"],"s":["로스터리","Roastery"],"f":[8,15],"cau":20,"rip":28,"tg":["€8~15","€8–15"],"tp":["분쇄 요청","They can grind"],"si":3},
+{"id":"rom-colosseum","c":"ticket","ic":"museum","n":["콜로세움 입장","Colosseum"],"s":["포로 로마노 포함","Includes Forum"],"f":[18,18],"cau":24,"rip":50,"note":["리셀 €90","Resale €90"],"tg":["공식 €18","Official €18"],"tp":["ticketing.colosseo.it만","Only the official site"],"si":1,"scam":1,"top":3},
+{"id":"rom-vatican","c":"ticket","ic":"museum","n":["바티칸 박물관","Vatican Museums"],"s":["성인","Adult"],"f":[20,20],"cau":30,"rip":45,"tg":["정가 €20","€20 fixed"],"tp":["공식 온라인 예약","Book official"],"si":1},
+{"id":"rom-pantheon","c":"ticket","ic":"temple","n":["판테온 입장","Pantheon"],"s":["성인","Adult"],"f":[5,5],"cau":8,"rip":12,"tg":["정가 €5","€5 fixed"],"tp":["현장 결제","Pay on site"],"si":1},
+{"id":"rom-coperto","c":"dining","ic":"food","n":["코페르토·봉사료","Coperto"],"s":["1인","Per person"],"f":[2,5],"cau":7,"rip":10,"note":["메뉴에 없이 붙음","Added with no menu line"],"tg":["정상 €2~5","Normal €2–5"],"tp":["7유로 넘으면 이의","Challenge above €7"],"si":3,"scam":1}
+]
+}

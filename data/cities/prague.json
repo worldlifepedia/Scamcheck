@@ -1,0 +1,523 @@
+{
+ "id": "prague",
+ "slug": "prague",
+ "region": "europe",
+ "country": [
+  "체코",
+  "Czechia"
+ ],
+ "countrySlug": "czechia",
+ "name": [
+  "프라하",
+  "Prague"
+ ],
+ "cur": "CZK",
+ "sym": "Kč",
+ "accent": "#c084fc",
+ "lat": 50.0755,
+ "lng": 14.4378,
+ "warn": [
+  "광장 테라스 맥주 3배 — 한 블록만 벗어나라",
+  "Old Town Square beer is triple; walk one block"
+ ],
+ "safety": {
+  "level": "보통",
+  "note": [
+   "구시가지 광장·카를교·트램 22번이 소매치기 다발 지역.",
+   "Old Town Square, Charles Bridge and tram 22 are pickpocket hotspots."
+  ],
+  "methods": [
+   {
+    "t": [
+     "환전 사기",
+     "Exchange scam"
+    ],
+    "h": [
+     "0% 수수료라더니 수수료 폭탄",
+     "“0% fee” then a huge commission"
+    ],
+    "f": [
+     "카드·공식 환전소",
+     "Card or official exchange"
+    ]
+   },
+   {
+    "t": [
+     "택시·광장 값",
+     "Taxi and square prices"
+    ],
+    "h": [
+     "“유로만” 3배 요금",
+     "“Euros only” at triple"
+    ],
+    "f": [
+     "Bolt·앱",
+     "Bolt or the app"
+    ]
+   }
+  ]
+ },
+ "offer": {
+  "loc": "Můžu zaplatit %s Kč",
+  "rom": "můžu zaplatit %s korun",
+  "ko": "%s코루나면 살게요",
+  "en": "I will pay %s CZK"
+ },
+ "phr": [
+  {
+   "id": "meter",
+   "loc": "Zapněte prosím taxametr",
+   "rom": "zapněte prosím taxametr",
+   "ko": "미터기 켜 주세요",
+   "en": "Please turn on the meter"
+  },
+  {
+   "id": "toomuch",
+   "loc": "To je moc drahé",
+   "rom": "to je moc drahé",
+   "ko": "너무 비싸요",
+   "en": "Too expensive"
+  },
+  {
+   "id": "cheap",
+   "loc": "Můžete to zlevnit?",
+   "rom": "můžete to zlevnit",
+   "ko": "조금 깎아 주세요",
+   "en": "Can you lower it?"
+  },
+  {
+   "id": "dcc",
+   "loc": "Účtujte v korunách, prosím",
+   "rom": "účtujte v korunách",
+   "ko": "코루나로 결제해 주세요",
+   "en": "Charge me in korunas"
+  }
+ ],
+ "src": [
+  {
+   "t": "DPP 요금",
+   "d": "2026",
+   "u": "https://www.dpp.cz/en/fares"
+  },
+  {
+   "t": "프라하 맥주 가이드",
+   "d": "2026.07",
+   "u": "https://pragueguide.beer/blog/how-much-does-beer-cost-in-prague-2026/"
+  },
+  {
+   "t": "Numbeo 프라하",
+   "d": "2026.11",
+   "u": "https://www.numbeo.com/cost-of-living/in/Prague"
+  }
+ ],
+ "items": [
+  {
+   "id": "prg-airport",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "공항 → 구시가지",
+    "Airport → Old Town"
+   ],
+   "s": [
+    "약 17km",
+    "17 km"
+   ],
+   "f": [
+    400,
+    650
+   ],
+   "cau": 800,
+   "rip": 1100,
+   "note": [
+    "호객 1,200",
+    "Touts 1,200"
+   ],
+   "tg": [
+    "Bolt 400",
+    "Bolt 400"
+   ],
+   "tp": [
+    "공식 택시·Bolt",
+    "Official taxi or Bolt"
+   ],
+   "si": 0,
+   "top": 1
+  },
+  {
+   "id": "prg-bus",
+   "c": "taxi",
+   "ic": "bus",
+   "n": [
+    "공항버스 119",
+    "Airport bus 119"
+   ],
+   "s": [
+    "1인, 30분",
+    "Per person"
+   ],
+   "f": [
+    40,
+    40
+   ],
+   "cau": 60,
+   "rip": 90,
+   "tg": [
+    "정가 40",
+    "40 fixed"
+   ],
+   "tp": [
+    "나드라지 호스티바르 환승",
+    "Transfer at Nádraží Veleslavín"
+   ],
+   "si": 0
+  },
+  {
+   "id": "prg-beer",
+   "c": "fruit",
+   "ic": "beer",
+   "n": [
+    "맥주 0.5L",
+    "Beer 0.5 L"
+   ],
+   "s": [
+    "광장 vs 동네",
+    "Square vs local"
+   ],
+   "f": [
+    39,
+    80
+   ],
+   "cau": 110,
+   "rip": 140,
+   "note": [
+    "광장 120–189",
+    "Square 120–189"
+   ],
+   "tg": [
+    "동네 60~80",
+    "Local 60–80"
+   ],
+   "tp": [
+    "한 블록 뒤 60",
+    "One block back 60"
+   ],
+   "si": 1,
+   "top": 2
+  },
+  {
+   "id": "prg-goulash",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "굴라시",
+    "Goulash"
+   ],
+   "s": [
+    "호스포다",
+    "Hospoda"
+   ],
+   "f": [
+    180,
+    280
+   ],
+   "cau": 350,
+   "rip": 450,
+   "tg": [
+    "180~280",
+    "180–280"
+   ],
+   "tp": [
+    "점심 정식 200",
+    "Lunch set 200"
+   ],
+   "si": 1
+  },
+  {
+   "id": "prg-svickova",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "스비치코바",
+    "Svíčková"
+   ],
+   "s": [
+    "호스포다",
+    "Hospoda"
+   ],
+   "f": [
+    200,
+    300
+   ],
+   "cau": 380,
+   "rip": 480,
+   "tg": [
+    "200~300",
+    "200–300"
+   ],
+   "tp": [
+    "크네들리키 포함",
+    "Includes dumplings"
+   ],
+   "si": 1
+  },
+  {
+   "id": "prg-trdelnik",
+   "c": "dining",
+   "ic": "snack",
+   "n": [
+    "트르들니크",
+    "Trdelník"
+   ],
+   "s": [
+    "광장 노점",
+    "Square stall"
+   ],
+   "f": [
+    80,
+    120
+   ],
+   "cau": 160,
+   "rip": 220,
+   "tg": [
+    "80~120",
+    "80–120"
+   ],
+   "tp": [
+    "관광지 180",
+    "Tourist spots 180"
+   ],
+   "si": 1
+  },
+  {
+   "id": "prg-ham",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "광장 햄 100g",
+    "Square ham 100 g"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "cau": 140,
+   "rip": 190,
+   "note": [
+    "무게 속이기",
+    "Scale tricks"
+   ],
+   "tg": [
+    "무게 확인",
+    "Check the weight"
+   ],
+   "tp": [
+    "광장 햄은 비싸다",
+    "Square ham is pricey"
+   ],
+   "si": 1,
+   "scam": 1
+  },
+  {
+   "id": "prg-coffee",
+   "c": "dining",
+   "ic": "coffee",
+   "n": [
+    "카페 커피",
+    "Cafe coffee"
+   ],
+   "s": [
+    "카페",
+    "Cafe"
+   ],
+   "f": [
+    55,
+    85
+   ],
+   "cau": 110,
+   "rip": 140,
+   "tg": [
+    "55~85",
+    "55–85"
+   ],
+   "tp": [
+    "동네 60",
+    "Local 60"
+   ],
+   "si": 2
+  },
+  {
+   "id": "prg-tram",
+   "c": "taxi",
+   "ic": "train",
+   "n": [
+    "트램 30분권",
+    "Tram, 30 min"
+   ],
+   "s": [
+    "1회",
+    "Single"
+   ],
+   "f": [
+    30,
+    40
+   ],
+   "cau": 50,
+   "rip": 80,
+   "tg": [
+    "30~40",
+    "30–40"
+   ],
+   "tp": [
+    "차내 80",
+    "On board 80"
+   ],
+   "si": 0
+  },
+  {
+   "id": "prg-castle",
+   "c": "ticket",
+   "ic": "museum",
+   "n": [
+    "프라하성 회랑권",
+    "Prague Castle circuit"
+   ],
+   "s": [
+    "성인",
+    "Adult"
+   ],
+   "f": [
+    350,
+    450
+   ],
+   "cau": 550,
+   "rip": 700,
+   "tg": [
+    "350~450",
+    "350–450"
+   ],
+   "tp": [
+    "공식 티켓",
+    "Official ticket"
+   ],
+   "si": 2
+  },
+  {
+   "id": "prg-clock",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "천문시계 전망대",
+    "Astronomical Clock tower"
+   ],
+   "s": [
+    "성인",
+    "Adult"
+   ],
+   "f": [
+    300,
+    350
+   ],
+   "cau": 450,
+   "rip": 600,
+   "tg": [
+    "300~350",
+    "300–350"
+   ],
+   "tp": [
+    "정각 인형극 무료",
+    "The hourly show is free"
+   ],
+   "si": 2
+  },
+  {
+   "id": "prg-absinthe",
+   "c": "gift",
+   "ic": "bottle",
+   "n": [
+    "압생트 500ml",
+    "Absinthe 500 ml"
+   ],
+   "s": [
+    "1병",
+    "Per bottle"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "cau": 550,
+   "rip": 750,
+   "tg": [
+    "200~400",
+    "200–400"
+   ],
+   "tp": [
+    "공항 2배",
+    "Airport doubles it"
+   ],
+   "si": 2
+  },
+  {
+   "id": "prg-garnet",
+   "c": "gift",
+   "ic": "gem",
+   "n": [
+    "가넷 목거리",
+    "Garnet necklace"
+   ],
+   "s": [
+    "1개",
+    "Each"
+   ],
+   "f": [
+    1000,
+    3000
+   ],
+   "cau": 4500,
+   "rip": 6500,
+   "tg": [
+    "1,000~3,000",
+    "1,000–3,000"
+   ],
+   "tp": [
+    "감정서 요구",
+    "Ask for a certificate"
+   ],
+   "si": 2,
+   "scam": 1
+  },
+  {
+   "id": "prg-marionette",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "마리오네트 인형",
+    "Marionette"
+   ],
+   "s": [
+    "1개",
+    "Each"
+   ],
+   "f": [
+    300,
+    800
+   ],
+   "cau": 1100,
+   "rip": 1500,
+   "tg": [
+    "300~800",
+    "300–800"
+   ],
+   "tp": [
+    "광장 2배",
+    "Square doubles it"
+   ],
+   "si": 2
+  }
+ ]
+}

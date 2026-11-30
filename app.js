@@ -1,564 +1,916 @@
-/* FairPrice Wiki — app */
+/* ScamCheck v2.0 — map-first price checker */
 (function () {
-  const D = window.FP_DATA, S = window.FPStore;
-  const FALLBACK_FX = { USD:1, KRW:1334.28, EUR:0.9143, GBP:0.7634, CAD:1.4251, AUD:1.5048, NZD:1.8301, CHF:0.8365, SEK:10.2616, NOK:9.8007, PLN:4.0847, CZK:22.3206, JPY:159.54, SGD:1.2907, TWD:32.965, HKD:7.8286, THB:33.921, VND:25828.8, IDR:18342, PHP:63.802, MYR:4.1222, INR:93.155, CNY:6.6639, AED:3.6725, SAR:3.75, BRL:5.5428, MXN:19.634, TRY:50.794 };
-  const NO_DEC = new Set(["KRW","JPY","IDR","VND","CLP","PYG","HUF"]);
+  "use strict";
+  const M = window.FP_META, MAP = window.FP_MAP, S = window.FPStore;
   const $ = (s, r = document) => r.querySelector(s);
-  const el = (t, c, h) => { const n = document.createElement(t); if (c) n.className = c; if (h != null) n.innerHTML = h; return n; };
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const NO_DEC = new Set(["KRW", "JPY", "VND", "IDR", "HUF", "CLP", "PYG"]);
+  const CATS = ["taxi", "fruit", "dining", "mart", "gift", "ticket"];
+  const CAT_META = {
+    taxi: { emoji: "🚕", ic: "taxi" }, fruit: { emoji: "🥭", ic: "fruit" },
+    dining: { emoji: "🍜", ic: "food" }, mart: { emoji: "🏪", ic: "water" },
+    gift: { emoji: "🎁", ic: "gift" }, ticket: { emoji: "🎟️", ic: "ticket" },
+  };
+  const FALLBACK_FX = { USD: 1, KRW: 1334.28, EUR: 0.9143, GBP: 0.7634, CAD: 1.4251, AUD: 1.5048, NZD: 1.8301, CHF: 0.8365, SEK: 10.2616, NOK: 9.8007, PLN: 4.0847, CZK: 22.3206, JPY: 159.54, SGD: 1.2907, TWD: 32.965, HKD: 7.8286, THB: 33.921, VND: 25828.8, IDR: 18342, PHP: 63.802, MYR: 4.1222, INR: 93.155, CNY: 6.6639, AED: 3.6725, SAR: 3.75, BRL: 5.5428, MXN: 19.634, TRY: 50.794, HUF: 352.4, EGP: 48.2, MAD: 9.92 };
+
+  const I18N = {
+    ko: {
+      home: "홈", search: "검색", searchPh: "도시·품목 검색 (예: 방콕 망고)", close: "닫기",
+      heroTitle: "부른 값, 정상일까?", heroSub: "지도에서 도시를 고르면 공항 택시부터 바나나 한 송이까지, 2026 정상 시세가 바로 나옵니다.",
+      popular: "한국인이 많이 가는 곳", allCities: "전체 도시", citiesBy: "도시별 시세", regions: { all: "전체", asia: "아시아", europe: "유럽", mena: "중동·아프리카", americas: "미주" },
+      items: "개 품목", open: "열기", all: "전체", scamOnly: "🚨 바가지·스캠만", searchIn: "이 도시에서 검색 (예: 망고)",
+      fair: "정상", negotiable: "네고 가능", rip: "바가지", fairTop: "정상 상한", caution: "흥정 시작",
+      pricePh: "부른 값", verdictIdle: "숫자를 넣으면 바로 판정합니다", payFair: "그대로 내도 됩니다", payNego: "이 정도면 깎아보세요", payRip: "바가지입니다",
+      fairRange: "정상 시세", sayIt: "현지어로 이렇게 말하세요", showIt: "상대에게 보여주기", tip: "팁", sources: "출처·기준일",
+      reports: "최근 제보", noReports: "아직 제보가 없습니다. 다녀온 값이 있으면 남겨 주세요.", report: "가격 제보", reportShort: "제보",
+      reportTitle: "가격 제보", reportPrice: "내가 낸 값", place: "장소 유형", placeName: "세부 장소명 (선택)", unit: "수량·단위", situation: "상황", memo: "한 줄 메모 (선택)",
+      memoPh: "예: 카드기 DCC 유도함 / 흥정하니 절반으로 내림", submit: "제보 남기기", saved: "제보를 저장했습니다", needPrice: "금액을 입력하세요",
+      newItem: "목록에 없는 품목 제보", newItemName: "품목 이름", newItemCat: "분류", mine: "내 제보",
+      places: { airport: "공항", sight: "관광지 앞", street: "야시장·노점", market: "로컬 시장", mart: "마트·편의점", restaurant: "식당·카페" },
+      units: ["1개", "1kg", "1인", "편도 1회", "1병", "1시간"], tags: { fair: "🟢 정가", nego: "🟡 흥정 성공", rip: "🔴 바가지", scam: "⚠️ 스캠 주의" },
+      dcc: "DCC 계산기", dccSub: "카드 결제창에서 원화로 눌렀을 때 손해를 계산", dccLocal: "결제 금액 (현지 통화)", dccCharged: "카드에 찍힌 금액 (내 통화)",
+      dccResult: "결과", dccFee: "초과 수수료", dccGood: "정상 범위", dccOk: "카드 수수료 범위", dccBad: "DCC 수수료 (손해)", dccRip: "바가지 수준", dccTip: "현지 통화로 결제하세요. 단말기의 KRW·USD 버튼을 누르지 않으면 됩니다.",
+      dccSteps: "카드사 앱에서 ‘해외 원화결제 차단’을 켜 두면 강제 DCC도 막힙니다.", dccEmpty: "두 금액을 넣으면 초과율이 나옵니다",
+      offline: "오프라인 저장", offlineSub: "비행기 모드에서도 이 도시 시세와 문장을 봅니다", offlineBtn: "이 도시 저장", offlineDone: "저장했습니다 · 오프라인에서 열립니다",
+      safety: "치안·수법", safetySub: "이 도시에서 실제로 당하는 수법", gear: "여행 준비물", gearSub: "현지에서 많이 챙기는 실전 장비",
+      amazonSee: "Amazon에서 보기", coupangSee: "쿠팡에서 보기", aff: "제휴 링크 · 수수료를 받을 수 있습니다. 가격은 판매처에서 확인하세요.",
+      official: "공식 예매처", officialSub: "리셀·스킵더라인은 공식이 아닙니다.",
+      transfer: "정찰제 공항 픽업", transferSub: "호객·미터기 거부가 걱정되면 미리 고정가로", transferSee: "Klook에서 보기",
+      esim: "도착 전 eSIM", esimSub: "공항 와이파이 인증 전에 데이터부터", esimSee: "Airalo에서 보기",
+      back: "뒤로", fxLive: "실시간 환율", fxBase: "기준 환율", homeLabel: "내 나라", changeHome: "내 나라·통화", searchCity: "도시·품목 검색",
+      noResult: "결과가 없습니다", seeAll: "전체 보기", showLocal: "현지 통화", more: "더 보기", less: "접기", collapse: "접기",
+      reportFor: "제보", addNew: "＋ 목록에 없는 품목 제보", recentN: "최근 제보", median: "중앙값", route: "구간", sample: "예시",
+      low: "싸다", high: "비싸다", gaugeNote: "정상 범위 안이면 초록", allItems: "전체 품목", dccOpen: "계산하기", viewSheet: "자세히",
+    },
+    en: {
+      home: "Home", search: "Search", searchPh: "Search city or item (e.g. Bangkok mango)", close: "Close",
+      heroTitle: "Is that price normal?", heroSub: "Pick a city on the map and see 2026 fair prices — from airport taxis to a bunch of bananas.",
+      popular: "Where Koreans go most", allCities: "All cities", citiesBy: "Prices by city", regions: { all: "All", asia: "Asia", europe: "Europe", mena: "Middle East & Africa", americas: "Americas" },
+      items: "items", open: "Open", all: "All", scamOnly: "🚨 Overcharge only", searchIn: "Search in this city (e.g. mango)",
+      fair: "Fair", negotiable: "Negotiable", rip: "Overcharged", fairTop: "Fair top", caution: "Bargain line",
+      pricePh: "Quoted price", verdictIdle: "Type a price to judge it", payFair: "Pay it — this is normal", payNego: "Counter lower — start at the fair top", payRip: "Overcharged",
+      fairRange: "Fair range", sayIt: "Say it in the local language", showIt: "Show this to them", tip: "Tip", sources: "Sources & check date",
+      reports: "Recent reports", noReports: "No reports yet. Add what you paid.", report: "Report a price", reportShort: "Report",
+      reportTitle: "Report a price", reportPrice: "What you paid", place: "Place type", placeName: "Place name (optional)", unit: "Quantity / unit", situation: "Situation", memo: "One-line note (optional)",
+      memoPh: "e.g. pushed DCC on the card machine / halved after bargaining", submit: "Submit report", saved: "Report saved", needPrice: "Enter an amount",
+      newItem: "Report an item not listed", newItemName: "Item name", newItemCat: "Category", mine: "My report",
+      places: { airport: "Airport", sight: "At a sight", street: "Night market / stall", market: "Local market", mart: "Mart / convenience", restaurant: "Restaurant / cafe" },
+      units: ["1 pc", "1 kg", "per person", "one way", "1 bottle", "1 hour"], tags: { fair: "🟢 Fair", nego: "🟡 Bargained down", rip: "🔴 Overcharged", scam: "⚠️ Scam alert" },
+      dcc: "DCC calculator", dccSub: "See what you lose when the card machine charges your home currency", dccLocal: "Local amount", dccCharged: "Amount charged (your currency)",
+      dccResult: "Result", dccFee: "Extra fee", dccGood: "Normal", dccOk: "Card fee range", dccBad: "DCC markup (loss)", dccRip: "Overcharged",
+      dccTip: "Always pay in the local currency. Do not press the KRW/USD button.", dccSteps: "Turn on ‘block home-currency billing’ in your card app to stop forced DCC.", dccEmpty: "Enter both amounts to see the markup",
+      offline: "Save offline", offlineSub: "See this city’s prices and phrases in airplane mode", offlineBtn: "Save this city", offlineDone: "Saved · opens offline",
+      safety: "Safety & scams", safetySub: "What actually happens in this city", gear: "Travel gear", gearSub: "What people actually carry here",
+      amazonSee: "View on Amazon", coupangSee: "View on Coupang", aff: "Affiliate link · we may earn a commission. Check the price at the seller.",
+      official: "Official tickets", officialSub: "Resale and skip-the-line are not official.",
+      transfer: "Fixed-price airport pickup", transferSub: "Skip the touts and lock the fare", transferSee: "View on Klook",
+      esim: "eSIM before landing", esimSub: "Data before the airport Wi-Fi check", esimSee: "View on Airalo",
+      back: "Back", fxLive: "Live FX", fxBase: "Base rate", homeLabel: "My country", changeHome: "Country & currency", searchCity: "Search city or item",
+      noResult: "No results", seeAll: "See all", showLocal: "Local currency", more: "More", less: "Less", collapse: "Collapse",
+      reportFor: "Report", addNew: "＋ Report an item not listed", recentN: "Recent reports", median: "median", route: "Route", sample: "Example",
+      low: "Cheap", high: "Pricey", gaugeNote: "Green is the normal range", allItems: "All items", dccOpen: "Calculate", viewSheet: "Details",
+    }
+  };
+  const t = (k) => I18N[state.lang][k];
+  const L = (arr) => (arr && arr[state.lang === "ko" ? 0 : 1]) || (arr && arr[0]) || "";
 
   const state = {
-    region: "all",
-    cityId: "bangkok",
-    cat: "all",
-    itemId: null,
-    home: "KR",
-    rates: Object.assign({}, FALLBACK_FX),
-    fxLive: false,
-    fxTime: null,
-    q: ""
+    lang: "ko", home: "KR", city: null, cat: "all", q: "", scamOnly: false,
+    rates: Object.assign({}, FALLBACK_FX), fxLive: false, list: null, packs: {}, search: null,
+    collapsed: {}, region: "all", history: [],
   };
-
-  /* ---------- helpers ---------- */
-  const city = () => D.cities.find(c => c.id === state.cityId) || D.cities[0];
-  const item = (id) => { for (const c of D.cities) { const f = c.items.find(i => i.id === id); if (f) return { city: c, item: f }; } return null; };
-  const homeC = () => D.homeCountries.find(h => h.code === state.home) || D.homeCountries[0];
+  const homeC = () => M.homeCountries.find(h => h.code === state.home) || M.homeCountries[0];
   const rate = (cur) => state.rates[cur] || FALLBACK_FX[cur] || 1;
+  const conv = (amt, from, to) => (amt / rate(from)) * rate(to);
 
-  function conv(amount, from, to) {
-    if (!isFinite(amount)) return 0;
-    const usd = amount / rate(from);
-    return usd * rate(to);
+  /* ---------- format ---------- */
+  function fmtNum(n, cur) {
+    const v = Number(n) || 0;
+    const dec = NO_DEC.has(cur) ? 0 : (Math.abs(v % 1) > 0.001 ? 2 : 0);
+    return v.toLocaleString(state.lang === "ko" ? "ko-KR" : "en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec });
   }
-  function fmt(n, cur) {
-    const a = Math.abs(n);
-    let d = 0;
-    if (!NO_DEC.has(cur)) {
-      if (a >= 100) d = 0;
-      else if (a >= 10) d = Number.isInteger(n) ? 0 : 1;
-      else d = Number.isInteger(n) ? 0 : 2;
-    }
-    const v = Number(n).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
-    return v;
+  function money(n, sym, cur) { return sym + fmtNum(n, cur); }
+  function range(it, c) {
+    const [a, b] = it.f;
+    return a === b ? money(a, c.sym, c.cur) : money(a, c.sym, c.cur) + "–" + fmtNum(b, c.cur);
   }
-  function money(amount, cur) {
-    const sym = symbolOf(cur);
-    return sym + fmt(amount, cur);
-  }
-  function symbolOf(cur) {
-    const h = D.homeCountries.find(h => h.cur === cur);
-    if (h) return h.sym;
-    const c = D.cities.find(c => c.cur === cur);
-    return c ? c.sym : "";
-  }
-  function homeLine(amountLocal, curLocal) {
+  function homeAmt(amt, cur) {
     const h = homeC();
-    if (h.cur === curLocal) return "";
-    const v = conv(amountLocal, curLocal, h.cur);
-    return "≈ " + h.sym + fmt(v, h.cur);
+    if (h.cur === cur) return "";
+    const v = conv(amt, cur, h.cur);
+    const dec = NO_DEC.has(h.cur) ? 0 : (v < 10 ? 2 : v < 100 ? 1 : 0);
+    return "≈ " + h.sym + v.toLocaleString(state.lang === "ko" ? "ko-KR" : "en-US", { maximumFractionDigits: dec });
   }
-  function homeAmount(amountLocal, curLocal) {
-    const h = homeC();
-    return conv(amountLocal, curLocal, h.cur);
+  function fmtDate(ts) {
+    const d = new Date(ts), now = new Date();
+    const days = Math.floor((now - d) / 86400000);
+    if (days <= 0) return state.lang === "ko" ? "오늘" : "today";
+    if (days === 1) return state.lang === "ko" ? "어제" : "yesterday";
+    if (days < 30) return state.lang === "ko" ? days + "일 전" : days + "d ago";
+    return d.toISOString().slice(0, 7).replace("-", ".");
   }
 
-  /* 내 나라 기준가 대비 배지 — 비교 성립하는 카테고리만 */
-  function compareChip(it, c) {
-    if (!it.cmp) return "";
-    const h = homeC();
-    const base = h.base && h.base[it.cmp];
-    if (!base) return "";
-    if (h.code === "KR" && c.id === "seoul") return "";
-    if (h.code === "JP" && (c.id === "tokyo" || c.id === "osaka")) return "";
-    const midLocal = (it.fair[0] + it.fair[1]) / 2;
-    const midHome = homeAmount(midLocal, c.cur);
-    const r = midHome / base;
-    if (!isFinite(r) || r <= 0.12 || r >= 9) return "";
-    let txt;
-    if (Math.abs(r - 1) < 0.13) txt = "비슷";
-    else if (r < 1) txt = Math.round((1 - r) * 100) + "% 저렴";
-    else txt = (r < 2 ? r.toFixed(1) : Math.round(r)) + "배 비싸";
-    return `<span class="cmp">${h.flag} ${h.short}보다 ${txt}</span>`;
-  }
-
-  /* ---------- FX ---------- */
+  /* ---------- fx ---------- */
   async function loadFx() {
-    const cached = S.prefs().fxCache;
-    if (cached && Date.now() - cached.ts < 6 * 3600e3) {
-      Object.assign(state.rates, cached.rates);
-      state.fxLive = true; state.fxTime = new Date(cached.ts);
-    }
+    const c = S.fx();
+    if (c && Date.now() - c.ts < 6 * 3600e3) { Object.assign(state.rates, c.rates); state.fxLive = true; }
     try {
-      const res = await fetch("https://open.er-api.com/v6/latest/USD", { cache: "no-store" });
-      const j = await res.json();
-      if (j && j.rates && j.rates.KRW) {
-        Object.assign(state.rates, j.rates);
-        state.fxLive = true;
-        state.fxTime = new Date(j.time_last_update_unix ? j.time_last_update_unix * 1000 : Date.now());
-        S.setPref("fxCache", { ts: Date.now(), rates: j.rates });
-      }
-    } catch (e) {
-      if (!state.fxLive) { state.fxLive = false; state.fxTime = null; }
-    }
-    renderFxLabel();
-    renderAll();
-  }
-  function renderFxLabel() {
-    const n = $("#fxLabel");
-    if (state.fxLive && state.fxTime) {
-      const hh = String(state.fxTime.getHours()).padStart(2, "0");
-      const mm = String(state.fxTime.getMinutes()).padStart(2, "0");
-      n.textContent = `실시간 ${hh}:${mm}`;
-      n.classList.add("live");
-    } else {
-      n.textContent = "기준일 11.30";
-      n.classList.remove("live");
-    }
-  }
-
-  /* ---------- render: header / cities ---------- */
-  function renderHeader() {
-    const h = homeC();
-    $("#curSymbol").textContent = h.sym;
-    $("#curCode").textContent = h.cur;
-  }
-
-  function renderCityNav() {
-    const nav = $("#cityNav");
-    nav.innerHTML = "";
-
-    const tabs = el("div", "tabs");
-    [["all","전체"],["asia","아시아"],["europe","유럽"],["americas","미주"],["mena","중동"]].forEach(([k,l]) => {
-      const b = el("button", "tab" + (state.region === k ? " on" : ""), l);
-      b.onclick = () => { state.region = k; renderCityNav(); };
-      tabs.appendChild(b);
-    });
-    nav.appendChild(tabs);
-
-    const search = el("div", "searchrow");
-    search.innerHTML = `<svg class="ic"><use href="#i-shield"/></svg>
-      <input id="q" placeholder="도시 · 품목 검색" value="${state.q.replace(/"/g,'&quot;')}" autocomplete="off">`;
-    nav.appendChild(search);
-    $("#q", search).addEventListener("input", (e) => {
-      state.q = e.target.value.trim();
-      renderBody();
-    });
-
-    const chips = el("div", "chips");
-    D.cities.filter(c => state.region === "all" || c.region === state.region).forEach(c => {
-      const b = el("button", "chip" + (c.id === state.cityId ? " on" : ""), `<b>${c.name}</b><span>${c.cur}</span>`);
-      b.onclick = () => { state.cityId = c.id; state.itemId = null; state.cat = "all"; const j = $("#jInput"); if (j) j.value = ""; renderAll(); };
-      chips.appendChild(b);
-    });
-    nav.appendChild(chips);
-  }
-
-  /* ---------- render: city ---------- */
-  function renderCity() {
-    const c = city();
-    document.documentElement.style.setProperty("--accent", c.accent);
-    $("#cityName").textContent = c.name;
-    $("#cityEn").textContent = c.en;
-    $("#cityCur").textContent = c.cur;
-    $("#cityWarn").querySelector("span").textContent = c.warn;
-  }
-
-  function basisItem() {
-    const c = city();
-    return c.items.find(i => i.id === state.itemId) || c.items.find(i => i.top === 1) || c.items[0];
-  }
-
-  function renderHomeBar() {
-    const h = homeC();
-    const b = h.base || {};
-    const bits = [];
-    if (b.coffee) bits.push(`커피 ${h.sym}${fmt(b.coffee, h.cur)}`);
-    if (b.meal) bits.push(`한 끼 ${h.sym}${fmt(b.meal, h.cur)}`);
-    if (b.taxi) bits.push(`택시 ${h.sym}${fmt(b.taxi, h.cur)}`);
-    $("#homeBar").innerHTML = `<b>${h.short} 기준</b><em>${bits.join(" · ")}</em><span class="hb-edit">변경</span>`;
-  }
-
-  function renderJudge() {
-    const c = city(), it = basisItem();
-    $("#basisName").textContent = it.name;
-    $("#jCur").textContent = c.sym;
-    $("#jUnit").textContent = c.cur;
-
-    const pick = $("#basisPicker");
-    pick.innerHTML = "";
-    c.items.slice(0, 8).forEach(i => {
-      const b = el("button", "jitem" + (i.id === it.id ? " on" : ""), i.name);
-      b.onclick = () => { state.itemId = i.id; $("#jInput").value = ""; renderJudge(); updateVerdict(); };
-      pick.appendChild(b);
-    });
-
-    const max = Math.max(it.rip * 1.6, it.fair[1] * 2.4);
-    $("#gLo").textContent = money(0, c.cur);
-    $("#gHi").textContent = money(Math.round(max), c.cur);
-    const g = $("#gauge");
-    g.style.setProperty("--p-good", (it.fair[1] / max * 100) + "%");
-    g.style.setProperty("--p-meh", ((it.rip - it.fair[1]) / max * 100) + "%");
-    updateVerdict();
-  }
-
-  function updateVerdict() {
-    const c = city(), it = basisItem();
-    const raw = $("#jInput").value.replace(/[^\d.]/g, "");
-    const p = parseFloat(raw);
-    const max = Math.max(it.rip * 1.6, it.fair[1] * 2.4);
-    const v = $("#verdict"), mark = $("#gMark");
-
-    if (!raw || !isFinite(p)) {
-      v.className = "verdict v-idle";
-      $("#vChip").textContent = "0";
-      $("#vMain").textContent = "숫자를 넣어라";
-      $("#vSub").textContent = "정상 상한 " + money(it.fair[1], c.cur);
-      const h = homeC();
-      $("#jHome").textContent = h.cur === c.cur ? " " : "≈ " + h.sym + fmt(0, h.cur);
-      mark.style.opacity = 0;
-      return;
-    }
-    mark.style.opacity = 1;
-    mark.style.left = Math.min(p / max, 1) * 100 + "%";
-    $("#jHome").textContent = homeLine(p, c.cur) || " ";
-
-    let cls, chip, main, sub;
-    if (p <= it.fair[1]) {
-      cls = "v-good"; chip = "정상"; main = "내도 된다";
-      sub = `${money(it.fair[0], c.cur)} ~ ${money(it.fair[1], c.cur)} 구간`;
-    } else if (p < it.rip) {
-      cls = "v-meh"; chip = "흥정";
-      main = money(it.fair[1], c.cur) + "까지";
-      sub = "이 가격이면 조금 비싸다";
-    } else {
-      cls = "v-bad"; chip = "바가지";
-      main = money(it.fair[1], c.cur) + " 불러라";
-      sub = `${it.ripNote} · 정상가의 ${(p / it.fair[1]).toFixed(1)}배`;
-    }
-    v.className = "verdict " + cls;
-    $("#vChip").textContent = chip;
-    $("#vMain").textContent = main;
-    $("#vSub").textContent = sub;
-  }
-
-  /* ---------- cards ---------- */
-  function gaugeMini(it) {
-    const max = Math.max(it.rip * 1.6, it.fair[1] * 2.4);
-    return `<div class="mini"><i style="width:${it.fair[1] / max * 100}%"></i><u style="width:${Math.max(2,(it.rip - it.fair[1]) / max * 100)}%"></u><s style="width:${Math.max(2,(max - it.rip) / max * 100)}%"></s></div>`;
-  }
-
-  function card(it, c) {
-    const n = el("button", "card");
-    const st = S.stats(it.id);
-    n.innerHTML = `
-      <span class="c-ico"><svg class="ic"><use href="#i-${it.icon}"/></svg></span>
-      <span class="c-main">
-        <span class="c-name">${it.name}<em>${it.tag}</em></span>
-        <span class="c-sub">${it.sub}${st.n ? ` · 제보 ${st.n}` : ""}</span>
-        ${gaugeMini(it)}
-      </span>
-      <span class="c-price">
-        <span class="c-num">${money(it.fair[1], c.cur)}</span>
-        <span class="c-hom">${homeLine(it.fair[1], c.cur)}</span>
-        ${compareChip(it, c)}
-      </span>`;
-    n.onclick = () => openDetail(it, c);
-    return n;
-  }
-
-  function renderTop3() {
-    const c = city();
-    const box = $("#top3"); box.innerHTML = "";
-    const topset = c.items.filter(i => i.top).sort((a, b) => a.top - b.top).slice(0, 3);
-    $("#topNote").textContent = `${c.name} 기준`;
-    topset.forEach((it, idx) => {
-      const row = el("button", "t3");
-      row.innerHTML = `<span class="t3-rank">${idx + 1}</span>
-        <span class="t3-name">${it.name}</span>
-        <span class="t3-num">${money(it.fair[1], c.cur)}</span>
-        <span class="t3-tag">${it.tag}</span>`;
-      row.onclick = () => openDetail(it, c);
-      box.appendChild(row);
-    });
-  }
-
-  function renderSafety() {
-    const c = city();
-    const lvl = $("#riskLvl");
-    lvl.textContent = c.safety.level;
-    lvl.className = "lvl " + (c.safety.tone || "");
-    const box = $("#safety");
-    box.innerHTML = "";
-
-    const note = el("p", "s-note", c.safety.note);
-    box.appendChild(note);
-
-    c.safety.methods.forEach(m => {
-      const d = el("div", "s-row");
-      d.innerHTML = `<svg class="ic"><use href="#i-alert"/></svg>
-        <div><b>${m.t}</b><span>${m.how}</span><em>→ ${m.fix}</em></div>`;
-      box.appendChild(d);
-    });
-
-    const prods = (c.safety.products || []).map(id => D.products.find(p => p.id === id)).filter(Boolean);
-    if (prods.length) {
-      const wrap = el("div", "prods");
-      prods.forEach(p => {
-        const a = el("a", "prod");
-        a.href = `https://www.amazon.com/dp/${p.asin}?tag=worldlifepedi-20`;
-        a.target = "_blank"; a.rel = "noopener sponsored";
-        a.innerHTML = `<span class="p-why">이 수법 막는 템</span>
-          <span class="p-name">${p.name}</span>
-          <span class="p-meta"><b>$${p.price.toFixed(2)}</b> · ★${p.rating} (${p.reviews.toLocaleString()})</span>
-          <span class="p-tags">${p.tags.map(t => `<i>${t}</i>`).join("")}</span>`;
-        wrap.appendChild(a);
-      });
-      box.appendChild(wrap);
-    }
-
-    const src = el("p", "s-src");
-    src.innerHTML = "출처 " + c.safety.src.map(s => `<a href="${s.u}" target="_blank" rel="noopener">${s.t} ${s.d}</a>`).join(" · ");
-    box.appendChild(src);
-  }
-
-  function renderList() {
-    const c = city();
-    const box = $("#itemList"); box.innerHTML = "";
-    const items = c.items.filter(i => state.cat === "all" || i.cat === state.cat);
-    $("#listNote").textContent = `${items.length}개 품목`;
-    items.forEach(it => box.appendChild(card(it, c)));
-  }
-
-  function renderCatTabs() {
-    const c = city();
-    const wrap = el("div", "cattabs");
-    const has = k => c.items.some(i => i.cat === k);
-    const defs = [["all", "전체"], ["scam", "🚨 바가지"], ["local", "🎁 특산품"], ["basic", "🥤 생활물가"]];
-    defs.forEach(([k, l]) => {
-      if (k !== "all" && !has(k)) return;
-      const b = el("button", "cattab" + (state.cat === k ? " on" : ""), l);
-      b.onclick = () => { state.cat = k; renderBody(); };
-      wrap.appendChild(b);
-    });
-    return wrap;
-  }
-
-  /* ---------- search results ---------- */
-  function renderSearchResults(q) {
-    const box = el("section", "block");
-    const hits = [];
-    D.cities.forEach(c => c.items.forEach(i => {
-      if ((c.name + " " + c.en.toLowerCase() + " " + i.name + " " + i.sub + " " + i.tag).toLowerCase().includes(q.toLowerCase())) hits.push({ c, i });
-    }));
-    box.innerHTML = `<div class="b-head"><h2>“${q}” 검색</h2><span class="b-note">${hits.length}건</span></div>`;
-    const list = el("div", "list");
-    hits.slice(0, 30).forEach(({ c, i }) => {
-      const row = card(i, c);
-      const cityTag = el("span", "c-city", c.name);
-      row.querySelector(".c-name").prepend(cityTag);
-      row.onclick = () => { state.cityId = c.id; state.itemId = i.id; state.q = ""; const j = $("#jInput"); if (j) j.value = ""; renderAll(); openDetail(i, c); };
-      list.appendChild(row);
-    });
-    box.appendChild(list);
-    return box;
-  }
-
-  function renderBody() {
-    const main = $("main");
-    const keepHead = $("#cityHead"), keepJudge = $("#judge");
-    main.querySelectorAll(".block").forEach(n => n.remove());
-
-    if (state.q) {
-      const s = renderSearchResults(state.q); s.classList.add("dyn");
-      const anchor = main.querySelector(".block") || $(".aff-note");
-      main.insertBefore(s, anchor);
-      return;
-    }
-
-    const frag = document.createDocumentFragment();
-    const topBlock = el("section", "block dyn");
-    topBlock.innerHTML = `<div class="b-head"><h2>오늘의 트랩 TOP 3</h2><span class="b-note" id="topNote"></span></div><div class="top3" id="top3"></div>`;
-    frag.appendChild(topBlock);
-
-    const safeBlock = el("section", "block dyn");
-    safeBlock.innerHTML = `<div class="b-head"><h2><svg class="ic"><use href="#i-shield"/></svg> 치안 · 소매치기</h2><span class="lvl" id="riskLvl"></span></div><div class="safety" id="safety"></div>`;
-    frag.appendChild(safeBlock);
-
-    const catBlock = el("section", "block dyn");
-    catBlock.innerHTML = `<div class="b-head"><h2>이 도시 가격표</h2><span class="b-note" id="listNote"></span></div><div id="catwrap"></div><div class="list" id="itemList"></div>`;
-    frag.appendChild(catBlock);
-
-    main.insertBefore(frag, $(".aff-note"));
-    $("#catwrap").appendChild(renderCatTabs());
-    renderTop3(); renderSafety(); renderList();
-  }
-
-  /* ---------- detail sheet ---------- */
-  let lastFocus = null;
-  function openDetail(it, c) {
-    lastFocus = document.activeElement;
-    const st = S.stats(it.id);
-    const h = homeC();
-    const reps = S.byItem(it.id).slice(0, 6);
-    const body = $("#sheetBody");
-    body.innerHTML = `
-      <div class="d-head">
-        <span class="d-ico"><svg class="ic"><use href="#i-${it.icon}"/></svg></span>
-        <div><h3 id="sheetTitle">${it.name}</h3><p>${c.name} · ${it.sub}</p></div>
-        <span class="d-badge">${it.tag}</span>
-      </div>
-      <div class="d-price">
-        <div class="d-main">${money(it.fair[1], c.cur)}</div>
-        <div class="d-alt">정상 상한 · ${homeLine(it.fair[1], c.cur)}</div>
-        <div class="d-range">${money(it.fair[0], c.cur)} ~ ${money(it.fair[1], c.cur)}</div>
-      </div>
-      ${bigGauge(it, c)}
-      <div class="d-rip"><b>${it.ripNote}</b><span>${money(it.rip, c.cur)} 넘으면 바가지</span></div>
-      <p class="d-tip">${it.tip}</p>
-      ${compareChip(it, c) ? `<div class="d-cmp">${compareChip(it, c)}</div>` : ""}
-      <div class="d-sec">
-        <h4>최근 제보 ${st.n ? `<span>${st.n}건 · 평균 ${money(st.avg, c.cur)}</span>` : ""}</h4>
-        <div class="reps">${reps.length ? reps.map(r => repRow(r, c)).join("") : `<p class="empty">아직 없다. 첫 제보를 남겨라.</p>`}</div>
-      </div>
-      <div class="d-src">기준 ${it.src[0].d} · ${it.src.map(s => `<a href="${s.u}" target="_blank" rel="noopener">${s.t}</a>`).join(" · ")}</div>
-      <button class="d-report" id="dReport">내가 낸 가격 제보</button>`;
-    $("#dReport").onclick = () => { closeSheet("#sheetWrap"); openReport(it.id); };
-    openSheet("#sheetWrap");
-  }
-
-  function bigGauge(it, c) {
-    const max = Math.max(it.rip * 1.6, it.fair[1] * 2.4);
-    return `<div class="bg">
-      <div class="bg-track">
-        <i style="width:${it.fair[1] / max * 100}%"></i>
-        <u style="width:${(it.rip - it.fair[1]) / max * 100}%"></u>
-        <s style="width:${(max - it.rip) / max * 100}%"></s>
-      </div>
-      <div class="bg-labels"><span>${money(it.fair[1], c.cur)}</span><span>${money(it.rip, c.cur)}</span></div>
-    </div>`;
-  }
-
-  function repRow(r, c) {
-    const tag = r.tag === "fair" ? ["good", "정상"] : r.tag === "rip" ? ["bad", "바가지"] : ["meh", "비쌈"];
-    return `<div class="rep"><span class="r-dot ${tag[0]}"></span><span class="r-date">${r.ts.slice(5, 10).replace("-", ".")}</span><b>${money(r.price, c.cur)}</b><span class="r-tag">${tag[1]}</span></div>`;
-  }
-
-  /* ---------- report sheet ---------- */
-  let repItem = null;
-  function openReport(itemId) {
-    const found = item(itemId);
-    if (!found) return;
-    repItem = found;
-    const c = found.city;
-    $("#rCity").textContent = c.name + " · " + found.item.name;
-    $("#rCur").textContent = c.sym;
-    $("#rInput").value = "";
-    $("#rHome").textContent = " ";
-    $("#rTags").querySelectorAll(".r-tag").forEach(b => b.classList.remove("on"));
-    $("#rSubmit").disabled = true;
-    harnessTag = null;
-    openSheet("#reportWrap");
-  }
-  let harnessTag = null;
-  $("#rTags").addEventListener("click", (e) => {
-    const b = e.target.closest(".r-tag"); if (!b) return;
-    $("#rTags").querySelectorAll(".r-tag").forEach(x => x.classList.remove("on"));
-    b.classList.add("on");
-    harnessTag = b.dataset.tag;
-    $("#rSubmit").disabled = !($("#rInput").value.trim());
-  });
-  $("#rInput").addEventListener("input", () => {
-    const c = repItem.city;
-    const v = parseFloat($("#rInput").value.replace(/[^\d.]/g, ""));
-    $("#rHome").textContent = isFinite(v) ? homeLine(v, c.cur) : " ";
-    $("#rSubmit").disabled = !(isFinite(v) && v > 0 && harnessTag);
-  });
-  $("#rSubmit").addEventListener("click", () => {
-    const c = repItem.city;
-    const v = parseFloat($("#rInput").value.replace(/[^\d.]/g, ""));
-    if (!isFinite(v) || !harnessTag) return;
-    S.add({ cityId: c.id, itemId: repItem.item.id, price: v, tag: harnessTag });
-    closeSheet("#reportWrap");
-    toast("제보 반영됨 · " + money(v, c.cur));
-    if (state.cityId === c.id) renderBody();
-    if ($("#sheetWrap").hidden === false) openDetail(repItem.item, c);
-  });
-
-  /* ---------- home country sheet ---------- */
-  function openHome() {
-    const grid = $("#curGrid");
-    grid.innerHTML = "";
-    const inp = el("input", "cur-search"); inp.placeholder = "국가 · 통화 검색";
-    grid.parentNode.insertBefore(inp, grid);
-    const draw = (q) => {
-      grid.innerHTML = "";
-      D.homeCountries
-        .filter(h => !q || (h.name + h.short + h.cur + h.code).toLowerCase().includes(q.toLowerCase()))
-        .forEach(h => {
-          const b = el("button", "currow" + (h.code === state.home ? " on" : ""));
-          b.innerHTML = `<span class="cf">${h.flag}</span><span class="cn">${h.name}<em>${h.short}</em></span><span class="cc">${h.cur}</span>`;
-          b.onclick = () => {
-            state.home = h.code; S.setPref("home", h.code);
-            renderHeader(); renderAll(); closeSheet("#curWrap");
-            setTimeout(() => { const cr = $("#cRate"); if (cr) cr.textContent = ""; }, 0);
-          };
-          grid.appendChild(b);
-        });
-    };
-    inp.oninput = () => draw(inp.value.trim());
-    draw("");
-    $("#cRate").textContent = `환율 ${state.fxLive ? "실시간" : "기준일 11.30"} · 1 USD = ${fmt(conv(1,"USD",homeC().cur), homeC().cur)} ${homeC().cur}`;
-    openSheet("#curWrap");
-  }
-
-  /* ---------- sheets plumbing ---------- */
-  function openSheet(sel) {
-    const w = $(sel); w.hidden = false;
-    requestAnimationFrame(() => w.classList.add("show"));
-    document.body.classList.add("lock");
-  }
-  function closeSheet(sel) {
-    const w = $(sel); w.classList.remove("show");
-    setTimeout(() => { w.hidden = true; if (document.querySelectorAll(".sheet-wrap:not([hidden])").length === 0) document.body.classList.remove("lock"); }, 220);
-  }
-  document.querySelectorAll("[data-close]").forEach(b => b.addEventListener("click", (e) => closeSheet("#" + e.target.closest(".sheet-wrap").id)));
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") document.querySelectorAll(".sheet-wrap:not([hidden])").forEach(w => closeSheet("#" + w.id)); });
-
-  let toastT;
-  function toast(msg) {
-    const t = $("#toast"); t.textContent = msg; t.hidden = false;
-    clearTimeout(toastT); toastT = setTimeout(() => { t.hidden = true; }, 2200);
-  }
-
-  /* ---------- theme ---------- */
-  const THEMES = ["auto", "dark", "light"];
-  const ICONS = { auto: "◐", dark: "☾", light: "☀" };
-  function applyTheme(t) {
-    document.documentElement.dataset.theme = t;
-    $("#themeIco").textContent = ICONS[t];
+      const r = await fetch("https://open.er-api.com/v6/latest/USD", { cache: "no-store" });
+      const j = await r.json();
+      if (j && j.rates && j.rates.KRW) { Object.assign(state.rates, j.rates); state.fxLive = true; S.setFx({ ts: Date.now(), rates: j.rates }); renderHomeBar(); }
+    } catch (e) { }
   }
 
   /* ---------- boot ---------- */
-  function renderAll() {
-    renderHeader(); renderCityNav(); renderCity(); renderHomeBar(); renderJudge(); renderBody();
-  }
-
-  function init() {
-    const p = S.prefs();
-    if (p.home) state.home = p.home;
-    applyTheme(p.theme || "auto");
-    $("#themeBtn").onclick = () => {
-      const cur = document.documentElement.dataset.theme || "auto";
-      const next = THEMES[(THEMES.indexOf(cur) + 1) % THEMES.length];
-      applyTheme(next); S.setPref("theme", next);
-    };
-    $("#curBtn").onclick = openHome;
-    $("#homeBar").onclick = openHome;
-    $("#jInput").addEventListener("input", updateVerdict);
-    $("#jInput").addEventListener("focus", (e) => setTimeout(() => e.target.scrollIntoView({ block: "center", behavior: "smooth" }), 120));
-    renderAll();
-    renderFxLabel();
+  async function boot() {
+    S.setPref("seen", 1);
+    const sl = S.lang();
+    state.lang = sl || ((navigator.language || "").toLowerCase().startsWith("ko") ? "ko" : "en");
+    state.home = S.home() || (state.lang === "ko" ? "KR" : "US");
+    document.documentElement.lang = state.lang;
+    syncLangButtons();
+    $("#homeFlag").textContent = homeC().flag; $("#homeCur").textContent = homeC().cur;
     loadFx();
+    try {
+      const r = await fetch("data/citylist.json", { cache: "no-cache" });
+      state.list = await r.json(); S.setCitylist(state.list);
+    } catch (e) { state.list = S.citylist() || []; }
+    renderHome();
+    route();
+    window.addEventListener("hashchange", route);
+    window.addEventListener("online", () => { toast(state.lang === "ko" ? "온라인" : "Online"); });
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => { });
   }
 
-  document.addEventListener("DOMContentLoaded", init);
+  function syncLangButtons() {
+    $$("#langSw button").forEach(b => b.classList.toggle("on", b.dataset.lang === state.lang));
+  }
+
+  function route() {
+    const h = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
+    const parts = h.split("/").filter(Boolean);
+    if (parts[0] === "ko" || parts[0] === "en") {
+      if (state.lang !== parts[0]) { state.lang = parts[0]; S.setPref("lang", parts[0]); document.documentElement.lang = parts[0]; syncLangButtons(); }
+      parts.shift();
+    }
+    if (parts.length) enterCity(parts[0], true);
+    else if (state.city) { state.city = null; showView("home"); }
+  }
+
+  function go(hash) { location.hash = hash; }
+
+  function showView(v) {
+    $("#view-home").hidden = v !== "home";
+    $("#view-city").hidden = v !== "city";
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }
+
+  /* ---------- home ---------- */
+  function renderHome() {
+    const lg = state.lang;
+    $("#heroTitle").textContent = t("heroTitle"); $("#heroSub").textContent = t("heroSub");
+    $("#homeSearchTxt").textContent = t("searchPh");
+    $("#quickTitle").textContent = t("popular"); $("#allCitiesBtn").textContent = t("allCities") + " " + (state.list ? state.list.length : 28);
+    $("#citiesTitle").textContent = t("citiesBy");
+    renderRegions(); renderMap(); renderPop(); renderTools(); renderCityGroups(); renderGear($("#homeGear"), null);
+    renderHomeBar();
+  }
+
+  function renderRegions() {
+    const box = $("#mapRegions"); box.innerHTML = "";
+    ["all", "asia", "europe", "mena", "americas"].forEach(r => {
+      const b = document.createElement("button");
+      b.className = "mchip" + (state.region === r ? " on" : "");
+      b.textContent = t("regions")[r] || r;
+      b.onclick = () => { state.region = r; renderRegions(); renderMap(); };
+      box.appendChild(b);
+    });
+  }
+
+  const proj = (lng, lat) => {
+    const W = MAP.w, TOP = MAP.top, BOT = MAP.bot;
+    const m = (la) => Math.log(Math.tan(Math.PI / 4 + (Math.max(-85, Math.min(85, la)) * Math.PI) / 180 / 2));
+    return { x: ((lng + 180) / 360) * W, y: ((m(TOP) - m(lat)) / (m(TOP) - m(BOT))) * MAP.h };
+  };
+
+  let mk = 1, mx = 0, my = 0;
+  function renderMap(keepView) {
+    if (!state.list) return;
+    const land = $("#landPath"); if (!land.getAttribute("d")) land.setAttribute("d", MAP.land || "");
+    const pins = $("#pins"); pins.innerHTML = "";
+    const list = state.list.filter(c => state.region === "all" || c.region === state.region);
+    list.forEach(c => {
+      const p = proj(c.lng, c.lat);
+      const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
+      g.setAttribute("class", "pin"); g.dataset.slug = c.slug;
+      g.innerHTML = `<circle class="pin-halo" cx="${p.x}" cy="${p.y}" r="13" fill="${c.accent}"/><circle class="pin-dot" cx="${p.x}" cy="${p.y}" r="5.2" fill="${c.accent}"/><text class="pin-label" x="${p.x}" y="${p.y - 14}" text-anchor="middle">${esc(c.name[state.lang === "ko" ? 0 : 1])}</text>`;
+      g.addEventListener("click", (e) => { if (dragMoved) return; openPop(c, p); });
+      pins.appendChild(g);
+    });
+    if (!keepView) fitRegion(list);
+    applyMap();
+  }
+
+  function fitRegion(list) {
+    if (!list.length) return;
+    const pts = list.map(c => proj(c.lng, c.lat));
+    const xs = pts.map(p => p.x), ys = pts.map(p => p.y);
+    const minX = Math.min(...xs), maxX = Math.max(...xs), minY = Math.min(...ys), maxY = Math.max(...ys);
+    const w = Math.max(maxX - minX, 120), h = Math.max(maxY - minY, 90);
+    const rect = $("#mapWrap").getBoundingClientRect();
+    const ratio = (rect.width || 375) / (rect.height || 260);
+    let k = Math.min((MAP.w * 0.8) / w, (MAP.h * 0.7) / h / (ratio > 1 ? ratio * 0.72 : 1));
+    k = Math.max(1, Math.min(k, 7));
+    const cx = (minX + maxX) / 2, cy = (minY + maxY) / 2;
+    mx = MAP.w / 2 - cx * k; my = MAP.h / 2 - cy * k;
+    clampMap();
+  }
+
+  function clampMap() {
+    const pad = 80;
+    mk = Math.max(1, Math.min(mk, 9));
+    mx = Math.min(MAP.w * 0.55, Math.max(-MAP.w * (mk - 0.55), mx));
+    my = Math.min(MAP.h * 0.55, Math.max(-MAP.h * (mk - 0.55), my));
+  }
+  function applyMap() {
+    $("#mapG").setAttribute("transform", `translate(${mx} ${my}) scale(${mk})`);
+    $$(".pin-label").forEach(l => l.classList.toggle("show", mk >= 1.55));
+  }
+
+  function openPop(c, p) {
+    const pop = $("#mapPop");
+    const top = (c.top || []).slice(0, 3);
+    pop.innerHTML = `<button class="pop-x" aria-label="${t("close")}">✕</button>
+      <div class="pop-head"><span class="pop-dot" style="background:${c.accent}"></span><b>${esc(c.name[state.lang === "ko" ? 0 : 1])}</b><span class="pop-en">${esc(c.country[state.lang === "ko" ? 0 : 1])} · ${c.count} ${t("items")}</span></div>
+      <div class="pop-rows">${top.map(i => `<div class="pop-row"><span>${esc(i.n[state.lang === "ko" ? 0 : 1])}</span><b>${money(i.f[0], c.sym, c.cur)}${i.f[1] !== i.f[0] ? "–" + fmtNum(i.f[1], c.cur) : ""}</b></div>`).join("")}</div>
+      <button class="btn-primary pop-go">${esc(c.name[state.lang === "ko" ? 0 : 1])} ${esc(t("open"))} →</button>`;
+    pop.hidden = false;
+    pop.querySelector(".pop-x").onclick = () => { pop.hidden = true; };
+    pop.querySelector(".pop-go").onclick = () => enterCity(c.slug);
+    const wrap = $("#mapWrap").getBoundingClientRect();
+    const sx = ((p.x * mk + mx) / MAP.w) * wrap.width;
+    const sy = ((p.y * mk + my) / MAP.h) * wrap.height;
+    const pw = Math.min(300, wrap.width - 24);
+    pop.style.left = Math.max(12, Math.min(wrap.width - pw - 12, sx - pw / 2)) + "px";
+    pop.style.top = Math.max(8, Math.min(wrap.height - 190, sy - 8)) + "px";
+    pop.style.width = pw + "px";
+  }
+
+  function renderPop() {
+    const box = $("#popChips"); box.innerHTML = "";
+    const ids = ["bangkok", "danang", "nhatrang", "fukuoka", "tokyo", "osaka", "taipei", "hanoi", "hochiminh", "singapore"];
+    ids.forEach(id => {
+      const c = state.list && state.list.find(x => x.slug === id); if (!c) return;
+      const b = document.createElement("button");
+      b.className = "citychip"; b.style.setProperty("--ac", c.accent);
+      b.innerHTML = `<span class="cc-name">${esc(c.name[state.lang === "ko" ? 0 : 1])}</span><span class="cc-n">${c.count}</span>`;
+      b.onclick = () => enterCity(c.slug);
+      box.appendChild(b);
+    });
+  }
+
+  function renderTools() {
+    const box = $("#toolCards"); box.innerHTML = "";
+    const a = document.createElement("button");
+    a.className = "tool-card"; a.innerHTML = `<span class="tool-ico">💳</span><b>${t("dcc")}</b><span>${t("dccSub")}</span>`;
+    a.onclick = () => openDcc();
+    const b = document.createElement("button");
+    b.className = "tool-card"; b.innerHTML = `<span class="tool-ico">📶</span><b>${t("offline")}</b><span>${t("offlineSub")}</span>`;
+    b.onclick = () => { const c = state.list && state.list[0]; if (c) enterCity(c.slug); };
+    box.append(a, b);
+  }
+
+  function renderCityGroups() {
+    const box = $("#cityGroups"); box.innerHTML = "";
+    if (!state.list) return;
+    const groups = { asia: [], europe: [], mena: [], americas: [] };
+    state.list.forEach(c => (groups[c.region] || groups.asia).push(c));
+    Object.keys(groups).forEach(r => {
+      if (!groups[r].length) return;
+      const h = document.createElement("div"); h.className = "grp-head"; h.textContent = t("regions")[r];
+      const list = document.createElement("div"); list.className = "city-rows";
+      groups[r].forEach(c => {
+        const row = document.createElement("button"); row.className = "city-row";
+        const top = (c.top && c.top[0]) || null;
+        row.innerHTML = `<span class="cr-dot" style="background:${c.accent}"></span><span class="cr-name"><b>${esc(c.name[state.lang === "ko" ? 0 : 1])}</b><em>${esc(c.country[state.lang === "ko" ? 0 : 1])}</em></span><span class="cr-price">${top ? esc(money(top.f[0], c.sym, c.cur)) + (top.f[1] !== top.f[0] ? "–" + fmtNum(top.f[1], c.cur) : "") : ""}<em>${c.count} ${t("items")}</em></span><svg class="cr-chev"><use href="#i-chev"/></svg>`;
+        row.onclick = () => enterCity(c.slug);
+        list.appendChild(row);
+      });
+      box.append(h, list);
+    });
+  }
+
+  /* ---------- gear / affiliate ---------- */
+  const AFF = {
+    klookJp: "https://klook.tpx.lt/1FhZbdV5", klookSeoul: "https://klook.tpx.lt/1avlmvgp", klookArex: "https://klook.tpx.lt/nbcbqUtZ",
+    airalo: "https://airalo.tpx.lt/I7dA5Avp",
+    amazon: (asin) => "https://www.amazon.com/dp/" + asin + "?tag=worldlifepedi-20",
+    coupang: (q) => "https://www.coupang.com/np/search?q=" + encodeURIComponent(q),
+  };
+  const KR_GEAR = [
+    { n: "RFID 여권지갑·머니벨트", d: "가방 대신 옷 안에 — 소매치기 1순위 대비", q: "RFID 여권지갑 머니벨트", p: "1만~2만원대", ic: "wallet" },
+    { n: "폰 손목 스트랩", d: "메트로 문 닫힐 때 낚아채기 방지", q: "폰 손목 스트랩", p: "5천~1만원대", ic: "phone" },
+    { n: "도난방지 크로스백", d: "잠금 지퍼·앞으로 메는 슬링백", q: "도난방지 크로스백", p: "2만~4만원대", ic: "bag" },
+  ];
+  function gearFor(city) {
+    if (!city) return [];
+    const ids = (city.safety && city.safety.products) || [];
+    return M.products.filter(p => !ids.length || ids.includes(p.id));
+  }
+  function renderGear(box, city) {
+    if (!box) return;
+    const kr = state.home === "KR" && state.lang === "ko";
+    const products = city ? gearFor(city) : M.products.slice(0, 3);
+    const title = city ? t("gear") : (kr ? "여행 전에 챙기면 좋은 것" : "Worth packing before you go");
+    const sub = city ? t("gearSub") : (kr ? "현지 수법에 맞춘 실전 장비" : "Practical gear for the scams you will meet");
+    let cards = "";
+    if (kr) {
+      cards = KR_GEAR.map(g => `<a class="gear-card" href="${AFF.coupang(g.q)}" target="_blank" rel="sponsored noopener">
+        <span class="gear-img icon"><svg><use href="#i-${g.ic}"/></svg></span>
+        <span class="gear-body"><b>${esc(g.n)}</b><em>${esc(g.d)}</em><span class="gear-price">${esc(g.p)}</span></span>
+        <span class="gear-cta">${t("coupangSee")} →</span></a>`).join("");
+    } else {
+      cards = products.map(p => `<a class="gear-card" href="${AFF.amazon(p.asin)}" target="_blank" rel="sponsored noopener">
+        <img class="gear-img" src="img/${p.id}.jpg" alt="${esc(p.name[1])}" loading="lazy">
+        <span class="gear-body"><b>${esc(p.name[1])}</b><em>${esc(p.why[1])}</em><span class="gear-price">$${p.price} · ★${p.rating} (${p.reviews.toLocaleString("en-US")})</span></span>
+        <span class="gear-cta">${t("amazonSee")} →</span></a>`).join("");
+    }
+    if (!cards) { box.hidden = true; return; }
+    box.hidden = false;
+    box.innerHTML = `<div class="gear-head"><h2>${esc(title)}</h2><p>${esc(sub)}</p></div><div class="gear-list">${cards}</div><p class="aff-note">${t("aff")}</p>`;
+  }
+
+  /* ---------- city ---------- */
+  async function enterCity(slug, fromRoute) {
+    const meta = state.list && state.list.find(c => c.slug === slug);
+    if (!meta) return;
+    state.city = slug; state.cat = "all"; state.q = ""; state.collapsed = {};
+    if (!fromRoute) go("#/" + state.lang + "/" + slug);
+    showView("city");
+    $("#cityTopName").textContent = meta.name[state.lang === "ko" ? 0 : 1];
+    $("#cityName").textContent = meta.name[state.lang === "ko" ? 0 : 1];
+    $("#cityEn").textContent = meta.name[state.lang === "ko" ? 1 : 0];
+    $("#cityCur").textContent = meta.cur;
+    $("#cityWarn").innerHTML = `<svg><use href="#i-alert"/></svg><span>${esc(meta.warn[state.lang === "ko" ? 0 : 1])}</span>`;
+    $("#cityHero").style.setProperty("--ac", meta.accent);
+    $("#cityBody").innerHTML = `<div class="loading">${state.lang === "ko" ? "불러오는 중…" : "Loading…"}</div>`;
+    const pack = await loadCity(slug);
+    if (state.city !== slug) return;
+    renderCity(pack);
+  }
+
+  async function loadCity(slug) {
+    if (state.packs[slug]) return state.packs[slug];
+    try {
+      const r = await fetch("packs/" + slug + ".json", { cache: "no-cache" });
+      if (!r.ok) throw new Error("http");
+      const d = await r.json(); state.packs[slug] = d; S.setPack(slug, d); return d;
+    } catch (e) {
+      const c = S.pack(slug);
+      if (c) { state.packs[slug] = c; return c; }
+      throw e;
+    }
+  }
+
+  function myItems() { return state.city ? S.myItems(state.city) : []; }
+
+  function renderCity(city) {
+    const lg = state.lang;
+    $("#cityTopCount").textContent = city.items.length + myItems().length + " " + t("items");
+    $("#cityName").textContent = city.name[lg === "ko" ? 0 : 1];
+    renderChips(city);
+    renderBody(city);
+    renderHomeBar();
+    $("#cityQ").value = state.q;
+    $("#cityQ").placeholder = t("searchIn");
+  }
+
+  function renderChips(city) {
+    const box = $("#catChips"); box.innerHTML = "";
+    const add = (id, label, on) => {
+      const b = document.createElement("button");
+      b.className = "chip" + (on ? " on" : ""); b.dataset.cat = id; b.textContent = label;
+      b.onclick = () => {
+        if (id === "scam") { state.scamOnly = !state.scamOnly; }
+        else { state.cat = id; state.scamOnly = false; }
+        renderChips(city); renderBody(city);
+      };
+      box.appendChild(b);
+    };
+    add("all", t("all"), state.cat === "all" && !state.scamOnly);
+    CATS.forEach(c => {
+      const n = city.items.filter(i => i.c === c).length;
+      add(c, `${CAT_META[c].emoji} ${catLabel(c)} ${n}`, state.cat === c && !state.scamOnly);
+    });
+    add("scam", t("scamOnly"), state.scamOnly);
+  }
+  function catLabel(c) {
+    const ko = { taxi: "택시·교통", fruit: "과일·길거리", dining: "식당·카페", mart: "마트·생필품", gift: "특산품·기념품", ticket: "마사지·티켓" };
+    const en = { taxi: "Transport", fruit: "Fruit & street", dining: "Dining & drinks", mart: "Mart & basics", gift: "Souvenirs", ticket: "Tickets & services" };
+    return (state.lang === "ko" ? ko : en)[c];
+  }
+
+  function renderHomeBar() {
+    const h = homeC(), c = state.city ? state.cityMeta : null;
+    const el = $("#homeBar"); if (!el) return;
+    const b = h.base || {};
+    const parts = [];
+    if (b.coffee) parts.push(`${state.lang === "ko" ? "커피" : "coffee"} ${h.sym}${fmtNum(b.coffee, h.cur)}`);
+    if (b.meal) parts.push(`${state.lang === "ko" ? "한 끼" : "meal"} ${h.sym}${fmtNum(b.meal, h.cur)}`);
+    if (b.transfer) parts.push(`${state.lang === "ko" ? "공항→시내" : "airport"} ${h.sym}${fmtNum(b.transfer, h.cur)}`);
+    el.innerHTML = `<span class="hb-flag">${h.flag}</span><span class="hb-t">${esc(h.short[state.lang === "ko" ? 0 : 1])} ${state.lang === "ko" ? "기준" : "baseline"}</span><span class="hb-v">${parts.join(" · ")}</span><span class="hb-fx">${state.fxLive ? t("fxLive") : t("fxBase")}</span>`;
+    el.onclick = openHomeSheet;
+  }
+
+  function visibleItems(city) {
+    let arr = city.items.slice();
+    if (state.q.trim()) {
+      const q = state.q.trim().toLowerCase();
+      arr = arr.filter(i => (i.n[0] + " " + i.n[1] + " " + i.s[0] + " " + i.s[1] + " " + i.tg[0] + " " + i.tg[1]).toLowerCase().includes(q));
+    }
+    if (state.scamOnly) arr = arr.filter(i => i.scam);
+    arr = arr.concat(myItems().map(m => m.item));
+    return arr;
+  }
+
+  function renderBody(city) {
+    const body = $("#cityBody"); body.innerHTML = "";
+    const items = visibleItems(city);
+    if (state.q.trim() || state.cat !== "all" || state.scamOnly) {
+      const list = document.createElement("div"); list.className = "list";
+      items.forEach(it => list.appendChild(rowEl(it, city)));
+      body.appendChild(list);
+      if (!items.length) body.innerHTML = `<div class="empty">${t("noResult")}</div>`;
+      return;
+    }
+    // All: utility cards + grouped sections
+    const utils = document.createElement("div"); utils.className = "utils";
+    const dcc = document.createElement("button"); dcc.className = "util";
+    dcc.innerHTML = `<span class="util-ico">💳</span><span><b>${t("dcc")}</b><em>${t("dccSub")}</em></span><svg><use href="#i-chev"/></svg>`;
+    dcc.onclick = () => openDcc(city);
+    const safety = document.createElement("button"); safety.className = "util";
+    safety.innerHTML = `<span class="util-ico">🛡️</span><span><b>${t("safety")}</b><em>${city.safety.note[state.lang === "ko" ? 0 : 1]}</em></span><svg><use href="#i-chev"/></svg>`;
+    safety.onclick = () => openSafety(city);
+    utils.append(dcc, safety);
+    body.appendChild(utils);
+
+    CATS.forEach(cat => {
+      const arr = city.items.filter(i => i.c === cat);
+      const mine = myItems().map(m => m.item).filter(i => i.c === cat);
+      if (!arr.length && !mine.length) return;
+      const all = arr.concat(mine);
+      const sec = document.createElement("section"); sec.className = "sec";
+      const collapsed = !!state.collapsed[cat];
+      const head = document.createElement("button"); head.className = "sec-head";
+      head.innerHTML = `<span class="sec-emoji">${CAT_META[cat].emoji}</span><span class="sec-title">${esc(catLabel(cat))}</span><span class="sec-n">${all.length}</span><svg class="sec-chev${collapsed ? " col" : ""}"><use href="#i-chev"/></svg>`;
+      head.onclick = () => { state.collapsed[cat] = !collapsed; renderBody(city); };
+      sec.appendChild(head);
+      if (!collapsed) {
+        const list = document.createElement("div"); list.className = "list";
+        all.forEach(it => list.appendChild(rowEl(it, city)));
+        sec.appendChild(list);
+      }
+      body.appendChild(sec);
+    });
+    const add = document.createElement("button"); add.className = "add-new"; add.textContent = t("addNew");
+    add.onclick = () => openReport(city, null);
+    body.appendChild(add);
+    const gear = document.createElement("div"); gear.className = "gear"; body.appendChild(gear); renderGear(gear, city);
+    const foot = document.createElement("p"); foot.className = "city-foot";
+    foot.textContent = (state.lang === "ko" ? "가격은 2026년 관측·공식 요금 기준 범위입니다. 판정은 협상의 근거로 쓰세요." : "Ranges come from 2026 observations and official tariffs. Use the verdict as a bargaining reference.");
+    body.appendChild(foot);
+  }
+
+  function rowEl(it, city) {
+    const b = document.createElement("button"); b.className = "row" + (it.mine ? " mine" : "");
+    const top = it.top === 1 ? `<span class="row-top">TOP</span>` : "";
+    const scam = it.scam ? `<span class="row-scam">⚠</span>` : "";
+    b.innerHTML = `<span class="row-ico" style="--ac:${city.accent}"><svg><use href="#i-${it.ic || CAT_META[it.c].ic}"/></svg></span>
+      <span class="row-main"><span class="row-name">${esc(L(it.n))}${top}${scam}</span><span class="row-sub">${esc(L(it.s) || catLabel(it.c))}</span><span class="row-tag">${esc(L(it.tg))}</span></span>
+      <span class="row-price"><b>${esc(range(it, city))}</b><em>${esc(homeAmt(it.f[0], city.cur))}</em></span>
+      <svg class="row-chev"><use href="#i-chev"/></svg>`;
+    b.onclick = () => openItem(city, it);
+    return b;
+  }
+
+  /* ---------- item sheet ---------- */
+  function verdictOf(it, v) {
+    if (!isFinite(v) || v <= 0) return null;
+    if (v <= it.f[1]) return "fair";
+    if (v < it.rip) return "nego";
+    return "rip";
+  }
+
+  function openItem(city, it) {
+    const lg = state.lang, sym = city.sym, cur = city.cur;
+    const phrases = (it.ph && it.ph.length ? it.ph : ["toomuch"]).map(id => city.phr.find(p => p.id === id)).filter(Boolean);
+    if (!phrases.length) phrases.push({ loc: "—", rom: "", ko: "—", en: "—" });
+    const reportList = S.reports(it.id);
+    const srcs = (it.si != null && city.src[it.si] ? [city.src[it.si]] : city.src.slice(0, 2));
+    const esc2 = esc;
+    const sheet = $("#sheetBody");
+    sheet.innerHTML = `
+      <div class="sheet-head">
+        <span class="sh-ico" style="--ac:${city.accent}"><svg><use href="#i-${it.ic || CAT_META[it.c].ic}"/></svg></span>
+        <div class="sh-txt"><h2 id="sheetTitle">${esc2(L(it.n))}</h2><p>${esc2(L(it.s))}</p></div>
+        <button class="iconbtn" data-close aria-label="${t("close")}"><svg><use href="#i-close"/></svg></button>
+      </div>
+      <div class="judge">
+        <div class="judge-label"><span>${t("fairRange")}</span><b>${esc(range(it, city))} <em>${esc(homeAmt(it.f[0], cur))}</em></b></div>
+        <label class="judge-in"><span>${sym}</span><input id="jIn" type="text" inputmode="decimal" autocomplete="off" placeholder="0"><em>${cur}</em></label>
+        <div class="judge-home" id="jHome"></div>
+        <div class="gauge" id="gauge">
+          <div class="g-track"><i class="z-fair"></i><i class="z-nego"></i><i class="z-rip"></i><b class="g-mark" id="gMark"></b></div>
+          <div class="g-labels"><span>${esc(money(0, sym, cur))}</span><span class="gl-fair">${t("fair")} ${esc(money(it.f[1], sym, cur))}</span><span class="gl-rip">${t("rip")} ${esc(money(it.rip, sym, cur))}</span></div>
+        </div>
+        <div class="verdict" id="verdict"><span class="v-chip">—</span><span class="v-main">${t("verdictIdle")}</span><span class="v-sub"></span></div>
+        <div class="judge-meta">${t("fairTop")} ${esc(money(it.f[1], sym, cur))} · ${t("caution")} ${esc(money(it.cau, sym, cur))} · ${t("rip")} ${esc(money(it.rip, sym, cur))}</div>
+        <button class="flash-btn" id="showJudge"><span>📺</span>${state.lang === "ko" ? "기사·상인에게 보여주기" : "Show the driver / vendor"}</button>
+      </div>
+      ${it.c === "taxi" ? taxiCompare(it, city) : ""}
+      <div class="say">
+        <div class="say-head"><h3>${t("sayIt")}</h3><span>${esc(city.name[lg === "ko" ? 0 : 1])}</span></div>
+        ${phrases.slice(0, 2).map((p, idx) => `<div class="phrase" data-i="${idx}">
+          <div class="ph-loc">${esc(p.loc)}</div>
+          <div class="ph-rom">${esc(p.rom)}</div>
+          <div class="ph-mean">${esc(lg === "ko" ? p.ko : p.en)}</div>
+          <button class="pill show" data-show="${idx}">${t("showIt")} ↗</button>
+        </div>`).join("")}
+      </div>
+      ${it.note ? `<div class="warnline"><b>${t("rip")}</b> ${esc2(L(it.note))}</div>` : ""}
+      <div class="tipbox"><span>💡</span><div><b>${t("tip")}</b><p>${esc2(L(it.tp))}</p></div></div>
+      ${affFor(city, it)}
+      <div class="reports">
+        <div class="rep-head"><h3>${t("reports")}</h3><button class="btn-ghost" data-report>${t("reportShort")} +</button></div>
+        <div id="repList">${reportRows(reportList, city, it)}</div>
+      </div>
+      <div class="src"><b>${t("sources")}</b>${srcs.map(s => `<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)} · ${esc(s.d)}</a>`).join("<span> · </span>")}</div>
+    `;
+    openSheet();
+    const input = $("#jIn");
+    input.addEventListener("input", () => updateJudge(it, city));
+    input.addEventListener("focus", () => setTimeout(() => input.scrollIntoView({ block: "center", behavior: "smooth" }), 250));
+    sheet.querySelectorAll("[data-show]").forEach(b => b.onclick = () => showPhrase(phrases[+b.dataset.show], city));
+    const sj = $("#showJudge"); if (sj) sj.onclick = () => {
+      const v = parseFloat(($("#jIn").value || "").replace(/[^0-9.]/g, ""));
+      const kind = verdictOf(it, v);
+      if (kind === "fair" || !kind) showPhrase(phrases[0], city);
+      else showOffer(city, it.f[1], phrases[0]);
+    };
+    const rb = sheet.querySelector("[data-report]"); if (rb) rb.onclick = () => openReport(city, it);
+    sheet.querySelectorAll("[data-flag]").forEach(b => b.onclick = () => {
+      const n = S.flagReport(it.id, b.dataset.flag);
+      toast(state.lang === "ko" ? (n >= 3 ? "허위 신고 3건 · 집계에서 제외했습니다" : "허위 신고로 표시했습니다") : (n >= 3 ? "3 flags · excluded from totals" : "Marked as fake"));
+      openItem(city, it);
+    });
+    sheet.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+  }
+
+  function validReports(list, it) { return list.filter(r => isFinite(r.price) && r.price >= it.f[0] * 0.4 && r.price <= it.f[1] * 3.5 && r.status !== "flagged"); }
+  function medianOf(arr) { if (!arr.length) return 0; const s = arr.slice().sort((a, b) => a - b); const m = Math.floor(s.length / 2); return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; }
+  function repBadge(r, it) {
+    if (r.price >= it.rip) return `<span class="rep-badge b-high">${state.lang === "ko" ? "바가지 주의" : "Overcharged"}</span>`;
+    if (r.price <= it.f[1]) return `<span class="rep-badge b-ok">${state.lang === "ko" ? "시세 일치" : "Matches range"}</span>`;
+    return `<span class="rep-badge b-mid">${state.lang === "ko" ? "조금 높음" : "A bit high"}</span>`;
+  }
+  function reportRows(list, city, it) {
+    if (!list.length) return `<p class="rep-empty">${t("noReports")}</p>`;
+    const valid = validReports(list, it);
+    const med = medianOf(valid.map(r => r.price));
+    const excluded = list.length - valid.length;
+    const head = valid.length ? `<div class="rep-sum"><b>${t("recentN")} ${valid.length}${state.lang === "ko" ? "건" : ""}</b><span>${t("median")} <b>${money(med, city.sym, city.cur)}</b></span><span class="rep-fixed">${state.lang === "ko" ? "검증 시세는 위 기준 고정" : "Verified range stays fixed above"}</span>${excluded ? `<span class="rep-ex">${state.lang === "ko" ? "검증 대기·제외 " + excluded + "건" : excluded + " unverified excluded"}</span>` : ""}</div>` : `<div class="rep-sum"><span>${state.lang === "ko" ? "아직 검증된 제보가 없습니다 · 첫 제보는 검증 대기로 쌓입니다" : "No verified reports yet · new reports start as unverified"}</span></div>`;
+    return head + list.slice(0, 6).map(r => `<div class="rep-row${r.status === "flagged" ? " flagged" : ""}"><b>${money(r.price, city.sym, city.cur)}</b>${r.status === "unverified" ? `<span class="rep-badge b-wait">${state.lang === "ko" ? "검증 대기" : "Unverified"}</span>` : repBadge(r, it)}<span class="rep-tag t-${r.tag}">${t("tags")[r.tag] || r.tag}</span><span class="rep-place">${esc(t("places")[r.place] || "")}${r.placeName ? " · " + esc(r.placeName) : ""}${r.unit ? " · " + esc(r.unit) : ""}</span><span class="rep-date">${fmtDate(r.ts)}</span>${r.memo ? `<em class="rep-memo">“${esc(r.memo)}”</em>` : ""}${r.status === "flagged" ? `<span class="rep-flagdone">${state.lang === "ko" ? "허위 신고 누적" : "Flagged"}</span>` : `<button class="rep-flag" data-flag="${esc(r.id || "")}">${state.lang === "ko" ? "허위 신고" : "Report fake"}</button>`}</div>`).join("");
+  }
+
+  function updateJudge(it, city) {
+    const raw = $("#jIn").value.replace(/[^0-9.]/g, "");
+    const v = parseFloat(raw);
+    const h = homeC();
+    $("#jHome").textContent = isFinite(v) && v > 0 ? (h.cur === city.cur ? "" : "≈ " + h.sym + fmtNum(conv(v, city.cur, h.cur), h.cur)) : "";
+    const max = Math.max(it.rip * 1.35, it.f[1] * 2.2, 1);
+    const pos = Math.max(0, Math.min(100, (v / max) * 100));
+    $("#gMark").style.left = (isFinite(v) && v > 0 ? pos : 0) + "%";
+    $("#gMark").classList.toggle("show", isFinite(v) && v > 0);
+    const g = $("#gauge");
+    if (g) { g.style.setProperty("--fair", (it.f[1] / max) * 100 + "%"); g.style.setProperty("--rip", (it.rip / max) * 100 + "%"); }
+    const vd = $("#verdict");
+    const kind = verdictOf(it, v);
+    vd.className = "verdict" + (kind ? " v-" + kind : "");
+    if (!kind) {
+      vd.querySelector(".v-chip").textContent = "—";
+      vd.querySelector(".v-main").textContent = t("verdictIdle");
+      vd.querySelector(".v-sub").textContent = "";
+    } else {
+      const map = { fair: [t("fair"), "🟢", t("payFair"), ""], nego: [t("negotiable"), "🟡", t("payNego"), money(it.f[1], city.sym, city.cur)], rip: [t("rip"), "🔴", t("payRip"), money(it.f[1], city.sym, city.cur)] };
+      const m = map[kind];
+      vd.querySelector(".v-chip").textContent = m[0];
+      vd.querySelector(".v-main").textContent = m[2];
+      vd.querySelector(".v-sub").textContent = kind === "fair" ? "" : (state.lang === "ko" ? "적정 상한 " : "fair top ") + m[3];
+    }
+  }
+
+  /* ---------- affiliate in sheets ---------- */
+  function affFor(city, it) {
+    const isAirport = /airport|공항/i.test(it.n[0] + it.n[1] + it.s[0] + it.s[1]) || it.id.includes("airport");
+    if (isAirport) {
+      if (city.slug === "seoul") return `<a class="ctx-card" href="${AFF.klookArex}" target="_blank" rel="sponsored noopener"><span class="ctx-ico">🚐</span><span><b>${t("transfer")}</b><em>${t("transferSub")}</em></span><span class="ctx-cta">${t("transferSee")} →</span></a>`;
+      if (["tokyo", "osaka", "fukuoka"].includes(city.slug)) return `<a class="ctx-card" href="${AFF.klookJp}" target="_blank" rel="sponsored noopener"><span class="ctx-ico">🚄</span><span><b>${state.lang === "ko" ? "공항철도·패스 미리 예약" : "Airport rail & passes"}</b><em>${state.lang === "ko" ? "현장 발권 줄을 건너뛰세요" : "Skip the ticket line"}</em></span><span class="ctx-cta">${t("transferSee")} →</span></a>`;
+    }
+    if (it.c === "ticket" && it.rip > it.f[1] * 2) {
+      const s = it.si != null ? city.src[it.si] : city.src[0];
+      return `<a class="ctx-card" href="${esc(s ? s.u : "#")}" target="_blank" rel="noopener"><span class="ctx-ico">🎫</span><span><b>${t("official")}</b><em>${t("officialSub")}</em></span><span class="ctx-cta">${esc(s ? s.t : "")} →</span></a>`;
+    }
+    if (city.slug === "bangkok" && it.id.includes("sim") || (it.id.includes("sim") && it.c === "mart")) {
+      return `<a class="ctx-card" href="${AFF.airalo}" target="_blank" rel="sponsored noopener"><span class="ctx-ico">📱</span><span><b>${t("esim")}</b><em>${t("esimSub")}</em></span><span class="ctx-cta">${t("esimSee")} →</span></a>`;
+    }
+    return "";
+  }
+
+  /* ---------- safety sheet ---------- */
+  function openSafety(city) {
+    const lg = state.lang;
+    $("#sheetBody").innerHTML = `
+      <div class="sheet-head"><span class="sh-ico" style="--ac:${city.accent}"><svg><use href="#i-shield"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${t("safety")} · ${esc(city.name[lg === "ko" ? 0 : 1])}</h2><p>${esc(city.safety.level)}</p></div><button class="iconbtn" data-close><svg><use href="#i-close"/></svg></button></div>
+      <p class="safety-note">${esc(city.safety.note[lg === "ko" ? 0 : 1])}</p>
+      <div class="methods">${city.safety.methods.map(m => `<div class="method"><b>${esc(m.t[lg === "ko" ? 0 : 1])}</b><span>${esc(m.h[lg === "ko" ? 0 : 1])}</span><em>→ ${esc(m.f[lg === "ko" ? 0 : 1])}</em></div>`).join("")}</div>
+      <div class="gear" id="sheetGear"></div>`;
+    openSheet(); renderGear($("#sheetGear"), city);
+    $("#sheetBody").querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+  }
+
+  /* ---------- phrases ---------- */
+  function showPhrase(p, city) {
+    $("#showInner").innerHTML = `<div class="show-lang">${esc(city.name[state.lang === "ko" ? 0 : 1])}</div>
+      <div class="show-loc">${esc(p.loc)}</div>
+      <div class="show-rom">${esc(p.rom)}</div>
+      <div class="show-mean">${esc(state.lang === "ko" ? p.ko : p.en)}</div>
+      <div class="show-foot">${state.lang === "ko" ? "이 화면을 그대로 보여주세요" : "Show this screen as it is"}</div>`;
+    $("#showCard").hidden = false;
+    document.body.classList.add("locked");
+  }
+
+  function showOffer(city, amt, fallback) {
+    const o = city.offer;
+    const amtTxt = fmtNum(amt, city.cur);
+    const loc = o ? o.loc.replace("%s", amtTxt) : (fallback ? fallback.loc : amtTxt);
+    const rom = o ? o.rom.replace("%s", amtTxt) : "";
+    const mean = state.lang === "ko" ? `${amtTxt} ${city.cur}면 사겠습니다` : `I will pay ${amtTxt} ${city.cur}`;
+    $("#showInner").innerHTML = `<div class="show-lang">${esc(city.name[state.lang === "ko" ? 0 : 1])} · ${esc(city.cur)}</div>
+      <div class="show-loc">${esc(loc)}</div>
+      <div class="show-rom">${esc(rom)}</div>
+      <div class="show-mean">${esc(mean)}</div>
+      <div class="show-foot">${state.lang === "ko" ? "정상 상한 가격을 크게 보여주세요" : "Show your counter-offer"}</div>`;
+    $("#showCard").hidden = false;
+    document.body.classList.add("locked");
+  }
+
+  function taxiCompare(it, city) {
+    if (it.f[0] === it.f[1] && !it.note) return "";
+    const tout = it.note ? L(it.note) : money(it.rip, city.sym, city.cur) + "+";
+    return `<div class="cmp">
+      <div class="cmp-col good"><span>${state.lang === "ko" ? "공식 앱·미터" : "App / meter"}</span><b>${esc(range(it, city))}</b><em>${state.lang === "ko" ? "이 안이면 정상" : "Normal range"}</em></div>
+      <div class="cmp-vs">VS</div>
+      <div class="cmp-col bad"><span>${state.lang === "ko" ? "호객·정액 요구" : "Tout / flat quote"}</span><b>${esc(tout)}</b><em>${state.lang === "ko" ? "이 값이면 거절" : "Walk away"}</em></div>
+    </div>`;
+  }
+  $("#showClose").onclick = () => { $("#showCard").hidden = true; document.body.classList.remove("locked"); };
+
+  /* ---------- report ---------- */
+  function openReport(city, it) {
+    const lg = state.lang;
+    const isNew = !it;
+    const units = t("units");
+    $("#sheetBody").innerHTML = `
+      <div class="sheet-head"><span class="sh-ico" style="--ac:${city.accent}"><svg><use href="#i-${isNew ? "plus" : (it.ic || "food")}"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${t("reportTitle")}</h2><p>${esc(isNew ? t("newItem") : L(it.n))}</p></div><button class="iconbtn" data-close><svg><use href="#i-close"/></svg></button></div>
+      ${isNew ? `<label class="fld"><span>${t("newItemName")}</span><input id="rName" type="text" placeholder="${state.lang === "ko" ? "예: 코코넛 아이스크림" : "e.g. coconut ice cream"}"></label>
+      <div class="fld"><span>${t("newItemCat")}</span><div class="chips" id="rCat">${CATS.map((c, i) => `<button class="chip${i === 0 ? " on" : ""}" data-cat="${c}">${CAT_META[c].emoji} ${esc(catLabel(c))}</button>`).join("")}</div></div>` : ""}
+      <label class="fld"><span>${t("reportPrice")} (${city.cur})</span><div class="price-in"><b>${city.sym}</b><input id="rPrice" type="text" inputmode="decimal" placeholder="0"><em id="rHome"></em></div></label>
+      <div class="fld"><span>${t("place")}</span><div class="chips" id="rPlace">${Object.keys(t("places")).map((p, i) => `<button class="chip${i === 0 ? " on" : ""}" data-place="${p}">${esc(t("places")[p])}</button>`).join("")}</div></div>
+      <label class="fld"><span>${t("placeName")}</span><input id="rPlaceName" type="text" placeholder="${state.lang === "ko" ? "예: 아속역 앞" : "e.g. outside Asok station"}"></label>
+      <div class="fld"><span>${t("unit")}</span><div class="chips" id="rUnit">${units.map((u, i) => `<button class="chip${i === 0 ? " on" : ""}" data-unit="${esc(u)}">${esc(u)}</button>`).join("")}</div></div>
+      <div class="fld"><span>${t("situation")}</span><div class="chips" id="rTag">${["fair", "nego", "rip", "scam"].map((k, i) => `<button class="chip tag-${k}${i === 0 ? " on" : ""}" data-tag="${k}">${t("tags")[k]}</button>`).join("")}</div></div>
+      <label class="fld"><span>${t("memo")}</span><input id="rMemo" type="text" maxlength="90" placeholder="${t("memoPh")}"></label>
+      <p class="rep-guide">${isNew ? "" : (state.lang === "ko" ? `정상 범위 ${range(it, city)} 밖의 값은 집계에서 제외됩니다 · 30초에 1건 · 제보는 위 검증 시세를 덮어쓰지 않습니다.` : `Values outside ${range(it, city)} are excluded · one report per 30 seconds · reports never overwrite the verified range above.`)}</p>
+      <button class="btn-primary submit" id="rSubmit">${t("submit")}</button>
+      <p class="rep-note">${state.lang === "ko" ? "이 브라우저에만 저장됩니다 · 서버 전송 없음" : "Saved in this browser only · not sent to a server"}</p>`;
+    openSheet();
+    const sel = { cat: "taxi", place: "airport", unit: units[0], tag: "fair" };
+    const pick = (boxId, key, attr) => {
+      $("#" + boxId).querySelectorAll(".chip").forEach(b => b.onclick = () => {
+        $("#" + boxId).querySelectorAll(".chip").forEach(x => x.classList.remove("on"));
+        b.classList.add("on"); sel[key] = b.dataset[attr];
+      });
+    };
+    if (isNew) pick("rCat", "cat", "cat");
+    pick("rPlace", "place", "place"); pick("rUnit", "unit", "unit"); pick("rTag", "tag", "tag");
+    const price = $("#rPrice");
+    price.addEventListener("input", () => {
+      const v = parseFloat(price.value.replace(/[^0-9.]/g, ""));
+      $("#rHome").textContent = isFinite(v) && v > 0 && homeC().cur !== city.cur ? homeAmt(v, city.cur) : "";
+    });
+    $("#sheetBody").querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    $("#rSubmit").onclick = () => {
+      const v = parseFloat(price.value.replace(/[^0-9.]/g, ""));
+      if (!isFinite(v) || v <= 0) { toast(t("needPrice")); price.focus(); return; }
+      const now = Date.now();
+      if (S.lastReport && now - S.lastReport() < 30000) { toast(state.lang === "ko" ? "30초에 한 건만 제보할 수 있습니다" : "One report per 30 seconds"); return; }
+      const unverified = !isNew && (v < it.f[0] * 0.4 || v > it.f[1] * 3.5);
+      S.setLastReport(now);
+      const rec = { status: unverified ? "unverified" : "verified", flags: 0, price: v, place: sel.place, placeName: $("#rPlaceName").value.trim(), unit: sel.unit, tag: sel.tag, memo: $("#rMemo").value.trim(), ts: Date.now() };
+      if (isNew) {
+        const name = ($("#rName").value || "").trim() || (state.lang === "ko" ? "내가 제보한 품목" : "My reported item");
+        const id = "my-" + Date.now();
+        const item = { id, c: sel.cat, ic: CAT_META[sel.cat].ic, n: [name, name], s: [rec.placeName || t("mine"), rec.placeName || t("mine")], f: [v, v], cau: v * 1.3, rip: v * 1.6, tg: [fmtNum(v, city.cur) + " " + city.cur, fmtNum(v, city.cur) + " " + city.cur], tp: [rec.memo || "내 제보", rec.memo || "My report"], mine: 1 };
+        S.addReport(id, rec); S.addMyItem(city.slug, { item, rec });
+        toast(t("saved")); closeSheet(); renderCity(city); return;
+      }
+      S.addReport(it.id, rec);
+      toast(unverified ? (state.lang === "ko" ? "일반 시세와 차이가 커 ‘검증 대기’로만 기록했습니다" : "Far from the normal range · saved as unverified only") : t("saved"));
+      closeSheet(); openItem(city, it);
+    };
+  }
+
+  /* ---------- DCC ---------- */
+  function openDcc(city) {
+    const c = city || (state.list && state.list[0]) || { cur: "THB", sym: "฿", name: ["방콕", "Bangkok"], phr: [] };
+    const h = homeC();
+    $("#sheetBody").innerHTML = `
+      <div class="sheet-head"><span class="sh-ico" style="--ac:#f97316"><svg><use href="#i-card"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${t("dcc")}</h2><p>${t("dccSub")}</p></div><button class="iconbtn" data-close><svg><use href="#i-close"/></svg></button></div>
+      <div class="dcc-grid">
+        <label class="fld"><span>${t("dccLocal")} (${c.cur})</span><div class="price-in"><b>${c.sym}</b><input id="dccLocal" type="text" inputmode="decimal" placeholder="0"></div></label>
+        <label class="fld"><span>${t("dccCharged")} (${h.cur})</span><div class="price-in"><b>${h.sym}</b><input id="dccCharged" type="text" inputmode="decimal" placeholder="0"></div></label>
+      </div>
+      <div class="dcc-out" id="dccOut"><span>${t("dccEmpty")}</span></div>
+      <div class="dcc-steps">
+        <p>${t("dccTip")}</p><p>${t("dccSteps")}</p>
+        ${c.phr && c.phr.find(p => p.id === "dcc") ? `<div class="phrase small"><div class="ph-loc">${esc(c.phr.find(p => p.id === "dcc").loc)}</div><div class="ph-rom">${esc(c.phr.find(p => p.id === "dcc").rom)}</div><div class="ph-mean">${esc(state.lang === "ko" ? c.phr.find(p => p.id === "dcc").ko : c.phr.find(p => p.id === "dcc").en)}</div></div>` : ""}
+      </div>`;
+    openSheet();
+    $("#sheetBody").querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    const calc = () => {
+      const lv = parseFloat($("#dccLocal").value.replace(/[^0-9.]/g, ""));
+      const cv = parseFloat($("#dccCharged").value.replace(/[^0-9.]/g, ""));
+      const out = $("#dccOut");
+      if (!isFinite(lv) || lv <= 0 || !isFinite(cv) || cv <= 0) { out.innerHTML = `<span>${t("dccEmpty")}</span>`; return; }
+      const fair = conv(lv, c.cur, h.cur);
+      const extra = cv - fair;
+      const pct = (cv / fair - 1) * 100;
+      let kind = "good", label = t("dccGood");
+      if (pct > 7) { kind = "rip"; label = t("dccRip"); }
+      else if (pct > 3) { kind = "bad"; label = t("dccBad"); }
+      else if (pct > 1) { kind = "ok"; label = t("dccOk"); }
+      out.className = "dcc-out " + kind;
+      const loss = extra > 0 ? `${h.sym}${fmtNum(extra, h.cur)}` : `${h.sym}0`;
+      out.innerHTML = `<div class="dcc-big">${pct > 0 ? "+" : ""}${pct.toFixed(1)}%</div><div class="dcc-label">${label}</div>
+        <div class="dcc-rows"><span>${t("dccFee")}</span><b>${extra >= 0 ? "+" : "-"}${h.sym}${fmtNum(Math.abs(extra), h.cur)}</b></div>
+        <div class="dcc-rows"><span>${state.lang === "ko" ? "지금 내 돈으로" : "Your loss"}</span><b>${loss}</b></div>
+        <div class="dcc-rows"><span>${state.lang === "ko" ? "정상이라면" : "Should be"}</span><b>${h.sym}${fmtNum(fair, h.cur)}</b></div>
+        <div class="dcc-rows"><span>${state.lang === "ko" ? "적용 환율" : "Implied rate"}</span><b>1 ${c.cur} = ${fmtNum(cv / lv, h.cur)} ${h.cur}</b></div>
+        ${pct > 1 ? `<div class="dcc-warn">${state.lang === "ko" ? "무조건 현지 통화 버튼을 누르세요" : "Always press the local-currency button"}</div>` : ""}
+        <button class="flash-mini" id="dccShow">📺 ${state.lang === "ko" ? "현지 통화로 결제해 주세요 (No DCC)" : "Charge in local currency (No DCC)"}</button>`;
+      const db = $("#dccShow"); if (db) db.onclick = () => { const p = (c.phr || []).find(x => x.id === "dcc"); if (p) showPhrase(p, c); };
+    };
+    $("#dccLocal").addEventListener("input", calc); $("#dccCharged").addEventListener("input", calc);
+  }
+
+  /* ---------- home country ---------- */
+  function openHomeSheet() {
+    const lg = state.lang;
+    $("#sheetBody").innerHTML = `
+      <div class="sheet-head"><span class="sh-ico" style="--ac:#0ea5a5">🌍</span><div class="sh-txt"><h2 id="sheetTitle">${t("changeHome")}</h2><p>${t("homeLabel")}</p></div><button class="iconbtn" data-close><svg><use href="#i-close"/></svg></button></div>
+      <input class="sheet-search" id="hq" type="search" placeholder="${state.lang === "ko" ? "나라 검색" : "Search country"}">
+      <div class="home-list" id="homeList"></div>`;
+    openSheet();
+    const list = () => {
+      const q = ($("#hq").value || "").toLowerCase();
+      $("#homeList").innerHTML = M.homeCountries.filter(h => !q || (h.name[0] + h.name[1] + h.code + h.cur).toLowerCase().includes(q)).map(h =>
+        `<button class="home-row${h.code === state.home ? " on" : ""}" data-code="${h.code}"><span>${h.flag}</span><b>${esc(h.name[lg === "ko" ? 0 : 1])}</b><em>${h.cur}</em>${h.code === state.home ? "✓" : ""}</button>`).join("");
+      $("#homeList").querySelectorAll("[data-code]").forEach(b => b.onclick = () => {
+        state.home = b.dataset.code; S.setPref("home", state.home);
+        $("#homeFlag").textContent = homeC().flag; $("#homeCur").textContent = homeC().cur;
+        closeSheet(); renderHomeBar(); if (state.city) { const c = state.packs[state.city]; if (c) renderCity(c); } renderHome();
+      });
+    };
+    list(); $("#hq").addEventListener("input", list);
+    $("#sheetBody").querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+  }
+
+  /* ---------- search ---------- */
+  async function openSearch() {
+    $("#searchWrap").hidden = false; document.body.classList.add("locked");
+    const inp = $("#globalQ"); inp.value = ""; inp.focus();
+    await ensureSearch();
+    renderSearch("");
+    inp.oninput = () => renderSearch(inp.value);
+  }
+  async function ensureSearch() {
+    if (state.search) return;
+    try {
+      const r = await fetch("data/search.json", { cache: "no-cache" });
+      state.search = await r.json(); S.setSearch(state.search);
+    } catch (e) { state.search = S.search() || []; }
+  }
+  function renderSearch(q) {
+    const box = $("#searchResults");
+    q = (q || "").trim().toLowerCase();
+    let rows = state.search || [];
+    if (q) rows = rows.filter(r => (r.n[0] + " " + r.n[1] + " " + r.s[0] + " " + r.s[1]).toLowerCase().includes(q));
+    if (!q) rows = rows.filter(r => ["bangkok", "danang", "tokyo", "fukuoka", "nhatrang"].includes(r.c)).slice(0, 14);
+    const seen = new Set(); const out = [];
+    for (const r of rows) { const k = r.c + r.i; if (seen.has(k)) continue; seen.add(k); out.push(r); if (out.length >= 40) break; }
+    if (!out.length) { box.innerHTML = `<div class="empty">${t("noResult")}</div>`; return; }
+    const groups = {};
+    out.forEach(r => (groups[r.c] = groups[r.c] || []).push(r));
+    box.innerHTML = Object.keys(groups).map(slug => {
+      const c = state.list.find(x => x.slug === slug); if (!c) return "";
+      return `<div class="sr-group"><div class="sr-city">${esc(c.name[state.lang === "ko" ? 0 : 1])}</div>${groups[slug].map(r =>
+        `<button class="sr-row" data-c="${slug}" data-i="${esc(r.i)}"><span>${esc(r.n[state.lang === "ko" ? 0 : 1])}</span><b>${money(r.f[0], c.sym, c.cur)}${r.f[1] !== r.f[0] ? "–" + fmtNum(r.f[1], c.cur) : ""}</b></button>`).join("")}</div>`;
+    }).join("");
+    box.querySelectorAll("[data-c]").forEach(b => b.onclick = async () => {
+      const slug = b.dataset.c, iid = b.dataset.i;
+      $("#searchWrap").hidden = true; document.body.classList.remove("locked");
+      await enterCity(slug);
+      const pack = state.packs[slug];
+      if (pack) { const it = pack.items.find(x => x.id === iid); if (it) setTimeout(() => openItem(pack, it), 120); }
+    });
+  }
+
+  /* ---------- sheets ---------- */
+  function openSheet() { $("#sheetWrap").hidden = false; document.body.classList.add("locked"); $("#sheet").scrollTop = 0; }
+  function closeSheet() { $("#sheetWrap").hidden = true; document.body.classList.remove("locked"); }
+  $$("#sheetWrap [data-close]").forEach(b => b.onclick = closeSheet);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") { closeSheet(); $("#searchWrap").hidden = true; $("#showCard").hidden = true; document.body.classList.remove("locked"); }
+  });
+  $("#showCard").addEventListener("click", (e) => { if (e.target.id === "showCard") { $("#showCard").hidden = true; document.body.classList.remove("locked"); } });
+
+  let toastT = null;
+  function toast(msg) { const el = $("#toast"); el.textContent = msg; el.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => el.hidden = true, 2200); }
+
+  /* ---------- map interactions ---------- */
+  let dragMoved = false;
+  (function mapEvents() {
+    const wrap = $("#mapWrap"), svg = $("#worldmap");
+    let dragging = false, sx = 0, sy = 0, ox = 0, oy = 0, pinch = null;
+    const toSvg = (e) => { const r = svg.getBoundingClientRect(); return { x: (e.clientX - r.left) / r.width * MAP.w, y: (e.clientY - r.top) / r.height * MAP.h }; };
+    svg.addEventListener("pointerdown", (e) => {
+      dragging = true; dragMoved = false; sx = e.clientX; sy = e.clientY; ox = mx; oy = my;
+      svg.setPointerCapture(e.pointerId);
+    });
+    svg.addEventListener("pointermove", (e) => {
+      if (!dragging) return;
+      const r = svg.getBoundingClientRect();
+      const dx = (e.clientX - sx) / r.width * MAP.w, dy = (e.clientY - sy) / r.height * MAP.h;
+      if (Math.abs(e.clientX - sx) + Math.abs(e.clientY - sy) > 6) dragMoved = true;
+      mx = ox + dx; my = oy + dy; clampMap(); applyMap();
+    });
+    svg.addEventListener("pointerup", () => { dragging = false; });
+    svg.addEventListener("pointercancel", () => { dragging = false; });
+    svg.addEventListener("wheel", (e) => {
+      e.preventDefault();
+      zoomAt(e.clientX, e.clientY, e.deltaY < 0 ? 1.18 : 1 / 1.18);
+    }, { passive: false });
+    wrap.addEventListener("touchmove", (e) => {
+      if (e.touches.length === 2) {
+        e.preventDefault();
+        const d = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+        if (pinch) zoomAt((e.touches[0].clientX + e.touches[1].clientX) / 2, (e.touches[0].clientY + e.touches[1].clientY) / 2, d / pinch);
+        pinch = d;
+      }
+    }, { passive: false });
+    wrap.addEventListener("touchend", () => { pinch = null; });
+    function zoomAt(cx, cy, f) {
+      const r = svg.getBoundingClientRect();
+      const px = (cx - r.left) / r.width * MAP.w, py = (cy - r.top) / r.height * MAP.h;
+      const nk = Math.max(1, Math.min(9, mk * f));
+      mx = px - (px - mx) * (nk / mk); my = py - (py - my) * (nk / mk); mk = nk;
+      clampMap(); applyMap();
+    }
+    $("#zoomIn").onclick = () => { const r = svg.getBoundingClientRect(); zoomAt(r.left + r.width / 2, r.top + r.height / 2, 1.35); };
+    $("#zoomOut").onclick = () => { const r = svg.getBoundingClientRect(); zoomAt(r.left + r.width / 2, r.top + r.height / 2, 1 / 1.35); };
+    window.addEventListener("resize", () => { if (state.list && !state.city) fitRegion(state.list.filter(c => state.region === "all" || c.region === state.region)), applyMap(); });
+  })();
+
+  /* ---------- top bar ---------- */
+  $("#brandBtn").onclick = () => { state.city = null; go("#/" + state.lang); showView("home"); renderHome(); };
+  $("#homeBtn").onclick = openHomeSheet;
+  $$("#langSw button").forEach(b => b.onclick = () => {
+    state.lang = b.dataset.lang; S.setPref("lang", state.lang); document.documentElement.lang = state.lang; syncLangButtons();
+    $("#homeFlag").textContent = homeC().flag; $("#homeCur").textContent = homeC().cur;
+    if (state.city) { const c = state.packs[state.city]; if (c) { renderCity(c); renderHomeBar(); } }
+    else renderHome();
+    history.replaceState(null, "", "#/" + state.lang + "/" + (state.city || ""));
+  });
+  $("#homeSearch").onclick = openSearch;
+  $("#citySearchBtn").onclick = openSearch;
+  $("#allCitiesBtn").onclick = () => { const e = $("#citiesTitle"); if (e) e.scrollIntoView({ behavior: "smooth" }); };
+  $("#cityBack").onclick = () => { state.city = null; go("#/" + state.lang); showView("home"); renderHome(); };
+  $("#cityQ").addEventListener("input", (e) => {
+    state.q = e.target.value;
+    if (state.city && state.packs[state.city]) renderBody(state.packs[state.city]);
+  });
+  $("#searchWrap").querySelectorAll("[data-close]").forEach(b => b.onclick = () => { $("#searchWrap").hidden = true; document.body.classList.remove("locked"); });
+
+  boot();
 })();

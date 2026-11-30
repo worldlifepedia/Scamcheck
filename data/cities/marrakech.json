@@ -1,0 +1,37 @@
+{
+"id":"marrakech","slug":"marrakech","region":"mena","country":["모로코","Morocco"],"countrySlug":"morocco",
+"name":["마라케시","Marrakech"],"cur":"MAD","sym":"DH","accent":"#e07a5f","lat":31.6295,"lng":-7.9811,
+"warn":["공항→메디나 게시 요금 80디르함(낮) — 300 요구는 바가지","Posted airport fare is 80 MAD by day; 300 is overcharging"],
+"safety":{"level":"보통","note":["메디나 골목에서 길 안내·가게 유도가 많다. 밤에는 큰길로.","Heavy guiding and shop diversion in the medina. Use main streets at night."],
+"methods":[
+{"t":["길 안내 후 돈 요구","Guide then tip"],"h":["호텔까지 데려다주고 200 요구","Walks you to the riad, then asks 200"],"f":["“No thanks” 명확히","Say no clearly"]},
+{"t":["가게 유도","Shop diversion"],"h":["“오늘 문 닫았다”며 상점행","“Closed today” then a shop"],"f":["직접 확인","Check yourself"]},
+{"t":["택시 미터 거부","Meter refusal"],"h":["정액 200 요구","Flat 200 asks"],"f":["게시판·우버","Fare board or Uber"]}]},
+"offer":{"loc":"نخلص %s درهم","rom":"nkhelles %s dirham","ko":"%s디르함이면 살게요","en":"I will pay %s dirhams"},
+"phr":[
+{"id":"meter","loc":"شعل الكونتور عافاك","rom":"sh3el l-kontur 3afak","ko":"미터기 켜 주세요","en":"Please turn on the meter"},
+{"id":"toomuch","loc":"غالي بزاف","rom":"ghali bzzaf","ko":"너무 비싸요","en":"Too expensive"},
+{"id":"cheap","loc":"نقص شوية","rom":"nqes shwiya","ko":"조금 깎아 주세요","en":"Lower it a little"},
+{"id":"dcc","loc":"حسب بالدرهم","rom":"7seb b d-dirham","ko":"디르함으로 결제해 주세요","en":"Charge me in dirhams"}],
+"src":[
+{"t":"마라케시 공항 택시 요금","d":"2026.11.20","u":"https://carhiremarrakech.com/blog/marrakech-airport-taxi-prices"},
+{"t":"마라케시 택시 가격 2026","d":"2026.10","u":"https://mytransfers.ma/en/marrakech-taxi-prices/"},
+{"t":"Numbeo 마라케시","d":"2026.11","u":"https://www.numbeo.com/cost-of-living/in/Marrakech"}],
+"items":[
+{"id":"rak-airport","c":"taxi","ic":"taxi","n":["공항 → 메디나","Airport → medina"],"s":["약 6km","6 km"],"f":[80,120],"cau":180,"rip":250,"note":["호객 150~250","Asks 150–250"],"tg":["낮 80·밤 120","80 day, 120 night"],"tp":["택시 데스크에서 결제","Pay at the taxi desk"],"si":0,"top":1},
+{"id":"rak-petit","c":"taxi","ic":"taxi","n":["쁘띠택시 시내 3km","Petit taxi, 3 km"],"s":["1대","Per car"],"f":[20,40],"cau":60,"rip":90,"tg":["20~40","20–40"],"tp":["미터 15~35","Meter 15–35"],"si":0},
+{"id":"rak-tagine","c":"fruit","ic":"food","n":["타진 1인","Tagine"],"s":["리야드 밖 식당","Local restaurant"],"f":[60,120],"cau":160,"rip":220,"tg":["60~120","60–120"],"tp":["광장 200","Square 200"],"si":1,"top":2},
+{"id":"rak-tea","c":"fruit","ic":"tea","n":["민트티 1잔","Mint tea"],"s":["카페·식당","Cafe"],"f":[10,20],"cau":30,"rip":45,"tg":["10~20","10–20"],"tp":["광장 30","Square 30"],"si":1},
+{"id":"rak-orange","c":"fruit","ic":"coffee","n":["오렌지 주스","Orange juice"],"s":["광장 노점","Square stall"],"f":[10,20],"cau":30,"rip":45,"tg":["10~20","10–20"],"tp":["신선한 압착","Freshly pressed"],"si":1},
+{"id":"rak-msemen","c":"fruit","ic":"food","n":["므스멘 1장","Msemen"],"s":["노점","Stall"],"f":[5,10],"cau":15,"rip":22,"tg":["5~10","5–10"],"tp":["꿀·아몬드 추가","Honey and almonds extra"],"si":1},
+{"id":"rak-argan","c":"gift","ic":"bottle","n":["아르간 오일 100ml","Argan oil 100 ml"],"s":["협동조합","Cooperative"],"f":[100,200],"cau":280,"rip":400,"tg":["100~200","100–200"],"tp":["식용·화장용 구분","Food vs cosmetic"],"si":2},
+{"id":"rak-babouche","c":"gift","ic":"shirt","n":["바부시 1켤레","Babouche slippers"],"s":["메디나","Medina"],"f":[80,150],"cau":220,"rip":320,"tg":["80~150","80–150"],"tp":["부른 값의 40%부터","Open at 40%"],"si":2},
+{"id":"rak-spice","c":"gift","ic":"spice","n":["향신료 100g","Spices 100 g"],"s":["수크","Souk"],"f":[20,50],"cau":75,"rip":110,"tg":["100g 20~50","20–50"],"tp":["무게 확인","Watch the scale"],"si":2},
+{"id":"rak-lantern","c":"gift","ic":"gift","n":["랜턴 1개","Lantern"],"s":["수크","Souk"],"f":[100,250],"cau":350,"rip":500,"tg":["100~250","100–250"],"tp":["짐 크기 확인","Check luggage size"],"si":2},
+{"id":"rak-rug","c":"gift","ic":"art","n":["베르베르 러그","Berber rug"],"s":["1장","Each"],"f":[500,2000],"cau":3000,"rip":4500,"note":["“차 한 잔” 함정","“Tea” sales trap"],"tg":["공식 상점","Licensed shop"],"tp":["충동 구매 금지","No impulse buys"],"si":2,"scam":1},
+{"id":"rak-hammam","c":"ticket","ic":"massage","n":["하맘 1시간","Hammam, 1 h"],"s":["1인","Per person"],"f":[150,300],"cau":400,"rip":550,"tg":["150~300","150–300"],"tp":["관광 하맘 400","Tourist hammams 400"],"si":2},
+{"id":"rak-majorelle","c":"ticket","ic":"museum","n":["마조렐 정원","Jardin Majorelle"],"s":["성인","Adult"],"f":[170,170],"cau":230,"rip":320,"tg":["정가 170","170 fixed"],"tp":["온라인 예약","Book online"],"si":2},
+{"id":"rak-guide","c":"ticket","ic":"camera","n":["메디나 가이드 반나절","Medina guide, half day"],"s":["1팀","Per group"],"f":[200,400],"cau":550,"rip":800,"tg":["200~400","200–400"],"tp":["공식 가이드 배지","Official guide badge"],"si":2},
+{"id":"rak-snake","c":"ticket","ic":"camera","n":["광장 뱀꾼 사진","Square snake charmer photo"],"s":["1컷","Per photo"],"f":[20,50],"cau":80,"rip":120,"note":["찍은 뒤 200 요구","Asks 200 after the shot"],"tg":["찍기 전 합의","Agree before the shot"],"tp":["멀리서 찍기","Shoot from afar"],"si":1,"scam":1}
+]
+}
