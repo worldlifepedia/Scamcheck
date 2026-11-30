@@ -1,0 +1,129 @@
+[
+ {
+  "t": [
+   "타임스스퀘어 코스튬 사진",
+   "Times Square costume photo"
+  ],
+  "h": [
+   "코스튬 캐릭터와 사진을 찍으면 1인 20달러를 요구한다",
+   "Costumed characters demand $20 a person after the photo"
+  ],
+  "f": [
+   "찍기 전에 값 확인, 거절",
+   "Agree first or refuse"
+  ]
+ },
+ {
+  "t": [
+   "CD 판매",
+   "CD selling scam"
+  ],
+  "h": [
+   "자기가 만든 CD를 20달러에 강매한다",
+   "Their own CD pushed at $20"
+  ],
+  "f": [
+   "거절하고 지나가기",
+   "Refuse and walk on"
+  ]
+ },
+ {
+  "t": [
+   "지하철 카드 사기",
+   "MetroCard scam"
+  ],
+  "h": [
+   "교통카드를 반값에 준다며 현금을 받고 빈 카드를 준다",
+   "Sells an 'empty' MetroCard for cash"
+  ],
+  "f": [
+   "OMNY 컨택트리스",
+   "Tap a contactless card with OMNY"
+  ],
+  "gear": "wrist"
+ },
+ {
+  "t": [
+   "공항 택시 정액",
+   "Airport taxi flat fare"
+  ],
+  "h": [
+   "JFK에서 200달러를 부른다",
+   "Quotes $200 from JFK"
+  ],
+  "f": [
+   "에어트레인+지하철, 공식 택시",
+   "AirTrain plus subway or the official taxi line"
+  ]
+ },
+ {
+  "t": [
+   "브로드웨이 암표",
+   "Broadway ticket resale"
+  ],
+  "h": [
+   "정가 2배 리셀 티켓, 취소 불가",
+   "Resale at double with no refund"
+  ],
+  "f": [
+   "공식 박스오피스·TKTS",
+   "Use the box office or TKTS"
+  ]
+ },
+ {
+  "t": [
+   "ATM 수수료",
+   "ATM fee"
+  ],
+  "h": [
+   "관광지 ATM 4~5달러 수수료",
+   "Tourist ATMs charge $4–5"
+  ],
+  "f": [
+   "은행 ATM",
+   "Use bank ATMs"
+  ]
+ },
+ {
+  "t": [
+   "호객 공연 티켓",
+   "Street show ticket"
+  ],
+  "h": [
+   "무료 공연이라며 입장 후 기부금을 요구한다",
+   "'Free' show with a donation demand at the end"
+  ],
+  "f": [
+   "무시하고 지나가기",
+   "Ignore and walk on"
+  ]
+ },
+ {
+  "t": [
+   "가품 브랜드",
+   "Counterfeit goods"
+  ],
+  "h": [
+   "캐널스트리트 노점이 가품을 판다",
+   "Canal Street stalls sell fakes"
+  ],
+  "f": [
+   "공식 매장만",
+   "Buy official"
+  ]
+ },
+ {
+  "t": [
+   "세일즈택스 착각",
+   "Sales tax surprise"
+  ],
+  "h": [
+   "표시 가격에 8.875% 세금과 팁이 붙는다",
+   "Menu prices add 8.875% tax plus tip"
+  ],
+  "f": [
+   "총액 계산해 두기",
+   "Budget for the total"
+  ]
+ }
+]

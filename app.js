@@ -8,11 +8,11 @@
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const NO_DEC = new Set(["KRW", "JPY", "VND", "IDR", "HUF", "CLP", "PYG"]);
-  const CATS = ["taxi", "fruit", "dining", "gift", "ticket"];
+  const CATS = ["taxi", "fruit", "dining", "gift", "ticket", "mart"];
   const CAT_META = {
     taxi: { emoji: "🚕", ic: "taxi" }, fruit: { emoji: "🥭", ic: "fruit" },
     dining: { emoji: "🍜", ic: "food" }, gift: { emoji: "🎁", ic: "gift" },
-    ticket: { emoji: "🎟️", ic: "ticket" },
+    ticket: { emoji: "🎟️", ic: "ticket" }, mart: { emoji: "🏪", ic: "market" },
   };
   const VENUE = { street: ["길거리·야시장", "Street / night market"], local: ["로컬 식당", "Local eatery"], tourist: ["관광지·쇼핑몰", "Tourist / mall"] };
   const FALLBACK_FX = { USD: 1, KRW: 1334.28, EUR: 0.9143, GBP: 0.7634, CAD: 1.4251, AUD: 1.5048, NZD: 1.8301, CHF: 0.8365, SEK: 10.2616, NOK: 9.8007, PLN: 4.0847, CZK: 22.3206, JPY: 159.54, SGD: 1.2907, TWD: 32.965, HKD: 7.8286, THB: 33.921, VND: 25828.8, IDR: 18342, PHP: 63.802, MYR: 4.1222, INR: 93.155, CNY: 6.6639, AED: 3.6725, SAR: 3.75, BRL: 5.5428, MXN: 19.634, TRY: 50.794, HUF: 352.4, EGP: 48.2, MAD: 9.92 };
@@ -29,12 +29,12 @@
       qbSearch: "검색", qbCard: "카드 결제", qbOffline: "오프라인", qbGuide: "가이드", qbScam: "스캠",
       qbSearchAria: "도시·품목 검색 열기", qbCardAria: "카드 결제 계산기 열기", qbOfflineAria: "오프라인 저장 열기",
       qbGuideAria: "이 도시 여행 가이드 열기", qbScamAria: "이 도시 바가지 품목만 보기",
-      priceNote: "가격은 2026년 현장 관측과 공식 요금표 기준입니다. 판정은 협상의 근거로 쓰세요.",
+      priceNote: "가격은 2026년 공개 요금표와 현지 물가 자료를 교차한 범위입니다. 판정은 협상의 근거로 쓰세요.",
       allCities: "도시 전체",
       mapOpen: "지도", mapClose: "목록",
       mapHint: "도시를 눌러 보기 · 두 손가락으로 확대",
       metricAir: "공항→시내", metricMeal: "한 끼 식사", metricCoffee: "커피 한 잔",
-      metricNote: "정상 범위의 중간값 · 내 통화 환산",
+      metricNote: "정상 범위와 내 통화 환산",
       items: "개 품목", itemsShort: "개",
       regions: { all: "전체", asia: "아시아", europe: "유럽", mena: "중동", americas: "미주" },
       popular: "한국인이 많이 가는 곳",
@@ -75,7 +75,7 @@
       sayHint: "카드를 눌러 크게 보여주기",
       showVendor: "기사·상인에게 보여주기",
       tip: "팁", sources: "출처·기준일", whereBuy: "어디서 살까", howRide: "어떻게 탈까",
-      reports: "최근 제보", noReports: "아직 제보가 없습니다.", report: "가격 제보", reportShort: "제보",
+      reports: "내 가격 메모", noReports: "아직 적어 둔 가격이 없습니다. 이 기기에만 저장됩니다.", report: "가격 메모", reportShort: "메모",
       reportTitle: "가격 제보", reportPrice: "내가 낸 값", place: "장소 유형", placeName: "세부 장소명 (선택)",
       unit: "수량·단위", situation: "상황", memo: "한 줄 메모 (선택)",
       memoPh: "예: 카드 단말기에서 원화 눌렀음 / 흥정하니 절반으로 내림", submit: "제보 남기기",
@@ -85,7 +85,7 @@
       units: ["1개", "1kg", "1인", "편도 1회", "1병", "1시간"],
       tags: { fair: "🟢 정가", nego: "🟡 흥정 성공", rip: "🔴 바가지", scam: "⚠️ 스캠 주의" },
       tagShort: { fair: "🟢 정가", nego: "🟡 흥정", rip: "🔴 바가지", scam: "⚠️ 스캠" },
-      emptyRepTitle: "아직 여행자 제보가 없어요", emptyRepSub: "이 시세로 샀다면 첫 기록을 남겨 보세요.", reportNow: "제보하기",
+      emptyRepTitle: "아직 가격 메모가 없어요", emptyRepSub: "이 값에 샀다면 이 기기에만 적어 두세요.", reportNow: "메모 남기기",
       cardTitle: "카드 결제, 현지통화로?",
       cardSub: "카드 단말기에 원화(KRW)로 뜨면 얼마나 더 내는지 3초에 계산",
       cardLocal: "결제 금액 (현지 통화)", cardCharged: "카드에 찍힌 금액 (내 통화)",
@@ -110,9 +110,9 @@
       refMid: "중간값", online: "온라인", cityLoadFail: "도시 정보를 불러오지 못했습니다",
       oneReport: "30초에 한 건만 제보할 수 있습니다", offWarn: "시세와 차이가 커서 ‘검증 대기’로만 기록됩니다. 중앙값·공식 시세에는 반영되지 않습니다.",
       savedUnverified: "시세와 차이가 커 ‘검증 대기’로만 기록했습니다",
-      flagMsg: (n) => n >= 3 ? "허위 신고 3건 · 집계에서 제외했습니다" : `허위 신고 ${n}/3건 · 3건이 모이면 제외됩니다`,
-      verifiedNote: "검증 시세는 위 기준 고정", unverified: "검증 대기", excluded: "검증 제외", flagged: "허위 신고 누적",
-      reportFake: "허위 신고", noVerified: "아직 검증된 제보가 없습니다 · 새 제보는 검증 대기로 쌓입니다",
+      flagMsg: () => "이 기기에 저장된 내 메모입니다",
+      verifiedNote: "검증 시세는 위 기준 고정", unverified: "내 메모", excluded: "내 메모", flagged: "내 메모",
+      reportFake: "메모 지우기", noVerified: "내 가격 메모는 이 기기에만 저장됩니다 · 공유 DB 연동 예정",
       excludedN: (n) => `검증 대기·제외 ${n}건`, myReport: "내 제보",
       newItemPh: "예: 코코넛 아이스크림", placeNamePh: "예: 아속역 앞",
       guideShow: "자세히", guideHide: "접기",
@@ -181,7 +181,7 @@
       sayHint: "Tap a card to enlarge",
       showVendor: "Show the driver / vendor",
       tip: "Tip", sources: "Sources & check date", whereBuy: "Where to buy", howRide: "How to ride",
-      reports: "Recent reports", noReports: "No reports yet.", report: "Report a price", reportShort: "Report",
+      reports: "My price notes", noReports: "No notes yet — they stay on this device.", report: "Add a price note", reportShort: "Note",
       reportTitle: "Report a price", reportPrice: "What you paid", place: "Place type", placeName: "Place name (optional)",
       unit: "Quantity", situation: "Situation", memo: "One-line note (optional)",
       memoPh: "e.g. terminal pushed home currency / halved after bargaining", submit: "Submit report",
@@ -191,7 +191,7 @@
       units: ["1 pc", "1 kg", "per person", "one way", "1 bottle", "1 hour"],
       tags: { fair: "🟢 Fair", nego: "🟡 Bargained", rip: "🔴 Overcharged", scam: "⚠️ Scam" },
       tagShort: { fair: "🟢 Fair", nego: "🟡 Bargained", rip: "🔴 Overcharged", scam: "⚠️ Scam" },
-      emptyRepTitle: "No traveller reports yet", emptyRepSub: "Paid around these prices? Leave the first note.", reportNow: "Add a report",
+      emptyRepTitle: "No price notes yet", emptyRepSub: "Paid something here? Note it for yourself.", reportNow: "Add a note",
       cardTitle: "Card payment: local or home?",
       cardSub: "See in three seconds what you lose when the terminal charges your home currency",
       cardLocal: "Local amount", cardCharged: "Charged in your currency",
@@ -215,9 +215,9 @@
       low: "Cheap", high: "Pricey", gaugeNote: "Green is the normal range",
       refMid: "Midpoint", online: "Online", cityLoadFail: "Could not load this city",
       oneReport: "One report per 30 seconds", offWarn: "Far from the normal range. Saved as unverified only, never counted in the median.", savedUnverified: "Saved as unverified only",
-      flagMsg: (n) => n >= 3 ? "3 flags · excluded from totals" : `${n}/3 flags · excluded at 3`,
+      flagMsg: () => "Saved on this device",
       verifiedNote: "Verified range stays fixed above", unverified: "Unverified", excluded: "Excluded", flagged: "Flagged",
-      reportFake: "Report fake", noVerified: "No verified reports yet · new ones start unverified",
+      reportFake: "Delete note", noVerified: "Notes stay on this device only · shared DB is planned",
       excludedN: (n) => `${n} unverified excluded`, myReport: "My report",
       newItemPh: "e.g. coconut ice cream", placeNamePh: "e.g. outside Asok station",
       guideShow: "More", guideHide: "Less",
@@ -269,6 +269,14 @@
     const dec = NO_DEC.has(h.cur) ? 0 : (v < 10 ? 1 : v < 100 ? 1 : 0);
     return "≈ " + h.sym + v.toLocaleString(state.lang === "ko" ? "ko-KR" : "en-US", { maximumFractionDigits: dec });
   }
+  function homeRange(it, cur) {
+    const h = homeC();
+    if (h.cur === cur) return "";
+    const a = conv(it.f[0], cur, h.cur), b = conv(it.f[1], cur, h.cur);
+    const dec = NO_DEC.has(h.cur) ? 0 : 1;
+    const f = (v) => v.toLocaleString(state.lang === "ko" ? "ko-KR" : "en-US", { maximumFractionDigits: dec });
+    return a === b ? "≈ " + h.sym + f(a) : "≈ " + h.sym + f(a) + "–" + f(b);
+  }
   function fmtDate(ts) {
     const d = new Date(ts), now = new Date();
     const days = Math.floor((now - d) / 86400000);
@@ -312,9 +320,19 @@
     if ("serviceWorker" in navigator) {
       navigator.serviceWorker.register("sw.js").then((reg) => {
         reg.update().catch(() => { });
-        let reloaded = false;
+        // Only an update of an already-controlled page gets the banner; the first
+        // install must not pop "a new version is ready".
+        const wasControlled = !!navigator.serviceWorker.controller;
+        let offered = false;
         navigator.serviceWorker.addEventListener("controllerchange", () => {
-          if (reloaded) return; reloaded = true; location.reload();
+          if (!wasControlled || offered) return; offered = true;
+          if (!document.querySelector(".update-bar")) {
+            const bar = document.createElement("div");
+            bar.className = "update-bar";
+            bar.innerHTML = `<span>${state.lang === "ko" ? "새 버전이 준비됐어요" : "A new version is ready"}</span><button type="button">${state.lang === "ko" ? "새로고침" : "Refresh"}</button>`;
+            bar.querySelector("button").onclick = () => location.reload();
+            document.body.appendChild(bar);
+          }
         });
       }).catch(() => { });
     }
@@ -581,11 +599,11 @@
       if (!c) return;
       p.g.style.pointerEvents = "all";
       p.g.style.cursor = "pointer";
-      p.g.addEventListener("click", (ev) => {
+      p.g.onclick = (ev) => {
         ev.stopPropagation();
         if (dragMoved) return;
         onPinTap(c);
-      });
+      };
     });
 
     // cluster badges replace overlapping labels on narrow screens
@@ -676,7 +694,11 @@
 
   function openPop(c, p) {
     const pop = $("#mapPop");
-    const top = (c.m || []).map(m => `<div class="pop-row"><span>${esc(L(m.n))}</span><b>${esc(money(mid(m.f), c.sym, c.cur))}</b></div>`).join("");
+    const top = (c.m || []).map(m => {
+      const [lo, hi] = m.f;
+      const txt = lo === hi ? money(lo, c.sym, c.cur) : c.sym + shortNum(lo, c.cur) + "–" + shortNum(hi, c.cur);
+      return `<div class="pop-row"><span>${esc(L(m.n))}</span><b>${esc(txt)}</b></div>`;
+    }).join("");
     pop.innerHTML = `<button class="pop-x" aria-label="close">✕</button>
       <div class="pop-head"><span class="pop-dot" style="background:${c.accent}"></span><b>${esc(L(c.name))}</b><span class="pop-en">${esc(L(c.country))} · ${c.count} ${t("items")}</span></div>
       <div class="pop-rows">${top}</div>
@@ -697,9 +719,8 @@
   const KR_GEAR = [
     { id: "belt", n: "트래블라이트 해킹방지 복대여권지갑", d: "가방 대신 허리에 — 옷 안에 여권·현금", p: "7,550원", r: "★4.5 (1,136)", img: "img/kr-belt.jpg", u: "https://link.coupang.com/a/i6ibsO2wCq" },
     { id: "wrist", n: "지가드 도난방지 강화 폰 스트랩", d: "손목에 걸어 문 닫힐 때 낚아채기 방지", p: "13,800원", r: "★4.8 (2,153)", img: "img/kr-wrist.jpg", u: "https://link.coupang.com/a/i6idn0RyV2" },
-    { id: "sling", n: "니즈솔브 잠금 방수 크로스백", d: "잠금 지퍼·앞으로 메는 슬링백", p: "13,890원", r: "★4.5 (2,343)", img: "img/kr-sling.png", u: "https://link.coupang.com/i6iia0BsAe" },
+    { id: "sling", n: "니즈솔브 잠금 방수 크로스백", d: "잠금 지퍼·앞으로 메는 슬링백", p: "13,890원", r: "★4.5 (2,343)", img: "img/kr-sling.png", u: "https://link.coupang.com/a/i6iia0BsAe" },
   ];
-  KR_GEAR[2].u = "https://link.coupang.com/a/i6iia0BsAe";
   function gearCard(p, compact) {
     const kr = state.home === "KR" && state.lang === "ko";
     if (kr) {
@@ -742,7 +763,7 @@
     if (!meta.m || !meta.m.length) return "";
     const h = homeC();
     return meta.m.map(m => {
-      const label = t("metric" + m.k.charAt(0).toUpperCase() + m.k.slice(1)) || L(m.n);
+      const label = (m.n && L(m.n)) || t("metric" + m.k.charAt(0).toUpperCase() + m.k.slice(1));
       const [lo, hi] = m.f;
       const local = lo === hi ? money(lo, meta.sym, meta.cur) : meta.sym + shortNum(lo, meta.cur) + "–" + shortNum(hi, meta.cur);
       const hv = h.cur === meta.cur ? "" : (lo === hi ? homeAmt(lo, meta.cur) : "≈ " + h.sym + fmtNum(conv(lo, meta.cur, h.cur), h.cur) + "–" + fmtNum(conv(hi, meta.cur, h.cur), h.cur));
@@ -768,21 +789,18 @@
     $("#cityTopCount").textContent = city.items.length + myItems().length + (state.lang === "ko" ? "개 품목" : " items");
     $("#cityName").textContent = L(city.name);
     $("#cityEn").textContent = state.lang === "ko" ? city.name[1] : L(city.country);
+    $("#cityCur").textContent = city.cur;
     $("#cityWarn").innerHTML = `<svg><use href="#i-alert"/></svg><span>${esc(L(city.warn))}</span>`;
     const cmeta = (state.list && state.list.find(x => x.slug === city.slug)) || city;
     $("#cityMetrics").innerHTML = renderMetrics(cmeta, false);
     const gj = $("#guideJump");
     if (gj) gj.onclick = () => openTips(city);
+    const gjt = $("#guideJumpTxt"); if (gjt) gjt.textContent = t("guideJump");
     $("#cityQ").value = state.q;
     $("#cityQ").placeholder = t("searchIn");
-    const gjt0 = $("#guideJumpTxt"); if (gjt0) gjt0.textContent = t("guideJump");
     renderChips(city);
     renderBody(city);
     try { renderHomeBar(); } catch (e) { console.warn("homebar", e); }
-    $("#cityQ").value = state.q;
-    $("#cityQ").placeholder = t("searchIn");
-    $("#cityTopName").textContent = L(city.name);
-    const gjt = $("#guideJumpTxt"); if (gjt) gjt.textContent = t("guideJump");
     renderQuickBar();
   }
 
@@ -831,8 +849,8 @@
     if (window.scrollY > y + 4) window.scrollTo({ top: y, behavior: reduceMotion() ? "auto" : "smooth" });
   }
   function catLabel(c) {
-    const ko = { taxi: "택시·교통", fruit: "과일·야시장", dining: "식당·카페", gift: "기념품·특산품", ticket: "마사지·투어·입장권" };
-    const en = { taxi: "Transport", fruit: "Fruit & night markets", dining: "Restaurants & cafes", gift: "Souvenirs", ticket: "Massage, tours & tickets" };
+    const ko = { taxi: "택시·교통", fruit: "과일·야시장", dining: "식당·카페", gift: "기념품·특산품", ticket: "마사지·투어·입장권", mart: "편의점·마트" };
+    const en = { taxi: "Transport", fruit: "Fruit & night markets", dining: "Restaurants & cafes", gift: "Souvenirs", ticket: "Massage, tours & tickets", mart: "Stores & marts" };
     return (state.lang === "ko" ? ko : en)[c];
   }
   function venueLabel(v) { const x = VENUE[v]; return x ? (state.lang === "ko" ? x[0] : x[1]) : ""; }
@@ -931,17 +949,35 @@
       ? `<img class="row-img" src="img/items/${esc(it.im)}-160.jpg" alt="" loading="lazy" decoding="async" width="48" height="48">`
       : `<span class="row-ico"><svg><use href="#i-${esc(it.ic || CAT_META[it.c].ic)}"/></svg></span>`;
     b.innerHTML = `${pic}
-      <span class="row-main"><span class="row-name">${esc(L(it.n))}${top}${scam}</span><span class="row-sub">${esc(L(it.s) || catLabel(it.c))}</span><span class="row-tag">${it.vl ? `<i class="ven v-${it.vl}">${esc(venueLabel(it.vl))}</i>` : ""}<i class="tg">${esc(L(it.tg))}</i></span></span>
-      <span class="row-price"><b>${esc(range(it, city))}</b><em>${esc(homeAmt(it.f[0], city.cur))}</em></span>
+      <span class="row-main"><span class="row-name">${esc(L(it.n))}${top}${scam}</span><span class="row-sub">${esc(subTxt(it))}</span><span class="row-tag">${it.vl ? `<i class="ven v-${it.vl}">${esc(venueLabel(it.vl))}</i>` : ""}<i class="tg">${esc(L(it.tg))}</i></span></span>
+      <span class="row-price"><b>${esc(range(it, city))}</b><em>${esc(homeRange(it, city.cur))}</em></span>
       <svg class="row-chev"><use href="#i-chev"/></svg>`;
     b.onclick = () => openItem(city, it);
     return b;
   }
 
   /* ---------- item sheet ---------- */
+  const GENERIC_TIP = new Set([
+    "공식 요금·앱 견적 기준", "관광지 기준, 2배까지 부른다", "현지인 표준가, 흥정 가능",
+    "시장·상점가 기준", "메뉴판·현지 표준가", "공항 기준, 2배",
+  ]);
+  function tipTxt(it) {
+    const s = (it.tp || [])[state.lang === "ko" ? 0 : 1] || "";
+    return GENERIC_TIP.has(s.trim()) ? "" : s;
+  }
+
+  const GENERIC_SUB = new Set(["대중교통", "택시", "공항", "관광지", "투어·입장권", "상점·기념품",
+    "Public transport", "Taxi", "Airport", "At the sights", "Tour / ticket", "Shop / souvenir"]);
+  function subTxt(it) {
+    const v = L(it.s);
+    return GENERIC_SUB.has(v) ? catLabel(it.c) : (v || catLabel(it.c));
+  }
+
   function verdictOf(it, v) {
     if (!isFinite(v) || v <= 0) return null;
+    // A listed price has no bargaining step: anything above it is simply overcharging.
     if (v <= it.f[1]) return "fair";
+    if (it.fixed || it.f[0] === it.f[1] || it.ng === 0) return "rip";
     if (v < it.rip) return "nego";
     return "rip";
   }
@@ -949,7 +985,9 @@
   function openItem(city, it) {
     const lg = state.lang, sym = city.sym, cur = city.cur;
     const FALLBACK_PH = { taxi: "meter", fruit: "howmuch", dining: "howmuch", mart: "howmuch", gift: "cheap", ticket: "howmuch" };
-    const phrases = (it.ph && it.ph.length ? it.ph : [FALLBACK_PH[it.c] || "toomuch"]).map(id => city.phr.find(p => p.id === id)).filter(Boolean);
+    const fallbackId = (it.c === "taxi" && /페리|보트|boat|ferry|버스|bus|지하철|메트로|metro|기차|train|철도|rail|셔틀|shuttle/i.test(it.n[0] + it.n[1]))
+      ? "howmuch" : (FALLBACK_PH[it.c] || "toomuch");
+    const phrases = (it.ph && it.ph.length ? it.ph : [fallbackId]).map(id => city.phr.find(p => p.id === id)).filter(Boolean);
     if (!phrases.length) phrases.push({ loc: "—", rom: "", ko: "—", en: "—" });
     const reportList = S.reports(it.id);
     const srcs = (it.si != null && city.src[it.si] ? [city.src[it.si]] : city.src.slice(0, 2));
@@ -963,8 +1001,8 @@
       <div class="sheet-head">
         <div class="sh-txt"><h2 id="sheetTitle">${esc(L(it.n))}</h2><p>${CAT_META[it.c].emoji} ${esc(catLabel(it.c))}${it.vl ? " · " + esc(venueLabel(it.vl)) : ""} · ${esc(L(it.s))}</p></div>
       </div>
-      ${(it.ng || it.c === "taxi") ? `<div class="judge">
-        <div class="judge-label"><span>${t("fairRange")}</span><b>${esc(range(it, city))} <em>${esc(homeAmt(it.f[0], cur))}</em></b></div>
+      ${(!it.fixed && (it.ng || it.c === "taxi")) ? `<div class="judge">
+        <div class="judge-label"><span>${t("fairRange")}</span><b>${esc(range(it, city))} <em>${esc(homeRange(it, cur))}</em></b></div>
         <label class="judge-in"><span>${sym}</span><input id="jIn" type="text" inputmode="decimal" autocomplete="off" placeholder="0"><em>${cur}</em></label>
         <div class="judge-home" id="jHome"></div>
         <div class="gauge" id="gauge">
@@ -976,7 +1014,7 @@
         <button class="flash-btn" id="showJudge"><svg class="fb-ico"><use href="#i-chat"/></svg>${t("showVendor")}</button>
       </div>` : `<div class="fixed-price">
         <div class="fp-head"><span class="fp-badge">${t("fixedBadge")}</span><span>${it.vl ? esc(venueLabel(it.vl)) : esc(catLabel(it.c))}</span></div>
-        <div class="fp-value"><span>${t("fairRange")}</span><b>${esc(range(it, city))}</b><em>${esc(homeAmt(it.f[0], cur))}</em></div>
+        <div class="fp-value"><span>${t("fairRange")}</span><b>${esc(range(it, city))}</b><em>${esc(homeRange(it, cur))}</em></div>
         <p class="fp-note">${t("fixedNote")}</p>
       </div>`}
       ${it.c === "taxi" ? taxiCompare(it, city) : ""}
@@ -984,14 +1022,15 @@
         <div class="say-head"><h3>${t("sayIt")}</h3><span>${t("sayHint")}</span></div>
         ${phrases.slice(0, 2).map((p, idx) => `<button class="phrase" data-show="${idx}" aria-label="${esc(lg === "ko" ? p.ko : p.en)}">
           <span class="ph-loc">${esc(p.loc)}</span>
-          <span class="ph-rom">${esc(p.rom)}</span>
+          <span class="ph-rom">${esc(lg === "ko" && p.kr ? p.kr : p.rom)}</span>
           <span class="ph-mean">${esc(lg === "ko" ? p.ko : p.en)}</span>
           <span class="ph-open"><svg><use href="#i-chev"/></svg></span>
         </button>`).join("")}
+        ${city.phr_note ? `<p class="say-note">${esc(city.phr_note[lg === "ko" ? 0 : 1])}</p>` : ""}
       </div>
       ${it.note && it.c !== "taxi" ? `<div class="warnline"><b>${t("ripShort")}</b> ${esc(L(it.note))}</div>` : ""}
       ${it.wt ? `<div class="buybox"><span class="bb-ico">${it.c === "taxi" ? "🚇" : "🛒"}</span><div><b>${esc(it.c === "taxi" ? t("howRide") : t("whereBuy"))}</b><p>${esc(L(it.wt))}</p></div></div>` : ""}
-      <div class="tipbox"><span>💡</span><div><b>${t("tip")}</b><p>${esc(L(it.tp))}</p></div></div>
+      ${tipTxt(it) ? `<div class="tipbox"><span>💡</span><div><b>${t("tip")}</b><p>${esc(tipTxt(it))}</p></div></div>` : ""}
       ${affFor(city, it)}
       <div class="reports">
         <div class="rep-head"><h3>${t("reports")}</h3><button class="btn-ghost" data-report>${t("reportShort")} +</button></div>
@@ -1010,7 +1049,7 @@
       const v = parseFloat(($("#jIn").value || "").replace(/[^0-9.]/g, ""));
       const kind = verdictOf(it, v);
       if (kind === "fair" || !kind) showPhrase(phrases[0], city);
-      else showOffer(city, it.f[1], it);
+      else showOffer(city, it, it.f[0] + (it.f[1] - it.f[0]) * 0.4);
     };
     const rb = sheet.querySelector("[data-report]"); if (rb) rb.onclick = () => openReport(city, it);
     const re = sheet.querySelector("[data-rep-empty]"); if (re) re.onclick = () => openReport(city, it);
@@ -1030,17 +1069,10 @@
   }
   function reportRows(list, city, it) {
     if (!list.length) return `<div class="rep-empty-card"><span class="re-ico">📝</span><span class="re-txt"><b>${t("emptyRepTitle")}</b><em>${t("emptyRepSub")}</em></span><button class="re-btn" data-rep-empty>${t("reportNow")}</button></div>`;
-    const valid = validReports(list, it);
-    const med = medianOf(valid.map(r => r.price));
-    const excluded = list.length - valid.length;
-    const head = valid.length ? `<div class="rep-sum"><b>${t("recentN")} ${valid.length}${state.lang === "ko" ? "건" : ""}</b><span>${t("median")} <b>${money(med, city.sym, city.cur)}</b></span><span class="rep-fixed">${t("verifiedNote")}</span>${excluded ? `<span class="rep-ex">${t("excludedN")(excluded)}</span>` : ""}</div>` : `<div class="rep-sum"><span>${t("noVerified")}</span></div>`;
+    const head = `<div class="rep-sum"><b>${t("recentN")} ${list.length}${state.lang === "ko" ? "건" : ""}</b><span>${t("noVerified")}</span></div>`;
     const rows = list.slice(0, 6).map(r => {
-      const ko = state.lang === "ko";
-      const verb = r.status === "flagged"
-        ? `<span class="rep-flagdone">${t("flagged")}</span>`
-        : `<button class="rep-flag" data-flag="${esc(r.id || "")}">${t("reportFake")}</button>`;
-      const badge = r.status === "unverified" ? `<span class="rep-badge b-wait">${t("unverified")}</span>`
-        : r.status === "flagged" ? `<span class="rep-badge b-high">${t("excluded")}</span>` : repBadge(r, it);
+      const verb = `<button class="rep-flag" data-flag="${esc(r.id || "")}">${t("reportFake")}</button>`;
+      const badge = "";
       return `<div class="rep-row${r.status === "flagged" ? " flagged" : ""}">
         <div class="rr-top"><b>${money(r.price, city.sym, city.cur)}</b>${badge}<span class="rep-tag t-${r.tag}">${t("tags")[r.tag] || r.tag}</span><span class="rep-date">${fmtDate(r.ts)}</span></div>
         <div class="rr-mid"><span class="rep-place">${esc(t("places")[r.place] || "")}${r.placeName ? " · " + esc(r.placeName) : ""}${r.unit ? " · " + esc(r.unit) : ""}</span>${verb}</div>
@@ -1097,11 +1129,8 @@
 
   /* ---------- safety with 1:1 gear ---------- */
   function gearKeyFor(method) {
-    const txt = (method.t[0] + " " + method.t[1] + " " + method.h[0] + " " + method.h[1]).toLowerCase();
-    if (/폰|휴대폰|phone|날치기|snatch|오토바이|motorbike|지하철|metro|subway|문|door/.test(txt)) return "wrist";
-    if (/가방|bag|백팩|backpack|지퍼|zip|슬링|sling|소매치기|pickpocket/.test(txt)) return "sling";
-    if (/여권|passport|현금|cash|주머니|pocket|복대|belt|지갑|wallet/.test(txt)) return "belt";
-    return null;
+    // Set per method in data/scams/*.json (wrist / sling / belt); no keyword guessing.
+    return method && method.gear ? method.gear : null;
   }
   function gearItem(key) {
     const kr = state.home === "KR" && state.lang === "ko";
@@ -1121,8 +1150,12 @@
   }
   function openSafety(city) {
     const lg = state.lang;
-    const LEVEL_EN = { "양호": "Low risk", "보통": "Moderate", "주의": "Caution", "높음": "High risk" };
+    const LEVEL_EN = { "매우 양호": "Very safe", "양호": "Safe", "보통": "Moderate", "주의": "Take care" };
+    const RISK_EN = { "낮음": "Low", "보통": "Moderate", "높음": "High" };
     const level = lg === "ko" ? city.safety.level : (LEVEL_EN[city.safety.level] || city.safety.level);
+    const risk = city.safety.risk || "";
+    const riskTxt = risk ? (lg === "ko" ? `사기·소매치기 ${risk}` : `Scams & pickpockets: ${RISK_EN[risk] || risk}`) : "";
+    const safetyLine = lg === "ko" ? `치안 ${level}${riskTxt ? " · " + riskTxt : ""}` : `${level}${riskTxt ? " · " + riskTxt : ""}`;
     const used = new Set();
     const methods = city.safety.methods.map(m => {
       const key = gearKeyFor(m);
@@ -1133,7 +1166,7 @@
     const rest = (state.home === "KR" && lg === "ko" ? KR_GEAR.map(g => g.id) : M.products.map(g => g.id)).filter(id => !used.has(id)).slice(0, 3);
     const strip = rest.length ? `<h3 class="mg-h">${lg === "ko" ? "가기 전에 챙기면 좋은 것" : "Worth packing before you go"}</h3><div class="mg-row">${rest.map(id => mgCard(id, lg === "ko" ? "준비물" : "Gear")).join("")}</div>` : "";
     $("#sheetBody").innerHTML = `
-      <div class="sheet-head"><span class="sh-ico" style="--ac:${city.accent}"><svg><use href="#i-shield"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${t("safety")}</h2><p>${esc(city.name[lg === "ko" ? 0 : 1])} · ${esc(level)}</p></div><button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
+      <div class="sheet-head"><span class="sh-ico" style="--ac:${city.accent}"><svg><use href="#i-shield"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${t("safety")}</h2><p>${esc(city.name[lg === "ko" ? 0 : 1])} · ${esc(safetyLine)}</p></div><button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
       <p class="safety-note">${esc(L(city.safety.note))}</p>
       <div class="methods">${methods}</div>
       ${strip}
@@ -1277,36 +1310,65 @@
   function showPhrase(p, city) {
     $("#showInner").innerHTML = `<div class="show-lang">${esc(L(city.name))}</div>
       <div class="show-loc">${esc(p.loc)}</div>
-      <div class="show-rom">${esc(p.rom)}</div>
+      <div class="show-rom">${esc(state.lang === "ko" && p.kr ? p.kr : p.rom)}</div>
       <div class="show-mean">${esc(state.lang === "ko" ? p.ko : p.en)}</div>
       <div class="show-foot">${state.lang === "ko" ? "이 화면을 그대로 보여주세요" : "Show this screen as it is"}</div>`;
     $("#showCard").hidden = false;
     document.body.classList.add("locked");
   }
-  function offerPhrase(city, it, amtTxt) {
-    // Vendor-facing: one number in the local phrase, then what it means.
-    const cat = it ? it.c : "gift";
-    const LR = offer_phr[city.slug] || city.offer || {};
-    const local = (LR[cat] || (city.offer && city.offer.loc) || "%s").replace("%s", amtTxt);
-    return local;
-  }
-  const offer_phr = {
-    // local "I will pay X" phrasing per category; "%s" is the number.
-    bangkok: { taxi: "ไป %s บาทได้ไหม", dining: "ราคา %s บาทได้ไหม", fruit: "ซื้อ %s บาทได้ไหม", gift: "ซื้อ %s บาทได้ไหม", ticket: "ราคา %s บาทได้ไหม" },
+  // "I will pay X" in the country's own language. %s is the number.
+  const OFFER = {
+    thailand: { loc: "ราคา %s บาทได้ไหมครับ/ค่ะ", ko: "%s밧에 해 주세요", en: "Could you do %s baht?" },
+    japan: { loc: "「%s」でお願いします", ko: "%s엔에 해 주세요", en: "I will take it at %s yen" },
+    vietnam: { loc: "%s thôi được không?", ko: "%s동에 해 주세요", en: "Could you do %s dong?" },
+    spain: { loc: "¿Me lo deja en %s?", ko: "%s에 해 주세요", en: "Could you leave it at %s?" },
+    mexico: { loc: "¿Me lo deja en %s pesos?", ko: "%s페소에 해 주세요", en: "Could you leave it at %s pesos?" },
+    france: { loc: "Vous me le laissez à %s ?", ko: "%s에 해 주세요", en: "Could you leave it at %s?" },
+    italy: { loc: "Lo faccio a %s, va bene?", ko: "%s에 해 주세요", en: "I will take it at %s" },
+    portugal: { loc: "Faz por %s?", ko: "%s에 해 주세요", en: "Could you do %s?" },
+    czechia: { loc: "Za %s, ano?", ko: "%s에 해 주세요", en: "For %s, yes?" },
+    hungary: { loc: "%s-ért megkapom?", ko: "%s에 해 주세요", en: "Can I have it for %s?" },
+    turkiye: { loc: "%s olsun mu?", ko: "%s에 해 주세요", en: "Shall we make it %s?" },
+    uae: { loc: "بـ %s درهم؟", ko: "%s디르함에 해 주세요", en: "For %s dirhams?" },
+    morocco: { loc: "بـ %s درهم؟", ko: "%s디르함에 해 주세요", en: "For %s dirhams?" },
+    egypt: { loc: "بـ %s جنيه؟", ko: "%s파운드에 해 주세요", en: "For %s pounds?" },
+    india: { loc: "%s रुपये में दे दीजिए", ko: "%s루피에 해 주세요", en: "Please give it for %s rupees" },
+    indonesia: { loc: "Bisa %s?", ko: "%s에 해 주세요", en: "Can you do %s?" },
+    netherlands: { loc: "Voor %s, goed?", ko: "%s에 해 주세요", en: "For %s, okay?" },
+    "united-kingdom": { loc: "Could you do %s?", ko: "%s에 해 주세요", en: "Could you do %s?" },
+    "united-states": { loc: "Could you do %s?", ko: "%s에 해 주세요", en: "Could you do %s?" },
+    singapore: { loc: "Can you do %s?", ko: "%s에 해 주세요", en: "Can you do %s?" },
+    taiwan: { loc: "算 %s 可以嗎？", ko: "%s에 해 주세요", en: "Can you do %s?" },
+    "south-korea": { loc: "%s원에 해 주세요", ko: "%s원에 해 주세요", en: "Please do it for %s won" },
   };
-  function showOffer(city, amt, it) {
-    const amtTxt = fmtNum(amt, city.cur);
-    const cat = it ? it.c : "gift";
-    const ko = { taxi: `${amtTxt} ${city.cur}에 갈 수 있어요`, dining: `${amtTxt} ${city.cur}에 해 주세요`, fruit: `${amtTxt} ${city.cur}이면 살게요`, gift: `${amtTxt} ${city.cur}이면 살게요`, ticket: `${amtTxt} ${city.cur}에 해 주세요` }[cat] || `${amtTxt} ${city.cur}`;
-    const loc = offerPhrase(city, it, amtTxt);
-    const back = state.lang === "ko" ? ko : { taxi: `${amtTxt} ${city.cur}, right?`, dining: `${amtTxt} ${city.cur}, please`, fruit: `${amtTxt} ${city.cur} and I will take it`, gift: `${amtTxt} ${city.cur} and I will take it`, ticket: `${amtTxt} ${city.cur}, please` }[cat];
+  function offerFor(city) { return OFFER[city.countrySlug] || { loc: "I can pay %s", ko: "%s에 해 주세요", en: "I can pay %s" }; }
+  function offerPhrase(city, amtTxt) {
+    return offerFor(city).loc.replace("%s", amtTxt);
+  }
+  function roundOffer(amt, cur) {
+    // a number a person can actually say out loud
+    const step = { VND: 10000, IDR: 10000, KRW: 1000, JPY: 100, HUF: 100, THB: 10, EGP: 10, INR: 10, TWD: 10, CZK: 10 }[cur]
+      || (["USD", "EUR", "GBP", "SGD", "AED", "MAD", "TRY", "MXN"].includes(cur) ? 0.5 : 1);
+    return Math.max(step, Math.floor(amt / step) * step);
+  }
+  function showOffer(city, it, amt) {
+    amt = roundOffer(amt, city.cur);
+    const amtTxt = fmtNum(Math.round(amt), city.cur);
+    const o = offerFor(city);
+    const loc = offerPhrase(city, amtTxt);
+    const back = state.lang === "ko" ? o.ko.replace("%s", amtTxt) : o.en.replace("%s", amtTxt);
+    const askHi = roundOffer(it.f[0] + (it.f[1] - it.f[0]) * 0.6, city.cur);
+    const hint = state.lang === "ko"
+      ? `제안 범위 ${range({ f: [it.f[0], askHi] }, city)} — 상한을 부르지 마세요`
+      : `Ask ${range({ f: [it.f[0], askHi] }, city)} — never open at the top`;
     $("#showInner").innerHTML = `<div class="show-lang">${esc(L(city.name))} · ${esc(city.cur)}</div>
-      <div class="show-loc">${esc(loc)}</div><div class="show-mean">${esc(back)}</div>`;
+      <div class="show-loc">${esc(loc)}</div><div class="show-mean">${esc(back)}</div>
+      <div class="show-foot">${esc(hint)}</div>`;
     $("#showCard").hidden = false;
     document.body.classList.add("locked");
   }
   function taxiCompare(it, city) {
-    if (it.f[0] === it.f[1] && !it.note) return "";
+    if (it.fixed || (it.f[0] === it.f[1] && !it.note)) return "";
     let tout = it.note ? L(it.note) : money(it.rip, city.sym, city.cur) + "+";
     if (/^[0-9]/.test(tout)) tout = city.sym + tout;
     return `<div class="cmp">
@@ -1332,7 +1394,7 @@
       <div class="fld"><span>${t("unit")}</span><div class="chips" id="rUnit">${units.map((u, i) => `<button class="chip${i === 0 ? " on" : ""}" data-unit="${esc(u)}">${esc(u)}</button>`).join("")}</div></div>
       <div class="fld"><span>${t("situation")}</span><div class="chips" id="rTag">${["fair", "nego", "rip", "scam"].map((k, i) => `<button class="chip tag-${k}${i === 0 ? " on" : ""}" data-tag="${k}">${t("tagShort")[k]}</button>`).join("")}</div></div>
       <label class="fld"><span>${t("memo")}</span><input id="rMemo" type="text" maxlength="90" placeholder="${t("memoPh")}"></label>
-      <p class="rep-guide">${isNew ? "" : (state.lang === "ko" ? `정상 범위 ${range(it, city)} 밖의 값은 집계에서 제외됩니다 · 30초에 1건 · 제보는 위 검증 시세를 덮어쓰지 않습니다.` : `Values outside ${range(it, city)} are excluded · one report per 30 seconds · reports never overwrite the verified range above.`)}</p>
+      <p class="rep-guide">${isNew ? "" : (state.lang === "ko" ? `참고 시세 ${range(it, city)} · 메모는 이 기기에만 저장되고 위 시세를 바꾸지 않습니다 (공유 DB 연동 예정).` : `Reference ${range(it, city)} · notes stay on this device and never change the verified range above (shared DB is planned).`)}</p>
       <button class="btn-primary submit" id="rSubmit">${t("submit")}</button>
       <p class="rep-note">${state.lang === "ko" ? "이 브라우저에만 저장됩니다 · 서버 전송 없음" : "Saved in this browser only · not sent to a server"}</p>`;
     openSheet();
@@ -1399,7 +1461,7 @@
       </div>
       <div class="dcc-out" id="dccOut"><span>${t("cardEmpty")}</span></div>
       <div class="dcc-steps"><p>${t("cardTip")}</p><p>${t("cardSteps")}</p>
-        ${c.phr && c.phr.find(p => p.id === "dcc") ? `<button class="phrase small" id="dccPhrase"><span class="ph-loc">${esc(c.phr.find(p => p.id === "dcc").loc)}</span><span class="ph-rom">${esc(c.phr.find(p => p.id === "dcc").rom)}</span><span class="ph-mean">${esc(state.lang === "ko" ? c.phr.find(p => p.id === "dcc").ko : c.phr.find(p => p.id === "dcc").en)}</span><span class="ph-open"><svg><use href="#i-chev"/></svg></span></button>` : ""}
+        ${c.phr && c.phr.find(p => p.id === "dcc") ? `<button class="phrase small" id="dccPhrase"><span class="ph-loc">${esc(c.phr.find(p => p.id === "dcc").loc)}</span><span class="ph-rom">${esc(state.lang === "ko" && c.phr.find(p => p.id === "dcc").kr ? c.phr.find(p => p.id === "dcc").kr : c.phr.find(p => p.id === "dcc").rom)}</span><span class="ph-mean">${esc(state.lang === "ko" ? c.phr.find(p => p.id === "dcc").ko : c.phr.find(p => p.id === "dcc").en)}</span><span class="ph-open"><svg><use href="#i-chev"/></svg></span></button>` : ""}
       </div>`;
     openSheet();
     $("#sheetBody").querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);

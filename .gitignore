@@ -2,3 +2,4 @@ _build/
 _shots/
 screens/
 .DS_Store
+__pycache__/

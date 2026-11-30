@@ -1,0 +1,130 @@
+[
+ {
+  "t": [
+   "금 수크 무게·순도",
+   "Gold souk weight"
+  ],
+  "h": [
+   "무게를 부풀리고 순도를 낮춰 22K를 18K로 준다",
+   "Inflated weight or 18K passed off as 22K"
+  ],
+  "f": [
+   "영수증·순도 각인 확인",
+   "Check the receipt and hallmark"
+  ]
+ },
+ {
+  "t": [
+   "택시 정액",
+   "Taxi flat fare"
+  ],
+  "h": [
+   "공항에서 150 AED를 부른다",
+   "Quotes AED 150 from the airport"
+  ],
+  "f": [
+   "메트로 8.5 AED·공식 택시",
+   "Metro is AED 8.5; use official taxis"
+  ]
+ },
+ {
+  "t": [
+   "사막 투어 추가요금",
+   "Desert tour add-ons"
+  ],
+  "h": [
+   "모래썰매·캠핑을 현장에서 따로 받는다",
+   "Sandboarding and camp extras charged on site"
+  ],
+  "f": [
+   "포함 항목 예약서 확인",
+   "Confirm inclusions in writing"
+  ]
+ },
+ {
+  "t": [
+   "관광지 물값",
+   "Attraction water prices"
+  ],
+  "h": [
+   "부르즈 칼리파 앞 물 10 AED",
+   "Water reaches AED 10 at the Burj"
+  ],
+  "f": [
+   "마트에서 미리 구매",
+   "Buy at a supermarket first"
+  ]
+ },
+ {
+  "t": [
+   "클럽 입장·병값",
+   "Club entry and bottles"
+  ],
+  "h": [
+   "최소 주문 1,000 AED를 붙인다",
+   "Minimum spends of AED 1,000"
+  ],
+  "f": [
+   "가격 먼저 확인",
+   "Confirm the price first"
+  ],
+  "gear": "wrist"
+ },
+ {
+  "t": [
+   "환전 수수료",
+   "Exchange commission"
+  ],
+  "h": [
+   "공항 환전 3~5% 손해",
+   "Airport exchange costs 3–5%"
+  ],
+  "f": [
+   "시내 환전소·카드",
+   "Use town exchangers or cards"
+  ]
+ },
+ {
+  "t": [
+   "향신료 저울",
+   "Spice scale"
+  ],
+  "h": [
+   "무게를 부풀려 판다",
+   "Inflated spice weight"
+  ],
+  "f": [
+   "저울 확인",
+   "Watch the scale"
+  ]
+ },
+ {
+  "t": [
+   "가품 브랜드",
+   "Counterfeit goods"
+  ],
+  "h": [
+   "정품이라며 가품을 판다",
+   "Fakes sold as genuine"
+  ],
+  "f": [
+   "몰·공식 매장",
+   "Buy at malls or official stores"
+  ]
+ },
+ {
+  "t": [
+   "세관 신고 누락",
+   "Customs declaration"
+  ],
+  "h": [
+   "주류·현금 한도 초과를 신고하지 않으면 벌금",
+   "Undeclared alcohol or cash brings fines"
+  ],
+  "f": [
+   "한도 확인 후 신고",
+   "Declare anything above the allowance"
+  ],
+  "gear": "belt"
+ }
+]

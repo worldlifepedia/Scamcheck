@@ -21,7 +21,7 @@
   "“The meter is broken” is almost always a lie — use Uber or Careem"
  ],
  "safety": {
-  "level": "주의",
+  "level": "보통",
   "note": [
    "바가지·호객이 많고 “walking ATM” 접근이 있다. 야간 이동은 앱 차량만.",
    "Heavy overcharging and “walking ATM” approaches. Use app cars at night."
@@ -29,47 +29,133 @@
   "methods": [
    {
     "t": [
-     "호객 택시",
-     "Tout taxi"
+     "피라미드 가이드·낙타",
+     "Pyramid guide and camel"
     ],
     "h": [
-     "공항 안 “taxi?” = 2~3배",
-     "“Taxi?” inside arrivals is 2–3×"
+     "낙타 30분에 500 EGP를 요구하고 내릴 때 다시 요금을 부른다",
+     "A 30-minute camel ride ends with a second demand"
     ],
     "f": [
-     "우버·케림",
-     "Uber or Careem"
+     "총액 먼저, 공식 입구",
+     "Agree the total first, use the official gate"
     ]
    },
    {
     "t": [
-     "미터 고장 멘트",
-     "Broken meter"
+     "향수 가품",
+     "Fake perfume"
     ],
     "h": [
-     "정액 500 요구",
-     "Asks a flat 500"
+     "정품이라며 가품을 5배에 판다",
+     "Fakes sold as genuine at 5x"
     ],
     "f": [
-     "미터 또는 내리기",
-     "Meter or get out"
+     "백화점·공식 매장",
+     "Buy at department stores"
     ]
    },
    {
     "t": [
-     "walking ATM",
-     "Walking ATM"
+     "칸 엘 칼릴리 바가지",
+     "Khan el-Khalili mark-up"
     ],
     "h": [
-     "친절한 척 접근해 돈 요구",
-     "Friendly approach then a money ask"
+     "첫 가격이 5배, 안 깎으면 그대로 받는다",
+     "Opens at 5x and takes it if you do not bargain"
     ],
     "f": [
-     "대화 중단",
-     "End the conversation"
+     "20~30%부터 제안",
+     "Open at 20–30%"
+    ]
+   },
+   {
+    "t": [
+     "택시 미터",
+     "Taxi meter"
+    ],
+    "h": [
+     "미터 대신 정액 3배를 부른다",
+     "Flat fares at triple"
+    ],
+    "f": [
+     "우버·카림",
+     "Use Uber or Careem"
+    ]
+   },
+   {
+    "t": [
+     "ATM 스키밍",
+     "ATM skimming"
+    ],
+    "h": [
+     "관광지 ATM에 복사기를 붙인다",
+     "Skimmers on tourist ATMs"
+    ],
+    "f": [
+     "은행 안 ATM",
+     "Use ATMs inside banks"
+    ]
+   },
+   {
+    "t": [
+     "사진 요금",
+     "Photo fee"
+    ],
+    "h": [
+     "사진을 찍은 뒤 돈을 요구한다",
+     "Demands money after photos"
+    ],
+    "f": [
+     "찍기 전에 확인",
+     "Agree before shooting"
+    ]
+   },
+   {
+    "t": [
+     "공항 대행 비자",
+     "Airport visa agent"
+    ],
+    "h": [
+     "도착비자 대행이라며 60달러를 받는다",
+     "Charges $60 to 'arrange' a $30 visa"
+    ],
+    "f": [
+     "공식 은행 창구·자동발급기",
+     "Use the official bank counter or machine"
+    ]
+   },
+   {
+    "t": [
+     "관광지 물값",
+     "Attraction water prices"
+    ],
+    "h": [
+     "피라미드 앞 물 100 EGP",
+     "Water reaches 100 EGP at the pyramids"
+    ],
+    "f": [
+     "마트에서 미리 구매",
+     "Buy at a supermarket first"
+    ]
+   },
+   {
+    "t": [
+     "환전 수수료",
+     "Exchange commission"
+    ],
+    "h": [
+     "관광지 환전이 5% 손해",
+     "Tourist exchange costs 5%"
+    ],
+    "f": [
+     "은행·ATM",
+     "Use banks or ATMs"
     ]
    }
-  ]
+  ],
+  "risk": "높음",
+  "count": 9
  },
  "offer": {
   "loc": "أدفع %s جنيه",
@@ -82,29 +168,49 @@
    "id": "meter",
    "loc": "شغّل العداد لو سمحت",
    "rom": "shaghghil el-3addad law samaht",
+   "kr": "솨갈 엘앋다드 로 삼핫",
    "ko": "미터기 켜 주세요",
    "en": "Please turn on the meter"
   },
   {
-   "id": "toomuch",
-   "loc": "ده غالي أوي",
-   "rom": "da ghali awi",
-   "ko": "너무 비싸요",
-   "en": "Too expensive"
+   "id": "howmuch",
+   "loc": "بكام ده؟",
+   "rom": "bekaam da?",
+   "kr": "비캄 다",
+   "ko": "얼마예요?",
+   "en": "How much is it?"
   },
   {
    "id": "cheap",
    "loc": "ينفع أقل؟",
    "rom": "yenfa3 a2all?",
+   "kr": "옌파 알라",
    "ko": "조금 깎아 주세요",
    "en": "Can you lower it?"
+  },
+  {
+   "id": "toomuch",
+   "loc": "ده غالي أوي",
+   "rom": "da ghali awi",
+   "kr": "다 갈리 아위",
+   "ko": "너무 비싸요",
+   "en": "That is too expensive"
   },
   {
    "id": "dcc",
    "loc": "احسبها بالجنيه المصري",
    "rom": "e7sebha bel-gineh el-masri",
+   "kr": "엣세브하 벨기네 엘마스리",
    "ko": "이집트 파운드로 결제해 주세요",
    "en": "Charge me in Egyptian pounds"
+  },
+  {
+   "id": "no",
+   "loc": "لا شكراً",
+   "rom": "la shukran",
+   "kr": "라 슈크란",
+   "ko": "괜찮습니다, 사양할게요",
+   "en": "No, thank you"
   }
  ],
  "src": [
@@ -130,41 +236,79 @@
    "c": "taxi",
    "ic": "taxi",
    "n": [
-    "공항 → 다운타운",
-    "Airport → Downtown"
+    "공항 → 다운타운 택시",
+    "Airport → Downtown taxi"
    ],
    "s": [
     "약 20km",
     "20 km"
    ],
    "f": [
-    250,
-    400
+    300,
+    450
    ],
-   "cau": 550,
-   "rip": 750,
-   "note": [
-    "정액 800 요구",
-    "Flat 800 asks"
-   ],
+   "cau": 700,
+   "rip": 1035,
    "tg": [
     "우버 250~400",
     "Uber 250–400"
    ],
    "tp": [
-    "T2는 게이트 7, T3는 B5",
-    "T2 gate 7, T3 spot B5"
+    "우버·케림 승차점은 T2 게이트 7, T3 게이트 B5 앞 주차장입니다.",
+    "Uber and Careem pick up outside T2 gate 7 and T3 gate B5."
    ],
    "si": 0,
-   "top": 1
+   "top": 1,
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "우버·카림이 호객의 절반. 공항→시내 우버 250~350EGP, 공항 택시 500+. 지하철 10EGP.",
+    "Uber and Careem cost half of touts; airport to town 250–350 EGP versus 500+ for airport taxis. Metro 10 EGP."
+   ],
+   "ph": []
+  },
+  {
+   "id": "cai-tout",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "공항 안 “taxi?” 호객",
+    "“Taxi?” inside arrivals"
+   ],
+   "s": [
+    "터미널 안",
+    "Inside the terminal"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "cau": 1100,
+   "rip": 1500,
+   "tg": [
+    "무시",
+    "Ignore"
+   ],
+   "tp": [
+    "공식 승강장·앱만",
+    "Official rank or app"
+   ],
+   "si": 0,
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "우버·카림이 호객의 절반. 공항→시내 우버 250~350EGP, 공항 택시 500+. 지하철 10EGP.",
+    "Uber and Careem cost half of touts; airport to town 250–350 EGP versus 500+ for airport taxis. Metro 10 EGP."
+   ],
+   "ph": []
   },
   {
    "id": "cai-airport-giza",
    "c": "taxi",
    "ic": "taxi",
    "n": [
-    "공항 → 기자 피라미드",
-    "Airport → Giza"
+    "공항 → 기자 피라미드 택시",
+    "Airport → Giza taxi"
    ],
    "s": [
     "약 40km, 60~120분",
@@ -184,7 +328,50 @@
     "교통 정체 심함",
     "Traffic is heavy"
    ],
-   "si": 0
+   "si": 0,
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "우버·카림이 호객의 절반. 공항→시내 우버 250~350EGP, 공항 택시 500+. 지하철 10EGP.",
+    "Uber and Careem cost half of touts; airport to town 250–350 EGP versus 500+ for airport taxis. Metro 10 EGP."
+   ],
+   "ph": []
+  },
+  {
+   "id": "cairo-c035",
+   "c": "taxi",
+   "ic": "bus",
+   "n": [
+    "공항 셔틀",
+    "Airport shuttle"
+   ],
+   "s": [
+    "공항",
+    "Airport"
+   ],
+   "f": [
+    100.0,
+    200.0
+   ],
+   "cau": 310.0,
+   "rip": 460.0,
+   "tg": [
+    "1인",
+    "Per person"
+   ],
+   "tp": [
+    "공식 요금·앱 견적 기준",
+    "Official fare or app quote"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "우버·카림이 호객의 절반. 공항→시내 우버 250~350EGP, 공항 택시 500+. 지하철 10EGP.",
+    "Uber and Careem cost half of touts; airport to town 250–350 EGP versus 500+ for airport taxis. Metro 10 EGP."
+   ],
+   "v5": 1,
+   "ph": []
   },
   {
    "id": "cai-uber",
@@ -212,7 +399,298 @@
     "케림과 비교",
     "Compare Careem"
    ],
-   "si": 0
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "우버·카림이 호객의 절반. 공항→시내 우버 250~350EGP, 공항 택시 500+. 지하철 10EGP.",
+    "Uber and Careem cost half of touts; airport to town 250–350 EGP versus 500+ for airport taxis. Metro 10 EGP."
+   ],
+   "ph": []
+  },
+  {
+   "id": "cairo-meter5",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "미터 택시 5km",
+    "Metered taxi, 5 km"
+   ],
+   "s": [
+    "시내 이동",
+    "In town"
+   ],
+   "f": [
+    80,
+    150
+   ],
+   "cau": 285.0,
+   "rip": 360.0,
+   "tg": [
+    "미터 켜라",
+    "Meter on"
+   ],
+   "tp": [
+    "타기 전 미터기를 켜 달라고 말한다.",
+    "Ask for the meter before you move."
+   ],
+   "ph": [
+    "meter"
+   ],
+   "si": 0,
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "우버·카림이 호객의 절반. 공항→시내 우버 250~350EGP, 공항 택시 500+. 지하철 10EGP.",
+    "Uber and Careem cost half of touts; airport to town 250–350 EGP versus 500+ for airport taxis. Metro 10 EGP."
+   ],
+   "std": 1
+  },
+  {
+   "id": "cairo-airbus",
+   "c": "taxi",
+   "ic": "train",
+   "n": [
+    "공항버스·공항철도 1인",
+    "Airport bus or train, per person"
+   ],
+   "s": [
+    "공항 → 시내",
+    "Airport → city"
+   ],
+   "f": [
+    30,
+    100
+   ],
+   "cau": 160.0,
+   "rip": 210.0,
+   "tg": [
+    "고정 요금",
+    "Fixed fare"
+   ],
+   "tp": [
+    "공식 매표소·기계에서 산다.",
+    "Buy at the official counter or machine."
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "우버·카림이 호객의 절반. 공항→시내 우버 250~350EGP, 공항 택시 500+. 지하철 10EGP.",
+    "Uber and Careem cost half of touts; airport to town 250–350 EGP versus 500+ for airport taxis. Metro 10 EGP."
+   ],
+   "std": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-daypass",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "교통 1일권",
+    "Transit day pass"
+   ],
+   "s": [
+    "1일 무제한",
+    "Unlimited 1 day"
+   ],
+   "f": [
+    50,
+    100
+   ],
+   "cau": 150.0,
+   "rip": 190.0,
+   "tg": [
+    "3회 이상이면 이득",
+    "Worth it at 3+ rides"
+   ],
+   "tp": [
+    "1일 3회 이상 타면 이득.",
+    "Buy it if you ride three times or more."
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "우버·카림이 호객의 절반. 공항→시내 우버 250~350EGP, 공항 택시 500+. 지하철 10EGP.",
+    "Uber and Careem cost half of touts; airport to town 250–350 EGP versus 500+ for airport taxis. Metro 10 EGP."
+   ],
+   "std": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-short2",
+   "c": "taxi",
+   "ic": "taxi",
+   "n": [
+    "시내 짧은 구간 2km",
+    "Short city ride, 2 km"
+   ],
+   "s": [
+    "호텔 → 시장",
+    "Hotel → market"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "cau": 160.0,
+   "rip": 208.0,
+   "tg": [
+    "타기 전 흥정",
+    "Agree first"
+   ],
+   "tp": [
+    "짧은 구간일수록 부르는 값이 세다.",
+    "Short rides get the worst quotes."
+   ],
+   "ph": [
+    "toomuch"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "std": 1
+  },
+  {
+   "id": "cairo-c072",
+   "c": "taxi",
+   "ic": "boat",
+   "n": [
+    "나일 페리 1회",
+    "Nile ferry"
+   ],
+   "s": [
+    "대중교통",
+    "Public transport"
+   ],
+   "f": [
+    10.0,
+    25.0
+   ],
+   "cau": 39.0,
+   "rip": 57.0,
+   "tg": [
+    "1회",
+    "One ride"
+   ],
+   "tp": [
+    "공식 요금·앱 견적 기준",
+    "Official fare or app quote"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-transit",
+   "c": "taxi",
+   "ic": "train",
+   "n": [
+    "지하철·버스 1회",
+    "Metro or bus, one ride"
+   ],
+   "s": [
+    "교통카드 기준",
+    "With transit card"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "cau": 36.0,
+   "rip": 48.0,
+   "tg": [
+    "교통카드",
+    "Transit card"
+   ],
+   "tp": [
+    "현금 승차는 더 비싸다.",
+    "Cash fares cost more."
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "우버·카림이 호객의 절반. 공항→시내 우버 250~350EGP, 공항 택시 500+. 지하철 10EGP.",
+    "Uber and Careem cost half of touts; airport to town 250–350 EGP versus 500+ for airport taxis. Metro 10 EGP."
+   ],
+   "std": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c031",
+   "c": "taxi",
+   "ic": "train",
+   "n": [
+    "메트로 1회",
+    "Metro ride"
+   ],
+   "s": [
+    "대중교통",
+    "Public transport"
+   ],
+   "f": [
+    8.0,
+    15.0
+   ],
+   "cau": 23.0,
+   "rip": 34.0,
+   "tg": [
+    "1회",
+    "One ride"
+   ],
+   "tp": [
+    "공식 요금·앱 견적 기준",
+    "Official fare or app quote"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "우버·카림이 호객의 절반. 공항→시내 우버 250~350EGP, 공항 택시 500+. 지하철 10EGP.",
+    "Uber and Careem cost half of touts; airport to town 250–350 EGP versus 500+ for airport taxis. Metro 10 EGP."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c032",
+   "c": "taxi",
+   "ic": "bus",
+   "n": [
+    "시내버스",
+    "City bus"
+   ],
+   "s": [
+    "대중교통",
+    "Public transport"
+   ],
+   "f": [
+    5.0,
+    10.0
+   ],
+   "cau": 16.0,
+   "rip": 23.0,
+   "tg": [
+    "1회",
+    "One ride"
+   ],
+   "tp": [
+    "공식 요금·앱 견적 기준",
+    "Official fare or app quote"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "우버·카림이 호객의 절반. 공항→시내 우버 250~350EGP, 공항 택시 500+. 지하철 10EGP.",
+    "Uber and Careem cost half of touts; airport to town 250–350 EGP versus 500+ for airport taxis. Metro 10 EGP."
+   ],
+   "v5": 1,
+   "ph": []
   },
   {
    "id": "cai-koshary",
@@ -241,40 +719,393 @@
     "Tourist spots 150"
    ],
    "si": 1,
-   "top": 2
+   "top": 2,
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "코샤리 40~70EGP, 관광지 120+. 현지 체인 '아부 타레크'가 기준. 나일변 식당은 3배.",
+    "Koshari 40–70 EGP, 120+ tourist; the Abu Tarek chain is the benchmark. Nile-side restaurants triple it."
+   ],
+   "ph": []
   },
   {
-   "id": "cai-falafel",
+   "id": "cairo-c042",
    "c": "fruit",
    "ic": "food",
    "n": [
-    "타미야 샌드위치",
-    "Falafel sandwich"
+    "파테르 메샬테트",
+    "Feteer meshaltet"
    ],
    "s": [
-    "노점",
-    "Stall"
+    "길거리·노점",
+    "Street stall"
    ],
    "f": [
-    15,
-    30
+    100.0,
+    200.0
    ],
-   "cau": 45,
-   "rip": 65,
+   "cau": 310.0,
+   "rip": 460.0,
    "tg": [
-    "15~30",
-    "15–30"
+    "1개",
+    "Each"
    ],
    "tp": [
-    "아침에 먹는다",
-    "Breakfast food"
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
    ],
-   "si": 1
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c003",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "샤와르마",
+    "Shawarma"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    80.0,
+    150.0
+   ],
+   "cau": 232.0,
+   "rip": 345.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "코샤리 40~70EGP, 관광지 120+. 현지 체인 '아부 타레크'가 기준. 나일변 식당은 3배.",
+    "Koshari 40–70 EGP, 120+ tourist; the Abu Tarek chain is the benchmark. Nile-side restaurants triple it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-cai-feteer",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "페이티르",
+    "Feteer"
+   ],
+   "s": [
+    "식당 · 1인",
+    "Shop · per person"
+   ],
+   "f": [
+    60.0,
+    120.0
+   ],
+   "cau": 186.0,
+   "rip": 276.0,
+   "tg": [
+    "정찰제",
+    "Fixed"
+   ],
+   "tp": [
+    "달콤·짭짤 선택",
+    "Sweet or savoury"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c020",
+   "c": "fruit",
+   "ic": "fruit",
+   "n": [
+    "망고 1kg",
+    "Mango, 1 kg"
+   ],
+   "s": [
+    "재래시장",
+    "Local market"
+   ],
+   "f": [
+    60.0,
+    120.0
+   ],
+   "cau": 186.0,
+   "rip": 276.0,
+   "tg": [
+    "1kg",
+    "Per kg"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "mango",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c013",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "오므 알리",
+    "Om Ali"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    60.0,
+    100.0
+   ],
+   "cau": 155.0,
+   "rip": 230.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c007",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "하와우시",
+    "Hawawshi"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    50.0,
+    90.0
+   ],
+   "cau": 140.0,
+   "rip": 207.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c012",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "코나파",
+    "Konafa"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    40.0,
+    80.0
+   ],
+   "cau": 124.0,
+   "rip": 184.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c021",
+   "c": "fruit",
+   "ic": "fruit",
+   "n": [
+    "딸기 1kg",
+    "Strawberries, 1 kg"
+   ],
+   "s": [
+    "재래시장",
+    "Local market"
+   ],
+   "f": [
+    40.0,
+    80.0
+   ],
+   "cau": 124.0,
+   "rip": 184.0,
+   "tg": [
+    "1kg",
+    "Per kg"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "strawberry",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c048",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "마할라비아",
+    "Mahalabia"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    40.0,
+    80.0
+   ],
+   "cau": 124.0,
+   "rip": 184.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c050",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "카타예프",
+    "Qatayef"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    40.0,
+    80.0
+   ],
+   "cau": 124.0,
+   "rip": 184.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "v5": 1,
+   "ph": []
   },
   {
    "id": "cai-mango",
    "c": "fruit",
-   "ic": "coffee",
+   "ic": "fruit",
    "n": [
     "망고 주스",
     "Mango juice"
@@ -297,107 +1128,1368 @@
     "관광지 100",
     "Tourist spots 100"
    ],
-   "si": 1
+   "si": 1,
+   "im": "mango",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "ph": []
   },
   {
-   "id": "cai-pyramids",
-   "c": "ticket",
-   "ic": "temple",
+   "id": "cairo-c001",
+   "c": "fruit",
+   "ic": "food",
    "n": [
-    "기자 피라미드 입장",
-    "Giza pyramids entry"
+    "풀 메뎀메스",
+    "Ful medames"
    ],
    "s": [
-    "외국인",
-    "Foreign adult"
+    "길거리·노점",
+    "Street stall"
    ],
    "f": [
-    700,
-    900
+    30.0,
+    60.0
    ],
-   "cau": 1100,
-   "rip": 1500,
-   "note": [
-    "“추가 입장료” 요구",
-    "“Extra entry fee” asks"
-   ],
+   "cau": 93.0,
+   "rip": 138.0,
    "tg": [
-    "공식 매표소",
-    "Official ticket office"
+    "1개",
+    "Each"
    ],
    "tp": [
-    "현장 카드 결제 가능",
-    "Cards accepted at the gate"
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
    ],
-   "si": 1,
-   "scam": 1,
-   "top": 3
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "코샤리 40~70EGP, 관광지 120+. 현지 체인 '아부 타레크'가 기준. 나일변 식당은 3배.",
+    "Koshari 40–70 EGP, 120+ tourist; the Abu Tarek chain is the benchmark. Nile-side restaurants triple it."
+   ],
+   "v5": 1,
+   "ph": []
   },
   {
-   "id": "cai-camel",
-   "c": "ticket",
-   "ic": "camel",
+   "id": "cairo-c049",
+   "c": "fruit",
+   "ic": "food",
    "n": [
-    "낙타 30분",
-    "Camel ride, 30 min"
+    "발라 엘 샴",
+    "Balah el sham"
    ],
    "s": [
-    "1인",
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    30.0,
+    60.0
+   ],
+   "cau": 93.0,
+   "rip": 138.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c052",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "케브다 샌드위치",
+    "Kebda sandwich"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    30.0,
+    60.0
+   ],
+   "cau": 93.0,
+   "rip": 138.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "sandwich",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c067",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "잘라비야",
+    "Zalabya"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    30.0,
+    60.0
+   ],
+   "cau": 93.0,
+   "rip": 138.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c022",
+   "c": "fruit",
+   "ic": "fruit",
+   "n": [
+    "오렌지 1kg",
+    "Oranges, 1 kg"
+   ],
+   "s": [
+    "재래시장",
+    "Local market"
+   ],
+   "f": [
+    25.0,
+    50.0
+   ],
+   "cau": 78.0,
+   "rip": 115.0,
+   "tg": [
+    "1kg",
+    "Per kg"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "orange",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c051",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "세삼레야",
+    "Semsemeya"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    20.0,
+    40.0
+   ],
+   "cau": 62.0,
+   "rip": 92.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-falafel",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "타미야",
+    "Ta'ameya, falafel"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "cau": 45,
+   "rip": 70,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "아침에 갓 튀긴 것. 1개 10~20 EGP가 흔합니다.",
+    "Freshest in the morning; E£10–20 each is common."
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "코샤리 40~70EGP, 관광지 120+. 현지 체인 '아부 타레크'가 기준. 나일변 식당은 3배.",
+    "Koshari 40–70 EGP, 120+ tourist; the Abu Tarek chain is the benchmark. Nile-side restaurants triple it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "cairo-c016",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "사탕수수 주스",
+    "Sugarcane juice"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    10.0,
+    20.0
+   ],
+   "cau": 31.0,
+   "rip": 46.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "orange",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c010",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "해산물 1kg",
+    "Seafood, 1 kg"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local restaurant"
+   ],
+   "f": [
+    250.0,
+    450.0
+   ],
+   "cau": 698.0,
+   "rip": 1035.0,
+   "tg": [
+    "1kg",
+    "Per kg"
+   ],
+   "tp": [
+    "메뉴판·현지 표준가",
+    "Menu price, local norm"
+   ],
+   "si": 0,
+   "im": "seafood",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "생수 5~10EGP. 수돗물은 마시지 말고, 얼음도 호텔·체인 카페만.",
+    "Bottled water 5–10 EGP; don't drink tap water, and take ice only at hotels and chain cafes."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c046",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "함맘 마흐시",
+    "Hamam mahshi"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local restaurant"
+   ],
+   "f": [
+    200.0,
+    350.0
+   ],
+   "cau": 542.0,
+   "rip": 805.0,
+   "tg": [
+    "1인분",
     "Per person"
    ],
-   "f": [
-    300,
-    600
-   ],
-   "cau": 900,
-   "rip": 1200,
-   "note": [
-    "내릴 때 추가 요구",
-    "Extra demand on dismount"
-   ],
-   "tg": [
-    "타기 전 전액 합의",
-    "Agree the full price first"
-   ],
    "tp": [
-    "사진 값 별도 확인",
-    "Ask about photo fees"
+    "메뉴판·현지 표준가",
+    "Menu price, local norm"
    ],
-   "si": 1,
-   "scam": 1
+   "si": 0,
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
   },
   {
-   "id": "cai-museum",
-   "c": "ticket",
-   "ic": "museum",
+   "id": "cairo-pizza",
+   "c": "dining",
+   "ic": "food",
    "n": [
-    "이집트 박물관",
-    "Egyptian Museum"
+    "피자 1판",
+    "Pizza"
    ],
    "s": [
-    "외국인",
-    "Foreign adult"
+    "피자집",
+    "Pizzeria"
    ],
    "f": [
-    550,
-    550
+    150,
+    250
    ],
-   "cau": 700,
-   "rip": 900,
+   "cau": 390,
+   "rip": 575,
    "tg": [
-    "정가 550",
-    "550 fixed"
+    "현지가",
+    "Local price"
    ],
    "tp": [
-    "오전이 한적",
-    "Mornings are quiet"
+    "로컬 피자집 기준. 체인은 더 비쌉니다.",
+    "Local pizzeria; chains cost more."
    ],
-   "si": 1
+   "si": 0,
+   "im": "streetfood",
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c019",
+   "c": "dining",
+   "ic": "beer",
+   "n": [
+    "와인 1잔",
+    "Egyptian wine"
+   ],
+   "s": [
+    "바·이자카야",
+    "Bar / izakaya"
+   ],
+   "f": [
+    150.0,
+    250.0
+   ],
+   "cau": 388.0,
+   "rip": 575.0,
+   "tg": [
+    "1인분",
+    "Per person"
+   ],
+   "tp": [
+    "메뉴판·현지 표준가",
+    "Menu price, local norm"
+   ],
+   "si": 0,
+   "im": "wine",
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-burger",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "버거 세트",
+    "Burger set"
+   ],
+   "s": [
+    "체인점",
+    "Chain"
+   ],
+   "f": [
+    150,
+    220
+   ],
+   "cau": 340,
+   "rip": 505,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "체인점 세트 기준.",
+    "A chain set meal."
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c009",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "코프타",
+    "Kofta"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local restaurant"
+   ],
+   "f": [
+    120.0,
+    220.0
+   ],
+   "cau": 341.0,
+   "rip": 506.0,
+   "tg": [
+    "1인분",
+    "Per person"
+   ],
+   "tp": [
+    "메뉴판·현지 표준가",
+    "Menu price, local norm"
+   ],
+   "si": 0,
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c004",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "그릴 치킨 반마리",
+    "Grilled chicken, half"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local restaurant"
+   ],
+   "f": [
+    120.0,
+    200.0
+   ],
+   "cau": 310.0,
+   "rip": 460.0,
+   "tg": [
+    "반마리",
+    "Half"
+   ],
+   "tp": [
+    "메뉴판·현지 표준가",
+    "Menu price, local norm"
+   ],
+   "si": 0,
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c066",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "파테",
+    "Fatteh"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local restaurant"
+   ],
+   "f": [
+    120.0,
+    200.0
+   ],
+   "cau": 310.0,
+   "rip": 460.0,
+   "tg": [
+    "1인분",
+    "Per person"
+   ],
+   "tp": [
+    "메뉴판·현지 표준가",
+    "Menu price, local norm"
+   ],
+   "si": 0,
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-meal",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "로컬 한 끼",
+    "Local meal"
+   ],
+   "s": [
+    "식당·푸드코트",
+    "Restaurant / food court"
+   ],
+   "f": [
+    80,
+    150
+   ],
+   "cau": 225.0,
+   "rip": 285.0,
+   "tg": [
+    "점심 기준",
+    "Lunch price"
+   ],
+   "tp": [
+    "관광지 메뉴판은 2배.",
+    "Tourist menus are double."
+   ],
+   "si": 0,
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "std": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c047",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "로즈 벨 라반",
+    "Roz bel laban"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local restaurant"
+   ],
+   "f": [
+    80.0,
+    140.0
+   ],
+   "cau": 217.0,
+   "rip": 322.0,
+   "tg": [
+    "1인분",
+    "Per person"
+   ],
+   "tp": [
+    "메뉴판·현지 표준가",
+    "Menu price, local norm"
+   ],
+   "si": 0,
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-kebab",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "케밥 꼬치 1개",
+    "Kebab skewer"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    70,
+    130
+   ],
+   "cau": 200,
+   "rip": 300,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "꼬치 1개 기준. 접시 요리는 200~300 EGP입니다.",
+    "Per skewer; a full plate runs E£200–300."
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c006",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "마흐시",
+    "Mahshi"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local restaurant"
+   ],
+   "f": [
+    70.0,
+    130.0
+   ],
+   "cau": 202.0,
+   "rip": 299.0,
+   "tg": [
+    "1인분",
+    "Per person"
+   ],
+   "tp": [
+    "메뉴판·현지 표준가",
+    "Menu price, local norm"
+   ],
+   "si": 0,
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-beerbar",
+   "c": "dining",
+   "ic": "beer",
+   "n": [
+    "바 맥주 1잔",
+    "Bar beer"
+   ],
+   "s": [
+    "현지 바",
+    "Local bar"
+   ],
+   "f": [
+    60,
+    120
+   ],
+   "cau": 192.0,
+   "rip": 240.0,
+   "tg": [
+    "1잔",
+    "Per glass"
+   ],
+   "tp": [
+    "관광지 바는 2배.",
+    "Tourist bars charge double."
+   ],
+   "si": 0,
+   "im": "beer",
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "std": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c005",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "몰로키아",
+    "Molokhia"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local restaurant"
+   ],
+   "f": [
+    60.0,
+    120.0
+   ],
+   "cau": 186.0,
+   "rip": 276.0,
+   "tg": [
+    "1인분",
+    "Per person"
+   ],
+   "tp": [
+    "메뉴판·현지 표준가",
+    "Menu price, local norm"
+   ],
+   "si": 0,
+   "vl": "tourist",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-cai-shisha",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "시샤 1회",
+    "Shisha"
+   ],
+   "s": [
+    "카페 · 1회",
+    "Cafe · one"
+   ],
+   "f": [
+    50.0,
+    100.0
+   ],
+   "cau": 155.0,
+   "rip": 230.0,
+   "tg": [
+    "정찰제",
+    "Fixed"
+   ],
+   "tp": [
+    "관광 카페는 2배",
+    "Tourist cafes double it"
+   ],
+   "si": 0,
+   "im": "tea",
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c018",
+   "c": "dining",
+   "ic": "beer",
+   "n": [
+    "스텔라 맥주",
+    "Stella beer"
+   ],
+   "s": [
+    "바·이자카야",
+    "Bar / izakaya"
+   ],
+   "f": [
+    60.0,
+    100.0
+   ],
+   "cau": 155.0,
+   "rip": 230.0,
+   "tg": [
+    "1병",
+    "Bottle"
+   ],
+   "tp": [
+    "메뉴판·현지 표준가",
+    "Menu price, local norm"
+   ],
+   "si": 0,
+   "im": "beer",
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c043",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "바바 가누시",
+    "Baba ghanoush"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local restaurant"
+   ],
+   "f": [
+    60.0,
+    100.0
+   ],
+   "cau": 155.0,
+   "rip": 230.0,
+   "tg": [
+    "1인분",
+    "Per person"
+   ],
+   "tp": [
+    "메뉴판·현지 표준가",
+    "Menu price, local norm"
+   ],
+   "si": 0,
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c045",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "파투시",
+    "Fattoush"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local restaurant"
+   ],
+   "f": [
+    60.0,
+    100.0
+   ],
+   "cau": 155.0,
+   "rip": 230.0,
+   "tg": [
+    "1인분",
+    "Per person"
+   ],
+   "tp": [
+    "메뉴판·현지 표준가",
+    "Menu price, local norm"
+   ],
+   "si": 0,
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c053",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "호모스 엘 샴",
+    "Hummus el sham"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local restaurant"
+   ],
+   "f": [
+    60.0,
+    100.0
+   ],
+   "cau": 155.0,
+   "rip": 230.0,
+   "tg": [
+    "1인분",
+    "Per person"
+   ],
+   "tp": [
+    "메뉴판·현지 표준가",
+    "Menu price, local norm"
+   ],
+   "si": 0,
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-coffee",
+   "c": "dining",
+   "ic": "coffee",
+   "n": [
+    "카페 아메리카노",
+    "Cafe americano"
+   ],
+   "s": [
+    "테이크아웃",
+    "Takeaway"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "cau": 105.0,
+   "rip": 133.0,
+   "tg": [
+    "카페 기준",
+    "Cafe price"
+   ],
+   "tp": [
+    "현지 체인과 관광지 카페 차이가 크다.",
+    "Local chains are much cheaper than tourist cafes."
+   ],
+   "si": 0,
+   "im": "coffee",
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "std": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c015",
+   "c": "dining",
+   "ic": "coffee",
+   "n": [
+    "터키 커피",
+    "Turkish coffee"
+   ],
+   "s": [
+    "카페",
+    "Cafe"
+   ],
+   "f": [
+    40.0,
+    70.0
+   ],
+   "cau": 108.0,
+   "rip": 161.0,
+   "tg": [
+    "1잔",
+    "Per cup"
+   ],
+   "tp": [
+    "메뉴판·현지 표준가",
+    "Menu price, local norm"
+   ],
+   "si": 0,
+   "im": "coffee",
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c044",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "타히니",
+    "Tahini"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local restaurant"
+   ],
+   "f": [
+    40.0,
+    70.0
+   ],
+   "cau": 108.0,
+   "rip": 161.0,
+   "tg": [
+    "1인분",
+    "Per person"
+   ],
+   "tp": [
+    "메뉴판·현지 표준가",
+    "Menu price, local norm"
+   ],
+   "si": 0,
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-chai",
+   "c": "dining",
+   "ic": "coffee",
+   "n": [
+    "샤이(홍차)",
+    "Shai, tea"
+   ],
+   "s": [
+    "카페",
+    "Cafe"
+   ],
+   "f": [
+    20.0,
+    50.0
+   ],
+   "cau": 78.0,
+   "rip": 115.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "설탕 양을 물어본다",
+    "They ask how sweet"
+   ],
+   "si": 0,
+   "im": "tea",
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c014",
+   "c": "dining",
+   "ic": "coffee",
+   "n": [
+    "민트 차",
+    "Mint tea"
+   ],
+   "s": [
+    "카페",
+    "Cafe"
+   ],
+   "f": [
+    20.0,
+    40.0
+   ],
+   "cau": 62.0,
+   "rip": 92.0,
+   "tg": [
+    "1잔",
+    "Per cup"
+   ],
+   "tp": [
+    "메뉴판·현지 표준가",
+    "Menu price, local norm"
+   ],
+   "si": 0,
+   "im": "tea",
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c017",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "카르카데",
+    "Karkade"
+   ],
+   "s": [
+    "카페",
+    "Cafe"
+   ],
+   "f": [
+    20.0,
+    35.0
+   ],
+   "cau": 54.0,
+   "rip": 80.0,
+   "tg": [
+    "1잔",
+    "Per cup"
+   ],
+   "tp": [
+    "메뉴판·현지 표준가",
+    "Menu price, local norm"
+   ],
+   "si": 0,
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "코샤리·풀 체인이 관광지 식당의 1/3.",
+    "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c054",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "갈라베야",
+    "Galabeya"
+   ],
+   "s": [
+    "상점·기념품",
+    "Shop / souvenir"
+   ],
+   "f": [
+    300.0,
+    800.0
+   ],
+   "cau": 1240.0,
+   "rip": 1840.0,
+   "tg": [
+    "1벌",
+    "Per set"
+   ],
+   "tp": [
+    "시장·상점가 기준",
+    "Market or shop price"
+   ],
+   "si": 0,
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c056",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "칸 엘 칼릴리 램프",
+    "Khan lamp"
+   ],
+   "s": [
+    "상점·기념품",
+    "Shop / souvenir"
+   ],
+   "f": [
+    200.0,
+    600.0
+   ],
+   "cau": 930.0,
+   "rip": 1380.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "시장·상점가 기준",
+    "Market or shop price"
+   ],
+   "si": 0,
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c058",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "우드 오일",
+    "Oud oil"
+   ],
+   "s": [
+    "상점·기념품",
+    "Shop / souvenir"
+   ],
+   "f": [
+    200.0,
+    600.0
+   ],
+   "cau": 930.0,
+   "rip": 1380.0,
+   "tg": [
+    "1병",
+    "Bottle"
+   ],
+   "tp": [
+    "시장·상점가 기준",
+    "Market or shop price"
+   ],
+   "si": 0,
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "v5": 1,
+   "ph": []
   },
   {
    "id": "cai-perfume",
    "c": "gift",
-   "ic": "bottle",
+   "ic": "gift",
    "n": [
     "향수 오일 30ml",
     "Perfume oil 30 ml"
@@ -420,45 +2512,130 @@
     "부른 값의 30%부터",
     "Open at 30%"
    ],
-   "si": 2
+   "si": 2,
+   "im": "incense",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리 시장은 첫 값의 30%부터 흥정. 관광지 상점 3배. 파피루스는 박물관 샵이 정품.",
+    "Khan el-Khalili: open at 30% of the ask; tourist shops triple it. Museum shops sell genuine papyrus."
+   ],
+   "ph": []
   },
   {
-   "id": "cai-papyrus",
+   "id": "cairo-tshirt",
    "c": "gift",
-   "ic": "art",
+   "ic": "gift",
    "n": [
-    "파피루스 그림",
-    "Papyrus painting"
+    "기념품 티셔츠",
+    "Souvenir T-shirt"
    ],
    "s": [
-    "1장",
-    "Each"
+    "시장",
+    "Market"
    ],
    "f": [
-    100,
-    300
+    250,
+    500
    ],
-   "cau": 450,
-   "rip": 650,
-   "note": [
-    "“박물관” 사칭",
-    "Fake “museum” shops"
-   ],
+   "cau": 775,
+   "rip": 1150,
    "tg": [
-    "공방에서 사라",
-    "Buy at a workshop"
+    "현지가",
+    "Local price"
    ],
    "tp": [
-    "진짜 파피루스 확인",
-    "Ask for real papyrus"
+    "사이즈 확인",
+    "Check the size"
    ],
-   "si": 2,
-   "scam": 1
+   "si": 0,
+   "im": "tshirt",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리 시장은 첫 값의 30%부터 흥정. 관광지 상점 3배. 파피루스는 박물관 샵이 정품.",
+    "Khan el-Khalili: open at 30% of the ask; tourist shops triple it. Museum shops sell genuine papyrus."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c027",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "상감 상자",
+    "Inlaid box"
+   ],
+   "s": [
+    "상점·기념품",
+    "Shop / souvenir"
+   ],
+   "f": [
+    150.0,
+    500.0
+   ],
+   "cau": 775.0,
+   "rip": 1150.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "시장·상점가 기준",
+    "Market or shop price"
+   ],
+   "si": 0,
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c057",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "모자이크 접시",
+    "Mosaic plate"
+   ],
+   "s": [
+    "상점·기념품",
+    "Shop / souvenir"
+   ],
+   "f": [
+    150.0,
+    500.0
+   ],
+   "cau": 775.0,
+   "rip": 1150.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "시장·상점가 기준",
+    "Market or shop price"
+   ],
+   "si": 0,
+   "im": "tshirt",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "v5": 1,
+   "ph": []
   },
   {
    "id": "cai-scarf",
    "c": "gift",
-   "ic": "shirt",
+   "ic": "gift",
    "n": [
     "면 스카프",
     "Cotton scarf"
@@ -481,7 +2658,925 @@
     "칸 엘 칼릴리 흥정",
     "Bargain at Khan"
    ],
-   "si": 2
+   "si": 2,
+   "im": "silk",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "ph": []
+  },
+  {
+   "id": "cairo-cai-cotton",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "이집트 면 티셔츠",
+    "Egyptian cotton tee"
+   ],
+   "s": [
+    "시장",
+    "Market"
+   ],
+   "f": [
+    150.0,
+    400.0
+   ],
+   "cau": 620.0,
+   "rip": 920.0,
+   "tg": [
+    "흥정 가능",
+    "Negotiable"
+   ],
+   "tp": [
+    "면 함량 확인",
+    "Check the cotton grade"
+   ],
+   "ph": [
+    "cheap"
+   ],
+   "si": 0,
+   "im": "tshirt",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "cairo-c068",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "알라바스터 화병",
+    "Alabaster vase"
+   ],
+   "s": [
+    "상점·기념품",
+    "Shop / souvenir"
+   ],
+   "f": [
+    150.0,
+    400.0
+   ],
+   "cau": 620.0,
+   "rip": 920.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "시장·상점가 기준",
+    "Market or shop price"
+   ],
+   "si": 0,
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-honey",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "로컬 꿀",
+    "Local honey"
+   ],
+   "s": [
+    "시장",
+    "Market"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "cau": 540,
+   "rip": 805,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "원산지 확인",
+    "Check the origin"
+   ],
+   "si": 0,
+   "im": "honey",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "cai-papyrus",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "파피루스 그림",
+    "Papyrus painting"
+   ],
+   "s": [
+    "1장",
+    "Each"
+   ],
+   "f": [
+    100,
+    300
+   ],
+   "cau": 450,
+   "rip": 650,
+   "tg": [
+    "공방에서 사라",
+    "Buy at a workshop"
+   ],
+   "tp": [
+    "진짜 파피루스 확인",
+    "Ask for real papyrus"
+   ],
+   "si": 2,
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리 시장은 첫 값의 30%부터 흥정. 관광지 상점 3배. 파피루스는 박물관 샵이 정품.",
+    "Khan el-Khalili: open at 30% of the ask; tourist shops triple it. Museum shops sell genuine papyrus."
+   ],
+   "ph": []
+  },
+  {
+   "id": "cairo-tote",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "에코백",
+    "Tote bag"
+   ],
+   "s": [
+    "시장",
+    "Market"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "cau": 465,
+   "rip": 690,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "시장이 싸다",
+    "Markets are cheapest"
+   ],
+   "si": 0,
+   "im": "bag",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c055",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "카르투슈 펜던트",
+    "Cartouche pendant"
+   ],
+   "s": [
+    "상점·기념품",
+    "Shop / souvenir"
+   ],
+   "f": [
+    100.0,
+    300.0
+   ],
+   "cau": 465.0,
+   "rip": 690.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "시장·상점가 기준",
+    "Market or shop price"
+   ],
+   "si": 0,
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cai-teaset",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "칸 엘 칼릴리 차 세트",
+    "Khan tea set"
+   ],
+   "s": [
+    "1세트",
+    "Per set"
+   ],
+   "f": [
+    100,
+    250
+   ],
+   "cau": 350,
+   "rip": 500,
+   "tg": [
+    "100~250",
+    "100–250"
+   ],
+   "tp": [
+    "부른 값의 40%부터",
+    "Open at 40%"
+   ],
+   "si": 2,
+   "im": "tea",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "ph": []
+  },
+  {
+   "id": "cairo-chocolate",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "로컬 초콜릿",
+    "Local chocolate"
+   ],
+   "s": [
+    "기념품점",
+    "Souvenir shop"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "cau": 310,
+   "rip": 460,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "여름엔 녹는다",
+    "Melts in summer"
+   ],
+   "si": 0,
+   "im": "snack",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-tea",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "로컬 차",
+    "Local tea"
+   ],
+   "s": [
+    "시장",
+    "Market"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "cau": 310,
+   "rip": 460,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "시음 가능",
+    "Often you can taste"
+   ],
+   "si": 0,
+   "im": "tea",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "cai-basbousa",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "바스부사 500g",
+    "Basbousa 500 g"
+   ],
+   "s": [
+    "1팩",
+    "Per pack"
+   ],
+   "f": [
+    80,
+    150
+   ],
+   "cau": 220,
+   "rip": 300,
+   "tg": [
+    "80~150",
+    "80–150"
+   ],
+   "tp": [
+    "제과점이 싸다",
+    "Bakeries are cheaper"
+   ],
+   "si": 2,
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "ph": []
+  },
+  {
+   "id": "cairo-c023",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "대추야자 500g",
+    "Dates, 500 g"
+   ],
+   "s": [
+    "상점·기념품",
+    "Shop / souvenir"
+   ],
+   "f": [
+    60.0,
+    120.0
+   ],
+   "cau": 186.0,
+   "rip": 276.0,
+   "tg": [
+    "500g",
+    "Per 500 g"
+   ],
+   "tp": [
+    "시장·상점가 기준",
+    "Market or shop price"
+   ],
+   "si": 0,
+   "im": "dates",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c024",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "허브 차 100g",
+    "Herbal tea, 100 g"
+   ],
+   "s": [
+    "상점·기념품",
+    "Shop / souvenir"
+   ],
+   "f": [
+    40.0,
+    100.0
+   ],
+   "cau": 155.0,
+   "rip": 230.0,
+   "tg": [
+    "100g",
+    "Per 100 g"
+   ],
+   "tp": [
+    "시장·상점가 기준",
+    "Market or shop price"
+   ],
+   "si": 0,
+   "im": "tea",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-molokhia",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "몰로키야 가루",
+    "Molokhia powder"
+   ],
+   "s": [
+    "시장",
+    "Market"
+   ],
+   "f": [
+    30,
+    80
+   ],
+   "cau": 125,
+   "rip": 185,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "요리용",
+    "For cooking"
+   ],
+   "si": 0,
+   "im": "spice",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-magnet",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "냉장고 자석",
+    "Fridge magnet"
+   ],
+   "s": [
+    "시장·기념품점",
+    "Market / souvenir shop"
+   ],
+   "f": [
+    30,
+    60
+   ],
+   "cau": 90.0,
+   "rip": 120.0,
+   "tg": [
+    "기념품 기본",
+    "Basic souvenir"
+   ],
+   "tp": [
+    "공항은 2배.",
+    "Airport shops cost double."
+   ],
+   "si": 0,
+   "im": "magnet",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "std": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-keychain",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "열쇠고리",
+    "Keychain"
+   ],
+   "s": [
+    "기념품점",
+    "Souvenir shop"
+   ],
+   "f": [
+    20,
+    60
+   ],
+   "cau": 95,
+   "rip": 140,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "묶음 할인",
+    "Bundles are cheaper"
+   ],
+   "si": 0,
+   "im": "keychain",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-postcard",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "엽서",
+    "Postcard"
+   ],
+   "s": [
+    "기념품점",
+    "Souvenir shop"
+   ],
+   "f": [
+    10,
+    30
+   ],
+   "cau": 45,
+   "rip": 70,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "우표 따로",
+    "Stamp extra"
+   ],
+   "si": 0,
+   "im": "postcard",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "칸 엘 칼릴리는 첫 값의 30%부터 흥정.",
+    "At Khan el-Khalili, open at 30% of the ask."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c038",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "룩소르 당일투어",
+    "Luxor day trip"
+   ],
+   "s": [
+    "투어·입장권",
+    "Tour / ticket"
+   ],
+   "f": [
+    3000.0,
+    6000.0
+   ],
+   "cau": 9300.0,
+   "rip": 13800.0,
+   "tg": [
+    "1인",
+    "Per person"
+   ],
+   "tp": [
+    "관광지 기준, 2배까지 부른다",
+    "Sightseeing premium, up to 2x"
+   ],
+   "si": 0,
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "기자 피라미드 700EGP, 대이집트박물관 1,200EGP — 카드 결제 가능. 현장 가이드·낙타는 별도 흥정.",
+    "Giza pyramids 700 EGP, Grand Egyptian Museum 1,200 — cards accepted. Guides and camels are negotiated separately."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c074",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "카이로 패스",
+    "Cairo Pass"
+   ],
+   "s": [
+    "관광지",
+    "At the sights"
+   ],
+   "f": [
+    2000.0,
+    3000.0
+   ],
+   "cau": 4650.0,
+   "rip": 6900.0,
+   "tg": [
+    "3일",
+    "3 days"
+   ],
+   "tp": [
+    "관광지 기준, 2배까지 부른다",
+    "Sightseeing premium, up to 2x"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "공식 매표소 카드 결제 가능, 가이드는 별도.",
+    "Official ticket offices take cards; guides are separate."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c073",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "미니야 투어",
+    "Minya day trip"
+   ],
+   "s": [
+    "투어·입장권",
+    "Tour / ticket"
+   ],
+   "f": [
+    1500.0,
+    2500.0
+   ],
+   "cau": 3875.0,
+   "rip": 5750.0,
+   "tg": [
+    "1인",
+    "Per person"
+   ],
+   "tp": [
+    "관광지 기준, 2배까지 부른다",
+    "Sightseeing premium, up to 2x"
+   ],
+   "si": 0,
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "기자 피라미드 700EGP, 대이집트박물관 1,200EGP — 카드 결제 가능. 현장 가이드·낙타는 별도 흥정.",
+    "Giza pyramids 700 EGP, Grand Egyptian Museum 1,200 — cards accepted. Guides and camels are negotiated separately."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c039",
+   "c": "ticket",
+   "ic": "boat",
+   "n": [
+    "나일 디너 크루즈",
+    "Nile dinner cruise"
+   ],
+   "s": [
+    "투어·입장권",
+    "Tour / ticket"
+   ],
+   "f": [
+    600.0,
+    1200.0
+   ],
+   "cau": 1860.0,
+   "rip": 2760.0,
+   "tg": [
+    "1인",
+    "Per person"
+   ],
+   "tp": [
+    "관광지 기준, 2배까지 부른다",
+    "Sightseeing premium, up to 2x"
+   ],
+   "si": 0,
+   "im": "cruise",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "공식 매표소 카드 결제 가능, 가이드는 별도.",
+    "Official ticket offices take cards; guides are separate."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c065",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "이집트 요리 클래스",
+    "Egyptian cooking class"
+   ],
+   "s": [
+    "투어·입장권",
+    "Tour / ticket"
+   ],
+   "f": [
+    600.0,
+    1000.0
+   ],
+   "cau": 1550.0,
+   "rip": 2300.0,
+   "tg": [
+    "1인",
+    "Per person"
+   ],
+   "tp": [
+    "관광지 기준, 2배까지 부른다",
+    "Sightseeing premium, up to 2x"
+   ],
+   "si": 0,
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "공식 매표소 카드 결제 가능, 가이드는 별도.",
+    "Official ticket offices take cards; guides are separate."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c070",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "이슬람 카이로 도보 투어",
+    "Islamic Cairo walk"
+   ],
+   "s": [
+    "투어·입장권",
+    "Tour / ticket"
+   ],
+   "f": [
+    400.0,
+    700.0
+   ],
+   "cau": 1085.0,
+   "rip": 1610.0,
+   "tg": [
+    "1인",
+    "Per person"
+   ],
+   "tp": [
+    "관광지 기준, 2배까지 부른다",
+    "Sightseeing premium, up to 2x"
+   ],
+   "si": 0,
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "기자 피라미드 700EGP, 대이집트박물관 1,200EGP — 카드 결제 가능. 현장 가이드·낙타는 별도 흥정.",
+    "Giza pyramids 700 EGP, Grand Egyptian Museum 1,200 — cards accepted. Guides and camels are negotiated separately."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cai-camel",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "낙타 30분",
+    "Camel ride, 30 min"
+   ],
+   "s": [
+    "1인",
+    "Per person"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "cau": 900,
+   "rip": 1200,
+   "tg": [
+    "타기 전 전액 합의",
+    "Agree the full price first"
+   ],
+   "tp": [
+    "사진 값 별도 확인",
+    "Ask about photo fees"
+   ],
+   "si": 1,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "공식 매표소 카드 결제 가능, 가이드는 별도.",
+    "Official ticket offices take cards; guides are separate."
+   ],
+   "ph": []
+  },
+  {
+   "id": "cai-feluccia",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "펠루카 30분",
+    "Felucca, 30 min"
+   ],
+   "s": [
+    "1척",
+    "Per boat"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "cau": 900,
+   "rip": 1200,
+   "tg": [
+    "300~600",
+    "300–600"
+   ],
+   "tp": [
+    "타기 전 전액 합의",
+    "Agree the full price"
+   ],
+   "si": 2,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "공식 매표소 카드 결제 가능, 가이드는 별도.",
+    "Official ticket offices take cards; guides are separate."
+   ],
+   "ph": []
+  },
+  {
+   "id": "cai-museum",
+   "c": "ticket",
+   "ic": "gem",
+   "n": [
+    "이집트 박물관",
+    "Egyptian Museum"
+   ],
+   "s": [
+    "외국인",
+    "Foreign adult"
+   ],
+   "f": [
+    550,
+    550
+   ],
+   "cau": 550,
+   "rip": 550,
+   "tg": [
+    "정가 550",
+    "550 fixed"
+   ],
+   "tp": [
+    "오전이 한적",
+    "Mornings are quiet"
+   ],
+   "si": 1,
+   "im": "water",
+   "ng": 0,
+   "fixed": 1,
+   "wt": [
+    "기자 피라미드 700EGP, 대이집트박물관 1,200EGP — 카드 결제 가능. 현장 가이드·낙타는 별도 흥정.",
+    "Giza pyramids 700 EGP, Grand Egyptian Museum 1,200 — cards accepted. Guides and camels are negotiated separately."
+   ],
+   "ph": []
   },
   {
    "id": "cai-massage",
@@ -509,180 +3604,530 @@
     "팁 50",
     "Tip 50"
    ],
-   "si": 2
+   "si": 2,
+   "im": "massage",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "호텔 스파 600~900EGP, 동네 300. 여성 전용 스파는 별도 확인.",
+    "Hotel spas 600–900 EGP, neighbourhood 300; confirm women-only hours separately."
+   ],
+   "ph": []
   },
   {
-   "id": "cai-water",
-   "c": "mart",
-   "ic": "water",
+   "id": "cairo-c063",
+   "c": "ticket",
+   "ic": "ticket",
    "n": [
-    "생수 1.5L",
-    "Water 1.5 L"
+    "사운드 앤 라이트",
+    "Sound and light show"
    ],
    "s": [
-    "마트",
-    "Store"
+    "투어·입장권",
+    "Tour / ticket"
    ],
    "f": [
-    10,
-    15
+    300.0,
+    500.0
    ],
-   "cau": 22,
-   "rip": 30,
+   "cau": 775.0,
+   "rip": 1150.0,
    "tg": [
-    "10~15",
-    "10–15"
+    "1인",
+    "Per person"
    ],
    "tp": [
-    "관광지 25",
-    "Tourist spots 25"
-   ],
-   "si": 0
-  },
-  {
-   "id": "cai-sim",
-   "c": "mart",
-   "ic": "sim",
-   "n": [
-    "관광 유심",
-    "Tourist SIM"
-   ],
-   "s": [
-    "공항·보다폰",
-    "Airport"
-   ],
-   "f": [
-    150,
-    350
-   ],
-   "cau": 450,
-   "rip": 600,
-   "tg": [
-    "150~350",
-    "150–350"
-   ],
-   "tp": [
-    "여권 등록",
-    "Passport registration"
-   ],
-   "si": 0
-  },
-  {
-   "id": "cai-tout",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "공항 안 “taxi?” 호객",
-    "“Taxi?” inside arrivals"
-   ],
-   "s": [
-    "터미널 안",
-    "Inside the terminal"
-   ],
-   "f": [
-    500,
-    900
-   ],
-   "cau": 1100,
-   "rip": 1500,
-   "note": [
-    "정상의 2~3배",
-    "2–3× normal"
-   ],
-   "tg": [
-    "무시",
-    "Ignore"
-   ],
-   "tp": [
-    "공식 승강장·앱만",
-    "Official rank or app"
+    "관광지 기준, 2배까지 부른다",
+    "Sightseeing premium, up to 2x"
    ],
    "si": 0,
-   "scam": 1
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "공식 매표소 카드 결제 가능, 가이드는 별도.",
+    "Official ticket offices take cards; guides are separate."
+   ],
+   "v5": 1,
+   "ph": []
   },
   {
-   "id": "cai-feluccia",
+   "id": "cairo-c071",
    "c": "ticket",
-   "ic": "boat",
+   "ic": "ticket",
    "n": [
-    "펠루카 30분",
-    "Felucca, 30 min"
+    "수피 댄스 공연",
+    "Whirling dervish show"
    ],
    "s": [
-    "1척",
-    "Per boat"
+    "투어·입장권",
+    "Tour / ticket"
    ],
    "f": [
-    300,
-    600
+    300.0,
+    500.0
    ],
-   "cau": 900,
-   "rip": 1200,
+   "cau": 775.0,
+   "rip": 1150.0,
    "tg": [
-    "300~600",
-    "300–600"
+    "1인",
+    "Per person"
    ],
    "tp": [
-    "타기 전 전액 합의",
-    "Agree the full price"
+    "관광지 기준, 2배까지 부른다",
+    "Sightseeing premium, up to 2x"
    ],
-   "si": 2
+   "si": 0,
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "공식 매표소 카드 결제 가능, 가이드는 별도.",
+    "Official ticket offices take cards; guides are separate."
+   ],
+   "v5": 1,
+   "ph": []
   },
   {
-   "id": "cai-basbousa",
-   "c": "gift",
-   "ic": "snack",
+   "id": "cairo-c059",
+   "c": "ticket",
+   "ic": "ticket",
    "n": [
-    "바스부사 500g",
-    "Basbousa 500 g"
+    "사카라 입장",
+    "Saqqara entry"
    ],
    "s": [
-    "1팩",
-    "Per pack"
+    "관광지",
+    "At the sights"
    ],
    "f": [
-    80,
-    150
+    300.0,
+    450.0
    ],
-   "cau": 220,
-   "rip": 300,
+   "cau": 698.0,
+   "rip": 1035.0,
    "tg": [
-    "80~150",
-    "80–150"
+    "1인",
+    "Per person"
    ],
    "tp": [
-    "제과점이 싸다",
-    "Bakeries are cheaper"
+    "관광지 기준, 2배까지 부른다",
+    "Sightseeing premium, up to 2x"
    ],
-   "si": 2
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "공식 매표소 카드 결제 가능, 가이드는 별도.",
+    "Official ticket offices take cards; guides are separate."
+   ],
+   "v5": 1,
+   "ph": []
   },
   {
-   "id": "cai-teaset",
-   "c": "gift",
-   "ic": "tea",
+   "id": "cairo-c061",
+   "c": "ticket",
+   "ic": "ticket",
    "n": [
-    "칸 엘 칼릴리 차 세트",
-    "Khan tea set"
+    "살라딘 성채",
+    "Citadel"
    ],
    "s": [
-    "1세트",
-    "Per set"
+    "관광지",
+    "At the sights"
    ],
    "f": [
-    100,
-    250
+    200.0,
+    300.0
    ],
-   "cau": 350,
-   "rip": 500,
+   "cau": 465.0,
+   "rip": 690.0,
    "tg": [
-    "100~250",
-    "100–250"
+    "1인",
+    "Per person"
    ],
    "tp": [
-    "부른 값의 40%부터",
-    "Open at 40%"
+    "관광지 기준, 2배까지 부른다",
+    "Sightseeing premium, up to 2x"
    ],
-   "si": 2
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "공식 매표소 카드 결제 가능, 가이드는 별도.",
+    "Official ticket offices take cards; guides are separate."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c069",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "카이로 타워",
+    "Cairo Tower"
+   ],
+   "s": [
+    "관광지",
+    "At the sights"
+   ],
+   "f": [
+    200.0,
+    300.0
+   ],
+   "cau": 465.0,
+   "rip": 690.0,
+   "tg": [
+    "1인",
+    "Per person"
+   ],
+   "tp": [
+    "관광지 기준, 2배까지 부른다",
+    "Sightseeing premium, up to 2x"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "공식 매표소 카드 결제 가능, 가이드는 별도.",
+    "Official ticket offices take cards; guides are separate."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c060",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "멤피스 입장",
+    "Memphis entry"
+   ],
+   "s": [
+    "관광지",
+    "At the sights"
+   ],
+   "f": [
+    150.0,
+    150.0
+   ],
+   "cau": 150.0,
+   "rip": 150.0,
+   "tg": [
+    "1인",
+    "Per person"
+   ],
+   "tp": [
+    "관광지 기준, 2배까지 부른다",
+    "Sightseeing premium, up to 2x"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 1,
+   "wt": [
+    "공식 매표소 카드 결제 가능, 가이드는 별도.",
+    "Official ticket offices take cards; guides are separate."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c041",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "짐 보관 1일",
+    "Luggage locker"
+   ],
+   "s": [
+    "관광지",
+    "At the sights"
+   ],
+   "f": [
+    30.0,
+    60.0
+   ],
+   "cau": 93.0,
+   "rip": 138.0,
+   "tg": [
+    "1일",
+    "Per day"
+   ],
+   "tp": [
+    "관광지 기준, 2배까지 부른다",
+    "Sightseeing premium, up to 2x"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "공식 매표소 카드 결제 가능, 가이드는 별도.",
+    "Official ticket offices take cards; guides are separate."
+   ],
+   "v5": 1,
+   "ph": []
   }
- ]
+ ],
+ "tips": {
+  "stay": [
+   [
+    "자말렉: 대사관·카페 지구, 밤에도 비교적 안전",
+    "Zamalek: embassy district with cafes, relatively safe at night"
+   ],
+   [
+    "기자(피라미드 뷰): 피라미드 조망, 시내 접근은 차로 30분",
+    "Giza with pyramid views, 30 minutes from downtown by car"
+   ],
+   [
+    "도키·다운타운: 저렴하지만 밤 소음·호객 많음",
+    "Dokki and Downtown: cheap but noisy with touts"
+   ]
+  ],
+  "night": [
+   [
+    "자말렉 카페·나일강변 산책, 22시 이후 여성 단독 이동 주의",
+    "Zamalek cafes and the Nile promenade; women should avoid walking alone after 22:00"
+   ],
+   [
+    "나일 디너 크루즈 600~1,200 EGP — 호텔 예약이 안전",
+    "Nile dinner cruise 600–1,200 EGP — book via a hotel"
+   ],
+   [
+    "칸 엘 칼릴리 야시장(22시 전후까지), 소매치기 주의",
+    "Khan el-Khalili at night until about 22:00; watch for pickpockets"
+   ]
+  ],
+  "shop": [
+   [
+    "칸 엘 칼릴리: 향수·상감 상자·파피루스, 50%부터 흥정",
+    "Khan el-Khalili for perfume, inlaid boxes and papyrus — start at half"
+   ],
+   [
+    "시티스타즈·몰 오브 이집트: 정찰제",
+    "City Stars and Mall of Egypt for fixed prices"
+   ],
+   [
+    "카이로 페스티벌 시티(30분): 아울렛·대형몰",
+    "Cairo Festival City (30 min) for outlets and malls"
+   ]
+  ],
+  "sale": [
+   [
+    "1월·7월 세일, 라마단 전후 야시장 할인",
+    "January and July sales; Ramadan market discounts"
+   ]
+  ],
+  "practical": [
+   {
+    "ico": "📶",
+    "t": [
+     "유심·eSIM",
+     "SIM / eSIM"
+    ],
+    "b": [
+     "공항 유심 200~400 EGP, eSIM 사전 설치 가능",
+     "Airport SIM 200–400 EGP; eSIM also works"
+    ],
+    "link": "airalo"
+   },
+   {
+    "ico": "🎟️",
+    "t": [
+     "피라미드·박물관",
+     "Pyramids and museum"
+    ],
+    "b": [
+     "기자 540~1,000 EGP, 이집트 박물관 550 EGP — 카드 결제 가능, 공식 창구만",
+     "Giza 540–1,000 EGP, Egyptian Museum 550 — pay by card at official windows only"
+    ],
+    "link": "se3"
+   },
+   {
+    "ico": "🚗",
+    "t": [
+     "공항→시내",
+     "Airport to city"
+    ],
+    "b": [
+     "우버·케림 300~450 EGP(45~60분), 공항 택시 흥정 필요. 지하철은 8~15 EGP",
+     "Uber or Careem E£300–450 (45–60 min); airport taxis need bargaining; metro 8–15"
+    ]
+   },
+   {
+    "ico": "💵",
+    "t": [
+     "현금·팁",
+     "Cash and tips"
+    ],
+    "b": [
+     "화장실·안내에도 5~20 EGP 팁 기대. 잔돈 없이 큰 지폐만 주면 거슬러주기 어려움",
+     "Expect 5–20 EGP tips even for toilets and help; keep small notes"
+    ]
+   },
+   {
+    "ico": "⏰",
+    "t": [
+     "영업시간 함정",
+     "Hours that catch you"
+    ],
+    "b": [
+     "금요일 오전 상점 휴무, 박물관은 17시 마감. 여름엔 낮 관광 피하기",
+     "Shops close Friday morning; museums shut at 17:00; avoid midday heat in summer"
+    ]
+   }
+  ],
+  "prep": [
+   [
+    "한국 여권: e-비자 visa2egypt.gov.eg 단수 $30·복수 $65, 또는 도착비자 $30 현금. 여권 6개월 이상.",
+    "Koreans need an e-visa at visa2egypt.gov.eg (US$30 single / $65 multiple) or a US$30 visa on arrival, passport valid 6 months."
+   ],
+   [
+    "카이로 공항 도착비자 자동발급기 $36(카드) — 공항 대행업자에게 돈 주지 마세요.",
+    "Cairo's visa machines take cards for $36 — do not pay airport agents."
+   ],
+   [
+    "220V, C/F형. 10~4월 20~28℃(적기), 5~9월 35~40℃. 사막·야간은 쌀쌀.",
+    "220V type C/F. 20–28°C October–April (best), 35–40°C May–September; desert nights are cold."
+   ],
+   [
+    "현금(EGP) 필수 — 입장권·팁·택시. 달러 소액권도 유용. 수돗물·얼음 금지.",
+    "Cash (EGP) is essential for tickets, tips and taxis; small dollar notes help. Avoid tap water and ice."
+   ]
+  ],
+  "emergency": [
+   [
+    "경찰 122 · 구급 123 · 관광경찰 126.",
+    "Police 122 · ambulance 123 · tourist police 126."
+   ],
+   [
+    "영사콜센터 +82-2-3210-0404, 주이집트 한국대사관(카이로).",
+    "Consular Call Center +82-2-3210-0404; Korean Embassy in Cairo."
+   ],
+   [
+    "Dar Al Fouad, Cleopatra Hospital — 외국인 응급 진료.",
+    "Dar Al Fouad and Cleopatra Hospital treat foreign emergencies."
+   ]
+  ],
+  "depart": [
+   [
+    "VAT 14% 환급: 같은 매장 1,500EGP 이상, 여권, 3개월 내 반출. 공항 환급 카운터(출국장 안).",
+    "14% VAT refund: 1,500 EGP+ per store, passport, goods out within 3 months; refund desk airside."
+   ],
+   [
+    "환급은 카드 또는 현금, 처리에 30분 이상. 물품은 위탁 전 제시.",
+    "Refunds take 30+ minutes by card or cash; show goods before baggage drop."
+   ],
+   [
+    "공항 3시간 전. 카이로 공항 보안·출국심사 60분 이상.",
+    "Arrive 3 hours early; Cairo security and immigration take 60+ minutes."
+   ],
+   [
+    "한국 반입 면세 US$800·주류 2L·담배 200개비. 향신료·견과는 검역 신고.",
+    "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes; declare spices and nuts."
+   ]
+  ],
+  "arrive": [
+   [
+    "카이로공항: 우버·케림 300~450 EGP(45분), 공항 택시 호객 500+. 공항 와이파이는 SMS 인증이 필요합니다.",
+    "Cairo Airport: Uber or Careem 250–350 EGP (45 min), airport taxi 500+. Airport wifi needs SMS verification."
+   ],
+   [
+    "심야 도착이면 우버가 유일하게 안전한 선택 — 공항 호객은 3배.",
+    "For late arrivals Uber is the only safe choice; airport touts triple it."
+   ],
+   [
+    "eSIM을 미리 설치하는 게 가장 안전(현장 SIM은 여권·대기 필요). 환전은 공항 30%, 시내 은행 100%.",
+    "A pre-installed eSIM is safest (local SIMs need passport and queues); exchange about 30% at the airport, the rest at a town bank."
+   ],
+   [
+    "택시는 미터 요구 또는 우버. 관광지 '가이드'가 입장권을 사주겠다면 거절 — 2배입니다.",
+    "Insist on the meter or use Uber; refuse 'guides' offering to buy tickets — they double the price."
+   ]
+  ],
+  "eat": [
+   [
+    "코샤리 아부 타레크(다운타운) 60EGP가 기준점. 나일변 식당은 3배.",
+    "Koshari Abu Tarek downtown at 60 EGP is the benchmark; Nile-side restaurants triple it."
+   ],
+   [
+    "한 끼는 코샤리 60, 풀+타메야 40, 샤와르마 70.",
+    "A meal is koshari at 60, foul and taameya at 40, shawarma at 70."
+   ],
+   [
+    "체인 판단: 하르델라·쿠샤리 체인은 정찰·위생 안정. 호텔 뷔페는 400+.",
+    "Chains: Haldirams and koshari chains are fixed-price and clean; hotel buffets start at 400."
+   ],
+   [
+    "아침은 풀 메뎀메스 40EGP + 차이. 생수만, 얼음은 호텔·체인 카페만.",
+    "Breakfast: ful medames at 40 EGP with tea; drink bottled water only and take ice only at hotels."
+   ]
+  ],
+  "photo": [
+   [
+    "기자 피라미드는 오전 8시 개장 직후가 한산 — 700EGP. 오후엔 역광.",
+    "Giza is quietest right at 08:00 — 700 EGP; afternoons are backlit."
+   ],
+   [
+    "무카탐 언덕(성모 마리아 교회)은 무료 — 카이로 파노라마, 일몰 최적.",
+    "Muqattam Hill (Cave Church) is free with a Cairo panorama, best at sunset."
+   ],
+   [
+    "카이로 타워 200EGP, 19시 이후 야경. 나일 펠루카(1시간 200EGP)도 좋습니다.",
+    "Cairo Tower is 200 EGP for night views after 19:00; a one-hour Nile felucca is 200."
+   ]
+  ],
+  "plan": [
+   [
+    "반나절: 기자 피라미드(3시간) → 스핑크스 → 점심 코샤리. 5시간.",
+    "Half day: Giza pyramids (three hours) → Sphinx → koshari lunch. Five hours."
+   ],
+   [
+    "하루: 오전 이집트 박물관(550EGP) → 오후 칸 엘 칼릴리 → 저녁 나일 펠루카.",
+    "Full day: Egyptian Museum (550) → Khan el-Khalili → Nile felucca at dusk."
+   ],
+   [
+    "비 오는 날(드묾): 대이집트박물관(1,200EGP)·칸 엘 칼릴리 실내. 모래바람이 더 잦습니다.",
+    "Rare rain: the Grand Egyptian Museum (1,200) and Khan el-Khalili's covered lanes; sandstorms are more common."
+   ]
+  ],
+  "entry": [
+   [
+    "이집트: e-비자 visa2egypt.gov.eg 단수 $30·복수 $65 또는 도착비자 $30 현금",
+    "Egypt: e-visa at visa2egypt.gov.eg, $30 single / $65 multiple, or $30 cash on arrival"
+   ],
+   [
+    "2026년 8월부터 카이로 공항 도착비자 자동발급기 $36(카드) — 공항 대행업자에게 돈 주지 말 것",
+    "Cairo airport digital visa machines cost $36 by card since Aug 2026 — skip airport agents"
+   ],
+   [
+    "여권 6개월 이상, 호텔 예약·여행 일정 지참",
+    "Six months validity, hotel booking and itinerary"
+   ],
+   [
+    "이스라엘 스탬프가 있으면 입국 거절 가능 — 여권 확인",
+    "An Israeli stamp can bar entry; check your passport"
+   ]
+  ]
+ },
+ "guide": {
+  "air": [
+   "카이로 공항→시내 우버·케림 300~450 EGP(45분). 공항 택시는 흥정이 필요합니다.",
+   "Cairo airport to downtown by Uber or Careem is E£300–450 (45 min); airport taxis need bargaining."
+  ],
+  "tip": [
+   "팁 10%, ‘바크시시’ 문화. 화장실 5–10EGP.",
+   "Tip 10% — baksheesh is expected. Toilets 5–10 EGP."
+  ],
+  "cash": [
+   "현금 위주. 큰 호텔만 카드.",
+   "Mostly cash; only big hotels take cards."
+  ],
+  "fx": [
+   "공항 환전이 나쁘지 않음. 시내 은행도 가능.",
+   "Airport exchange is acceptable; town banks work too."
+  ],
+  "trap": [
+   "택시 미터 거부, 관광지 호객. 우버·카림 사용.",
+   "Taxi meters get refused and sights have touts. Use Uber or Careem."
+  ]
+ }
 }

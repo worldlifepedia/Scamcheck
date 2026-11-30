@@ -1,0 +1,130 @@
+[
+ {
+  "t": [
+   "부이비엔 바가지",
+   "Bui Vien overcharge"
+  ],
+  "h": [
+   "맥주 2만동이라며 자릿세·서비스료를 붙여 3배를 받는다",
+   "20k beer becomes triple with seat and service fees"
+  ],
+  "f": [
+   "메뉴 가격 확인, 영수증",
+   "Check the menu and ask for a receipt"
+  ]
+ },
+ {
+  "t": [
+   "오토바이 날치기",
+   "Motorbike snatch"
+  ],
+  "h": [
+   "도로 쪽 폰·가방을 낚아챈다",
+   "Grabs phones and bags on the road side"
+  ],
+  "f": [
+   "가방은 안쪽, 폰은 벽 쪽",
+   "Bag inside, phone away from the road"
+  ],
+  "gear": "wrist"
+ },
+ {
+  "t": [
+   "벤탄 시장 첫 가격",
+   "Ben Thanh first price"
+  ],
+  "h": [
+   "관광객에게 3배를 부른다",
+   "Opens at triple for tourists"
+  ],
+  "f": [
+   "40%부터 제안, 다른 가게 비교",
+   "Open at 40% and compare stalls"
+  ]
+ },
+ {
+  "t": [
+   "택시 미터",
+   "Taxi meter refusal"
+  ],
+  "h": [
+   "공항에서 정액 2배를 부른다",
+   "Flat fares at double from the airport"
+  ],
+  "f": [
+   "109번 버스·그랩, 마이린만",
+   "Bus 109 or Grab; only Mai Linh taxis"
+  ]
+ },
+ {
+  "t": [
+   "환전 지폐 바꿔치기",
+   "Note switching"
+  ],
+  "h": [
+   "큰 지폐를 작은 지폐로 바꿔 센다",
+   "Counts a large note as small"
+  ],
+  "f": [
+   "소리 내어 세기",
+   "Count aloud"
+  ]
+ },
+ {
+  "t": [
+   "마사지 팁 강요",
+   "Massage tip push"
+  ],
+  "h": [
+   "시술 후 팁 20만동을 요구한다",
+   "Demands a 200k tip afterwards"
+  ],
+  "f": [
+   "가격표 확인, 팁은 자율",
+   "Check the board; tips are optional"
+  ]
+ },
+ {
+  "t": [
+   "바이크 렌탈 여권 담보",
+   "Scooter passport deposit"
+  ],
+  "h": [
+   "여권을 맡기고 흠집 보상을 요구한다",
+   "Keeps the passport and invents damage fees"
+  ],
+  "f": [
+   "보증금·사본, 사진",
+   "Cash deposit and photos"
+  ],
+  "gear": "belt"
+ },
+ {
+  "t": [
+   "관광지 사진 요금",
+   "Photo fee"
+  ],
+  "h": [
+   "사진 찍은 뒤 1인당 요금을 부른다",
+   "Charges per person after the shot"
+  ],
+  "f": [
+   "찍기 전에 값 확인",
+   "Agree before the photo"
+  ]
+ },
+ {
+  "t": [
+   "카드 3% 수수료",
+   "Card surcharge"
+  ],
+  "h": [
+   "카드 결제에 3~4%를 붙인다",
+   "Adds 3–4% for cards"
+  ],
+  "f": [
+   "수수료 고지 요구, 현금 준비",
+   "Ask about the fee; keep cash"
+  ]
+ }
+]

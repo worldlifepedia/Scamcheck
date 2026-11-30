@@ -7,6 +7,10 @@ try:
     import wherebuy
 except Exception as _e:  # pragma: no cover
     print("WARN wherebuy not loaded:", _e); wherebuy = None
+try:
+    import v71
+except Exception as _e:  # pragma: no cover
+    print("WARN v71 not loaded:", _e); v71 = None
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
@@ -470,11 +474,24 @@ def merge_expand(c, rows):
 
 
 def metrics_of(c):
-    """Three labelled reference prices per city — never a naked number on a card."""
-    want = [("air", "-airbus", ("공항 버스·철도", "Airport bus / rail"), (r"공항버스|공항철도|airport bus|airport rail|aerobus|에어로버스|havaist|하바이스트|airport express",)),
+    """Three labelled reference prices per city — the real route, never a blended guess."""
+    want = [
             ("meal", "-meal", ("한 끼 식사", "One meal"), (r"로컬 한 끼|local meal",)),
             ("coffee", "-coffee", ("커피 한 잔", "Coffee"), (r"아메리카노|americano",))]
     out = []
+    h = hero_of(c)
+    t = h["n"][0]
+    if "공항버스·공항철도" in t:
+        label = ("공항 교통", "Airport transport")
+    elif re.search(r"택시|taxi", t):
+        label = ("공항 택시", "Airport taxi")
+    elif re.search(r"버스|bus|리무진|limousine|셔틀|shuttle", t):
+        label = ("공항 버스", "Airport bus")
+    elif re.search(r"지하철|메트로|metro|subway|기차|train|철도|rail|라피트|스카이라이너|N'EX|모노레일|ARL|공항철도", t):
+        label = ("공항 철도", "Airport rail")
+    else:
+        label = ("공항→시내", "Airport to city")
+    out.append({"k": "air", "n": list(label), "f": h["f"]})
     for key, suffix, label, pats in want:
         it = next((i for i in c["items"] if i["id"] == c["slug"] + suffix), None)
         if not it:
@@ -516,6 +533,8 @@ def classify(c):
         elif cat == "ticket":
             ng = bool(re.search(r"투어|tour|리셀|resale|툭툭|tuk|호객", txt, re.I))
         it["ng"] = 1 if ng else 0
+        # A single listed price has no bargaining step — the app must never offer "negotiate".
+        it["fixed"] = 1 if it["f"][0] == it["f"][1] else 0
     return c
 
 
@@ -572,14 +591,15 @@ DROP_NAME = re.compile(r"^샌드위치$|^Sandwich$|^타미야 샌드위치$|^팔
 
 
 def canon_name(n):
-    s = re.sub(r"\([^)]*\)", "", n).lower()
+    # keep what is inside parentheses: "(N'EX)" and "(정액 택시)" are different products
+    s = re.sub(r"\(([^)]*)\)", r" \1 ", n).lower()
     s = re.sub(r"[0-9]+(?:\.[0-9]+)?\s*(?:kg|g|ml|l|개|장|접시|그릇|인|명|잔|병|팩|봉|미|입|pc|pcs|piece|pieces)?", "", s)
     s = re.sub(r"[^0-9a-z가-힣]", "", s)
     return s
 
 
 QUAL = re.compile(r"(1인분|1인|1개|2인|60분|1시간|30분|500g|200g|100g|1kg|1병|1잔|1장|1세트|1팩|1통|1봉|관광지|현지가|정찰제|기념품|메뉴판|· 관광지)")
-KEEP_APART = [("발마사지", "마사지"), ("앱", "택시"), ("쌀국수 보", "쌀국수 가"), ("미고렝", "바미"),
+KEEP_APART = [("택시", ""), ("발마사지", "마사지"), ("앱", "택시"), ("쌀국수 보", "쌀국수 가"), ("미고렝", "바미"),
               ("칙킨", "사테"), ("슬링", "키트"), ("갈비", "닭갈비"), ("가든스", "온실"), ("택시", "버스")]
 
 
@@ -638,57 +658,20 @@ if os.path.exists(_pd):
 
 
 def load():
+    """data/cities/*.json is the one source. It holds every item, scam, tip and phrase;
+    both packs/*.json (the app) and ko|en/**/index.html (search) are built from it."""
     meta = json.load(open(os.path.join(DATA, "meta.json"), encoding="utf-8"))
-    std = json.load(open(os.path.join(DATA, "std.json"), encoding="utf-8"))
-    prices = json.load(open(os.path.join(DATA, "std-prices.json"), encoding="utf-8"))
-    expand = json.load(open(os.path.join(DATA, "expand-v4.json"), encoding="utf-8"))
-    guides = json.load(open(os.path.join(DATA, "guides.json"), encoding="utf-8"))
-    tips = {}
-    tips_dir = os.path.join(DATA, "tips")
-    if os.path.isdir(tips_dir):
-        for p in glob.glob(os.path.join(tips_dir, "*.json")):
-            tips[os.path.basename(p)[:-5]] = json.load(open(p, encoding="utf-8"))
-    scams = {}
-    scam_dir = os.path.join(DATA, "scams")
-    if os.path.isdir(scam_dir):
-        for p in glob.glob(os.path.join(scam_dir, "*.json")):
-            scams[os.path.basename(p)[:-5]] = json.load(open(p, encoding="utf-8"))
-    catalog_dir = os.path.join(DATA, "catalog")
-    catalog = {}
-    if os.path.isdir(catalog_dir):
-        for p in glob.glob(os.path.join(catalog_dir, "*.json")):
-            slug_key = os.path.basename(p).split(".")[0]
-            catalog[slug_key] = catalog.get(slug_key, []) + json.load(open(p, encoding="utf-8"))
-    local2 = {}
-    l2p = os.path.join(DATA, "local2.json")
-    if os.path.exists(l2p):
-        local2 = json.load(open(l2p, encoding="utf-8"))
     cities = []
     for p in sorted(glob.glob(os.path.join(DATA, "cities", "*.json"))):
-        raw = json.load(open(p, encoding="utf-8"))
-        raw["items"] = [i for i in raw["items"] if i["c"] != "mart"]
-        rows = [r for r in expand.get(raw["slug"], []) if r[1] != "mart"]
-        for r in local2.get(raw["slug"], []):
-            rows.append(list(r) + [1.55, 2.3] if len(r) == 15 else list(r))
-        raw = merge_expand(merge_std(raw, std, prices), rows)
-        raw, ncat = merge_catalog(raw, catalog.get(raw["slug"], []))
-        c = merge_derived(raw, prices)
-        if c["slug"] in scams:
-            c["safety"]["methods"] = scams[c["slug"]]
+        c = json.load(open(p, encoding="utf-8"))
         c["safety"]["count"] = len(c["safety"].get("methods") or [])
-        c["guide"] = guides.get(c["slug"], {})
-        t = dict(tips.get(c["slug"], {}))
-        ctry = tips.get("_" + c["countrySlug"], {})
-        if ctry.get("entry") and not t.get("entry"):
-            t["entry"] = ctry["entry"]
-        c["tips"] = t
         for it in c["items"]:
             it["im"] = resolve_img(it)
             it["ic"] = icon_for(it)
         cleanup(c)
         classify(c)
-        add_venue_variants(c)
-        classify(c)
+        if v71:
+            v71.apply(c)
         if wherebuy:
             for it in c["items"]:
                 wt = wherebuy.pick(it["n"][0] + " " + it["n"][1], c["slug"], it["c"])
@@ -757,17 +740,18 @@ def search_index(cities):
             rows.append({"c": c["slug"], "i": i["id"], "n": i["n"], "k": i["c"], "f": i["f"], "s": i["s"]})
     return rows
 
-def page_shell(lang, title, desc, rel, canonical, body, jsonld="", hreflang=None):
+def page_shell(lang, title, desc, rel, canonical, body, jsonld="", hreflang=None, og_img=None):
     hre = ""
     if hreflang:
         for l, href in hreflang.items():
             hre += f'<link rel="alternate" hreflang="{l}" href="{href}">\n'
+    og_img = og_img or (SITE + "/img/cities/bangkok.jpg")
     return f"""<!DOCTYPE html><html lang="{lang}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{canonical}">{hre}
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
-<meta property="og:type" content="website"><meta property="og:locale" content="{LOCALE[lang]}">
+<meta property="og:type" content="website"><meta property="og:locale" content="{LOCALE[lang]}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{og_img}">
 <meta name="theme-color" content="#0c0f14">
 <link rel="icon" href="{rel}favicon.svg">
 <link rel="stylesheet" href="{rel}styles.css">
@@ -776,29 +760,220 @@ def page_shell(lang, title, desc, rel, canonical, body, jsonld="", hreflang=None
 <header class="doc-top"><a class="doc-brand" href="{rel}{lang}/">{esc('스캠체크' if lang=='ko' else 'ScamCheck')}</a>
 <nav class="doc-nav"><a href="{rel}{lang}/">{"도시" if lang=='ko' else "Cities"}</a><a href="{rel}{lang}/methodology/">{"기준" if lang=='ko' else "Method"}</a><a href="{rel}{lang}/about/">{"소개" if lang=='ko' else "About"}</a><a class="doc-lang" href="{rel}{'en' if lang=='ko' else 'ko'}/">{"EN" if lang=='ko' else "한국어"}</a></nav></header>
 {body}
-<footer class="doc-foot"><p>ScamCheck · 2026-11-30 · As an Amazon Associate I earn from qualifying purchases.</p>
+<footer class="doc-foot"><p>ScamCheck · 데이터 기준 2026-11-30 · As an Amazon Associate I earn from qualifying purchases.</p>
 <p><a href="{rel}{lang}/about/">{"소개" if lang=='ko' else "About"}</a> · <a href="{rel}{lang}/privacy/">{"개인정보" if lang=='ko' else "Privacy"}</a> · <a href="{rel}{lang}/methodology/">{"데이터 기준" if lang=='ko' else "Methodology"}</a> · <a href="{rel}{lang}/affiliate/">{"제휴 고지" if lang=='ko' else "Affiliate disclosure"}</a></p></footer>
 </body></html>"""
 
+# ---- v7.1 static page helpers -------------------------------------------
+# Approximate KRW rates for the SEO landing pages. The app converts with live
+# FX; these pages are static, so they carry a dated reference rate and say so.
+KRW_PER = {
+    "KRW": 1, "JPY": 9.1, "THB": 42, "VND": 0.054, "IDR": 0.086, "TWD": 43,
+    "SGD": 1_070, "USD": 1_380, "EUR": 1_600, "GBP": 1_850, "AED": 376,
+    "MAD": 150, "TRY": 33, "MXN": 75, "EGP": 28, "INR": 16, "CZK": 66, "HUF": 4.2,
+}
+FX_NOTE = {"ko": "원화 환산은 2026-11-30 기준 참고 환율입니다. 실제 결제 금액은 카드사 환율에 따라 다릅니다.",
+           "en": "KRW figures use a reference rate as of 2026-11-30; card rates differ."}
+
+
+def won(v, cur):
+    r = float(v) * KRW_PER.get(cur, 1)
+    if r >= 100000:
+        return int(round(r / 1000.0) * 1000)
+    if r >= 10000:
+        return int(round(r / 100.0) * 100)
+    if r >= 1000:
+        return int(round(r / 10.0) * 10)
+    return int(round(r))
+
+
+def won_range(it, c, lang=0):
+    if it["f"][0] <= 0:
+        return ""
+    a, b = won(it["f"][0], c["cur"]), won(it["f"][1], c["cur"])
+    if lang == 1:
+        return f"≈ ₩{a:,}" if a == b else f"≈ ₩{a:,}–{b:,}"
+    return f"약 {a:,}원" if a == b else f"약 {a:,}~{b:,}원"
+
+
+UNIT_RE = re.compile(r"(\d+(?:\.\d+)?\s?(?:kg|g|ml|L|l|개|장|병|잔|인분|인|명|팩|봉|미|입|벌|세트|송이|통|컵|회|일|시간|분|km|마리|꼬치|관|정|캔|접시|그릇|대|척))")
+UNIT_BAD = re.compile(r"현지가|정찰|기념품 기본|점심 기준|카페 기준|흥정|미터|교통카드|정가|앱|타기 전|가격표|공식|무시|정식|전액|총액|^편도$|^왕복$|^카드$|\d+\s*[~–—-]\s*\d+|Fixed|Local price|Negotiable|Meter|Official|App price|As listed|Menu price", re.I)
+CAT_UNIT = {"taxi": ["편도", "One way"], "fruit": ["1개", "Each"], "dining": ["1인분", "Per person"],
+            "gift": ["1개", "Each"], "ticket": ["1인", "Per person"]}
+
+
+def unit_of(it, c, lang=0):
+    """A real unit: from the item name first, then the unit field, then category."""
+    m = UNIT_RE.findall(it["n"][0])
+    if m:
+        return m[-1].strip().replace(" ", "")
+    t = ((it.get("tg") or ["", ""])[lang] or "").strip()
+    if t and len(t) <= 12 and not UNIT_BAD.search(t) and not re.search(r"\d[\d,]*\s*(밧|엔|원|동|루피|리라|디르함|파운드|달러|유로|페소|바트)", t):
+        return t
+    return CAT_UNIT[it["c"]][lang]
+
+
+GENERIC_TIP = {
+    "공식 요금·앱 견적 기준", "관광지 기준, 2배까지 부른다", "현지인 표준가, 흥정 가능",
+    "시장·상점가 기준", "메뉴판·현지 표준가", "공항 기준, 2배",
+}
+
+
+def tip_of(it, lang=0):
+    tp = ((it.get("tp") or ["", ""])[lang] or "").strip()
+    if not tp or tp in GENERIC_TIP:
+        return ""
+    return tp
+
+
+TOUT_RE = re.compile(r"호객|tout|taxi\?|미터 고장|정액을 부르|바가지로 부르|사설 차량", re.I)
+
+
+def price_kind(it):
+    """official (one listed price) / range (fair band) / tout (what a tout asks)."""
+    if TOUT_RE.search(it["n"][0] + " " + it["n"][1]) or it.get("scam") or it.get("tout"):
+        return "tout"
+    if it["f"][0] == it["f"][1]:
+        return "official"
+    return "range"
+
+
+def taxi_rank(it):
+    """Airport into town first, then airport buses/rails, city transit, taxis, lounge last."""
+    t = it["n"][0] + " " + it["n"][1]
+    if re.search(r"라운지|lounge|짐 보관|locker", t, re.I):
+        return 9
+    airport = re.search(r"공항|airport|나리타|하네다|인천|김포|수완나품|돈므앙|깜란|노이바이|탄손녓|타오위안|스키폴|샤를|오를리|히스로|JFK|게트윅|엘프|말펜사|프라트|쿠타이시|사비하|메나라|모하메드|카이로|부다페스트 공항|바츠|리스본 공항|푸켓 공항", t, re.I)
+    into_town = re.search(r"→|->|시내|다운타운|신주쿠|시부야|파야타이|하카타|텐진|1군|메디나|중심가|역", t, re.I)
+    if airport and into_town:
+        return 0
+    if (airport or re.search(r"라피트|rapi:t|스카이라이너|skyliner|공항 지하철|airport subway", t, re.I)) and re.search(r"공항버스|공항철도|리무진|에어포트|에어로버스|airport bus|airport rail|airport express|\bARL\b|모노레일|셔틀|shuttle|라피트|rapi:t|공항 지하철|airport subway", t, re.I):
+        return 1
+    if re.search(r"지하철|메트로|metro|subway|BTS|MRT|트램|tram|버스|bus|1일권|24시간|교통권|패스|day pass|JR|전철|기차|페리|ferry|보트|boat", t, re.I):
+        return 2
+    if re.search(r"택시|taxi|툭툭|tuk|그랩|grab|우버|uber|볼트|bolt|바이크|bike|오토바이", t, re.I):
+        return 3
+    return 5
+
+
+def hero_of(c):
+    """The headline airport route: flagged first, then a fixed rail/bus fare, then the cheapest."""
+
+    def key(i):
+        return (0 if i.get("top") == 1 else 1, i["f"][0])
+
+    pool = [i for i in c["items"] if i["c"] == "taxi" and taxi_rank(i) <= 1 and price_kind(i) != "tout"]
+    named = [i for i in pool if "공항버스·공항철도" not in i["n"][0] and "airport bus or train" not in i["n"][1].lower()]
+    if named:
+        return sorted(named, key=key)[0]
+    if pool:
+        return sorted(pool, key=key)[0]
+    r0 = [i for i in c["items"] if i["c"] == "taxi" and taxi_rank(i) == 0 and price_kind(i) != "tout"]
+    if r0:
+        return sorted(r0, key=key)[0]
+    return sorted(c["items"], key=lambda i: (i.get("top", 9), -i["f"][1]))[0]
+
+
+def sentence(txt):
+    """Turn a stray field into a sentence so it never ends a FAQ with 'T2는 게이트 7, T3는 B5'."""
+    t = (txt or "").strip().rstrip(".")
+    if not t:
+        return ""
+    if t.endswith("?"):
+        return t
+    if re.search(r"(다|요|까|죠|세요|습니다|합니다|십시오)$", t):
+        return t + "."
+    return "팁: " + t + "."
+
+
 def faq_for(c, lang):
-    """3 numeric Q&A per city, in one language only."""
-    def pick(cat):
-        return [i for i in c["items"] if i["c"] == cat][:1]
-    t = pick("taxi"); f = pick("fruit") or pick("dining")
-    q = []
+    """Four numeric Q&A per city — airport transport, a dish, money, and scams."""
     ko = lang == "ko"
+    t = hero_of(c) if any(i["c"] == "taxi" for i in c["items"]) else None
+    food = (next((i for i in c["items"] if i["c"] == "dining" and i.get("top")), None)
+            or next((i for i in c["items"] if i["c"] == "fruit" and price_kind(i) != "tout"), None)
+            or next((i for i in c["items"] if i["c"] == "dining"), None))
+    q = []
     if t:
-        i = t[0]
-        q.append((f"{i['n'][0]} 정상 요금은 얼마인가요?" if ko else f"How much is {i['n'][1].lower()} in {c['name'][1]}?",
-                  (f"{i['n'][0]}의 정상 범위는 {money(i,c,'ko')}입니다. {c['sym']}{fmt(i['rip'],c['cur'])}을 넘으면 바가지입니다. {i['tp'][0]}"
-                   if ko else f"{i['n'][1]}: normal range {money(i,c,'en')}. Above {c['sym']}{fmt(i['rip'],c['cur'])} is overcharging. {i['tp'][1]}")))
-    if f:
-        i = f[0]
-        q.append((f"{i['n'][0]} 얼마예요?" if ko else f"How much is {i['n'][1].lower()}?",
-                  (f"{money(i,c,'ko')} 정도가 정상입니다. {c['sym']}{fmt(i['rip'],c['cur'])}을 넘으면 관광객 가격입니다."
-                   if ko else f"{money(i,c,'en')}. Above {c['sym']}{fmt(i['rip'],c['cur'])} is tourist pricing.")))
-    q.append((f"{c['name'][0]}에서 조심할 것은?" if ko else f"What scams should I avoid in {c['name'][1]}?", c["warn"][0 if ko else 1]))
+        kind = price_kind(t)
+        if ko:
+            head = f"{t['n'][0]} 정상 요금은 얼마인가요?"
+            if kind == "official":
+                body = f"{t['n'][0]}은 공식 정가 {money(t,c,'ko')}({won_range(t,c,1 if lang=="en" else 0)})입니다. {sentence(tip_of(t,0))}"
+            else:
+                body = (f"{t['n'][0]}의 정상 범위는 {money(t,c,'ko')}({won_range(t,c,1 if lang=="en" else 0)})입니다. "
+                        f"🟡 흥정선 {c['sym']}{fmt(t['cau'],c['cur'])}, 🔴 바가지선 {c['sym']}{fmt(t['rip'],c['cur'])}을 기준으로 보세요. {sentence(tip_of(t,0))}")
+        else:
+            head = f"How much is {t['n'][1].lower()} in {c['name'][1]}?"
+            if kind == "official":
+                body = f"{t['n'][1]}: official price {money(t,c,'en')} ({won_range(t,c,1 if lang=="en" else 0)}). {sentence(tip_of(t,1))}"
+            else:
+                body = (f"{t['n'][1]}: normal range {money(t,c,'en')} ({won_range(t,c,1 if lang=="en" else 0)}). "
+                        f"Above {c['sym']}{fmt(t['cau'],c['cur'])} it is negotiable; above {c['sym']}{fmt(t['rip'],c['cur'])} it is overcharging. {sentence(tip_of(t,1))}")
+        q.append((head, body.strip()))
+    if food:
+        if ko:
+            body = (f"{food['n'][0]} — 정상 범위는 {money(food,c,'ko')}({won_range(food,c,1 if lang=="en" else 0)})입니다. "
+                    f"{c['sym']}{fmt(food['rip'],c['cur'])}을 넘으면 관광객 가격입니다. {sentence(tip_of(food,0))}")
+            q.append((f"{food['n'][0]} 얼마예요?", body.strip()))
+        else:
+            body = (f"{food['n'][1]}: normal range {money(food,c,'en')} ({won_range(food,c,1 if lang=="en" else 0)}). "
+                    f"Above {c['sym']}{fmt(food['rip'],c['cur'])} is tourist pricing. {sentence(tip_of(food,1))}")
+            q.append((f"How much is {food['n'][1].lower()}?", body.strip()))
+    g = c.get("guide") or {}
+    if ko:
+        cash = (g.get("cash") or ["", ""])[0]
+        tip = (g.get("tip") or ["", ""])[0]
+        if cash or tip:
+            q.append((f"{c['name'][0]}에서 카드와 팁은 어떻게 하나요?", sentence(" ".join(x for x in (cash, tip) if x))))
+    else:
+        cash = (g.get("cash") or ["", ""])[1]
+        tip = (g.get("tip") or ["", ""])[1]
+        if cash or tip:
+            q.append((f"How do cards and tipping work in {c['name'][1]}?", sentence(" ".join(x for x in (cash, tip) if x))))
+    q.append((f"{c['name'][0]}에서 조심할 것은?" if ko else f"What should I watch out for in {c['name'][1]}?", c["warn"][0 if ko else 1]))
     return q
+
+
+def guide_block(c, lang):
+    """v7.0 city guide, summarised for the static landing page."""
+    ko = lang == 0
+    g = c.get("guide") or {}
+    tp = c.get("tips") or {}
+
+    def L(x):
+        if isinstance(x, list) and len(x) == 2 and all(isinstance(v, str) for v in x):
+            return x[0 if ko else 1]
+        return ""
+
+    def take(key, n):
+        v = tp.get(key) or []
+        if not isinstance(v, list):
+            return []
+        return [L(x) for x in v[:n] if L(x)]
+
+    groups = [
+        ("도착 직후" if ko else "On arrival", [L(g.get("air")), L(g.get("fx"))] + take("arrive", 2)),
+        ("입국·출국" if ko else "Entry & departure", take("prep", 2) + take("depart", 2)),
+        ("응급·안전" if ko else "Safety & emergencies", take("emergency", 3)),
+        ("동네·숙소" if ko else "Neighbourhoods & stays", take("stay", 3)),
+        ("결제·팁" if ko else "Paying & tipping", [L(g.get("cash")), L(g.get("tip")), L(g.get("trap"))]),
+    ]
+    out = ""
+    for title, rows in groups:
+        rows = [r for r in rows if r]
+        if not rows:
+            continue
+        out += (f'<div class="d-ggroup"><h3>{esc(title)}</h3><ul class="d-list">'
+                + "".join(f"<li>{esc(r)}</li>" for r in rows) + "</ul></div>")
+    if not out:
+        return ""
+    note = ("2026년 12월 확인 기준입니다. 규정·요금은 바뀔 수 있으니 출발 전 공식 사이트에서 한 번 더 확인하세요."
+            if ko else "Checked December 2026. Rules and fares change — confirm on the official site before you fly.")
+    return (f'<section class="d-sec"><h2>{"여행 가이드" if ko else "Travel guide"}</h2>'
+            f'<p class="d-small">{"도착·입국·응급·동네·결제까지 한눈에" if ko else "Arrival, entry, emergencies, areas and payment at a glance"}</p>'
+            f'<div class="d-guide">{out}</div><p class="d-small">{esc(note)}</p></section>')
+
 
 def city_page(c, lang, cities, meta):
     other = "en" if lang == "ko" else "ko"
@@ -808,55 +983,122 @@ def city_page(c, lang, cities, meta):
     hre = {"ko": f"{SITE}/ko/{c['countrySlug']}/{c['slug']}/", "en": f"{SITE}/en/{c['countrySlug']}/{c['slug']}/", "x-default": f"{SITE}/en/{c['countrySlug']}/{c['slug']}/"}
     name = c["name"][lang == "en"]
     country = c["country"][lang == "en"]
-    title = (f"{name} 물가·택시비 2026 — 정상 가격과 바가지 기준" if lang == "ko"
+    ko = lang == "ko"
+    title = (f"{name} 물가·택시비 2026 — 정상 가격과 바가지 기준" if ko
              else f"{name} prices & taxi fares 2026 — what is normal, what is a scam")
-    top = sorted(c["items"], key=lambda i: (i.get("top", 9), -i["f"][1]))[:2]
-    desc = (f"{name} {len(c['items'])}개 품목 2026 시세. " + (f"{top[0]['n'][0]} {money(top[0],c,lang)}. " if top else "") + c["warn"][lang == "en"]) if lang == "ko" else (
-        f"{name} 2026 prices for {len(c['items'])} items. " + (f"{top[0]['n'][1]} {money(top[0],c,lang)}. " if top else "") + c["warn"][1])
+    hero = hero_of(c)
+    desc = (f"{name} {len(c['items'])}개 품목 2026 시세. "
+            + (f"{hero['n'][0]} {money(hero,c,lang)} ({won_range(hero,c,1 if lang=="en" else 0)}). " if hero else "")
+            + c["warn"][lang == "en"]) if ko else (
+        f"{name} 2026 prices for {len(c['items'])} items. "
+        + (f"{hero['n'][1]} {money(hero,c,lang)} ({won_range(hero,c,1 if lang=="en" else 0)}). " if hero else "")
+        + c["warn"][1])
+
+    def price_cell(it):
+        p = esc(money(it, c, lang))
+        w = esc(won_range(it, c, lang=="en"))
+        kind = price_kind(it)
+        if kind == "tout":
+            label = "호객이 부르는 값 — 정상 시세 아님" if ko else "tout price — not the normal price"
+            return (f'<span class="d-tout">{p}</span><br><span class="d-sub">{w}</span>'
+                    f'<br><span class="d-kind bad">⚠ {esc(label)}</span>')
+        if kind == "official":
+            label = "공식 정가" if ko else "official price"
+            return f'<b>{p}</b><br><span class="d-sub">{w}</span><br><span class="d-kind ok">✓ {esc(label)}</span>'
+        cau = f'{c["sym"]}{fmt(it["cau"], c["cur"])}'
+        rip = f'{c["sym"]}{fmt(it["rip"], c["cur"])}'
+        return (f'<b>{p}</b><br><span class="d-sub">{w}</span>'
+                f'<br><span class="d-kind">🟡 {esc(cau)} · 🔴 {esc(rip)}</span>')
 
     def rows(cat):
+        items = [i for i in c["items"] if i["c"] == cat]
+        if cat == "taxi":
+            items.sort(key=lambda i: (taxi_rank(i), i["f"][0], -i["f"][1]))
+        else:
+            items.sort(key=lambda i: (i.get("top", 9), -i["f"][1]))
         out = []
-        for i in c["items"]:
-            if i["c"] != cat: continue
-            badge = ' <span class="d-badge">⚠</span>' if i.get("scam") else ""
-            out.append(f'<tr><td><b>{esc(i["n"][lang=="en"])}</b>{badge}<br><span class="d-sub">{esc(i["s"][lang=="en"])}</span></td>'
-                       f'<td class="d-price">{esc(money(i,c,lang))}</td><td>{esc(i["tg"][lang=="en"])}</td></tr>')
+        for i in items:
+            sub = i["s"][lang == "en"]
+            # the venue label ("대중교통", "택시") is already the section heading
+            if sub in ("대중교통", "택시", "관광지", "투어·입장권", "상점·기념품", "Public transport", "Taxi", "At the sights", "Tour / ticket", "Shop / souvenir"):
+                sub = ""
+            unit = unit_of(i, c, lang == "en")
+            tip = tip_of(i, lang == "en")
+            nm = esc(i['n'][lang == 'en'])
+            extra = ('<br><span class="d-sub">' + esc(sub) + '</span>') if sub else ''
+            tipm = ('<span class="d-tipm">' + esc(tip) + '</span>') if tip else ''
+            out.append('<tr><td><b>' + nm + '</b>' + extra + tipm + '</td>'
+                       '<td class="d-price">' + price_cell(i) + '</td>'
+                       '<td class="d-unit">' + esc(unit) + '</td>'
+                       '<td class="d-tipcell">' + esc(tip) + '</td></tr>')
         return "".join(out)
 
     tables = ""
+    if ko:
+        tables += ('<section class="d-leg"><h2>3초 판정 기준</h2>'
+                   '<div class="d-lg"><span>🟢</span><div><b>정상 범위 안</b> = 정가, 그대로 내면 됩니다.</div></div>'
+                   '<div class="d-lg"><span>🟡</span><div><b>흥정선</b> = 상한을 넘었지만 협상 여지가 있습니다. 흥정선 아래면 정상의 1.5배 안팎.</div></div>'
+                   '<div class="d-lg"><span>🔴</span><div><b>바가지선</b> = 넘으면 바가지입니다. 아래 현지어 문장을 보여주세요.</div></div>'
+                   '<div class="d-lg"><span>✓</span><div><b>공식 정가</b> = 매표소·요금표에 적힌 한 가지 값(입장료·정찰제).</div></div>'
+                   '<div class="d-lg"><span>⚠</span><div><b>호객가</b> = 상인이 부르는 값이라 정상 시세가 아닙니다. 참고만 하세요.</div></div>'
+                   f'<p class="d-small">{FX_NOTE["ko"]}</p></section>')
+    else:
+        tables += ('<section class="d-leg"><h2>How the 3-step verdict works</h2>'
+                   '<div class="d-lg"><span>🟢</span><div><b>Inside the range</b> = fair, pay it.</div></div>'
+                   '<div class="d-lg"><span>🟡</span><div><b>Negotiable</b> = above the top of the range, with room to bargain.</div></div>'
+                   '<div class="d-lg"><span>🔴</span><div><b>Overcharging</b> = past the red line. Show the local phrase below.</div></div>'
+                   '<div class="d-lg"><span>✓</span><div><b>Official price</b> = a single listed price (tickets, fixed-price shops).</div></div>'
+                   '<div class="d-lg"><span>⚠</span><div><b>Tout price</b> = what a tout asks; not the normal price.</div></div>'
+                   f'<p class="d-small">{FX_NOTE["en"]}</p></section>')
     for cat in CATS:
         body = rows(cat)
-        if not body: continue
-        tables += f'<section class="d-sec"><h2>{CAT_LABEL[cat][lang=="en"]}</h2><table class="d-table"><thead><tr><th>{esc("품목" if lang=="ko" else "Item")}</th><th>{esc("정상 시세" if lang=="ko" else "Fair price")}</th><th>{esc("기준" if lang=="ko" else "Note")}</th></tr></thead><tbody>{body}</tbody></table></section>'
+        if not body:
+            continue
+        head = ("품목", "정상 시세", "단위", "핵심 팁") if ko else ("Item", "Fair price", "Unit", "Tip")
+        tables += (f'<section class="d-sec"><h2>{CAT_LABEL[cat][lang=="en"]}</h2>'
+                   f'<table class="d-table"><thead><tr><th>{head[0]}</th><th>{head[1]}</th><th>{head[2]}</th><th>{head[3]}</th></tr></thead>'
+                   f'<tbody>{body}</tbody></table></section>')
 
     methods = "".join(f'<li><b>{esc(m["t"][lang=="en"])}</b> — {esc(m["h"][lang=="en"])} → {esc(m["f"][lang=="en"])}</li>' for m in c["safety"]["methods"])
-    phrases = "".join(f'<div class="d-phrase"><div class="d-loc">{esc(p["loc"])}</div><div class="d-rom">{esc(p["rom"])}</div><div class="d-mean">{esc(p["ko" if lang=="ko" else "en"])}</div></div>' for p in c["phr"][:6])
+    phr_note = c.get("phr_note") or []
+    phrases = "".join(
+        f'<div class="d-phrase"><div class="d-loc">{esc(p["loc"])}</div>'
+        f'<div class="d-kr">{"한글 발음 · " + esc(p["kr"]) if (ko and p.get("kr")) else esc(p["rom"])}</div>'
+        f'<div class="d-mean">{esc(p["ko" if ko else "en"])}</div></div>'
+        for p in c["phr"][:6])
+    if phr_note:
+        phrases += f'<p class="d-small">{esc(phr_note[0 if ko else 1])}</p>'
     srcs = "".join(f'<li>{esc(s["t"])} ({esc(s["d"])}) <a href="{esc(s["u"])}" rel="nofollow noopener">{esc(s["u"].split("/")[2])}</a></li>' for s in c["src"])
     faqs = faq_for(c, lang)
     faq_html = "".join(f'<details class="d-faq"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faqs)
-    quick = top[0] if top else c["items"][0]
-    quick_txt = (f"{quick['n'][0]} 정상 시세는 {money(quick,c,'ko')}. {c['sym']}{fmt(quick['rip'],c['cur'])} 넘으면 바가지입니다."
-                 if lang == "ko" else
-                 f"A normal {quick['n'][1].lower()} is {money(quick,c,'en')}. Anything above {c['sym']}{fmt(quick['rip'],c['cur'])} is overcharging.")
+    quick = hero
+    if price_kind(quick) == "official":
+        quick_txt = (f"{quick['n'][0]} 공식 정가는 {money(quick,c,'ko')}({won_range(quick,c)}). 매표소·요금표 값 그대로입니다."
+                     if ko else f"{quick['n'][1]} is a fixed {money(quick,c,'en')} ({won_range(quick,c,1)}). That is the counter price.")
+    else:
+        quick_txt = (f"{quick['n'][0]} 정상 시세는 {money(quick,c,'ko')}({won_range(quick,c,1 if lang=="en" else 0)}). {c['sym']}{fmt(quick['cau'],c['cur'])} 넘으면 흥정, {c['sym']}{fmt(quick['rip'],c['cur'])} 넘으면 바가지입니다."
+                     if ko else
+                     f"A normal {quick['n'][1].lower()} is {money(quick,c,'en')} ({won_range(quick,c,1)}). Above {c['sym']}{fmt(quick['cau'],c['cur'])} it is negotiable; above {c['sym']}{fmt(quick['rip'],c['cur'])} it is overcharging.")
 
     others = [x for x in cities if x["slug"] != c["slug"] and x["region"] == c["region"]][:6]
     links = "".join(f'<a class="d-chip" href="{rel}{lang}/{x["countrySlug"]}/{x["slug"]}/">{esc(x["name"][lang=="en"])}</a>' for x in others)
-    cta = (f"{name} 전체 {len(c['items'])}개 품목 판정기로 보기" if lang == "ko" else f"Open the {name} price checker")
-    lang2 = "en" if lang == "ko" else "ko"
-    lang_label = "Read in English" if lang == "ko" else "한국어로 보기"
+    cta = (f"{name} 전체 {len(c['items'])}개 품목 판정기로 보기" if ko else f"Open the {name} price checker")
+    lang2 = "en" if ko else "ko"
+    lang_label = "Read in English" if ko else "한국어로 보기"
     body = f"""<main class="doc-main">
-<nav class="d-crumb"><a href="{rel}{lang}/">{"도시" if lang=='ko' else "Cities"}</a> / <a href="{rel}{lang}/">{esc(country)}</a> / <span>{esc(name)}</span></nav>
-<h1>{esc(name)} {esc("물가·택시비" if lang=="ko" else "prices & taxi fares")} 2026</h1>
+<nav class="d-crumb"><a href="{rel}{lang}/">{"도시" if ko else "Cities"}</a> / <a href="{rel}{lang}/">{esc(country)}</a> / <span>{esc(name)}</span></nav>
+<h1>{esc(name)} {esc("물가·택시비" if ko else "prices & taxi fares")} 2026</h1>
 <p class="d-quick"><b>{esc(quick_txt)}</b></p>
 <p class="d-warn">⚠️ {esc(c["warn"][lang=="en"])}</p>
 <p><a class="d-cta" href="{rel}#/{lang}/{c['slug']}">{esc(cta)} →</a> <a class="d-alt" href="{rel}{lang2}/{c['countrySlug']}/{c['slug']}/">{lang_label}</a></p>
 {tables}
-<section class="d-sec"><h2>{"현지어로 말하기" if lang=="ko" else "Say it in the local language"}</h2><div class="d-phrases">{phrases}</div></section>
-<section class="d-sec"><h2>{"조심할 수법" if lang=="ko" else "Scams to know"}</h2><p>{esc(c["safety"]["note"][lang=="en"])}</p><ul class="d-list">{methods}</ul></section>
-<section class="d-sec"><h2>{"자주 묻는 질문" if lang=="ko" else "FAQ"}</h2>{faq_html}</section>
-<section class="d-sec"><h2>{"출처·검증" if lang=="ko" else "Sources"}</h2><ul class="d-list">{srcs}</ul>
-<p class="d-small">{"가격은 2026년 관측값과 공식 요금표에서 나온 범위입니다. 현장에서 달라질 수 있습니다." if lang=="ko" else "Ranges come from 2026 observations and official tariffs. Prices on the ground can differ."}</p></section>
-<section class="d-sec"><h2>{"근처 도시" if lang=="ko" else "Nearby cities"}</h2><div class="d-chips">{links}</div></section>
+{guide_block(c, lang==1)}
+<section class="d-sec"><h2>{"현지어로 말하기" if ko else "Say it in the local language"}</h2><div class="d-phrases">{phrases}</div></section>
+<section class="d-sec"><h2>{"조심할 수법" if ko else "Scams to know"}</h2><p>{esc(c["safety"]["note"][lang=="en"])}</p><ul class="d-list">{methods}</ul></section>
+<section class="d-sec"><h2>{"자주 묻는 질문" if ko else "FAQ"}</h2>{faq_html}</section>
+<section class="d-sec"><h2>{"출처·검증" if ko else "Sources"}</h2><ul class="d-list">{srcs}</ul>
+<p class="d-small">{"가격은 2026년 공개 요금표·현지 물가 자료를 교차해 만든 범위입니다. 현장에서 달라질 수 있고, Numbeo 같은 크라우드 자료는 참고용으로만 씁니다." if ko else "Ranges cross-check official 2026 fares and published local price guides. Crowd data such as Numbeo is a reference only; prices on the ground can differ."}</p></section>
+<section class="d-sec"><h2>{"근처 도시" if ko else "Nearby cities"}</h2><div class="d-chips">{links}</div></section>
 </main>"""
 
     faq_json = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
@@ -869,11 +1111,11 @@ def city_page(c, lang, cities, meta):
     outdir = os.path.join(ROOT, path)
     os.makedirs(outdir, exist_ok=True)
     open(os.path.join(outdir, "index.html"), "w", encoding="utf-8").write(
-        page_shell(lang, title, desc, rel, canonical, body, jsonld, hre))
+        page_shell(lang, title, desc, rel, canonical, body, jsonld, hre, f"{SITE}/img/cities/{c['slug']}.jpg"))
     return path
 
 def lang_index(cities, lang):
-    rel = "../../"
+    rel = "../"
     name = "도시별 물가·바가지 지도" if lang == "ko" else "City price & scam map"
     cards = ""
     for c in cities:
@@ -892,12 +1134,12 @@ def lang_index(cities, lang):
 INFO = {
  "about": {
    "ko": ("소개", "ScamCheck는 여행지에서 불린 값이 정상인지 3초 안에 판정하는 도구입니다.", [
-     ("무엇을 하는가", "도시를 고르면 택시 구간, 과일·길거리 음식, 식당·카페, 마트 생필품, 기념품, 입장권·마사지까지 2026년 시세를 정상 범위와 바가지 기준으로 보여줍니다. 숫자를 넣으면 🟢 정가 / 🟡 흥정 / 🔴 바가지로 판정하고, 필요하면 현지어 문장을 크게 띄워 보여줄 수 있습니다."),
+     ("무엇을 하는가", "도시를 고르면 택시 구간, 과일·길거리 음식, 식당·카페, 기념품, 입장권·마사지까지 2026년 시세를 정상 범위와 바가지 기준으로 보여줍니다. 숫자를 넣으면 🟢 정가 / 🟡 흥정 / 🔴 바가지로 판정하고, 필요하면 현지어 문장을 크게 띄워 보여줄 수 있습니다."),
      ("왜 만들었나", "여행 정보는 넘치는데, 정작 공항 택시를 타기 직전이나 야시장에서 값을 부를 때 쓸 판단은 없습니다. ScamCheck는 그 순간에 필요한 숫자와 문장만 남깁니다."),
      ("어떻게 쓰나", "지도에서 도시를 누르고 품목을 누른 뒤, 상인이 부른 값을 입력하세요. 오프라인에서도 최근 본 도시는 열립니다."),
      ("연락", "worldlifepedia@gmail.com")]),
    "en": ("About", "ScamCheck tells you in three seconds whether the price you were quoted is normal.", [
-     ("What it does", "Pick a city and see 2026 price ranges for airport and city transport, fruit and street food, restaurants and cafes, convenience-store basics, souvenirs, tickets and massage, each with a fair range and an overcharge threshold. Type a quoted price and it answers fair, negotiable or overcharged, with a local-language line you can show the driver or vendor."),
+     ("What it does", "Pick a city and see 2026 price ranges for airport and city transport, fruit and street food, restaurants and cafes, souvenirs, tickets and massage, each with a fair range and an overcharge threshold. Type a quoted price and it answers fair, negotiable or overcharged, with a local-language line you can show the driver or vendor."),
      ("Why", "Travel advice is everywhere; the number you need at the taxi rank is not. ScamCheck keeps only that number and the sentence."),
      ("How to use", "Open the map, tap a city, tap an item, type the quoted price. Cities you opened stay available offline."),
      ("Contact", "worldlifepedia@gmail.com")])},
@@ -914,22 +1156,26 @@ INFO = {
      ("Deletion", "Clearing site data removes your reports and settings.")])},
  "methodology": {
    "ko": ("데이터 기준", "시세·판정 기준과 검증 방법.", [
-     ("범위", "모든 가격은 현지 통화 기준 정상 범위(하한–상한)입니다. 공식 요금표(공항·택시·입장권)와 2026년 현장 관측, 시장 물가 자료를 교차해 만들었습니다."),
-     ("판정", "정상 범위 안 = 🟢 정가. 상한을 넘고 ‘흥정 시작선’ 아래 = 🟡 네고 가능. 그 위 = 🔴 바가지. 품목마다 기준이 다릅니다."),
+     ("범위", "모든 가격은 현지 통화 기준 정상 범위(하한–상한)입니다. 2026년 공개 요금표(공항·택시·입장권)와 현지 물가 자료, 여행자 물가 글을 교차해 만들었습니다. 직접 현장 관측한 값이 아닙니다."),
+     ("판정", "정상 범위 안 = 🟢 정가. 상한을 넘고 ‘흥정 시작선’ 아래 = 🟡 네고 가능. 그 위 = 🔴 바가지. 흥정선·바가지선은 정상 상한에 배수(약 1.5·2.3배)를 적용한 참고값으로, 공식 기준이 아닙니다. 한 가지 값만 있는 입장료·정찰제 품목은 ✓ 공식 정가로 표시하고 흥정 판정을 하지 않습니다. 상인이 부르는 호객가는 ⚠로 따로 표시합니다."),
+     ("환산", "정적 페이지의 원화 값은 2026-11-30 기준 참고 환율로 계산합니다. 앱은 실시간 환율을 씁니다."),
      ("검증일", "도시 페이지와 앱 상세에 출처와 기준일을 표시합니다. 3개월 주기로 다시 확인합니다."),
      ("한계", "환율·물가·계절에 따라 달라집니다. 판정은 협상의 근거이지 법적 효력이 없습니다. 응급 상황에서는 현지 경찰·영사관에 연락하세요.")]),
    "en": ("Methodology", "How prices and verdicts are built.", [
-     ("Ranges", "Every price is a normal range in local currency. We cross-check official tariffs (airports, taxis, tickets), 2026 field reports and market price guides."),
-     ("Verdict", "Inside the range = fair. Above the top but below the bargaining line = negotiable. Above that = overcharged. Each item has its own thresholds."),
+     ("Ranges", "Every price is a normal range in local currency, built by cross-checking 2026 published tariffs (airports, taxis, tickets), local price guides and traveller price reports. These are not first-hand field measurements."),
+     ("Verdict", "Inside the range = fair. Above the top but below the bargaining line = negotiable. Above that = overcharged. A single listed price (tickets, fixed-price shops) is marked as the official price and gets no bargaining verdict; what a tout asks is marked separately."),
+     ("Conversion", "KRW figures on these pages use a reference rate as of 2026-11-30. The app converts with live rates."),
      ("Dates", "City pages and item details show the source and check date. We re-check every three months."),
      ("Limits", "Prices move with FX, inflation and season. A verdict is a bargaining reference, not a legal ruling. In an emergency contact local police or your embassy.")])},
  "affiliate": {
    "ko": ("제휴 고지", "제휴 링크와 수익에 관한 고지.", [
      ("아마존", "ScamCheck는 Amazon Associates 프로그램의 참여자이며, 자격을 갖춘 구매에서 수수료를 받습니다. 링크에는 rel=\"sponsored\"가 붙습니다."),
+     ("쿠팡", "쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 한국 사용자에게는 쿠팡 상품 링크가 표시됩니다."),
      ("독립성", "제휴 수수료는 가격 데이터와 판정에 영향을 주지 않습니다. 광고·제휴 업체의 가격을 정상가로 올리지 않습니다."),
      ("광고", "공항 호객·비공식 업체 광고는 받지 않습니다.")]),
    "en": ("Affiliate disclosure", "How affiliate links work here.", [
      ("Amazon", "As an Amazon Associate I earn from qualifying purchases. Affiliate links carry rel=\"sponsored\"."),
+     ("Coupang", "We take part in the Coupang Partners programme and may receive a commission; Korean readers see Coupang product links."),
      ("Independence", "Commissions never change our price data or verdicts. We do not mark a partner's price as the normal price."),
      ("Ads", "We do not take ads from airport touts or unlicensed operators.")])},
 }
@@ -938,13 +1184,39 @@ def info_pages(cities):
     for key, langs in INFO.items():
         for lang in LANGS:
             title, desc, secs = langs[lang]
-            rel = "../../../"
+            rel = "../../"
             body = f'<main class="doc-main"><h1>{esc(title)}</h1><p class="d-quick">{esc(desc)}</p>' + "".join(
                 f'<section class="d-sec"><h2>{esc(h)}</h2><p>{esc(p)}</p></section>' for h, p in secs) + "</main>"
             outdir = os.path.join(ROOT, lang, key)
             os.makedirs(outdir, exist_ok=True)
             open(os.path.join(outdir, "index.html"), "w", encoding="utf-8").write(
                 page_shell(lang, f"{title} — ScamCheck", desc, rel, f"{SITE}/{lang}/{key}/", body))
+
+def sync_index(cities, total):
+    """Keep the static shell's meta description in step with the real data count."""
+    p = os.path.join(ROOT, "index.html")
+    h = open(p, encoding="utf-8").read()
+    h = re.sub(r"\d+개 도시 [\d,]+개 품목", f"{len(cities)}개 도시 {total:,}개 품목", h)
+    open(p, "w", encoding="utf-8").write(h)
+
+
+def prune_stale(cities):
+    """Remove city folders from earlier slugs (danang, newyork, ...) so no stale page survives."""
+    keep = {f"{lang}/{c['countrySlug']}/{c['slug']}" for c in cities for lang in LANGS}
+    for lang in LANGS:
+        base = os.path.join(ROOT, lang)
+        if not os.path.isdir(base):
+            continue
+        for ctry in sorted(os.listdir(base)):
+            p = os.path.join(base, ctry)
+            if not os.path.isdir(p) or ctry in INFO:
+                continue
+            for city in sorted(os.listdir(p)):
+                q = os.path.join(p, city)
+                if os.path.isdir(q) and f"{lang}/{ctry}/{city}" not in keep:
+                    shutil.rmtree(q)
+                    print(f"pruned {lang}/{ctry}/{city}")
+
 
 def main():
     meta, cities = load()
@@ -964,6 +1236,7 @@ def main():
     for lang in LANGS:
         lang_index(cities, lang)
     info_pages(cities)
+    prune_stale(cities)
     # sitemap
     urls = [f"{SITE}/", f"{SITE}/en/", f"{SITE}/ko/"]
     for c in cities:
@@ -973,12 +1246,13 @@ def main():
         urls += [f"{SITE}/en/{key}/", f"{SITE}/ko/{key}/"]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
-        sm.append(f"<url><loc>{u}</loc><lastmod>2026-11-30</lastmod></url>")
+        sm.append(f"<url><loc>{u}</loc><lastmod>2026-12-01</lastmod></url>")
     sm.append("</urlset>")
     open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(sm))
     open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8").write(
         f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
     total = sum(len(c["items"]) for c in cities)
+    sync_index(cities, total)
     print(f"OK cities={len(cities)} items={total} pages={len(paths)}")
 
 if __name__ == "__main__":

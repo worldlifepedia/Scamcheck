@@ -1,0 +1,129 @@
+[
+ {
+  "t": [
+   "트램 28번 소매치기",
+   "Tram 28 pickpockets"
+  ],
+  "h": [
+   "만원 트램에서 가방을 연다",
+   "Crowded trams are the main pickpocket spot"
+  ],
+  "f": [
+   "가방 앞으로, 낮에 타기",
+   "Bag in front; ride by day"
+  ],
+  "gear": "sling"
+ },
+ {
+  "t": [
+   "쿠베르투·서비스료",
+   "Couvert and service"
+  ],
+  "h": [
+   "빵·올리브를 자동으로 놓고 5유로를 붙인다",
+   "Bread and olives placed unasked add €5"
+  ],
+  "f": [
+   "받지 않겠다고 말하기",
+   "Refuse the couvert"
+  ]
+ },
+ {
+  "t": [
+   "택시 미터",
+   "Taxi meter"
+  ],
+  "h": [
+   "공항에서 정액 40유로를 부른다",
+   "Flat €40 from the airport"
+  ],
+  "f": [
+   "메트로 1.85유로",
+   "Take the metro for €1.85"
+  ]
+ },
+ {
+  "t": [
+   "파두 입장료",
+   "Fado cover"
+  ],
+  "h": [
+   "1인 1음료 50유로를 요구한다",
+   "€50 per person with one drink"
+  ],
+  "f": [
+   "가격 확인 후 입장",
+   "Check the price before entering"
+  ]
+ },
+ {
+  "t": [
+   "ATM 수수료",
+   "ATM fee"
+  ],
+  "h": [
+   "관광지 ATM이 4유로 수수료",
+   "Tourist ATMs charge €4"
+  ],
+  "f": [
+   "은행 ATM",
+   "Use bank ATMs"
+  ]
+ },
+ {
+  "t": [
+   "신트라 투어 추가요금",
+   "Sintra tour add-ons"
+  ],
+  "h": [
+   "입장료를 현장에서 따로 부른다",
+   "Entry fees demanded on the day"
+  ],
+  "f": [
+   "포함 항목 확인",
+   "Confirm inclusions"
+  ]
+ },
+ {
+  "t": [
+   "베이루 알투 호객",
+   "Bairro Alto touts"
+  ],
+  "h": [
+   "클럽으로 끌고 가 병값을 부른다",
+   "Dragged into clubs with bottle bills"
+  ],
+  "f": [
+   "길에서 오는 제안 무시",
+   "Ignore street offers"
+  ]
+ },
+ {
+  "t": [
+   "가품 가죽",
+   "Fake leather"
+  ],
+  "h": [
+   "정품이라며 합성 가죽을 판다",
+   "Synthetic leather sold as real"
+  ],
+  "f": [
+   "전문점·브랜드 매장",
+   "Buy at specialists or brand shops"
+  ]
+ },
+ {
+  "t": [
+   "DCC 원화 결제",
+   "Dynamic currency conversion"
+  ],
+  "h": [
+   "카드 단말기가 원화 결제를 권한다",
+   "Home-currency checkout adds a markup"
+  ],
+  "f": [
+   "유로 결제",
+   "Choose euros"
+  ]
+ }
+]

@@ -1,0 +1,129 @@
+[
+ {
+  "t": [
+   "제트스키 파손 보상",
+   "Jet ski damage claim"
+  ],
+  "h": [
+   "이미 있던 흠집으로 3만~10만밧을 요구한다",
+   "Pre-existing damage billed at 30,000–100,000 baht"
+  ],
+  "f": [
+   "인수 전 사진·영상, 보험 가입",
+   "Film the jet ski on pickup and take insurance"
+  ]
+ },
+ {
+  "t": [
+   "방라 버킷·빌",
+   "Bangla bucket bill"
+  ],
+  "h": [
+   "버킷 값을 부풀리고 자릿세를 붙인다",
+   "Inflated buckets plus seat charges"
+  ],
+  "f": [
+   "가격판 확인, 영수증",
+   "Check the board and keep receipts"
+  ]
+ },
+ {
+  "t": [
+   "택시 정액",
+   "Taxi flat fare"
+  ],
+  "h": [
+   "공항·해변 구간을 3배로 부른다",
+   "Triple fares on airport and beach runs"
+  ],
+  "f": [
+   "그랩·공항 정액권",
+   "Use Grab or the airport fixed voucher"
+  ]
+ },
+ {
+  "t": [
+   "마사지 추가요금",
+   "Massage add-ons"
+  ],
+  "h": [
+   "오일·룸 값을 붙이고 팁을 요구한다",
+   "Oil and room fees plus a tip push"
+  ],
+  "f": [
+   "가격표 확인",
+   "Check the board"
+  ]
+ },
+ {
+  "t": [
+   "진주·보석 가품",
+   "Fake pearls and gems"
+  ],
+  "h": [
+   "양식 진주를 천연이라며 5배에 판다",
+   "Cultured pearls sold as natural at 5x"
+  ],
+  "f": [
+   "전문점·감정서",
+   "Buy at specialists with a certificate"
+  ]
+ },
+ {
+  "t": [
+   "섬투어 추가요금",
+   "Island tour add-ons"
+  ],
+  "h": [
+   "입장료·장비를 배에서 따로 받는다",
+   "Entry and gear charged on the boat"
+  ],
+  "f": [
+   "포함 항목 예약서 확인",
+   "Confirm inclusions in writing"
+  ]
+ },
+ {
+  "t": [
+   "스쿠터 담보",
+   "Scooter deposit"
+  ],
+  "h": [
+   "여권을 맡기고 흠집 보상을 요구한다",
+   "Keeps the passport and invents damage"
+  ],
+  "f": [
+   "보증금·사본, 사진",
+   "Cash deposit and photos"
+  ],
+  "gear": "belt"
+ },
+ {
+  "t": [
+   "ATM 수수료",
+   "ATM fee"
+  ],
+  "h": [
+   "220밧 수수료에 환율까지 불리하다",
+   "220 baht fee on top of a poor rate"
+  ],
+  "f": [
+   "은행 ATM, 큰 금액 한 번에",
+   "Use bank ATMs and withdraw once"
+  ]
+ },
+ {
+  "t": [
+   "노점 가격 미표시",
+   "Unmarked stall"
+  ],
+  "h": [
+   "값을 안 쓰고 관광객에게 2배",
+   "No prices, double for tourists"
+  ],
+  "f": [
+   "값 먼저 묻기",
+   "Ask first"
+  ]
+ }
+]

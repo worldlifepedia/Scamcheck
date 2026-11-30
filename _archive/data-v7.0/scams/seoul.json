@@ -1,0 +1,128 @@
+[
+ {
+  "t": [
+   "택시 승차거부·우회",
+   "Taxi refusal and detour"
+  ],
+  "h": [
+   "심야에 짧은 거리를 거부하거나 먼 길로 간다",
+   "Short late-night rides refused or detoured"
+  ],
+  "f": [
+   "카카오T 호출, 내비 확인",
+   "Hail with Kakao T and watch the nav"
+  ]
+ },
+ {
+  "t": [
+   "심야 할증 중복",
+   "Repeated night surcharge"
+  ],
+  "h": [
+   "22시 이후 할증을 여러 번 붙인다",
+   "Adds the late surcharge more than once"
+  ],
+  "f": [
+   "앱 결제, 영수증 확인",
+   "Pay in the app and check the receipt"
+  ]
+ },
+ {
+  "t": [
+   "명동 화장품 가품",
+   "Myeongdong fake cosmetics"
+  ],
+  "h": [
+   "정품 매장처럼 보이는 노점이 가품을 판다",
+   "Stalls that look official sell fakes"
+  ],
+  "f": [
+   "브랜드 공식 매장·백화점",
+   "Buy at brand stores or department stores"
+  ]
+ },
+ {
+  "t": [
+   "노점 가격 미표시",
+   "Unmarked stall"
+  ],
+  "h": [
+   "값을 안 쓰고 외국인에게 2배를 부른다",
+   "No prices, double for foreigners"
+  ],
+  "f": [
+   "값 먼저 묻기",
+   "Ask the price first"
+  ]
+ },
+ {
+  "t": [
+   "이태원 클럽 병값",
+   "Itaewon club bottles"
+  ],
+  "h": [
+   "병을 '서비스'라며 열고 50만 원을 청구한다",
+   "A 'free' bottle opened then billed KRW 500,000"
+  ],
+  "f": [
+   "열기 전 가격 확인",
+   "Confirm the price before it is opened"
+  ]
+ },
+ {
+  "t": [
+   "관광지 사진 요금",
+   "Photo fee"
+  ],
+  "h": [
+   "한복·전통 의상 사진 후 요금을 요구한다",
+   "Charges after a hanbok photo"
+  ],
+  "f": [
+   "찍기 전에 값 확인",
+   "Agree before the photo"
+  ]
+ },
+ {
+  "t": [
+   "환전 수수료",
+   "Exchange commission"
+  ],
+  "h": [
+   "공항 환전이 3~5% 손해",
+   "Airport exchange costs 3–5%"
+  ],
+  "f": [
+   "시내 은행·카드",
+   "Use banks in town or pay by card"
+  ]
+ },
+ {
+  "t": [
+   "카드 수수료",
+   "Card surcharge"
+  ],
+  "h": [
+   "소규모 상점이 카드에 10%를 붙인다",
+   "Small shops add 10% for cards"
+  ],
+  "f": [
+   "현금 준비, 수수료 고지 요구",
+   "Carry cash and ask about the fee"
+  ]
+ },
+ {
+  "t": [
+   "사찰 기부금",
+   "Temple donation"
+  ],
+  "h": [
+   "안내해 준다며 고액 기부를 요구한다",
+   "A guide pushes a large donation"
+  ],
+  "f": [
+   "기부는 자율",
+   "Donations are optional"
+  ]
+ }
+]

@@ -1,0 +1,227 @@
+{
+ "stay": [
+  [
+   "에이샴플레: 가우디 명소·쇼핑·지하철 편리, 초행자 최적",
+   "Eixample: Gaudí sights, shopping and metro — best first trip"
+  ],
+  [
+   "그라시아·산트 안토니: 로컬 바·광장, 밤에도 비교적 안전",
+   "Gràcia and Sant Antoni: local bars and squares, relatively safe at night"
+  ],
+  [
+   "라발·람블라스 남쪽은 밤 소매치기·호객 많음 — 숙소 비추천",
+   "Raval and lower La Rambla have pickpockets and touts at night — avoid staying there"
+  ]
+ ],
+ "night": [
+  [
+   "엘 보른·바르셀로네타 바 거리, 1잔 4~8유로",
+   "El Born and Barceloneta bars, €4–8 a glass"
+  ],
+  [
+   "몬주익 분수쇼(목~일 21:00 전후, 무료), 시즌 확인",
+   "Montjuïc fountain show Thu–Sun around 21:00, free in season"
+  ],
+  [
+   "람블라스에서 길에서 파는 맥주·공연은 바가지 — 가게에서",
+   "Street-sold beer and shows on La Rambla are overpriced; buy inside"
+  ]
+ ],
+ "shop": [
+  [
+   "파세이그 데 그라시아·엘 코르트 잉글레스: 정가·면세",
+   "Passeig de Gràcia and El Corte Inglés for full price and tax refunds"
+  ],
+  [
+   "아울렛: 라 로카 빌리지 — 셔틀 왕복 약 20유로(40분), 또는 FGC+R6 기차",
+   "La Roca Village: shuttle about €20 return (40 min), or FGC plus R6 train"
+  ],
+  [
+   "보케리아 시장은 관광객 가격 — 현지인은 산트 안토니 시장",
+   "La Boqueria is tourist-priced; locals use Sant Antoni market"
+  ]
+ ],
+ "sale": [
+  [
+   "레바하스: 1~2월·7~8월 (스페인 전국 정기 세일)",
+   "Rebaixas: January–February and July–August nationwide"
+  ],
+  [
+   "1월 첫 주·7월 1일이 재고 가장 많음",
+   "The first week of January and 1 July have the best stock"
+  ]
+ ],
+ "practical": [
+  {
+   "ico": "📶",
+   "t": [
+    "유심·eSIM",
+    "SIM / eSIM"
+   ],
+   "b": [
+    "공항 유심 15~25유로, eSIM 사전 설치 가능",
+    "Airport SIM €15–25; eSIM also works"
+   ],
+   "link": "airalo"
+  },
+  {
+   "ico": "🎟️",
+   "t": [
+    "사그라다·구엘",
+    "Sagrada and Güell"
+   ],
+   "b": [
+    "사그라다 26유로, 구엘 공원 18유로 — 공식 사이트 날짜 지정. 당일 매표는 매진",
+    "Sagrada €26, Park Güell €18 — dated official tickets; same-day often sells out"
+   ],
+   "link": "se3"
+  },
+  {
+   "ico": "🚌",
+   "t": [
+    "공항→시내",
+    "Airport to city"
+   ],
+   "b": [
+    "에어로버스 7.25유로(35분), T-casual 10회 12유로. 택시 25~40유로",
+    "Aerobús €7.25 (35 min), T-casual 10 rides €12, taxi €25–40"
+   ]
+  },
+  {
+   "ico": "💵",
+   "t": [
+    "소매치기 대비",
+    "Pickpockets"
+   ],
+   "b": [
+    "람블라스·지하철·해변에서 가방 앞으로, 폰은 테이블 위에 두지 않기",
+    "On La Rambla, the metro and the beach keep bags in front and phones off tables"
+   ]
+  },
+  {
+   "ico": "⏰",
+   "t": [
+    "영업시간 함정",
+    "Hours that catch you"
+   ],
+   "b": [
+    "점심 14~17시 상점 휴무, 저녁은 21시 이후. 일요일 대부분 휴무",
+    "Shops close 14:00–17:00 and dinner starts after 21:00; most close Sundays"
+   ]
+  }
+ ],
+ "prep": [
+  [
+   "솅겐 무비자 90일(180일 중), 여권 잔여 3개월 이상. ETIAS는 2026-12 기준 미시행 — 지금 돈 받는 사이트는 사기.",
+   "Schengen visa-free 90 days in any 180, passport valid 3 months beyond stay. ETIAS is not operating as of Dec 2026 — any site charging now is a scam."
+  ],
+  [
+   "EES 생체등록(지문·얼굴)이 2026-04부터 전면 시행 — 첫 입국 때 줄이 길어질 수 있습니다. 사전 신청은 없습니다.",
+   "EES biometric registration (fingerprints, face) has been fully live since April 2026 — expect slower first entry. There is no pre-registration."
+  ],
+  [
+   "220V, C/F형. 지중해성 기후로 7~8월 35℃+, 겨울 10℃ 내외. 낮잠(시에스타) 시간대에 상점이 닫습니다.",
+   "220V type C/F. Mediterranean: 35°C+ in July–August, around 10°C in winter. Shops close for the afternoon siesta."
+  ],
+  [
+   "소매치기가 유럽 최다 수준 — 지하철·람블라스·관광지에서 가방 앞으로. 여권 사본을 따로 보관.",
+   "Pickpocketing is among Europe's worst — bag in front on the metro and Las Ramblas; keep a passport copy separate."
+  ]
+ ],
+ "emergency": [
+  [
+   "통합 긴급 112(영어 가능). 관광지 도난 신고는 경찰서 또는 온라인 denuncia.",
+   "Unified emergency 112 (English spoken); report theft at a police station or online denuncia."
+  ],
+  [
+   "영사콜센터 +82-2-3210-0404, 주스페인 한국대사관(마드리드)·바르셀로나 분관.",
+   "Consular Call Center +82-2-3210-0404; Korean Embassy in Madrid with a Barcelona office."
+  ],
+  [
+   "바르셀로나 Hospital Clínic·Hospital del Mar — 외국인 응급 진료.",
+   "Hospital Clínic and Hospital del Mar in Barcelona treat foreigners in emergency."
+  ]
+ ],
+ "depart": [
+  [
+   "VAT(IVA) 21% 환급: 매장 최소 구매액(브랜드별 상이, 대개 90유로 선) 이상, 여권 제시, 3개월 내 반출. 공항 DIVA 키오스크에서 전자 확인.",
+   "21% IVA refund: store minimum (often around €90) with passport, goods out within 3 months; validate at the airport DIVA kiosk."
+  ],
+  [
+   "키오스크 통과 후 환급 창구에서 현금/카드 수령. 물품은 위탁 전에 제시해야 합니다.",
+   "After the kiosk, collect cash or card refund at the desk; show goods before checking bags."
+  ],
+  [
+   "공항 3시간 전. 바르셀로나 엘 프랫은 보안 대기가 길어 2시간 30분 이상 잡으세요.",
+   "Arrive 3 hours early; El Prat security queues are long — allow 2.5 hours minimum."
+  ],
+  [
+   "한국 반입 면세 US$800·주류 2L·담배 200개비. 하몽·치즈는 검역 신고 대상(육류 반입 금지).",
+   "Korea: US$800 duty-free, 2 L alcohol, 200 cigarettes. Ham and cheese are quarantine items — meat cannot enter."
+  ]
+ ],
+ "arrive": [
+  [
+   "BCN: 에어로버스 7.25유로(35분, 24시간), R2 기차 4.6유로, 택시 35~45유로.",
+   "BCN: Aerobús €7.25 (35 min, 24h), R2 train €4.6, taxi €35–45."
+  ],
+  [
+   "심야는 N17·N18 야간버스. 택시는 공식 승차장만.",
+   "At night use N17/N18 buses; take taxis only from official ranks."
+  ],
+  [
+   "eSIM 또는 공항 SIM(15~30유로). T-casual 10회권 12.55유로가 가장 실용적.",
+   "Use an eSIM or airport SIM (€15–30); the T-casual 10-ride card at €12.55 is the practical choice."
+  ],
+  [
+   "람블라스·지하철 소매치기 최다 — 가방 앞으로, 여권 사본 분리 보관.",
+   "Las Ramblas and the metro are pickpocket hotspots — bag in front, passport copy stored separately."
+  ]
+ ],
+ "eat": [
+  [
+   "보케리아 시장은 관광가 — 산트 안토니 시장이나 메르카도나 마트가 반값. 하몽 100g 12유로 vs 6유로.",
+   "La Boqueria is tourist-priced; Sant Antoni market or Mercadona is half — jamón €12 per 100 g versus €6."
+  ],
+  [
+   "한 끼는 메누 델 디아(점심 코스) 12~16유로. 그라시아·보른 지구가 관광지의 30% 쌉니다.",
+   "A meal is the menú del día at €12–16; Gràcia and El Born are 30% under tourist strips."
+  ],
+  [
+   "체인 판단: 100 몬타디토스 1~2유로 핀초, 맥도날드보다 나음. 관광지 빠에야 20유로는 대개 냉동.",
+   "Chains: 100 Montaditos pinchos at €1–2 beat fast food; €20 paella on the Ramblas is usually frozen."
+  ],
+  [
+   "아침은 커피 콘 레체 2유로 + 토스트. 바에서 서서 마시면 20~30% 쌉니다.",
+   "Breakfast: café con leche €2 plus toast; standing at the bar saves 20–30%."
+  ]
+ ],
+ "photo": [
+  [
+   "벙커스 델 카르멜(시민 전쟁 방공호 터)은 무료 — 일몰 30분 전, 시 전체 파노라마.",
+   "Bunkers del Carmel is free — arrive 30 minutes before sunset for the whole-city panorama."
+  ],
+  [
+   "사그라다 파밀리아는 온라인 필수(26유로). 구엘공원 10유로, 무료 구역에서도 사진 가능.",
+   "Sagrada Família requires online booking (€26); Park Güell is €10 and the free zone still photographs well."
+  ],
+  [
+   "야경은 MNAC 계단(무료) 또는 바르셀로네타 해변. 20~21시가 최적.",
+   "Night views from the MNAC steps (free) or Barceloneta beach, best 20:00–21:00."
+  ]
+ ],
+ "plan": [
+  [
+   "반나절: 고딕지구 → 보른 → 바르셀로네타 해변. 4시간 도보.",
+   "Half day: Gothic Quarter → El Born → Barceloneta beach, four hours on foot."
+  ],
+  [
+   "하루: 오전 사그라다 → 오후 구엘공원 → 저녁 그라시아 타파스. 지하철 L2·L3.",
+   "Full day: Sagrada Família → Park Güell → Gràcia tapas at night on lines L2/L3."
+  ],
+  [
+   "비 오는 날: 카사 바트요·카사 밀라(각 25~35유로), 피카소 미술관(12유로).",
+   "Rainy day: Casa Batlló and Casa Milà (€25–35 each), or the Picasso Museum (€12)."
+  ]
+ ]
+}
