@@ -1264,7 +1264,7 @@
     // Vendor-facing: one number in the local phrase, then what it means.
     const cat = it ? it.c : "gift";
     const LR = offer_phr[city.slug] || city.offer || {};
-    const local = (LR[cat] || LR.gift || "%s").replace("%s", amtTxt);
+    const local = (LR[cat] || (city.offer && city.offer.loc) || "%s").replace("%s", amtTxt);
     return local;
   }
   const offer_phr = {
