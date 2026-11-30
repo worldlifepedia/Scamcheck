@@ -767,6 +767,7 @@
       ${isNew ? `<label class="fld"><span>${t("newItemName")}</span><input id="rName" type="text" placeholder="${state.lang === "ko" ? "예: 코코넛 아이스크림" : "e.g. coconut ice cream"}"></label>
       <div class="fld"><span>${t("newItemCat")}</span><div class="chips" id="rCat">${CATS.map((c, i) => `<button class="chip${i === 0 ? " on" : ""}" data-cat="${c}">${CAT_META[c].emoji} ${esc(catLabel(c))}</button>`).join("")}</div></div>` : ""}
       <label class="fld"><span>${t("reportPrice")} (${city.cur})</span><div class="price-in"><b>${city.sym}</b><input id="rPrice" type="text" inputmode="decimal" placeholder="0"><em id="rHome"></em></div></label>
+      <p class="rep-warn" id="rWarn" hidden></p>
       <div class="fld"><span>${t("place")}</span><div class="chips" id="rPlace">${Object.keys(t("places")).map((p, i) => `<button class="chip${i === 0 ? " on" : ""}" data-place="${p}">${esc(t("places")[p])}</button>`).join("")}</div></div>
       <label class="fld"><span>${t("placeName")}</span><input id="rPlaceName" type="text" placeholder="${state.lang === "ko" ? "예: 아속역 앞" : "e.g. outside Asok station"}"></label>
       <div class="fld"><span>${t("unit")}</span><div class="chips" id="rUnit">${units.map((u, i) => `<button class="chip${i === 0 ? " on" : ""}" data-unit="${esc(u)}">${esc(u)}</button>`).join("")}</div></div>
@@ -786,9 +787,21 @@
     if (isNew) pick("rCat", "cat", "cat");
     pick("rPlace", "place", "place"); pick("rUnit", "unit", "unit"); pick("rTag", "tag", "tag");
     const price = $("#rPrice");
+    const warnBox = $("#rWarn");
+    const WARN_TXT = state.lang === "ko"
+      ? "⚠️ 시세와 차이가 커서 ‘검증 대기(Unverified)’로만 기록됩니다. 중앙값·공식 시세에는 반영되지 않습니다."
+      : "⚠️ Far from the normal range. This is saved as Unverified only and never counted in the median or the official range.";
+    const updateWarn = () => {
+      if (!warnBox) return;
+      const v = parseFloat(price.value.replace(/[^0-9.]/g, ""));
+      const off = !isNew && isFinite(v) && v > 0 && (v < it.f[0] * 0.4 || v > it.f[1] * 3.5);
+      if (off) { warnBox.textContent = WARN_TXT; warnBox.hidden = false; }
+      else { warnBox.hidden = true; }
+    };
     price.addEventListener("input", () => {
       const v = parseFloat(price.value.replace(/[^0-9.]/g, ""));
       $("#rHome").textContent = isFinite(v) && v > 0 && homeC().cur !== city.cur ? homeAmt(v, city.cur) : "";
+      updateWarn();
     });
     $("#sheetBody").querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
     $("#rSubmit").onclick = () => {
@@ -913,7 +926,7 @@
     q = (q || "").trim().toLowerCase();
     let rows = state.search || [];
     if (q) rows = rows.filter(r => (r.n[0] + " " + r.n[1] + " " + r.s[0] + " " + r.s[1]).toLowerCase().includes(q));
-    if (!q) rows = rows.filter(r => ["bangkok", "danang", "tokyo", "fukuoka", "nhatrang"].includes(r.c)).slice(0, 14);
+    if (!q) rows = rows.filter(r => ["bangkok", "da-nang", "nha-trang", "tokyo", "osaka", "fukuoka", "taipei"].includes(r.c)).slice(0, 14);
     const seen = new Set(); const out = [];
     for (const r of rows) { const k = r.c + r.i; if (seen.has(k)) continue; seen.add(k); out.push(r); if (out.length >= 40) break; }
     if (!out.length) { box.innerHTML = `<div class="empty">${t("noResult")}</div>`; return; }

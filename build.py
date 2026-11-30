@@ -112,6 +112,17 @@ def merge_std(c, std, prices):
         })
     return c
 
+# Popularity order inside each region (Korean travellers' demand, then item count).
+# Keeps Bangkok/Da Nang/Tokyo above alphabetical neighbours such as Bali or Delhi.
+POP = [
+    "bangkok", "da-nang", "nha-trang", "tokyo", "osaka", "fukuoka", "taipei", "hanoi", "ho-chi-minh",
+    "singapore", "bali", "delhi", "phuket", "seoul",
+    "paris", "barcelona", "london", "rome", "amsterdam", "prague", "lisbon", "budapest", "istanbul",
+    "dubai", "marrakech", "cairo", "new-york", "cancun",
+]
+POP_RANK = {s: i for i, s in enumerate(POP)}
+
+
 def load():
     meta = json.load(open(os.path.join(DATA, "meta.json"), encoding="utf-8"))
     std = json.load(open(os.path.join(DATA, "std.json"), encoding="utf-8"))
@@ -120,9 +131,9 @@ def load():
     for p in sorted(glob.glob(os.path.join(DATA, "cities", "*.json"))):
         c = merge_derived(merge_std(json.load(open(p, encoding="utf-8")), std, prices), prices)
         cities.append(c)
-    # region order: asia, europe, mena, americas
+    # region order: asia, europe, mena, americas; then popularity, then item count
     order = {"asia": 0, "europe": 1, "mena": 2, "americas": 3}
-    cities.sort(key=lambda c: (order.get(c["region"], 9), c["name"][1]))
+    cities.sort(key=lambda c: (order.get(c["region"], 9), POP_RANK.get(c["slug"], 999), -len(c["items"]), c["name"][1]))
     seen = set()
     for c in cities:
         if c["slug"] in seen: die("dup city " + c["slug"])
