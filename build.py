@@ -796,34 +796,53 @@ def page_shell(lang, title, desc, rel, canonical, body, jsonld="", hreflang=None
 </body></html>"""
 
 # ---- v7.1 static page helpers -------------------------------------------
-# Approximate KRW rates for the SEO landing pages. The app converts with live
-# FX; these pages are static, so they carry a dated reference rate and say so.
-KRW_PER = {
-    "KRW": 1, "JPY": 9.1, "THB": 42, "VND": 0.054, "IDR": 0.086, "TWD": 43,
-    "SGD": 1_070, "USD": 1_380, "EUR": 1_600, "GBP": 1_850, "AED": 376,
-    "MAD": 150, "TRY": 33, "MXN": 75, "EGP": 28, "INR": 16, "CZK": 66, "HUF": 4.2,
+# Reference rates for the SEO landing pages. The app converts with live FX; these
+# pages are static, so they carry a dated rate and say so. The Korean pages quote
+# KRW, the English pages quote USD — a reader arriving from Google is not being
+# asked to convert won in their head.
+FX_REF = {  # local currency units per 1 USD, 2026-12-01
+    "USD": 1, "KRW": 1334.28, "JPY": 159.54, "THB": 33.921, "VND": 25828.8,
+    "IDR": 18342, "TWD": 32.965, "SGD": 1.2907, "HKD": 7.8286, "EUR": 0.9143,
+    "GBP": 0.7634, "AED": 3.6725, "MAD": 9.92, "TRY": 50.794, "MXN": 19.634,
+    "EGP": 48.2, "INR": 93.155, "CZK": 22.3206, "HUF": 352.4, "CAD": 1.4251,
+    "AUD": 1.5048, "NZD": 1.8301, "CHF": 0.8365, "SEK": 10.2616, "NOK": 9.8007,
+    "PLN": 4.0847, "CNY": 6.6639, "SAR": 3.75, "BRL": 5.5428, "PHP": 63.802,
+    "MYR": 4.1222, "CLP": 947.0, "PYG": 7350.0,
 }
-FX_NOTE = {"ko": "원화 환산은 2026-11-30 기준 참고 환율입니다. 실제 결제 금액은 카드사 환율에 따라 다릅니다.",
-           "en": "KRW figures use a reference rate as of 2026-11-30; card rates differ."}
+FX_DATE = "2026-12-01"
+FX_NOTE = {"ko": f"원화 환산은 {FX_DATE} 기준 참고 환율입니다. 실제 결제 금액은 카드사 환율에 따라 다릅니다.",
+           "en": f"Dollar figures use a reference rate as of {FX_DATE}; your card rate will differ."}
 
 
 def won(v, cur):
-    r = float(v) * KRW_PER.get(cur, 1)
+    r = float(v) / FX_REF.get(cur, 1) * FX_REF["KRW"]
     if r >= 100000:
         return int(round(r / 1000.0) * 1000)
-    if r >= 10000:
-        return int(round(r / 100.0) * 100)
     if r >= 1000:
-        return int(round(r / 10.0) * 10)
-    return int(round(r))
+        return int(round(r / 100.0) * 100)
+    return int(round(r / 10.0) * 10)
 
 
-def won_range(it, c, lang=0):
+def usd_txt(v, dec=None):
+    if dec is None:
+        dec = 2 if v < 10 else (1 if v < 100 else 0)
+    t = f"{v:,.{dec}f}" if dec else f"{v:,.0f}"
+    if "." in t:
+        t = t.rstrip("0").rstrip(".")
+    return "$" + t
+
+
+def ref_range(it, c, lang=0):
+    """What this range is in the reader's money: 원 on Korean pages, $ on English ones."""
     if it["f"][0] <= 0:
         return ""
+    if lang:
+        rate = FX_REF.get(c["cur"], 1)
+        a, b = float(it["f"][0]) / rate, float(it["f"][1]) / rate
+        # both ends share one precision, so a range never reads "$7.37–11.8"
+        dec = 2 if b < 10 else (1 if b < 100 else 0)
+        return f"≈ {usd_txt(a, dec)}" if a == b else f"≈ {usd_txt(a, dec)}–{usd_txt(b, dec).lstrip('$')}"
     a, b = won(it["f"][0], c["cur"]), won(it["f"][1], c["cur"])
-    if lang == 1:
-        return f"≈ ₩{a:,}" if a == b else f"≈ ₩{a:,}–{b:,}"
     return f"약 {a:,}원" if a == b else f"약 {a:,}~{b:,}원"
 
 
@@ -949,7 +968,17 @@ def sentence(txt):
         return t
     if re.search(r"(다|요|까|죠|세요|습니다|합니다|십시오)$", t):
         return t + "."
-    return "팁: " + t + "."
+    if re.search(r"[가-힣]", t):
+        return "팁: " + t + "."
+    return "Tip: " + t + "."
+
+
+def plain_name(s):
+    """A product name that reads inside an English sentence (no arrows or slashes)."""
+    t = re.sub(r"\s*→\s*", " to ", s or "")
+    t = re.sub(r"\s*/\s*", " or ", t)
+    t = re.sub(r"\s+", " ", t).strip()
+    return t
 
 
 def faq_for(c, lang):
@@ -965,27 +994,27 @@ def faq_for(c, lang):
         if ko:
             head = f"{t['n'][0]} 정상 요금은 얼마인가요?"
             if kind == "official":
-                body = f"{t['n'][0]}은 공식 정가 {money(t,c,'ko')}({won_range(t,c,1 if lang=="en" else 0)})입니다. {sentence(tip_of(t,0))}"
+                body = f"{t['n'][0]}은 공식 정가 {money(t,c,'ko')}({ref_range(t,c,1 if lang=="en" else 0)})입니다. {sentence(tip_of(t,0))}"
             else:
-                body = (f"{t['n'][0]}의 정상 범위는 {money(t,c,'ko')}({won_range(t,c,1 if lang=="en" else 0)})입니다. "
+                body = (f"{t['n'][0]}의 정상 범위는 {money(t,c,'ko')}({ref_range(t,c,1 if lang=="en" else 0)})입니다. "
                         f"🟡 흥정선 {c['sym']}{fmt(t['cau'],c['cur'])}, 🔴 바가지선 {c['sym']}{fmt(t['rip'],c['cur'])}을 기준으로 보세요. {sentence(tip_of(t,0))}")
         else:
-            head = f"How much is {t['n'][1].lower()} in {c['name'][1]}?"
+            head = f"{plain_name(t['n'][1])} — what is a fair price in {c['name'][1]}?"
             if kind == "official":
-                body = f"{t['n'][1]}: official price {money(t,c,'en')} ({won_range(t,c,1 if lang=="en" else 0)}). {sentence(tip_of(t,1))}"
+                body = f"It is a fixed {money(t,c,'en')} ({ref_range(t,c,1)}). {sentence(tip_of(t,1))}"
             else:
-                body = (f"{t['n'][1]}: normal range {money(t,c,'en')} ({won_range(t,c,1 if lang=="en" else 0)}). "
-                        f"Above {c['sym']}{fmt(t['cau'],c['cur'])} it is negotiable; above {c['sym']}{fmt(t['rip'],c['cur'])} it is overcharging. {sentence(tip_of(t,1))}")
+                body = (f"A fair range is {money(t,c,'en')} ({ref_range(t,c,1)}). "
+                        f"Above {c['sym']}{fmt(t['cau'],c['cur'])} ask for less; above {c['sym']}{fmt(t['rip'],c['cur'])} it is overcharging. {sentence(tip_of(t,1))}")
         q.append((head, body.strip()))
     if food:
         if ko:
-            body = (f"{food['n'][0]} — 정상 범위는 {money(food,c,'ko')}({won_range(food,c,1 if lang=="en" else 0)})입니다. "
+            body = (f"{food['n'][0]} — 정상 범위는 {money(food,c,'ko')}({ref_range(food,c,1 if lang=="en" else 0)})입니다. "
                     f"{c['sym']}{fmt(food['rip'],c['cur'])}을 넘으면 관광객 가격입니다. {sentence(tip_of(food,0))}")
             q.append((f"{food['n'][0]} 얼마예요?", body.strip()))
         else:
-            body = (f"{food['n'][1]}: normal range {money(food,c,'en')} ({won_range(food,c,1 if lang=="en" else 0)}). "
+            body = (f"A fair range is {money(food,c,'en')} ({ref_range(food,c,1)}). "
                     f"Above {c['sym']}{fmt(food['rip'],c['cur'])} is tourist pricing. {sentence(tip_of(food,1))}")
-            q.append((f"How much is {food['n'][1].lower()}?", body.strip()))
+            q.append((f"{plain_name(food['n'][1])} — what is a fair price?", body.strip()))
     g = c.get("guide") or {}
     if ko:
         cash = (g.get("cash") or ["", ""])[0]
@@ -1076,18 +1105,18 @@ def city_page(c, lang, cities, meta):
     country = c["country"][lang == "en"]
     ko = lang == "ko"
     title = (f"{name} 물가·택시비 2026 — 정상 가격과 바가지 기준" if ko
-             else f"{name} prices & taxi fares 2026 — what is normal, what is a scam")
+             else f"{name} Fair Prices & Tourist Scams (2026)")
     hero = hero_of(c)
     desc = (f"{name} {len(c['items'])}개 품목 2026 시세. "
-            + (f"{hero['n'][0]} {money(hero,c,lang)} ({won_range(hero,c,1 if lang=="en" else 0)}). " if hero else "")
+            + (f"{hero['n'][0]} {money(hero,c,lang)} ({ref_range(hero,c,False)}). " if hero else "")
             + c["warn"][lang == "en"]) if ko else (
-        f"{name} 2026 prices for {len(c['items'])} items. "
-        + (f"{hero['n'][1]} {money(hero,c,lang)} ({won_range(hero,c,1 if lang=="en" else 0)}). " if hero else "")
-        + c["warn"][1])
+        f"What things really cost in {name} in 2026: {len(c['items'])} fair-price ranges"
+        + (f", airport transfer {money(hero,c,lang)} ({ref_range(hero,c,True)})" if hero else "")
+        + ". Overcharge thresholds and the scams to expect.")
 
     def price_cell(it):
         p = esc(money(it, c, lang))
-        w = esc(won_range(it, c, lang=="en"))
+        w = esc(ref_range(it, c, lang=="en"))
         kind = price_kind(it)
         if kind == "tout":
             label = "호객이 부르는 값 — 정상 시세 아님" if ko else "tout price — not the normal price"
@@ -1170,12 +1199,12 @@ def city_page(c, lang, cities, meta):
     faq_html = "".join(f'<details class="d-faq"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faqs)
     quick = hero
     if price_kind(quick) == "official":
-        quick_txt = (f"{quick['n'][0]} 공식 정가는 {money(quick,c,'ko')}({won_range(quick,c)}). 매표소·요금표 값 그대로입니다."
-                     if ko else f"{quick['n'][1]} is a fixed {money(quick,c,'en')} ({won_range(quick,c,1)}). That is the counter price.")
+        quick_txt = (f"{quick['n'][0]} 공식 정가는 {money(quick,c,'ko')}({ref_range(quick,c)}). 매표소·요금표 값 그대로입니다."
+                     if ko else f"{plain_name(quick['n'][1])} is a fixed {money(quick,c,'en')} ({ref_range(quick,c,1)}). That is the counter price.")
     else:
-        quick_txt = (f"{quick['n'][0]} 정상 시세는 {money(quick,c,'ko')}({won_range(quick,c,1 if lang=="en" else 0)}). {c['sym']}{fmt(quick['cau'],c['cur'])} 넘으면 흥정, {c['sym']}{fmt(quick['rip'],c['cur'])} 넘으면 바가지입니다."
+        quick_txt = (f"{quick['n'][0]} 정상 시세는 {money(quick,c,'ko')}({ref_range(quick,c,False)}). {c['sym']}{fmt(quick['cau'],c['cur'])} 넘으면 흥정, {c['sym']}{fmt(quick['rip'],c['cur'])} 넘으면 바가지입니다."
                      if ko else
-                     f"A normal {quick['n'][1].lower()} is {money(quick,c,'en')} ({won_range(quick,c,1)}). Above {c['sym']}{fmt(quick['cau'],c['cur'])} it is negotiable; above {c['sym']}{fmt(quick['rip'],c['cur'])} it is overcharging.")
+                     f"{plain_name(quick['n'][1])}: a fair price is {money(quick,c,'en')} ({ref_range(quick,c,True)}). Above {c['sym']}{fmt(quick['cau'],c['cur'])} ask for less; above {c['sym']}{fmt(quick['rip'],c['cur'])} it is overcharging.")
 
     others = [x for x in cities if x["slug"] != c["slug"] and x["region"] == c["region"]][:6]
     links = "".join(f'<a class="d-chip" href="{rel}{lang}/{x["countrySlug"]}/{x["slug"]}/">{esc(x["name"][lang=="en"])}</a>' for x in others)
@@ -1184,7 +1213,7 @@ def city_page(c, lang, cities, meta):
     lang_label = "Read in English" if ko else "한국어로 보기"
     body = f"""<main class="doc-main">
 <nav class="d-crumb"><a href="{rel}{lang}/">{"도시" if ko else "Cities"}</a> / <a href="{rel}{lang}/">{esc(country)}</a> / <span>{esc(name)}</span></nav>
-<h1>{esc(name)} {esc("물가·택시비" if ko else "prices & taxi fares")} 2026</h1>
+<h1>{esc(name)} {esc("물가·택시비 2026" if ko else "fair prices & tourist scams (2026)")}</h1>
 <p class="d-quick"><b>{esc(quick_txt)}</b></p>
 <p class="d-warn">⚠️ {esc(c["warn"][lang=="en"])}</p>
 <p><a class="d-cta" href="{rel}#/{lang}/{c['slug']}">{esc(cta)} →</a> <a class="d-alt" href="{rel}{lang2}/{c['countrySlug']}/{c['slug']}/">{lang_label}</a></p>
@@ -1258,13 +1287,13 @@ INFO = {
    "ko": ("데이터 기준", "시세·판정 기준과 검증 방법.", [
      ("범위", "모든 가격은 현지 통화 기준 정상 범위(하한–상한)입니다. 2026년 공개 요금표(공항·택시·입장권)와 현지 물가 자료, 여행자 물가 글을 교차해 만들었습니다. 직접 현장 관측한 값이 아닙니다."),
      ("판정", "정상 범위 안 = 🟢 정가. 상한을 넘고 ‘흥정 시작선’ 아래 = 🟡 네고 가능. 그 위 = 🔴 바가지. 흥정선·바가지선은 정상 상한에 배수(약 1.5·2.3배)를 적용한 참고값으로, 공식 기준이 아닙니다. 한 가지 값만 있는 입장료·정찰제 품목은 ✓ 공식 정가로 표시하고 흥정 판정을 하지 않습니다. 상인이 부르는 호객가는 ⚠로 따로 표시합니다."),
-     ("환산", "정적 페이지의 원화 값은 2026-11-30 기준 참고 환율로 계산합니다. 앱은 실시간 환율을 씁니다."),
+     ("환산", "정적 페이지의 원화 값은 2026-12-01 기준 참고 환율로 계산합니다. 앱은 실시간 환율을 쓰고, 표시 통화는 내 나라 설정을 따릅니다."),
      ("검증일", "도시 페이지와 앱 상세에 출처와 기준일을 표시합니다. 3개월 주기로 다시 확인합니다."),
      ("한계", "환율·물가·계절에 따라 달라집니다. 판정은 협상의 근거이지 법적 효력이 없습니다. 응급 상황에서는 현지 경찰·영사관에 연락하세요.")]),
    "en": ("Methodology", "How prices and verdicts are built.", [
      ("Ranges", "Every price is a normal range in local currency, built by cross-checking 2026 published tariffs (airports, taxis, tickets), local price guides and traveller price reports. These are not first-hand field measurements."),
      ("Verdict", "Inside the range = fair. Above the top but below the bargaining line = negotiable. Above that = overcharged. A single listed price (tickets, fixed-price shops) is marked as the official price and gets no bargaining verdict; what a tout asks is marked separately."),
-     ("Conversion", "KRW figures on these pages use a reference rate as of 2026-11-30. The app converts with live rates."),
+     ("Conversion", "Dollar figures on these pages use a reference rate as of 2026-12-01. In the app prices show in your chosen currency at live rates; Korean readers see won."),
      ("Dates", "City pages and item details show the source and check date. We re-check every three months."),
      ("Limits", "Prices move with FX, inflation and season. A verdict is a bargaining reference, not a legal ruling. In an emergency contact local police or your embassy.")])},
  "affiliate": {

@@ -1,4 +1,4 @@
-# ScamCheck v7.2 — build notes (internal)
+# ScamCheck v7.3 — build notes (internal)
 
 ## Structure
 - `data/cities/{slug}.json` — the single source per city: items, scams (`gear`), tips (incl. `tips.entry`), guide, six phrases (`loc/rom/kr/ko/en`), emergency numbers (`emg`).
@@ -8,6 +8,12 @@
 - `build.py` — reads only `data/cities/*.json` (+ meta/dedupe), writes `packs/*.json`, citylist, search, data.js, static pages, info pages, sitemap. Static HTML and app packs never come from different inputs.
 - `index.html` + `app.js` + `styles.css` + `store.js` + `map.js` — app shell.
 - `sw.js` + `manifest.json` — PWA offline (cache shell, map, meta, citylist, visited city packs).
+
+## v7.3 notes
+- Static pages quote the reader's money: Korean pages `약 9,800원`, English pages `≈ $7.4` from `FX_REF` (dated reference rates). The app converts with live FX in the chosen home currency.
+- Per-city hotel note: `localStorage sc_v2_prefs.hotel_<slug>` (the old global `hotel` key is ignored — it showed one city's hotel in another).
+- `🚨 바가지 주의만` filters on a documented tout ask (`note` / `scam` / `tout`); pack data carries no bare `scam` flag.
+- Quick bar: 3 items on home, 4 in a city, removed from the DOM flow while a sheet is open.
 
 ## City JSON schema (short keys)
 ```
