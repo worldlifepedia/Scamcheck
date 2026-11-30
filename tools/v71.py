@@ -229,7 +229,7 @@ def _round(v, cur):
 
 
 AIRPORT = re.compile(r"공항|airport|→ 시내|→ 다운타운|→ 메디나|시내로", re.I)
-NOT_A_TAXI = re.compile(r"택시|taxi|버스|bus|기차|train|철도|rail|리무진|limousine|셔틀|shuttle|그랩|grab|우버|uber|모노레일|monorail|지하철|metro|subway|페리|ferry|보트|boat|라운지|lounge|보관|locker|스카이라이너|skyliner|공항철도|airport rail|푸니쿨라|funicular|익스프레스|express|N'EX|NEX|라피트|rapi:t", re.I)
+NOT_A_TAXI = re.compile(r"택시|taxi|버스|bus|기차|train|철도|rail|리무진|limousine|셔틀|shuttle|그랩|grab|우버|uber|모노레일|monorail|지하철|metro|subway|MRT|페리|ferry|보트|boat|라운지|lounge|보관|locker|스카이라이너|skyliner|공항철도|airport rail|푸니쿨라|funicular|익스프레스|express|N'EX|NEX|라피트|rapi:t", re.I)
 
 
 def apply(c):
