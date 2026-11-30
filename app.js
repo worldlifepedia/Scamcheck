@@ -323,8 +323,8 @@
     if (!box) return;
     const kr = state.home === "KR" && state.lang === "ko";
     const products = city ? gearFor(city) : M.products.slice(0, 3);
-    const title = city ? t("gear") : (kr ? "여행 전에 챙기면 좋은 것" : "Worth packing before you go");
-    const sub = city ? t("gearSub") : (kr ? "현지 수법에 맞춘 실전 장비" : "Practical gear for the scams you will meet");
+    const title = city ? t("gear") : (state.lang === "ko" ? "여행 전에 챙기면 좋은 것" : "Worth packing before you go");
+    const sub = city ? t("gearSub") : (state.lang === "ko" ? "현지 수법에 맞춘 실전 장비" : "Practical gear for the scams you will meet");
     let cards = "";
     if (kr) {
       cards = KR_GEAR.map(g => `<a class="gear-card" href="${AFF.coupang(g.q)}" target="_blank" rel="sponsored noopener">
@@ -333,7 +333,7 @@
         <span class="gear-cta">${t("coupangSee")} →</span></a>`).join("");
     } else {
       cards = products.map(p => `<a class="gear-card" href="${AFF.amazon(p.asin)}" target="_blank" rel="sponsored noopener">
-        <img class="gear-img" src="img/${p.id}.jpg" alt="${esc(p.name[1])}" loading="lazy">
+        <img class="gear-img" src="img/${p.id}.jpg" alt="" loading="lazy">
         <span class="gear-body"><b>${esc(p.name[1])}</b><em>${esc(p.why[1])}</em><span class="gear-price">$${p.price} · ★${p.rating} (${p.reviews.toLocaleString("en-US")})</span></span>
         <span class="gear-cta">${t("amazonSee")} →</span></a>`).join("");
     }
