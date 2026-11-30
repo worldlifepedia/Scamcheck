@@ -347,9 +347,9 @@
       }).join("");
       return `<button class="city-card" data-slug="${c.slug}" aria-label="${esc(L(c.name))}">
         <span class="cc-photo"><img src="${c.im}" alt="${esc(L(c.name))}" loading="lazy" decoding="async" width="400" height="250"><span class="cc-shade"></span>
-          <span class="cc-top"><span class="cc-name"><span class="cc-flag">${c.flag}</span>${esc(L(c.name))}</span><span class="cc-count">${c.count}${state.lang === "ko" ? "개" : ""}</span></span>
+          <span class="cc-top"><span class="cc-name">${esc(L(c.name))}</span><span class="cc-count">${c.count}${state.lang === "ko" ? "개" : ""}</span></span>
         </span>
-        <span class="cc-body"><span class="cc-country">${esc(L(c.country))} · ${state.lang === "ko" ? c.count + "개 품목" : c.count + " items"}</span><span class="cc-metrics">${ms}</span></span>
+        <span class="cc-body"><span class="cc-country">${esc(L(c.country))}</span><span class="cc-metrics">${ms}</span></span>
       </button>`;
     }).join("");
     box.querySelectorAll("[data-slug]").forEach(b => b.onclick = () => enterCity(b.dataset.slug));
@@ -653,7 +653,7 @@
     showView("city");
     $("#cityTopName").textContent = L(meta.name);
     $("#cityHeroImg").src = meta.im; $("#cityHeroImg").alt = L(meta.name);
-    $("#cityFlag").textContent = meta.flag;
+    
     $("#cityName").textContent = L(meta.name);
     $("#cityEn").textContent = state.lang === "ko" ? meta.name[1] : L(meta.country);
     $("#cityCur").textContent = meta.cur;
