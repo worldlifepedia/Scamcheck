@@ -158,12 +158,16 @@
   function route() {
     const h = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
     const parts = h.split("/").filter(Boolean);
+    let langChanged = false;
     if (parts[0] === "ko" || parts[0] === "en") {
-      if (state.lang !== parts[0]) { state.lang = parts[0]; S.setPref("lang", parts[0]); document.documentElement.lang = parts[0]; syncLangButtons(); }
+      if (state.lang !== parts[0]) { state.lang = parts[0]; S.setPref("lang", parts[0]); document.documentElement.lang = parts[0]; syncLangButtons(); langChanged = true; }
       parts.shift();
     }
     if (parts.length) enterCity(parts[0], true);
-    else if (state.city) { state.city = null; showView("home"); }
+    else {
+      if (state.city) { state.city = null; showView("home"); }
+      if (langChanged) { $("#homeFlag").textContent = homeC().flag; $("#homeCur").textContent = homeC().cur; renderHome(); }
+    }
   }
 
   function go(hash) { location.hash = hash; }
