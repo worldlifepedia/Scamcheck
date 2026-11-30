@@ -809,6 +809,32 @@ CAT_UNIT = {"taxi": ["편도", "One way"], "fruit": ["1개", "Each"], "dining": 
             "gift": ["1개", "Each"], "ticket": ["1인", "Per person"]}
 
 
+
+UNIT_EN_WORD = [("인분", "per person"), ("시간", "hr"), ("분", "min"), ("개", "pcs"), ("마리", "pcs"),
+                ("꼬치", "skewers"), ("장", "sheets"), ("병", "bottles"), ("잔", "cups"), ("인", "for"),
+                ("명", "for"), ("일", "day"), ("회", "rides"), ("벌", "set"), ("팩", "packs"), ("봉", "packs"),
+                ("세트", "set"), ("송이", "bunch"), ("통", "whole"), ("컵", "cups"), ("접시", "plate"),
+                ("그릇", "bowl"), ("관", "pieces"), ("대", "car"), ("척", "boat"), ("캔", "cans"),
+                ("정", "tabs"), ("미", "pcs"), ("입", "pcs"), ("kg", "kg"), ("g", "g"), ("ml", "ml"), ("l", "L")]
+
+
+def en_unit(u):
+    """Translate a Korean unit tag ("3개") into English ("3 pcs")."""
+    if u in UNIT_EN:
+        return UNIT_EN[u]
+    m = re.match(r"^(\d+(?:\.\d+)?)\s*(.+)$", u)
+    if not m:
+        return u
+    num, word = m.group(1), m.group(2)
+    for k, v in UNIT_EN_WORD:
+        if word == k:
+            if v in ("pcs", "skewers", "sheets", "bottles", "cups", "packs", "cans", "tabs", "pieces", "rides"):
+                return f"{num} {v}"
+            if v == "for":
+                return f"for {num}"
+            return f"{num} {v}"
+    return u
+
 UNIT_EN = {"1인": "Per person", "1인분": "Per person", "1개": "Each", "1잔": "Per cup", "1병": "Per bottle",
            "1장": "Each", "1회": "One ride", "1일": "Per day", "1대": "One car", "1척": "One boat",
            "1벌": "One set", "1팩": "One pack", "1세트": "One set", "1송이": "One", "1통": "One",
@@ -822,10 +848,10 @@ def unit_of(it, c, lang=0):
     m = UNIT_RE.findall(it["n"][0])
     if m:
         u = m[-1].strip().replace(" ", "")
-        return UNIT_EN.get(u, u) if lang else u
+        return en_unit(u) if lang else u
     t = ((it.get("tg") or ["", ""])[lang] or "").strip()
     if t and len(t) <= 12 and not UNIT_BAD.search(t) and not re.search(r"[¥฿₩₫€£$]|\d[\d,]*\s*(밧|엔|원|동|루피|리라|디르함|파운드|달러|유로|페소|바트)", t):
-        return UNIT_EN.get(t, t) if lang else t
+        return en_unit(t) if lang else t
     return CAT_UNIT[it["c"]][lang]
 
 
