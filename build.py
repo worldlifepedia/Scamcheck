@@ -72,8 +72,12 @@ def merge_derived(c, prices):
         b = (pr.get(src) or [0, 0])[1]
         if not b: continue
         lo, hi = b * fl, b * fh
-        if c["cur"] in ("VND", "IDR", "KRW", "JPY", "HUF", "EGP", "INR", "CZK", "TWD"):
+        if c["cur"] in ("EUR", "USD", "GBP", "SGD", "MAD", "AED", "TRY", "MXN"):
+            lo, hi = round(lo, 1), round(hi, 1)
+        elif c["cur"] in ("VND", "IDR", "KRW", "JPY", "HUF", "EGP", "INR", "CZK", "TWD"):
             lo, hi = round(lo / 10) * 10, round(hi / 10) * 10
+        else:
+            lo, hi = round(lo), round(hi)
         c["items"].append({"id": iid, "c": cat, "ic": ic, "n": n, "s": s, "f": [lo, hi], "cau": round(hi * 1.7, 1), "rip": round(hi * 2.3, 1), "tg": tg, "tp": tp, "ph": [], "si": 0, "std": 1})
     if not base: return c
     have = {i["id"] for i in c["items"]}
