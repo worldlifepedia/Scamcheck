@@ -135,7 +135,7 @@
       qbSearch: "Search", qbCard: "Card", qbOffline: "Offline", qbGuide: "Guide", qbScam: "Scams",
       qbSearchAria: "Search cities and items", qbCardAria: "Open the card payment calculator", qbOfflineAria: "Open offline saving",
       qbGuideAria: "Open this city travel guide", qbScamAria: "Show only overpriced items in this city",
-      priceNote: "Prices are 2026 field observations and official tariffs. Use the verdict as leverage, not a guarantee.",
+      priceNote: "Prices come from 2026 public tariffs and local price data, not field surveys. Use the verdict as leverage, not a guarantee.",
       allCities: "All cities",
       mapOpen: "Map", mapClose: "List",
       mapHint: "Tap a city · pinch to zoom",
@@ -338,7 +338,10 @@
     }
   }
 
-  function syncLangButtons() { $$("#langSw button").forEach(b => b.classList.toggle("on", b.dataset.lang === state.lang)); }
+  function syncLangButtons() {
+    $$("#langSw button").forEach(b => b.classList.toggle("on", b.dataset.lang === state.lang));
+    renderFoot();
+  }
 
   function route() {
     const h = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
@@ -784,6 +787,20 @@
     }
   }
   function myItems() { return state.city ? S.myItems(state.city) : []; }
+
+  function renderFoot() {
+    const el = $("#appFoot");
+    if (!el) return;
+    const ko = state.lang === "ko";
+    const base = ko ? "ko/" : "en/";
+    el.innerHTML = ko
+      ? `<p><b>ScamCheck</b> · 데이터 기준 2026-11-30 · <a href="${base}methodology/">데이터 기준</a> · <a href="${base}about/">소개</a> · <a href="${base}privacy/">개인정보</a> · <a href="${base}affiliate/">제휴 고지</a></p>
+         <p>환율은 <a href="https://open.er-api.com" target="_blank" rel="noopener">open.er-api.com</a>의 공개 환율을 씁니다. 가격은 공개 요금표·현지 물가 자료를 교차한 범위이며 현장에서 달라질 수 있습니다.</p>
+         <p>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. Amazon Associate로서 해당 구매에서 수수료를 받습니다.</p>`
+      : `<p><b>ScamCheck</b> · data as of 2026-11-30 · <a href="${base}methodology/">How the data works</a> · <a href="${base}about/">About</a> · <a href="${base}privacy/">Privacy</a> · <a href="${base}affiliate/">Affiliate notice</a></p>
+         <p>Rates come from the public <a href="https://open.er-api.com" target="_blank" rel="noopener">open.er-api.com</a> feed. Prices are ranges cross-checked against public tariffs and local price data and can differ on the ground.</p>
+         <p>We take part in the Coupang Partners programme and the Amazon Associates programme and may earn a commission on qualifying purchases.</p>`;
+  }
 
   function renderCity(city) {
     $("#cityTopCount").textContent = city.items.length + myItems().length + (state.lang === "ko" ? "개 품목" : " items");
