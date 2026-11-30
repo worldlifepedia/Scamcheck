@@ -673,7 +673,7 @@ def load():
         if v71:
             v71.apply(c)
         # the unit tag must be a unit, not a pricing mode or a repeated price
-        MODE = re.compile(r"현지가|정찰제|고정 요금|앱 고정가|타기 전|미터|기념품 기본|점심 기준|카페 기준|교통카드|공식 요금|정가|무시|전액|흥정", re.I)
+        MODE = re.compile(r"현지가|정찰제|고정 요금|앱 고정가|타기 전|미터|기념품 기본|점심 기준|카페 기준|교통카드|공식 요금|정가|무시|전액|흥정|가격표|총액", re.I)
         PRICEY = re.compile(r"\d[\d,.]*\s*(밧|엔|원|동|루피|리라|디르함|파운드|달러|유로|페소|바트|AED|THB|JPY|KRW)|\d+\s*[~–-]\s*\d+")
         for it in c["items"]:
             tg = it.get("tg") or ["", ""]
@@ -814,7 +814,7 @@ UNIT_EN_WORD = [("인분", "per person"), ("시간", "hr"), ("분", "min"), ("�
                 ("꼬치", "skewers"), ("장", "sheets"), ("병", "bottles"), ("잔", "cups"), ("인", "for"),
                 ("명", "for"), ("일", "day"), ("회", "rides"), ("벌", "set"), ("팩", "packs"), ("봉", "packs"),
                 ("세트", "set"), ("송이", "bunch"), ("통", "whole"), ("컵", "cups"), ("접시", "plate"),
-                ("그릇", "bowl"), ("관", "pieces"), ("대", "car"), ("척", "boat"), ("캔", "cans"),
+                ("그릇", "bowl"), ("관", "pieces"), ("판", "tray"), ("대", "car"), ("척", "boat"), ("캔", "cans"),
                 ("정", "tabs"), ("미", "pcs"), ("입", "pcs"), ("kg", "kg"), ("g", "g"), ("ml", "ml"), ("l", "L")]
 
 

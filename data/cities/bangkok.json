@@ -57,16 +57,16 @@
    },
    {
     "t": [
-     "왕궁 '오늘 휴무' 사기",
-     "'Palace closed today'"
+     "왕궁 '오늘 휴무' 멘트",
+     "'The palace is closed today'"
     ],
     "h": [
-     "입구 근처 사람이 휴무라며 유료 투어를 권한다",
-     "Someone near the gate says it is closed and sells a tour"
+     "입구 근처에서 휴무라며 유료 투어를 권한다 — 실제 휴관일도 있다",
+     "People near the gate say it is closed and offer a paid tour; some days it really is"
     ],
     "f": [
      "공식 매표소에서 직접 확인",
-     "Check at the official ticket booth"
+     "Check the official ticket office"
     ]
    },
    {
@@ -2152,7 +2152,7 @@
    "c": "fruit",
    "ic": "food",
    "n": [
-    "카놈크록 한 판",
+    "카놈크록 1판",
     "Khanom krok tray"
    ],
    "s": [
@@ -2348,7 +2348,7 @@
    "c": "fruit",
    "ic": "fruit",
    "n": [
-    "바나나 한 송이",
+    "바나나 1송이",
     "Banana bunch"
    ],
    "s": [
@@ -6022,8 +6022,8 @@
  },
  "guide": {
   "air": [
-   "수완나품: 공항철도 ARL ฿45(45분) 또는 공식 택시 미터 ฿350–400+톨 ฿75. 1층 4–7번 게이트 큐.",
-   "Suvarnabhumi: Airport Rail Link ฿45 (45 min), or the official meter taxi ฿350–400 plus ฿75 tolls. Queue at Level 1 gates 4–7."
+   "수완나품: 공항철도 ARL ฿45(26분) 또는 공식 택시 미터 ฿350–400+톨 ฿75. 1층 4–7번 게이트 큐.",
+   "Suvarnabhumi: Airport Rail Link ฿45 (26 min), or the official meter taxi ฿350–400 plus ฿75 tolls. Queue at Level 1 gates 4–7."
   ],
   "tip": [
    "레스토랑은 서비스차지 10%가 붙고, 팁은 잔돈 ฿20–50. 노점·야시장 팁은 없습니다.",
