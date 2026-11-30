@@ -341,6 +341,9 @@
   function syncLangButtons() {
     $$("#langSw button").forEach(b => b.classList.toggle("on", b.dataset.lang === state.lang));
     renderFoot();
+    document.title = state.lang === "ko"
+      ? "ScamCheck — 여행지 정상 가격, 3초 판정"
+      : "ScamCheck — what a fair price looks like, in three seconds";
   }
 
   function route() {
