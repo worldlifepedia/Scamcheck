@@ -775,43 +775,6 @@
    "ph": []
   },
   {
-   "id": "nha-bancan",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "반깐 1접시",
-    "Banh can"
-   ],
-   "s": [
-    "노점, 5~6개",
-    "Stalls"
-   ],
-   "f": [
-    30000,
-    50000
-   ],
-   "cau": 70000,
-   "rip": 95000,
-   "tg": [
-    "3~5만동",
-    "30–50k"
-   ],
-   "tp": [
-    "생선 소스에 찍어",
-    "Dip in fish sauce"
-   ],
-   "si": 2,
-   "top": 2,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 쩌담 시장. 해변 노점은 2배.",
-    "Fruit: Xom Moi market; beach stalls double it."
-   ],
-   "ph": []
-  },
-  {
    "id": "nha-seafood",
    "c": "fruit",
    "ic": "food",
@@ -887,81 +850,6 @@
    "ph": []
   },
   {
-   "id": "nha-trang-c012",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "굴 구이 6개",
-    "Grilled oysters, 6"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    60000,
-    100000
-   ],
-   "cau": 155000,
-   "rip": 230000,
-   "tg": [
-    "6개",
-    "6 pcs"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "seafood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 쩌담 시장. 해변 노점은 2배.",
-    "Fruit: Xom Moi market; beach stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "nha-nemnuong",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "넴느엉 꼬치 5개",
-    "Nem nuong, 5 skewers"
-   ],
-   "s": [
-    "로컬 식당 · 꼬치",
-    "Local shop · skewers"
-   ],
-   "f": [
-    40000,
-    70000
-   ],
-   "cau": 100000,
-   "rip": 140000,
-   "tg": [
-    "5개",
-    "5 skewers"
-   ],
-   "tp": [
-    "쌈 채소와 소스 포함 확인",
-    "Ask if herbs and dip are included"
-   ],
-   "si": 2,
-   "im": "yakitori",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 쩌담 시장. 해변 노점은 2배.",
-    "Fruit: Xom Moi market; beach stalls double it."
-   ],
-   "ph": []
-  },
-  {
    "id": "nha-trang-c036",
    "c": "fruit",
    "ic": "fruit",
@@ -995,161 +883,6 @@
    "wt": [
     "쩌담 시장이 최저가, 해변 노점은 2배. 망고 1kg 40,000동 선.",
     "Xom Moi market is cheapest; beach stalls double it. Mango is around VND 40,000 a kilo."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "nha-trang-comga",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "껌가(닭밥)",
-    "Com ga, chicken rice"
-   ],
-   "s": [
-    "식당",
-    "Shop"
-   ],
-   "f": [
-    37000,
-    64000
-   ],
-   "cau": 99000,
-   "rip": 147000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "호이안식이 유명",
-    "Hoi An style is the classic"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "chickenrice",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 쩌담 시장. 해변 노점은 2배.",
-    "Fruit: Xom Moi market; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "nha-trang-caolau",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "까오러우",
-    "Cao lau"
-   ],
-   "s": [
-    "호이안 식당",
-    "Hoi An shop"
-   ],
-   "f": [
-    37000,
-    64000
-   ],
-   "cau": 99000,
-   "rip": 147000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "호이안에서만 먹는 면",
-    "Only really found in Hoi An"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "noodle",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 쩌담 시장. 해변 노점은 2배.",
-    "Fruit: Xom Moi market; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "nha-bunchaca",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "분짜까 (생선 국수)",
-    "Bun cha ca"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local shops"
-   ],
-   "f": [
-    40000,
-    60000
-   ],
-   "cau": 80000,
-   "rip": 110000,
-   "tg": [
-    "4~6만동",
-    "40–60k"
-   ],
-   "tp": [
-    "나트랑 향토 음식",
-    "Nha Trang specialty"
-   ],
-   "si": 2,
-   "im": "buncha",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
-    "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
-   ],
-   "ph": []
-  },
-  {
-   "id": "nha-trang-c007",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "쌀국수",
-    "Pho"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    40000,
-    60000
-   ],
-   "cau": 93000,
-   "rip": 138000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "pho",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
-    "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
    ],
    "v5": 1,
    "ph": []
@@ -1191,46 +924,6 @@
    ],
    "v5": 1,
    "ph": []
-  },
-  {
-   "id": "nha-trang-bunthit",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "분티느엉",
-    "Bun thit nuong"
-   ],
-   "s": [
-    "노점·식당",
-    "Stall / shop"
-   ],
-   "f": [
-    37000,
-    58000
-   ],
-   "cau": 90000,
-   "rip": 133000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "숯불 향 나는 곳",
-    "Pick the charcoal grill"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "buncha",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
-    "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
-   ],
-   "v4": 1
   },
   {
    "id": "nha-trang-rambutan",
@@ -1313,46 +1006,6 @@
    "v4": 1
   },
   {
-   "id": "nha-trang-banhcanh",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "반칸",
-    "Banh canh"
-   ],
-   "s": [
-    "국수집",
-    "Noodle shop"
-   ],
-   "f": [
-    32000,
-    53000
-   ],
-   "cau": 82000,
-   "rip": 122000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "쌀국수보다 두꺼운 면",
-    "Thicker than pho noodles"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "noodle",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 쩌담 시장. 해변 노점은 2배.",
-    "Fruit: Xom Moi market; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
    "id": "nha-trang-passionfruit",
    "c": "fruit",
    "ic": "fruit",
@@ -1383,122 +1036,6 @@
    ],
    "si": 0,
    "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "쩌담 시장이 최저가, 해변 노점은 2배. 망고 1kg 40,000동 선.",
-    "Xom Moi market is cheapest; beach stalls double it. Mango is around VND 40,000 a kilo."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "nha-trang-c023",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "코코넛 아이스크림",
-    "Coconut ice cream"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    30000,
-    50000
-   ],
-   "cau": 78000,
-   "rip": 115000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "쩌담 시장이 최저가, 해변 노점은 2배. 망고 1kg 40,000동 선.",
-    "Xom Moi market is cheapest; beach stalls double it. Mango is around VND 40,000 a kilo."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "nha-trang-c038",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "잭프루트 1kg",
-    "Jackfruit, 1 kg"
-   ],
-   "s": [
-    "재래시장",
-    "Local market"
-   ],
-   "f": [
-    30000,
-    50000
-   ],
-   "cau": 78000,
-   "rip": 115000,
-   "tg": [
-    "1kg",
-    "Per kg"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "fruitmarket",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "쩌담 시장이 최저가, 해변 노점은 2배. 망고 1kg 40,000동 선.",
-    "Xom Moi market is cheapest; beach stalls double it. Mango is around VND 40,000 a kilo."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "nha-trang-sinhto",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "신토(과일 스무디)",
-    "Sinh to, fruit smoothie"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    26000,
-    48000
-   ],
-   "cau": 74000,
-   "rip": 110000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "설탕 빼 달라고 하기",
-    "Ask for no sugar"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "mango",
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -1626,240 +1163,6 @@
    "ph": []
   },
   {
-   "id": "nha-trang-banhcuon",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "반꾸온",
-    "Banh cuon"
-   ],
-   "s": [
-    "아침 노점",
-    "Morning stall"
-   ],
-   "f": [
-    26000,
-    42000
-   ],
-   "cau": 65000,
-   "rip": 97000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "따뜻할 때 먹기",
-    "Eat it warm"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "springroll",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 쩌담 시장. 해변 노점은 2배.",
-    "Fruit: Xom Moi market; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "nha-trang-banhtrang",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "반짱누옹",
-    "Banh trang nuong"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    21000,
-    42000
-   ],
-   "cau": 65000,
-   "rip": 97000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "치즈·계란 토핑",
-    "Cheese and egg toppings"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 쩌담 시장. 해변 노점은 2배.",
-    "Fruit: Xom Moi market; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "nha-avocado",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "아보카도 스무디",
-    "Avocado smoothie"
-   ],
-   "s": [
-    "카페·노점",
-    "Cafes"
-   ],
-   "f": [
-    25000,
-    40000
-   ],
-   "cau": 55000,
-   "rip": 75000,
-   "tg": [
-    "25~40k",
-    "25–40k"
-   ],
-   "tp": [
-    "연유 넣으면 달다",
-    "With condensed milk it is sweet"
-   ],
-   "si": 2,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 쩌담 시장. 해변 노점은 2배.",
-    "Fruit: Xom Moi market; beach stalls double it."
-   ],
-   "ph": []
-  },
-  {
-   "id": "nha-trang-c005",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "반우옷",
-    "Banh uot"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    25000,
-    40000
-   ],
-   "cau": 62000,
-   "rip": 92000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 쩌담 시장. 해변 노점은 2배.",
-    "Fruit: Xom Moi market; beach stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "nha-trang-botchien",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "봇찌엔",
-    "Bot chien"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    21000,
-    37000
-   ],
-   "cau": 57000,
-   "rip": 85000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "계란 추가가 기본",
-    "Add the egg"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 쩌담 시장. 해변 노점은 2배.",
-    "Fruit: Xom Moi market; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "nha-trang-tradao",
-   "c": "fruit",
-   "ic": "coffee",
-   "n": [
-    "짜다오(복숭아 티)",
-    "Tra dao, peach tea"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    21000,
-    37000
-   ],
-   "cau": 57000,
-   "rip": 85000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "얼음 많으면 양이 적다",
-    "Lots of ice means less tea"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "tea",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 쩌담 시장. 해변 노점은 2배.",
-    "Fruit: Xom Moi market; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
    "id": "nha-trang-papaya",
    "c": "fruit",
    "ic": "fruit",
@@ -1937,126 +1240,6 @@
    "ph": []
   },
   {
-   "id": "nha-trang-che",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "체(달콤한 죽)",
-    "Che, sweet soup"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    16000,
-    32000
-   ],
-   "cau": 50000,
-   "rip": 74000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "얼음 많으면 시원",
-    "Ask for extra ice"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 쩌담 시장. 해변 노점은 2배.",
-    "Fruit: Xom Moi market; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "nha-trang-xoi",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "쏘이(찹쌀밥)",
-    "Xoi, sticky rice"
-   ],
-   "s": [
-    "아침 노점",
-    "Morning stall"
-   ],
-   "f": [
-    16000,
-    32000
-   ],
-   "cau": 50000,
-   "rip": 74000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "콩·옥수수 토핑",
-    "Ask for mung bean topping"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 쩌담 시장. 해변 노점은 2배.",
-    "Fruit: Xom Moi market; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "nha-trang-kem",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "껨(아이스크림)",
-    "Kem, ice cream"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    16000,
-    32000
-   ],
-   "cau": 50000,
-   "rip": 74000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "코코넛 껍질 아이스크림",
-    "Coconut-shell ice cream is the pick"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 쩌담 시장. 해변 노점은 2배.",
-    "Fruit: Xom Moi market; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
    "id": "nha-dragon",
    "c": "fruit",
    "ic": "fruit",
@@ -2091,44 +1274,6 @@
     "쩌담 시장이 최저가, 해변 노점은 2배. 망고 1kg 40,000동 선.",
     "Xom Moi market is cheapest; beach stalls double it. Mango is around VND 40,000 a kilo."
    ],
-   "ph": []
-  },
-  {
-   "id": "nha-trang-c009",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "반미 1개",
-    "Banh mi"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    15000,
-    30000
-   ],
-   "cau": 46000,
-   "rip": 69000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "banhmi",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
-    "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -2244,84 +1389,6 @@
    "ph": []
   },
   {
-   "id": "nha-trang-nuocmia",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "누옥미아(사탕수수)",
-    "Nuoc mia, sugarcane juice"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    11000,
-    21000
-   ],
-   "cau": 33000,
-   "rip": 48000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "금방 짠 것만",
-    "Only freshly pressed"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 쩌담 시장. 해변 노점은 2배.",
-    "Fruit: Xom Moi market; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "nha-trang-c029",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "사탕수수 주스",
-    "Sugarcane juice"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    10000,
-    20000
-   ],
-   "cau": 31000,
-   "rip": 46000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "orange",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 쩌담 시장. 해변 노점은 2배.",
-    "Fruit: Xom Moi market; beach stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "nha-trang-c041",
    "c": "fruit",
    "ic": "fruit",
@@ -2357,6 +1424,43 @@
     "WinMart and Co.op Mart are fixed (water VND 5,000); tourist minimarts add 20%."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "nha-bancan",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "반깐 1접시",
+    "Banh can"
+   ],
+   "s": [
+    "노점, 5~6개",
+    "Stalls"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "cau": 70000,
+   "rip": 95000,
+   "tg": [
+    "3~5만동",
+    "30–50k"
+   ],
+   "tp": [
+    "생선 소스에 찍어",
+    "Dip in fish sauce"
+   ],
+   "si": 2,
+   "top": 2,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 쩌담 시장. 해변 노점은 2배.",
+    "Fruit: Xom Moi market; beach stalls double it."
+   ],
    "ph": []
   },
   {
@@ -2813,6 +1917,44 @@
    "ph": []
   },
   {
+   "id": "nha-trang-c012",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "굴 구이 6개",
+    "Grilled oysters, 6"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    60000,
+    100000
+   ],
+   "cau": 155000,
+   "rip": 230000,
+   "tg": [
+    "6개",
+    "6 pcs"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "seafood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 쩌담 시장. 해변 노점은 2배.",
+    "Fruit: Xom Moi market; beach stalls double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "nha-trang-scallop",
    "c": "dining",
    "ic": "food",
@@ -2924,6 +2066,43 @@
     "Inner-district diners are 40% under Tran Phu beachfront."
    ],
    "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "nha-nemnuong",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "넴느엉 꼬치 5개",
+    "Nem nuong, 5 skewers"
+   ],
+   "s": [
+    "로컬 식당 · 꼬치",
+    "Local shop · skewers"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "cau": 100000,
+   "rip": 140000,
+   "tg": [
+    "5개",
+    "5 skewers"
+   ],
+   "tp": [
+    "쌈 채소와 소스 포함 확인",
+    "Ask if herbs and dip are included"
+   ],
+   "si": 2,
+   "im": "yakitori",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 쩌담 시장. 해변 노점은 2배.",
+    "Fruit: Xom Moi market; beach stalls double it."
+   ],
    "ph": []
   },
   {
@@ -3078,11 +2257,91 @@
    "ph": []
   },
   {
+   "id": "nha-trang-comga",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "껌가(닭밥)",
+    "Com ga, chicken rice"
+   ],
+   "s": [
+    "식당",
+    "Shop"
+   ],
+   "f": [
+    37000,
+    64000
+   ],
+   "cau": 99000,
+   "rip": 147000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "호이안식이 유명",
+    "Hoi An style is the classic"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "chickenrice",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 쩌담 시장. 해변 노점은 2배.",
+    "Fruit: Xom Moi market; beach stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "nha-trang-caolau",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "까오러우",
+    "Cao lau"
+   ],
+   "s": [
+    "호이안 식당",
+    "Hoi An shop"
+   ],
+   "f": [
+    37000,
+    64000
+   ],
+   "cau": 99000,
+   "rip": 147000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "호이안에서만 먹는 면",
+    "Only really found in Hoi An"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "noodle",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 쩌담 시장. 해변 노점은 2배.",
+    "Fruit: Xom Moi market; beach stalls double it."
+   ],
+   "v4": 1
+  },
+  {
    "id": "nha-trang-comtam",
    "c": "dining",
    "ic": "food",
    "n": [
-    "껐m땀(깨진밥)",
+    "껌땀(Cơm tấm)",
     "Com tam"
    ],
    "s": [
@@ -3154,42 +2413,119 @@
    "ph": []
   },
   {
-   "id": "nha-trang-bunchaca",
+   "id": "nha-bunchaca",
    "c": "dining",
    "ic": "food",
    "n": [
-    "분짜카",
+    "분짜까 (생선 국수)",
     "Bun cha ca"
    ],
    "s": [
-    "식당",
-    "Shop"
+    "로컬 식당",
+    "Local shops"
    ],
    "f": [
-    37000,
-    64000
+    40000,
+    60000
    ],
-   "cau": 99000,
-   "rip": 147000,
+   "cau": 80000,
+   "rip": 110000,
    "tg": [
-    "현지가",
-    "Local price"
+    "4~6만동",
+    "40–60k"
    ],
    "tp": [
-    "다낭식 생선cake 국수",
-    "Da Nang fish-cake noodles"
+    "나트랑 향토 음식",
+    "Nha Trang specialty"
    ],
-   "si": 0,
-   "im": "noodle",
+   "si": 2,
+   "im": "buncha",
    "vl": "local",
-   "ng": 0,
+   "ng": 1,
    "fixed": 0,
    "wt": [
     "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
     "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
    ],
-   "v4": 1,
    "ph": []
+  },
+  {
+   "id": "nha-trang-c007",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "쌀국수",
+    "Pho"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "cau": 93000,
+   "rip": 138000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "pho",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
+    "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "nha-trang-bunthit",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "분티느엉",
+    "Bun thit nuong"
+   ],
+   "s": [
+    "노점·식당",
+    "Stall / shop"
+   ],
+   "f": [
+    37000,
+    58000
+   ],
+   "cau": 90000,
+   "rip": 133000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "숯불 향 나는 곳",
+    "Pick the charcoal grill"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "buncha",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
+    "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
+   ],
+   "v4": 1
   },
   {
    "id": "nha-trang-eggcoffee",
@@ -3228,6 +2564,46 @@
    ],
    "v4": 1,
    "ph": []
+  },
+  {
+   "id": "nha-trang-banhcanh",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "반칸",
+    "Banh canh"
+   ],
+   "s": [
+    "국수집",
+    "Noodle shop"
+   ],
+   "f": [
+    32000,
+    53000
+   ],
+   "cau": 82000,
+   "rip": 122000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "쌀국수보다 두꺼운 면",
+    "Thicker than pho noodles"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "noodle",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 쩌담 시장. 해변 노점은 2배.",
+    "Fruit: Xom Moi market; beach stalls double it."
+   ],
+   "v4": 1
   },
   {
    "id": "nha-trang-chagio",
@@ -3344,6 +2720,44 @@
    "ph": []
   },
   {
+   "id": "nha-trang-c023",
+   "c": "dining",
+   "ic": "fruit",
+   "n": [
+    "코코넛 아이스크림",
+    "Coconut ice cream"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "cau": 78000,
+   "rip": 115000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "icecream",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "쩌담 시장이 최저가, 해변 노점은 2배. 망고 1kg 40,000동 선.",
+    "Xom Moi market is cheapest; beach stalls double it. Mango is around VND 40,000 a kilo."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "nha-trang-c028",
    "c": "dining",
    "ic": "food",
@@ -3370,7 +2784,6 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "icecream",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -3380,6 +2793,46 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "nha-trang-sinhto",
+   "c": "dining",
+   "ic": "fruit",
+   "n": [
+    "신토(과일 스무디)",
+    "Sinh to, fruit smoothie"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    26000,
+    48000
+   ],
+   "cau": 74000,
+   "rip": 110000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "설탕 빼 달라고 하기",
+    "Ask for no sugar"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "mango",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "쩌담 시장이 최저가, 해변 노점은 2배. 망고 1kg 40,000동 선.",
+    "Xom Moi market is cheapest; beach stalls double it. Mango is around VND 40,000 a kilo."
+   ],
+   "v4": 1
   },
   {
    "id": "nha-trang-goicuon",
@@ -3458,6 +2911,159 @@
    "ph": []
   },
   {
+   "id": "nha-trang-banhcuon",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "반꾸온",
+    "Banh cuon"
+   ],
+   "s": [
+    "아침 노점",
+    "Morning stall"
+   ],
+   "f": [
+    26000,
+    42000
+   ],
+   "cau": 65000,
+   "rip": 97000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "따뜻할 때 먹기",
+    "Eat it warm"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "springroll",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 쩌담 시장. 해변 노점은 2배.",
+    "Fruit: Xom Moi market; beach stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "nha-trang-banhtrang",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "반짱누옹",
+    "Banh trang nuong"
+   ],
+   "s": [
+    "야시장",
+    "Night market"
+   ],
+   "f": [
+    21000,
+    42000
+   ],
+   "cau": 65000,
+   "rip": 97000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "치즈·계란 토핑",
+    "Cheese and egg toppings"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 쩌담 시장. 해변 노점은 2배.",
+    "Fruit: Xom Moi market; beach stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "nha-avocado",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "아보카도 스무디",
+    "Avocado smoothie"
+   ],
+   "s": [
+    "카페·노점",
+    "Cafes"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "cau": 55000,
+   "rip": 75000,
+   "tg": [
+    "25~40k",
+    "25–40k"
+   ],
+   "tp": [
+    "연유 넣으면 달다",
+    "With condensed milk it is sweet"
+   ],
+   "si": 2,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 쩌담 시장. 해변 노점은 2배.",
+    "Fruit: Xom Moi market; beach stalls double it."
+   ],
+   "ph": []
+  },
+  {
+   "id": "nha-trang-c005",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "반우옷",
+    "Banh uot"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "cau": 62000,
+   "rip": 92000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 쩌담 시장. 해변 노점은 2배.",
+    "Fruit: Xom Moi market; beach stalls double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "nha-trang-coffee",
    "c": "dining",
    "ic": "coffee",
@@ -3494,6 +3100,86 @@
    ],
    "std": 1,
    "ph": []
+  },
+  {
+   "id": "nha-trang-tradao",
+   "c": "dining",
+   "ic": "coffee",
+   "n": [
+    "짜다오(복숭아 티)",
+    "Tra dao, peach tea"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    21000,
+    37000
+   ],
+   "cau": 57000,
+   "rip": 85000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "얼음 많으면 양이 적다",
+    "Lots of ice means less tea"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "tea",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 쩌담 시장. 해변 노점은 2배.",
+    "Fruit: Xom Moi market; beach stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "nha-trang-botchien",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "봇찌엔",
+    "Bot chien"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    21000,
+    37000
+   ],
+   "cau": 57000,
+   "rip": 85000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "계란 추가가 기본",
+    "Add the egg"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 쩌담 시장. 해변 노점은 2배.",
+    "Fruit: Xom Moi market; beach stalls double it."
+   ],
+   "v4": 1
   },
   {
    "id": "nha-trang-caphesua",
@@ -3560,7 +3246,6 @@
     "Order it with coffee"
    ],
    "si": 0,
-   "im": "icecream",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -3643,6 +3328,163 @@
    "wt": [
     "카페 25,000~40,000동. 해변 카페는 50,000동+.",
     "Cafes VND 25,000–40,000; beachfront 50,000+."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "nha-trang-che",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "체(달콤한 죽)",
+    "Che, sweet soup"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    16000,
+    32000
+   ],
+   "cau": 50000,
+   "rip": 74000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "얼음 많으면 시원",
+    "Ask for extra ice"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 쩌담 시장. 해변 노점은 2배.",
+    "Fruit: Xom Moi market; beach stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "nha-trang-kem",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "껨(아이스크림)",
+    "Kem, ice cream"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    16000,
+    32000
+   ],
+   "cau": 50000,
+   "rip": 74000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "코코넛 껍질 아이스크림",
+    "Coconut-shell ice cream is the pick"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "icecream",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 쩌담 시장. 해변 노점은 2배.",
+    "Fruit: Xom Moi market; beach stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "nha-trang-xoi",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "쏘이(찹쌀밥)",
+    "Xoi, sticky rice"
+   ],
+   "s": [
+    "아침 노점",
+    "Morning stall"
+   ],
+   "f": [
+    16000,
+    32000
+   ],
+   "cau": 50000,
+   "rip": 74000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "콩·옥수수 토핑",
+    "Ask for mung bean topping"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 쩌담 시장. 해변 노점은 2배.",
+    "Fruit: Xom Moi market; beach stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "nha-trang-c009",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "반미 1개",
+    "Banh mi"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    15000,
+    30000
+   ],
+   "cau": 46000,
+   "rip": 69000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "banhmi",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
+    "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
    ],
    "v5": 1,
    "ph": []
@@ -3761,6 +3603,46 @@
    "ph": []
   },
   {
+   "id": "nha-trang-nuocmia",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "누옥미아(사탕수수)",
+    "Nuoc mia, sugarcane juice"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    11000,
+    21000
+   ],
+   "cau": 33000,
+   "rip": 48000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "금방 짠 것만",
+    "Only freshly pressed"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 쩌담 시장. 해변 노점은 2배.",
+    "Fruit: Xom Moi market; beach stalls double it."
+   ],
+   "v4": 1
+  },
+  {
    "id": "nha-trang-biahoi",
    "c": "dining",
    "ic": "beer",
@@ -3799,38 +3681,39 @@
    "ph": []
   },
   {
-   "id": "nha-trang-c050",
-   "c": "gift",
-   "ic": "gift",
+   "id": "nha-trang-c029",
+   "c": "dining",
+   "ic": "food",
    "n": [
-    "진주 목걸이",
-    "Pearl necklace"
+    "사탕수수 주스",
+    "Sugarcane juice"
    ],
    "s": [
-    "상점·기념품",
-    "Shop / souvenir"
+    "길거리·노점",
+    "Street stall"
    ],
    "f": [
-    500000,
-    2000000
+    10000,
+    20000
    ],
-   "cau": 3100000,
-   "rip": 4600000,
+   "cau": 31000,
+   "rip": 46000,
    "tg": [
     "1개",
     "Each"
    ],
    "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
    ],
    "si": 0,
-   "im": "jewelry",
+   "im": "orange",
+   "vl": "street",
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "쩌담 시장이 최저가. 해변 상점은 1.5~2배. 공항 2배.",
-    "Xom Moi market is cheapest; beach shops 1.5–2×; airport 2×."
+    "과일은 쩌담 시장. 해변 노점은 2배.",
+    "Fruit: Xom Moi market; beach stalls double it."
    ],
    "v5": 1,
    "ph": []
@@ -3912,7 +3795,7 @@
    "c": "gift",
    "ic": "gift",
    "n": [
-    "진주 목거리",
+    "진주 목걸이",
     "Pearl necklace"
    ],
    "s": [
@@ -4341,7 +4224,6 @@
     "Food and cosmetic grades differ"
    ],
    "si": 0,
-   "im": "water",
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -4530,7 +4412,6 @@
     "Tourist spots 150k"
    ],
    "si": 2,
-   "im": "tshirt",
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -4796,43 +4677,6 @@
     "Xom Moi market is cheapest; airport double."
    ],
    "std": 1,
-   "ph": []
-  },
-  {
-   "id": "nha-trang-c052",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "자석 기념품",
-    "Fridge magnet"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    20000,
-    40000
-   ],
-   "cau": 62000,
-   "rip": 92000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "magnet",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "쩌담 시장이 최저가. 해변 상점은 1.5~2배. 공항 2배.",
-    "Xom Moi market is cheapest; beach shops 1.5–2×; airport 2×."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -5165,43 +5009,6 @@
    "ph": []
   },
   {
-   "id": "nha-trang-c075",
-   "c": "ticket",
-   "ic": "massage",
-   "n": [
-    "머드 스파",
-    "Mud bath"
-   ],
-   "s": [
-    "투어·입장권",
-    "Tour / ticket"
-   ],
-   "f": [
-    300000,
-    450000
-   ],
-   "cau": 698000,
-   "rip": 1035000,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "im": "spa",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "마사지 60분 200,000~300,000동, 관광지 400,000+. 시내 상점이 30% 쌉니다.",
-    "Massage VND 200,000–300,000 an hour, 400,000+ in tourist areas; town shops 30% less."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "nha-massage",
    "c": "ticket",
    "ic": "massage",
@@ -5380,42 +5187,6 @@
     "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
     "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
    ],
-   "ph": []
-  },
-  {
-   "id": "nha-trang-c062",
-   "c": "ticket",
-   "ic": "temple",
-   "n": [
-    "포나가르 사원",
-    "Po Nagar towers"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    30000,
-    30000
-   ],
-   "cau": 30000,
-   "rip": 30000,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 1,
-   "wt": [
-    "로컬 식당 25,000~45,000동, 해변 식당 70,000+. 시내 2군 지역이 현지가.",
-    "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
-   ],
-   "v5": 1,
    "ph": []
   }
  ],
@@ -5654,5 +5425,31 @@
    "섬 투어의 추가 요금과 해산물 무게. 택시는 그랩 가격 확인.",
    "Island tours add fees; watch seafood weight. Compare with the Grab fare."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "police",
+   "n": "113",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "115",
+   "t": [
+    "구급",
+    "Ambulance"
+   ]
+  },
+  {
+   "k": "fire",
+   "n": "114",
+   "t": [
+    "소방",
+    "Fire"
+   ]
+  }
+ ]
 }

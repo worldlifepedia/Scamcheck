@@ -21,7 +21,7 @@
   "JFK taxi is a flat $70 plus tolls; “$150” is a scam"
  ],
  "safety": {
-  "level": "양호",
+  "level": "보통",
   "note": [
    "지하철 소매치기·폰 낚아채기. 밤엔 사람 많은 역 이용.",
    "Subway pickpockets and phone snatches. Use busy stations at night."
@@ -259,7 +259,6 @@
     "Official taxi stand only"
    ],
    "si": 0,
-   "im": "tshirt",
    "top": 1,
    "ng": 1,
    "fixed": 0,
@@ -857,267 +856,6 @@
    "ph": []
   },
   {
-   "id": "nyc-pizza",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "피자 1조각",
-    "Pizza slice"
-   ],
-   "s": [
-    "슬라이스샵",
-    "Slice shop"
-   ],
-   "f": [
-    3.5,
-    5
-   ],
-   "cau": 7,
-   "rip": 9,
-   "tg": [
-    "$3.5~5",
-    "$3.5–5"
-   ],
-   "tp": [
-    "관광지 $6",
-    "Tourist spots $6"
-   ],
-   "si": 2,
-   "top": 2,
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "$1.5 슬라이스는 이제 $2~3.5, 베이글 $2~4. 관광지(타임스스퀘어) 2배 — 동네 델리가 정답.",
-    "The $1.50 slice is now $2–3.50 and a bagel $2–4. Times Square doubles it; neighbourhood delis are the answer."
-   ],
-   "ph": []
-  },
-  {
-   "id": "new-york-c050",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "옥소테일 1인",
-    "Oxtail plate"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    15.0,
-    25.0
-   ],
-   "cau": 39.0,
-   "rip": 57.5,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 트레이더 조·알디, 편의점은 2.5배.",
-    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "new-york-c049",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "샤오롱바오 6개",
-    "Soup dumplings, 6"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    12.0,
-    18.0
-   ],
-   "cau": 28.0,
-   "rip": 41.5,
-   "tg": [
-    "6개",
-    "6 pcs"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "dimsum",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "바 생맥주 $8~10, 슈퍼 6팩 $12~16. 해피아워 $5~6.",
-    "Bar draft $8–10; supermarket six-packs $12–16; happy hour $5–6."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "new-york-c080",
-   "c": "fruit",
-   "ic": "coffee",
-   "n": [
-    "할랄 푸드 카트",
-    "Halal cart platter"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    10.0,
-    16.0
-   ],
-   "cau": 25.0,
-   "rip": 37.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "coffee",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 트레이더 조·알디, 편의점은 2.5배.",
-    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "new-york-c051",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "치킨 오버 라이스",
-    "Chicken over rice"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    10.0,
-    14.0
-   ],
-   "cau": 21.5,
-   "rip": 32.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 트레이더 조·알디, 편의점은 2.5배.",
-    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "nyc-halal",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "할랄 카트 1접시",
-    "Halal cart plate"
-   ],
-   "s": [
-    "거리 카트",
-    "Street cart"
-   ],
-   "f": [
-    8,
-    12
-   ],
-   "cau": 15,
-   "rip": 19,
-   "tg": [
-    "$8~12",
-    "$8–12"
-   ],
-   "tp": [
-    "밥+고기+소스",
-    "Rice, meat, sauce"
-   ],
-   "si": 2,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 트레이더 조·알디, 편의점은 2.5배.",
-    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
-   ],
-   "ph": []
-  },
-  {
-   "id": "new-york-c003",
-   "c": "fruit",
-   "ic": "coffee",
-   "n": [
-    "할랄 카트 밥",
-    "Halal cart platter"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    8.0,
-    12.0
-   ],
-   "cau": 18.5,
-   "rip": 27.5,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "coffee",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 트레이더 조·알디, 편의점은 2.5배.",
-    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "new-york-c042",
    "c": "fruit",
    "ic": "food",
@@ -1151,305 +889,6 @@
    "wt": [
     "과일은 트레이더 조·알디, 편의점은 2.5배.",
     "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "new-york-c046",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "아레파",
-    "Arepa"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    8.0,
-    12.0
-   ],
-   "cau": 18.5,
-   "rip": 27.5,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 트레이더 조·알디, 편의점은 2.5배.",
-    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "new-york-c047",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "도사",
-    "Dosa"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    8.0,
-    12.0
-   ],
-   "cau": 18.5,
-   "rip": 27.5,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 트레이더 조·알디, 편의점은 2.5배.",
-    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "new-york-c053",
-   "c": "fruit",
-   "ic": "coffee",
-   "n": [
-    "팔라펠 플래터",
-    "Falafel platter"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    8.0,
-    12.0
-   ],
-   "cau": 18.5,
-   "rip": 27.5,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "coffee",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 트레이더 조·알디, 편의점은 2.5배.",
-    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "new-york-c041",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "베이컨 에그 샌드위치",
-    "Bacon egg and cheese"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    6.0,
-    10.0
-   ],
-   "cau": 15.5,
-   "rip": 23.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "cheese",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "$1.5 슬라이스는 이제 $2~3.5, 베이글 $2~4. 관광지(타임스스퀘어) 2배 — 동네 델리가 정답.",
-    "The $1.50 slice is now $2–3.50 and a bagel $2–4. Times Square doubles it; neighbourhood delis are the answer."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "new-york-c048",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "만두 6개",
-    "Dumplings, 6"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    6.0,
-    10.0
-   ],
-   "cau": 15.5,
-   "rip": 23.0,
-   "tg": [
-    "6개",
-    "6 pcs"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "dimsum",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 트레이더 조·알디, 편의점은 2.5배.",
-    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "new-york-c043",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "크니시",
-    "Knish"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    5.0,
-    8.0
-   ],
-   "cau": 12.5,
-   "rip": 18.5,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 트레이더 조·알디, 편의점은 2.5배.",
-    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "new-york-c045",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "타말레",
-    "Tamale cart"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    5.0,
-    8.0
-   ],
-   "cau": 12.5,
-   "rip": 18.5,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 트레이더 조·알디, 편의점은 2.5배.",
-    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "new-york-c000",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "피자 슬라이스",
-    "Pizza slice"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    4.0,
-    6.0
-   ],
-   "cau": 9.5,
-   "rip": 14.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "$1.5 슬라이스는 이제 $2~3.5, 베이글 $2~4. 관광지(타임스스퀘어) 2배 — 동네 델리가 정답.",
-    "The $1.50 slice is now $2–3.50 and a bagel $2–4. Times Square doubles it; neighbourhood delis are the answer."
    ],
    "v5": 1,
    "ph": []
@@ -1492,144 +931,33 @@
    "ph": []
   },
   {
-   "id": "new-york-c052",
-   "c": "fruit",
+   "id": "nyc-pizza",
+   "c": "dining",
    "ic": "food",
    "n": [
-    "엠파나다 2개",
-    "Empanadas, 2"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    4.0,
-    6.0
-   ],
-   "cau": 9.5,
-   "rip": 14.0,
-   "tg": [
-    "2개",
-    "2 pcs"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 트레이더 조·알디, 편의점은 2.5배.",
-    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "new-york-c077",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "슬라이스 피자",
+    "피자 1조각",
     "Pizza slice"
    ],
    "s": [
-    "길거리·노점",
-    "Street stall"
+    "슬라이스샵",
+    "Slice shop"
    ],
    "f": [
-    4.0,
-    6.0
-   ],
-   "cau": 9.5,
-   "rip": 14.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "$1.5 슬라이스는 이제 $2~3.5, 베이글 $2~4. 관광지(타임스스퀘어) 2배 — 동네 델리가 정답.",
-    "The $1.50 slice is now $2–3.50 and a bagel $2–4. Times Square doubles it; neighbourhood delis are the answer."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "nyc-bagel",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "베이글+크림치즈",
-    "Bagel with cream cheese"
-   ],
-   "s": [
-    "델리",
-    "Deli"
-   ],
-   "f": [
-    3,
+    3.5,
     5
    ],
    "cau": 7,
    "rip": 9,
    "tg": [
-    "$3~5",
-    "$3–5"
+    "$3.5~5",
+    "$3.5–5"
    ],
    "tp": [
     "관광지 $6",
     "Tourist spots $6"
    ],
    "si": 2,
-   "im": "cheese",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "$1.5 슬라이스는 이제 $2~3.5, 베이글 $2~4. 관광지(타임스스퀘어) 2배 — 동네 델리가 정답.",
-    "The $1.50 slice is now $2–3.50 and a bagel $2–4. Times Square doubles it; neighbourhood delis are the answer."
-   ],
-   "ph": []
-  },
-  {
-   "id": "new-york-bagel",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "베이글",
-    "Bagel"
-   ],
-   "s": [
-    "베이글집",
-    "Bagel shop"
-   ],
-   "f": [
-    3.0,
-    5.0
-   ],
-   "cau": 8.0,
-   "rip": 11.5,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "크림치즈 추가",
-    "Add cream cheese"
-   ],
-   "si": 0,
-   "im": "streetfood",
+   "top": 2,
    "vl": "local",
    "ng": 1,
    "fixed": 0,
@@ -1637,44 +965,6 @@
     "$1.5 슬라이스는 이제 $2~3.5, 베이글 $2~4. 관광지(타임스스퀘어) 2배 — 동네 델리가 정답.",
     "The $1.50 slice is now $2–3.50 and a bagel $2–4. Times Square doubles it; neighbourhood delis are the answer."
    ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "new-york-c044",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "바이알리",
-    "Bialy"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    3.0,
-    5.0
-   ],
-   "cau": 8.0,
-   "rip": 11.5,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "바 생맥주 $8~10, 슈퍼 6팩 $12~16. 해피아워 $5~6.",
-    "Bar draft $8–10; supermarket six-packs $12–16; happy hour $5–6."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -1943,6 +1233,43 @@
    "ph": []
   },
   {
+   "id": "new-york-c050",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "옥소테일 1인",
+    "Oxtail plate"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    15.0,
+    25.0
+   ],
+   "cau": 39.0,
+   "rip": 57.5,
+   "tg": [
+    "1인",
+    "Per person"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 트레이더 조·알디, 편의점은 2.5배.",
+    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "new-york-meal",
    "c": "dining",
    "ic": "food",
@@ -2132,6 +1459,266 @@
    "ph": []
   },
   {
+   "id": "new-york-c049",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "샤오롱바오 6개",
+    "Soup dumplings, 6"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    12.0,
+    18.0
+   ],
+   "cau": 28.0,
+   "rip": 41.5,
+   "tg": [
+    "6개",
+    "6 pcs"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "dimsum",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "바 생맥주 $8~10, 슈퍼 6팩 $12~16. 해피아워 $5~6.",
+    "Bar draft $8–10; supermarket six-packs $12–16; happy hour $5–6."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "new-york-c080",
+   "c": "dining",
+   "ic": "coffee",
+   "n": [
+    "할랄 푸드 카트",
+    "Halal cart platter"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    10.0,
+    16.0
+   ],
+   "cau": 25.0,
+   "rip": 37.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "coffee",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 트레이더 조·알디, 편의점은 2.5배.",
+    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "new-york-c051",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "치킨 오버 라이스",
+    "Chicken over rice"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    10.0,
+    14.0
+   ],
+   "cau": 21.5,
+   "rip": 32.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 트레이더 조·알디, 편의점은 2.5배.",
+    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "nyc-halal",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "할랄 카트 1접시",
+    "Halal cart plate"
+   ],
+   "s": [
+    "거리 카트",
+    "Street cart"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "cau": 15,
+   "rip": 19,
+   "tg": [
+    "$8~12",
+    "$8–12"
+   ],
+   "tp": [
+    "밥+고기+소스",
+    "Rice, meat, sauce"
+   ],
+   "si": 2,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 트레이더 조·알디, 편의점은 2.5배.",
+    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
+   ],
+   "ph": []
+  },
+  {
+   "id": "new-york-c046",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "아레파",
+    "Arepa"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    8.0,
+    12.0
+   ],
+   "cau": 18.5,
+   "rip": 27.5,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 트레이더 조·알디, 편의점은 2.5배.",
+    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "new-york-c047",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "도사",
+    "Dosa"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    8.0,
+    12.0
+   ],
+   "cau": 18.5,
+   "rip": 27.5,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 트레이더 조·알디, 편의점은 2.5배.",
+    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "new-york-c053",
+   "c": "dining",
+   "ic": "coffee",
+   "n": [
+    "팔라펠 플래터",
+    "Falafel platter"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    8.0,
+    12.0
+   ],
+   "cau": 18.5,
+   "rip": 27.5,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 트레이더 조·알디, 편의점은 2.5배.",
+    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "nyc-cheesecake",
    "c": "dining",
    "ic": "ice",
@@ -2282,6 +1869,82 @@
    "ph": []
   },
   {
+   "id": "new-york-c041",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "베이컨 에그 샌드위치",
+    "Bacon egg and cheese"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    6.0,
+    10.0
+   ],
+   "cau": 15.5,
+   "rip": 23.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "cheese",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "$1.5 슬라이스는 이제 $2~3.5, 베이글 $2~4. 관광지(타임스스퀘어) 2배 — 동네 델리가 정답.",
+    "The $1.50 slice is now $2–3.50 and a bagel $2–4. Times Square doubles it; neighbourhood delis are the answer."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "new-york-c048",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "만두 6개",
+    "Dumplings, 6"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    6.0,
+    10.0
+   ],
+   "cau": 15.5,
+   "rip": 23.0,
+   "tg": [
+    "6개",
+    "6 pcs"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "dimsum",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 트레이더 조·알디, 편의점은 2.5배.",
+    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "new-york-c056",
    "c": "dining",
    "ic": "food",
@@ -2358,6 +2021,80 @@
    "ph": []
   },
   {
+   "id": "new-york-c043",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "크니시",
+    "Knish"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    5.0,
+    8.0
+   ],
+   "cau": 12.5,
+   "rip": 18.5,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 트레이더 조·알디, 편의점은 2.5배.",
+    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "new-york-c045",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "타말레",
+    "Tamale cart"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    5.0,
+    8.0
+   ],
+   "cau": 12.5,
+   "rip": 18.5,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 트레이더 조·알디, 편의점은 2.5배.",
+    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "new-york-c057",
    "c": "dining",
    "ic": "food",
@@ -2390,6 +2127,43 @@
    "wt": [
     "동네 델리·푸드트럭이 타임스스퀘어의 절반.",
     "Neighbourhood delis and food trucks are half of Times Square."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "new-york-c052",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "엠파나다 2개",
+    "Empanadas, 2"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    4.0,
+    6.0
+   ],
+   "cau": 9.5,
+   "rip": 14.0,
+   "tg": [
+    "2개",
+    "2 pcs"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 트레이더 조·알디, 편의점은 2.5배.",
+    "Fruit: Trader Joe's or Aldi; convenience stores cost 2.5×."
    ],
    "v5": 1,
    "ph": []
@@ -2546,6 +2320,118 @@
    "ph": []
   },
   {
+   "id": "nyc-bagel",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "베이글+크림치즈",
+    "Bagel with cream cheese"
+   ],
+   "s": [
+    "델리",
+    "Deli"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "cau": 7,
+   "rip": 9,
+   "tg": [
+    "$3~5",
+    "$3–5"
+   ],
+   "tp": [
+    "관광지 $6",
+    "Tourist spots $6"
+   ],
+   "si": 2,
+   "im": "cheese",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "$1.5 슬라이스는 이제 $2~3.5, 베이글 $2~4. 관광지(타임스스퀘어) 2배 — 동네 델리가 정답.",
+    "The $1.50 slice is now $2–3.50 and a bagel $2–4. Times Square doubles it; neighbourhood delis are the answer."
+   ],
+   "ph": []
+  },
+  {
+   "id": "new-york-bagel",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "베이글",
+    "Bagel"
+   ],
+   "s": [
+    "베이글집",
+    "Bagel shop"
+   ],
+   "f": [
+    3.0,
+    5.0
+   ],
+   "cau": 8.0,
+   "rip": 11.5,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "크림치즈 추가",
+    "Add cream cheese"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "$1.5 슬라이스는 이제 $2~3.5, 베이글 $2~4. 관광지(타임스스퀘어) 2배 — 동네 델리가 정답.",
+    "The $1.50 slice is now $2–3.50 and a bagel $2–4. Times Square doubles it; neighbourhood delis are the answer."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "new-york-c044",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "바이알리",
+    "Bialy"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    3.0,
+    5.0
+   ],
+   "cau": 8.0,
+   "rip": 11.5,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "바 생맥주 $8~10, 슈퍼 6팩 $12~16. 해피아워 $5~6.",
+    "Bar draft $8–10; supermarket six-packs $12–16; happy hour $5–6."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "new-york-c018",
    "c": "dining",
    "ic": "food",
@@ -2602,8 +2488,8 @@
    "cau": 8.0,
    "rip": 11.5,
    "tg": [
-    "1잔",
-    "Per cup"
+    "1개",
+    "Each"
    ],
    "tp": [
     "메뉴판·현지 표준가",
@@ -2721,43 +2607,6 @@
    ],
    "si": 0,
    "im": "honey",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "박물관 샵·동네 약국이 관광지보다 30% 쌉니다.",
-    "Museum shops and neighbourhood pharmacies are 30% under souvenir stores."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "new-york-tote",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "에코백",
-    "Tote bag"
-   ],
-   "s": [
-    "시장",
-    "Market"
-   ],
-   "f": [
-    21.5,
-    54.0
-   ],
-   "cau": 83.5,
-   "rip": 124.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "시장이 싸다",
-    "Markets are cheapest"
-   ],
-   "si": 0,
-   "im": "bag",
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -3275,7 +3124,6 @@
     "TKTS same-day discounts"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 0,
    "wt": [
@@ -3863,43 +3711,6 @@
    "ph": []
   },
   {
-   "id": "new-york-c085",
-   "c": "ticket",
-   "ic": "gem",
-   "n": [
-    "메트 미술관",
-    "The Met"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    30.0,
-    30.0
-   ],
-   "cau": 30.0,
-   "rip": 30.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "im": "museum",
-   "ng": 0,
-   "fixed": 1,
-   "wt": [
-    "온라인 10% 쌉니다.",
-    "Online tickets are 10% less."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "new-york-c068",
    "c": "ticket",
    "ic": "gem",
@@ -4311,5 +4122,15 @@
    "택시 팁·터널비, ‘CD 팔이’와 공원 사기. 가격 먼저 확인.",
    "Taxi tips and tunnel tolls, CD sellers and park scams. Ask the price first."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "emergency",
+   "n": "911",
+   "t": [
+    "통합 긴급",
+    "Emergency"
+   ]
+  }
+ ]
 }

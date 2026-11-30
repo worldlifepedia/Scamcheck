@@ -803,44 +803,6 @@
    "ph": []
   },
   {
-   "id": "bud-goulash",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "굴라시 수프",
-    "Goulash soup"
-   ],
-   "s": [
-    "식당",
-    "Restaurant"
-   ],
-   "f": [
-    2500,
-    4000
-   ],
-   "cau": 5500,
-   "rip": 7000,
-   "tg": [
-    "2,500~4,000",
-    "2,500–4,000"
-   ],
-   "tp": [
-    "관광지 5,000",
-    "Tourist spots 5,000"
-   ],
-   "si": 1,
-   "im": "seafood",
-   "top": 2,
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "랑고시 1,200~1,800HUF, 관광지 2,500+. 중앙시장(바샤르차르나) 1층이 저렴, 2층은 관광가.",
-    "Lángos 1,200–1,800 HUF, 2,500+ tourist. The Great Market Hall ground floor is cheap; upstairs is tourist-priced."
-   ],
-   "ph": []
-  },
-  {
    "id": "budapest-c050",
    "c": "fruit",
    "ic": "food",
@@ -875,191 +837,6 @@
     "Fruit: Great Market Hall ground floor or Aldi."
    ],
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bud-langos",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "랑고시",
-    "Lángos"
-   ],
-   "s": [
-    "노점·식당",
-    "Stall"
-   ],
-   "f": [
-    1500,
-    2500
-   ],
-   "cau": 3200,
-   "rip": 4200,
-   "tg": [
-    "1,500~2,500",
-    "1,500–2,500"
-   ],
-   "tp": [
-    "치즈·사워크림 추가",
-    "Cheese and sour cream extra"
-   ],
-   "si": 1,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "랑고시 1,200~1,800HUF, 관광지 2,500+. 중앙시장(바샤르차르나) 1층이 저렴, 2층은 관광가.",
-    "Lángos 1,200–1,800 HUF, 2,500+ tourist. The Great Market Hall ground floor is cheap; upstairs is tourist-priced."
-   ],
-   "ph": []
-  },
-  {
-   "id": "budapest-c049",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "후르커",
-    "Hurka"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    1500.0,
-    2500.0
-   ],
-   "cau": 3875.0,
-   "rip": 5750.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 그레이트 마켓 1층·알디.",
-    "Fruit: Great Market Hall ground floor or Aldi."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "budapest-c005",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "괴뢰그",
-    "Lángos"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    1200.0,
-    2000.0
-   ],
-   "cau": 3100.0,
-   "rip": 4600.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 그레이트 마켓 1층·알디.",
-    "Fruit: Great Market Hall ground floor or Aldi."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "budapest-c008",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "휘핑 크림 팬케이크",
-    "Palacsinta"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    1200.0,
-    2000.0
-   ],
-   "cau": 3100.0,
-   "rip": 4600.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "cake",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 그레이트 마켓 1층·알디.",
-    "Fruit: Great Market Hall ground floor or Aldi."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bud-chimney",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "쿠르토시칼라치",
-    "Chimney cake"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    1000,
-    1800
-   ],
-   "cau": 2500,
-   "rip": 3200,
-   "tg": [
-    "1,000~1,800",
-    "1,000–1,800"
-   ],
-   "tp": [
-    "관광지 2,500",
-    "Tourist spots 2,500"
-   ],
-   "si": 1,
-   "im": "cake",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 그레이트 마켓 1층·알디.",
-    "Fruit: Great Market Hall ground floor or Aldi."
-   ],
    "ph": []
   },
   {
@@ -1173,46 +950,6 @@
    ],
    "v5": 1,
    "ph": []
-  },
-  {
-   "id": "budapest-chimney",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "쿠르트슈칼라치",
-    "Chimney cake"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    880.0,
-    1410.0
-   ],
-   "cau": 2186.0,
-   "rip": 3243.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "시나몬이 기본",
-    "Cinnamon is standard"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 그레이트 마켓 1층·알디.",
-    "Fruit: Great Market Hall ground floor or Aldi."
-   ],
-   "v4": 1
   },
   {
    "id": "budapest-c043",
@@ -1401,6 +1138,43 @@
     "Fruit: Great Market Hall ground floor or Aldi."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "bud-goulash",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "굴라시 수프",
+    "Goulash soup"
+   ],
+   "s": [
+    "식당",
+    "Restaurant"
+   ],
+   "f": [
+    2500,
+    4000
+   ],
+   "cau": 5500,
+   "rip": 7000,
+   "tg": [
+    "2,500~4,000",
+    "2,500–4,000"
+   ],
+   "tp": [
+    "관광지 5,000",
+    "Tourist spots 5,000"
+   ],
+   "si": 1,
+   "top": 2,
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "랑고시 1,200~1,800HUF, 관광지 2,500+. 중앙시장(바샤르차르나) 1층이 저렴, 2층은 관광가.",
+    "Lángos 1,200–1,800 HUF, 2,500+ tourist. The Great Market Hall ground floor is cheap; upstairs is tourist-priced."
+   ],
    "ph": []
   },
   {
@@ -1633,7 +1407,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "퇴르쾨lt",
+    "퇴르쾨트",
     "Pörkölt"
    ],
    "s": [
@@ -1670,7 +1444,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "퇴ltött káposzta",
+    "퇴르퇴트 카포스타",
     "Stuffed cabbage"
    ],
    "s": [
@@ -1926,6 +1700,79 @@
    "ph": []
   },
   {
+   "id": "bud-langos",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "랑고시",
+    "Lángos"
+   ],
+   "s": [
+    "노점·식당",
+    "Stall"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "cau": 3200,
+   "rip": 4200,
+   "tg": [
+    "1,500~2,500",
+    "1,500–2,500"
+   ],
+   "tp": [
+    "치즈·사워크림 추가",
+    "Cheese and sour cream extra"
+   ],
+   "si": 1,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "랑고시 1,200~1,800HUF, 관광지 2,500+. 중앙시장(바샤르차르나) 1층이 저렴, 2층은 관광가.",
+    "Lángos 1,200–1,800 HUF, 2,500+ tourist. The Great Market Hall ground floor is cheap; upstairs is tourist-priced."
+   ],
+   "ph": []
+  },
+  {
+   "id": "budapest-c049",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "후르커",
+    "Hurka"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    1500.0,
+    2500.0
+   ],
+   "cau": 3875.0,
+   "rip": 5750.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 그레이트 마켓 1층·알디.",
+    "Fruit: Great Market Hall ground floor or Aldi."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "budapest-bud-ruinbar",
    "c": "dining",
    "ic": "food",
@@ -1952,7 +1799,6 @@
     "Tourist ruin bars cost double"
    ],
    "si": 0,
-   "im": "beer",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -2075,6 +1921,44 @@
    "ph": []
   },
   {
+   "id": "budapest-c008",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "휘핑 크림 팬케이크",
+    "Palacsinta"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    1200.0,
+    2000.0
+   ],
+   "cau": 3100.0,
+   "rip": 4600.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "cake",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 그레이트 마켓 1층·알디.",
+    "Fruit: Great Market Hall ground floor or Aldi."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "budapest-c009",
    "c": "dining",
    "ic": "food",
@@ -2093,8 +1977,8 @@
    "cau": 3100.0,
    "rip": 4600.0,
    "tg": [
-    "1잔",
-    "Per cup"
+    "1개",
+    "Each"
    ],
    "tp": [
     "메뉴판·현지 표준가",
@@ -2205,8 +2089,8 @@
    "cau": 2480.0,
    "rip": 3680.0,
    "tg": [
-    "1잔",
-    "Per cup"
+    "1개",
+    "Each"
    ],
    "tp": [
     "메뉴판·현지 표준가",
@@ -2335,6 +2219,46 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "budapest-chimney",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "쿠르트슈칼라치",
+    "Chimney cake"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    880.0,
+    1410.0
+   ],
+   "cau": 2186.0,
+   "rip": 3243.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "시나몬이 기본",
+    "Cinnamon is standard"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 그레이트 마켓 1층·알디.",
+    "Fruit: Great Market Hall ground floor or Aldi."
+   ],
+   "v4": 1
   },
   {
    "id": "bud-coffee",
@@ -3502,7 +3426,6 @@
     "Towel rental extra"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 0,
    "wt": [
@@ -3685,7 +3608,6 @@
     "EU citizen discount"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -4469,5 +4391,31 @@
    "택시 호객과 환전 수수료 함정. 공식 택시 앱 사용.",
    "Taxi touts and exchange-fee traps. Use the official taxi app."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "emergency",
+   "n": "112",
+   "t": [
+    "통합 긴급",
+    "Emergency"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "104",
+   "t": [
+    "구급",
+    "Ambulance"
+   ]
+  },
+  {
+   "k": "police",
+   "n": "107",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  }
+ ]
 }

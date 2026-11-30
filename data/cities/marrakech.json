@@ -21,10 +21,10 @@
   "Posted airport fare is 80 MAD by day; 300 is overcharging"
  ],
  "safety": {
-  "level": "양호",
+  "level": "보통",
   "note": [
-   "메디나 골목에서 길 안내·가게 유도가 많다. 밤에는 큰길로.",
-   "Heavy guiding and shop diversion in the medina. Use main streets at night."
+   "메디나 골목에서 길 안내·가게 유도가 많다. 밤에는 큰길로. 일반 치안은 크게 나쁘지 않지만 관광지 소매치기가 많습니다.",
+   "Heavy guiding and shop diversion in the medina. Use main streets at night. General safety is fine; sightseeing areas have many pickpockets."
   ],
   "methods": [
    {
@@ -736,43 +736,6 @@
    "ph": []
   },
   {
-   "id": "rak-tagine",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "타진 1인",
-    "Tagine"
-   ],
-   "s": [
-    "리야드 밖 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    60,
-    120
-   ],
-   "cau": 160,
-   "rip": 220,
-   "tg": [
-    "60~120",
-    "60–120"
-   ],
-   "tp": [
-    "광장 200",
-    "Square 200"
-   ],
-   "si": 1,
-   "top": 2,
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "광장(제마 엘 프나) 식당 2배. 메디나 골목 로컬 식당 40~70MAD. 민트티 10~15MAD, 광장 30.",
-    "Jemaa el-Fna restaurants double it; medina back-street eateries 40–70 MAD. Mint tea 10–15, 30 on the square."
-   ],
-   "ph": []
-  },
-  {
    "id": "marrakech-c065",
    "c": "fruit",
    "ic": "food",
@@ -1034,43 +997,6 @@
    "ph": []
   },
   {
-   "id": "marrakech-c002",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "하리라",
-    "Harira"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    20.0,
-    40.0
-   ],
-   "cau": 62.0,
-   "rip": 92.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "광장(제마 엘 프나) 식당 2배. 메디나 골목 로컬 식당 40~70MAD. 민트티 10~15MAD, 광장 30.",
-    "Jemaa el-Fna restaurants double it; medina back-street eateries 40–70 MAD. Mint tea 10–15, 30 on the square."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "marrakech-c021",
    "c": "fruit",
    "ic": "food",
@@ -1098,43 +1024,6 @@
    ],
    "si": 0,
    "im": "olive",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메디나 시장(수크)이 광장보다 30% 쌉니다.",
-    "Fruit: medina souk is 30% under the square."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "marrakech-c050",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "므세멘",
-    "Msemen"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    20.0,
-    40.0
-   ],
-   "cau": 62.0,
-   "rip": 92.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -1182,157 +1071,6 @@
    ],
    "v5": 1,
    "ph": []
-  },
-  {
-   "id": "marrakech-c051",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "비사라",
-    "Bissara"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    15.0,
-    30.0
-   ],
-   "cau": 46.0,
-   "rip": 69.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메디나 시장(수크)이 광장보다 30% 쌉니다.",
-    "Fruit: medina souk is 30% under the square."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "rak-tea",
-   "c": "fruit",
-   "ic": "coffee",
-   "n": [
-    "민트티 1잔",
-    "Mint tea"
-   ],
-   "s": [
-    "카페·식당",
-    "Cafe"
-   ],
-   "f": [
-    10,
-    20
-   ],
-   "cau": 30,
-   "rip": 45,
-   "tg": [
-    "10~20",
-    "10–20"
-   ],
-   "tp": [
-    "광장 30",
-    "Square 30"
-   ],
-   "si": 1,
-   "im": "tea",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "광장(제마 엘 프나) 식당 2배. 메디나 골목 로컬 식당 40~70MAD. 민트티 10~15MAD, 광장 30.",
-    "Jemaa el-Fna restaurants double it; medina back-street eateries 40–70 MAD. Mint tea 10–15, 30 on the square."
-   ],
-   "ph": []
-  },
-  {
-   "id": "rak-orange",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "오렌지 주스",
-    "Orange juice"
-   ],
-   "s": [
-    "광장 노점",
-    "Square stall"
-   ],
-   "f": [
-    10,
-    20
-   ],
-   "cau": 30,
-   "rip": 45,
-   "tg": [
-    "10~20",
-    "10–20"
-   ],
-   "tp": [
-    "신선한 압착",
-    "Freshly pressed"
-   ],
-   "si": 1,
-   "im": "orange",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메디나 시장(수크)이 광장보다 30% 쌉니다.",
-    "Fruit: medina souk is 30% under the square."
-   ],
-   "ph": []
-  },
-  {
-   "id": "marrakech-msemen",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "음셈멘",
-    "Msemen"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    10.0,
-    20.0
-   ],
-   "cau": 31.0,
-   "rip": 46.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "꿀·아몬드 추가",
-    "Add honey and almonds"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메디나 시장(수크)이 광장보다 30% 쌉니다.",
-    "Fruit: medina souk is 30% under the square."
-   ],
-   "v4": 1
   },
   {
    "id": "rak-msemen",
@@ -1406,6 +1144,43 @@
     "Fruit: medina souk is 30% under the square."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "rak-tagine",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "타진 1인",
+    "Tagine"
+   ],
+   "s": [
+    "리야드 밖 식당",
+    "Local restaurant"
+   ],
+   "f": [
+    60,
+    120
+   ],
+   "cau": 160,
+   "rip": 220,
+   "tg": [
+    "60~120",
+    "60–120"
+   ],
+   "tp": [
+    "광장 200",
+    "Square 200"
+   ],
+   "si": 1,
+   "top": 2,
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "광장(제마 엘 프나) 식당 2배. 메디나 골목 로컬 식당 40~70MAD. 민트티 10~15MAD, 광장 30.",
+    "Jemaa el-Fna restaurants double it; medina back-street eateries 40–70 MAD. Mint tea 10–15, 30 on the square."
+   ],
    "ph": []
   },
   {
@@ -1973,6 +1748,43 @@
    "ph": []
   },
   {
+   "id": "marrakech-c002",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "하리라",
+    "Harira"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    20.0,
+    40.0
+   ],
+   "cau": 62.0,
+   "rip": 92.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "광장(제마 엘 프나) 식당 2배. 메디나 골목 로컬 식당 40~70MAD. 민트티 10~15MAD, 광장 30.",
+    "Jemaa el-Fna restaurants double it; medina back-street eateries 40–70 MAD. Mint tea 10–15, 30 on the square."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "marrakech-c014",
    "c": "dining",
    "ic": "food",
@@ -2048,16 +1860,16 @@
    "ph": []
   },
   {
-   "id": "marrakech-c010",
+   "id": "marrakech-c051",
    "c": "dining",
-   "ic": "coffee",
+   "ic": "food",
    "n": [
-    "민트 차",
-    "Mint tea"
+    "비사라",
+    "Bissara"
    ],
    "s": [
-    "카페",
-    "Cafe"
+    "길거리·노점",
+    "Street stall"
    ],
    "f": [
     15.0,
@@ -2066,21 +1878,20 @@
    "cau": 46.0,
    "rip": 69.0,
    "tg": [
-    "1잔",
-    "Per cup"
+    "1개",
+    "Each"
    ],
    "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
    ],
    "si": 0,
-   "im": "tea",
-   "vl": "local",
-   "ng": 0,
+   "vl": "street",
+   "ng": 1,
    "fixed": 0,
    "wt": [
-    "광장(제마 엘 프나) 식당 2배. 메디나 골목 로컬 식당 40~70MAD. 민트티 10~15MAD, 광장 30.",
-    "Jemaa el-Fna restaurants double it; medina back-street eateries 40–70 MAD. Mint tea 10–15, 30 on the square."
+    "과일은 메디나 시장(수크)이 광장보다 30% 쌉니다.",
+    "Fruit: medina souk is 30% under the square."
    ],
    "v5": 1,
    "ph": []
@@ -2121,6 +1932,80 @@
     "Medina back-street eateries are half of Jemaa el-Fna."
    ],
    "std": 1,
+   "ph": []
+  },
+  {
+   "id": "rak-tea",
+   "c": "dining",
+   "ic": "coffee",
+   "n": [
+    "민트티 1잔",
+    "Mint tea"
+   ],
+   "s": [
+    "카페·식당",
+    "Cafe"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "cau": 30,
+   "rip": 45,
+   "tg": [
+    "10~20",
+    "10–20"
+   ],
+   "tp": [
+    "광장 30",
+    "Square 30"
+   ],
+   "si": 1,
+   "im": "tea",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "광장(제마 엘 프나) 식당 2배. 메디나 골목 로컬 식당 40~70MAD. 민트티 10~15MAD, 광장 30.",
+    "Jemaa el-Fna restaurants double it; medina back-street eateries 40–70 MAD. Mint tea 10–15, 30 on the square."
+   ],
+   "ph": []
+  },
+  {
+   "id": "rak-orange",
+   "c": "dining",
+   "ic": "fruit",
+   "n": [
+    "오렌지 주스",
+    "Orange juice"
+   ],
+   "s": [
+    "광장 노점",
+    "Square stall"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "cau": 30,
+   "rip": 45,
+   "tg": [
+    "10~20",
+    "10–20"
+   ],
+   "tp": [
+    "신선한 압착",
+    "Freshly pressed"
+   ],
+   "si": 1,
+   "im": "orange",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메디나 시장(수크)이 광장보다 30% 쌉니다.",
+    "Fruit: medina souk is 30% under the square."
+   ],
    "ph": []
   },
   {
@@ -2216,42 +2101,6 @@
    ],
    "cau": 775.0,
    "rip": 1150.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "수크 흥정은 첫 값의 30~40%부터. 아르간 오일은 협동조합 매장이 정품. 광장 상점은 2배.",
-    "In the souks open at 30–40% of the ask; argan oil is genuine at cooperative shops; square-side shops double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "marrakech-c057",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "모로코 랜턴",
-    "Moroccan lantern"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    150.0,
-    400.0
-   ],
-   "cau": 620.0,
-   "rip": 920.0,
    "tg": [
     "1개",
     "Each"
@@ -2895,43 +2744,6 @@
     "In the souks, open at 30–40% of the ask."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "marrakech-c022",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "데이트 500g",
-    "Dates, 500 g"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    40.0,
-    80.0
-   ],
-   "cau": 124.0,
-   "rip": 184.0,
-   "tg": [
-    "500g",
-    "Per 500 g"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "dates",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "수크에서 첫 값의 30~40%부터 흥정.",
-    "In the souks, open at 30–40% of the ask."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -3770,41 +3582,6 @@
    "ph": []
   },
   {
-   "id": "rak-majorelle",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "마조렐 정원",
-    "Jardin Majorelle"
-   ],
-   "s": [
-    "성인",
-    "Adult"
-   ],
-   "f": [
-    170,
-    170
-   ],
-   "cau": 170,
-   "rip": 170,
-   "tg": [
-    "정가 170",
-    "170 fixed"
-   ],
-   "tp": [
-    "온라인 예약",
-    "Book online"
-   ],
-   "si": 2,
-   "ng": 0,
-   "fixed": 1,
-   "wt": [
-    "마조렐 정원 150MAD(온라인 200+ 대행 주의). 사하라 2박 투어 1,500~2,500MAD — 저가는 숙소·식사 별도.",
-    "Majorelle Garden 150 MAD (agents charge 200+). Two-night Sahara tours run 1,500–2,500 MAD — cheap ones exclude lodging and meals."
-   ],
-   "ph": []
-  },
-  {
    "id": "marrakech-c032",
    "c": "ticket",
    "ic": "ticket",
@@ -3903,7 +3680,6 @@
     "Cash sometimes only"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -4251,5 +4027,31 @@
    "길 안내 사기, 물건 집어주고 돈 요구. ‘무료’라는 말은 없습니다.",
    "Guide scams and ‘helpful’ hands that demand money. Nothing is free."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "police",
+   "n": "190",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "15",
+   "t": [
+    "구급",
+    "Ambulance"
+   ]
+  },
+  {
+   "k": "gendarmerie",
+   "n": "177",
+   "t": [
+    "왕립헌병",
+    "Gendarmerie"
+   ]
+  }
+ ]
 }

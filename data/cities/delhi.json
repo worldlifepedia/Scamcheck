@@ -623,38 +623,6 @@
    "v4": 1
   },
   {
-   "id": "delhi-c062",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "일렉트릭 오토 3km",
-    "Auto rickshaw, 3 km"
-   ],
-   "s": [
-    "택시",
-    "Taxi"
-   ],
-   "f": [
-    80.0,
-    150.0
-   ],
-   "cau": 232.0,
-   "rip": 345.0,
-   "tg": [
-    "편도",
-    "One way"
-   ],
-   "tp": [
-    "미터 요구",
-    "Ask for the meter"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "delhi-c080",
    "c": "taxi",
    "ic": "train",
@@ -798,43 +766,6 @@
    "ph": []
   },
   {
-   "id": "del-thali",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "탈리 1접시",
-    "Thali"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    150,
-    300
-   ],
-   "cau": 400,
-   "rip": 550,
-   "tg": [
-    "150~300",
-    "150–300"
-   ],
-   "tp": [
-    "관광지 400",
-    "Tourist spots 400"
-   ],
-   "si": 2,
-   "top": 2,
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 로컬 과일가게, 호텔 3배.",
-    "Fruit: local fruit carts; hotels triple it."
-   ],
-   "ph": []
-  },
-  {
    "id": "delhi-c049",
    "c": "fruit",
    "ic": "food",
@@ -862,120 +793,6 @@
    ],
    "si": 0,
    "im": "pomegranate",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 로컬 과일가게, 호텔 3배.",
-    "Fruit: local fruit carts; hotels triple it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "delhi-c030",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "마살라 도사",
-    "Masala dosa"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    120.0,
-    200.0
-   ],
-   "cau": 310.0,
-   "rip": 460.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 로컬 과일가게, 호텔 3배.",
-    "Fruit: local fruit carts; hotels triple it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "delhi-dosa",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "도사",
-    "Dosa"
-   ],
-   "s": [
-    "남인도 식당",
-    "South Indian shop"
-   ],
-   "f": [
-    95.0,
-    185.0
-   ],
-   "cau": 287.0,
-   "rip": 425.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "삼바르 리필 무료",
-    "Sambar refills are free"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 로컬 과일가게, 호텔 3배.",
-    "Fruit: local fruit carts; hotels triple it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "delhi-c002",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "파브 바지",
-    "Pav bhaji"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    100.0,
-    180.0
-   ],
-   "cau": 279.0,
-   "rip": 414.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -1021,44 +838,6 @@
     "과일은 로컬 과일가게, 호텔 3배.",
     "Fruit: local fruit carts; hotels triple it."
    ],
-   "ph": []
-  },
-  {
-   "id": "delhi-c028",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "촐레 바투레",
-    "Chole bhature"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    80.0,
-    150.0
-   ],
-   "cau": 232.0,
-   "rip": 345.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "tshirt",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 로컬 과일가게, 호텔 3배.",
-    "Fruit: local fruit carts; hotels triple it."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -1122,43 +901,6 @@
    "tg": [
     "200g",
     "Per 200 g"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 로컬 과일가게, 호텔 3배.",
-    "Fruit: local fruit carts; hotels triple it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "delhi-c009",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "라브리",
-    "Rabri"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    60.0,
-    120.0
-   ],
-   "cau": 186.0,
-   "rip": 276.0,
-   "tg": [
-    "1개",
-    "Each"
    ],
    "tp": [
     "현지인 표준가, 흥정 가능",
@@ -1362,43 +1104,6 @@
    "ph": []
   },
   {
-   "id": "delhi-c005",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "다히 바알라",
-    "Dahi bhalla"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    60.0,
-    100.0
-   ],
-   "cau": 155.0,
-   "rip": 230.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 로컬 과일가게, 호텔 3배.",
-    "Fruit: local fruit carts; hotels triple it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "delhi-c007",
    "c": "fruit",
    "ic": "food",
@@ -1425,7 +1130,6 @@
     "Local norm; haggling is normal"
    ],
    "si": 0,
-   "im": "seafood",
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -1620,43 +1324,6 @@
    "wt": [
     "생수 20루피. 수돗물·얼음 금지, 호텔 물만.",
     "Bottled water 20 rupees; avoid tap water and ice except at hotels."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "delhi-c003",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "바다 파브",
-    "Vada pav"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    30.0,
-    60.0
-   ],
-   "cau": 93.0,
-   "rip": 138.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 로컬 과일가게, 호텔 3배.",
-    "Fruit: local fruit carts; hotels triple it."
    ],
    "v5": 1,
    "ph": []
@@ -2334,43 +2001,6 @@
    "ph": []
   },
   {
-   "id": "delhi-c025",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "타알리 1접시",
-    "Thali"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    150.0,
-    300.0
-   ],
-   "cau": 465.0,
-   "rip": 690.0,
-   "tg": [
-    "1인분",
-    "Per person"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "로컬 식당이 카나트 플레이스의 절반.",
-    "Local diners are half of Connaught Place."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "delhi-c045",
    "c": "dining",
    "ic": "beer",
@@ -2404,6 +2034,43 @@
    "wt": [
     "로컬 식당이 카나트 플레이스의 절반.",
     "Local diners are half of Connaught Place."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "delhi-c030",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "마살라 도사",
+    "Masala dosa"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    120.0,
+    200.0
+   ],
+   "cau": 310.0,
+   "rip": 460.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 호텔 3배.",
+    "Fruit: local fruit carts; hotels triple it."
    ],
    "v5": 1,
    "ph": []
@@ -2558,6 +2225,83 @@
    "ph": []
   },
   {
+   "id": "delhi-dosa",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "도사",
+    "Dosa"
+   ],
+   "s": [
+    "남인도 식당",
+    "South Indian shop"
+   ],
+   "f": [
+    95.0,
+    185.0
+   ],
+   "cau": 287.0,
+   "rip": 425.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "삼바르 리필 무료",
+    "Sambar refills are free"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 호텔 3배.",
+    "Fruit: local fruit carts; hotels triple it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "delhi-c002",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "파브 바지",
+    "Pav bhaji"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    100.0,
+    180.0
+   ],
+   "cau": 279.0,
+   "rip": 414.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 호텔 3배.",
+    "Fruit: local fruit carts; hotels triple it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "delhi-c001",
    "c": "dining",
    "ic": "food",
@@ -2595,6 +2339,80 @@
    "ph": []
   },
   {
+   "id": "delhi-c028",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "촐레 바투레",
+    "Chole bhature"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    80.0,
+    150.0
+   ],
+   "cau": 232.0,
+   "rip": 345.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 호텔 3배.",
+    "Fruit: local fruit carts; hotels triple it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "delhi-c009",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "라브리",
+    "Rabri"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    60.0,
+    120.0
+   ],
+   "cau": 186.0,
+   "rip": 276.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 호텔 3배.",
+    "Fruit: local fruit carts; hotels triple it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "delhi-c042",
    "c": "dining",
    "ic": "food",
@@ -2627,6 +2445,43 @@
    "wt": [
     "차이 10~20루피, 라씨 40~60. 관광지 100+. 길거리 차이는 끓인 것만.",
     "Chai 10–20 rupees, lassi 40–60; tourist spots 100+. Only drink street chai that is boiled."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "delhi-c005",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "다히 바알라",
+    "Dahi bhalla"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    60.0,
+    100.0
+   ],
+   "cau": 155.0,
+   "rip": 230.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 호텔 3배.",
+    "Fruit: local fruit carts; hotels triple it."
    ],
    "v5": 1,
    "ph": []
@@ -2702,6 +2557,43 @@
    "wt": [
     "로컬 식당이 카나트 플레이스의 절반.",
     "Local diners are half of Connaught Place."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "delhi-c003",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "바다 파브",
+    "Vada pav"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    30.0,
+    60.0
+   ],
+   "cau": 93.0,
+   "rip": 138.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 호텔 3배.",
+    "Fruit: local fruit carts; hotels triple it."
    ],
    "v5": 1,
    "ph": []
@@ -3630,43 +3522,6 @@
    "ph": []
   },
   {
-   "id": "delhi-magnet",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "냉장고 자석",
-    "Fridge magnet"
-   ],
-   "s": [
-    "시장·기념품점",
-    "Market / souvenir shop"
-   ],
-   "f": [
-    50,
-    100
-   ],
-   "cau": 150.0,
-   "rip": 200.0,
-   "tg": [
-    "기념품 기본",
-    "Basic souvenir"
-   ],
-   "tp": [
-    "공항은 2배.",
-    "Airport shops cost double."
-   ],
-   "si": 0,
-   "im": "magnet",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "정부 엠포리움(델리 하트)이 정찰·정품.",
-    "Government emporiums (Delhi Haat) are fixed and genuine."
-   ],
-   "std": 1,
-   "ph": []
-  },
-  {
    "id": "delhi-c018",
    "c": "gift",
    "ic": "gift",
@@ -3985,7 +3840,6 @@
     "Closed Fridays"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -4068,42 +3922,6 @@
    "ph": []
   },
   {
-   "id": "delhi-c068",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "아그라 포트",
-    "Agra Fort"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    650.0,
-    650.0
-   ],
-   "cau": 650.0,
-   "rip": 650.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 1,
-   "wt": [
-    "타지마할 1,300루피(외국인) — 온라인 예약. 아그라 당일 투어 3,000~5,000루피, 기차가 편합니다.",
-    "Taj Mahal 1,300 rupees for foreigners — book online. Agra day tours 3,000–5,000; the train is easier."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "delhi-del-redfort",
    "c": "ticket",
    "ic": "ticket",
@@ -4130,7 +3948,6 @@
     "Beware ticket touts"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -4213,42 +4030,6 @@
    "ph": []
   },
   {
-   "id": "delhi-c071",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "레드 포트",
-    "Red Fort"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    600.0,
-    600.0
-   ],
-   "cau": 600.0,
-   "rip": 600.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 1,
-   "wt": [
-    "타지마할 1,300루피(외국인) — 온라인 예약. 아그라 당일 투어 3,000~5,000루피, 기차가 편합니다.",
-    "Taj Mahal 1,300 rupees for foreigners — book online. Agra day tours 3,000–5,000; the train is easier."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "delhi-c072",
    "c": "ticket",
    "ic": "ticket",
@@ -4286,7 +4067,7 @@
    "ph": []
   },
   {
-   "id": "del-aksHardham",
+   "id": "del-akshardham",
    "c": "ticket",
    "ic": "temple",
    "n": [
@@ -4623,5 +4404,31 @@
    "택시 미터 거부, ‘호텔 문 닫았다’ 투어 사기. 앱 택시만.",
    "Refused meters and ‘your hotel is closed’ tour scams. Use app taxis."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "emergency",
+   "n": "112",
+   "t": [
+    "통합 긴급",
+    "Emergency"
+   ]
+  },
+  {
+   "k": "police",
+   "n": "100",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "102",
+   "t": [
+    "구급",
+    "Ambulance"
+   ]
+  }
+ ]
 }

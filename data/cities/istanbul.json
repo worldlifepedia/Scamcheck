@@ -21,10 +21,10 @@
   "Lokum is quoted per 100 g — ask for the kilo price"
  ],
  "safety": {
-  "level": "양호",
+  "level": "보통",
   "note": [
-   "T1 트램과 바자르 좁은 골목이 주 무대. 폭력은 드물다.",
-   "Tram T1 and bazaar alleys are the main stage. Violence is rare."
+   "T1 트램과 바자르 좁은 골목이 주 무대. 폭력은 드물다. 일반 치안은 크게 나쁘지 않지만 관광지 소매치기가 많습니다.",
+   "Tram T1 and bazaar alleys are the main stage. Violence is rare. General safety is fine; sightseeing areas have many pickpockets."
   ],
   "methods": [
    {
@@ -486,41 +486,6 @@
    "ph": []
   },
   {
-   "id": "ist-havaist",
-   "c": "taxi",
-   "ic": "bus",
-   "n": [
-    "하바이스트 공항버스",
-    "Havaist airport bus"
-   ],
-   "s": [
-    "1인",
-    "Per person"
-   ],
-   "f": [
-    150,
-    250
-   ],
-   "cau": 320,
-   "rip": 420,
-   "tg": [
-    "150~250",
-    "150–250"
-   ],
-   "tp": [
-    "술탄아흐메트행",
-    "To Sultanahmet"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 600~900TL(호객 주의). 이스탄불카르트 편의점 구매.",
-    "Airport: M11 plus metro 40 TL, Havaist bus 60–90, taxi 600–900 (touts). Buy an Istanbulkart at a kiosk."
-   ],
-   "ph": []
-  },
-  {
    "id": "istanbul-short2",
    "c": "taxi",
    "ic": "taxi",
@@ -553,42 +518,6 @@
    "ng": 0,
    "fixed": 0,
    "std": 1
-  },
-  {
-   "id": "istanbul-c037",
-   "c": "taxi",
-   "ic": "bus",
-   "n": [
-    "공항버스 하바이스트",
-    "Havaist airport bus"
-   ],
-   "s": [
-    "공항",
-    "Airport"
-   ],
-   "f": [
-    150.0,
-    250.0
-   ],
-   "cau": 388.0,
-   "rip": 575.0,
-   "tg": [
-    "1회",
-    "One ride"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "공항→시내 M11+메트로 40TL, 공항버스 60~90TL, 택시 600~900TL(호객 주의). 이스탄불카르트 편의점 구매.",
-    "Airport: M11 plus metro 40 TL, Havaist bus 60–90, taxi 600–900 (touts). Buy an Istanbulkart at a kiosk."
-   ],
-   "v5": 1,
-   "ph": []
   },
   {
    "id": "istanbul-ist-havaist",
@@ -881,117 +810,6 @@
    "ph": []
   },
   {
-   "id": "ist-kebab",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "케밥 1인",
-    "Kebab"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local shop"
-   ],
-   "f": [
-    200,
-    350
-   ],
-   "cau": 450,
-   "rip": 600,
-   "tg": [
-    "200~350",
-    "200–350"
-   ],
-   "tp": [
-    "광장 뷰 2배",
-    "Square views double"
-   ],
-   "si": 1,
-   "im": "rice",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "술탄아흐메트 관광지 2배. 카라쾨이·카드쾨이 로컬 식당이 100~150TL, 관광지 250+.",
-    "Sultanahmet doubles it; Karaköy and Kadıköy locals charge 100–150 TL versus 250+ in tourist spots."
-   ],
-   "ph": []
-  },
-  {
-   "id": "istanbul-c062",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "타부크 괴으슈",
-    "Tavuk göğsü"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    200.0,
-    350.0
-   ],
-   "cau": 542.0,
-   "rip": 805.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 카드쾨이 시장·현지 과일가게. 관광지 2배.",
-    "Fruit: Kadıköy market and local greengrocers; tourist areas double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "istanbul-c002",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "도네르",
-    "Döner"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    120.0,
-    250.0
-   ],
-   "cau": 388.0,
-   "rip": 575.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "술탄아흐메트 관광지 2배. 카라쾨이·카드쾨이 로컬 식당이 100~150TL, 관광지 250+.",
-    "Sultanahmet doubles it; Karaköy and Kadıköy locals charge 100–150 TL versus 250+ in tourist spots."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "istanbul-c011",
    "c": "fruit",
    "ic": "food",
@@ -1101,46 +919,6 @@
    ],
    "v5": 1,
    "ph": []
-  },
-  {
-   "id": "istanbul-doner",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "되네르",
-    "Doner"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    125.0,
-    205.0
-   ],
-   "cau": 318.0,
-   "rip": 471.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "빵 포함 가격",
-    "Price includes bread"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "술탄아흐메트 관광지 2배. 카라쾨이·카드쾨이 로컬 식당이 100~150TL, 관광지 250+.",
-    "Sultanahmet doubles it; Karaköy and Kadıköy locals charge 100–150 TL versus 250+ in tourist spots."
-   ],
-   "v4": 1
   },
   {
    "id": "istanbul-c006",
@@ -1291,81 +1069,6 @@
    "ph": []
   },
   {
-   "id": "istanbul-c003",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "라흐마준",
-    "Lahmacun"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    80.0,
-    150.0
-   ],
-   "cau": 232.0,
-   "rip": 345.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "술탄아흐메트 관광지 2배. 카라쾨이·카드쾨이 로컬 식당이 100~150TL, 관광지 250+.",
-    "Sultanahmet doubles it; Karaköy and Kadıköy locals charge 100–150 TL versus 250+ in tourist spots."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "istanbul-c019",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "석류 주스",
-    "Pomegranate juice"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    80.0,
-    150.0
-   ],
-   "cau": 232.0,
-   "rip": 345.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "orange",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 카드쾨이 시장·현지 과일가게. 관광지 2배.",
-    "Fruit: Kadıköy market and local greengrocers; tourist areas double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "istanbul-c020",
    "c": "fruit",
    "ic": "food",
@@ -1439,192 +1142,6 @@
     "Fruit: Kadıköy market and local greengrocers; tourist areas double it."
    ],
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "istanbul-c054",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "치 코프테",
-    "Çiğ köfte"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    80.0,
-    150.0
-   ],
-   "cau": 232.0,
-   "rip": 345.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 카드쾨이 시장·현지 과일가게. 관광지 2배.",
-    "Fruit: Kadıköy market and local greengrocers; tourist areas double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "istanbul-c058",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "괴즐레메",
-    "Gözleme"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    80.0,
-    150.0
-   ],
-   "cau": 232.0,
-   "rip": 345.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 카드쾨이 시장·현지 과일가게. 관광지 2배.",
-    "Fruit: Kadıköy market and local greengrocers; tourist areas double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "istanbul-c077",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "수 북레니",
-    "Su böreği"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    80.0,
-    140.0
-   ],
-   "cau": 217.0,
-   "rip": 322.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 카드쾨이 시장·현지 과일가게. 관광지 2배.",
-    "Fruit: Kadıköy market and local greengrocers; tourist areas double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "istanbul-c055",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "뵈레크",
-    "Börek"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    60.0,
-    120.0
-   ],
-   "cau": 186.0,
-   "rip": 276.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 카드쾨이 시장·현지 과일가게. 관광지 2배.",
-    "Fruit: Kadıköy market and local greengrocers; tourist areas double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "istanbul-ist-balik",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "발릭 에크메크",
-    "Balik ekmek"
-   ],
-   "s": [
-    "보스포루스 노점",
-    "Bosphorus stall"
-   ],
-   "f": [
-    60.0,
-    100.0
-   ],
-   "cau": 155.0,
-   "rip": 230.0,
-   "tg": [
-    "정찰제",
-    "Fixed"
-   ],
-   "tp": [
-    "갓 구운 생선만",
-    "Only freshly grilled"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 카드쾨이 시장·현지 과일가게. 관광지 2배.",
-    "Fruit: Kadıköy market and local greengrocers; tourist areas double it."
-   ],
-   "v4": 1,
    "ph": []
   },
   {
@@ -2185,6 +1702,80 @@
    "ph": []
   },
   {
+   "id": "ist-kebab",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "케밥 1인",
+    "Kebab"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local shop"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "cau": 450,
+   "rip": 600,
+   "tg": [
+    "200~350",
+    "200–350"
+   ],
+   "tp": [
+    "광장 뷰 2배",
+    "Square views double"
+   ],
+   "si": 1,
+   "im": "rice",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "술탄아흐메트 관광지 2배. 카라쾨이·카드쾨이 로컬 식당이 100~150TL, 관광지 250+.",
+    "Sultanahmet doubles it; Karaköy and Kadıköy locals charge 100–150 TL versus 250+ in tourist spots."
+   ],
+   "ph": []
+  },
+  {
+   "id": "istanbul-c062",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "타부크 괴으슈",
+    "Tavuk göğsü"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    200.0,
+    350.0
+   ],
+   "cau": 542.0,
+   "rip": 805.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 카드쾨이 시장·현지 과일가게. 관광지 2배.",
+    "Fruit: Kadıköy market and local greengrocers; tourist areas double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "istanbul-c053",
    "c": "dining",
    "ic": "food",
@@ -2294,6 +1885,43 @@
     "Efes draft 0.5 L 80–120 TL, 180 tourist; raki at supermarkets is half."
    ],
    "std": 1,
+   "ph": []
+  },
+  {
+   "id": "istanbul-c002",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "도네르",
+    "Döner"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    120.0,
+    250.0
+   ],
+   "cau": 388.0,
+   "rip": 575.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "술탄아흐메트 관광지 2배. 카라쾨이·카드쾨이 로컬 식당이 100~150TL, 관광지 250+.",
+    "Sultanahmet doubles it; Karaköy and Kadıköy locals charge 100–150 TL versus 250+ in tourist spots."
+   ],
+   "v5": 1,
    "ph": []
   },
   {
@@ -2446,6 +2074,46 @@
    "ph": []
   },
   {
+   "id": "istanbul-doner",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "되네르",
+    "Doner"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    125.0,
+    205.0
+   ],
+   "cau": 318.0,
+   "rip": 471.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "빵 포함 가격",
+    "Price includes bread"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "술탄아흐메트 관광지 2배. 카라쾨이·카드쾨이 로컬 식당이 100~150TL, 관광지 250+.",
+    "Sultanahmet doubles it; Karaköy and Kadıköy locals charge 100–150 TL versus 250+ in tourist spots."
+   ],
+   "v4": 1
+  },
+  {
    "id": "istanbul-c004",
    "c": "dining",
    "ic": "food",
@@ -2558,6 +2226,229 @@
    "ph": []
   },
   {
+   "id": "istanbul-c019",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "석류 주스",
+    "Pomegranate juice"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    80.0,
+    150.0
+   ],
+   "cau": 232.0,
+   "rip": 345.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "orange",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 카드쾨이 시장·현지 과일가게. 관광지 2배.",
+    "Fruit: Kadıköy market and local greengrocers; tourist areas double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "istanbul-c003",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "라흐마준",
+    "Lahmacun"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    80.0,
+    150.0
+   ],
+   "cau": 232.0,
+   "rip": 345.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "술탄아흐메트 관광지 2배. 카라쾨이·카드쾨이 로컬 식당이 100~150TL, 관광지 250+.",
+    "Sultanahmet doubles it; Karaköy and Kadıköy locals charge 100–150 TL versus 250+ in tourist spots."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "istanbul-c054",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "치 코프테",
+    "Çiğ köfte"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    80.0,
+    150.0
+   ],
+   "cau": 232.0,
+   "rip": 345.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 카드쾨이 시장·현지 과일가게. 관광지 2배.",
+    "Fruit: Kadıköy market and local greengrocers; tourist areas double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "istanbul-c058",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "괴즐레메",
+    "Gözleme"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    80.0,
+    150.0
+   ],
+   "cau": 232.0,
+   "rip": 345.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 카드쾨이 시장·현지 과일가게. 관광지 2배.",
+    "Fruit: Kadıköy market and local greengrocers; tourist areas double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "istanbul-c077",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "수 북레니",
+    "Su böreği"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    80.0,
+    140.0
+   ],
+   "cau": 217.0,
+   "rip": 322.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 카드쾨이 시장·현지 과일가게. 관광지 2배.",
+    "Fruit: Kadıköy market and local greengrocers; tourist areas double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "istanbul-c055",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "뵈레크",
+    "Börek"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    60.0,
+    120.0
+   ],
+   "cau": 186.0,
+   "rip": 276.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 카드쾨이 시장·현지 과일가게. 관광지 2배.",
+    "Fruit: Kadıköy market and local greengrocers; tourist areas double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "istanbul-coffee",
    "c": "dining",
    "ic": "coffee",
@@ -2630,6 +2521,44 @@
     "Karaköy and Kadıköy locals are half of Sultanahmet."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "istanbul-ist-balik",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "발릭 에크메크",
+    "Balik ekmek"
+   ],
+   "s": [
+    "보스포루스 노점",
+    "Bosphorus stall"
+   ],
+   "f": [
+    60.0,
+    100.0
+   ],
+   "cau": 155.0,
+   "rip": 230.0,
+   "tg": [
+    "정찰제",
+    "Fixed"
+   ],
+   "tp": [
+    "갓 구운 생선만",
+    "Only freshly grilled"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 카드쾨이 시장·현지 과일가게. 관광지 2배.",
+    "Fruit: Kadıköy market and local greengrocers; tourist areas double it."
+   ],
+   "v4": 1,
    "ph": []
   },
   {
@@ -2816,42 +2745,6 @@
    "wt": [
     "그랜드바자르는 첫 값의 40~50%부터 흥정. 향신료는 이집션 바자르가 20% 쌉니다. 카펫은 정찰 매장 권장.",
     "Grand Bazaar: open at 40–50% of the ask. Spices are 20% less at the Spice Bazaar; buy carpets at fixed-price shops."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "istanbul-c027",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "램프",
-    "Mosaic lamp"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    800.0,
-    2500.0
-   ],
-   "cau": 3875.0,
-   "rip": 5750.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "이집션 바자르가 그랜드바자르보다 20% 쌉니다(흥정).",
-    "Spice Bazaar is 20% under the Grand Bazaar, and you still bargain."
    ],
    "v5": 1,
    "ph": []
@@ -4065,42 +3958,6 @@
    "ph": []
   },
   {
-   "id": "istanbul-c041",
-   "c": "ticket",
-   "ic": "temple",
-   "n": [
-    "예레바탄 지하궁",
-    "Basilica Cistern"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    800.0,
-    1200.0
-   ],
-   "cau": 1860.0,
-   "rip": 2760.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "온라인 예약이 줄을 줄입니다.",
-    "Online booking cuts the queue."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "istanbul-c070",
    "c": "ticket",
    "ic": "temple",
@@ -4358,43 +4215,6 @@
    "ph": []
   },
   {
-   "id": "istanbul-ist-hamam",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "하맘 1회",
-    "Hamam"
-   ],
-   "s": [
-    "기본 코스",
-    "Basic package"
-   ],
-   "f": [
-    30.0,
-    60.0
-   ],
-   "cau": 93.0,
-   "rip": 138.0,
-   "tg": [
-    "정찰제",
-    "Fixed"
-   ],
-   "tp": [
-    "팁 별도, 미리 확인",
-    "Tip extra — ask first"
-   ],
-   "si": 0,
-   "im": "massage",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "하맘 1,200~2,000TL, 관광지 2,500+. 수건·스크럽 별도 확인.",
-    "Hamam 1,200–2,000 TL, 2,500+ tourist; confirm towel and scrub extras."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "istanbul-ist-topkapi",
    "c": "ticket",
    "ic": "temple",
@@ -4421,7 +4241,6 @@
     "Harem costs extra"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -4694,5 +4513,15 @@
    "택시 미터 조작, 그랜드바자르 호객. 앱 택시가 안전.",
    "Rigged taxi meters and Grand Bazaar touts. App taxis are safer."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "emergency",
+   "n": "112",
+   "t": [
+    "통합 긴급",
+    "Emergency"
+   ]
+  }
+ ]
 }

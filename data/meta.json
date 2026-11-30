@@ -382,7 +382,7 @@
     "coffee": 800,
     "meal": 3500
    },
-   "src": "BKK 2026.08 요금표"
+   "src": "KSH·Numbeo 2026.11"
   },
   {
    "code": "DE",
@@ -792,5 +792,828 @@
   "typical": 3.5,
   "max": 7,
   "src": "Visa/Mastercard DCC markup 2026 (3–7%)"
+ },
+ "order": {
+  "thailand": [
+   {
+    "ko": "안 맵게",
+    "loc": "ไม่เผ็ดครับ/ค่ะ",
+    "rom": "mâi phèt khráp / khâ",
+    "kr": "마이 펫 크랍/카",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "ไม่ใส่ผักชีครับ/ค่ะ",
+    "rom": "mâi sài phàk-chii",
+    "kr": "마이 싸이 팍치",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "ไม่ใส่น้ำแข็งครับ/ค่ะ",
+    "rom": "mâi sài nám-khæ̌ng",
+    "kr": "마이 싸이 남캥",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "ขอน้ำเปล่าครับ/ค่ะ",
+    "rom": "khɔ̌ɔ nám plàao",
+    "kr": "커 남쁠라오",
+    "en": "Plain water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "เก็บเงินด้วยครับ/ค่ะ",
+    "rom": "kèp ngern dûai",
+    "kr": "켑 응언 두아이",
+    "en": "The bill, please"
+   }
+  ],
+  "japan": [
+   {
+    "ko": "안 맵게",
+    "loc": "辛くしないでください",
+    "rom": "karaku shinaide kudasai",
+    "kr": "카라쿠 시나이데 쿠다사이",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "パクチー抜きでお願いします",
+    "rom": "pakuchii nuki de onegaishimasu",
+    "kr": "파쿠치 누키데 오네가이시마스",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "氷なしでお願いします",
+    "rom": "koori nashi de onegaishimasu",
+    "kr": "코오리 나시데 오네가이시마스",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "お水をください",
+    "rom": "omizu o kudasai",
+    "kr": "오미즈 오 쿠다사이",
+    "en": "Water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "お会計お願いします",
+    "rom": "okaikei onegaishimasu",
+    "kr": "오카이케이 오네가이시마스",
+    "en": "The bill, please"
+   }
+  ],
+  "vietnam": [
+   {
+    "ko": "안 맵게",
+    "loc": "Không cay",
+    "rom": "khong kai",
+    "kr": "콩 까이",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "Không rau mùi",
+    "rom": "khong rau mui",
+    "kr": "콩 라우 무이",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "Không đá",
+    "rom": "khong da",
+    "kr": "콩 다",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "Cho tôi nước lọc",
+    "rom": "cho toi nuoc loc",
+    "kr": "쪼 또이 느억 록",
+    "en": "Plain water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "Cho tôi thanh toán",
+    "rom": "cho toi thanh toan",
+    "kr": "쪼 또이 타인 또안",
+    "en": "The bill, please"
+   }
+  ],
+  "indonesia": [
+   {
+    "ko": "안 맵게",
+    "loc": "Tidak pedas",
+    "rom": "tidak pedas",
+    "kr": "티닥 프다스",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "Tanpa daun ketumbar",
+    "rom": "tanpa daun ketumbar",
+    "kr": "딴빠 다운 끄뚬바르",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "Tanpa es",
+    "rom": "tanpa es",
+    "kr": "딴빠 에스",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "Minta air putih",
+    "rom": "minta air putih",
+    "kr": "민따 아이르 뿌띠",
+    "en": "Plain water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "Minta bill",
+    "rom": "minta bill",
+    "kr": "민따 빌",
+    "en": "The bill, please"
+   }
+  ],
+  "singapore": [
+   {
+    "ko": "안 맵게",
+    "loc": "Not spicy, please",
+    "rom": "not spicy",
+    "kr": "낫 스파이시",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "No coriander, please",
+    "rom": "no coriander",
+    "kr": "노 코리앤더",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "No ice, please",
+    "rom": "no ice",
+    "kr": "노 아이스",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "Water, please",
+    "rom": "water",
+    "kr": "워터",
+    "en": "Water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "The bill, please",
+    "rom": "the bill",
+    "kr": "더 빌",
+    "en": "The bill, please"
+   }
+  ],
+  "taiwan": [
+   {
+    "ko": "안 맵게",
+    "loc": "不要辣",
+    "rom": "búyào là",
+    "kr": "뿌야오 라",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "不要香菜",
+    "rom": "búyào xiāngcài",
+    "kr": "뿌야오 샹차이",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "不要冰",
+    "rom": "búyào bīng",
+    "kr": "뿌야오 빙",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "給我一杯水",
+    "rom": "gěi wǒ yì bēi shuǐ",
+    "kr": "게이 워 이 베이 슈이",
+    "en": "A glass of water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "買單",
+    "rom": "mǎidān",
+    "kr": "마이단",
+    "en": "The bill, please"
+   }
+  ],
+  "south-korea": [
+   {
+    "ko": "안 맵게",
+    "loc": "안 맵게 해주세요",
+    "rom": "an maepge haejuseyo",
+    "kr": "안 맵게 해주세요",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "고수 빼주세요",
+    "rom": "gosu ppaejuseyo",
+    "kr": "고수 빼주세요",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "얼음 빼주세요",
+    "rom": "eoreum ppaejuseyo",
+    "kr": "얼음 빼주세요",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "물 주세요",
+    "rom": "mul juseyo",
+    "kr": "물 주세요",
+    "en": "Water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "계산서 주세요",
+    "rom": "gyesanseo juseyo",
+    "kr": "계산서 주세요",
+    "en": "The bill, please"
+   }
+  ],
+  "spain": [
+   {
+    "ko": "안 맵게",
+    "loc": "Sin picante, por favor",
+    "rom": "seen pee-KAHN-teh",
+    "kr": "신 피깐떼",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "Sin cilantro, por favor",
+    "rom": "seen see-LAHN-tro",
+    "kr": "신 실란트로",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "Sin hielo, por favor",
+    "rom": "seen YEH-lo",
+    "kr": "신 이엘로",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "Agua del grifo, por favor",
+    "rom": "AH-gwa del GREE-fo",
+    "kr": "아과 델 그리포",
+    "en": "Tap water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "La cuenta, por favor",
+    "rom": "la KWEN-ta",
+    "kr": "라 꾸엔따",
+    "en": "The bill, please"
+   }
+  ],
+  "france": [
+   {
+    "ko": "안 맵게",
+    "loc": "Pas épicé, s'il vous plaît",
+    "rom": "pa zay-pee-SAY",
+    "kr": "파 제피세",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "Sans coriandre, s'il vous plaît",
+    "rom": "san ko-RYAN-dr",
+    "kr": "쌩 코리앙드르",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "Sans glaçons, s'il vous plaît",
+    "rom": "san gla-SON",
+    "kr": "쌩 글라송",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "Une carafe d'eau, s'il vous plaît",
+    "rom": "ewn ka-RAF do",
+    "kr": "윈 카라프 도",
+    "en": "A jug of tap water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "L'addition, s'il vous plaît",
+    "rom": "la-dee-SYON",
+    "kr": "라디시옹",
+    "en": "The bill, please"
+   }
+  ],
+  "italy": [
+   {
+    "ko": "안 맵게",
+    "loc": "Non piccante, per favore",
+    "rom": "non peek-KAN-teh",
+    "kr": "논 피칸테",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "Senza coriandolo, per favore",
+    "rom": "SEN-tsa ko-ryan-DO-lo",
+    "kr": "센차 코리안돌로",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "Senza ghiaccio, per favore",
+    "rom": "SEN-tsa GYAT-cho",
+    "kr": "센차 기아초",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "Acqua del rubinetto, per favore",
+    "rom": "AH-kwa del roo-bee-NET-to",
+    "kr": "아쿠아 델 루비네토",
+    "en": "Tap water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "Il conto, per favore",
+    "rom": "eel KON-to",
+    "kr": "일 콘토",
+    "en": "The bill, please"
+   }
+  ],
+  "portugal": [
+   {
+    "ko": "안 맵게",
+    "loc": "Não picante, por favor",
+    "rom": "nowng pee-KAN-te",
+    "kr": "나웅 피칸트",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "Sem coentros, por favor",
+    "rom": "seng KWEN-troosh",
+    "kr": "셍 쿠엔트루스",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "Sem gelo, por favor",
+    "rom": "seng ZHEH-loo",
+    "kr": "셍 젤루",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "Água da torneira, por favor",
+    "rom": "AH-gwa da tor-NAY-ra",
+    "kr": "아구아 다 토르네이라",
+    "en": "Tap water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "A conta, por favor",
+    "rom": "a KON-ta",
+    "kr": "아 콘타",
+    "en": "The bill, please"
+   }
+  ],
+  "czechia": [
+   {
+    "ko": "안 맵게",
+    "loc": "Nepálivé, prosím",
+    "rom": "ne-PAA-li-veh",
+    "kr": "네팔리베",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "Bez koriandru, prosím",
+    "rom": "bez ko-ree-AN-droo",
+    "kr": "베즈 코리안드루",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "Bez ledu, prosím",
+    "rom": "bez LE-doo",
+    "kr": "베즈 레두",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "Vodu, prosím",
+    "rom": "VO-doo",
+    "kr": "보두",
+    "en": "Water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "Zaplatím, prosím",
+    "rom": "ZA-pla-teem",
+    "kr": "자플라팀",
+    "en": "The bill, please"
+   }
+  ],
+  "hungary": [
+   {
+    "ko": "안 맵게",
+    "loc": "Ne legyen csípős",
+    "rom": "ne LE-djen CHEE-push",
+    "kr": "네 레젠 치퍼시",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "Koriander nélkül",
+    "rom": "KO-ree-an-der NEL-kul",
+    "kr": "코리안데르 넬퀼",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "Jég nélkül",
+    "rom": "yayg NEL-kul",
+    "kr": "예그 넬퀼",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "Egy kancsó vizet, kérek",
+    "rom": "edj KAN-cho VEE-zet",
+    "kr": "에지 칸초 비제트",
+    "en": "A jug of water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "A számlát kérem",
+    "rom": "a SAAM-laat KE-rem",
+    "kr": "어 삼라트 케렘",
+    "en": "The bill, please"
+   }
+  ],
+  "turkiye": [
+   {
+    "ko": "안 맵게",
+    "loc": "Acısız olsun",
+    "rom": "a-JUH-suz OL-sun",
+    "kr": "아즈스즈 올순",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "Kişniş olmasın",
+    "rom": "keesh-NEESH OL-ma-sun",
+    "kr": "키시니시 올마슨",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "Buzsuz olsun",
+    "rom": "BOOZ-suz OL-sun",
+    "kr": "부즈수즈 올순",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "Su, lütfen",
+    "rom": "soo LOOT-fen",
+    "kr": "수 뤼트펜",
+    "en": "Water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "Hesap, lütfen",
+    "rom": "he-SAP LOOT-fen",
+    "kr": "헤삽 뤼트펜",
+    "en": "The bill, please"
+   }
+  ],
+  "uae": [
+   {
+    "ko": "안 맵게",
+    "loc": "بدون حار",
+    "rom": "bi-doon haarr",
+    "kr": "비둔 하르",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "بدون كزبرة",
+    "rom": "bi-doon kuz-ba-ra",
+    "kr": "비둔 쿠즈바라",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "بدون ثلج",
+    "rom": "bi-doon thalj",
+    "kr": "비둔 탈즈",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "ماء من فضلك",
+    "rom": "maa min FAD-lik",
+    "kr": "마 민 파들릭",
+    "en": "Water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "الحساب من فضلك",
+    "rom": "al-hi-SAAB min FAD-lik",
+    "kr": "알 히사브 민 파들릭",
+    "en": "The bill, please"
+   }
+  ],
+  "morocco": [
+   {
+    "ko": "안 맵게",
+    "loc": "بلا حار",
+    "rom": "bla haarr",
+    "kr": "블라 하르",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "بلا كسبر",
+    "rom": "bla kes-bor",
+    "kr": "블라 케스보르",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "بلا تلج",
+    "rom": "bla telj",
+    "kr": "블라 텔즈",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "الما عفاك",
+    "rom": "l-maa 3a-FAK",
+    "kr": "엘 마 아팍",
+    "en": "Water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "الحساب عفاك",
+    "rom": "l-hi-SAAB 3a-FAK",
+    "kr": "엘 히삽 아팍",
+    "en": "The bill, please"
+   }
+  ],
+  "egypt": [
+   {
+    "ko": "안 맵게",
+    "loc": "من غير شطة",
+    "rom": "men gher SHAT-ta",
+    "kr": "멘 게르 샤따",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "من غير كزبرة",
+    "rom": "men gher koz-BA-ra",
+    "kr": "멘 게르 코즈바라",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "من غير تلج",
+    "rom": "men gher TALG",
+    "kr": "멘 게르 탈그",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "مياه لو سمحت",
+    "rom": "ma-yah law sa-MAHT",
+    "kr": "마야 로우 사마흐트",
+    "en": "Water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "الحساب لو سمحت",
+    "rom": "el-he-SAAB law sa-MAHT",
+    "kr": "엘 헤삽 로우 사마흐트",
+    "en": "The bill, please"
+   }
+  ],
+  "india": [
+   {
+    "ko": "안 맵게",
+    "loc": "तीखा नहीं",
+    "rom": "TEE-kha na-HEEN",
+    "kr": "티카 나힌",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "धनिया नहीं",
+    "rom": "dha-NI-ya na-HEEN",
+    "kr": "다니야 나힌",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "बर्फ नहीं",
+    "rom": "barf na-HEEN",
+    "kr": "바르프 나힌",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "पानी लाइए",
+    "rom": "PAA-nee LAA-i-ye",
+    "kr": "파니 라이예",
+    "en": "Water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "बिल लाइए",
+    "rom": "bill LAA-i-ye",
+    "kr": "빌 라이예",
+    "en": "The bill, please"
+   }
+  ],
+  "netherlands": [
+   {
+    "ko": "안 맵게",
+    "loc": "Niet pittig, alstublieft",
+    "rom": "neet PIT-tikh",
+    "kr": "니트 피티흐",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "Zonder koriander, alstublieft",
+    "rom": "ZON-der ko-ree-AN-der",
+    "kr": "존더 코리안데르",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "Zonder ijs, alstublieft",
+    "rom": "ZON-der ays",
+    "kr": "존더 에이스",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "Water, alstublieft",
+    "rom": "VA-ter",
+    "kr": "바터",
+    "en": "Water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "De rekening, alstublieft",
+    "rom": "de REH-ke-ning",
+    "kr": "더 레케닝",
+    "en": "The bill, please"
+   }
+  ],
+  "united-kingdom": [
+   {
+    "ko": "안 맵게",
+    "loc": "Not spicy, please",
+    "rom": "not SPY-see",
+    "kr": "낫 스파이시",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "No coriander, please",
+    "rom": "no ko-ree-AN-der",
+    "kr": "노 코리앤더",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "No ice, please",
+    "rom": "no ays",
+    "kr": "노 아이스",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "Tap water, please",
+    "rom": "tap WAW-ter",
+    "kr": "탭 워터",
+    "en": "Tap water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "The bill, please",
+    "rom": "the bill",
+    "kr": "더 빌",
+    "en": "The bill, please"
+   }
+  ],
+  "united-states": [
+   {
+    "ko": "안 맵게",
+    "loc": "Not spicy, please",
+    "rom": "not SPY-see",
+    "kr": "낫 스파이시",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "No cilantro, please",
+    "rom": "no si-LAN-tro",
+    "kr": "노 실란트로",
+    "en": "No cilantro, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "No ice, please",
+    "rom": "no ays",
+    "kr": "노 아이스",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "Tap water, please",
+    "rom": "tap WAW-ter",
+    "kr": "탭 워터",
+    "en": "Tap water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "The check, please",
+    "rom": "the check",
+    "kr": "더 체크",
+    "en": "The check, please"
+   }
+  ],
+  "mexico": [
+   {
+    "ko": "안 맵게",
+    "loc": "Sin picante, por favor",
+    "rom": "seen pee-KAN-te",
+    "kr": "신 피깐테",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "고수 빼고",
+    "loc": "Sin cilantro, por favor",
+    "rom": "seen see-LAN-tro",
+    "kr": "신 실란트로",
+    "en": "No coriander, please"
+   },
+   {
+    "ko": "얼음 빼고",
+    "loc": "Sin hielo, por favor",
+    "rom": "seen YEH-lo",
+    "kr": "신 이엘로",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "Agua, por favor",
+    "rom": "AH-gwa",
+    "kr": "아과",
+    "en": "Water, please"
+   },
+   {
+    "ko": "계산서 주세요",
+    "loc": "La cuenta, por favor",
+    "rom": "la KWEN-ta",
+    "kr": "라 꾸엔따",
+    "en": "The bill, please"
+   }
+  ]
+ },
+ "consular": {
+  "num": "0404",
+  "intl": "+82-2-3210-0404",
+  "tel": "+82232100404",
+  "ko": "영사콜센터 (24시간)",
+  "en": "Korean consular call centre (24h)"
  }
 }

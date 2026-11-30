@@ -58,20 +58,6 @@
    },
    {
     "t": [
-     "쿠시카츠 소스 이중 찍기",
-     "Kushikatsu double dip"
-    ],
-    "h": [
-     "소스에 두 번 찍으면 벌금을 요구하는 집이 있다",
-     "Some shops charge a penalty for double-dipping"
-    ],
-    "f": [
-     "한 번만 찍기, 양배추로 소스 떠먹기",
-     "Dip once and use cabbage to scoop"
-    ]
-   },
-   {
-    "t": [
      "심야 택시 우회·할증",
      "Late-night taxi detour"
     ],
@@ -112,21 +98,6 @@
      "가격 표시 확인, 현금 준비",
      "Check posted prices and pay cash"
     ]
-   },
-   {
-    "t": [
-     "파칭코·사설 도박 유인",
-     "Pachinko gambling lure"
-    ],
-    "h": [
-     "고액 환전을 미끼로 사설 도박장에 데려간다",
-     "Cash-exchange offers lead to illegal gambling rooms"
-    ],
-    "f": [
-     "길에서 오는 제안 전부 거절",
-     "Refuse all street offers"
-    ],
-    "gear": "belt"
    },
    {
     "t": [
@@ -521,42 +492,6 @@
    "ph": []
   },
   {
-   "id": "osaka-airbus",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "공항버스·공항철도 1인",
-    "Airport bus or train, per person"
-   ],
-   "s": [
-    "공항 → 시내",
-    "Airport → city"
-   ],
-   "f": [
-    970,
-    1490
-   ],
-   "cau": 2384.0,
-   "rip": 3129.0,
-   "tg": [
-    "고정 요금",
-    "Fixed fare"
-   ],
-   "tp": [
-    "공식 매표소·기계에서 산다.",
-    "Buy at the official counter or machine."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "간사이공항→난바 난카이 라피트 1,490엔, 공항급행 970엔(45분). 오사카 주유패스 1일 3,500엔은 지하철 4회 이상이면 이득.",
-    "Kansai Airport to Namba: Nankai Rapi:t ¥1,490, airport express ¥970 (45 min). The Osaka Amazing Pass at ¥3,500 pays off after four subway rides."
-   ],
-   "std": 1,
-   "ph": []
-  },
-  {
    "id": "osaka-short2",
    "c": "taxi",
    "ic": "taxi",
@@ -725,44 +660,6 @@
    "ph": []
   },
   {
-   "id": "osa-takoyaki",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "타코야키 8개",
-    "Takoyaki, 8 pieces"
-   ],
-   "s": [
-    "도톤보리·신세카이",
-    "Dotonbori"
-   ],
-   "f": [
-    500,
-    700
-   ],
-   "cau": 900,
-   "rip": 1200,
-   "tg": [
-    "500~700엔",
-    "¥500–700"
-   ],
-   "tp": [
-    "관광지 900엔",
-    "Tourist spots ¥900"
-   ],
-   "si": 2,
-   "im": "takoyaki",
-   "top": 2,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "도톤보리 노점 타코야키 400~600엔은 관광 프리미엄. 신세카이 쿠시카쓰·우메다 지하 식당가가 30% 쌉니다. 점심 세트를 노리세요.",
-    "Dotonbori takoyaki at ¥400–600 carries a tourist premium; Shinsekai kushikatsu and Umeda basement dining run 30% less. Go at lunch for sets."
-   ],
-   "ph": []
-  },
-  {
    "id": "osaka-melon",
    "c": "fruit",
    "ic": "food",
@@ -843,156 +740,6 @@
    "v4": 1
   },
   {
-   "id": "osaka-c018",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "고베규 꼬치",
-    "Kobe beef skewer"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    1500,
-    3000
-   ],
-   "cau": 4650,
-   "rip": 6900,
-   "tg": [
-    "1꼬치",
-    "Per skewer"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "yakitori",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 타마데이·라이프 슈퍼. 구로몬시장은 관광가(2배).",
-    "Fruit: Tamade or Life supermarkets; Kuromon market is tourist-priced (2×)."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "osa-okonomiyaki",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "오코노미야키 1장",
-    "Okonomiyaki"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local shops"
-   ],
-   "f": [
-    900,
-    1500
-   ],
-   "cau": 1800,
-   "rip": 2400,
-   "tg": [
-    "900~1,500엔",
-    "¥900–1,500"
-   ],
-   "tp": [
-    "점심 세트 1,000엔",
-    "Lunch set about ¥1,000"
-   ],
-   "si": 2,
-   "im": "okonomiyaki",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "도톤보리 노점 타코야키 400~600엔은 관광 프리미엄. 신세카이 쿠시카쓰·우메다 지하 식당가가 30% 쌉니다. 점심 세트를 노리세요.",
-    "Dotonbori takoyaki at ¥400–600 carries a tourist premium; Shinsekai kushikatsu and Umeda basement dining run 30% less. Go at lunch for sets."
-   ],
-   "ph": []
-  },
-  {
-   "id": "osaka-c017",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "홋타테 구이",
-    "Grilled scallop"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    600,
-    1200
-   ],
-   "cau": 1860,
-   "rip": 2760,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 타마데이·라이프 슈퍼. 구로몬시장은 관광가(2배).",
-    "Fruit: Tamade or Life supermarkets; Kuromon market is tourist-priced (2×)."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "osaka-crepe",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "크레페",
-    "Crepe"
-   ],
-   "s": [
-    "하라주쿠 노점",
-    "Harajuku stand"
-   ],
-   "f": [
-    660,
-    1140
-   ],
-   "cau": 1770,
-   "rip": 2620,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "생크림 많으면 무겁다",
-    "Cream-heavy ones are filling"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 타마데이·라이프 슈퍼. 구로몬시장은 관광가(2배).",
-    "Fruit: Tamade or Life supermarkets; Kuromon market is tourist-priced (2×)."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "osaka-strawberry",
    "c": "fruit",
    "ic": "fruit",
@@ -1059,7 +806,6 @@
     "Many are cash only"
    ],
    "si": 2,
-   "im": "kayatoast",
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -1108,44 +854,6 @@
     "Lawson and 7-Eleven: onigiri ¥130–180, bento ¥500. Namba and Umeda branches discount bento late at night."
    ],
    "v4": 1
-  },
-  {
-   "id": "osaka-c015",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "타코센베이",
-    "Takoyaki senbei"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    300,
-    600
-   ],
-   "cau": 930,
-   "rip": 1380,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "takoyaki",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "도톤보리 노점 타코야키 400~600엔은 관광 프리미엄. 신세카이 쿠시카쓰·우메다 지하 식당가가 30% 쌉니다. 점심 세트를 노리세요.",
-    "Dotonbori takoyaki at ¥400–600 carries a tourist premium; Shinsekai kushikatsu and Umeda basement dining run 30% less. Go at lunch for sets."
-   ],
-   "v5": 1,
-   "ph": []
   },
   {
    "id": "osaka-peach",
@@ -1266,44 +974,6 @@
    "v4": 1
   },
   {
-   "id": "osaka-monaka",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "모나카 아이스",
-    "Monaka ice cream"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    280,
-    480
-   ],
-   "cau": 740,
-   "rip": 1100,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "녹기 전에 바로",
-    "Melts fast"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 타마데이·라이프 슈퍼. 구로몬시장은 관광가(2배).",
-    "Fruit: Tamade or Life supermarkets; Kuromon market is tourist-priced (2×)."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "osaka-softserve",
    "c": "fruit",
    "ic": "food",
@@ -1331,82 +1001,6 @@
    ],
    "si": 0,
    "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 타마데이·라이프 슈퍼. 구로몬시장은 관광가(2배).",
-    "Fruit: Tamade or Life supermarkets; Kuromon market is tourist-priced (2×)."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "osaka-taiyaki",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "타이야키",
-    "Taiyaki"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    190,
-    380
-   ],
-   "cau": 590,
-   "rip": 870,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "팥이 무난",
-    "Red bean is the classic"
-   ],
-   "si": 0,
-   "im": "taiyaki",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 타마데이·라이프 슈퍼. 구로몬시장은 관광가(2배).",
-    "Fruit: Tamade or Life supermarkets; Kuromon market is tourist-priced (2×)."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "osaka-tamago",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "타마고야키 꼬치",
-    "Tamagoyaki skewer"
-   ],
-   "s": [
-    "시장",
-    "Market"
-   ],
-   "f": [
-    190,
-    380
-   ],
-   "cau": 590,
-   "rip": 870,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "츠키지 시장이 유명",
-    "Tsukiji is the classic stop"
-   ],
-   "si": 0,
-   "im": "streetfood",
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -1456,44 +1050,6 @@
     "Fruit: Tamade or Life supermarkets; Kuromon market is tourist-priced (2×)."
    ],
    "v4": 1
-  },
-  {
-   "id": "osaka-dorayaki",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "도라야키",
-    "Dorayaki"
-   ],
-   "s": [
-    "화과자점",
-    "Wagashi shop"
-   ],
-   "f": [
-    190,
-    330
-   ],
-   "cau": 510,
-   "rip": 760,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "팥 앙금이 기본",
-    "Red bean filling"
-   ],
-   "si": 0,
-   "im": "mochi",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 타마데이·라이프 슈퍼. 구로몬시장은 관광가(2배).",
-    "Fruit: Tamade or Life supermarkets; Kuromon market is tourist-priced (2×)."
-   ],
-   "v4": 1,
-   "ph": []
   },
   {
    "id": "osaka-imagawa",
@@ -1574,117 +1130,6 @@
    "v4": 1
   },
   {
-   "id": "osaka-yakitori-s",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "야키토리 꼬치 1개",
-    "Yakitori skewer"
-   ],
-   "s": [
-    "야키토리집",
-    "Yakitori bar"
-   ],
-   "f": [
-    140,
-    280
-   ],
-   "cau": 430,
-   "rip": 640,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "소금(시오)부터",
-    "Start with salt"
-   ],
-   "si": 0,
-   "im": "yakitori",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 타마데이·라이프 슈퍼. 구로몬시장은 관광가(2배).",
-    "Fruit: Tamade or Life supermarkets; Kuromon market is tourist-priced (2×)."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "osa-butaman",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "551 부타만 2개",
-    "551 pork bun, 2"
-   ],
-   "s": [
-    "난바",
-    "Namba"
-   ],
-   "f": [
-    200,
-    260
-   ],
-   "cau": 350,
-   "rip": 450,
-   "tg": [
-    "1개 100~130엔",
-    "¥100–130 each"
-   ],
-   "tp": [
-    "줄 서서 먹는 게 정상",
-    "Queuing is normal"
-   ],
-   "si": 2,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 타마데이·라이프 슈퍼. 구로몬시장은 관광가(2배).",
-    "Fruit: Tamade or Life supermarkets; Kuromon market is tourist-priced (2×)."
-   ],
-   "ph": []
-  },
-  {
-   "id": "osa-kushikatsu",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "쿠시카츠 1개",
-    "Kushikatsu skewer"
-   ],
-   "s": [
-    "신세카이",
-    "Shinsekai"
-   ],
-   "f": [
-    150,
-    250
-   ],
-   "cau": 320,
-   "rip": 450,
-   "tg": [
-    "1개 150~250엔",
-    "¥150–250"
-   ],
-   "tp": [
-    "소스 두 번 찍기 금지",
-    "No double dipping"
-   ],
-   "si": 2,
-   "im": "skewer",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "도톤보리 노점 타코야키 400~600엔은 관광 프리미엄. 신세카이 쿠시카쓰·우메다 지하 식당가가 30% 쌉니다. 점심 세트를 노리세요.",
-    "Dotonbori takoyaki at ¥400–600 carries a tourist premium; Shinsekai kushikatsu and Umeda basement dining run 30% less. Go at lunch for sets."
-   ],
-   "ph": []
-  },
-  {
    "id": "osaka-onigiri-s",
    "c": "fruit",
    "ic": "food",
@@ -1720,6 +1165,44 @@
     "Lawson and 7-Eleven: onigiri ¥130–180, bento ¥500. Namba and Umeda branches discount bento late at night."
    ],
    "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "osa-takoyaki",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "타코야키 8개",
+    "Takoyaki, 8 pieces"
+   ],
+   "s": [
+    "도톤보리·신세카이",
+    "Dotonbori"
+   ],
+   "f": [
+    500,
+    700
+   ],
+   "cau": 900,
+   "rip": 1200,
+   "tg": [
+    "500~700엔",
+    "¥500–700"
+   ],
+   "tp": [
+    "관광지 900엔",
+    "Tourist spots ¥900"
+   ],
+   "si": 2,
+   "im": "takoyaki",
+   "top": 2,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "도톤보리 노점 타코야키 400~600엔은 관광 프리미엄. 신세카이 쿠시카쓰·우메다 지하 식당가가 30% 쌉니다. 점심 세트를 노리세요.",
+    "Dotonbori takoyaki at ¥400–600 carries a tourist premium; Shinsekai kushikatsu and Umeda basement dining run 30% less. Go at lunch for sets."
+   ],
    "ph": []
   },
   {
@@ -1824,7 +1307,6 @@
     "Pricey — check the set"
    ],
    "si": 0,
-   "im": "seafood",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -1946,6 +1428,44 @@
    "wt": [
     "스시로·쿠라 1접시 120~180엔. 구로몬시장 노점 초밥은 2배이니 시장에서는 시식만.",
     "Sushiro and Kura are ¥120–180 a plate; Kuromon market stalls charge double, so taste there rather than dine."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "osaka-c018",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "고베규 꼬치",
+    "Kobe beef skewer"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    1500,
+    3000
+   ],
+   "cau": 4650,
+   "rip": 6900,
+   "tg": [
+    "1꼬치",
+    "Per skewer"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "yakitori",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 타마데이·라이프 슈퍼. 구로몬시장은 관광가(2배).",
+    "Fruit: Tamade or Life supermarkets; Kuromon market is tourist-priced (2×)."
    ],
    "v5": 1,
    "ph": []
@@ -2139,6 +1659,43 @@
    "ph": []
   },
   {
+   "id": "osa-okonomiyaki",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "오코노미야키 1장",
+    "Okonomiyaki"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local shops"
+   ],
+   "f": [
+    900,
+    1500
+   ],
+   "cau": 1800,
+   "rip": 2400,
+   "tg": [
+    "900~1,500엔",
+    "¥900–1,500"
+   ],
+   "tp": [
+    "점심 세트 1,000엔",
+    "Lunch set about ¥1,000"
+   ],
+   "si": 2,
+   "im": "okonomiyaki",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "도톤보리 노점 타코야키 400~600엔은 관광 프리미엄. 신세카이 쿠시카쓰·우메다 지하 식당가가 30% 쌉니다. 점심 세트를 노리세요.",
+    "Dotonbori takoyaki at ¥400–600 carries a tourist premium; Shinsekai kushikatsu and Umeda basement dining run 30% less. Go at lunch for sets."
+   ],
+   "ph": []
+  },
+  {
    "id": "osaka-c006",
    "c": "dining",
    "ic": "food",
@@ -2246,6 +1803,43 @@
    "wt": [
     "우메다·난바 지하 식당가가 관광지보다 30% 쌉니다.",
     "Umeda and Namba basement dining run 30% under tourist strips."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "osaka-c017",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "홋타테 구이",
+    "Grilled scallop"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    600,
+    1200
+   ],
+   "cau": 1860,
+   "rip": 2760,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 타마데이·라이프 슈퍼. 구로몬시장은 관광가(2배).",
+    "Fruit: Tamade or Life supermarkets; Kuromon market is tourist-priced (2×)."
    ],
    "v5": 1,
    "ph": []
@@ -2362,41 +1956,40 @@
    "ph": []
   },
   {
-   "id": "osaka-c027",
+   "id": "osaka-crepe",
    "c": "dining",
-   "ic": "beer",
+   "ic": "food",
    "n": [
-    "클래식 맥주",
-    "Craft beer"
+    "크레페",
+    "Crepe"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "신사이바시·아메리카무라 노점",
+    "Shinsaibashi / Amemura stand"
    ],
    "f": [
-    700,
-    1200
+    660,
+    1140
    ],
-   "cau": 1860,
-   "rip": 2760,
+   "cau": 1770,
+   "rip": 2620,
    "tg": [
-    "1인분",
-    "Per person"
+    "현지가",
+    "Local price"
    ],
    "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
+    "생크림 많으면 무겁다",
+    "Cream-heavy ones are filling"
    ],
    "si": 0,
-   "im": "beer",
-   "vl": "local",
-   "ng": 0,
+   "vl": "street",
+   "ng": 1,
    "fixed": 0,
    "wt": [
-    "편의점 맥주 250엔, 이자카야 500~600엔. 슈퍼 '타마데이'가 가장 쌉니다.",
-    "Convenience-store beer ¥250, izakaya ¥500–600; supermarket Tamade is cheapest."
+    "과일은 타마데이·라이프 슈퍼. 구로몬시장은 관광가(2배).",
+    "Fruit: Tamade or Life supermarkets; Kuromon market is tourist-priced (2×)."
    ],
-   "v5": 1,
+   "v4": 1,
    "ph": []
   },
   {
@@ -2577,7 +2170,6 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "icecream",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -2649,7 +2241,7 @@
     "Local price"
    ],
    "tp": [
-    "식권기는 한국어 지원",
+    "식권기에 영어 표기가 있습니다",
     "Ticket machines often have English"
    ],
    "si": 0,
@@ -2955,7 +2547,6 @@
     "Sometimes cheaper than beer"
    ],
    "si": 0,
-   "im": "beer",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -3000,6 +2591,44 @@
    "wt": [
     "도토루·베로체 200~300엔. 우메다·난바 지하가 카페가 관광지보다 100엔 쌉니다.",
     "Doutor and Veloce are ¥200–300; cafes in the Umeda/Namba underground malls run ¥100 cheaper than tourist spots."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "osaka-c015",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "타코센베이",
+    "Takoyaki senbei"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "cau": 930,
+   "rip": 1380,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "takoyaki",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "도톤보리 노점 타코야키 400~600엔은 관광 프리미엄. 신세카이 쿠시카쓰·우메다 지하 식당가가 30% 쌉니다. 점심 세트를 노리세요.",
+    "Dotonbori takoyaki at ¥400–600 carries a tourist premium; Shinsekai kushikatsu and Umeda basement dining run 30% less. Go at lunch for sets."
    ],
    "v5": 1,
    "ph": []
@@ -3080,6 +2709,44 @@
    "ph": []
   },
   {
+   "id": "osaka-monaka",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "모나카 아이스",
+    "Monaka ice cream"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    280,
+    480
+   ],
+   "cau": 740,
+   "rip": 1100,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "녹기 전에 바로",
+    "Melts fast"
+   ],
+   "si": 0,
+   "im": "icecream",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 타마데이·라이프 슈퍼. 구로몬시장은 관광가(2배).",
+    "Fruit: Tamade or Life supermarkets; Kuromon market is tourist-priced (2×)."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
    "id": "osaka-tonjiru",
    "c": "dining",
    "ic": "food",
@@ -3115,6 +2782,195 @@
     "Umeda and Namba basement dining run 30% under tourist strips."
    ],
    "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "osaka-taiyaki",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "타이야키",
+    "Taiyaki"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    190,
+    380
+   ],
+   "cau": 590,
+   "rip": 870,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "팥이 무난",
+    "Red bean is the classic"
+   ],
+   "si": 0,
+   "im": "taiyaki",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 타마데이·라이프 슈퍼. 구로몬시장은 관광가(2배).",
+    "Fruit: Tamade or Life supermarkets; Kuromon market is tourist-priced (2×)."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "osaka-tamago",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "타마고야키 꼬치",
+    "Tamagoyaki skewer"
+   ],
+   "s": [
+    "시장",
+    "Market"
+   ],
+   "f": [
+    190,
+    380
+   ],
+   "cau": 590,
+   "rip": 870,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "구로몬 시장·신세카이 노점이 유명",
+    "Kuromon market and Shinsekai stalls are the classic stops"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 타마데이·라이프 슈퍼. 구로몬시장은 관광가(2배).",
+    "Fruit: Tamade or Life supermarkets; Kuromon market is tourist-priced (2×)."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "osaka-dorayaki",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "도라야키",
+    "Dorayaki"
+   ],
+   "s": [
+    "화과자점",
+    "Wagashi shop"
+   ],
+   "f": [
+    190,
+    330
+   ],
+   "cau": 510,
+   "rip": 760,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "팥 앙금이 기본",
+    "Red bean filling"
+   ],
+   "si": 0,
+   "im": "mochi",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 타마데이·라이프 슈퍼. 구로몬시장은 관광가(2배).",
+    "Fruit: Tamade or Life supermarkets; Kuromon market is tourist-priced (2×)."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "osaka-yakitori-s",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "야키토리 꼬치 1개",
+    "Yakitori skewer"
+   ],
+   "s": [
+    "야키토리집",
+    "Yakitori bar"
+   ],
+   "f": [
+    140,
+    280
+   ],
+   "cau": 430,
+   "rip": 640,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "소금(시오)부터",
+    "Start with salt"
+   ],
+   "si": 0,
+   "im": "yakitori",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 타마데이·라이프 슈퍼. 구로몬시장은 관광가(2배).",
+    "Fruit: Tamade or Life supermarkets; Kuromon market is tourist-priced (2×)."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "osa-kushikatsu",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "쿠시카츠 1개",
+    "Kushikatsu skewer"
+   ],
+   "s": [
+    "신세카이",
+    "Shinsekai"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "cau": 320,
+   "rip": 450,
+   "tg": [
+    "1개 150~250엔",
+    "¥150–250"
+   ],
+   "tp": [
+    "소스 두 번 찍기 금지",
+    "No double dipping"
+   ],
+   "si": 2,
+   "im": "skewer",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "도톤보리 노점 타코야키 400~600엔은 관광 프리미엄. 신세카이 쿠시카쓰·우메다 지하 식당가가 30% 쌉니다. 점심 세트를 노리세요.",
+    "Dotonbori takoyaki at ¥400–600 carries a tourist premium; Shinsekai kushikatsu and Umeda basement dining run 30% less. Go at lunch for sets."
+   ],
    "ph": []
   },
   {
@@ -4444,43 +4300,6 @@
    ]
   },
   {
-   "id": "osaka-osa-usj",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "유니버설 스튜디오 1일권",
-    "Universal Studios 1-day"
-   ],
-   "s": [
-    "1인",
-    "Per person"
-   ],
-   "f": [
-    8600,
-    9800
-   ],
-   "cau": 15190,
-   "rip": 22540,
-   "tg": [
-    "정찰제",
-    "Fixed"
-   ],
-   "tp": [
-    "익스프레스 패스 별도",
-    "Express pass costs extra"
-   ],
-   "si": 0,
-   "im": "temple",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "USJ·가이유칸은 온라인 사전권이 현장보다 500~1,000엔 싸고 입장 줄이 짧습니다. 주유패스 가맹 시설은 패스로.",
-    "USJ and Kaiyukan online tickets are ¥500–1,000 cheaper than the gate and skip a queue; Amazing Pass partners are covered by the pass."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "osaka-c061",
    "c": "ticket",
    "ic": "ticket",
@@ -4652,7 +4471,6 @@
     "Includes many entries"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -4941,7 +4759,6 @@
     "The park is free"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -5222,5 +5039,23 @@
    "도톤보리 호객과 ‘1인 1음식’ 규칙. 야키니쿠는 무한리필 조건 확인.",
    "Dotonbori touts and one-drink rules. Check all-you-can-eat conditions."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "police",
+   "n": "110",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "119",
+   "t": [
+    "구급·소방",
+    "Ambulance / fire"
+   ]
+  }
+ ]
 }

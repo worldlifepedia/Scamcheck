@@ -814,44 +814,6 @@
    "ph": []
   },
   {
-   "id": "hcm-banhmi",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "반미 1개",
-    "Banh mi"
-   ],
-   "s": [
-    "길거리",
-    "Street stalls"
-   ],
-   "f": [
-    20000,
-    40000
-   ],
-   "cau": 55000,
-   "rip": 80000,
-   "tg": [
-    "2~4만",
-    "20–40k"
-   ],
-   "tp": [
-    "관광지 6만",
-    "Tourist spots 60k"
-   ],
-   "si": 2,
-   "im": "banhmi",
-   "top": 2,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "1군 관광지 60,000~90,000동, 3·5군 로컬 30,000~45,000동. 벤탄시장 안은 관광가.",
-    "District 1 tourist spots VND 60,000–90,000; Districts 3 and 5 local shops VND 30,000–45,000. Inside Ben Thanh market is tourist-priced."
-   ],
-   "ph": []
-  },
-  {
    "id": "ho-chi-minh-c037",
    "c": "fruit",
    "ic": "fruit",
@@ -890,43 +852,6 @@
    "ph": []
   },
   {
-   "id": "hcm-pho",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "쌀국수 한 그릇",
-    "Pho"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local shops"
-   ],
-   "f": [
-    40000,
-    70000
-   ],
-   "cau": 90000,
-   "rip": 120000,
-   "tg": [
-    "4~7만",
-    "40–70k"
-   ],
-   "tp": [
-    "소고기 6~7만",
-    "Beef 60–70k"
-   ],
-   "si": 2,
-   "im": "pho",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "1군 관광지 60,000~90,000동, 3·5군 로컬 30,000~45,000동. 벤탄시장 안은 관광가.",
-    "District 1 tourist spots VND 60,000–90,000; Districts 3 and 5 local shops VND 30,000–45,000. Inside Ben Thanh market is tourist-priced."
-   ],
-   "ph": []
-  },
-  {
    "id": "hcm-mangosteen",
    "c": "fruit",
    "ic": "fruit",
@@ -962,164 +887,6 @@
     "Dong Ba and Binh Thanh markets are 30% under Ben Thanh; street fruit cups VND 20,000."
    ],
    "ph": []
-  },
-  {
-   "id": "ho-chi-minh-c000",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "후띠에우 1그릇",
-    "Hu tieu noodle soup"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    45000,
-    70000
-   ],
-   "cau": 108000,
-   "rip": 161000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "noodle",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
-    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "ho-chi-minh-comga",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "껌가(닭밥)",
-    "Com ga, chicken rice"
-   ],
-   "s": [
-    "식당",
-    "Shop"
-   ],
-   "f": [
-    39000,
-    67000
-   ],
-   "cau": 104000,
-   "rip": 154000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "호이안식이 유명",
-    "Hoi An style is the classic"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "chickenrice",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
-    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "ho-chi-minh-caolau",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "까오러우",
-    "Cao lau"
-   ],
-   "s": [
-    "호이안 식당",
-    "Hoi An shop"
-   ],
-   "f": [
-    39000,
-    67000
-   ],
-   "cau": 104000,
-   "rip": 154000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "호이안에서만 먹는 면",
-    "Only really found in Hoi An"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "noodle",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
-    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "ho-chi-minh-bunthit",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "분티느엉",
-    "Bun thit nuong"
-   ],
-   "s": [
-    "노점·식당",
-    "Stall / shop"
-   ],
-   "f": [
-    39000,
-    62000
-   ],
-   "cau": 96000,
-   "rip": 143000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "숯불 향 나는 곳",
-    "Pick the charcoal grill"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "buncha",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
-    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
-   ],
-   "v4": 1
   },
   {
    "id": "ho-chi-minh-rambutan",
@@ -1162,79 +929,6 @@
    "v4": 1
   },
   {
-   "id": "hcm-comtam",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "껌땀 (깨진밥)",
-    "Com tam"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local shops"
-   ],
-   "f": [
-    35000,
-    60000
-   ],
-   "cau": 80000,
-   "rip": 110000,
-   "tg": [
-    "3.5~6만",
-    "35–60k"
-   ],
-   "tp": [
-    "점심 메뉴",
-    "Lunch staple"
-   ],
-   "si": 2,
-   "im": "rice",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "1군 관광지 60,000~90,000동, 3·5군 로컬 30,000~45,000동. 벤탄시장 안은 관광가.",
-    "District 1 tourist spots VND 60,000–90,000; Districts 3 and 5 local shops VND 30,000–45,000. Inside Ben Thanh market is tourist-priced."
-   ],
-   "ph": []
-  },
-  {
-   "id": "hcm-bunbo",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "분보후에",
-    "Bun bo Hue"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local shops"
-   ],
-   "f": [
-    40000,
-    60000
-   ],
-   "cau": 80000,
-   "rip": 110000,
-   "tg": [
-    "4~6만",
-    "40–60k"
-   ],
-   "tp": [
-    "매운 편",
-    "It is spicy"
-   ],
-   "si": 2,
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
-    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
-   ],
-   "ph": []
-  },
-  {
    "id": "ho-chi-minh-banhkhot",
    "c": "fruit",
    "ic": "food",
@@ -1275,46 +969,6 @@
    "v4": 1
   },
   {
-   "id": "ho-chi-minh-banhcanh",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "반칸",
-    "Banh canh"
-   ],
-   "s": [
-    "국수집",
-    "Noodle shop"
-   ],
-   "f": [
-    34000,
-    56000
-   ],
-   "cau": 87000,
-   "rip": 129000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "쌀국수보다 두꺼운 면",
-    "Thicker than pho noodles"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "noodle",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
-    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
-   ],
-   "v4": 1
-  },
-  {
    "id": "ho-chi-minh-passionfruit",
    "c": "fruit",
    "ic": "fruit",
@@ -1345,46 +999,6 @@
    ],
    "si": 0,
    "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "벤탄시장보다 동바 시장·빈탄 마켓이 30% 쌉니다. 길거리 컵과일 20,000동.",
-    "Dong Ba and Binh Thanh markets are 30% under Ben Thanh; street fruit cups VND 20,000."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "ho-chi-minh-sinhto",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "신토(과일 스무디)",
-    "Sinh to, fruit smoothie"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    28000,
-    50000
-   ],
-   "cau": 78000,
-   "rip": 115000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "설탕 빼 달라고 하기",
-    "Ask for no sugar"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "mango",
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -1475,82 +1089,6 @@
    "v4": 1
   },
   {
-   "id": "ho-chi-minh-c024",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "코코넛 아이스크림",
-    "Coconut ice cream"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    30000,
-    50000
-   ],
-   "cau": 78000,
-   "rip": 115000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "벤탄시장보다 동바 시장·빈탄 마켓이 30% 쌉니다. 길거리 컵과일 20,000동.",
-    "Dong Ba and Binh Thanh markets are 30% under Ben Thanh; street fruit cups VND 20,000."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "ho-chi-minh-c039",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "잭프루트 1kg",
-    "Jackfruit, 1 kg"
-   ],
-   "s": [
-    "재래시장",
-    "Local market"
-   ],
-   "f": [
-    30000,
-    50000
-   ],
-   "cau": 78000,
-   "rip": 115000,
-   "tg": [
-    "1kg",
-    "Per kg"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "fruitmarket",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "벤탄시장보다 동바 시장·빈탄 마켓이 30% 쌉니다. 길거리 컵과일 20,000동.",
-    "Dong Ba and Binh Thanh markets are 30% under Ben Thanh; street fruit cups VND 20,000."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "hcm-mango",
    "c": "fruit",
    "ic": "fruit",
@@ -1586,86 +1124,6 @@
     "Dong Ba and Binh Thanh markets are 30% under Ben Thanh; street fruit cups VND 20,000."
    ],
    "ph": []
-  },
-  {
-   "id": "ho-chi-minh-banhcuon",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "반꾸온",
-    "Banh cuon"
-   ],
-   "s": [
-    "아침 노점",
-    "Morning stall"
-   ],
-   "f": [
-    28000,
-    45000
-   ],
-   "cau": 70000,
-   "rip": 103000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "따뜻할 때 먹기",
-    "Eat it warm"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "springroll",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
-    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "ho-chi-minh-banhtrang",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "반짱누옹",
-    "Banh trang nuong"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    22000,
-    45000
-   ],
-   "cau": 70000,
-   "rip": 103000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "치즈·계란 토핑",
-    "Cheese and egg toppings"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
-    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
-   ],
-   "v4": 1
   },
   {
    "id": "ho-chi-minh-dragonfruit",
@@ -1704,86 +1162,6 @@
    "wt": [
     "벤탄시장보다 동바 시장·빈탄 마켓이 30% 쌉니다. 길거리 컵과일 20,000동.",
     "Dong Ba and Binh Thanh markets are 30% under Ben Thanh; street fruit cups VND 20,000."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "ho-chi-minh-botchien",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "봇찌엔",
-    "Bot chien"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    22000,
-    39000
-   ],
-   "cau": 60000,
-   "rip": 90000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "계란 추가가 기본",
-    "Add the egg"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
-    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "ho-chi-minh-tradao",
-   "c": "fruit",
-   "ic": "coffee",
-   "n": [
-    "짜다오(복숭아 티)",
-    "Tra dao, peach tea"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    22000,
-    39000
-   ],
-   "cau": 60000,
-   "rip": 90000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "얼음 많으면 양이 적다",
-    "Lots of ice means less tea"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "tea",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
-    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
    ],
    "v4": 1
   },
@@ -1865,126 +1243,6 @@
    "ph": []
   },
   {
-   "id": "ho-chi-minh-che",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "체(달콤한 죽)",
-    "Che, sweet soup"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    17000,
-    34000
-   ],
-   "cau": 53000,
-   "rip": 78000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "얼음 많으면 시원",
-    "Ask for extra ice"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
-    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "ho-chi-minh-xoi",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "쏘이(찹쌀밥)",
-    "Xoi, sticky rice"
-   ],
-   "s": [
-    "아침 노점",
-    "Morning stall"
-   ],
-   "f": [
-    17000,
-    34000
-   ],
-   "cau": 53000,
-   "rip": 78000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "콩·옥수수 토핑",
-    "Ask for mung bean topping"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
-    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "ho-chi-minh-kem",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "껨(아이스크림)",
-    "Kem, ice cream"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    17000,
-    34000
-   ],
-   "cau": 53000,
-   "rip": 78000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "코코넛 껍질 아이스크림",
-    "Coconut-shell ice cream is the pick"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
-    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
-   ],
-   "v4": 1
-  },
-  {
    "id": "ho-chi-minh-banana",
    "c": "fruit",
    "ic": "fruit",
@@ -2062,84 +1320,6 @@
    "ph": []
   },
   {
-   "id": "ho-chi-minh-nuocmia",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "누옥미아(사탕수수)",
-    "Nuoc mia, sugarcane juice"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    11000,
-    22000
-   ],
-   "cau": 34000,
-   "rip": 51000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "금방 짠 것만",
-    "Only freshly pressed"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
-    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "ho-chi-minh-c030",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "사탕수수 주스",
-    "Sugarcane juice"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    10000,
-    20000
-   ],
-   "cau": 31000,
-   "rip": 46000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "orange",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
-    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "ho-chi-minh-c041",
    "c": "fruit",
    "ic": "fruit",
@@ -2175,6 +1355,44 @@
     "Co.op Mart and Circle K are fixed-price (water VND 6,000, beer 18,000); District 1 minimarts add 20%."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "hcm-banhmi",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "반미 1개",
+    "Banh mi"
+   ],
+   "s": [
+    "길거리",
+    "Street stalls"
+   ],
+   "f": [
+    20000,
+    40000
+   ],
+   "cau": 55000,
+   "rip": 80000,
+   "tg": [
+    "2~4만",
+    "20–40k"
+   ],
+   "tp": [
+    "관광지 6만",
+    "Tourist spots 60k"
+   ],
+   "si": 2,
+   "im": "banhmi",
+   "top": 2,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "1군 관광지 60,000~90,000동, 3·5군 로컬 30,000~45,000동. 벤탄시장 안은 관광가.",
+    "District 1 tourist spots VND 60,000–90,000; Districts 3 and 5 local shops VND 30,000–45,000. Inside Ben Thanh market is tourist-priced."
+   ],
    "ph": []
   },
   {
@@ -3008,6 +2226,81 @@
    "ph": []
   },
   {
+   "id": "hcm-pho",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "쌀국수 한 그릇",
+    "Pho"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local shops"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "cau": 90000,
+   "rip": 120000,
+   "tg": [
+    "4~7만",
+    "40–70k"
+   ],
+   "tp": [
+    "소고기 6~7만",
+    "Beef 60–70k"
+   ],
+   "si": 2,
+   "im": "pho",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "1군 관광지 60,000~90,000동, 3·5군 로컬 30,000~45,000동. 벤탄시장 안은 관광가.",
+    "District 1 tourist spots VND 60,000–90,000; Districts 3 and 5 local shops VND 30,000–45,000. Inside Ben Thanh market is tourist-priced."
+   ],
+   "ph": []
+  },
+  {
+   "id": "ho-chi-minh-c000",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "후띠에우 1그릇",
+    "Hu tieu noodle soup"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "cau": 108000,
+   "rip": 161000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "noodle",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
+    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "ho-chi-minh-meal",
    "c": "dining",
    "ic": "food",
@@ -3045,12 +2338,12 @@
    "ph": []
   },
   {
-   "id": "ho-chi-minh-comtam",
+   "id": "ho-chi-minh-comga",
    "c": "dining",
    "ic": "food",
    "n": [
-    "껐m땀(깨진밥)",
-    "Com tam"
+    "껌가(닭밥)",
+    "Com ga, chicken rice"
    ],
    "s": [
     "식당",
@@ -3067,20 +2360,62 @@
     "Local price"
    ],
    "tp": [
-    "돼지갈비 얹은 버전",
-    "Get it with the pork chop"
+    "호이안식이 유명",
+    "Hoi An style is the classic"
+   ],
+   "ph": [
+    "howmuch"
    ],
    "si": 0,
-   "im": "streetfood",
+   "im": "chickenrice",
    "vl": "local",
-   "ng": 0,
+   "ng": 1,
    "fixed": 0,
    "wt": [
-    "1군 관광지 60,000~90,000동, 3·5군 로컬 30,000~45,000동. 벤탄시장 안은 관광가.",
-    "District 1 tourist spots VND 60,000–90,000; Districts 3 and 5 local shops VND 30,000–45,000. Inside Ben Thanh market is tourist-priced."
+    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
+    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
    ],
-   "v4": 1,
-   "ph": []
+   "v4": 1
+  },
+  {
+   "id": "ho-chi-minh-caolau",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "까오러우",
+    "Cao lau"
+   ],
+   "s": [
+    "호이안 식당",
+    "Hoi An shop"
+   ],
+   "f": [
+    39000,
+    67000
+   ],
+   "cau": 104000,
+   "rip": 154000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "호이안에서만 먹는 면",
+    "Only really found in Hoi An"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "noodle",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
+    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
+   ],
+   "v4": 1
   },
   {
    "id": "ho-chi-minh-miquang",
@@ -3143,7 +2478,7 @@
     "Local price"
    ],
    "tp": [
-    "다낭식 생선cake 국수",
+    "다낭식 생선 국수",
     "Da Nang fish-cake noodles"
    ],
    "si": 0,
@@ -3157,6 +2492,46 @@
    ],
    "v4": 1,
    "ph": []
+  },
+  {
+   "id": "ho-chi-minh-bunthit",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "분티느엉",
+    "Bun thit nuong"
+   ],
+   "s": [
+    "노점·식당",
+    "Stall / shop"
+   ],
+   "f": [
+    39000,
+    62000
+   ],
+   "cau": 96000,
+   "rip": 143000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "숯불 향 나는 곳",
+    "Pick the charcoal grill"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "buncha",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
+    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
+   ],
+   "v4": 1
   },
   {
    "id": "ho-chi-minh-eggcoffee",
@@ -3195,6 +2570,119 @@
    ],
    "v4": 1,
    "ph": []
+  },
+  {
+   "id": "hcm-comtam",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "껌땀 (깨진밥)",
+    "Com tam"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local shops"
+   ],
+   "f": [
+    35000,
+    60000
+   ],
+   "cau": 80000,
+   "rip": 110000,
+   "tg": [
+    "3.5~6만",
+    "35–60k"
+   ],
+   "tp": [
+    "점심 메뉴",
+    "Lunch staple"
+   ],
+   "si": 2,
+   "im": "rice",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "1군 관광지 60,000~90,000동, 3·5군 로컬 30,000~45,000동. 벤탄시장 안은 관광가.",
+    "District 1 tourist spots VND 60,000–90,000; Districts 3 and 5 local shops VND 30,000–45,000. Inside Ben Thanh market is tourist-priced."
+   ],
+   "ph": []
+  },
+  {
+   "id": "hcm-bunbo",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "분보후에",
+    "Bun bo Hue"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local shops"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "cau": 80000,
+   "rip": 110000,
+   "tg": [
+    "4~6만",
+    "40–60k"
+   ],
+   "tp": [
+    "매운 편",
+    "It is spicy"
+   ],
+   "si": 2,
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
+    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
+   ],
+   "ph": []
+  },
+  {
+   "id": "ho-chi-minh-banhcanh",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "반칸",
+    "Banh canh"
+   ],
+   "s": [
+    "국수집",
+    "Noodle shop"
+   ],
+   "f": [
+    34000,
+    56000
+   ],
+   "cau": 87000,
+   "rip": 129000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "쌀국수보다 두꺼운 면",
+    "Thicker than pho noodles"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "noodle",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
+    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
+   ],
+   "v4": 1
   },
   {
    "id": "ho-chi-minh-chagio",
@@ -3308,6 +2796,84 @@
     "Dong Ba and Binh Thanh markets are 30% under Ben Thanh; street fruit cups VND 20,000."
    ],
    "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "ho-chi-minh-sinhto",
+   "c": "dining",
+   "ic": "fruit",
+   "n": [
+    "신토(과일 스무디)",
+    "Sinh to, fruit smoothie"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    28000,
+    50000
+   ],
+   "cau": 78000,
+   "rip": 115000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "설탕 빼 달라고 하기",
+    "Ask for no sugar"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "mango",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "벤탄시장보다 동바 시장·빈탄 마켓이 30% 쌉니다. 길거리 컵과일 20,000동.",
+    "Dong Ba and Binh Thanh markets are 30% under Ben Thanh; street fruit cups VND 20,000."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "ho-chi-minh-c024",
+   "c": "dining",
+   "ic": "fruit",
+   "n": [
+    "코코넛 아이스크림",
+    "Coconut ice cream"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "cau": 78000,
+   "rip": 115000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "icecream",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "벤탄시장보다 동바 시장·빈탄 마켓이 30% 쌉니다. 길거리 컵과일 20,000동.",
+    "Dong Ba and Binh Thanh markets are 30% under Ben Thanh; street fruit cups VND 20,000."
+   ],
+   "v5": 1,
    "ph": []
   },
   {
@@ -3450,7 +3016,6 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "icecream",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -3460,6 +3025,86 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "ho-chi-minh-banhcuon",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "반꾸온",
+    "Banh cuon"
+   ],
+   "s": [
+    "아침 노점",
+    "Morning stall"
+   ],
+   "f": [
+    28000,
+    45000
+   ],
+   "cau": 70000,
+   "rip": 103000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "따뜻할 때 먹기",
+    "Eat it warm"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "springroll",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
+    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "ho-chi-minh-banhtrang",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "반짱누옹",
+    "Banh trang nuong"
+   ],
+   "s": [
+    "야시장",
+    "Night market"
+   ],
+   "f": [
+    22000,
+    45000
+   ],
+   "cau": 70000,
+   "rip": 103000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "치즈·계란 토핑",
+    "Cheese and egg toppings"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
+    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
+   ],
+   "v4": 1
   },
   {
    "id": "hcm-coffee",
@@ -3575,6 +3220,86 @@
    "ph": []
   },
   {
+   "id": "ho-chi-minh-tradao",
+   "c": "dining",
+   "ic": "coffee",
+   "n": [
+    "짜다오(복숭아 티)",
+    "Tra dao, peach tea"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    22000,
+    39000
+   ],
+   "cau": 60000,
+   "rip": 90000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "얼음 많으면 양이 적다",
+    "Lots of ice means less tea"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "tea",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
+    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "ho-chi-minh-botchien",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "봇찌엔",
+    "Bot chien"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    22000,
+    39000
+   ],
+   "cau": 60000,
+   "rip": 90000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "계란 추가가 기본",
+    "Add the egg"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
+    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
+   ],
+   "v4": 1
+  },
+  {
    "id": "ho-chi-minh-caphesua",
    "c": "dining",
    "ic": "coffee",
@@ -3639,7 +3364,6 @@
     "Order it with coffee"
    ],
    "si": 0,
-   "im": "icecream",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -3687,6 +3411,125 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "ho-chi-minh-che",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "체(달콤한 죽)",
+    "Che, sweet soup"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    17000,
+    34000
+   ],
+   "cau": 53000,
+   "rip": 78000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "얼음 많으면 시원",
+    "Ask for extra ice"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
+    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "ho-chi-minh-kem",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "껨(아이스크림)",
+    "Kem, ice cream"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    17000,
+    34000
+   ],
+   "cau": 53000,
+   "rip": 78000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "코코넛 껍질 아이스크림",
+    "Coconut-shell ice cream is the pick"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "icecream",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
+    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "ho-chi-minh-xoi",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "쏘이(찹쌀밥)",
+    "Xoi, sticky rice"
+   ],
+   "s": [
+    "아침 노점",
+    "Morning stall"
+   ],
+   "f": [
+    17000,
+    34000
+   ],
+   "cau": 53000,
+   "rip": 78000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "콩·옥수수 토핑",
+    "Ask for mung bean topping"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
+    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
+   ],
+   "v4": 1
   },
   {
    "id": "ho-chi-minh-c033",
@@ -3765,6 +3608,46 @@
    "ph": []
   },
   {
+   "id": "ho-chi-minh-nuocmia",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "누옥미아(사탕수수)",
+    "Nuoc mia, sugarcane juice"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    11000,
+    22000
+   ],
+   "cau": 34000,
+   "rip": 51000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "금방 짠 것만",
+    "Only freshly pressed"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
+    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
+   ],
+   "v4": 1
+  },
+  {
    "id": "ho-chi-minh-biahoi",
    "c": "dining",
    "ic": "beer",
@@ -3800,6 +3683,44 @@
     "Co.op Mart and Circle K are fixed-price (water VND 6,000, beer 18,000); District 1 minimarts add 20%."
    ],
    "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "ho-chi-minh-c030",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "사탕수수 주스",
+    "Sugarcane juice"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    10000,
+    20000
+   ],
+   "cau": 31000,
+   "rip": 46000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "orange",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 동바·빈탄 시장이 벤탄보다 30% 쌉니다.",
+    "Fruit: Dong Ba and Binh Thanh markets are 30% under Ben Thanh."
+   ],
+   "v5": 1,
    "ph": []
   },
   {
@@ -3949,77 +3870,6 @@
     "Bargain at Ben Thanh; An Dong is closer to fixed price."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "hcm-lacquer",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "칠기 소품",
-    "Lacquer box"
-   ],
-   "s": [
-    "공예점",
-    "Craft shops"
-   ],
-   "f": [
-    150000,
-    400000
-   ],
-   "cau": 550000,
-   "rip": 800000,
-   "tg": [
-    "15~40만",
-    "150–400k"
-   ],
-   "tp": [
-    "벤탄 2배",
-    "Ben Thanh doubles it"
-   ],
-   "si": 2,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "벤탄시장은 흥정, 안동시장이 정찰에 가깝습니다.",
-    "Bargain at Ben Thanh; An Dong is closer to fixed price."
-   ],
-   "ph": []
-  },
-  {
-   "id": "ho-chi-minh-c047",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "칠보 공예",
-    "Lacquer box"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    150000,
-    400000
-   ],
-   "cau": 620000,
-   "rip": 920000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "벤탄시장은 흥정, 안동시장이 정찰에 가깝습니다.",
-    "Bargain at Ben Thanh; An Dong is closer to fixed price."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -4197,7 +4047,6 @@
     "Food and cosmetic grades differ"
    ],
    "si": 0,
-   "im": "water",
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -4459,7 +4308,6 @@
     "Tourist spots 150k"
    ],
    "si": 2,
-   "im": "tshirt",
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -4841,43 +4689,6 @@
    "ph": []
   },
   {
-   "id": "ho-chi-minh-c051",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "자석 기념품",
-    "Fridge magnet"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    20000,
-    40000
-   ],
-   "cau": 62000,
-   "rip": 92000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "magnet",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "벤탄시장은 흥정 필수(첫 값의 반), 안동시장·러우본 사거리 상점이 정찰 가까움. 공항 2배.",
-    "Ben Thanh requires bargaining (start at half); An Dong market and Le Loi shops are closer to fixed price. Airport 2×."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "ho-chi-minh-c052",
    "c": "gift",
    "ic": "gift",
@@ -4987,42 +4798,6 @@
    "ph": []
   },
   {
-   "id": "ho-chi-minh-c061",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "꾸찌 터널 투어",
-    "Cu Chi tunnel tour"
-   ],
-   "s": [
-    "투어·입장권",
-    "Tour / ticket"
-   ],
-   "f": [
-    500000,
-    800000
-   ],
-   "cau": 1240000,
-   "rip": 1840000,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "메콩·꾸찌 투어는 온라인 예약이 20% 싸고 픽업 포함. 1일 투어 350,000~600,000동이 적정.",
-    "Mekong and Cu Chi tours are 20% cheaper online with pickup; a fair day tour is VND 350,000–600,000."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "ho-chi-minh-hcm-cuchi",
    "c": "ticket",
    "ic": "ticket",
@@ -5049,7 +4824,6 @@
     "Check hotel pickup"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -5340,7 +5114,6 @@
     "Go before sunset"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -5457,43 +5230,6 @@
     "Online tours are 20% less with pickup."
    ],
    "ph": []
-  },
-  {
-   "id": "ho-chi-minh-c063",
-   "c": "ticket",
-   "ic": "gem",
-   "n": [
-    "전쟁 박물관",
-    "War Remnants Museum"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    40000,
-    40000
-   ],
-   "cau": 40000,
-   "rip": 40000,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "im": "water",
-   "ng": 0,
-   "fixed": 1,
-   "wt": [
-    "온라인 투어가 20% 싸고 픽업이 포함됩니다.",
-    "Online tours are 20% less with pickup."
-   ],
-   "v5": 1,
-   "ph": []
   }
  ],
  "tips": {
@@ -5588,7 +5324,7 @@
      "Money"
     ],
     "b": [
-     "시내 금은방 환율 유리. 호안끼엠? 아니고 벤탄 주변은 소매치기 주의",
+     "시내 금은방 환율 유리. 벤탄 주변은 소매치기 주의",
      "Gold shops give better rates; keep bags zipped around Ben Thanh"
     ]
    }
@@ -5743,5 +5479,31 @@
    "가짜 택시(비스마·마이린 사칭)와 카페 물값. 앱 택시가 안전.",
    "Fake taxis impersonating Vinasun / Mai Linh, and cafe water charges. Ride-hailing is safest."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "police",
+   "n": "113",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "115",
+   "t": [
+    "구급",
+    "Ambulance"
+   ]
+  },
+  {
+   "k": "fire",
+   "n": "114",
+   "t": [
+    "소방",
+    "Fire"
+   ]
+  }
+ ]
 }

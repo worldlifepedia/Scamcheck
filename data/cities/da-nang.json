@@ -264,8 +264,8 @@
    "c": "taxi",
    "ic": "taxi",
    "n": [
-    "공항 → 미케비치 택시",
-    "Airport → My Khe Beach taxi"
+    "공항 → 시내(미케비치) 택시",
+    "Airport → town (My Khe) taxi"
    ],
    "s": [
     "약 5km, 그랩",
@@ -314,14 +314,14 @@
     "30 km, 45 min"
    ],
    "f": [
-    250000,
-    350000
+    350000,
+    450000
    ],
-   "cau": 420000,
-   "rip": 550000,
+   "cau": 600000,
+   "rip": 900000,
    "tg": [
-    "그랩 25~35만",
-    "Grab 250–350k"
+    "그랩 35~45만",
+    "Grab 350–450k"
    ],
    "tp": [
     "편도 기준, 톨 포함 확인",
@@ -409,43 +409,6 @@
    "fixed": 0,
    "v5": 1,
    "ph": []
-  },
-  {
-   "id": "dad-airport-city",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "공항 → 한강 시내 택시",
-    "Airport → Han River taxi"
-   ],
-   "s": [
-    "약 4km",
-    "4 km"
-   ],
-   "f": [
-    80000,
-    120000
-   ],
-   "cau": 180000,
-   "rip": 250000,
-   "tg": [
-    "8~12만동",
-    "80–120k"
-   ],
-   "tp": [
-    "미터 12~19만이면 정상",
-    "Meter 120–190k is normal"
-   ],
-   "ph": [
-    "meter"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "공항→시내 그랩 150,000~250,000동, 공항 택시 300,000+ 호객 주의. 시내 그랩바이크 20,000~30,000동.",
-    "Airport to town by Grab is VND 150,000–250,000; airport touts ask 300,000+. GrabBike in town is VND 20,000–30,000."
-   ]
   },
   {
    "id": "dad-hoian-bus",
@@ -589,42 +552,6 @@
    "ph": []
   },
   {
-   "id": "da-nang-airbus",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "공항버스·공항철도 1인",
-    "Airport bus or train, per person"
-   ],
-   "s": [
-    "공항 → 시내",
-    "Airport → city"
-   ],
-   "f": [
-    50000,
-    75000
-   ],
-   "cau": 120000.0,
-   "rip": 157500.0,
-   "tg": [
-    "고정 요금",
-    "Fixed fare"
-   ],
-   "tp": [
-    "공식 매표소·기계에서 산다.",
-    "Buy at the official counter or machine."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "공항→시내 그랩 150,000~250,000동, 공항 택시 300,000+ 호객 주의. 시내 그랩바이크 20,000~30,000동.",
-    "Airport to town by Grab is VND 150,000–250,000; airport touts ask 300,000+. GrabBike in town is VND 20,000–30,000."
-   ],
-   "std": 1,
-   "ph": []
-  },
-  {
    "id": "dad-bike",
    "c": "taxi",
    "ic": "bike",
@@ -727,42 +654,6 @@
     "Airport to town by Grab is VND 150,000–250,000; airport touts ask 300,000+. GrabBike in town is VND 20,000–30,000."
    ],
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "da-nang-daypass",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "교통 1일권",
-    "Transit day pass"
-   ],
-   "s": [
-    "1일 무제한",
-    "Unlimited 1 day"
-   ],
-   "f": [
-    30000,
-    50000
-   ],
-   "cau": 75000.0,
-   "rip": 95000.0,
-   "tg": [
-    "3회 이상이면 이득",
-    "Worth it at 3+ rides"
-   ],
-   "tp": [
-    "1일 3회 이상 타면 이득.",
-    "Buy it if you ride three times or more."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "공항→시내 그랩 150,000~250,000동, 공항 택시 300,000+ 호객 주의. 시내 그랩바이크 20,000~30,000동.",
-    "Airport to town by Grab is VND 150,000–250,000; airport touts ask 300,000+. GrabBike in town is VND 20,000–30,000."
-   ],
-   "std": 1,
    "ph": []
   },
   {
@@ -874,120 +765,6 @@
    "ph": []
   },
   {
-   "id": "da-nang-transit",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "지하철·버스 1회",
-    "Metro or bus, one ride"
-   ],
-   "s": [
-    "교통카드 기준",
-    "With transit card"
-   ],
-   "f": [
-    8000,
-    12000
-   ],
-   "cau": 21600.0,
-   "rip": 28800.0,
-   "tg": [
-    "교통카드",
-    "Transit card"
-   ],
-   "tp": [
-    "현금 승차는 더 비싸다.",
-    "Cash fares cost more."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "공항→시내 그랩 150,000~250,000동, 공항 택시 300,000+ 호객 주의. 시내 그랩바이크 20,000~30,000동.",
-    "Airport to town by Grab is VND 150,000–250,000; airport touts ask 300,000+. GrabBike in town is VND 20,000–30,000."
-   ],
-   "std": 1,
-   "ph": []
-  },
-  {
-   "id": "dad-banhmi",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "반미 1개",
-    "Banh mi"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stalls"
-   ],
-   "f": [
-    15000,
-    30000
-   ],
-   "cau": 40000,
-   "rip": 60000,
-   "tg": [
-    "15~30k",
-    "15–30k"
-   ],
-   "tp": [
-    "고기 2종 넣으면 25k",
-    "Two meats about 25k"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 2,
-   "im": "banhmi",
-   "top": 3,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "로컬 식당 25,000~45,000동, 관광지(한시장 앞) 60,000+. 미케비치 쪽은 관광가, 시내 하이쩌우가 현지가.",
-    "Local eateries VND 25,000–45,000; tourist spots near Han market VND 60,000+. My Khe is tourist-priced, Hai Chau local-priced."
-   ]
-  },
-  {
-   "id": "da-nang-c070",
-   "c": "fruit",
-   "ic": "coffee",
-   "n": [
-    "한시장 커피 원두",
-    "Han market coffee stall"
-   ],
-   "s": [
-    "재래시장",
-    "Local market"
-   ],
-   "f": [
-    400000,
-    700000
-   ],
-   "cau": 1085000,
-   "rip": 1610000,
-   "tg": [
-    "1kg",
-    "Per kg"
-   ],
-   "tp": [
-    "시장은 2배 부른다",
-    "Han market quotes double"
-   ],
-   "si": 0,
-   "im": "coffee",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "카페 커피 25,000~40,000동. '카페 콩' 체인은 35,000동 정찰. 호이안 카페는 50,000동+.",
-    "Cafe coffee is VND 25,000–40,000; the Cong chain is fixed at 35,000. Hoi An cafes charge 50,000+."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "da-nang-c076",
    "c": "fruit",
    "ic": "fruit",
@@ -1021,44 +798,6 @@
    "wt": [
     "한시장·꼰시장이 로컬가(망고 1kg 40,000~60,000동). 호이안 노점은 2배. 잘라 파는 컵 20,000동.",
     "Han and Con markets are local-priced (mango VND 40,000–60,000 a kilo); Hoi An stalls double it. Cut-fruit cups VND 20,000."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "da-nang-c016",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "해산물 굴 6개",
-    "Grilled oysters, 6"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    60000,
-    100000
-   ],
-   "cau": 155000,
-   "rip": 230000,
-   "tg": [
-    "6개",
-    "6 pcs"
-   ],
-   "tp": [
-    "선착장 노점이 싸다",
-    "Cheapest at the fishing harbour"
-   ],
-   "si": 0,
-   "im": "seafood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "해산물은 무게·시세 확인 후 주문 — 미케비치 해변 식당은 30~50% 비쌉니다. 시내 '박미안'·'벱헨' 노점이 반값.",
-    "Confirm weight and market price first: My Khe beach restaurants charge 30–50% more; local stalls in town are half."
    ],
    "v5": 1,
    "ph": []
@@ -1101,46 +840,6 @@
    "ph": []
   },
   {
-   "id": "da-nang-comga",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "껌가(닭밥)",
-    "Com ga, chicken rice"
-   ],
-   "s": [
-    "식당",
-    "Shop"
-   ],
-   "f": [
-    35000,
-    60000
-   ],
-   "cau": 93000,
-   "rip": 138000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "호이안식이 유명",
-    "Hoi An style is the classic"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "chickenrice",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
-    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
-   ],
-   "v4": 1
-  },
-  {
    "id": "da-nang-c074",
    "c": "fruit",
    "ic": "fruit",
@@ -1177,82 +876,6 @@
    ],
    "v5": 1,
    "ph": []
-  },
-  {
-   "id": "dad-caolau",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "까오러우 (호이안)",
-    "Cao lau, Hoi An"
-   ],
-   "s": [
-    "호이안 노점",
-    "Hoi An stalls"
-   ],
-   "f": [
-    35000,
-    55000
-   ],
-   "cau": 70000,
-   "rip": 100000,
-   "tg": [
-    "35~55k",
-    "35–55k"
-   ],
-   "tp": [
-    "관광지 8만 이상",
-    "Tourist strip 80k+"
-   ],
-   "si": 3,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "로컬 식당 25,000~45,000동, 관광지(한시장 앞) 60,000+. 미케비치 쪽은 관광가, 시내 하이쩌우가 현지가.",
-    "Local eateries VND 25,000–45,000; tourist spots near Han market VND 60,000+. My Khe is tourist-priced, Hai Chau local-priced."
-   ],
-   "ph": []
-  },
-  {
-   "id": "da-nang-bunthit",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "분티느엉",
-    "Bun thit nuong"
-   ],
-   "s": [
-    "노점·식당",
-    "Stall / shop"
-   ],
-   "f": [
-    35000,
-    55000
-   ],
-   "cau": 85000,
-   "rip": 126000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "숯불 향 나는 곳",
-    "Pick the charcoal grill"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "buncha",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
-    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
-   ],
-   "v4": 1
   },
   {
    "id": "da-nang-rambutan",
@@ -1335,46 +958,6 @@
    "v4": 1
   },
   {
-   "id": "da-nang-banhcanh",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "반칸",
-    "Banh canh"
-   ],
-   "s": [
-    "국수집",
-    "Noodle shop"
-   ],
-   "f": [
-    30000,
-    50000
-   ],
-   "cau": 78000,
-   "rip": 115000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "쌀국수보다 두꺼운 면",
-    "Thicker than pho noodles"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "noodle",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
-    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
-   ],
-   "v4": 1
-  },
-  {
    "id": "da-nang-passionfruit",
    "c": "fruit",
    "ic": "fruit",
@@ -1405,160 +988,6 @@
    ],
    "si": 0,
    "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "한시장·꼰시장이 로컬가(망고 1kg 40,000~60,000동). 호이안 노점은 2배. 잘라 파는 컵 20,000동.",
-    "Han and Con markets are local-priced (mango VND 40,000–60,000 a kilo); Hoi An stalls double it. Cut-fruit cups VND 20,000."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "da-nang-c005",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "넴느엉 꼬치 5개",
-    "Nem nuong skewers, 5"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    30000,
-    50000
-   ],
-   "cau": 78000,
-   "rip": 115000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "yakitori",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
-    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "da-nang-c026",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "코코넛 아이스크림",
-    "Coconut ice cream"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    30000,
-    50000
-   ],
-   "cau": 78000,
-   "rip": 115000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "한시장·꼰시장이 로컬가(망고 1kg 40,000~60,000동). 호이안 노점은 2배. 잘라 파는 컵 20,000동.",
-    "Han and Con markets are local-priced (mango VND 40,000–60,000 a kilo); Hoi An stalls double it. Cut-fruit cups VND 20,000."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "da-nang-c075",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "잭프루트 1kg",
-    "Jackfruit, 1 kg"
-   ],
-   "s": [
-    "재래시장",
-    "Local market"
-   ],
-   "f": [
-    30000,
-    50000
-   ],
-   "cau": 78000,
-   "rip": 115000,
-   "tg": [
-    "1kg",
-    "Per kg"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "fruitmarket",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "한시장·꼰시장이 로컬가(망고 1kg 40,000~60,000동). 호이안 노점은 2배. 잘라 파는 컵 20,000동.",
-    "Han and Con markets are local-priced (mango VND 40,000–60,000 a kilo); Hoi An stalls double it. Cut-fruit cups VND 20,000."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "da-nang-sinhto",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "신토(과일 스무디)",
-    "Sinh to, fruit smoothie"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    25000,
-    45000
-   ],
-   "cau": 70000,
-   "rip": 103000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "설탕 빼 달라고 하기",
-    "Ask for no sugar"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "mango",
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -1686,123 +1115,6 @@
    "ph": []
   },
   {
-   "id": "da-nang-banhcuon",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "반꾸온",
-    "Banh cuon"
-   ],
-   "s": [
-    "아침 노점",
-    "Morning stall"
-   ],
-   "f": [
-    25000,
-    40000
-   ],
-   "cau": 62000,
-   "rip": 92000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "따뜻할 때 먹기",
-    "Eat it warm"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "springroll",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
-    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "da-nang-banhtrang",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "반짱누옹",
-    "Banh trang nuong"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    20000,
-    40000
-   ],
-   "cau": 62000,
-   "rip": 92000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "치즈·계란 토핑",
-    "Cheese and egg toppings"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
-    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "da-nang-c009",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "반깐 6개",
-    "Banh can, 6 pieces"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    25000,
-    40000
-   ],
-   "cau": 62000,
-   "rip": 92000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
-    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "da-nang-c078",
    "c": "fruit",
    "ic": "food",
@@ -1879,86 +1191,6 @@
    "ph": []
   },
   {
-   "id": "da-nang-botchien",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "봇찌엔",
-    "Bot chien"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    20000,
-    35000
-   ],
-   "cau": 54000,
-   "rip": 80000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "계란 추가가 기본",
-    "Add the egg"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
-    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "da-nang-tradao",
-   "c": "fruit",
-   "ic": "coffee",
-   "n": [
-    "짜다오(복숭아 티)",
-    "Tra dao, peach tea"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    20000,
-    35000
-   ],
-   "cau": 54000,
-   "rip": 80000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "얼음 많으면 양이 적다",
-    "Lots of ice means less tea"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "tea",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
-    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
-   ],
-   "v4": 1
-  },
-  {
    "id": "da-nang-papaya",
    "c": "fruit",
    "ic": "fruit",
@@ -1997,118 +1229,6 @@
     "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
    ],
    "v4": 1
-  },
-  {
-   "id": "da-nang-c001",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "호이안 반미",
-    "Hoi An banh mi"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    20000,
-    35000
-   ],
-   "cau": 54000,
-   "rip": 80000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "banhmi",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "로컬 식당 25,000~45,000동, 관광지(한시장 앞) 60,000+. 미케비치 쪽은 관광가, 시내 하이쩌우가 현지가.",
-    "Local eateries VND 25,000–45,000; tourist spots near Han market VND 60,000+. My Khe is tourist-priced, Hai Chau local-priced."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "da-nang-c010",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "반베오 6개",
-    "Banh beo, 6 pieces"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    20000,
-    35000
-   ],
-   "cau": 54000,
-   "rip": 80000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
-    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "da-nang-c011",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "반뜨롱",
-    "Banh trang nuong"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    20000,
-    35000
-   ],
-   "cau": 54000,
-   "rip": 80000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
-    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
   },
   {
    "id": "da-nang-c025",
@@ -2185,126 +1305,6 @@
    "ph": []
   },
   {
-   "id": "da-nang-che",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "체(달콤한 죽)",
-    "Che, sweet soup"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    15000,
-    30000
-   ],
-   "cau": 46000,
-   "rip": 69000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "얼음 많으면 시원",
-    "Ask for extra ice"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
-    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "da-nang-xoi",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "쏘이(찹쌀밥)",
-    "Xoi, sticky rice"
-   ],
-   "s": [
-    "아침 노점",
-    "Morning stall"
-   ],
-   "f": [
-    15000,
-    30000
-   ],
-   "cau": 46000,
-   "rip": 69000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "콩·옥수수 토핑",
-    "Ask for mung bean topping"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
-    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "da-nang-kem",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "껨(아이스크림)",
-    "Kem, ice cream"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    15000,
-    30000
-   ],
-   "cau": 46000,
-   "rip": 69000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "코코넛 껍질 아이스크림",
-    "Coconut-shell ice cream is the pick"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
-    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
-   ],
-   "v4": 1
-  },
-  {
    "id": "da-nang-c000",
    "c": "fruit",
    "ic": "food",
@@ -2338,44 +1338,6 @@
    "wt": [
     "로컬 식당 25,000~45,000동, 관광지(한시장 앞) 60,000+. 미케비치 쪽은 관광가, 시내 하이쩌우가 현지가.",
     "Local eateries VND 25,000–45,000; tourist spots near Han market VND 60,000+. My Khe is tourist-priced, Hai Chau local-priced."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "da-nang-c012",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "바인 쌔다이",
-    "Banh xeo chay"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    20000,
-    30000
-   ],
-   "cau": 46000,
-   "rip": 69000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "banhxeo",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
-    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
    ],
    "v5": 1,
    "ph": []
@@ -2455,84 +1417,6 @@
    "ph": []
   },
   {
-   "id": "da-nang-c027",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "당코 코코넛",
-    "Fresh coconut"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    15000,
-    25000
-   ],
-   "cau": 39000,
-   "rip": 57000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "coconut",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "한시장·꼰시장이 로컬가(망고 1kg 40,000~60,000동). 호이안 노점은 2배. 잘라 파는 컵 20,000동.",
-    "Han and Con markets are local-priced (mango VND 40,000–60,000 a kilo); Hoi An stalls double it. Cut-fruit cups VND 20,000."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "da-nang-nuocmia",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "누옥미아(사탕수수)",
-    "Nuoc mia, sugarcane juice"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    10000,
-    20000
-   ],
-   "cau": 31000,
-   "rip": 46000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "금방 짠 것만",
-    "Only freshly pressed"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
-    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
-   ],
-   "v4": 1
-  },
-  {
    "id": "da-nang-c080",
    "c": "fruit",
    "ic": "fruit",
@@ -2568,43 +1452,6 @@
     "WinMart and Co.op Mart are fixed-price (water VND 5,000, beer 15,000); tourist minimarts add 20–30%."
    ],
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "dad-sugarcane",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "사탕수수 주스",
-    "Sugarcane juice"
-   ],
-   "s": [
-    "노점, 1컵",
-    "Stalls"
-   ],
-   "f": [
-    10000,
-    15000
-   ],
-   "cau": 25000,
-   "rip": 35000,
-   "tg": [
-    "10~15k",
-    "10–15k"
-   ],
-   "tp": [
-    "얼음 많이 넣는다, 빼 달라",
-    "Ask for less ice"
-   ],
-   "si": 2,
-   "im": "orange",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
-    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
-   ],
    "ph": []
   },
   {
@@ -2644,6 +1491,46 @@
     "Han and Con markets are local-priced (mango VND 40,000–60,000 a kilo); Hoi An stalls double it. Cut-fruit cups VND 20,000."
    ],
    "ph": []
+  },
+  {
+   "id": "dad-banhmi",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "반미 1개",
+    "Banh mi"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stalls"
+   ],
+   "f": [
+    15000,
+    30000
+   ],
+   "cau": 40000,
+   "rip": 60000,
+   "tg": [
+    "15~30k",
+    "15–30k"
+   ],
+   "tp": [
+    "고기 2종 넣으면 25k",
+    "Two meats about 25k"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 2,
+   "im": "banhmi",
+   "top": 3,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "로컬 식당 25,000~45,000동, 관광지(한시장 앞) 60,000+. 미케비치 쪽은 관광가, 시내 하이쩌우가 현지가.",
+    "Local eateries VND 25,000–45,000; tourist spots near Han market VND 60,000+. My Khe is tourist-priced, Hai Chau local-priced."
+   ]
   },
   {
    "id": "da-nang-lobster",
@@ -3060,6 +1947,44 @@
    "ph": []
   },
   {
+   "id": "da-nang-c016",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "해산물 굴 6개",
+    "Grilled oysters, 6"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    60000,
+    100000
+   ],
+   "cau": 155000,
+   "rip": 230000,
+   "tg": [
+    "6개",
+    "6 pcs"
+   ],
+   "tp": [
+    "선착장 노점이 싸다",
+    "Cheapest at the fishing harbour"
+   ],
+   "si": 0,
+   "im": "seafood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "해산물은 무게·시세 확인 후 주문 — 미케비치 해변 식당은 30~50% 비쌉니다. 시내 '박미안'·'벱헨' 노점이 반값.",
+    "Confirm weight and market price first: My Khe beach restaurants charge 30–50% more; local stalls in town are half."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "da-nang-c023",
    "c": "dining",
    "ic": "food",
@@ -3440,6 +2365,46 @@
    "ph": []
   },
   {
+   "id": "da-nang-comga",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "껌가(닭밥)",
+    "Com ga, chicken rice"
+   ],
+   "s": [
+    "식당",
+    "Shop"
+   ],
+   "f": [
+    35000,
+    60000
+   ],
+   "cau": 93000,
+   "rip": 138000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "호이안식이 유명",
+    "Hoi An style is the classic"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "chickenrice",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
+    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
+   ],
+   "v4": 1
+  },
+  {
    "id": "dad-banhxeo",
    "c": "dining",
    "ic": "food",
@@ -3518,7 +2483,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "껐m땀(깨진밥)",
+    "껌땀(Cơm tấm)",
     "Com tam"
    ],
    "s": [
@@ -3574,7 +2539,7 @@
     "Local price"
    ],
    "tp": [
-    "다낭식 생선cake 국수",
+    "다낭식 생선 국수",
     "Da Nang fish-cake noodles"
    ],
    "si": 0,
@@ -3587,43 +2552,6 @@
     "Local eateries VND 25,000–45,000; tourist spots near Han market VND 60,000+. My Khe is tourist-priced, Hai Chau local-priced."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "da-nang-c002",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "후에 분보",
-    "Bun bo Hue"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    40000,
-    60000
-   ],
-   "cau": 93000,
-   "rip": 138000,
-   "tg": [
-    "1인분",
-    "Per person"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "시내 하이쩌우 로컬 식당이 미케비치보다 30% 쌉니다.",
-    "Hai Chau local diners are 30% under My Khe."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -3663,6 +2591,82 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "dad-caolau",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "까오러우 (호이안)",
+    "Cao lau, Hoi An"
+   ],
+   "s": [
+    "호이안 노점",
+    "Hoi An stalls"
+   ],
+   "f": [
+    35000,
+    55000
+   ],
+   "cau": 70000,
+   "rip": 100000,
+   "tg": [
+    "35~55k",
+    "35–55k"
+   ],
+   "tp": [
+    "관광지 8만 이상",
+    "Tourist strip 80k+"
+   ],
+   "si": 3,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "로컬 식당 25,000~45,000동, 관광지(한시장 앞) 60,000+. 미케비치 쪽은 관광가, 시내 하이쩌우가 현지가.",
+    "Local eateries VND 25,000–45,000; tourist spots near Han market VND 60,000+. My Khe is tourist-priced, Hai Chau local-priced."
+   ],
+   "ph": []
+  },
+  {
+   "id": "da-nang-bunthit",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "분티느엉",
+    "Bun thit nuong"
+   ],
+   "s": [
+    "노점·식당",
+    "Stall / shop"
+   ],
+   "f": [
+    35000,
+    55000
+   ],
+   "cau": 85000,
+   "rip": 126000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "숯불 향 나는 곳",
+    "Pick the charcoal grill"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "buncha",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
+    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
+   ],
+   "v4": 1
   },
   {
    "id": "da-nang-eggcoffee",
@@ -3729,7 +2733,6 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "icecream",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -3739,6 +2742,122 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "da-nang-c005",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "넴느엉 꼬치 5개",
+    "Nem nuong skewers, 5"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "cau": 78000,
+   "rip": 115000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "yakitori",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
+    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "da-nang-c026",
+   "c": "dining",
+   "ic": "fruit",
+   "n": [
+    "코코넛 아이스크림",
+    "Coconut ice cream"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "cau": 78000,
+   "rip": 115000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "icecream",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "한시장·꼰시장이 로컬가(망고 1kg 40,000~60,000동). 호이안 노점은 2배. 잘라 파는 컵 20,000동.",
+    "Han and Con markets are local-priced (mango VND 40,000–60,000 a kilo); Hoi An stalls double it. Cut-fruit cups VND 20,000."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "da-nang-banhcanh",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "반칸",
+    "Banh canh"
+   ],
+   "s": [
+    "국수집",
+    "Noodle shop"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "cau": 78000,
+   "rip": 115000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "쌀국수보다 두꺼운 면",
+    "Thicker than pho noodles"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "noodle",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
+    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
+   ],
+   "v4": 1
   },
   {
    "id": "dad-pho",
@@ -3880,7 +2999,6 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "icecream",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -3890,6 +3008,46 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "da-nang-sinhto",
+   "c": "dining",
+   "ic": "fruit",
+   "n": [
+    "신토(과일 스무디)",
+    "Sinh to, fruit smoothie"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    25000,
+    45000
+   ],
+   "cau": 70000,
+   "rip": 103000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "설탕 빼 달라고 하기",
+    "Ask for no sugar"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "mango",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "한시장·꼰시장이 로컬가(망고 1kg 40,000~60,000동). 호이안 노점은 2배. 잘라 파는 컵 20,000동.",
+    "Han and Con markets are local-priced (mango VND 40,000–60,000 a kilo); Hoi An stalls double it. Cut-fruit cups VND 20,000."
+   ],
+   "v4": 1
   },
   {
    "id": "dad-miquang",
@@ -4081,6 +3239,278 @@
    "ph": []
   },
   {
+   "id": "da-nang-banhcuon",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "반꾸온",
+    "Banh cuon"
+   ],
+   "s": [
+    "아침 노점",
+    "Morning stall"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "cau": 62000,
+   "rip": 92000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "따뜻할 때 먹기",
+    "Eat it warm"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "springroll",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
+    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "da-nang-banhtrang",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "반짱누옹",
+    "Banh trang nuong"
+   ],
+   "s": [
+    "야시장",
+    "Night market"
+   ],
+   "f": [
+    20000,
+    40000
+   ],
+   "cau": 62000,
+   "rip": 92000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "치즈·계란 토핑",
+    "Cheese and egg toppings"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
+    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "da-nang-c009",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "반깐 6개",
+    "Banh can, 6 pieces"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "cau": 62000,
+   "rip": 92000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
+    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "da-nang-tradao",
+   "c": "dining",
+   "ic": "coffee",
+   "n": [
+    "짜다오(복숭아 티)",
+    "Tra dao, peach tea"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "cau": 54000,
+   "rip": 80000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "얼음 많으면 양이 적다",
+    "Lots of ice means less tea"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "tea",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
+    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "da-nang-botchien",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "봇찌엔",
+    "Bot chien"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "cau": 54000,
+   "rip": 80000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "계란 추가가 기본",
+    "Add the egg"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
+    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "da-nang-c001",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "호이안 반미",
+    "Hoi An banh mi"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "cau": 54000,
+   "rip": 80000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "banhmi",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "로컬 식당 25,000~45,000동, 관광지(한시장 앞) 60,000+. 미케비치 쪽은 관광가, 시내 하이쩌우가 현지가.",
+    "Local eateries VND 25,000–45,000; tourist spots near Han market VND 60,000+. My Khe is tourist-priced, Hai Chau local-priced."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "da-nang-c010",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "반베오 6개",
+    "Banh beo, 6 pieces"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "cau": 54000,
+   "rip": 80000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
+    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "da-nang-beerbar",
    "c": "dining",
    "ic": "beer",
@@ -4183,7 +3613,6 @@
     "Order it with coffee"
    ],
    "si": 0,
-   "im": "icecream",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -4195,42 +3624,123 @@
    "ph": []
   },
   {
-   "id": "da-nang-c031",
+   "id": "da-nang-che",
    "c": "dining",
-   "ic": "coffee",
+   "ic": "food",
    "n": [
-    "연유 커피",
-    "Condensed milk coffee"
+    "체(달콤한 죽)",
+    "Che, sweet soup"
    ],
    "s": [
-    "카페",
-    "Cafe"
+    "노점",
+    "Stall"
    ],
    "f": [
-    20000,
-    35000
+    15000,
+    30000
    ],
-   "cau": 54000,
-   "rip": 80000,
+   "cau": 46000,
+   "rip": 69000,
    "tg": [
-    "1잔",
-    "Per cup"
+    "현지가",
+    "Local price"
    ],
    "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
+    "얼음 많으면 시원",
+    "Ask for extra ice"
+   ],
+   "ph": [
+    "howmuch"
    ],
    "si": 0,
-   "im": "coffee",
-   "vl": "local",
-   "ng": 0,
+   "vl": "street",
+   "ng": 1,
    "fixed": 0,
    "wt": [
-    "카페 커피 25,000~40,000동. '카페 콩' 체인은 35,000동 정찰. 호이안 카페는 50,000동+.",
-    "Cafe coffee is VND 25,000–40,000; the Cong chain is fixed at 35,000. Hoi An cafes charge 50,000+."
+    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
+    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
    ],
-   "v5": 1,
-   "ph": []
+   "v4": 1
+  },
+  {
+   "id": "da-nang-kem",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "껨(아이스크림)",
+    "Kem, ice cream"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    15000,
+    30000
+   ],
+   "cau": 46000,
+   "rip": 69000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "코코넛 껍질 아이스크림",
+    "Coconut-shell ice cream is the pick"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "icecream",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
+    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "da-nang-xoi",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "쏘이(찹쌀밥)",
+    "Xoi, sticky rice"
+   ],
+   "s": [
+    "아침 노점",
+    "Morning stall"
+   ],
+   "f": [
+    15000,
+    30000
+   ],
+   "cau": 46000,
+   "rip": 69000,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "콩·옥수수 토핑",
+    "Ask for mung bean topping"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
+    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
+   ],
+   "v4": 1
   },
   {
    "id": "da-nang-localbeer",
@@ -4422,43 +3932,41 @@
    "ph": []
   },
   {
-   "id": "da-nang-dad-aodai",
-   "c": "gift",
-   "ic": "gift",
+   "id": "dad-sugarcane",
+   "c": "dining",
+   "ic": "food",
    "n": [
-    "아오자이 (한시장)",
-    "Ao dai, Han market"
+    "사탕수수 주스",
+    "Sugarcane juice"
    ],
    "s": [
-    "맞춤 1벌",
-    "Tailored"
+    "노점, 1컵",
+    "Stalls"
    ],
    "f": [
-    500000,
-    1500000
+    10000,
+    15000
    ],
-   "cau": 2325000,
-   "rip": 3450000,
+   "cau": 25000,
+   "rip": 35000,
    "tg": [
-    "흥정 가능",
-    "Negotiable"
+    "10~15k",
+    "10–15k"
    ],
    "tp": [
-    "천+재단비 분리 확인",
-    "Fabric and tailoring quoted apart"
+    "얼음 많이 넣는다, 빼 달라",
+    "Ask for less ice"
    ],
-   "ph": [
-    "cheap"
-   ],
-   "si": 0,
-   "im": "silk",
+   "si": 2,
+   "im": "orange",
+   "vl": "street",
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "한시장이 최저가(흥정), 공항은 2배.",
-    "Han market is cheapest if you bargain; the airport is double."
+    "과일은 한시장·꼰시장이 로컬가. 호이안 노점은 2배.",
+    "Fruit: Han and Con markets are local-priced; Hoi An stalls double it."
    ],
-   "v4": 1
+   "ph": []
   },
   {
    "id": "dad-aodai",
@@ -4493,42 +4001,6 @@
     "한시장이 최저가(흥정), 공항은 2배.",
     "Han market is cheapest if you bargain; the airport is double."
    ],
-   "ph": []
-  },
-  {
-   "id": "da-nang-c046",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "아오자이 세트",
-    "Ao dai, made to order"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    500000,
-    1200000
-   ],
-   "cau": 1860000,
-   "rip": 2760000,
-   "tg": [
-    "1벌",
-    "Per set"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "한시장이 최저가(흥정), 공항은 2배.",
-    "Han market is cheapest if you bargain; the airport is double."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -4756,43 +4228,6 @@
    ]
   },
   {
-   "id": "da-nang-coffeebeans",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "로컬 원두 500g",
-    "Local coffee beans, 500 g"
-   ],
-   "s": [
-    "카페·시장",
-    "Cafe / market"
-   ],
-   "f": [
-    120000,
-    250000
-   ],
-   "cau": 388000,
-   "rip": 575000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "분쇄해 달라고 하면 된다",
-    "Ask them to grind it"
-   ],
-   "si": 0,
-   "im": "coffeebeans",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "카페 커피 25,000~40,000동. '카페 콩' 체인은 35,000동 정찰. 호이안 카페는 50,000동+.",
-    "Cafe coffee is VND 25,000–40,000; the Cong chain is fixed at 35,000. Hoi An cafes charge 50,000+."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "da-nang-greentea",
    "c": "gift",
    "ic": "gift",
@@ -4951,8 +4386,8 @@
     "Coconut oil, 200 ml"
    ],
    "s": [
-    "마트",
-    "Mart"
+    "마트·약국",
+    "Mart / pharmacy"
    ],
    "f": [
     100000,
@@ -4969,7 +4404,6 @@
     "Food and cosmetic grades differ"
    ],
    "si": 0,
-   "im": "water",
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -5191,7 +4625,6 @@
     "Tourist spots 150k"
    ],
    "si": 3,
-   "im": "tshirt",
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -5571,43 +5004,6 @@
    "ph": []
   },
   {
-   "id": "da-nang-c049",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "자석 기념품",
-    "Fridge magnet"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    20000,
-    40000
-   ],
-   "cau": 62000,
-   "rip": 92000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "magnet",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "한시장이 기념품 최저가(흥정 필수). 호이안 등불은 거리보다 시장이 30% 쌉니다. 공항은 2배.",
-    "Han market is cheapest for souvenirs (bargain); Hoi An lanterns are 30% less in the market than on the street, and the airport is double."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "da-nang-c050",
    "c": "gift",
    "ic": "gift",
@@ -5719,41 +5115,6 @@
    "ph": []
   },
   {
-   "id": "dad-bana-ticket",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "바나힐 입장권",
-    "Ba Na Hills ticket"
-   ],
-   "s": [
-    "케이블카 포함",
-    "Includes cable car"
-   ],
-   "f": [
-    900000,
-    950000
-   ],
-   "cau": 1100000,
-   "rip": 1300000,
-   "tg": [
-    "정가 90만",
-    "900k fixed"
-   ],
-   "tp": [
-    "공식·클룩에서 예매",
-    "Book official or Klook"
-   ],
-   "si": 2,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "바나힐 케이블카 900,000동(온라인 850,000). 호이안·후에 투어는 온라인 예약이 15~20% 싸고 픽업 확실.",
-    "Ba Na Hills cable car VND 900,000 (850,000 online). Hoi An/Hue tours are 15–20% cheaper online with reliable pickup."
-   ],
-   "ph": []
-  },
-  {
    "id": "da-nang-dad-bana",
    "c": "ticket",
    "ic": "ticket",
@@ -5780,7 +5141,6 @@
     "Online is slightly cheaper"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 0,
    "wt": [
@@ -5998,7 +5358,6 @@
     "Takes 30–60 min"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 0,
    "wt": [
@@ -6115,42 +5474,6 @@
    "wt": [
     "온라인 예약이 15~20% 싸고 픽업이 확실합니다.",
     "Online booking is 15–20% less with reliable pickup."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "da-nang-c061",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "호이안 옛거리 입장",
-    "Hoi An old town ticket"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    120000,
-    180000
-   ],
-   "cau": 279000,
-   "rip": 414000,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "바나힐 케이블카 900,000동(온라인 850,000). 호이안·후에 투어는 온라인 예약이 15~20% 싸고 픽업 확실.",
-    "Ba Na Hills cable car VND 900,000 (850,000 online). Hoi An/Hue tours are 15–20% cheaper online with reliable pickup."
    ],
    "v5": 1,
    "ph": []
@@ -6335,8 +5658,8 @@
      "Ba Na Hills and Hoi An"
     ],
     "b": [
-     "바나힐은 공식 가격 90만~110만동, 온라인 예약이 대기 줄을 줄여줌. 호이안 옛거리 12만동은 현장 발권",
-     "Ba Na Hills is 900k–1.1M dong; booking online cuts the queue. Hoi An old town is 120k at the gate"
+     "바나힐은 공식 가격 90만~95만동, 온라인 예약이 대기 줄을 줄여줌. 호이안 옛거리 12만동은 현장 발권",
+     "Ba Na Hills is 900k–950k dong; booking online cuts the queue. Hoi An old town is 120k at the gate"
     ],
     "link": "se3"
    },
@@ -6426,8 +5749,8 @@
   ],
   "arrive": [
    [
-    "다낭공항은 시내 15분: 그랩 150,000~250,000동. 공항 택시 호객 300,000+ — 그랩 픽업존 이용.",
-    "Da Nang Airport is 15 minutes from town: Grab VND 150,000–250,000. Airport touts ask 300,000+; use the Grab pickup zone."
+    "다낭공항은 시내 10~15분: 그랩 100,000~150,000동. 공항 택시 호객 300,000+ — 그랩 픽업존 이용.",
+    "Da Nang Airport is 15 minutes from town: Grab VND 100,000–150,000. Airport touts ask 300,000+; use the Grab pickup zone."
    ],
    [
     "심야 도착도 그랩이 잡힙니다. 호이안까지 350,000~450,000동(40분), 셔틀버스는 낮에만.",
@@ -6448,8 +5771,8 @@
     "Hai Chau and Le Duan local diners are 40% under My Khe; banh mi VND 25,000 and mi quang 45,000."
    ],
    [
-    "해산물은 쩐푸 해변보다 시내 '벱헨'·'박미안' 노점이 반값. 무게·시세 확인 후 주문.",
-    "Seafood at town stalls is half of Tran Phu beachfront; confirm weight and market price before ordering."
+    "해산물은 미케 해변보다 시내 '벱헨'·'박미안' 노점이 반값. 무게·시세 확인 후 주문.",
+    "Seafood at town stalls is half of My Khe beachfront; confirm weight and market price before ordering."
    ],
    [
     "체인 판단: 카페 콩(35,000동)·하이랜드 커피가 위생·정찰 안정. 미케비치 카페는 60,000+.",
@@ -6480,8 +5803,8 @@
     "Half day: Marble Mountains → My Khe beach → Han market. Four hours, with Grab rides at VND 30,000–50,000."
    ],
    [
-    "하루: 오전 바나힐(850,000동) → 오후 호이안(40분) → 저녁 호이안 야시장.",
-    "Full day: Ba Na Hills in the morning (850,000) → Hoi An in the afternoon (40 min) → Hoi An night market."
+    "하루: 오전 바나힐(900,000동) → 오후 호이안(40분) → 저녁 호이안 야시장.",
+    "Full day: Ba Na Hills in the morning (900,000) → Hoi An in the afternoon (40 min) → Hoi An night market."
    ],
    [
     "비 오는 날: 한시장·꼰시장 실내, 다낭 박물관(20,000동), 카페 콩에서 커피. 10~12월 우기가 길어 2일은 실내 대비.",
@@ -6505,8 +5828,8 @@
  },
  "guide": {
   "air": [
-   "다낭공항→시내 10분. 그랩 70,000–120,000동, 공식 택시 마이린·비나선.",
-   "Da Nang Airport to town is 10 minutes: Grab 70,000–120,000 VND, or Mai Linh / Vinasun taxis."
+   "다낭공항→시내 10분. 그랩 100,000–150,000동, 공식 택시 마이린·비나선.",
+   "Da Nang Airport to town is 10 minutes: Grab 100,000–150,000 VND, or Mai Linh / Vinasun taxis."
   ],
   "tip": [
    "베트남은 팁 문화가 약합니다. 마사지 20,000–50,000동, 호텔 20,000동이면 충분.",
@@ -6524,5 +5847,31 @@
    "해산물은 무게와 조리비를 따로 확인. 관광지 생수 20,000동 넘으면 바가지.",
    "Check seafood weight and the cooking fee separately. Water above 20,000 VND at sights is a tourist price."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "police",
+   "n": "113",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "115",
+   "t": [
+    "구급",
+    "Ambulance"
+   ]
+  },
+  {
+   "k": "fire",
+   "n": "114",
+   "t": [
+    "소방",
+    "Fire"
+   ]
+  }
+ ]
 }

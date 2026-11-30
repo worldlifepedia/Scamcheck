@@ -701,117 +701,6 @@
    "ph": []
   },
   {
-   "id": "cai-koshary",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "코샤리 1그릇",
-    "Koshary"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local shop"
-   ],
-   "f": [
-    60,
-    100
-   ],
-   "cau": 140,
-   "rip": 190,
-   "tg": [
-    "60~100",
-    "60–100"
-   ],
-   "tp": [
-    "관광지 150",
-    "Tourist spots 150"
-   ],
-   "si": 1,
-   "top": 2,
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "코샤리 40~70EGP, 관광지 120+. 현지 체인 '아부 타레크'가 기준. 나일변 식당은 3배.",
-    "Koshari 40–70 EGP, 120+ tourist; the Abu Tarek chain is the benchmark. Nile-side restaurants triple it."
-   ],
-   "ph": []
-  },
-  {
-   "id": "cairo-c042",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "파테르 메샬테트",
-    "Feteer meshaltet"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    100.0,
-    200.0
-   ],
-   "cau": 310.0,
-   "rip": 460.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 로컬 과일가게, 관광지 2배.",
-    "Fruit: local greengrocers; tourist spots double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "cairo-c003",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "샤와르마",
-    "Shawarma"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    80.0,
-    150.0
-   ],
-   "cau": 232.0,
-   "rip": 345.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "코샤리 40~70EGP, 관광지 120+. 현지 체인 '아부 타레크'가 기준. 나일변 식당은 3배.",
-    "Koshari 40–70 EGP, 120+ tourist; the Abu Tarek chain is the benchmark. Nile-side restaurants triple it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "cairo-cai-feteer",
    "c": "fruit",
    "ic": "food",
@@ -1111,155 +1000,6 @@
    "ph": []
   },
   {
-   "id": "cai-mango",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "망고 주스",
-    "Mango juice"
-   ],
-   "s": [
-    "1잔",
-    "Per glass"
-   ],
-   "f": [
-    40,
-    70
-   ],
-   "cau": 95,
-   "rip": 130,
-   "tg": [
-    "40~70",
-    "40–70"
-   ],
-   "tp": [
-    "관광지 100",
-    "Tourist spots 100"
-   ],
-   "si": 1,
-   "im": "mango",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 로컬 과일가게, 관광지 2배.",
-    "Fruit: local greengrocers; tourist spots double it."
-   ],
-   "ph": []
-  },
-  {
-   "id": "cairo-c001",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "풀 메뎀메스",
-    "Ful medames"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    30.0,
-    60.0
-   ],
-   "cau": 93.0,
-   "rip": 138.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "코샤리 40~70EGP, 관광지 120+. 현지 체인 '아부 타레크'가 기준. 나일변 식당은 3배.",
-    "Koshari 40–70 EGP, 120+ tourist; the Abu Tarek chain is the benchmark. Nile-side restaurants triple it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "cairo-c049",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "발라 엘 샴",
-    "Balah el sham"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    30.0,
-    60.0
-   ],
-   "cau": 93.0,
-   "rip": 138.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 로컬 과일가게, 관광지 2배.",
-    "Fruit: local greengrocers; tourist spots double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "cairo-c052",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "케브다 샌드위치",
-    "Kebda sandwich"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    30.0,
-    60.0
-   ],
-   "cau": 93.0,
-   "rip": 138.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "sandwich",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 로컬 과일가게, 관광지 2배.",
-    "Fruit: local greengrocers; tourist spots double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "cairo-c067",
    "c": "fruit",
    "ic": "food",
@@ -1412,41 +1152,40 @@
    "v4": 1
   },
   {
-   "id": "cairo-c016",
-   "c": "fruit",
+   "id": "cai-koshary",
+   "c": "dining",
    "ic": "food",
    "n": [
-    "사탕수수 주스",
-    "Sugarcane juice"
+    "코샤리 1그릇",
+    "Koshary"
    ],
    "s": [
-    "길거리·노점",
-    "Street stall"
+    "로컬 식당",
+    "Local shop"
    ],
    "f": [
-    10.0,
-    20.0
+    60,
+    100
    ],
-   "cau": 31.0,
-   "rip": 46.0,
+   "cau": 140,
+   "rip": 190,
    "tg": [
-    "1개",
-    "Each"
+    "60~100",
+    "60–100"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "관광지 150",
+    "Tourist spots 150"
    ],
-   "si": 0,
-   "im": "orange",
-   "vl": "street",
+   "si": 1,
+   "top": 2,
+   "vl": "local",
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "과일은 로컬 과일가게, 관광지 2배.",
-    "Fruit: local greengrocers; tourist spots double it."
+    "코샤리 40~70EGP, 관광지 120+. 현지 체인 '아부 타레크'가 기준. 나일변 식당은 3배.",
+    "Koshari 40–70 EGP, 120+ tourist; the Abu Tarek chain is the benchmark. Nile-side restaurants triple it."
    ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -1676,6 +1415,43 @@
    "ph": []
   },
   {
+   "id": "cairo-c042",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "파테르 메샬테트",
+    "Feteer meshaltet"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    100.0,
+    200.0
+   ],
+   "cau": 310.0,
+   "rip": 460.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "cairo-c004",
    "c": "dining",
    "ic": "food",
@@ -1745,6 +1521,43 @@
    "wt": [
     "코샤리·풀 체인이 관광지 식당의 1/3.",
     "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c003",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "샤와르마",
+    "Shawarma"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    80.0,
+    150.0
+   ],
+   "cau": 232.0,
+   "rip": 345.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "코샤리 40~70EGP, 관광지 120+. 현지 체인 '아부 타레크'가 기준. 나일변 식당은 3배.",
+    "Koshari 40–70 EGP, 120+ tourist; the Abu Tarek chain is the benchmark. Nile-side restaurants triple it."
    ],
    "v5": 1,
    "ph": []
@@ -2161,6 +1974,43 @@
    "ph": []
   },
   {
+   "id": "cai-mango",
+   "c": "dining",
+   "ic": "fruit",
+   "n": [
+    "망고 주스",
+    "Mango juice"
+   ],
+   "s": [
+    "1잔",
+    "Per glass"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "cau": 95,
+   "rip": 130,
+   "tg": [
+    "40~70",
+    "40–70"
+   ],
+   "tp": [
+    "관광지 100",
+    "Tourist spots 100"
+   ],
+   "si": 1,
+   "im": "mango",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "ph": []
+  },
+  {
    "id": "cairo-coffee",
    "c": "dining",
    "ic": "coffee",
@@ -2274,6 +2124,118 @@
    "ph": []
   },
   {
+   "id": "cairo-c049",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "발라 엘 샴",
+    "Balah el sham"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    30.0,
+    60.0
+   ],
+   "cau": 93.0,
+   "rip": 138.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c052",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "케브다 샌드위치",
+    "Kebda sandwich"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    30.0,
+    60.0
+   ],
+   "cau": 93.0,
+   "rip": 138.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "sandwich",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c001",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "풀 메뎀메스",
+    "Ful medames"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    30.0,
+    60.0
+   ],
+   "cau": 93.0,
+   "rip": 138.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "코샤리 40~70EGP, 관광지 120+. 현지 체인 '아부 타레크'가 기준. 나일변 식당은 3배.",
+    "Koshari 40–70 EGP, 120+ tourist; the Abu Tarek chain is the benchmark. Nile-side restaurants triple it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "cairo-chai",
    "c": "dining",
    "ic": "coffee",
@@ -2382,6 +2344,44 @@
    "wt": [
     "코샤리·풀 체인이 관광지 식당의 1/3.",
     "Koshari and foul chains cost a third of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cairo-c016",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "사탕수수 주스",
+    "Sugarcane juice"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    10.0,
+    20.0
+   ],
+   "cau": 31.0,
+   "rip": 46.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "orange",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 로컬 과일가게, 관광지 2배.",
+    "Fruit: local greengrocers; tourist spots double it."
    ],
    "v5": 1,
    "ph": []
@@ -2630,7 +2630,6 @@
     "Market or shop price"
    ],
    "si": 0,
-   "im": "tshirt",
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -4145,5 +4144,31 @@
    "택시 미터 거부, 관광지 호객. 우버·카림 사용.",
    "Taxi meters get refused and sights have touts. Use Uber or Careem."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "police",
+   "n": "122",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "123",
+   "t": [
+    "구급",
+    "Ambulance"
+   ]
+  },
+  {
+   "k": "tourist",
+   "n": "126",
+   "t": [
+    "관광경찰",
+    "Tourist police"
+   ]
+  }
+ ]
 }

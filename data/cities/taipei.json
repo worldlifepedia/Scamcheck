@@ -804,119 +804,6 @@
    "ph": []
   },
   {
-   "id": "tpe-beefnoodle",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "소고기 국수 한 그릇",
-    "Beef noodle soup"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local shops"
-   ],
-   "f": [
-    180,
-    280
-   ],
-   "cau": 350,
-   "rip": 450,
-   "tg": [
-    "180~280元",
-    "NT$180–280"
-   ],
-   "tp": [
-    "관광지 350",
-    "Tourist spots 350"
-   ],
-   "si": 1,
-   "im": "yakiniku",
-   "top": 2,
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
-    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
-   ],
-   "ph": []
-  },
-  {
-   "id": "tpe-mangoice",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "망고 빙수",
-    "Mango shaved ice"
-   ],
-   "s": [
-    "1인",
-    "Per bowl"
-   ],
-   "f": [
-    150,
-    250
-   ],
-   "cau": 320,
-   "rip": 420,
-   "tg": [
-    "150~250元",
-    "NT$150–250"
-   ],
-   "tp": [
-    "여름 300",
-    "Summer 300"
-   ],
-   "si": 2,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 전통시장(난먼·둥먼)이 야시장보다 20% 쌉니다. 컵에 잘라 파는 야시장 과일은 100대만달러 선.",
-    "Traditional markets (Nanmen, Dongmen) run 20% under night markets; cut-fruit cups at night markets are around NT$100."
-   ],
-   "ph": []
-  },
-  {
-   "id": "taipei-tpe-nightmarket",
-   "c": "fruit",
-   "ic": "coffee",
-   "n": [
-    "닝샤야시장 스테이크",
-    "Ningxia steak"
-   ],
-   "s": [
-    "야시장 · 1인",
-    "Night market · each"
-   ],
-   "f": [
-    150.0,
-    250.0
-   ],
-   "cau": 388.0,
-   "rip": 575.0,
-   "tg": [
-    "정찰제",
-    "Fixed"
-   ],
-   "tp": [
-    "면 포함",
-    "Noodles included"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "치아더·이지팡이 파인애플케이크 정찰(300~400대만달러). 관광지 노점은 2배. 우롱차는 마오콩 찻집이 샘플 제공.",
-    "Chia Te and EasyPang sell fixed-price pineapple cakes (NT$300–400); tourist stalls double it. Maokong tea houses offer samples."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "taipei-mango",
    "c": "fruit",
    "ic": "fruit",
@@ -997,81 +884,6 @@
    "v4": 1
   },
   {
-   "id": "taipei-c019",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "빙수 1인",
-    "Shaved ice"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    100.0,
-    180.0
-   ],
-   "cau": 279.0,
-   "rip": 414.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
-    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "taipei-c023",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "마수 3개",
-    "Mochi, 3"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    100.0,
-    180.0
-   ],
-   "cau": 279.0,
-   "rip": 414.0,
-   "tg": [
-    "3개",
-    "3 pcs"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
-    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "taipei-sugarapple",
    "c": "fruit",
    "ic": "food",
@@ -1112,44 +924,6 @@
    "v4": 1
   },
   {
-   "id": "taipei-c010",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "닭튀김 1봉",
-    "Fried chicken bag"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    80.0,
-    150.0
-   ],
-   "cau": 232.0,
-   "rip": 345.0,
-   "tg": [
-    "1봉",
-    "Per bag"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "tempura",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
-    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "taipei-xiaolongbao",
    "c": "fruit",
    "ic": "food",
@@ -1188,116 +962,6 @@
    "ph": []
   },
   {
-   "id": "tpe-chicken",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "지파이",
-    "Fried chicken"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    70,
-    120
-   ],
-   "cau": 160,
-   "rip": 220,
-   "tg": [
-    "70~120元",
-    "NT$70–120"
-   ],
-   "tp": [
-    "관광지 150",
-    "Tourist spots 150"
-   ],
-   "si": 2,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "스린야시장 지파이 80~100대만달러, 딤섬 전문점(딘타이펑) 200~300. 야시장이 30% 쌉니다.",
-    "Shilin night market chicken cutlet NT$80–100; Din Tai Fung dim sum NT$200–300. Night markets are 30% cheaper."
-   ],
-   "ph": []
-  },
-  {
-   "id": "taipei-c006",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "오이오믈렛",
-    "Oyster omelette"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    70.0,
-    120.0
-   ],
-   "cau": 186.0,
-   "rip": 276.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
-    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "taipei-c009",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "주러우즈",
-    "Zhurou zhi"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    80.0,
-    120.0
-   ],
-   "cau": 186.0,
-   "rip": 276.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
-    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "taipei-c011",
    "c": "fruit",
    "ic": "food",
@@ -1332,117 +996,6 @@
     "Fruit: Nanmen and Dongmen markets are 20% under night markets."
    ],
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "taipei-oysteromelette",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "어아지엔(굴 오믈렛)",
-    "Oyster omelette"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    70.0,
-    110.0
-   ],
-   "cau": 170.0,
-   "rip": 253.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "전분 소스가 포인트",
-    "The starch sauce is the point"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
-    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "taipei-c013",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "대장포소장",
-    "Taiwanese sausage in rice"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    70.0,
-    110.0
-   ],
-   "cau": 170.0,
-   "rip": 253.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
-    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "tpe-tofu",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "스팅키 두부",
-    "Stinky tofu"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    60,
-    100
-   ],
-   "cau": 140,
-   "rip": 200,
-   "tg": [
-    "60~100元",
-    "NT$60–100"
-   ],
-   "tp": [
-    "줄 긴 집",
-    "Follow the queue"
-   ],
-   "si": 2,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
-    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
-   ],
    "ph": []
   },
   {
@@ -1524,43 +1077,6 @@
    "v4": 1
   },
   {
-   "id": "taipei-c007",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "취두부",
-    "Stinky tofu"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    60.0,
-    100.0
-   ],
-   "cau": 155.0,
-   "rip": 230.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
-    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "taipei-c008",
    "c": "fruit",
    "ic": "food",
@@ -1635,307 +1151,6 @@
    "ph": []
   },
   {
-   "id": "taipei-c015",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "대장면선",
-    "Oyster vermicelli"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    60.0,
-    100.0
-   ],
-   "cau": 155.0,
-   "rip": 230.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
-    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "taipei-c022",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "사오셴차오",
-    "Grass jelly"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    60.0,
-    100.0
-   ],
-   "cau": 155.0,
-   "rip": 230.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "치아더·이지팡이 파인애플케이크 정찰(300~400대만달러). 관광지 노점은 2배. 우롱차는 마오콩 찻집이 샘플 제공.",
-    "Chia Te and EasyPang sell fixed-price pineapple cakes (NT$300–400); tourist stalls double it. Maokong tea houses offer samples."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "tpe-bubbletea",
-   "c": "fruit",
-   "ic": "coffee",
-   "n": [
-    "버블티",
-    "Bubble tea"
-   ],
-   "s": [
-    "1컵",
-    "Per cup"
-   ],
-   "f": [
-    55,
-    90
-   ],
-   "cau": 120,
-   "rip": 160,
-   "tg": [
-    "55~90元",
-    "NT$55–90"
-   ],
-   "tp": [
-    "체인 60元",
-    "Chains NT$60"
-   ],
-   "si": 2,
-   "im": "bubbletea",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "50嵐·코코·마차 55~75대만달러. 관광지(시먼딩) 90~120. 편의점 밀크티는 40대만달러지만 맛은 평범.",
-    "50 Lan, CoCo and Macha charge NT$55–75; Ximending tourist shops NT$90–120. Convenience milk tea is NT$40 but plain."
-   ],
-   "ph": []
-  },
-  {
-   "id": "taipei-sausage",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "따창바오샤오창",
-    "Sausage in sticky rice"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    60.0,
-    90.0
-   ],
-   "cau": 140.0,
-   "rip": 207.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "마늘 넣어 달라",
-    "Ask for garlic"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
-    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "taipei-pepperbun",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "후자오빙(후추빵)",
-    "Pepper bun"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    60.0,
-    90.0
-   ],
-   "cau": 140.0,
-   "rip": 207.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "줄이 길어도 금방 준다",
-    "The queue moves fast"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
-    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "taipei-taroballs",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "타로볼 빙수",
-    "Taro ball dessert"
-   ],
-   "s": [
-    "빙수집",
-    "Dessert shop"
-   ],
-   "f": [
-    60.0,
-    90.0
-   ],
-   "cau": 140.0,
-   "rip": 207.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "얼음 추가 무료",
-    "Extra ice is usually free"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
-    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "taipei-c016",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "총유빙",
-    "Scallion pancake"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    50.0,
-    90.0
-   ],
-   "cau": 140.0,
-   "rip": 207.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "cake",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
-    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "taipei-c018",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "차륜빙 2개",
-    "Wheel cake, 2"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    50.0,
-    90.0
-   ],
-   "cau": 140.0,
-   "rip": 207.0,
-   "tg": [
-    "2개",
-    "2 pcs"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "cake",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "치아더·이지팡이 파인애플케이크 정찰(300~400대만달러). 관광지 노점은 2배. 우롱차는 마오콩 찻집이 샘플 제공.",
-    "Chia Te and EasyPang sell fixed-price pineapple cakes (NT$300–400); tourist stalls double it. Maokong tea houses offer samples."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "taipei-sweetpotato",
    "c": "fruit",
    "ic": "food",
@@ -1960,82 +1175,6 @@
    "tp": [
     "갓 튀긴 것",
     "Get them fresh"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
-    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "taipei-tpe-azong",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "아쭝 미엔셴",
-    "Ay-Chung vermicelli"
-   ],
-   "s": [
-    "노점 · 1그릇",
-    "Stall · bowl"
-   ],
-   "f": [
-    60.0,
-    80.0
-   ],
-   "cau": 124.0,
-   "rip": 184.0,
-   "tg": [
-    "정찰제",
-    "Fixed"
-   ],
-   "tp": [
-    "서서 먹는 곳",
-    "Standing only"
-   ],
-   "si": 0,
-   "im": "noodle",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
-    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "taipei-scallion",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "충유빙",
-    "Scallion pancake"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    40.0,
-    70.0
-   ],
-   "cau": 108.0,
-   "rip": 161.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "계란 추가가 기본",
-    "Add the egg"
    ],
    "si": 0,
    "im": "streetfood",
@@ -2168,44 +1307,6 @@
    "ph": []
   },
   {
-   "id": "taipei-c014",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "돼지혈떡",
-    "Pig blood cake"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    40.0,
-    70.0
-   ],
-   "cau": 108.0,
-   "rip": 161.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "cake",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
-    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "taipei-watermelon",
    "c": "fruit",
    "ic": "fruit",
@@ -2244,6 +1345,44 @@
     "Fruit: Nanmen and Dongmen markets are 20% under night markets."
    ],
    "v4": 1
+  },
+  {
+   "id": "tpe-beefnoodle",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "소고기 국수 한 그릇",
+    "Beef noodle soup"
+   ],
+   "s": [
+    "로컬 식당",
+    "Local shops"
+   ],
+   "f": [
+    180,
+    280
+   ],
+   "cau": 350,
+   "rip": 450,
+   "tg": [
+    "180~280元",
+    "NT$180–280"
+   ],
+   "tp": [
+    "관광지 350",
+    "Tourist spots 350"
+   ],
+   "si": 1,
+   "im": "yakiniku",
+   "top": 2,
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
+    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
+   ],
+   "ph": []
   },
   {
    "id": "taipei-hotpot",
@@ -2511,6 +1650,81 @@
    "ph": []
   },
   {
+   "id": "tpe-mangoice",
+   "c": "dining",
+   "ic": "fruit",
+   "n": [
+    "망고 빙수",
+    "Mango shaved ice"
+   ],
+   "s": [
+    "1인",
+    "Per bowl"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "cau": 320,
+   "rip": 420,
+   "tg": [
+    "150~250元",
+    "NT$150–250"
+   ],
+   "tp": [
+    "여름 300",
+    "Summer 300"
+   ],
+   "si": 2,
+   "im": "icecream",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 전통시장(난먼·둥먼)이 야시장보다 20% 쌉니다. 컵에 잘라 파는 야시장 과일은 100대만달러 선.",
+    "Traditional markets (Nanmen, Dongmen) run 20% under night markets; cut-fruit cups at night markets are around NT$100."
+   ],
+   "ph": []
+  },
+  {
+   "id": "taipei-tpe-nightmarket",
+   "c": "dining",
+   "ic": "coffee",
+   "n": [
+    "닝샤야시장 스테이크",
+    "Ningxia steak"
+   ],
+   "s": [
+    "야시장 · 1인",
+    "Night market · each"
+   ],
+   "f": [
+    150.0,
+    250.0
+   ],
+   "cau": 388.0,
+   "rip": 575.0,
+   "tg": [
+    "정찰제",
+    "Fixed"
+   ],
+   "tp": [
+    "면 포함",
+    "Noodles included"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "치아더·이지팡이 파인애플케이크 정찰(300~400대만달러). 관광지 노점은 2배. 우롱차는 마오콩 찻집이 샘플 제공.",
+    "Chia Te and EasyPang sell fixed-price pineapple cakes (NT$300–400); tourist stalls double it. Maokong tea houses offer samples."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
    "id": "taipei-beerbar",
    "c": "dining",
    "ic": "beer",
@@ -2546,6 +1760,81 @@
     "Night markets and local diners are 30% under tourist spots."
    ],
    "std": 1,
+   "ph": []
+  },
+  {
+   "id": "taipei-c019",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "빙수 1인",
+    "Shaved ice"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    100.0,
+    180.0
+   ],
+   "cau": 279.0,
+   "rip": 414.0,
+   "tg": [
+    "1인",
+    "Per person"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "icecream",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
+    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "taipei-c023",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "마수 3개",
+    "Mochi, 3"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    100.0,
+    180.0
+   ],
+   "cau": 279.0,
+   "rip": 414.0,
+   "tg": [
+    "3개",
+    "3 pcs"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
+    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
+   ],
+   "v5": 1,
    "ph": []
   },
   {
@@ -2662,6 +1951,44 @@
    "ph": []
   },
   {
+   "id": "taipei-c010",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "닭튀김 1봉",
+    "Fried chicken bag"
+   ],
+   "s": [
+    "야시장",
+    "Night market"
+   ],
+   "f": [
+    80.0,
+    150.0
+   ],
+   "cau": 232.0,
+   "rip": 345.0,
+   "tg": [
+    "1봉",
+    "Per bag"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "tempura",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
+    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "taipei-friedrice",
    "c": "dining",
    "ic": "food",
@@ -2738,6 +2065,79 @@
    "ph": []
   },
   {
+   "id": "tpe-chicken",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "지파이",
+    "Fried chicken"
+   ],
+   "s": [
+    "야시장",
+    "Night market"
+   ],
+   "f": [
+    70,
+    120
+   ],
+   "cau": 160,
+   "rip": 220,
+   "tg": [
+    "70~120元",
+    "NT$70–120"
+   ],
+   "tp": [
+    "관광지 150",
+    "Tourist spots 150"
+   ],
+   "si": 2,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "스린야시장 지파이 80~100대만달러, 딤섬 전문점(딘타이펑) 200~300. 야시장이 30% 쌉니다.",
+    "Shilin night market chicken cutlet NT$80–100; Din Tai Fung dim sum NT$200–300. Night markets are 30% cheaper."
+   ],
+   "ph": []
+  },
+  {
+   "id": "taipei-c009",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "주러우즈",
+    "Zhurou zhi"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    80.0,
+    120.0
+   ],
+   "cau": 186.0,
+   "rip": 276.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
+    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "taipei-coffee",
    "c": "dining",
    "ic": "coffee",
@@ -2808,6 +2208,118 @@
    "wt": [
     "야시장·로컬 식당이 관광지보다 30% 쌉니다.",
     "Night markets and local diners are 30% under tourist spots."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "taipei-oysteromelette",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "어아지엔(굴 오믈렛)",
+    "Oyster omelette"
+   ],
+   "s": [
+    "야시장",
+    "Night market"
+   ],
+   "f": [
+    70.0,
+    110.0
+   ],
+   "cau": 170.0,
+   "rip": 253.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "전분 소스가 포인트",
+    "The starch sauce is the point"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
+    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "taipei-c013",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "대장포소장",
+    "Taiwanese sausage in rice"
+   ],
+   "s": [
+    "야시장",
+    "Night market"
+   ],
+   "f": [
+    70.0,
+    110.0
+   ],
+   "cau": 170.0,
+   "rip": 253.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
+    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "taipei-c022",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "사오셴차오",
+    "Grass jelly"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    60.0,
+    100.0
+   ],
+   "cau": 155.0,
+   "rip": 230.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "치아더·이지팡이 파인애플케이크 정찰(300~400대만달러). 관광지 노점은 2배. 우롱차는 마오콩 찻집이 샘플 제공.",
+    "Chia Te and EasyPang sell fixed-price pineapple cakes (NT$300–400); tourist stalls double it. Maokong tea houses offer samples."
    ],
    "v5": 1,
    "ph": []
@@ -2889,41 +2401,230 @@
    "ph": []
   },
   {
-   "id": "taipei-c027",
+   "id": "tpe-bubbletea",
    "c": "dining",
-   "ic": "beer",
+   "ic": "coffee",
    "n": [
-    "타이완 맥주",
-    "Taiwan beer"
+    "버블티",
+    "Bubble tea"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "1컵",
+    "Per cup"
+   ],
+   "f": [
+    55,
+    90
+   ],
+   "cau": 120,
+   "rip": 160,
+   "tg": [
+    "55~90元",
+    "NT$55–90"
+   ],
+   "tp": [
+    "체인 60元",
+    "Chains NT$60"
+   ],
+   "si": 2,
+   "im": "bubbletea",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "50嵐·코코·마차 55~75대만달러. 관광지(시먼딩) 90~120. 편의점 밀크티는 40대만달러지만 맛은 평범.",
+    "50 Lan, CoCo and Macha charge NT$55–75; Ximending tourist shops NT$90–120. Convenience milk tea is NT$40 but plain."
+   ],
+   "ph": []
+  },
+  {
+   "id": "taipei-sausage",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "따창바오샤오창",
+    "Sausage in sticky rice"
+   ],
+   "s": [
+    "야시장",
+    "Night market"
    ],
    "f": [
     60.0,
-    100.0
+    90.0
    ],
-   "cau": 155.0,
-   "rip": 230.0,
+   "cau": 140.0,
+   "rip": 207.0,
    "tg": [
-    "1병",
-    "Bottle"
+    "현지가",
+    "Local price"
    ],
    "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
+    "마늘 넣어 달라",
+    "Ask for garlic"
    ],
    "si": 0,
-   "im": "beer",
-   "vl": "local",
-   "ng": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
    "fixed": 0,
    "wt": [
-    "야시장·로컬 식당이 관광지보다 30% 쌉니다.",
-    "Night markets and local diners are 30% under tourist spots."
+    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
+    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "taipei-pepperbun",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "후자오빙(후추빵)",
+    "Pepper bun"
+   ],
+   "s": [
+    "야시장",
+    "Night market"
+   ],
+   "f": [
+    60.0,
+    90.0
+   ],
+   "cau": 140.0,
+   "rip": 207.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "줄이 길어도 금방 준다",
+    "The queue moves fast"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
+    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "taipei-taroballs",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "타로볼 빙수",
+    "Taro ball dessert"
+   ],
+   "s": [
+    "빙수집",
+    "Dessert shop"
+   ],
+   "f": [
+    60.0,
+    90.0
+   ],
+   "cau": 140.0,
+   "rip": 207.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "얼음 추가 무료",
+    "Extra ice is usually free"
+   ],
+   "si": 0,
+   "im": "icecream",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
+    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "taipei-c018",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "차륜빙 2개",
+    "Wheel cake, 2"
+   ],
+   "s": [
+    "야시장",
+    "Night market"
+   ],
+   "f": [
+    50.0,
+    90.0
+   ],
+   "cau": 140.0,
+   "rip": 207.0,
+   "tg": [
+    "2개",
+    "2 pcs"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "cake",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "치아더·이지팡이 파인애플케이크 정찰(300~400대만달러). 관광지 노점은 2배. 우롱차는 마오콩 찻집이 샘플 제공.",
+    "Chia Te and EasyPang sell fixed-price pineapple cakes (NT$300–400); tourist stalls double it. Maokong tea houses offer samples."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "taipei-tpe-azong",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "아쭝 미엔셴",
+    "Ay-Chung vermicelli"
+   ],
+   "s": [
+    "노점 · 1그릇",
+    "Stall · bowl"
+   ],
+   "f": [
+    60.0,
+    80.0
+   ],
+   "cau": 124.0,
+   "rip": 184.0,
+   "tg": [
+    "정찰제",
+    "Fixed"
+   ],
+   "tp": [
+    "서서 먹는 곳",
+    "Standing only"
+   ],
+   "si": 0,
+   "im": "noodle",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
+    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
+   ],
+   "v4": 1,
    "ph": []
   },
   {
@@ -3041,6 +2742,82 @@
    "ph": []
   },
   {
+   "id": "taipei-scallion",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "충유빙",
+    "Scallion pancake"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    40.0,
+    70.0
+   ],
+   "cau": 108.0,
+   "rip": 161.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "계란 추가가 기본",
+    "Add the egg"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
+    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "taipei-c014",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "돼지혈떡",
+    "Pig blood cake"
+   ],
+   "s": [
+    "야시장",
+    "Night market"
+   ],
+   "f": [
+    40.0,
+    70.0
+   ],
+   "cau": 108.0,
+   "rip": 161.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "cake",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 난먼·둥먼 전통시장이 야시장보다 20% 쌉니다.",
+    "Fruit: Nanmen and Dongmen markets are 20% under night markets."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "taipei-luroufan",
    "c": "dining",
    "ic": "food",
@@ -3151,43 +2928,6 @@
     "과일은 전통시장(난먼·둥먼)이 야시장보다 20% 쌉니다. 컵에 잘라 파는 야시장 과일은 100대만달러 선.",
     "Traditional markets (Nanmen, Dongmen) run 20% under night markets; cut-fruit cups at night markets are around NT$100."
    ],
-   "ph": []
-  },
-  {
-   "id": "taipei-c046",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "차 도구 세트",
-    "Tea set"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    800.0,
-    2500.0
-   ],
-   "cau": 3875.0,
-   "rip": 5750.0,
-   "tg": [
-    "1세트",
-    "Per set"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "tea",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "치아더·이지팡이 파인애플케이크 정찰(300~400대만달러). 관광지 노점은 2배. 우롱차는 마오콩 찻집이 샘플 제공.",
-    "Chia Te and EasyPang sell fixed-price pineapple cakes (NT$300–400); tourist stalls double it. Maokong tea houses offer samples."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -3558,42 +3298,6 @@
     "Chia Te and EasyPang are fixed; tourist stalls double it."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "taipei-c032",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "뉴런탕",
-    "Nougat"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    300.0,
-    500.0
-   ],
-   "cau": 775.0,
-   "rip": 1150.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "치아더·이지팡 정찰, 관광지 노점 2배.",
-    "Chia Te and EasyPang are fixed; tourist stalls double it."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -4114,43 +3818,6 @@
    "ph": []
   },
   {
-   "id": "taipei-c038",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "대만 자석",
-    "Fridge magnet"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    50.0,
-    100.0
-   ],
-   "cau": 155.0,
-   "rip": 230.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "magnet",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "치아더·이지팡 정찰, 관광지 노점 2배.",
-    "Chia Te and EasyPang are fixed; tourist stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "taipei-c039",
    "c": "gift",
    "ic": "gift",
@@ -4508,7 +4175,6 @@
     "Public baths are cheapest"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 0,
    "wt": [
@@ -4591,42 +4257,6 @@
    "ph": []
   },
   {
-   "id": "taipei-c056",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "마오콩 곤돌라",
-    "Maokong gondola"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    120.0,
-    300.0
-   ],
-   "cau": 465.0,
-   "rip": 690.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "온라인 550대만달러, 현장 600.",
-    "NT$550 online versus 600 at the gate."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "taipei-tpe-shifen",
    "c": "ticket",
    "ic": "ticket",
@@ -4653,7 +4283,6 @@
     "Pick four colours"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -5072,5 +4701,23 @@
    "야시장은 개수·무게 확인. 택시는 미터 요구, 야시장 앞 호객 거절.",
    "Check piece counts and weights at night markets; insist on the meter in taxis."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "police",
+   "n": "110",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "119",
+   "t": [
+    "구급·소방",
+    "Ambulance / fire"
+   ]
+  }
+ ]
 }

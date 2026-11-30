@@ -21,10 +21,10 @@
   "Damrak charges €12 for a stroopwafel; the market is €2.5"
  ],
  "safety": {
-  "level": "양호",
+  "level": "보통",
   "note": [
-   "도시는 안전. 지갑이 문제 — 센트럴~Damrak, 레이드세플레인.",
-   "The city is safe; wallets are the issue around Centraal and Leidseplein."
+   "도시는 안전. 지갑이 문제 — 센트럴~Damrak, 레이드세플레인. 일반 치안은 크게 나쁘지 않지만 관광지 소매치기가 많습니다.",
+   "The city is safe; wallets are the issue around Centraal and Leidseplein. General safety is fine; sightseeing areas have many pickpockets."
   ],
   "methods": [
    {
@@ -584,38 +584,6 @@
    "ph": []
   },
   {
-   "id": "ams-train",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "스키폴 기차 → 센트럴",
-    "Schiphol train"
-   ],
-   "s": [
-    "1인, 15분",
-    "Per person"
-   ],
-   "f": [
-    6,
-    7
-   ],
-   "cau": 10,
-   "rip": 14,
-   "tg": [
-    "€6~7",
-    "€6–7"
-   ],
-   "tp": [
-    "자동발권기 카드만",
-    "Card-only machines"
-   ],
-   "si": 0,
-   "im": "tea",
-   "ng": 0,
-   "fixed": 0,
-   "ph": []
-  },
-  {
    "id": "amsterdam-ams-train",
    "c": "taxi",
    "ic": "train",
@@ -760,47 +728,6 @@
    ],
    "v5": 1,
    "ph": []
-  },
-  {
-   "id": "ams-stroop",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "스트룹와플 1개",
-    "Stroopwafel"
-   ],
-   "s": [
-    "시장 vs Damrak",
-    "Market vs Damrak"
-   ],
-   "f": [
-    1.5,
-    3
-   ],
-   "cau": 5,
-   "rip": 7,
-   "tg": [
-    "시장 2~3",
-    "Market 2–3"
-   ],
-   "tp": [
-    "알버트 카윕 시장",
-    "Albert Cuyp market"
-   ],
-   "si": 1,
-   "top": 2,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "알버트 카위프 시장이 관광지보다 30% 쌉니다. 스트룹와플은 슈퍼(알버트 하인) 2유로, 관광지 5유로.",
-    "Albert Cuyp market is 30% under tourist shops; stroopwafels are €2 at Albert Heijn versus €5 in tourist stores."
-   ],
-   "ph": [],
-   "note": [
-    "Damrak €10–13",
-    "Damrak €10–13"
-   ]
   },
   {
    "id": "ams-cheese",
@@ -983,43 +910,6 @@
    "wt": [
     "알버트 카위프 시장이 관광지보다 30% 쌉니다. 스트룹와플은 슈퍼(알버트 하인) 2유로, 관광지 5유로.",
     "Albert Cuyp market is 30% under tourist shops; stroopwafels are €2 at Albert Heijn versus €5 in tourist stores."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "amsterdam-c026",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "포페르트예스",
-    "Poffertjes"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    6.0,
-    10.0
-   ],
-   "cau": 15.5,
-   "rip": 23.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 알버트 하인·알버트 카위프 시장.",
-    "Fruit: Albert Heijn or Albert Cuyp market."
    ],
    "v5": 1,
    "ph": []
@@ -1471,6 +1361,47 @@
    "ph": []
   },
   {
+   "id": "ams-stroop",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "스트룹와플 1개",
+    "Stroopwafel"
+   ],
+   "s": [
+    "시장 vs Damrak",
+    "Market vs Damrak"
+   ],
+   "f": [
+    1.5,
+    3
+   ],
+   "cau": 5,
+   "rip": 7,
+   "tg": [
+    "시장 2~3",
+    "Market 2–3"
+   ],
+   "tp": [
+    "알버트 카윕 시장",
+    "Albert Cuyp market"
+   ],
+   "si": 1,
+   "top": 2,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "알버트 카위프 시장이 관광지보다 30% 쌉니다. 스트룹와플은 슈퍼(알버트 하인) 2유로, 관광지 5유로.",
+    "Albert Cuyp market is 30% under tourist shops; stroopwafels are €2 at Albert Heijn versus €5 in tourist stores."
+   ],
+   "ph": [],
+   "note": [
+    "Damrak €10–13",
+    "Damrak €10–13"
+   ]
+  },
+  {
    "id": "amsterdam-pizza",
    "c": "dining",
    "ic": "food",
@@ -1833,44 +1764,6 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "브라운 카페·스트리트 푸드가 관광지 광장보다 30% 쌉니다.",
-    "Brown cafes and street food are 30% under tourist squares."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "amsterdam-c035",
-   "c": "dining",
-   "ic": "ice",
-   "n": [
-    "더치 팬케이크",
-    "Dutch pancake"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    10.0,
-    16.0
-   ],
-   "cau": 25.0,
-   "rip": 37.0,
-   "tg": [
-    "1인분",
-    "Per person"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "im": "cake",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -3863,41 +3756,6 @@
    "ph": []
   },
   {
-   "id": "ams-bike",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "자전거 렌트 1일",
-    "Bike rental, 1 day"
-   ],
-   "s": [
-    "1대",
-    "Per bike"
-   ],
-   "f": [
-    12,
-    20
-   ],
-   "cau": 26,
-   "rip": 34,
-   "tg": [
-    "€12~20",
-    "€12–20"
-   ],
-   "tp": [
-    "잠금장치 확인",
-    "Check the lock"
-   ],
-   "si": 1,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "온라인 시간 지정 예약이 필수입니다.",
-    "Timed online booking is effectively required."
-   ],
-   "ph": []
-  },
-  {
    "id": "amsterdam-ams-bike",
    "c": "ticket",
    "ic": "ticket",
@@ -4381,5 +4239,15 @@
    "자전거 도로에 서 있으면 안 됩니다. 관광지 물가 2배.",
    "Never stand in the bike lane. Tourist-zone prices double."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "emergency",
+   "n": "112",
+   "t": [
+    "통합 긴급",
+    "Emergency"
+   ]
+  }
+ ]
 }

@@ -21,10 +21,10 @@
   "Most “the palace is closed today” lines near the gate are touts — check closure days at the official ticket office."
  ],
  "safety": {
-  "level": "양호",
+  "level": "보통",
   "note": [
-   "오토바이 날치기와 툭툭 투어가 실제 다발. 밤엔 가방을 도로 반대쪽으로.",
-   "Motorbike snatches and tuk-tuk tours are common. Keep bags away from the road at night."
+   "오토바이 날치기와 툭툭 투어가 실제 다발. 밤엔 가방을 도로 반대쪽으로. 일반 치안은 크게 나쁘지 않지만 관광지 소매치기가 많습니다.",
+   "Motorbike snatches and tuk-tuk tours are common. Keep bags away from the road at night. General safety is fine; sightseeing areas have many pickpockets."
   ],
   "methods": [
    {
@@ -924,83 +924,6 @@
    "ph": []
   },
   {
-   "id": "bangkok-mango-nam",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "남독마이 망고 3개",
-    "Nam Dok Mai mangoes, 3"
-   ],
-   "s": [
-    "과일 노점",
-    "Fruit stall"
-   ],
-   "f": [
-    120.0,
-    180.0
-   ],
-   "cau": 279.0,
-   "rip": 414.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "향이 강한 쪽이 잘 익은 것",
-    "Smell it — the fragrant one is ripe"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "mango",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "야시장·노점과 마트(Big C·Tops) 가격이 비슷합니다. 관광지 노점만 2배 — 숙소 근처 노점이나 Big C 라차담에서 사세요. 망고밥은 마트 60~90밧, 야시장 80~120밧.",
-    "Night stalls and Big C/Tops charge about the same; only sightseeing stalls double it. Buy near your hotel or at Big C Ratchadamri — mango sticky rice is 60–90 baht at the mart, 80–120 at a night market."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "bangkok-c007",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "가이양 반마리",
-    "Gai yang, half chicken"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    90.0,
-    150.0
-   ],
-   "cau": 232.0,
-   "rip": 345.0,
-   "tg": [
-    "반마리",
-    "Half"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "bangkok-c038",
    "c": "fruit",
    "ic": "food",
@@ -1112,82 +1035,6 @@
    "ph": []
   },
   {
-   "id": "bangkok-c019",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "똠얌 볶음밥",
-    "Tom yum fried rice"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    80.0,
-    120.0
-   ],
-   "cau": 186.0,
-   "rip": 276.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "thaicurry",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bangkok-c018",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "네아우볶음밥",
-    "Beef fried rice"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    70.0,
-    110.0
-   ],
-   "cau": 170.0,
-   "rip": 253.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "rice",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "bkk-mango",
    "c": "fruit",
    "ic": "fruit",
@@ -1215,43 +1062,6 @@
    ],
    "si": 1,
    "im": "mango",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "야시장·노점과 마트(Big C·Tops) 가격이 비슷합니다. 관광지 노점만 2배 — 숙소 근처 노점이나 Big C 라차담에서 사세요. 망고밥은 마트 60~90밧, 야시장 80~120밧.",
-    "Night stalls and Big C/Tops charge about the same; only sightseeing stalls double it. Buy near your hotel or at Big C Ratchadamri — mango sticky rice is 60–90 baht at the mart, 80–120 at a night market."
-   ],
-   "ph": []
-  },
-  {
-   "id": "bkk-mango-sticky",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "망고 스티키 라이스",
-    "Mango sticky rice"
-   ],
-   "s": [
-    "노점·시장",
-    "Stalls / markets"
-   ],
-   "f": [
-    60,
-    100
-   ],
-   "cau": 120,
-   "rip": 180,
-   "tg": [
-    "60~100밧",
-    "฿60–100"
-   ],
-   "tp": [
-    "망고 시즌 3~6월이 저렴",
-    "Cheaper in mango season"
-   ],
-   "si": 2,
-   "im": "mangosticky",
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -1333,308 +1143,6 @@
    "wt": [
     "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
     "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bangkok-c044",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "보라빙수",
-    "Bualoi shaved ice"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    60.0,
-    100.0
-   ],
-   "cau": 155.0,
-   "rip": 230.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bangkok-c000",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "팟카파오 무쌉 1접시",
-    "Pad kra pao, holy basil"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    60.0,
-    90.0
-   ],
-   "cau": 140.0,
-   "rip": 207.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "padthai",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bkk-coconut-ice",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "코코넛 아이스크림",
-    "Coconut ice cream"
-   ],
-   "s": [
-    "야시장",
-    "Night markets"
-   ],
-   "f": [
-    40,
-    80
-   ],
-   "cau": 100,
-   "rip": 150,
-   "tg": [
-    "40~80밧",
-    "฿40–80"
-   ],
-   "tp": [
-    "코코넛 껍질에 담아 주면 정가",
-    "Served in the shell is standard"
-   ],
-   "si": 1,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "ph": []
-  },
-  {
-   "id": "bangkok-c001",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "쏨땀 1접시",
-    "Som tam"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    50.0,
-    80.0
-   ],
-   "cau": 124.0,
-   "rip": 184.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "sontam",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "터미널21 '피어21' 푸드코트가 40~70밧 쿠폰제·에어컨·정찰제라 초행자에게 가장 안전. 길거리 50~80밧, 관광지 식당 150밧+.",
-    "The Pier 21 food court at Terminal 21 is coupon-based, air-conditioned and fixed-price at 40–70 baht — safest for a first trip. Street stalls 50–80, tourist restaurants 150+."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bangkok-c002",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "꽈이띠아오 1그릇",
-    "Kuay teow noodle soup"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    50.0,
-    80.0
-   ],
-   "cau": 124.0,
-   "rip": 184.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "noodle",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "터미널21 '피어21' 푸드코트가 40~70밧 쿠폰제·에어컨·정찰제라 초행자에게 가장 안전. 길거리 50~80밧, 관광지 식당 150밧+.",
-    "The Pier 21 food court at Terminal 21 is coupon-based, air-conditioned and fixed-price at 40–70 baht — safest for a first trip. Street stalls 50–80, tourist restaurants 150+."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bangkok-c003",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "보트누들 1그릇",
-    "Boat noodles"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    50.0,
-    80.0
-   ],
-   "cau": 124.0,
-   "rip": 184.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "noodle",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "터미널21 '피어21' 푸드코트가 40~70밧 쿠폰제·에어컨·정찰제라 초행자에게 가장 안전. 길거리 50~80밧, 관광지 식당 150밧+.",
-    "The Pier 21 food court at Terminal 21 is coupon-based, air-conditioned and fixed-price at 40–70 baht — safest for a first trip. Street stalls 50–80, tourist restaurants 150+."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bangkok-c017",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "카이짠 1접시",
-    "Kai jiao omelette"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    50.0,
-    80.0
-   ],
-   "cau": 124.0,
-   "rip": 184.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bangkok-c020",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "나암 담은 쌀국수",
-    "Thai rice noodle bowl"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    50.0,
-    80.0
-   ],
-   "cau": 124.0,
-   "rip": 184.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "noodle",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "터미널21 '피어21' 푸드코트가 40~70밧 쿠폰제·에어컨·정찰제라 초행자에게 가장 안전. 길거리 50~80밧, 관광지 식당 150밧+.",
-    "The Pier 21 food court at Terminal 21 is coupon-based, air-conditioned and fixed-price at 40–70 baht — safest for a first trip. Street stalls 50–80, tourist restaurants 150+."
    ],
    "v5": 1,
    "ph": []
@@ -1748,46 +1256,6 @@
    "si": 0,
    "im": "apple",
    "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "bangkok-saiua",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "사이우아 100g",
-    "Sai ua sausage, 100 g"
-   ],
-   "s": [
-    "북부 음식점",
-    "Northern shop"
-   ],
-   "f": [
-    40.0,
-    70.0
-   ],
-   "cau": 108.0,
-   "rip": 161.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "허브 향 강한 북부식 소시지",
-    "Herb-heavy northern sausage"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "local",
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -1951,43 +1419,6 @@
    ]
   },
   {
-   "id": "bkk-shake",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "과일 셰이크",
-    "Fruit shake"
-   ],
-   "s": [
-    "노점·시장",
-    "Stalls"
-   ],
-   "f": [
-    40,
-    60
-   ],
-   "cau": 80,
-   "rip": 100,
-   "tg": [
-    "40~60밧",
-    "฿40–60"
-   ],
-   "tp": [
-    "얼음·설탕 양 조절 요청",
-    "Ask for less sugar"
-   ],
-   "si": 2,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "ph": []
-  },
-  {
    "id": "bangkok-papaya",
    "c": "fruit",
    "ic": "fruit",
@@ -2028,83 +1459,6 @@
    "v4": 1
   },
   {
-   "id": "bangkok-oj",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "오렌지 주스 1컵",
-    "Fresh orange juice"
-   ],
-   "s": [
-    "노점 컵",
-    "Stall cup"
-   ],
-   "f": [
-    35.0,
-    60.0
-   ],
-   "cau": 93.0,
-   "rip": 138.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "얼음 빼 달라고 하면 진하다",
-    "Ask for no ice for more juice"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "orange",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "bangkok-c011",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "튀긴 곤충 한 봉",
-    "Fried insects"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    30.0,
-    60.0
-   ],
-   "cau": 93.0,
-   "rip": 138.0,
-   "tg": [
-    "1봉",
-    "Per bag"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "bangkok-c043",
    "c": "fruit",
    "ic": "fruit",
@@ -2143,159 +1497,6 @@
    "ph": []
   },
   {
-   "id": "bangkok-c045",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "탑팀크롭",
-    "Tub tim krob"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    40.0,
-    60.0
-   ],
-   "cau": 93.0,
-   "rip": 138.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bkk-khanom-krok",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "카놈크록 1판",
-    "Khanom krok tray"
-   ],
-   "s": [
-    "노점, 9~10개",
-    "Stalls, 9–10 pieces"
-   ],
-   "f": [
-    35,
-    50
-   ],
-   "cau": 60,
-   "rip": 80,
-   "tg": [
-    "35~50밧",
-    "฿35–50"
-   ],
-   "tp": [
-    "가장자리 바삭한 집",
-    "Crisp edges are the good ones"
-   ],
-   "si": 1,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "ph": []
-  },
-  {
-   "id": "bangkok-kanombuang",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "카놈분 3개",
-    "Kanom buang, 3 pcs"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    30.0,
-    50.0
-   ],
-   "cau": 78.0,
-   "rip": 115.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "바삭할 때 바로 먹기",
-    "Eat while crisp"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "bangkok-todmun",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "똠문플라(어묵 튀김)",
-    "Tod mun pla, fish cakes"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    30.0,
-    50.0
-   ],
-   "cau": 78.0,
-   "rip": 115.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "오이 소스와 함께",
-    "Comes with cucumber dip"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v4": 1
-  },
-  {
    "id": "bangkok-pineapple",
    "c": "fruit",
    "ic": "fruit",
@@ -2326,46 +1527,6 @@
    ],
    "si": 0,
    "im": "pineapple",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "bangkok-corn",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "구운 옥수수",
-    "Grilled corn"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    25.0,
-    40.0
-   ],
-   "cau": 62.0,
-   "rip": 92.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "버터 바른 것 확인",
-    "Ask for butter"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -2455,277 +1616,6 @@
    "v4": 1
   },
   {
-   "id": "bangkok-kongwang",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "꽁왕(꽈배기)",
-    "Kong wang, fried dough"
-   ],
-   "s": [
-    "아침 노점",
-    "Morning stall"
-   ],
-   "f": [
-    20.0,
-    35.0
-   ],
-   "cau": 54.0,
-   "rip": 80.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "카스타드 소스에 찍어 먹기",
-    "Dip in custard sauce"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "bangkok-lookchin",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "룩친 꼬치",
-    "Fish-ball skewer"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    20.0,
-    35.0
-   ],
-   "cau": 54.0,
-   "rip": 80.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "칠리 소스는 필수",
-    "Get the chili sauce"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "bangkok-chickenskewer",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "닭꼬치",
-    "Grilled chicken skewer"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    15.0,
-    30.0
-   ],
-   "cau": 46.0,
-   "rip": 69.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "술안주로 2~3개",
-    "Order two or three"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "satay",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "bangkok-c006",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "사이크록 1개",
-    "Sai krok isan sausage"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    15.0,
-    25.0
-   ],
-   "cau": 39.0,
-   "rip": 57.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bangkok-c008",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "카오니아오 1팩",
-    "Sticky rice"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    15.0,
-    25.0
-   ],
-   "cau": 39.0,
-   "rip": 57.0,
-   "tg": [
-    "1팩",
-    "Per pack"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bkk-mooping",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "무핑 꼬치",
-    "Moo ping skewer"
-   ],
-   "s": [
-    "노점, 1개",
-    "Stall, each"
-   ],
-   "f": [
-    10,
-    20
-   ],
-   "cau": 25,
-   "rip": 40,
-   "tg": [
-    "1개 10~20",
-    "10–20 each"
-   ],
-   "tp": [
-    "찹쌀밥과 함께",
-    "Order sticky rice too"
-   ],
-   "si": 1,
-   "im": "yakitori",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "ph": []
-  },
-  {
-   "id": "bangkok-icepop",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "아이스팝",
-    "Ice pop"
-   ],
-   "s": [
-    "편의점·노점",
-    "Store / stall"
-   ],
-   "f": [
-    10.0,
-    20.0
-   ],
-   "cau": 31.0,
-   "rip": 46.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "코코넛맛이 무난",
-    "Coconut is the safe pick"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
-    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
-   ],
-   "v4": 1
-  },
-  {
    "id": "bkk-padthai",
    "c": "dining",
    "ic": "food",
@@ -2794,7 +1684,6 @@
     "Price jumps with crab weight"
    ],
    "si": 0,
-   "im": "seafood",
    "vl": "local",
    "ng": 1,
    "fixed": 0,
@@ -3031,6 +1920,43 @@
    "ph": []
   },
   {
+   "id": "bangkok-c007",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "가이양 반마리",
+    "Gai yang, half chicken"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    90.0,
+    150.0
+   ],
+   "cau": 232.0,
+   "rip": 345.0,
+   "tg": [
+    "반마리",
+    "Half"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "bkk-tomyum",
    "c": "dining",
    "ic": "food",
@@ -3105,6 +2031,44 @@
    "ph": []
   },
   {
+   "id": "bangkok-c019",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "똠얌 볶음밥",
+    "Tom yum fried rice"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    80.0,
+    120.0
+   ],
+   "cau": 186.0,
+   "rip": 276.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "thaicurry",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "bangkok-c029",
    "c": "dining",
    "ic": "beer",
@@ -3138,6 +2102,44 @@
    "wt": [
     "7-Eleven 병맥주 60~75밧(17시 전 판매 제한 있음). 바·루프탑은 150~250밧 — 편의점에서 사서 숙소에서 마시는 게 가장 쌉니다.",
     "Bottled beer is 60–75 baht at 7-Eleven (afternoon sales are restricted). Bars and rooftops charge 150–250 — buy at the store and drink at your hotel."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "bangkok-c018",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "네아우볶음밥",
+    "Beef fried rice"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    70.0,
+    110.0
+   ],
+   "cau": 170.0,
+   "rip": 253.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "rice",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
    ],
    "v5": 1,
    "ph": []
@@ -3257,6 +2259,81 @@
    "ph": []
   },
   {
+   "id": "bkk-mango-sticky",
+   "c": "dining",
+   "ic": "fruit",
+   "n": [
+    "망고 스티키 라이스",
+    "Mango sticky rice"
+   ],
+   "s": [
+    "노점·시장",
+    "Stalls / markets"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "cau": 120,
+   "rip": 180,
+   "tg": [
+    "60~100밧",
+    "฿60–100"
+   ],
+   "tp": [
+    "망고 시즌 3~6월이 저렴",
+    "Cheaper in mango season"
+   ],
+   "si": 2,
+   "im": "mangosticky",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "야시장·노점과 마트(Big C·Tops) 가격이 비슷합니다. 관광지 노점만 2배 — 숙소 근처 노점이나 Big C 라차담에서 사세요. 망고밥은 마트 60~90밧, 야시장 80~120밧.",
+    "Night stalls and Big C/Tops charge about the same; only sightseeing stalls double it. Buy near your hotel or at Big C Ratchadamri — mango sticky rice is 60–90 baht at the mart, 80–120 at a night market."
+   ],
+   "ph": []
+  },
+  {
+   "id": "bangkok-c044",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "보라빙수",
+    "Bualoi shaved ice"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    60.0,
+    100.0
+   ],
+   "cau": 155.0,
+   "rip": 230.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "icecream",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "bangkok-hoytod",
    "c": "dining",
    "ic": "food",
@@ -3368,6 +2445,44 @@
     "Local restaurants and food courts like Pier 21 at Terminal 21 are fixed-price and safe."
    ],
    "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "bangkok-c000",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "팟카파오 무쌉 1접시",
+    "Pad kra pao, holy basil"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    60.0,
+    90.0
+   ],
+   "cau": 140.0,
+   "rip": 207.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "padthai",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "v5": 1,
    "ph": []
   },
   {
@@ -3716,6 +2831,157 @@
    "ph": []
   },
   {
+   "id": "bkk-coconut-ice",
+   "c": "dining",
+   "ic": "fruit",
+   "n": [
+    "코코넛 아이스크림",
+    "Coconut ice cream"
+   ],
+   "s": [
+    "야시장",
+    "Night markets"
+   ],
+   "f": [
+    40,
+    80
+   ],
+   "cau": 100,
+   "rip": 150,
+   "tg": [
+    "40~80밧",
+    "฿40–80"
+   ],
+   "tp": [
+    "코코넛 껍질에 담아 주면 정가",
+    "Served in the shell is standard"
+   ],
+   "si": 1,
+   "im": "icecream",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "ph": []
+  },
+  {
+   "id": "bangkok-c002",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "꽈이띠아오 1그릇",
+    "Kuay teow noodle soup"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    50.0,
+    80.0
+   ],
+   "cau": 124.0,
+   "rip": 184.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "noodle",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "터미널21 '피어21' 푸드코트가 40~70밧 쿠폰제·에어컨·정찰제라 초행자에게 가장 안전. 길거리 50~80밧, 관광지 식당 150밧+.",
+    "The Pier 21 food court at Terminal 21 is coupon-based, air-conditioned and fixed-price at 40–70 baht — safest for a first trip. Street stalls 50–80, tourist restaurants 150+."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "bangkok-c003",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "보트누들 1그릇",
+    "Boat noodles"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    50.0,
+    80.0
+   ],
+   "cau": 124.0,
+   "rip": 184.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "noodle",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "터미널21 '피어21' 푸드코트가 40~70밧 쿠폰제·에어컨·정찰제라 초행자에게 가장 안전. 길거리 50~80밧, 관광지 식당 150밧+.",
+    "The Pier 21 food court at Terminal 21 is coupon-based, air-conditioned and fixed-price at 40–70 baht — safest for a first trip. Street stalls 50–80, tourist restaurants 150+."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "bangkok-c020",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "나암 담은 쌀국수",
+    "Thai rice noodle bowl"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    50.0,
+    80.0
+   ],
+   "cau": 124.0,
+   "rip": 184.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "noodle",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "터미널21 '피어21' 푸드코트가 40~70밧 쿠폰제·에어컨·정찰제라 초행자에게 가장 안전. 길거리 50~80밧, 관광지 식당 150밧+.",
+    "The Pier 21 food court at Terminal 21 is coupon-based, air-conditioned and fixed-price at 40–70 baht — safest for a first trip. Street stalls 50–80, tourist restaurants 150+."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "bangkok-bamikiao",
    "c": "dining",
    "ic": "food",
@@ -3858,7 +3124,6 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "icecream",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -3868,6 +3133,46 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "bangkok-saiua",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "사이우아 100g",
+    "Sai ua sausage, 100 g"
+   ],
+   "s": [
+    "북부 음식점",
+    "Northern shop"
+   ],
+   "f": [
+    40.0,
+    70.0
+   ],
+   "cau": 108.0,
+   "rip": 161.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "허브 향 강한 북부식 소시지",
+    "Herb-heavy northern sausage"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "v4": 1
   },
   {
    "id": "bkk-somtam",
@@ -4022,6 +3327,312 @@
    "ph": []
   },
   {
+   "id": "bkk-shake",
+   "c": "dining",
+   "ic": "fruit",
+   "n": [
+    "과일 셰이크",
+    "Fruit shake"
+   ],
+   "s": [
+    "노점·시장",
+    "Stalls"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "cau": 80,
+   "rip": 100,
+   "tg": [
+    "40~60밧",
+    "฿40–60"
+   ],
+   "tp": [
+    "얼음·설탕 양 조절 요청",
+    "Ask for less sugar"
+   ],
+   "si": 2,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "ph": []
+  },
+  {
+   "id": "bangkok-oj",
+   "c": "dining",
+   "ic": "fruit",
+   "n": [
+    "오렌지 주스 1컵",
+    "Fresh orange juice"
+   ],
+   "s": [
+    "노점 컵",
+    "Stall cup"
+   ],
+   "f": [
+    35.0,
+    60.0
+   ],
+   "cau": 93.0,
+   "rip": 138.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "얼음 빼 달라고 하면 진하다",
+    "Ask for no ice for more juice"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "orange",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "bangkok-c011",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "튀긴 곤충 한 봉",
+    "Fried insects"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    30.0,
+    60.0
+   ],
+   "cau": 93.0,
+   "rip": 138.0,
+   "tg": [
+    "1봉",
+    "Per bag"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "bangkok-c045",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "탑팀크롭",
+    "Tub tim krob"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    40.0,
+    60.0
+   ],
+   "cau": 93.0,
+   "rip": 138.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "bkk-khanom-krok",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "카놈크록 1판",
+    "Khanom krok tray"
+   ],
+   "s": [
+    "노점, 9~10개",
+    "Stalls, 9–10 pieces"
+   ],
+   "f": [
+    35,
+    50
+   ],
+   "cau": 60,
+   "rip": 80,
+   "tg": [
+    "35~50밧",
+    "฿35–50"
+   ],
+   "tp": [
+    "가장자리 바삭한 집",
+    "Crisp edges are the good ones"
+   ],
+   "si": 1,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "ph": []
+  },
+  {
+   "id": "bangkok-kanombuang",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "카놈분 3개",
+    "Kanom buang, 3 pcs"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    30.0,
+    50.0
+   ],
+   "cau": 78.0,
+   "rip": 115.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "바삭할 때 바로 먹기",
+    "Eat while crisp"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "bangkok-todmun",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "똠문플라(어묵 튀김)",
+    "Tod mun pla, fish cakes"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    30.0,
+    50.0
+   ],
+   "cau": 78.0,
+   "rip": 115.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "오이 소스와 함께",
+    "Comes with cucumber dip"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "bangkok-corn",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "구운 옥수수",
+    "Grilled corn"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    25.0,
+    40.0
+   ],
+   "cau": 62.0,
+   "rip": 92.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "버터 바른 것 확인",
+    "Ask for butter"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "v4": 1
+  },
+  {
    "id": "bkk-thaitea",
    "c": "dining",
    "ic": "coffee",
@@ -4059,7 +3670,278 @@
    "ph": []
   },
   {
-   "id": "bangkok-bkk-silk- scarf",
+   "id": "bangkok-kongwang",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "꽁왕(꽈배기)",
+    "Kong wang, fried dough"
+   ],
+   "s": [
+    "아침 노점",
+    "Morning stall"
+   ],
+   "f": [
+    20.0,
+    35.0
+   ],
+   "cau": 54.0,
+   "rip": 80.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "카스타드 소스에 찍어 먹기",
+    "Dip in custard sauce"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "bangkok-lookchin",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "룩친 꼬치",
+    "Fish-ball skewer"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    20.0,
+    35.0
+   ],
+   "cau": 54.0,
+   "rip": 80.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "칠리 소스는 필수",
+    "Get the chili sauce"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "bangkok-chickenskewer",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "닭꼬치",
+    "Grilled chicken skewer"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    15.0,
+    30.0
+   ],
+   "cau": 46.0,
+   "rip": 69.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "술안주로 2~3개",
+    "Order two or three"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "satay",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "bangkok-c006",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "사이크록 1개",
+    "Sai krok isan sausage"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    15.0,
+    25.0
+   ],
+   "cau": 39.0,
+   "rip": 57.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "bangkok-c008",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "카오니아오 1팩",
+    "Sticky rice"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    15.0,
+    25.0
+   ],
+   "cau": 39.0,
+   "rip": 57.0,
+   "tg": [
+    "1팩",
+    "Per pack"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "bkk-mooping",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "무핑 꼬치",
+    "Moo ping skewer"
+   ],
+   "s": [
+    "노점, 1개",
+    "Stall, each"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "cau": 25,
+   "rip": 40,
+   "tg": [
+    "1개 10~20",
+    "10–20 each"
+   ],
+   "tp": [
+    "찹쌀밥과 함께",
+    "Order sticky rice too"
+   ],
+   "si": 1,
+   "im": "yakitori",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "ph": []
+  },
+  {
+   "id": "bangkok-icepop",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "아이스팝",
+    "Ice pop"
+   ],
+   "s": [
+    "편의점·노점",
+    "Store / stall"
+   ],
+   "f": [
+    10.0,
+    20.0
+   ],
+   "cau": 31.0,
+   "rip": 46.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "코코넛맛이 무난",
+    "Coconut is the safe pick"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "icecream",
+   "vl": "street",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "과일은 숙소 근처 노점이나 Big C·막소에서. 관광지 노점만 2배입니다.",
+    "Fruit: buy at a stall near your hotel or Big C/MaxValu; only sightseeing stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "bkk-market-silk-scarf",
    "c": "gift",
    "ic": "gift",
    "n": [
@@ -5919,8 +5801,8 @@
      "Money"
     ],
     "b": [
-     "공항 환전은 3~5% 손해. 시내 수퍼리치·바사타워가 유리. 시장은 현금, 카드 3% 붙는 곳 많음",
-     "Airport exchange costs 3–5%; SuperRich in town is better. Markets are cash, and many add 3% for cards"
+     "공항 환전은 2~3% 불리. 시내 수퍼리치·바사타워가 유리. 시장은 현금, 카드 3% 붙는 곳 많음",
+     "Airport exchange costs 2–3%; SuperRich in town is better. Markets are cash, and many add 3% for cards"
     ]
    },
    {
@@ -6045,8 +5927,8 @@
     "Full day: Wat Arun in the morning → lunch in Yaowarat → Chatuchak (weekends) → rooftop at night. On weekdays swap Chatuchak for Ari or Thonglor cafes."
    ],
    [
-    "비 오는 날: 아이콘시암·씨암 파라곤 몰 안에서 해결. 왓포 마사지스쿨에서 1시간 마사지 ฿480.",
-    "Rainy day: stay inside IconSiam or Siam Paragon; a one-hour massage at Wat Pho school is ฿480."
+    "비 오는 날: 아이콘시암·씨암 파라곤 몰 안에서 해결. 왓포 마사지스쿨에서 1시간 마사지 ฿520.",
+    "Rainy day: stay inside IconSiam or Siam Paragon; a one-hour massage at Wat Pho school is ฿520."
    ]
   ],
   "entry": [
@@ -6055,8 +5937,8 @@
     "Thailand: submit the free TDAC within 3 days of arrival at tdac.immigration.go.th only (paid look-alikes are scams)"
    ],
    [
-    "한국 여권은 90일 무비자. 여권 잔여 6개월 이상, 왕복 항공권 소지",
-    "Korean passports are visa-free for 90 days; six months of passport validity and a return ticket"
+    "한국 여권은 60일 무비자. 여권 잔여 6개월 이상, 왕복 항공권 소지",
+    "Korean passports are visa-free for 60 days; six months of passport validity and a return ticket"
    ],
    [
     "입국심사에서 숙소 주소와 체류비를 물을 수 있음 — 예약 확인서를 휴대폰에 저장",
@@ -6085,5 +5967,31 @@
    "식당 물·얼음이 유료(฿10–20)일 수 있고, 관광지 화장실은 ฿5–10. ‘오늘 왕궁 문 닫았다’는 100% 사기.",
    "Water and ice can cost ฿10–20 in restaurants, toilets ฿5–10 at sights. ‘The palace is closed today’ is always a scam."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "police",
+   "n": "191",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "1669",
+   "t": [
+    "구급",
+    "Ambulance"
+   ]
+  },
+  {
+   "k": "tourist",
+   "n": "1155",
+   "t": [
+    "관광경찰",
+    "Tourist police"
+   ]
+  }
+ ]
 }

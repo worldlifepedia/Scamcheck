@@ -793,79 +793,6 @@
    "ph": []
   },
   {
-   "id": "dxb-shawarma",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "샤와르마",
-    "Shawarma"
-   ],
-   "s": [
-    "노점·식당",
-    "Shops"
-   ],
-   "f": [
-    10,
-    20
-   ],
-   "cau": 28,
-   "rip": 38,
-   "tg": [
-    "Dh10~20",
-    "Dh10–20"
-   ],
-   "tp": [
-    "몰 25",
-    "Malls 25"
-   ],
-   "si": 1,
-   "top": 2,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "몰 푸드코트 25~40AED, 로컬 식당(데이라·카라마) 12~20AED. 관광지 60+.",
-    "Mall food courts 25–40 AED, local restaurants (Deira, Karama) 12–20; tourist spots 60+."
-   ],
-   "ph": []
-  },
-  {
-   "id": "dxb-biryani",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "비리야니 1인",
-    "Biryani"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local shop"
-   ],
-   "f": [
-    25,
-    45
-   ],
-   "cau": 60,
-   "rip": 80,
-   "tg": [
-    "Dh25~45",
-    "Dh25–45"
-   ],
-   "tp": [
-    "관광지 60",
-    "Tourist spots 60"
-   ],
-   "si": 1,
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 카라마·데이라 시장, 몰은 2배.",
-    "Fruit: Karama and Deira markets; malls double it."
-   ],
-   "ph": []
-  },
-  {
    "id": "dubai-c024",
    "c": "fruit",
    "ic": "food",
@@ -1040,82 +967,6 @@
     "Local norm; haggling is normal"
    ],
    "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 카라마·데이라 시장, 몰은 2배.",
-    "Fruit: Karama and Deira markets; malls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "dubai-c028",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "체밥",
-    "Chebab"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    15.0,
-    25.0
-   ],
-   "cau": 39.0,
-   "rip": 57.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "rice",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 카라마·데이라 시장, 몰은 2배.",
-    "Fruit: Karama and Deira markets; malls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "dubai-c058",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "낙타 우유 아이스크림",
-    "Camel milk ice cream"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    15.0,
-    25.0
-   ],
-   "cau": 39.0,
-   "rip": 57.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "icecream",
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -1351,6 +1202,43 @@
    "ph": []
   },
   {
+   "id": "dxb-shawarma",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "샤와르마",
+    "Shawarma"
+   ],
+   "s": [
+    "노점·식당",
+    "Shops"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "cau": 28,
+   "rip": 38,
+   "tg": [
+    "Dh10~20",
+    "Dh10–20"
+   ],
+   "tp": [
+    "몰 25",
+    "Malls 25"
+   ],
+   "si": 1,
+   "top": 2,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "몰 푸드코트 25~40AED, 로컬 식당(데이라·카라마) 12~20AED. 관광지 60+.",
+    "Mall food courts 25–40 AED, local restaurants (Deira, Karama) 12–20; tourist spots 60+."
+   ],
+   "ph": []
+  },
+  {
    "id": "dubai-c060",
    "c": "dining",
    "ic": "coffee",
@@ -1377,7 +1265,6 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "coffee",
    "vl": "local",
    "ng": 1,
    "fixed": 0,
@@ -1640,7 +1527,6 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "coffee",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -1839,40 +1725,39 @@
    "ph": []
   },
   {
-   "id": "dubai-c053",
+   "id": "dxb-biryani",
    "c": "dining",
    "ic": "food",
    "n": [
-    "비리아니",
+    "비리야니 1인",
     "Biryani"
    ],
    "s": [
     "로컬 식당",
-    "Local restaurant"
+    "Local shop"
    ],
    "f": [
-    25.0,
-    45.0
+    25,
+    45
    ],
-   "cau": 70.0,
-   "rip": 103.0,
+   "cau": 60,
+   "rip": 80,
    "tg": [
-    "1인분",
-    "Per person"
+    "Dh25~45",
+    "Dh25–45"
    ],
    "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
+    "관광지 60",
+    "Tourist spots 60"
    ],
-   "si": 0,
+   "si": 1,
    "vl": "local",
-   "ng": 0,
+   "ng": 1,
    "fixed": 0,
    "wt": [
-    "카라마·데이라 로컬 식당이 몰 푸드코트보다 쌉니다.",
-    "Karama and Deira locals undercut mall food courts."
+    "과일은 카라마·데이라 시장, 몰은 2배.",
+    "Fruit: Karama and Deira markets; malls double it."
    ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -2020,6 +1905,82 @@
    "wt": [
     "카라마·데이라 로컬 식당이 몰 푸드코트보다 쌉니다.",
     "Karama and Deira locals undercut mall food courts."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "dubai-c058",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "낙타 우유 아이스크림",
+    "Camel milk ice cream"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    15.0,
+    25.0
+   ],
+   "cau": 39.0,
+   "rip": 57.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "icecream",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 카라마·데이라 시장, 몰은 2배.",
+    "Fruit: Karama and Deira markets; malls double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "dubai-c028",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "체밥",
+    "Chebab"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    15.0,
+    25.0
+   ],
+   "cau": 39.0,
+   "rip": 57.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "rice",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 카라마·데이라 시장, 몰은 2배.",
+    "Fruit: Karama and Deira markets; malls double it."
    ],
    "v5": 1,
    "ph": []
@@ -2435,42 +2396,6 @@
    "ph": []
   },
   {
-   "id": "dubai-c040",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "아랍 서예 작품",
-    "Arabic calligraphy"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    100.0,
-    400.0
-   ],
-   "cau": 620.0,
-   "rip": 920.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "골드·스파이스 수크가 몰보다 30% 쌉니다.",
-    "Gold and Spice souks are 30% under malls."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "dubai-c010",
    "c": "gift",
    "ic": "gift",
@@ -2544,42 +2469,6 @@
     "수공비 별도",
     "Making charge extra"
    ]
-  },
-  {
-   "id": "dubai-c066",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "금 목걸이 1g",
-    "Gold, 1 g"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    280.0,
-    340.0
-   ],
-   "cau": 527.0,
-   "rip": 782.0,
-   "tg": [
-    "1g",
-    "Per gram"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "골드 수크가 국제 시세+수공임(8~15%). 몰 매장은 20%+ 비쌉니다. 무게·순도 확인 후 흥정.",
-    "Gold Souk prices at international rate plus 8–15% making; mall shops add 20%+. Check weight and purity, then bargain."
-   ],
-   "v5": 1,
-   "ph": []
   },
   {
    "id": "dubai-c011",
@@ -3598,7 +3487,6 @@
     "Sightseeing premium, up to 2x"
    ],
    "si": 0,
-   "im": "seafood",
    "ng": 0,
    "fixed": 0,
    "wt": [
@@ -3746,7 +3634,6 @@
     "Check hotel pickup"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -4533,5 +4420,31 @@
    "택시 미터 확인, 몰 안 물가 2배. 금 사기 주의.",
    "Watch the meter; mall prices double. Be careful with gold-souk deals."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "police",
+   "n": "999",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "998",
+   "t": [
+    "구급",
+    "Ambulance"
+   ]
+  },
+  {
+   "k": "fire",
+   "n": "997",
+   "t": [
+    "소방",
+    "Fire"
+   ]
+  }
+ ]
 }

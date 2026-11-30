@@ -898,82 +898,6 @@
    "v4": 1
   },
   {
-   "id": "tokyo-crepe",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "크레페",
-    "Crepe"
-   ],
-   "s": [
-    "하라주쿠 노점",
-    "Harajuku stand"
-   ],
-   "f": [
-    700,
-    1200
-   ],
-   "cau": 1860,
-   "rip": 2760,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "생크림 많으면 무겁다",
-    "Cream-heavy ones are filling"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
-    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "tokyo-okonomiyaki",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "오코노미야키",
-    "Okonomiyaki"
-   ],
-   "s": [
-    "식당·노점",
-    "Shop / stall"
-   ],
-   "f": [
-    600,
-    1000
-   ],
-   "cau": 1550,
-   "rip": 2300,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "돼지고기 버전이 기본",
-    "Pork is the standard"
-   ],
-   "si": 0,
-   "im": "okonomiyaki",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
-    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "tokyo-strawberry",
    "c": "fruit",
    "ic": "fruit",
@@ -1014,43 +938,6 @@
    "v4": 1
   },
   {
-   "id": "tyo-bento",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "편의점 도시락",
-    "Convenience bento"
-   ],
-   "s": [
-    "1개",
-    "Per box"
-   ],
-   "f": [
-    500,
-    700
-   ],
-   "cau": 900,
-   "rip": 1200,
-   "tg": [
-    "500~700엔",
-    "¥500–700"
-   ],
-   "tp": [
-    "저녁 8시 이후 할인",
-    "Discounted after 20:00"
-   ],
-   "si": 3,
-   "im": "onigiri",
-   "vl": "street",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "세븐일레븐·로손·패밀리마트 가격 동일. 오니기리 130~180엔, 도시락 500~700엔. 관광지보다 주택가 점포가 한산합니다.",
-    "7-Eleven, Lawson and FamilyMart price the same everywhere: onigiri ¥130–180, bento ¥500–700. Residential branches are quieter than tourist ones."
-   ],
-   "ph": []
-  },
-  {
    "id": "tokyo-fruitcup",
    "c": "fruit",
    "ic": "fruit",
@@ -1089,84 +976,6 @@
     "7-Eleven, Lawson and FamilyMart price the same everywhere: onigiri ¥130–180, bento ¥500–700. Residential branches are quieter than tourist ones."
    ],
    "v4": 1
-  },
-  {
-   "id": "tokyo-takoyaki",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "타코야키 6개",
-    "Takoyaki, 6"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    400,
-    700
-   ],
-   "cau": 1080,
-   "rip": 1610,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "바로 먹어야 뜨겁지 않다",
-    "Eat immediately"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "takoyaki",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
-    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "tokyo-ikayaki",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "이카야키",
-    "Ikayaki, grilled squid"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    400,
-    700
-   ],
-   "cau": 1080,
-   "rip": 1610,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "간장 맛",
-    "Soy-glazed"
-   ],
-   "si": 0,
-   "im": "seafood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
-    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
-   ],
-   "v4": 1,
-   "ph": []
   },
   {
    "id": "tokyo-peach",
@@ -1249,44 +1058,6 @@
    "v4": 1
   },
   {
-   "id": "tokyo-monaka",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "모나카 아이스",
-    "Monaka ice cream"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    300,
-    500
-   ],
-   "cau": 780,
-   "rip": 1150,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "녹기 전에 바로",
-    "Melts fast"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
-    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "tokyo-softserve",
    "c": "fruit",
    "ic": "food",
@@ -1314,118 +1085,6 @@
    ],
    "si": 0,
    "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
-    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "tyo-matcha-ice",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "말차 아이스크림",
-    "Matcha ice cream"
-   ],
-   "s": [
-    "1개",
-    "Per cone"
-   ],
-   "f": [
-    300,
-    450
-   ],
-   "cau": 600,
-   "rip": 800,
-   "tg": [
-    "300~450엔",
-    "¥300–450"
-   ],
-   "tp": [
-    "관광지 600엔",
-    "Sightseeing spots ¥600"
-   ],
-   "si": 3,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "돈키호테가 과자·기념품 최저가(면세 카운터). 공항 면세점은 1.2~1.5배. 슈퍼 '이토요카도'가 과자류는 더 쌉니다.",
-    "Don Quijote is cheapest for snacks and souvenirs, with a tax-free counter; airport shops run 1.2–1.5×. Ito-Yokado supermarkets undercut it on snacks."
-   ],
-   "ph": []
-  },
-  {
-   "id": "tokyo-c022",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "푸딩",
-    "Japanese pudding"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    250,
-    450
-   ],
-   "cau": 700,
-   "rip": 1040,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
-    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "tokyo-taiyaki",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "타이야키",
-    "Taiyaki"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    200,
-    400
-   ],
-   "cau": 620,
-   "rip": 920,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "팥이 무난",
-    "Red bean is the classic"
-   ],
-   "si": 0,
-   "im": "taiyaki",
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -1475,44 +1134,6 @@
     "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
    ],
    "v4": 1
-  },
-  {
-   "id": "tokyo-dorayaki",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "도라야키",
-    "Dorayaki"
-   ],
-   "s": [
-    "화과자점",
-    "Wagashi shop"
-   ],
-   "f": [
-    200,
-    350
-   ],
-   "cau": 540,
-   "rip": 800,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "팥 앙금이 기본",
-    "Red bean filling"
-   ],
-   "si": 0,
-   "im": "mochi",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
-    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
-   ],
-   "v4": 1,
-   "ph": []
   },
   {
    "id": "tokyo-imagawa",
@@ -1626,43 +1247,6 @@
    "ph": []
   },
   {
-   "id": "tyo-melonpan",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "멜론빵",
-    "Melon pan"
-   ],
-   "s": [
-    "1개",
-    "Per piece"
-   ],
-   "f": [
-    200,
-    300
-   ],
-   "cau": 400,
-   "rip": 550,
-   "tg": [
-    "200~300엔",
-    "¥200–300"
-   ],
-   "tp": [
-    "갓 나온 집",
-    "Buy it fresh"
-   ],
-   "si": 3,
-   "im": "melon",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
-    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
-   ],
-   "ph": []
-  },
-  {
    "id": "tokyo-apple",
    "c": "fruit",
    "ic": "food",
@@ -1701,44 +1285,6 @@
     "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
    ],
    "v4": 1
-  },
-  {
-   "id": "tokyo-yakitori-s",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "야키토리 꼬치 1개",
-    "Yakitori skewer"
-   ],
-   "s": [
-    "야키토리집",
-    "Yakitori bar"
-   ],
-   "f": [
-    150,
-    300
-   ],
-   "cau": 460,
-   "rip": 690,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "소금(시오)부터",
-    "Start with salt"
-   ],
-   "si": 0,
-   "im": "yakitori",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
-    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
-   ],
-   "v4": 1,
-   "ph": []
   },
   {
    "id": "tyo-onigiri",
@@ -1921,7 +1467,6 @@
     "Pricey — check the set"
    ],
    "si": 0,
-   "im": "seafood",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -1959,7 +1504,6 @@
     "Ask about the otoshi charge"
    ],
    "si": 0,
-   "im": "beer",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -2496,6 +2040,43 @@
    "ph": []
   },
   {
+   "id": "tokyo-crepe",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "크레페",
+    "Crepe"
+   ],
+   "s": [
+    "하라주쿠 노점",
+    "Harajuku stand"
+   ],
+   "f": [
+    700,
+    1200
+   ],
+   "cau": 1860,
+   "rip": 2760,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "생크림 많으면 무겁다",
+    "Cream-heavy ones are filling"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
+    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
    "id": "tyo-craftbeer",
    "c": "dining",
    "ic": "beer",
@@ -2644,6 +2225,44 @@
     "Station chains (Yoshinoya, Fuji Soba, Marugame) are fixed at ¥400–700. Famous queue spots charge ¥1,200+ for a 40-minute wait — use a chain for the first meal."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "tokyo-okonomiyaki",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "오코노미야키",
+    "Okonomiyaki"
+   ],
+   "s": [
+    "식당·노점",
+    "Shop / stall"
+   ],
+   "f": [
+    600,
+    1000
+   ],
+   "cau": 1550,
+   "rip": 2300,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "돼지고기 버전이 기본",
+    "Pork is the standard"
+   ],
+   "si": 0,
+   "im": "okonomiyaki",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
+    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
+   ],
+   "v4": 1,
    "ph": []
   },
   {
@@ -2913,6 +2532,121 @@
    "ph": []
   },
   {
+   "id": "tokyo-takoyaki",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "타코야키 6개",
+    "Takoyaki, 6"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "cau": 1080,
+   "rip": 1610,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "바로 먹어야 뜨겁지 않다",
+    "Eat immediately"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "takoyaki",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
+    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "tokyo-ikayaki",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "이카야키",
+    "Ikayaki, grilled squid"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "cau": 1080,
+   "rip": 1610,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "간장 맛",
+    "Soy-glazed"
+   ],
+   "si": 0,
+   "im": "seafood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
+    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "tyo-bento",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "편의점 도시락",
+    "Convenience bento"
+   ],
+   "s": [
+    "1개",
+    "Per box"
+   ],
+   "f": [
+    500,
+    700
+   ],
+   "cau": 900,
+   "rip": 1200,
+   "tg": [
+    "500~700엔",
+    "¥500–700"
+   ],
+   "tp": [
+    "저녁 8시 이후 할인",
+    "Discounted after 20:00"
+   ],
+   "si": 3,
+   "im": "onigiri",
+   "vl": "street",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "세븐일레븐·로손·패밀리마트 가격 동일. 오니기리 130~180엔, 도시락 500~700엔. 관광지보다 주택가 점포가 한산합니다.",
+    "7-Eleven, Lawson and FamilyMart price the same everywhere: onigiri ¥130–180, bento ¥500–700. Residential branches are quieter than tourist ones."
+   ],
+   "ph": []
+  },
+  {
    "id": "tokyo-latte",
    "c": "dining",
    "ic": "coffee",
@@ -2977,7 +2711,6 @@
     "Sometimes cheaper than beer"
    ],
    "si": 0,
-   "im": "beer",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -3065,6 +2798,44 @@
    "ph": []
   },
   {
+   "id": "tokyo-monaka",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "모나카 아이스",
+    "Monaka ice cream"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "cau": 780,
+   "rip": 1150,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "녹기 전에 바로",
+    "Melts fast"
+   ],
+   "si": 0,
+   "im": "icecream",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
+    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
    "id": "tokyo-tonjiru",
    "c": "dining",
    "ic": "food",
@@ -3136,6 +2907,231 @@
    "wt": [
     "역 앞 체인(요시노야·마루가메)이 400~700엔 정찰로 안전합니다.",
     "Station chains (Yoshinoya, Marugame) are fixed at ¥400–700."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "tyo-matcha-ice",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "말차 아이스크림",
+    "Matcha ice cream"
+   ],
+   "s": [
+    "1개",
+    "Per cone"
+   ],
+   "f": [
+    300,
+    450
+   ],
+   "cau": 600,
+   "rip": 800,
+   "tg": [
+    "300~450엔",
+    "¥300–450"
+   ],
+   "tp": [
+    "관광지 600엔",
+    "Sightseeing spots ¥600"
+   ],
+   "si": 3,
+   "im": "icecream",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "돈키호테가 과자·기념품 최저가(면세 카운터). 공항 면세점은 1.2~1.5배. 슈퍼 '이토요카도'가 과자류는 더 쌉니다.",
+    "Don Quijote is cheapest for snacks and souvenirs, with a tax-free counter; airport shops run 1.2–1.5×. Ito-Yokado supermarkets undercut it on snacks."
+   ],
+   "ph": []
+  },
+  {
+   "id": "tokyo-c022",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "푸딩",
+    "Japanese pudding"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    250,
+    450
+   ],
+   "cau": 700,
+   "rip": 1040,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
+    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "tokyo-taiyaki",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "타이야키",
+    "Taiyaki"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "cau": 620,
+   "rip": 920,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "팥이 무난",
+    "Red bean is the classic"
+   ],
+   "si": 0,
+   "im": "taiyaki",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
+    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "tokyo-dorayaki",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "도라야키",
+    "Dorayaki"
+   ],
+   "s": [
+    "화과자점",
+    "Wagashi shop"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "cau": 540,
+   "rip": 800,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "팥 앙금이 기본",
+    "Red bean filling"
+   ],
+   "si": 0,
+   "im": "mochi",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
+    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "tyo-melonpan",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "멜론빵",
+    "Melon pan"
+   ],
+   "s": [
+    "1개",
+    "Per piece"
+   ],
+   "f": [
+    200,
+    300
+   ],
+   "cau": 400,
+   "rip": 550,
+   "tg": [
+    "200~300엔",
+    "¥200–300"
+   ],
+   "tp": [
+    "갓 나온 집",
+    "Buy it fresh"
+   ],
+   "si": 3,
+   "im": "melon",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
+    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
+   ],
+   "ph": []
+  },
+  {
+   "id": "tokyo-yakitori-s",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "야키토리 꼬치 1개",
+    "Yakitori skewer"
+   ],
+   "s": [
+    "야키토리집",
+    "Yakitori bar"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "cau": 460,
+   "rip": 690,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "소금(시오)부터",
+    "Start with salt"
+   ],
+   "si": 0,
+   "im": "yakitori",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 슈퍼(이토요카도·세이유)나 백화점 지하. 관광지 과일 가게는 2배.",
+    "Fruit: supermarkets (Ito-Yokado, Seiyu) or department-store basements; tourist fruit stands double it."
    ],
    "v4": 1,
    "ph": []
@@ -4735,7 +4731,6 @@
     "Dated ticket on the official site"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 0,
    "wt": [
@@ -4961,7 +4956,6 @@
     "¥1,000 covers the permanent collection"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -5071,7 +5065,6 @@
     "Best in cherry and maple season"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -5352,5 +5345,23 @@
    "심야 택시 20% 할증, 관광지 식당 자릿세. 계산서 확인.",
    "Late-night taxis add 20%; check for seat charges at tourist restaurants."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "police",
+   "n": "110",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "119",
+   "t": [
+    "구급·소방",
+    "Ambulance / fire"
+   ]
+  }
+ ]
 }

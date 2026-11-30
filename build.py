@@ -17,8 +17,8 @@ DATA = os.path.join(ROOT, "data")
 CATS = ["taxi", "fruit", "dining", "gift", "ticket"]
 CAT_LABEL = {
     "taxi": ["🚕 택시·교통", "🚕 Transport"],
-    "fruit": ["🥭 과일·길거리", "🥭 Fruit & street"],
-    "dining": ["🍜 식당·카페", "🍜 Dining & drinks"],
+    "fruit": ["🥭 과일·시장", "🥭 Fruit & produce"],
+    "dining": ["🍜 먹거리·식당", "🍜 Food & dining"],
     "gift": ["🎁 특산품·기념품", "🎁 Souvenirs"],
     "ticket": ["🎟️ 마사지·티켓", "🎟️ Tickets & services"],
 }
@@ -182,6 +182,7 @@ IMG_RULES = [
     (r"망고 스티키|mango sticky", "mangosticky"),
     (r"팟타이|pad thai", "padthai"), (r"팟카파오|pad kra", "padthai"),
     (r"쏨땀|솜땀|som tam|somtam", "sontam"), (r"똠얌|똠카|tom yum|tom kha", "thaicurry"),
+    (r"굴라시|goulash", None), (r"논라|conical hat|non la", None),
     (r"카레|curry", "curryrice"), (r"카오만가이|치킨라이스|chicken rice|껐m가|하이난", "chickenrice"),
     (r"반미|bánh mì|banh mi", "banhmi"), (r"포보|phở|pho\b", "pho"),
     (r"미꽝|mi quang", "miquang"), (r"분짜|bun cha", "buncha"),
@@ -198,7 +199,7 @@ IMG_RULES = [
     (r"루러우|lu rou", "luroufan"), (r"牛肉麵|뉴러우몐|beef noodle", "beefnoodle"),
     (r"버블티|bubble tea", "bubbletea"), (r"타이 아이스티|타이티|thai tea|차 담", "thaitea"),
     (r"에그 커피|egg coffee", "eggcoffee"), (r"코코넛 커피|coconut coffee", "coffee"),
-    (r"카페|커피|coffee|라떼|latte|아메리카노", "coffee"),
+    (r"카페|커피|coffee|\blatte\b|americano", "coffee"),
     (r"에스프레소|에sua|쓰어다", "vncoffee"),
     (r"맥주|비어|beer|하이볼|사케|sake|소주|상그리아|sangria|카바|cava|와인|wine|베르무트", None),
     (r"아이스크림|ice cream|젤라토|gelato|빙수|셰이크|스무디|smoothie|아이스", "icecream"),
@@ -206,9 +207,10 @@ IMG_RULES = [
     (r"바게트|baguette", "baguette"), (r"치즈|cheese", "cheese"),
     (r"파에야|paella|해산물밥|해물밥", "paella"), (r"하몽|jamon|초리조|chorizo", "ham"),
     (r"올리브 오일|olive oil", "oliveoil"), (r"추로스|churros", "churros"),
-    (r"타파스|tapas", "tapas"), (r"감바스|gambas|새우|해산물|seafood|오징어|가리비|게|랍스터|굴", "seafood"),
+    (r"타파스|tapas", "tapas"), (r"감바스|gambas|새우|해산물|seafood|오징어|가리비|게 1kg|게 구이|꽃게|\bcrab\b|랍스터|굴 구이|굴 3개|굴 6개|oyster", "seafood"),
     (r"딸기|strawberry", "strawberry"), (r"샤인머스캣|포도|grape", "grape"),
-    (r"망고|mango", "mango"), (r"두리안|durian", "durian"), (r"코코넛|coconut", "coconut"),
+    (r"망고|mango", "mango"), (r"두리안|durian", "durian"),
+    (r"코코넛 ?오일|coconut ?oil", None), (r"코코넛|coconut", "coconut"),
     (r"바나나|banana", "banana"), (r"수박|watermelon", "watermelon"),
     (r"파인애플|pineapple", "pineapple"), (r"망고스틴|mangosteen", "mangosteen"),
     (r"람부탄|rambutan|리치|lychee", "rambutan"), (r"구아바|guava", "guava"),
@@ -218,14 +220,14 @@ IMG_RULES = [
     (r"피시소스|fish sauce|누옥맘", "fishsauce"), (r"칠리|chili|고추장|머스터드|향신료|spice|사프란", "spice"),
     (r"실크|silk|스카프|손수건|후로시키|유카타|원단|넥타이", "silk"),
     (r"향|incense", "incense"), (r"자석|magnet", "magnet"), (r"엽서|postcard", "postcard"),
-    (r"열쇠고리|키링|keychain", "keychain"), (r"티셔츠|t-shirt|유니폼|모자|hat", "tshirt"),
+    (r"열쇠고리|키링|keychain", "keychain"), (r"티셔츠|t-shirt|유니폼|모자(?!이크)|\bhat\b", "tshirt"),
     (r"가방|bag|바구니|파우치|에코백|슬링", "bag"),
     (r"원두|coffee bean|커피콩", "coffeebeans"), (r"캐슈|cashew", "cashew"),
     (r"건망고|dried mango", "driedmango"), (r"꿀|honey|잼|jam", "honey"),
     (r"말차|matcha|녹차|차\b|tea|홍차", "tea"), (r"라면|noodle cup|컵라면", "instant"),
     (r"유심|sim", "sim"), (r"마사지|massage", "massage"),
     (r"과일|fruit", "fruitmarket"),
-    (r"물|water", "water"),
+    (r"(?<![가-힣])물(?![가-힣])|생수|water", "water"),
     # v7.0 — goods and sights that used to fall back to an icon (or to the wrong photo)
     (r"부채|fan\b|folding fan", "fan"),
     (r"젓가락|chopsticks", "chopsticks"),
@@ -261,7 +263,7 @@ IMG_RULES = [
     (r"훠궈|hot ?pot|샤브샤브", "hotpot"),
     (r"만두|교자|gyoza|dumpling", "dumpling"),
     (r"꼬치|skewer|사테|satay", "skewer"),
-    (r"밥\b|rice bowl|볶음밥|fried rice", "rice"),
+    (r"(?<![가-힣])밥|rice bowl|볶음밥|fried rice", "rice"),
     (r"국수|noodle(?! cup)|누들", "noodle"),
     (r"모스크|mosque|masjid", "masjid"),
     (r"박물관|museum|미술관|gallery", "museum"),
@@ -677,12 +679,22 @@ def load():
         PRICEY = re.compile(r"\d[\d,.]*\s*(밧|엔|원|동|루피|리라|디르함|파운드|달러|유로|페소|바트|baht|yen|won|rupee|dirham|lira|pound|dollar|euro|peso|AED|THB|JPY|KRW|VND|EGP|INR|TWD|CZK|HUF|MAD|TRY|MXN)|\d+\s*[~–-]\s*\d+", re.I)
         for it in c["items"]:
             tg = it.get("tg") or ["", ""]
-            if MODE.search(tg[0]) or PRICEY.search(tg[0]) or True:
+            curated = (tg[0] or "").strip()
+            name_unit = UNIT_RE.findall(it["n"][0])
+            # the unit printed in the item name wins; a curated unit is kept only when
+            # the name has none and the tag really is a unit (not "현지가"/"1,200밧").
+            curated_ok = curated in UNIT_EN
+            if name_unit or not curated_ok:
                 it["tg"] = [unit_of(it, c, 0), unit_of(it, c, 1)]
+            else:
+                it["tg"] = [curated, UNIT_EN[curated]]
         if wherebuy:
             for it in c["items"]:
-                wt = wherebuy.pick(it["n"][0] + " " + it["n"][1], c["slug"], it["c"])
-                if wt: it["wt"] = wt
+                wt = wherebuy.pick(it, c["slug"], it["c"])
+                if wt:
+                    it["wt"] = wt
+                else:
+                    it.pop("wt", None)   # a stale copy from an older build must not survive
         cities.append(c)
     # region order: asia, europe, mena, americas; then popularity, then item count
     order = {"asia": 0, "europe": 1, "mena": 2, "americas": 3}
@@ -753,6 +765,9 @@ def page_shell(lang, title, desc, rel, canonical, body, jsonld="", hreflang=None
         for l, href in hreflang.items():
             hre += f'<link rel="alternate" hreflang="{l}" href="{href}">\n'
     og_img = og_img or (SITE + "/img/cities/bangkok.jpg")
+    footer_aff = ("ScamCheck · 데이터 기준 2026-11-30 · Amazon Associate로서 해당 구매에서 수수료를 받습니다. 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다."
+                  if lang == "ko" else
+                  "ScamCheck · data as of 2026-11-30 · As an Amazon Associate I earn from qualifying purchases.")
     return f"""<!DOCTYPE html><html lang="{lang}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
@@ -767,7 +782,7 @@ def page_shell(lang, title, desc, rel, canonical, body, jsonld="", hreflang=None
 <header class="doc-top"><a class="doc-brand" href="{rel}{lang}/">{esc('스캠체크' if lang=='ko' else 'ScamCheck')}</a>
 <nav class="doc-nav"><a href="{rel}{lang}/">{"도시" if lang=='ko' else "Cities"}</a><a href="{rel}{lang}/methodology/">{"기준" if lang=='ko' else "Method"}</a><a href="{rel}{lang}/about/">{"소개" if lang=='ko' else "About"}</a><a class="doc-lang" href="{rel}{'en' if lang=='ko' else 'ko'}/">{"EN" if lang=='ko' else "한국어"}</a></nav></header>
 {body}
-<footer class="doc-foot"><p>ScamCheck · 데이터 기준 2026-11-30 · As an Amazon Associate I earn from qualifying purchases.</p>
+<footer class="doc-foot"><p>{footer_aff}</p>
 <p><a href="{rel}{lang}/about/">{"소개" if lang=='ko' else "About"}</a> · <a href="{rel}{lang}/privacy/">{"개인정보" if lang=='ko' else "Privacy"}</a> · <a href="{rel}{lang}/methodology/">{"데이터 기준" if lang=='ko' else "Methodology"}</a> · <a href="{rel}{lang}/affiliate/">{"제휴 고지" if lang=='ko' else "Affiliate disclosure"}</a></p></footer>
 </body></html>"""
 
@@ -1017,6 +1032,31 @@ def guide_block(c, lang):
             f'<div class="d-guide">{out}</div><p class="d-small">{esc(note)}</p></section>')
 
 
+def showcards_block(c, meta, lang):
+    """v7.2 show cards: what to show a waiter, and who to call in an emergency."""
+    ko = lang == "ko"
+    order = (meta.get("order") or {}).get(c["countrySlug"]) or []
+    emg = c.get("emg") or []
+    cons = meta.get("consular") or {}
+    if not order and not emg:
+        return ""
+    cards = "".join(
+        f'<div class="d-phrase"><div class="d-loc">{esc(o["loc"])}</div>'
+        f'<div class="d-kr">{(esc(o["kr"]) if ko else esc(o["rom"]))}</div>'
+        f'<div class="d-mean">{esc(o["ko"] if ko else o["en"])}</div></div>' for o in order)
+    nums = "".join(f'<li><b>{esc(e["t"][0 if ko else 1])}</b> {esc(e["n"])}</li>' for e in emg)
+    if cons:
+        nums += (f'<li><b>{esc(cons["ko"] if ko else cons["en"])}</b> '
+                 f'{esc(cons["num"])} · {esc(cons["intl"])}</li>')
+    note = ("식당·노점에서 이 화면을 그대로 보여주세요. 응급 번호는 오프라인에서도 열립니다. 숙소 이름·주소는 앱의 쇼카드에서 메모해 두면 크게 보여줄 수 있습니다."
+            if ko else
+            "Show this screen as it is at a restaurant or stall. Emergency numbers work offline. Note your hotel name and address in the app's show card to show a driver.")
+    return (f'<section class="d-sec"><h2>{"현장 쇼카드 — 주문·응급" if ko else "Show cards — ordering and emergencies"}</h2>'
+            f'<p class="d-small">{esc(note)}</p>'
+            f'<div class="d-phrases">{cards}</div>'
+            f'<h3>{"응급 번호" if ko else "Emergency numbers"}</h3><ul class="d-list d-emg">{nums}</ul></section>')
+
+
 def city_page(c, lang, cities, meta):
     other = "en" if lang == "ko" else "ko"
     path = f"{lang}/{c['countrySlug']}/{c['slug']}/"
@@ -1142,6 +1182,7 @@ def city_page(c, lang, cities, meta):
 {tables}
 {guide_block(c, lang==1)}
 <section class="d-sec"><h2>{"현지어로 말하기" if ko else "Say it in the local language"}</h2><div class="d-phrases">{phrases}</div></section>
+{showcards_block(c, meta, lang)}
 <section class="d-sec"><h2>{"조심할 수법" if ko else "Scams to know"}</h2><p>{esc(c["safety"]["note"][lang=="en"])}</p><ul class="d-list">{methods}</ul></section>
 <section class="d-sec"><h2>{"자주 묻는 질문" if ko else "FAQ"}</h2>{faq_html}</section>
 <section class="d-sec"><h2>{"출처·검증" if ko else "Sources"}</h2><ul class="d-list">{srcs}</ul>
@@ -1196,11 +1237,13 @@ INFO = {
      ("수집하는 정보", "가격 제보와 설정(언어·통화·최근 도시)은 이용자 브라우저(localStorage)에만 저장됩니다. 서버로 전송하지 않습니다."),
      ("환율", "환율 표시를 위해 open.er-api.com에 익명 요청을 보냅니다. 이름·계정 정보는 전송하지 않습니다."),
      ("쿠키·광고", "현재 광고·추적 쿠키를 사용하지 않습니다. 제휴 링크 클릭 시 아마존 어소시에이트 쿠키가 설정될 수 있습니다."),
+     ("오프라인 저장", "오프라인으로 저장한 도시 팩(pack_*), 도시 목록, 검색 색인이 브라우저 저장소에 남습니다. 셋 다 서버로 전송되지 않고, 지우면 함께 삭제됩니다."),
      ("삭제", "브라우저 사이트 데이터를 지우면 제보와 설정이 모두 삭제됩니다.")]),
    "en": ("Privacy", "How ScamCheck handles your data.", [
      ("What is stored", "Price reports and settings (language, currency, recent cities) stay in your browser's localStorage. They are not sent to a server."),
      ("Exchange rates", "We call open.er-api.com anonymously to show home-currency values. No name or account data is sent."),
      ("Cookies and ads", "No ad or tracking cookies. Clicking an affiliate link may set an Amazon Associates cookie."),
+     ("Offline cache", "Cities you saved for offline use (pack_*), the city list and the search index stay in your browser's storage. None of it is sent to a server, and clearing site data removes it."),
      ("Deletion", "Clearing site data removes your reports and settings.")])},
  "methodology": {
    "ko": ("데이터 기준", "시세·판정 기준과 검증 방법.", [

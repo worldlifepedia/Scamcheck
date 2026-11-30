@@ -1,10 +1,24 @@
 /* ScamCheck v2 — local storage: settings, reports, offline packs */
 (function () {
   const K = "sc_v2_";
-  const read = (k, d) => { try { const v = localStorage.getItem(K + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };
-  const write = (k, v) => { try { localStorage.setItem(K + k, JSON.stringify(v)); } catch (e) { } };
+  // Safari private mode and a full quota throw on every write. Keep the value in
+  // memory for this session so the app still works, and report the failure so the
+  // UI can say that offline saving will not survive a reload.
+  const mem = {};
+  let storageOk = true;
+  const read = (k, d) => {
+    try { const v = localStorage.getItem(K + k); return v ? JSON.parse(v) : (k in mem ? mem[k] : d); }
+    catch (e) { return k in mem ? mem[k] : d; }
+  };
+  const write = (k, v) => {
+    mem[k] = v;
+    try { localStorage.setItem(K + k, JSON.stringify(v)); storageOk = true; return true; }
+    catch (e) { storageOk = false; return false; }
+  };
 
   window.FPStore = {
+    available() { try { const t = K + "__t"; localStorage.setItem(t, "1"); localStorage.removeItem(t); return true; } catch (e) { return false; } },
+    lastWriteOk() { return storageOk; },
     prefs() { return read("prefs", {}); },
     setPref(k, v) { const p = read("prefs", {}); p[k] = v; write("prefs", p); },
     lang() { return read("prefs", {}).lang || null; },
@@ -28,7 +42,7 @@
     myItems(city) { return read("myitems", {})[city] || []; },
     addMyItem(city, it) { const all = read("myitems", {}); all[city] = (all[city] || []).concat([it]); write("myitems", all); },
     pack(slug) { return read("pack_" + slug, null); },
-    setPack(slug, data) { write("pack_" + slug, data); },
+    setPack(slug, data) { return write("pack_" + slug, data); },
     citylist() { return read("citylist", null); },
     setCitylist(d) { write("citylist", d); },
     search() { return read("search", null); },

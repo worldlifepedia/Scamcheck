@@ -21,7 +21,7 @@
   "Old Town Square beer is triple; walk one block"
  ],
  "safety": {
-  "level": "양호",
+  "level": "보통",
   "note": [
    "구시가지 광장·카를교·트램 22번이 소매치기 다발 지역.",
    "Old Town Square, Charles Bridge and tram 22 are pickpocket hotspots."
@@ -732,121 +732,6 @@
    "ph": []
   },
   {
-   "id": "prg-beer",
-   "c": "fruit",
-   "ic": "beer",
-   "n": [
-    "맥주 0.5L",
-    "Beer 0.5 L"
-   ],
-   "s": [
-    "광장 vs 동네",
-    "Square vs local"
-   ],
-   "f": [
-    39,
-    80
-   ],
-   "cau": 110,
-   "rip": 140,
-   "tg": [
-    "동네 60~80",
-    "Local 60–80"
-   ],
-   "tp": [
-    "한 블록 뒤 60",
-    "One block back 60"
-   ],
-   "si": 1,
-   "im": "beer",
-   "top": 2,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "펍 생맥주 0.5L 60~90CZK, 관광지(구시가지 광장) 150CZK+. 현지인은 '라들리치나'·주지코프 지역 펍.",
-    "Pub beer 0.5 L is 60–90 CZK, 150+ on Old Town Square; locals drink in Rådlicka and Žižkov."
-   ],
-   "ph": [],
-   "note": [
-    "광장 120–189",
-    "Square 120–189"
-   ]
-  },
-  {
-   "id": "prg-svickova",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "스비치코바",
-    "Svíčková"
-   ],
-   "s": [
-    "호스포다",
-    "Hospoda"
-   ],
-   "f": [
-    200,
-    300
-   ],
-   "cau": 380,
-   "rip": 480,
-   "tg": [
-    "200~300",
-    "200–300"
-   ],
-   "tp": [
-    "크네들리키 포함",
-    "Includes dumplings"
-   ],
-   "si": 1,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "굴라시 200~280CZK, 관광지 350+. 트르들로는 60~90CZK — 관광지 150. 시장(하블라스카)이 저렴.",
-    "Goulash 200–280 CZK, 350+ in tourist spots; trdelník 60–90 (150 tourist). Havelské market is cheaper."
-   ],
-   "ph": []
-  },
-  {
-   "id": "prg-goulash",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "굴라시",
-    "Goulash"
-   ],
-   "s": [
-    "호스포다",
-    "Hospoda"
-   ],
-   "f": [
-    180,
-    280
-   ],
-   "cau": 350,
-   "rip": 450,
-   "tg": [
-    "180~280",
-    "180–280"
-   ],
-   "tp": [
-    "점심 정식 200",
-    "Lunch set 200"
-   ],
-   "si": 1,
-   "im": "seafood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "굴라시 200~280CZK, 관광지 350+. 트르들로는 60~90CZK — 관광지 150. 시장(하블라스카)이 저렴.",
-    "Goulash 200–280 CZK, 350+ in tourist spots; trdelník 60–90 (150 tourist). Havelské market is cheaper."
-   ],
-   "ph": []
-  },
-  {
    "id": "prague-c003",
    "c": "fruit",
    "ic": "food",
@@ -860,80 +745,6 @@
    ],
    "f": [
     80.0,
-    150.0
-   ],
-   "cau": 232.0,
-   "rip": 345.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 알버트·빌라 슈퍼.",
-    "Fruit: Albert or Billa supermarkets."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "prague-c007",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "구운 소시지",
-    "Grilled sausage"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    90.0,
-    150.0
-   ],
-   "cau": 232.0,
-   "rip": 345.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 알버트·빌라 슈퍼.",
-    "Fruit: Albert or Billa supermarkets."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "prague-c054",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "클로바사",
-    "Klobása"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    90.0,
     150.0
    ],
    "cau": 232.0,
@@ -985,43 +796,6 @@
    ],
    "si": 0,
    "im": "strawberry",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 알버트·빌라 슈퍼.",
-    "Fruit: Albert or Billa supermarkets."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "prague-c082",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "헤르멜린 절임",
-    "Nakládaný hermelín"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    90.0,
-    140.0
-   ],
-   "cau": 217.0,
-   "rip": 322.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -1087,43 +861,6 @@
    ],
    "cau": 186.0,
    "rip": 276.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 알버트·빌라 슈퍼.",
-    "Fruit: Albert or Billa supermarkets."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "prague-c081",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "우토페네츠",
-    "Utopenec"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    60.0,
-    100.0
-   ],
-   "cau": 155.0,
-   "rip": 230.0,
    "tg": [
     "1개",
     "Each"
@@ -1370,6 +1107,48 @@
    "ph": []
   },
   {
+   "id": "prg-beer",
+   "c": "dining",
+   "ic": "beer",
+   "n": [
+    "맥주 0.5L",
+    "Beer 0.5 L"
+   ],
+   "s": [
+    "광장 vs 동네",
+    "Square vs local"
+   ],
+   "f": [
+    39,
+    80
+   ],
+   "cau": 110,
+   "rip": 140,
+   "tg": [
+    "동네 60~80",
+    "Local 60–80"
+   ],
+   "tp": [
+    "한 블록 뒤 60",
+    "One block back 60"
+   ],
+   "si": 1,
+   "im": "beer",
+   "top": 2,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "펍 생맥주 0.5L 60~90CZK, 관광지(구시가지 광장) 150CZK+. 현지인은 '라들리치나'·주지코프 지역 펍.",
+    "Pub beer 0.5 L is 60–90 CZK, 150+ on Old Town Square; locals drink in Rådlicka and Žižkov."
+   ],
+   "ph": [],
+   "note": [
+    "광장 120–189",
+    "Square 120–189"
+   ]
+  },
+  {
    "id": "prague-pizza",
    "c": "dining",
    "ic": "food",
@@ -1510,7 +1289,6 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "seafood",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -1597,6 +1375,42 @@
    "ph": []
   },
   {
+   "id": "prg-svickova",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "스비치코바",
+    "Svíčková"
+   ],
+   "s": [
+    "호스포다",
+    "Hospoda"
+   ],
+   "f": [
+    200,
+    300
+   ],
+   "cau": 380,
+   "rip": 480,
+   "tg": [
+    "200~300",
+    "200–300"
+   ],
+   "tp": [
+    "크네들리키 포함",
+    "Includes dumplings"
+   ],
+   "si": 1,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "굴라시 200~280CZK, 관광지 350+. 트르들로는 60~90CZK — 관광지 150. 시장(하블라스카)이 저렴.",
+    "Goulash 200–280 CZK, 350+ in tourist spots; trdelník 60–90 (150 tourist). Havelské market is cheaper."
+   ],
+   "ph": []
+  },
+  {
    "id": "prague-meal",
    "c": "dining",
    "ic": "food",
@@ -1631,6 +1445,42 @@
     "Žižkov and Rådlicka pubs are half of Old Town."
    ],
    "std": 1,
+   "ph": []
+  },
+  {
+   "id": "prg-goulash",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "굴라시",
+    "Goulash"
+   ],
+   "s": [
+    "호스포다",
+    "Hospoda"
+   ],
+   "f": [
+    180,
+    280
+   ],
+   "cau": 350,
+   "rip": 450,
+   "tg": [
+    "180~280",
+    "180–280"
+   ],
+   "tp": [
+    "점심 정식 200",
+    "Lunch set 200"
+   ],
+   "si": 1,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "굴라시 200~280CZK, 관광지 350+. 트르들로는 60~90CZK — 관광지 150. 시장(하블라스카)이 저렴.",
+    "Goulash 200–280 CZK, 350+ in tourist spots; trdelník 60–90 (150 tourist). Havelské market is cheaper."
+   ],
    "ph": []
   },
   {
@@ -1697,7 +1547,6 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "seafood",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -1934,6 +1783,80 @@
    "ph": []
   },
   {
+   "id": "prague-c007",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "구운 소시지",
+    "Grilled sausage"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    90.0,
+    150.0
+   ],
+   "cau": 232.0,
+   "rip": 345.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 알버트·빌라 슈퍼.",
+    "Fruit: Albert or Billa supermarkets."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "prague-c054",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "클로바사",
+    "Klobása"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    90.0,
+    150.0
+   ],
+   "cau": 232.0,
+   "rip": 345.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 알버트·빌라 슈퍼.",
+    "Fruit: Albert or Billa supermarkets."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "prague-c005",
    "c": "dining",
    "ic": "food",
@@ -1944,43 +1867,6 @@
    "s": [
     "로컬 식당",
     "Local restaurant"
-   ],
-   "f": [
-    90.0,
-    150.0
-   ],
-   "cau": 232.0,
-   "rip": 345.0,
-   "tg": [
-    "1인분",
-    "Per person"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "주지코프·라들리치나 펍이 구시가지의 절반.",
-    "Žižkov and Rådlicka pubs are half of Old Town."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "prague-c051",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "절인 헤르멜린",
-    "Nakládaný hermelín"
-   ],
-   "s": [
-    "바·이자카야",
-    "Bar / izakaya"
    ],
    "f": [
     90.0,
@@ -2077,6 +1963,43 @@
    "wt": [
     "주지코프·라들리치나 펍이 구시가지의 절반.",
     "Žižkov and Rådlicka pubs are half of Old Town."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "prague-c082",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "헤르멜린 절임",
+    "Nakládaný hermelín"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    90.0,
+    140.0
+   ],
+   "cau": 217.0,
+   "rip": 322.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 알버트·빌라 슈퍼.",
+    "Fruit: Albert or Billa supermarkets."
    ],
    "v5": 1,
    "ph": []
@@ -2302,6 +2225,43 @@
    "wt": [
     "카페 60~90CZK, 관광지 120+. 체코 카페 문화는 오래 앉아도 추가 요금 없음.",
     "Cafes 60–90 CZK, 120+ tourist; Czech cafe culture lets you sit as long as you like."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "prague-c081",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "우토페네츠",
+    "Utopenec"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    60.0,
+    100.0
+   ],
+   "cau": 155.0,
+   "rip": 230.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 알버트·빌라 슈퍼.",
+    "Fruit: Albert or Billa supermarkets."
    ],
    "v5": 1,
    "ph": []
@@ -2711,7 +2671,6 @@
     "Czech beer is cheap"
    ],
    "si": 0,
-   "im": "beer",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -2822,43 +2781,6 @@
    ],
    "si": 0,
    "im": "pottery",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "하블라스카 시장이 관광지 상점보다 30% 쌉니다.",
-    "Havelské market is 30% under tourist shops."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "prague-c091",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "가넷 목걸이",
-    "Garnet necklace"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    500.0,
-    2000.0
-   ],
-   "cau": 3100.0,
-   "rip": 4600.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "jewelry",
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -3524,43 +3446,6 @@
     "Pub beer 0.5 L is 60–90 CZK, 150+ on Old Town Square; locals drink in Rådlicka and Žižkov."
    ],
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "prague-magnet",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "냉장고 자석",
-    "Fridge magnet"
-   ],
-   "s": [
-    "시장·기념품점",
-    "Market / souvenir shop"
-   ],
-   "f": [
-    80,
-    150
-   ],
-   "cau": 225.0,
-   "rip": 300.0,
-   "tg": [
-    "기념품 기본",
-    "Basic souvenir"
-   ],
-   "tp": [
-    "공항은 2배.",
-    "Airport shops cost double."
-   ],
-   "si": 0,
-   "im": "magnet",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "하블라스카 시장이 관광지 상점보다 30% 쌉니다.",
-    "Havelské market is 30% under tourist shops."
-   ],
-   "std": 1,
    "ph": []
   },
   {
@@ -4523,5 +4408,31 @@
    "환전 사기와 택시 바가지. 앱 택시·ATM 이용.",
    "Exchange scams and taxi overcharging. Use app taxis and ATMs."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "emergency",
+   "n": "112",
+   "t": [
+    "통합 긴급",
+    "Emergency"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "155",
+   "t": [
+    "구급",
+    "Ambulance"
+   ]
+  },
+  {
+   "k": "police",
+   "n": "158",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  }
+ ]
 }

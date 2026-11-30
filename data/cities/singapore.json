@@ -848,81 +848,6 @@
    "ph": []
   },
   {
-   "id": "sin-chickenrice",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "치킨라이스",
-    "Chicken rice"
-   ],
-   "s": [
-    "호커센터",
-    "Hawker centre"
-   ],
-   "f": [
-    4,
-    8
-   ],
-   "cau": 12,
-   "rip": 18,
-   "tg": [
-    "S$4~8",
-    "S$4–8"
-   ],
-   "tp": [
-    "관광지 20",
-    "Tourist spots 20"
-   ],
-   "si": 1,
-   "im": "chickenrice",
-   "top": 2,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "호커센터가 식당보다 40~60% 쌉니다. 맥스웰·라우파삿이 관광지 호커보다 20% 저렴. 칠리크랩만 식당 가격(60~90S$).",
-    "Hawker centres are 40–60% under restaurants; Maxwell and Lau Pa Sat run 20% below tourist hawkers. Chilli crab is the exception at S$60–90 in restaurants."
-   ],
-   "ph": []
-  },
-  {
-   "id": "sin-chilicrab",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "칠리크랩 1kg",
-    "Chili crab, 1 kg"
-   ],
-   "s": [
-    "시푸드 레스토랑",
-    "Seafood restaurant"
-   ],
-   "f": [
-    80,
-    120
-   ],
-   "cau": 150,
-   "rip": 200,
-   "tg": [
-    "1kg S$80~120",
-    "S$80–120/kg"
-   ],
-   "tp": [
-    "무게 먼저 확인",
-    "Confirm weight"
-   ],
-   "si": 1,
-   "im": "chilicrab",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "호커센터가 식당보다 40~60% 쌉니다. 맥스웰·라우파삿이 관광지 호커보다 20% 저렴. 칠리크랩만 식당 가격(60~90S$).",
-    "Hawker centres are 40–60% under restaurants; Maxwell and Lau Pa Sat run 20% below tourist hawkers. Chilli crab is the exception at S$60–90 in restaurants."
-   ],
-   "ph": []
-  },
-  {
    "id": "singapore-durian",
    "c": "fruit",
    "ic": "fruit",
@@ -961,82 +886,6 @@
     "Fruit: FairPrice or Cold Storage; hawker fruit runs 20% more."
    ],
    "v4": 1
-  },
-  {
-   "id": "singapore-satay",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "사테 10개",
-    "Satay, 10 sticks"
-   ],
-   "s": [
-    "호커센터",
-    "Hawker centre"
-   ],
-   "f": [
-    9.0,
-    15.0
-   ],
-   "cau": 23.0,
-   "rip": 34.5,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "땅콩 소스 추가",
-    "Extra peanut sauce"
-   ],
-   "si": 0,
-   "im": "satay",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "호커센터가 식당보다 40~60% 쌉니다. 맥스웰·라우파삿이 관광지 호커보다 20% 저렴. 칠리크랩만 식당 가격(60~90S$).",
-    "Hawker centres are 40–60% under restaurants; Maxwell and Lau Pa Sat run 20% below tourist hawkers. Chilli crab is the exception at S$60–90 in restaurants."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "singapore-c012",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "사테 10꼬치",
-    "Satay, 10 sticks"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    8.0,
-    15.0
-   ],
-   "cau": 23.0,
-   "rip": 34.5,
-   "tg": [
-    "10꼬치",
-    "10 sticks"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "satay",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "호커센터가 식당보다 40~60% 쌉니다. 맥스웰·라우파삿이 관광지 호커보다 20% 저렴. 칠리크랩만 식당 가격(60~90S$).",
-    "Hawker centres are 40–60% under restaurants; Maxwell and Lau Pa Sat run 20% below tourist hawkers. Chilli crab is the exception at S$60–90 in restaurants."
-   ],
-   "v5": 1,
-   "ph": []
   },
   {
    "id": "singapore-mangosteen",
@@ -1079,44 +928,6 @@
    "v4": 1
   },
   {
-   "id": "singapore-sin-nonya",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "논야 케이크",
-    "Nonya kueh"
-   ],
-   "s": [
-    "제과점 · 1조각",
-    "Bakery · piece"
-   ],
-   "f": [
-    8.0,
-    14.0
-   ],
-   "cau": 21.5,
-   "rip": 32.0,
-   "tg": [
-    "정찰제",
-    "Fixed"
-   ],
-   "tp": [
-    "무게로 판다",
-    "Sold by weight"
-   ],
-   "si": 0,
-   "im": "snack",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 페어프라이스·콜드스토리지. 호커센터 과일은 20% 비쌉니다.",
-    "Fruit: FairPrice or Cold Storage; hawker fruit runs 20% more."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "singapore-mango",
    "c": "fruit",
    "ic": "fruit",
@@ -1155,81 +966,6 @@
     "Fruit: FairPrice or Cold Storage; hawker fruit runs 20% more."
    ],
    "v4": 1
-  },
-  {
-   "id": "singapore-c013",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "칙킨 사테 10꼬치",
-    "Chicken satay, 10"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    8.0,
-    12.0
-   ],
-   "cau": 18.5,
-   "rip": 27.5,
-   "tg": [
-    "10꼬치",
-    "10 sticks"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "satay",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "호커센터가 식당보다 40~60% 쌉니다. 맥스웰·라우파삿이 관광지 호커보다 20% 저렴. 칠리크랩만 식당 가격(60~90S$).",
-    "Hawker centres are 40–60% under restaurants; Maxwell and Lau Pa Sat run 20% below tourist hawkers. Chilli crab is the exception at S$60–90 in restaurants."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "singapore-c010",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "오이 오믈렛",
-    "Oyster omelette"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    6.0,
-    10.0
-   ],
-   "cau": 15.5,
-   "rip": 23.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 페어프라이스·콜드스토리지. 호커센터 과일은 20% 비쌉니다.",
-    "Fruit: FairPrice or Cold Storage; hawker fruit runs 20% more."
-   ],
-   "v5": 1,
-   "ph": []
   },
   {
    "id": "singapore-c025",
@@ -1346,43 +1082,6 @@
    "ph": []
   },
   {
-   "id": "sin-laksa",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "락사",
-    "Laksa"
-   ],
-   "s": [
-    "호커센터",
-    "Hawker centre"
-   ],
-   "f": [
-    5,
-    9
-   ],
-   "cau": 14,
-   "rip": 20,
-   "tg": [
-    "S$5~9",
-    "S$5–9"
-   ],
-   "tp": [
-    "차이나타운 8",
-    "Chinatown 8"
-   ],
-   "si": 1,
-   "im": "laksa",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "호커센터가 식당보다 40~60% 쌉니다. 맥스웰·라우파삿이 관광지 호커보다 20% 저렴. 칠리크랩만 식당 가격(60~90S$).",
-    "Hawker centres are 40–60% under restaurants; Maxwell and Lau Pa Sat run 20% below tourist hawkers. Chilli crab is the exception at S$60–90 in restaurants."
-   ],
-   "ph": []
-  },
-  {
    "id": "singapore-watermelon",
    "c": "fruit",
    "ic": "fruit",
@@ -1421,82 +1120,6 @@
     "7-Eleven is pricey (water S$2); FairPrice and Cold Storage sell at S$0.6–1. Alcohol sales stop at 22:30 under liquor control rules."
    ],
    "v4": 1
-  },
-  {
-   "id": "singapore-c072",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "캐러트 케이크",
-    "Carrot cake"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    4.0,
-    8.0
-   ],
-   "cau": 12.5,
-   "rip": 18.5,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "cake",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 페어프라이스·콜드스토리지. 호커센터 과일은 20% 비쌉니다.",
-    "Fruit: FairPrice or Cold Storage; hawker fruit runs 20% more."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "singapore-hokkien",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "호키엔미",
-    "Hokkien mee"
-   ],
-   "s": [
-    "호커센터",
-    "Hawker centre"
-   ],
-   "f": [
-    5.0,
-    7.0
-   ],
-   "cau": 11.0,
-   "rip": 16.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "라드 향이 핵심",
-    "Lard is the point"
-   ],
-   "si": 0,
-   "im": "noodle",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 페어프라이스·콜드스토리지. 호커센터 과일은 20% 비쌉니다.",
-    "Fruit: FairPrice or Cold Storage; hawker fruit runs 20% more."
-   ],
-   "v4": 1,
-   "ph": []
   },
   {
    "id": "singapore-c014",
@@ -1577,158 +1200,6 @@
    "v4": 1
   },
   {
-   "id": "singapore-carrotcake",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "차이토우궈에(무 볶음)",
-    "Carrot cake"
-   ],
-   "s": [
-    "호커센터",
-    "Hawker centre"
-   ],
-   "f": [
-    4.0,
-    6.0
-   ],
-   "cau": 9.5,
-   "rip": 14.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "검은(간장) 버전 추천",
-    "Black (soy) version is best"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "TWG는 백화점 정가, 공항도 동일. 야쿤 카야잼·바쿠테 스파이스는 머스터드씨드·FairPrice가 30% 쌉니다.",
-    "TWG is fixed-price in department stores and the airport alike; Ya Kun kaya and bak kut teh spices are 30% cheaper at Mustafa or FairPrice."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "singapore-c011",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "차이 포",
-    "Carrot cake"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    4.0,
-    6.0
-   ],
-   "cau": 9.5,
-   "rip": 14.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "cake",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "TWG는 백화점 정가, 공항도 동일. 야쿤 카야잼·바쿠테 스파이스는 머스터드씨드·FairPrice가 30% 쌉니다.",
-    "TWG is fixed-price in department stores and the airport alike; Ya Kun kaya and bak kut teh spices are 30% cheaper at Mustafa or FairPrice."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "singapore-c073",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "아이스 카캉",
-    "Ice kacang"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    3.0,
-    6.0
-   ],
-   "cau": 9.5,
-   "rip": 14.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 페어프라이스·콜드스토리지. 호커센터 과일은 20% 비쌉니다.",
-    "Fruit: FairPrice or Cold Storage; hawker fruit runs 20% more."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "singapore-prata",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "로티 프라타",
-    "Roti prata"
-   ],
-   "s": [
-    "호커센터",
-    "Hawker centre"
-   ],
-   "f": [
-    3.0,
-    5.0
-   ],
-   "cau": 8.0,
-   "rip": 11.5,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "커리 소스 2개",
-    "Two curry dips"
-   ],
-   "si": 0,
-   "im": "roti",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 페어프라이스·콜드스토리지. 호커센터 과일은 20% 비쌉니다.",
-    "Fruit: FairPrice or Cold Storage; hawker fruit runs 20% more."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "singapore-c028",
    "c": "fruit",
    "ic": "fruit",
@@ -1804,82 +1275,42 @@
    "ph": []
   },
   {
-   "id": "singapore-currypuff",
-   "c": "fruit",
+   "id": "sin-chickenrice",
+   "c": "dining",
    "ic": "food",
    "n": [
-    "커리퍼프",
-    "Curry puff"
-   ],
-   "s": [
-    "제과점",
-    "Bakery"
-   ],
-   "f": [
-    2.0,
-    3.0
-   ],
-   "cau": 4.5,
-   "rip": 7.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "갓 튀긴 것",
-    "Get them hot"
-   ],
-   "si": 0,
-   "im": "snack",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 페어프라이스·콜드스토리지. 호커센터 과일은 20% 비쌉니다.",
-    "Fruit: FairPrice or Cold Storage; hawker fruit runs 20% more."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "singapore-sugarcane",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "사탕수수 주스",
-    "Sugarcane juice"
+    "치킨라이스",
+    "Chicken rice"
    ],
    "s": [
     "호커센터",
     "Hawker centre"
    ],
    "f": [
-    2.0,
-    3.0
+    4,
+    8
    ],
-   "cau": 4.5,
-   "rip": 7.0,
+   "cau": 12,
+   "rip": 18,
    "tg": [
-    "현지가",
-    "Local price"
+    "S$4~8",
+    "S$4–8"
    ],
    "tp": [
-    "얼음 빼기 가능",
-    "You can skip the ice"
+    "관광지 20",
+    "Tourist spots 20"
    ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
+   "si": 1,
+   "im": "chickenrice",
+   "top": 2,
    "vl": "street",
    "ng": 1,
    "fixed": 0,
    "wt": [
-    "과일은 페어프라이스·콜드스토리지. 호커센터 과일은 20% 비쌉니다.",
-    "Fruit: FairPrice or Cold Storage; hawker fruit runs 20% more."
+    "호커센터가 식당보다 40~60% 쌉니다. 맥스웰·라우파삿이 관광지 호커보다 20% 저렴. 칠리크랩만 식당 가격(60~90S$).",
+    "Hawker centres are 40–60% under restaurants; Maxwell and Lau Pa Sat run 20% below tourist hawkers. Chilli crab is the exception at S$60–90 in restaurants."
    ],
-   "v4": 1
+   "ph": []
   },
   {
    "id": "singapore-peppercrab",
@@ -1917,6 +1348,43 @@
     "Hawker centres (Maxwell, Lau Pa Sat) are 40–60% under restaurants."
    ],
    "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "sin-chilicrab",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "칠리크랩 1kg",
+    "Chili crab, 1 kg"
+   ],
+   "s": [
+    "시푸드 레스토랑",
+    "Seafood restaurant"
+   ],
+   "f": [
+    80,
+    120
+   ],
+   "cau": 150,
+   "rip": 200,
+   "tg": [
+    "1kg S$80~120",
+    "S$80–120/kg"
+   ],
+   "tp": [
+    "무게 먼저 확인",
+    "Confirm weight"
+   ],
+   "si": 1,
+   "im": "chilicrab",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "호커센터가 식당보다 40~60% 쌉니다. 맥스웰·라우파삿이 관광지 호커보다 20% 저렴. 칠리크랩만 식당 가격(60~90S$).",
+    "Hawker centres are 40–60% under restaurants; Maxwell and Lau Pa Sat run 20% below tourist hawkers. Chilli crab is the exception at S$60–90 in restaurants."
+   ],
    "ph": []
   },
   {
@@ -2260,6 +1728,44 @@
    "ph": []
   },
   {
+   "id": "singapore-c012",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "사테 10꼬치",
+    "Satay, 10 sticks"
+   ],
+   "s": [
+    "야시장",
+    "Night market"
+   ],
+   "f": [
+    8.0,
+    15.0
+   ],
+   "cau": 23.0,
+   "rip": 34.5,
+   "tg": [
+    "10꼬치",
+    "10 sticks"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "satay",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "호커센터가 식당보다 40~60% 쌉니다. 맥스웰·라우파삿이 관광지 호커보다 20% 저렴. 칠리크랩만 식당 가격(60~90S$).",
+    "Hawker centres are 40–60% under restaurants; Maxwell and Lau Pa Sat run 20% below tourist hawkers. Chilli crab is the exception at S$60–90 in restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "sin-bkt",
    "c": "dining",
    "ic": "food",
@@ -2297,6 +1803,44 @@
    "ph": []
   },
   {
+   "id": "singapore-sin-nonya",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "논야 케이크",
+    "Nonya kueh"
+   ],
+   "s": [
+    "제과점 · 1조각",
+    "Bakery · piece"
+   ],
+   "f": [
+    8.0,
+    14.0
+   ],
+   "cau": 21.5,
+   "rip": 32.0,
+   "tg": [
+    "정찰제",
+    "Fixed"
+   ],
+   "tp": [
+    "무게로 판다",
+    "Sold by weight"
+   ],
+   "si": 0,
+   "im": "snack",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 페어프라이스·콜드스토리지. 호커센터 과일은 20% 비쌉니다.",
+    "Fruit: FairPrice or Cold Storage; hawker fruit runs 20% more."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
    "id": "singapore-c019",
    "c": "dining",
    "ic": "food",
@@ -2330,6 +1874,44 @@
    "wt": [
     "호커센터(맥스웰·라우파삿)가 식당보다 40~60% 쌉니다.",
     "Hawker centres (Maxwell, Lau Pa Sat) are 40–60% under restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "singapore-c013",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "칙킨 사테 10꼬치",
+    "Chicken satay, 10"
+   ],
+   "s": [
+    "야시장",
+    "Night market"
+   ],
+   "f": [
+    8.0,
+    12.0
+   ],
+   "cau": 18.5,
+   "rip": 27.5,
+   "tg": [
+    "10꼬치",
+    "10 sticks"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "satay",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "호커센터가 식당보다 40~60% 쌉니다. 맥스웰·라우파삿이 관광지 호커보다 20% 저렴. 칠리크랩만 식당 가격(60~90S$).",
+    "Hawker centres are 40–60% under restaurants; Maxwell and Lau Pa Sat run 20% below tourist hawkers. Chilli crab is the exception at S$60–90 in restaurants."
    ],
    "v5": 1,
    "ph": []
@@ -2373,6 +1955,43 @@
    "ph": []
   },
   {
+   "id": "singapore-c010",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "오이 오믈렛",
+    "Oyster omelette"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    6.0,
+    10.0
+   ],
+   "cau": 15.5,
+   "rip": 23.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 페어프라이스·콜드스토리지. 호커센터 과일은 20% 비쌉니다.",
+    "Fruit: FairPrice or Cold Storage; hawker fruit runs 20% more."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "singapore-meal",
    "c": "dining",
    "ic": "food",
@@ -2407,6 +2026,43 @@
     "Hawker centres (Maxwell, Lau Pa Sat) are 40–60% under restaurants."
    ],
    "std": 1,
+   "ph": []
+  },
+  {
+   "id": "sin-laksa",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "락사",
+    "Laksa"
+   ],
+   "s": [
+    "호커센터",
+    "Hawker centre"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "cau": 14,
+   "rip": 20,
+   "tg": [
+    "S$5~9",
+    "S$5–9"
+   ],
+   "tp": [
+    "차이나타운 8",
+    "Chinatown 8"
+   ],
+   "si": 1,
+   "im": "laksa",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "호커센터가 식당보다 40~60% 쌉니다. 맥스웰·라우파삿이 관광지 호커보다 20% 저렴. 칠리크랩만 식당 가격(60~90S$).",
+    "Hawker centres are 40–60% under restaurants; Maxwell and Lau Pa Sat run 20% below tourist hawkers. Chilli crab is the exception at S$60–90 in restaurants."
+   ],
    "ph": []
   },
   {
@@ -2521,6 +2177,44 @@
     "Hawker centres (Maxwell, Lau Pa Sat) are 40–60% under restaurants."
    ],
    "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "singapore-c072",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "캐러트 케이크",
+    "Carrot cake"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    4.0,
+    8.0
+   ],
+   "cau": 12.5,
+   "rip": 18.5,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "cake",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 페어프라이스·콜드스토리지. 호커센터 과일은 20% 비쌉니다.",
+    "Fruit: FairPrice or Cold Storage; hawker fruit runs 20% more."
+   ],
+   "v5": 1,
    "ph": []
   },
   {
@@ -2710,6 +2404,44 @@
    "ph": []
   },
   {
+   "id": "singapore-hokkien",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "호키엔미",
+    "Hokkien mee"
+   ],
+   "s": [
+    "호커센터",
+    "Hawker centre"
+   ],
+   "f": [
+    5.0,
+    7.0
+   ],
+   "cau": 11.0,
+   "rip": 16.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "라드 향이 핵심",
+    "Lard is the point"
+   ],
+   "si": 0,
+   "im": "noodle",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 페어프라이스·콜드스토리지. 호커센터 과일은 20% 비쌉니다.",
+    "Fruit: FairPrice or Cold Storage; hawker fruit runs 20% more."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
    "id": "singapore-coffee",
    "c": "dining",
    "ic": "coffee",
@@ -2785,6 +2517,82 @@
    "ph": []
   },
   {
+   "id": "singapore-c073",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "아이스 카캉",
+    "Ice kacang"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    3.0,
+    6.0
+   ],
+   "cau": 9.5,
+   "rip": 14.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "icecream",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 페어프라이스·콜드스토리지. 호커센터 과일은 20% 비쌉니다.",
+    "Fruit: FairPrice or Cold Storage; hawker fruit runs 20% more."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "singapore-prata",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "로티 프라타",
+    "Roti prata"
+   ],
+   "s": [
+    "호커센터",
+    "Hawker centre"
+   ],
+   "f": [
+    3.0,
+    5.0
+   ],
+   "cau": 8.0,
+   "rip": 11.5,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "커리 소스 2개",
+    "Two curry dips"
+   ],
+   "si": 0,
+   "im": "roti",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 페어프라이스·콜드스토리지. 호커센터 과일은 20% 비쌉니다.",
+    "Fruit: FairPrice or Cold Storage; hawker fruit runs 20% more."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
    "id": "sin-teh",
    "c": "dining",
    "ic": "food",
@@ -2821,41 +2629,82 @@
    "ph": []
   },
   {
-   "id": "singapore-c074",
+   "id": "singapore-currypuff",
    "c": "dining",
    "ic": "food",
    "n": [
-    "테 tarik",
-    "Teh tarik"
+    "커리퍼프",
+    "Curry puff"
    ],
    "s": [
-    "카페",
-    "Cafe"
+    "제과점",
+    "Bakery"
    ],
    "f": [
     2.0,
-    4.0
+    3.0
    ],
-   "cau": 6.0,
-   "rip": 9.0,
+   "cau": 4.5,
+   "rip": 7.0,
    "tg": [
-    "1잔",
-    "Per cup"
+    "현지가",
+    "Local price"
    ],
    "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
+    "갓 튀긴 것",
+    "Get them hot"
    ],
    "si": 0,
-   "vl": "local",
-   "ng": 0,
+   "im": "snack",
+   "vl": "street",
+   "ng": 1,
    "fixed": 0,
    "wt": [
-    "호커센터(맥스웰·라우파삿)가 식당보다 40~60% 쌉니다.",
-    "Hawker centres (Maxwell, Lau Pa Sat) are 40–60% under restaurants."
+    "과일은 페어프라이스·콜드스토리지. 호커센터 과일은 20% 비쌉니다.",
+    "Fruit: FairPrice or Cold Storage; hawker fruit runs 20% more."
    ],
-   "v5": 1,
+   "v4": 1,
    "ph": []
+  },
+  {
+   "id": "singapore-sugarcane",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "사탕수수 주스",
+    "Sugarcane juice"
+   ],
+   "s": [
+    "호커센터",
+    "Hawker centre"
+   ],
+   "f": [
+    2.0,
+    3.0
+   ],
+   "cau": 4.5,
+   "rip": 7.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "얼음 빼기 가능",
+    "You can skip the ice"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 페어프라이스·콜드스토리지. 호커센터 과일은 20% 비쌉니다.",
+    "Fruit: FairPrice or Cold Storage; hawker fruit runs 20% more."
+   ],
+   "v4": 1
   },
   {
    "id": "singapore-c075",
@@ -3765,7 +3614,6 @@
     "Official site is cheaper"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 0,
    "wt": [
@@ -3837,7 +3685,6 @@
     "Timed entry"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -3874,7 +3721,6 @@
     "Mornings are livelier"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -3947,7 +3793,6 @@
     "Giant pandas"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -3955,42 +3800,6 @@
     "Klook or official sites are 10–15% under the gate."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "singapore-c054",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "마리나베이 샌즈 스카이파크",
-    "MBS SkyPark"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    32.0,
-    36.0
-   ],
-   "cau": 56.0,
-   "rip": 83.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "클룩·공식 사이트가 현장보다 10~15% 쌉니다.",
-    "Klook or official sites are 10–15% under the gate."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -4472,5 +4281,23 @@
    "호커의 물·휴지 값, 관광지 콜드링크는 2배. 서차지·GST 포함 여부 확인.",
    "Water and tissue charges at hawkers; cold drinks double at sights. Check if service charge and GST are included."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "police",
+   "n": "999",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "995",
+   "t": [
+    "구급·소방",
+    "Ambulance / fire"
+   ]
+  }
+ ]
 }

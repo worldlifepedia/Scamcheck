@@ -21,7 +21,7 @@
   "Tram 28 is a pickpocket hotspot — bag in front"
  ],
  "safety": {
-  "level": "양호",
+  "level": "보통",
   "note": [
    "가격 사기는 적고 소매치기가 문제. 트램 28·산타주스타 엘리베이터.",
    "Little price fraud; pickpockets on tram 28 and the Santa Justa lift."
@@ -921,43 +921,6 @@
    "ph": []
   },
   {
-   "id": "lisbon-c003",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "칼두 베르드",
-    "Caldo verde"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    3.0,
-    6.0
-   ],
-   "cau": 9.5,
-   "rip": 14.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 핑고 도세·콘티넨테 슈퍼.",
-    "Fruit: Pingo Doce or Continente."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "lisbon-c070",
    "c": "fruit",
    "ic": "fruit",
@@ -1290,43 +1253,6 @@
     "Fruit: Pingo Doce or Continente."
    ],
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "lis-bacalhau",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "바칼라우 크로켓",
-    "Codfish cake"
-   ],
-   "s": [
-    "1개",
-    "Each"
-   ],
-   "f": [
-    1.5,
-    2.5
-   ],
-   "cau": 4,
-   "rip": 5.5,
-   "tg": [
-    "€1.5~2.5",
-    "€1.5–2.5"
-   ],
-   "tp": [
-    "관광지 €4",
-    "Tourist spots €4"
-   ],
-   "si": 1,
-   "im": "cake",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "관광지(알파마) 25유로+, 동네 식당 12~18. 점심 '프라투 두 디아'가 30% 쌉니다.",
-    "Alfama tourist spots €25+; neighbourhood restaurants €12–18. The prato do dia at lunch is 30% less."
-   ],
    "ph": []
   },
   {
@@ -2188,6 +2114,43 @@
    "ph": []
   },
   {
+   "id": "lisbon-c003",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "칼두 베르드",
+    "Caldo verde"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    3.0,
+    6.0
+   ],
+   "cau": 9.5,
+   "rip": 14.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 핑고 도세·콘티넨테 슈퍼.",
+    "Fruit: Pingo Doce or Continente."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "lisbon-beerbar",
    "c": "dining",
    "ic": "beer",
@@ -2304,43 +2267,6 @@
    "ph": []
   },
   {
-   "id": "lisbon-c034",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "지진야",
-    "Ginjinha"
-   ],
-   "s": [
-    "바·이자카야",
-    "Bar / izakaya"
-   ],
-   "f": [
-    2.0,
-    4.0
-   ],
-   "cau": 6.0,
-   "rip": 9.0,
-   "tg": [
-    "1잔",
-    "Per glass"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "동네 식당이 알파마 관광지의 절반.",
-    "Neighbourhood restaurants are half of Alfama tourist spots."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "lis-ginjinha",
    "c": "dining",
    "ic": "food",
@@ -2411,6 +2337,43 @@
     "Neighbourhood restaurants are half of Alfama tourist spots."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "lis-bacalhau",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "바칼라우 크로켓",
+    "Codfish cake"
+   ],
+   "s": [
+    "1개",
+    "Each"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "cau": 4,
+   "rip": 5.5,
+   "tg": [
+    "€1.5~2.5",
+    "€1.5–2.5"
+   ],
+   "tp": [
+    "관광지 €4",
+    "Tourist spots €4"
+   ],
+   "si": 1,
+   "im": "cake",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "관광지(알파마) 25유로+, 동네 식당 12~18. 점심 '프라투 두 디아'가 30% 쌉니다.",
+    "Alfama tourist spots €25+; neighbourhood restaurants €12–18. The prato do dia at lunch is 30% less."
+   ],
    "ph": []
   },
   {
@@ -3680,7 +3643,6 @@
     "Go early"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -4420,5 +4382,15 @@
    "트램 28 소매치기, 관광지 카페 값. 가방 앞으로.",
    "Tram 28 pickpockets and tourist-cafe prices. Bag in front."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "emergency",
+   "n": "112",
+   "t": [
+    "통합 긴급",
+    "Emergency"
+   ]
+  }
+ ]
 }

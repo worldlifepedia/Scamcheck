@@ -21,7 +21,7 @@
   "Photo menus on La Rambla mean frozen paella"
  ],
  "safety": {
-  "level": "양호",
+  "level": "보통",
   "note": [
    "유럽 최고 수준 소매치기. 수법마다 경찰 애칭이 있다.",
    "Europe's worst pickpocketing; every trick has a police nickname."
@@ -523,38 +523,6 @@
    "ph": []
   },
   {
-   "id": "barcelona-c040",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "T캐주얼 10회",
-    "T-casual 10 rides"
-   ],
-   "s": [
-    "대중교통",
-    "Public transport"
-   ],
-   "f": [
-    12.0,
-    13.0
-   ],
-   "cau": 20.0,
-   "rip": 30.0,
-   "tg": [
-    "10회",
-    "10 rides"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "barcelona-c045",
    "c": "taxi",
    "ic": "bike",
@@ -764,82 +732,6 @@
    "ph": []
   },
   {
-   "id": "barcelona-paella",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "빠에야 1인",
-    "Paella, per person"
-   ],
-   "s": [
-    "식당",
-    "Restaurant"
-   ],
-   "f": [
-    18.0,
-    30.0
-   ],
-   "cau": 46.5,
-   "rip": 69.0,
-   "tg": [
-    "1인분",
-    "Per person"
-   ],
-   "tp": [
-    "2인부터 주문",
-    "Order for two or more"
-   ],
-   "si": 0,
-   "im": "paella",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "람블라스 식당 빠에야 1인 20유로+(냉동인 경우 많음), 그라시아·보른 지구 12~15유로. 점심 세트(메누 델 디아) 12~16유로가 정답.",
-    "Las Ramblas paella is €20+ a head (often frozen); Gràcia and El Born charge €12–15. The menú del día at lunch, €12–16, is the answer."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "barcelona-gambas",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "감바스",
-    "Gambas al ajillo"
-   ],
-   "s": [
-    "바",
-    "Bar"
-   ],
-   "f": [
-    8.0,
-    14.0
-   ],
-   "cau": 21.5,
-   "rip": 32.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "빵으로 소스 찍기",
-    "Bread for the oil"
-   ],
-   "si": 0,
-   "im": "seafood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "람블라스 식당 빠에야 1인 20유로+(냉동인 경우 많음), 그라시아·보른 지구 12~15유로. 점심 세트(메누 델 디아) 12~16유로가 정답.",
-    "Las Ramblas paella is €20+ a head (often frozen); Gràcia and El Born charge €12–15. The menú del día at lunch, €12–16, is the answer."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "barcelona-c069",
    "c": "fruit",
    "ic": "food",
@@ -915,44 +807,6 @@
    "ph": []
   },
   {
-   "id": "barcelona-c064",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "비키니 샌드위치",
-    "Bikini"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    6.0,
-    10.0
-   ],
-   "cau": 15.5,
-   "rip": 23.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "sandwich",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메르카도나 마트가 보케리아의 반값.",
-    "Fruit: Mercadona is half of La Boqueria."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "barcelona-c068",
    "c": "fruit",
    "ic": "food",
@@ -987,44 +841,6 @@
     "Fruit: Mercadona is half of La Boqueria."
    ],
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "barcelona-bravas",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "파타타스 브라바스",
-    "Patatas bravas"
-   ],
-   "s": [
-    "바",
-    "Bar"
-   ],
-   "f": [
-    5.0,
-    9.0
-   ],
-   "cau": 14.0,
-   "rip": 20.5,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "매운 소스 따로",
-    "Sauce on the side"
-   ],
-   "si": 0,
-   "im": "tapas",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메르카도나 마트가 보케리아의 반값.",
-    "Fruit: Mercadona is half of La Boqueria."
-   ],
-   "v4": 1,
    "ph": []
   },
   {
@@ -1066,44 +882,6 @@
    "ph": []
   },
   {
-   "id": "barcelona-bcn-gaspacho",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "가스파초 1그릇",
-    "Gazpacho"
-   ],
-   "s": [
-    "바 · 1그릇",
-    "Bar · bowl"
-   ],
-   "f": [
-    5.0,
-    8.0
-   ],
-   "cau": 12.5,
-   "rip": 18.5,
-   "tg": [
-    "정찰제",
-    "Fixed"
-   ],
-   "tp": [
-    "여름 한정",
-    "Summer only"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "관광지 70유로+, 동네 50유로. 해변 마사지 20유로(불법 노점, 피할 것).",
-    "Tourist massage €70+, neighbourhood €50. Beach massage at €20 is unlicensed — skip it."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "barcelona-bcn-croquetas",
    "c": "fruit",
    "ic": "food",
@@ -1128,81 +906,6 @@
    "tp": [
     "하몽 크로켓 추천",
     "Jamon croquetas are the pick"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메르카도나 마트가 보케리아의 반값.",
-    "Fruit: Mercadona is half of La Boqueria."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "barcelona-c063",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "보마스",
-    "Bombas"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    5.0,
-    8.0
-   ],
-   "cau": 12.5,
-   "rip": 18.5,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메르카도나 마트가 보케리아의 반값.",
-    "Fruit: Mercadona is half of La Boqueria."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "barcelona-bocadillo",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "보카디요",
-    "Bocadillo"
-   ],
-   "s": [
-    "바",
-    "Bar"
-   ],
-   "f": [
-    4.0,
-    7.0
-   ],
-   "cau": 11.0,
-   "rip": 16.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "하몽 버전 추천",
-    "Get the jamon one"
    ],
    "si": 0,
    "im": "streetfood",
@@ -1250,44 +953,6 @@
    "wt": [
     "보케리아 시장은 관광가(하몽 100g 12유로+), 메르카도나 마트는 반값. 현지인은 라 보케리아 대신 산트 안토니 시장을 갑니다.",
     "La Boqueria is tourist-priced (jamón €12+ per 100 g); Mercadona is half. Locals use Sant Antoni market instead."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "barcelona-churros",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "추로스",
-    "Churros"
-   ],
-   "s": [
-    "추레리아",
-    "Churreria"
-   ],
-   "f": [
-    4.0,
-    7.0
-   ],
-   "cau": 11.0,
-   "rip": 16.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "초콜릿 소스 추가",
-    "Add chocolate dip"
-   ],
-   "si": 0,
-   "im": "churros",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "람블라스 식당 빠에야 1인 20유로+(냉동인 경우 많음), 그라시아·보른 지구 12~15유로. 점심 세트(메누 델 디아) 12~16유로가 정답.",
-    "Las Ramblas paella is €20+ a head (often frozen); Gràcia and El Born charge €12–15. The menú del día at lunch, €12–16, is the answer."
    ],
    "v4": 1,
    "ph": []
@@ -1547,120 +1212,6 @@
    ],
    "si": 0,
    "im": "ham",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메르카도나 마트가 보케리아의 반값.",
-    "Fruit: Mercadona is half of La Boqueria."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "barcelona-pancon",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "빵 with 토마토",
-    "Pan con tomate"
-   ],
-   "s": [
-    "바",
-    "Bar"
-   ],
-   "f": [
-    3.0,
-    5.0
-   ],
-   "cau": 8.0,
-   "rip": 11.5,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "마늘 문지른 것",
-    "Ask for garlic"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메르카도나 마트가 보케리아의 반값.",
-    "Fruit: Mercadona is half of La Boqueria."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "barcelona-oj",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "오렌지 주스",
-    "Orange juice"
-   ],
-   "s": [
-    "시장·바",
-    "Market / bar"
-   ],
-   "f": [
-    3.0,
-    5.0
-   ],
-   "cau": 8.0,
-   "rip": 11.5,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "발렌시아 오렌지",
-    "Valencian oranges"
-   ],
-   "si": 0,
-   "im": "orange",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메르카도나 마트가 보케리아의 반값.",
-    "Fruit: Mercadona is half of La Boqueria."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "barcelona-icecream",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "젤라토 1스쿱",
-    "Gelato, 1 scoop"
-   ],
-   "s": [
-    "젤라테리아",
-    "Gelateria"
-   ],
-   "f": [
-    3.0,
-    5.0
-   ],
-   "cau": 8.0,
-   "rip": 11.5,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "2스쿱이 가성비",
-    "Two scoops is better value"
-   ],
-   "si": 0,
-   "im": "gelato",
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -1975,6 +1526,44 @@
    ]
   },
   {
+   "id": "barcelona-paella",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "빠에야 1인",
+    "Paella, per person"
+   ],
+   "s": [
+    "식당",
+    "Restaurant"
+   ],
+   "f": [
+    18.0,
+    30.0
+   ],
+   "cau": 46.5,
+   "rip": 69.0,
+   "tg": [
+    "1인분",
+    "Per person"
+   ],
+   "tp": [
+    "2인부터 주문",
+    "Order for two or more"
+   ],
+   "si": 0,
+   "im": "paella",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "람블라스 식당 빠에야 1인 20유로+(냉동인 경우 많음), 그라시아·보른 지구 12~15유로. 점심 세트(메누 델 디아) 12~16유로가 정답.",
+    "Las Ramblas paella is €20+ a head (often frozen); Gràcia and El Born charge €12–15. The menú del día at lunch, €12–16, is the answer."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
    "id": "barcelona-seafoodrice",
    "c": "dining",
    "ic": "food",
@@ -2274,6 +1863,43 @@
    "ph": []
   },
   {
+   "id": "barcelona-gambas",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "감바스",
+    "Gambas al ajillo"
+   ],
+   "s": [
+    "바",
+    "Bar"
+   ],
+   "f": [
+    8.0,
+    14.0
+   ],
+   "cau": 21.5,
+   "rip": 32.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "빵으로 소스 찍기",
+    "Bread for the oil"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "람블라스 식당 빠에야 1인 20유로+(냉동인 경우 많음), 그라시아·보른 지구 12~15유로. 점심 세트(메누 델 디아) 12~16유로가 정답.",
+    "Las Ramblas paella is €20+ a head (often frozen); Gràcia and El Born charge €12–15. The menú del día at lunch, €12–16, is the answer."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
    "id": "barcelona-c011",
    "c": "dining",
    "ic": "food",
@@ -2343,6 +1969,44 @@
    "wt": [
     "점심 메누 델 디아(12~16유로)가 저녁보다 30% 쌉니다.",
     "The menú del día at lunch (€12–16) is 30% under dinner."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "barcelona-c064",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "비키니 샌드위치",
+    "Bikini"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    6.0,
+    10.0
+   ],
+   "cau": 15.5,
+   "rip": 23.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "sandwich",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메르카도나 마트가 보케리아의 반값.",
+    "Fruit: Mercadona is half of La Boqueria."
    ],
    "v5": 1,
    "ph": []
@@ -2422,6 +2086,44 @@
    "ph": []
   },
   {
+   "id": "barcelona-bravas",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "파타타스 브라바스",
+    "Patatas bravas"
+   ],
+   "s": [
+    "바",
+    "Bar"
+   ],
+   "f": [
+    5.0,
+    9.0
+   ],
+   "cau": 14.0,
+   "rip": 20.5,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "매운 소스 따로",
+    "Sauce on the side"
+   ],
+   "si": 0,
+   "im": "tapas",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메르카도나 마트가 보케리아의 반값.",
+    "Fruit: Mercadona is half of La Boqueria."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
    "id": "barcelona-c008",
    "c": "dining",
    "ic": "food",
@@ -2454,6 +2156,81 @@
    "wt": [
     "관광지 70유로+, 동네 50유로. 해변 마사지 20유로(불법 노점, 피할 것).",
     "Tourist massage €70+, neighbourhood €50. Beach massage at €20 is unlicensed — skip it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "barcelona-bcn-gaspacho",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "가스파초 1그릇",
+    "Gazpacho"
+   ],
+   "s": [
+    "바 · 1그릇",
+    "Bar · bowl"
+   ],
+   "f": [
+    5.0,
+    8.0
+   ],
+   "cau": 12.5,
+   "rip": 18.5,
+   "tg": [
+    "정찰제",
+    "Fixed"
+   ],
+   "tp": [
+    "여름 한정",
+    "Summer only"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "관광지 70유로+, 동네 50유로. 해변 마사지 20유로(불법 노점, 피할 것).",
+    "Tourist massage €70+, neighbourhood €50. Beach massage at €20 is unlicensed — skip it."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "barcelona-c063",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "보마스",
+    "Bombas"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    5.0,
+    8.0
+   ],
+   "cau": 12.5,
+   "rip": 18.5,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메르카도나 마트가 보케리아의 반값.",
+    "Fruit: Mercadona is half of La Boqueria."
    ],
    "v5": 1,
    "ph": []
@@ -2568,6 +2345,44 @@
     "The menú del día at lunch (€12–16) is 30% under dinner."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "barcelona-bocadillo",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "보카디요",
+    "Bocadillo"
+   ],
+   "s": [
+    "바",
+    "Bar"
+   ],
+   "f": [
+    4.0,
+    7.0
+   ],
+   "cau": 11.0,
+   "rip": 16.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "하몽 버전 추천",
+    "Get the jamon one"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메르카도나 마트가 보케리아의 반값.",
+    "Fruit: Mercadona is half of La Boqueria."
+   ],
+   "v4": 1,
    "ph": []
   },
   {
@@ -2784,7 +2599,6 @@
     "Order it with churros"
    ],
    "si": 0,
-   "im": "icecream",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -2830,6 +2644,120 @@
     "The menú del día at lunch (€12–16) is 30% under dinner."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "barcelona-pancon",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "빵 with 토마토",
+    "Pan con tomate"
+   ],
+   "s": [
+    "바",
+    "Bar"
+   ],
+   "f": [
+    3.0,
+    5.0
+   ],
+   "cau": 8.0,
+   "rip": 11.5,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "마늘 문지른 것",
+    "Ask for garlic"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메르카도나 마트가 보케리아의 반값.",
+    "Fruit: Mercadona is half of La Boqueria."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "barcelona-oj",
+   "c": "dining",
+   "ic": "fruit",
+   "n": [
+    "오렌지 주스",
+    "Orange juice"
+   ],
+   "s": [
+    "시장·바",
+    "Market / bar"
+   ],
+   "f": [
+    3.0,
+    5.0
+   ],
+   "cau": 8.0,
+   "rip": 11.5,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "발렌시아 오렌지",
+    "Valencian oranges"
+   ],
+   "si": 0,
+   "im": "orange",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메르카도나 마트가 보케리아의 반값.",
+    "Fruit: Mercadona is half of La Boqueria."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "barcelona-icecream",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "젤라토 1스쿱",
+    "Gelato, 1 scoop"
+   ],
+   "s": [
+    "젤라테리아",
+    "Gelateria"
+   ],
+   "f": [
+    3.0,
+    5.0
+   ],
+   "cau": 8.0,
+   "rip": 11.5,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "2스쿱이 가성비",
+    "Two scoops is better value"
+   ],
+   "si": 0,
+   "im": "gelato",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메르카도나 마트가 보케리아의 반값.",
+    "Fruit: Mercadona is half of La Boqueria."
+   ],
+   "v4": 1,
    "ph": []
   },
   {
@@ -2909,7 +2837,7 @@
   {
    "id": "barcelona-c014",
    "c": "dining",
-   "ic": "food",
+   "ic": "coffee",
    "n": [
     "오르차타",
     "Horchata"
@@ -2933,7 +2861,6 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "tshirt",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -3083,7 +3010,6 @@
     "Camp Nou store"
    ],
    "si": 0,
-   "im": "tshirt",
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -3164,43 +3090,6 @@
     "Tourist massage €70+, neighbourhood €50. Beach massage at €20 is unlicensed — skip it."
    ],
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "barcelona-ceramic",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "세라믹 그릇",
-    "Ceramic bowl"
-   ],
-   "s": [
-    "공예점",
-    "Craft shop"
-   ],
-   "f": [
-    15.0,
-    40.0
-   ],
-   "cau": 62.0,
-   "rip": 92.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "깨지기 쉬움",
-    "Fragile"
-   ],
-   "si": 0,
-   "im": "gift",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "고딕지구 상점·산트 안토니 시장이 정찰.",
-    "Gothic Quarter shops and Sant Antoni market are fixed price."
-   ],
-   "v4": 1,
    "ph": []
   },
   {
@@ -3790,43 +3679,6 @@
    "ph": []
   },
   {
-   "id": "barcelona-c030",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "자석 기념품",
-    "Fridge magnet"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    4.0,
-    8.0
-   ],
-   "cau": 12.5,
-   "rip": 18.5,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "magnet",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "람블라스 노점은 2배. 고딕지구 상점·산트 안토니 시장이 정찰. 에스파드리유는 라 마누엘 등 전문점이 20~35유로.",
-    "Ramblas stalls double it; Gothic Quarter shops and Sant Antoni market are fixed. Espadrilles at specialists like La Manual run €20–35."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "barcelona-c031",
    "c": "gift",
    "ic": "gift",
@@ -4221,7 +4073,6 @@
     "No tours on match days"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -4258,7 +4109,6 @@
     "The viewpoint is free"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -4295,7 +4145,6 @@
     "The rooftop is the highlight"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -4621,7 +4470,6 @@
     "Free Thursday evenings"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -5044,5 +4892,15 @@
    "람블라스 소매치기, 파에야 최소 2인, 테라스 요금. 가방은 앞으로.",
    "Las Ramblas pickpockets, paella minimums for two, terrace charges. Wear your bag in front."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "emergency",
+   "n": "112",
+   "t": [
+    "통합 긴급",
+    "Emergency"
+   ]
+  }
+ ]
 }

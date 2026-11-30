@@ -21,10 +21,10 @@
   "Airport taxis are a fixed €56 (right bank) or €65 (left bank) — more is overcharging."
  ],
  "safety": {
-  "level": "양호",
+  "level": "보통",
   "note": [
-   "메트로 문 닫힐 때 폰·지갑이 가장 많이 사라진다.",
-   "Phones and wallets vanish when metro doors close."
+   "메트로 문 닫힐 때 폰·지갑이 가장 많이 사라진다. 일반 치안은 나쁘지 않지만 메트로·관광지 소매치기가 많습니다.",
+   "Phones and wallets vanish when metro doors close. General safety is fine; metro and sight pickpocketing is common."
   ],
   "methods": [
    {
@@ -280,81 +280,6 @@
    ]
   },
   {
-   "id": "paris-c051",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "공항 택시",
-    "Airport taxi"
-   ],
-   "s": [
-    "공항",
-    "Airport"
-   ],
-   "f": [
-    55.0,
-    75.0
-   ],
-   "cau": 116.0,
-   "rip": 172.5,
-   "tg": [
-    "편도",
-    "One way"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "CDG→시내 RER B 11.8유로, 버스 16유로, 택시 정찰 56~65유로. 나비고 이지 1일 12유로.",
-    "CDG to town: RER B €11.8, bus €16, fixed taxi €56–65. A Navigo Easy day pass is €12."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "paris-par-cdgtaxi",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "CDG→시내 정액 택시",
-    "CDG fixed taxi"
-   ],
-   "s": [
-    "우안 €56 / 좌안 €65",
-    "Right bank €56 / left €65"
-   ],
-   "f": [
-    56.0,
-    65.0
-   ],
-   "cau": 101.0,
-   "rip": 149.5,
-   "tg": [
-    "정찰제",
-    "Fixed"
-   ],
-   "tp": [
-    "짐 추가비 요구는 거절",
-    "Refuse luggage surcharges"
-   ],
-   "ph": [
-    "meter"
-   ],
-   "si": 0,
-   "im": "taxi",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "CDG→시내 RER B 11.8유로, 버스 16유로, 택시 정찰 56~65유로. 나비고 이지 1일 12유로.",
-    "CDG to town: RER B €11.8, bus €16, fixed taxi €56–65. A Navigo Easy day pass is €12."
-   ],
-   "v4": 1
-  },
-  {
    "id": "paris-par-orlytaxi",
    "c": "taxi",
    "ic": "taxi",
@@ -536,42 +461,6 @@
    "std": 1
   },
   {
-   "id": "paris-daypass",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "교통 1일권",
-    "Transit day pass"
-   ],
-   "s": [
-    "1일 무제한",
-    "Unlimited 1 day"
-   ],
-   "f": [
-    8.65,
-    20
-   ],
-   "cau": 30.0,
-   "rip": 38.0,
-   "tg": [
-    "3회 이상이면 이득",
-    "Worth it at 3+ rides"
-   ],
-   "tp": [
-    "1일 3회 이상 타면 이득.",
-    "Buy it if you ride three times or more."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "CDG→시내 RER B 11.8유로, 버스 16유로, 택시 정찰 56~65유로. 나비고 이지 1일 12유로.",
-    "CDG to town: RER B €11.8, bus €16, fixed taxi €56–65. A Navigo Easy day pass is €12."
-   ],
-   "std": 1,
-   "ph": []
-  },
-  {
    "id": "paris-short2",
    "c": "taxi",
    "ic": "taxi",
@@ -604,42 +493,6 @@
    "ng": 0,
    "fixed": 0,
    "std": 1
-  },
-  {
-   "id": "paris-airbus",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "공항버스·공항철도 1인",
-    "Airport bus or train, per person"
-   ],
-   "s": [
-    "공항 → 시내",
-    "Airport → city"
-   ],
-   "f": [
-    11,
-    14
-   ],
-   "cau": 22.4,
-   "rip": 29.4,
-   "tg": [
-    "고정 요금",
-    "Fixed fare"
-   ],
-   "tp": [
-    "공식 매표소·기계에서 산다.",
-    "Buy at the official counter or machine."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "CDG→시내 RER B 11.8유로, 버스 16유로, 택시 정찰 56~65유로. 나비고 이지 1일 12유로.",
-    "CDG to town: RER B €11.8, bus €16, fixed taxi €56–65. A Navigo Easy day pass is €12."
-   ],
-   "std": 1,
-   "ph": []
   },
   {
    "id": "paris-c049",
@@ -739,42 +592,6 @@
    "ng": 0,
    "fixed": 0,
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "paris-transit",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "지하철·버스 1회",
-    "Metro or bus, one ride"
-   ],
-   "s": [
-    "교통카드 기준",
-    "With transit card"
-   ],
-   "f": [
-    2.5,
-    2.5
-   ],
-   "cau": 2.5,
-   "rip": 2.5,
-   "tg": [
-    "교통카드",
-    "Transit card"
-   ],
-   "tp": [
-    "현금 승차는 더 비싸다.",
-    "Cash fares cost more."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 1,
-   "wt": [
-    "CDG→시내 RER B 11.8유로, 버스 16유로, 택시 정찰 56~65유로. 나비고 이지 1일 12유로.",
-    "CDG to town: RER B €11.8, bus €16, fixed taxi €56–65. A Navigo Easy day pass is €12."
-   ],
-   "std": 1,
    "ph": []
   },
   {
@@ -921,119 +738,6 @@
    "ph": []
   },
   {
-   "id": "paris-c006",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "갈레트",
-    "Galette"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    8.0,
-    14.0
-   ],
-   "cau": 21.5,
-   "rip": 32.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 모노프리·프랑프리, 시장(알리그르)이 신선합니다.",
-    "Fruit: Monoprix or Franprix; Aligre market is freshest."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "paris-c018",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "케밥",
-    "Kebab"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    8.0,
-    12.0
-   ],
-   "cau": 18.5,
-   "rip": 27.5,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "rice",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 모노프리·프랑프리, 시장(알리그르)이 신선합니다.",
-    "Fruit: Monoprix or Franprix; Aligre market is freshest."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "paris-crepe",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "크레페",
-    "Crepe"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    5.0,
-    9.0
-   ],
-   "cau": 14.0,
-   "rip": 20.5,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "설탕·레몬이 기본",
-    "Sugar and lemon is the classic"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 모노프리·프랑프리, 시장(알리그르)이 신선합니다.",
-    "Fruit: Monoprix or Franprix; Aligre market is freshest."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "paris-strawberry",
    "c": "fruit",
    "ic": "fruit",
@@ -1061,44 +765,6 @@
    ],
    "si": 0,
    "im": "strawberry",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 모노프리·프랑프리, 시장(알리그르)이 신선합니다.",
-    "Fruit: Monoprix or Franprix; Aligre market is freshest."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "paris-waffle",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "와플",
-    "Waffle"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    5.0,
-    8.0
-   ],
-   "cau": 12.5,
-   "rip": 18.5,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "샤ntilly 추가",
-    "Add whipped cream"
-   ],
-   "si": 0,
-   "im": "icecream",
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -1204,8 +870,8 @@
    "cau": 11.0,
    "rip": 16.0,
    "tg": [
-    "1kg 기준",
-    "Per kg"
+    "100g",
+    "Per 100 g"
    ],
    "tp": [
     "숙성도 물어보기",
@@ -1360,8 +1026,8 @@
     "Each"
    ],
    "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
+    "정찰제 — 가격표 그대로",
+    "Fixed price — as listed"
    ],
    "si": 0,
    "vl": "street",
@@ -1713,43 +1379,6 @@
    "ph": []
   },
   {
-   "id": "par-baguette",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "바게트 트라디숑",
-    "Baguette tradition"
-   ],
-   "s": [
-    "1개",
-    "Each"
-   ],
-   "f": [
-    1.1,
-    1.5
-   ],
-   "cau": 2,
-   "rip": 3,
-   "tg": [
-    "€1.1~1.5",
-    "€1.1–1.5"
-   ],
-   "tp": [
-    "빵집 정가 1.2~1.4",
-    "Bakery 1.2–1.4"
-   ],
-   "si": 2,
-   "im": "baguette",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "동네 제과점(불랑제리)이 관광지보다 30% 쌉니다. 바게트 1.2~1.5유로, 관광지 3유로. 마카롱은 피에르 에르메 2.5유로.",
-    "Neighbourhood boulangeries run 30% under tourist spots: baguette €1.2–1.5 versus €3; Pierre Hermé macarons €2.5."
-   ],
-   "ph": []
-  },
-  {
    "id": "paris-bistrolunch",
    "c": "dining",
    "ic": "food",
@@ -1772,7 +1401,7 @@
     "Per person"
    ],
    "tp": [
-    "플라t 뒤 주르 세트",
+    "플라 뒤 주르 세트",
     "Plat du jour set"
    ],
    "si": 0,
@@ -1851,7 +1480,6 @@
     "Fries included"
    ],
    "si": 0,
-   "im": "seafood",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -2312,38 +1940,38 @@
    "ph": []
   },
   {
-   "id": "paris-c013",
+   "id": "paris-c006",
    "c": "dining",
    "ic": "food",
    "n": [
-    "양파 수프",
-    "French onion soup"
+    "갈레트",
+    "Galette"
    ],
    "s": [
-    "로컬 식당",
-    "Local restaurant"
+    "길거리·노점",
+    "Street stall"
    ],
    "f": [
-    10.0,
-    16.0
+    8.0,
+    14.0
    ],
-   "cau": 25.0,
-   "rip": 37.0,
+   "cau": 21.5,
+   "rip": 32.0,
    "tg": [
-    "1인분",
-    "Per person"
+    "1개",
+    "Each"
    ],
    "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
+    "정찰제 — 가격표 그대로",
+    "Fixed price — as listed"
    ],
    "si": 0,
-   "vl": "local",
-   "ng": 0,
+   "vl": "street",
+   "ng": 1,
    "fixed": 0,
    "wt": [
-    "점심 '포뮬(코스)'가 저녁보다 30~40% 쌉니다. 관광지(샹젤리제)는 2배 — 11구·20구 비스토가 가성비.",
-    "The lunch formule is 30–40% under dinner; Champs-Élysées doubles it. Bistros in the 11th and 20th are the value pick."
+    "과일은 모노프리·프랑프리, 시장(알리그르)이 신선합니다.",
+    "Fruit: Monoprix or Franprix; Aligre market is freshest."
    ],
    "v5": 1,
    "ph": []
@@ -2367,8 +1995,8 @@
    "cau": 21.5,
    "rip": 32.0,
    "tg": [
-    "1잔",
-    "Per cup"
+    "1개",
+    "Each"
    ],
    "tp": [
     "메뉴판·현지 표준가",
@@ -2381,6 +2009,44 @@
    "wt": [
     "점심 포뮬 코스가 저녁보다 30~40% 쌉니다.",
     "The lunch formule is 30–40% under dinner."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "paris-c018",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "케밥",
+    "Kebab"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    8.0,
+    12.0
+   ],
+   "cau": 18.5,
+   "rip": 27.5,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "정찰제 — 가격표 그대로",
+    "Fixed price — as listed"
+   ],
+   "si": 0,
+   "im": "rice",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 모노프리·프랑프리, 시장(알리그르)이 신선합니다.",
+    "Fruit: Monoprix or Franprix; Aligre market is freshest."
    ],
    "v5": 1,
    "ph": []
@@ -2524,7 +2190,6 @@
     "Dessert is separate"
    ],
    "si": 0,
-   "im": "icecream",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -2608,6 +2273,80 @@
     "The lunch formule is 30–40% under dinner."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "paris-crepe",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "크레페",
+    "Crepe"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    5.0,
+    9.0
+   ],
+   "cau": 14.0,
+   "rip": 20.5,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "설탕·레몬이 기본",
+    "Sugar and lemon is the classic"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 모노프리·프랑프리, 시장(알리그르)이 신선합니다.",
+    "Fruit: Monoprix or Franprix; Aligre market is freshest."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "paris-waffle",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "와플",
+    "Waffle"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    5.0,
+    8.0
+   ],
+   "cau": 12.5,
+   "rip": 18.5,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "샹티이 크림 추가",
+    "Add whipped cream"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 모노프리·프랑프리, 시장(알리그르)이 신선합니다.",
+    "Fruit: Monoprix or Franprix; Aligre market is freshest."
+   ],
+   "v4": 1,
    "ph": []
   },
   {
@@ -2726,44 +2465,6 @@
     "바 값의 3~4배",
     "3–4× the bar price"
    ]
-  },
-  {
-   "id": "paris-cafecreme",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "카페 크레임",
-    "Cafe creme"
-   ],
-   "s": [
-    "카페",
-    "Cafe"
-   ],
-   "f": [
-    4.0,
-    6.0
-   ],
-   "cau": 9.5,
-   "rip": 14.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "테라스 자리 추가 요금 없음",
-    "Terrace seats cost no extra"
-   ],
-   "si": 0,
-   "im": "coffee",
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "에스프레소 바 1.5~2.5유로, 테라스 자리 4~6유로. 서서 마시면 30% 쌉니다.",
-    "Espresso at the bar €1.5–2.5, terrace table €4–6 — standing at the counter saves 30%."
-   ],
-   "v4": 1,
-   "ph": []
   },
   {
    "id": "paris-c022",
@@ -2909,7 +2610,6 @@
     "Standing is cheaper than the terrace"
    ],
    "si": 0,
-   "im": "coffee",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -3178,43 +2878,6 @@
    "ph": []
   },
   {
-   "id": "paris-macaronbox",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "마카롱 6개 박스",
-    "Macarons, box of 6"
-   ],
-   "s": [
-    "제과점",
-    "Patisserie"
-   ],
-   "f": [
-    18.0,
-    30.0
-   ],
-   "cau": 46.5,
-   "rip": 69.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "기내 반입 가능",
-    "Cabin-safe"
-   ],
-   "si": 0,
-   "im": "macaron",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "동네 제과점(불랑제리)이 관광지보다 30% 쌉니다. 바게트 1.2~1.5유로, 관광지 3유로. 마카롱은 피에르 에르메 2.5유로.",
-    "Neighbourhood boulangeries run 30% under tourist spots: baguette €1.2–1.5 versus €3; Pierre Hermé macarons €2.5."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "paris-cheeseset",
    "c": "gift",
    "ic": "gift",
@@ -3247,43 +2910,6 @@
    "wt": [
     "마트(모노프리·프랑프리)가 시장보다 20~30% 쌉니다. 라파예트 식품관은 2배. 치즈는 모노프리 냉장 코너가 무난.",
     "Supermarkets (Monoprix, Franprix) are 20–30% under markets; Galeries Lafayette food hall is double. Monoprix's chilled cheese is reliable."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "paris-totebag",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "에코백",
-    "Tote bag"
-   ],
-   "s": [
-    "기념품점",
-    "Souvenir shop"
-   ],
-   "f": [
-    15.0,
-    30.0
-   ],
-   "cau": 46.5,
-   "rip": 69.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "박물관 숍이 예쁘다",
-    "Museum shops have the best ones"
-   ],
-   "si": 0,
-   "im": "bag",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "박물관 샵이 정찰·품질 좋음, 에펠 노점은 1~3유로.",
-    "Museum shops are fixed and better made; Eiffel stalls €1–3."
    ],
    "v4": 1,
    "ph": []
@@ -3734,43 +3360,6 @@
    "ph": []
   },
   {
-   "id": "paris-c038",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "자석 기념품",
-    "Fridge magnet"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    4.0,
-    8.0
-   ],
-   "cau": 12.5,
-   "rip": 18.5,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "magnet",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "에펠탑 아래 노점이 가장 싸지만(1~3유로) 질은 낮음. 박물관 샵은 정찰·품질 좋음. 공항 2배.",
-    "Stalls under the Eiffel Tower are cheapest (€1–3) but poor quality; museum shops are fixed-price and better. Airport 2×."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "paris-postcard",
    "c": "gift",
    "ic": "gift",
@@ -3834,7 +3423,6 @@
     "Sightseeing premium, up to 2x"
    ],
    "si": 0,
-   "im": "water",
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -3907,7 +3495,6 @@
     "Pick date and park"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 0,
    "wt": [
@@ -4057,7 +3644,6 @@
     "Check the RER C return is included"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 0,
    "wt": [
@@ -4076,8 +3662,8 @@
     "Louvre"
    ],
    "s": [
-    "비EU 성인",
-    "Non-EU adult"
+    "비EU 성인 32유로",
+    "€32 for non-EU adults"
    ],
    "f": [
     22,
@@ -4147,8 +3733,8 @@
    "c": "ticket",
    "ic": "ticket",
    "n": [
-    "에펠탑 전망대",
-    "Eiffel Tower lift"
+    "에펠탑 2층 전망대",
+    "Eiffel Tower 2nd floor"
    ],
    "s": [
     "관광지",
@@ -4174,43 +3760,6 @@
    "wt": [
     "에펠탑 아래 노점이 가장 싸지만(1~3유로) 질은 낮음. 박물관 샵은 정찰·품질 좋음. 공항 2배.",
     "Stalls under the Eiffel Tower are cheapest (€1–3) but poor quality; museum shops are fixed-price and better. Airport 2×."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "paris-c053",
-   "c": "ticket",
-   "ic": "gem",
-   "n": [
-    "루브르 박물관",
-    "Louvre entry"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    22.0,
-    22.0
-   ],
-   "cau": 22.0,
-   "rip": 22.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "im": "water",
-   "ng": 0,
-   "fixed": 1,
-   "wt": [
-    "루브르 22유로, 오르세 16유로 — 공식 사이트 사전 예약 필수(현장 매표 줄 1시간+). 베르사유 RER 포함 32유로.",
-    "Louvre €22, Orsay €16 — book on the official site (gate queues run an hour). Versailles including RER is €32."
    ],
    "v5": 1,
    "ph": []
@@ -4351,7 +3900,6 @@
     "Check renovation closures"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -4519,8 +4067,8 @@
      "Airport to city"
     ],
     "b": [
-     "CDG RER B 13유로(50분), 오를리버스 11.5유로. 택시 정액 55~75유로",
-     "CDG RER B €13 (50 min), Orlybus €11.5, taxi flat €55–75"
+     "CDG RER B 13유로(50분), 오를리버스 11.5유로. 택시 정액 56~65유로(우안 56·좌안 65)",
+     "CDG RER B €13 (50 min), Orlybus €11.5, taxi flat €56–65 (right bank 56 / left bank 65)"
     ]
    },
    {
@@ -4598,12 +4146,12 @@
   ],
   "arrive": [
    [
-    "CDG: RER B 11.8유로(35분, 04:50~23:50) → 샤틀레. 로아시버스 16유로, 택시 정찰 56~65유로.",
-    "CDG: RER B €11.8 (35 min, 04:50–23:50) to Châtelet; Roissybus €16; fixed taxi €56–65."
+    "CDG: RER B 13유로(35분, 04:50~23:50) → 샤틀레. 로아시버스 16유로, 택시 정찰 56~65유로.",
+    "CDG: RER B €13 (35 min, 04:50–23:50) to Châtelet; Roissybus €16; fixed taxi €56–65."
    ],
    [
-    "오를리: 오를리버스 14.5유로(35분), 트램 T7. 심야는 누아틸리엔 버스 N31·N131.",
-    "Orly: Orlybus €14.5 (35 min) or tram T7; at night use Noctilien N31/N131."
+    "오를리: 오를리버스 11.5유로(35분), 트램 T7. 심야는 누아틸리엔 버스 N31·N131.",
+    "Orly: Orlybus €11.5 (35 min) or tram T7; at night use Noctilien N31/N131."
    ],
    [
     "eSIM 또는 공항 SIM(20~40유로). 나비고 이지 1일 12유로, 5일 30유로.",
@@ -4638,8 +4186,8 @@
     "Trocadéro is the free head-on Eiffel view; the tower lights up an hour after sunset (21:00–23:00 in summer)."
    ],
    [
-    "몽마르트르 사크레쾨르 계단은 무료, 아침 8시 전이 한산. 뮤지엄패스 22유로는 5곳 이상이면 이득.",
-    "Montmartre's Sacré-Cœur steps are free and quiet before 08:00; the Museum Pass at €22 pays off from five sights."
+    "몽마르트르 사크레쾨르 계단은 무료, 아침 8시 전이 한산. 뮤지엄패스는 루브르 22·오르세 16유로를 묶으면 3곳부터 이득(가격은 공식 사이트 확인).",
+    "Montmartre's Sacré-Cœur steps are free and quiet before 08:00; the Museum Pass pays off from three sights once you add the Louvre (€22) and Orsay (€16)."
    ],
    [
     "센강 야경은 퐁 데 자르 또는 알렉상드르 3세 다리 — 무료, 21시 이후.",
@@ -4681,8 +4229,8 @@
  },
  "guide": {
   "air": [
-   "CDG: RER B €11.80(35분). 오를리: Orlybus €11.50 또는 트램 T7.",
-   "CDG: RER B €11.80 (35 min). Orly: Orlybus €11.50 or tram T7."
+   "CDG: RER B €13.00(35분). 오를리: Orlybus €11.50 또는 트램 T7.",
+   "CDG: RER B €13.00 (35 min). Orly: Orlybus €11.50 or tram T7."
   ],
   "tip": [
    "서비스 15% 포함. 팁은 €1–2 또는 잔돈.",
@@ -4700,5 +4248,31 @@
    "테라스석 추가 요금, 지하철 소매치기, 관광지 물 €5. 메뉴 가격표 먼저 확인.",
    "Terrace surcharges, metro pickpockets, €5 water at sights. Read the price board first."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "emergency",
+   "n": "112",
+   "t": [
+    "통합 긴급",
+    "Emergency"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "15",
+   "t": [
+    "응급 의료(SAMU)",
+    "Medical (SAMU)"
+   ]
+  },
+  {
+   "k": "police",
+   "n": "17",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  }
+ ]
 }

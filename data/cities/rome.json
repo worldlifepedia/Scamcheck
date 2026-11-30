@@ -21,10 +21,10 @@
   "Standing €1.20, seated €4 — same coffee"
  ],
  "safety": {
-  "level": "양호",
+  "level": "보통",
   "note": [
-   "이탈리아 소매치기 1위 도시. 테르미니와 64번 버스가 작전 지역.",
-   "Italy's pickpocket capital. Termini and bus 64 are hotspots."
+   "이탈리아 소매치기 1위 도시. 테르미니와 64번 버스가 작전 지역. 일반 치안은 크게 나쁘지 않지만 관광지 소매치기가 매우 많습니다.",
+   "Italy's pickpocket capital. Termini and bus 64 are hotspots. General safety is fine, but pickpocketing around sights is very common."
   ],
   "methods": [
    {
@@ -311,30 +311,30 @@
    "ph": []
   },
   {
-   "id": "rome-c042",
+   "id": "rom-ciampino",
    "c": "taxi",
    "ic": "taxi",
    "n": [
-    "공항 택시",
-    "Airport taxi"
+    "차암피노 → 테르미니 택시",
+    "Ciampino → Termini taxi"
    ],
    "s": [
-    "공항",
-    "Airport"
+    "버스 1인",
+    "Bus per person"
    ],
    "f": [
-    50.0,
-    60.0
+    40,
+    40
    ],
-   "cau": 93.0,
-   "rip": 138.0,
+   "cau": 40,
+   "rip": 40,
    "tg": [
-    "편도",
-    "One way"
+    "정액 €40",
+    "€40 fixed"
    ],
    "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
+    "택시 정액 €31",
+    "Taxi fixed €31"
    ],
    "si": 0,
    "ng": 1,
@@ -343,47 +343,7 @@
     "피우미치노→테르미니 레오나르도 익스프레스 14유로(32분), 공항버스 7유로. 시내 100분권 1.5유로.",
     "Fiumicino to Termini: Leonardo Express €14 (32 min), airport bus €7. A 100-minute city ticket is €1.5."
    ],
-   "v5": 1,
    "ph": []
-  },
-  {
-   "id": "rome-rome-airtaxi",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "공항→시내 정액 택시",
-    "Airport fixed taxi"
-   ],
-   "s": [
-    "시내까지",
-    "To the centre"
-   ],
-   "f": [
-    55.0,
-    55.0
-   ],
-   "cau": 55.0,
-   "rip": 55.0,
-   "tg": [
-    "정찰제",
-    "Fixed"
-   ],
-   "tp": [
-    "표시된 정액, 추가 요금 거절",
-    "Fixed fare posted — refuse extras"
-   ],
-   "ph": [
-    "meter"
-   ],
-   "si": 0,
-   "im": "taxi",
-   "ng": 0,
-   "fixed": 1,
-   "wt": [
-    "피우미치노→테르미니 레오나르도 익스프레스 14유로(32분), 공항버스 7유로. 시내 100분권 1.5유로.",
-    "Fiumicino to Termini: Leonardo Express €14 (32 min), airport bus €7. A 100-minute city ticket is €1.5."
-   ],
-   "v4": 1
   },
   {
    "id": "rome-app5",
@@ -630,41 +590,6 @@
    "ph": []
   },
   {
-   "id": "rom-ciampino",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "차암피노 → 테르미니 택시",
-    "Ciampino → Termini taxi"
-   ],
-   "s": [
-    "버스 1인",
-    "Bus per person"
-   ],
-   "f": [
-    7,
-    10
-   ],
-   "cau": 15,
-   "rip": 22,
-   "tg": [
-    "€7~10",
-    "€7–10"
-   ],
-   "tp": [
-    "택시 정액 €31",
-    "Taxi fixed €31"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "피우미치노→테르미니 레오나르도 익스프레스 14유로(32분), 공항버스 7유로. 시내 100분권 1.5유로.",
-    "Fiumicino to Termini: Leonardo Express €14 (32 min), airport bus €7. A 100-minute city ticket is €1.5."
-   ],
-   "ph": []
-  },
-  {
    "id": "rome-daypass",
    "c": "taxi",
    "ic": "taxi",
@@ -678,13 +603,13 @@
    ],
    "f": [
     7,
-    8
+    7
    ],
-   "cau": 12.0,
-   "rip": 15.2,
+   "cau": 7,
+   "rip": 7,
    "tg": [
-    "3회 이상이면 이득",
-    "Worth it at 3+ rides"
+    "24시간권",
+    "24-hour ticket"
    ],
    "tp": [
     "1일 3회 이상 타면 이득.",
@@ -737,42 +662,6 @@
    "ph": []
   },
   {
-   "id": "rome-transit",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "지하철·버스 1회",
-    "Metro or bus, one ride"
-   ],
-   "s": [
-    "교통카드 기준",
-    "With transit card"
-   ],
-   "f": [
-    1.5,
-    2
-   ],
-   "cau": 3.6,
-   "rip": 4.8,
-   "tg": [
-    "교통카드",
-    "Transit card"
-   ],
-   "tp": [
-    "현금 승차는 더 비싸다.",
-    "Cash fares cost more."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "피우미치노→테르미니 레오나르도 익스프레스 14유로(32분), 공항버스 7유로. 시내 100분권 1.5유로.",
-    "Fiumicino to Termini: Leonardo Express €14 (32 min), airport bus €7. A 100-minute city ticket is €1.5."
-   ],
-   "std": 1,
-   "ph": []
-  },
-  {
    "id": "rome-rome-atac",
    "c": "taxi",
    "ic": "taxi",
@@ -810,80 +699,380 @@
    "ph": []
   },
   {
-   "id": "rome-c037",
-   "c": "taxi",
-   "ic": "train",
+   "id": "rome-c022",
+   "c": "fruit",
+   "ic": "food",
    "n": [
-    "메트로 1회",
-    "Metro single"
+    "올리브 500g",
+    "Olives, 500 g"
    ],
    "s": [
-    "대중교통",
-    "Public transport"
+    "재래시장",
+    "Local market"
    ],
    "f": [
-    1.5,
-    1.5
+    5.0,
+    10.0
    ],
-   "cau": 1.5,
-   "rip": 1.5,
+   "cau": 15.5,
+   "rip": 23.0,
    "tg": [
-    "1회",
-    "One ride"
+    "500g",
+    "Per 500 g"
    ],
    "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
    ],
    "si": 0,
-   "ng": 0,
-   "fixed": 1,
+   "im": "olive",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
    "wt": [
-    "피우미치노→테르미니 레오나르도 익스프레스 14유로(32분), 공항버스 7유로. 시내 100분권 1.5유로.",
-    "Fiumicino to Termini: Leonardo Express €14 (32 min), airport bus €7. A 100-minute city ticket is €1.5."
+    "과일은 코프(Coop)·코나드(Conad) 슈퍼, 캄포 데 피오리는 관광가.",
+    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
    ],
    "v5": 1,
    "ph": []
   },
   {
-   "id": "rome-c039",
-   "c": "taxi",
-   "ic": "bus",
+   "id": "rome-c063",
+   "c": "fruit",
+   "ic": "food",
    "n": [
-    "시내버스",
-    "City bus"
+    "살루미 100g",
+    "Salumi, 100 g"
    ],
    "s": [
-    "대중교통",
-    "Public transport"
+    "재래시장",
+    "Local market"
    ],
    "f": [
-    1.5,
-    1.5
+    5.0,
+    10.0
    ],
-   "cau": 1.5,
-   "rip": 1.5,
+   "cau": 15.5,
+   "rip": 23.0,
    "tg": [
-    "1회",
-    "One ride"
+    "100g",
+    "Per 100 g"
    ],
    "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
    ],
    "si": 0,
-   "ng": 0,
-   "fixed": 1,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
    "wt": [
-    "피우미치노→테르미니 레오나르도 익스프레스 14유로(32분), 공항버스 7유로. 시내 100분권 1.5유로.",
-    "Fiumicino to Termini: Leonardo Express €14 (32 min), airport bus €7. A 100-minute city ticket is €1.5."
+    "과일은 코프(Coop)·코나드(Conad) 슈퍼, 캄포 데 피오리는 관광가.",
+    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "rome-c064",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "호박꽃 5개",
+    "Zucchini flowers, 5"
+   ],
+   "s": [
+    "재래시장",
+    "Local market"
+   ],
+   "f": [
+    5.0,
+    9.0
+   ],
+   "cau": 14.0,
+   "rip": 20.5,
+   "tg": [
+    "5개",
+    "5 pcs"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 코프(Coop)·코나드(Conad) 슈퍼, 캄포 데 피오리는 관광가.",
+    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "rome-c061",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "페코리노 100g",
+    "Pecorino, 100 g"
+   ],
+   "s": [
+    "재래시장",
+    "Local market"
+   ],
+   "f": [
+    4.0,
+    8.0
+   ],
+   "cau": 12.5,
+   "rip": 18.5,
+   "tg": [
+    "100g",
+    "Per 100 g"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 코프(Coop)·코나드(Conad) 슈퍼, 캄포 데 피오리는 관광가.",
+    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "rome-c025",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "아티초크 3개",
+    "Artichokes, 3"
+   ],
+   "s": [
+    "재래시장",
+    "Local market"
+   ],
+   "f": [
+    3.0,
+    6.0
+   ],
+   "cau": 9.5,
+   "rip": 14.0,
+   "tg": [
+    "3개",
+    "3 pcs"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 코프(Coop)·코나드(Conad) 슈퍼, 캄포 데 피오리는 관광가.",
+    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "rome-c062",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "모차렐라 100g",
+    "Buffalo mozzarella, 100 g"
+   ],
+   "s": [
+    "재래시장",
+    "Local market"
+   ],
+   "f": [
+    3.0,
+    6.0
+   ],
+   "cau": 9.5,
+   "rip": 14.0,
+   "tg": [
+    "100g",
+    "Per 100 g"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 코프(Coop)·코나드(Conad) 슈퍼, 캄포 데 피오리는 관광가.",
+    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "rome-c024",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "복숭아 1kg",
+    "Peaches, 1 kg"
+   ],
+   "s": [
+    "재래시장",
+    "Local market"
+   ],
+   "f": [
+    3.0,
+    5.0
+   ],
+   "cau": 8.0,
+   "rip": 11.5,
+   "tg": [
+    "1kg",
+    "Per kg"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "peach",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 코프(Coop)·코나드(Conad) 슈퍼, 캄포 데 피오리는 관광가.",
+    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "rome-c057",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "타라리 1봉",
+    "Taralli"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    3.0,
+    5.0
+   ],
+   "cau": 8.0,
+   "rip": 11.5,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 코프(Coop)·코나드(Conad) 슈퍼, 캄포 데 피오리는 관광가.",
+    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "rome-c065",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "레몬 1kg",
+    "Italian lemons, 1 kg"
+   ],
+   "s": [
+    "재래시장",
+    "Local market"
+   ],
+   "f": [
+    3.0,
+    5.0
+   ],
+   "cau": 8.0,
+   "rip": 11.5,
+   "tg": [
+    "1kg",
+    "Per kg"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 코프(Coop)·코나드(Conad) 슈퍼, 캄포 데 피오리는 관광가.",
+    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "rome-c023",
+   "c": "fruit",
+   "ic": "food",
+   "n": [
+    "토마토 1kg",
+    "Tomatoes, 1 kg"
+   ],
+   "s": [
+    "재래시장",
+    "Local market"
+   ],
+   "f": [
+    2.0,
+    4.0
+   ],
+   "cau": 6.0,
+   "rip": 9.0,
+   "tg": [
+    "1kg",
+    "Per kg"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 코프(Coop)·코나드(Conad) 슈퍼, 캄포 데 피오리는 관광가.",
+    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
    ],
    "v5": 1,
    "ph": []
   },
   {
    "id": "rom-espresso",
-   "c": "fruit",
+   "c": "dining",
    "ic": "food",
    "n": [
     "에스프레소",
@@ -924,673 +1113,6 @@
    ]
   },
   {
-   "id": "rome-c022",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "올리브 500g",
-    "Olives, 500 g"
-   ],
-   "s": [
-    "재래시장",
-    "Local market"
-   ],
-   "f": [
-    5.0,
-    10.0
-   ],
-   "cau": 15.5,
-   "rip": 23.0,
-   "tg": [
-    "500g",
-    "Per 500 g"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "olive",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 코프·콘ad 슈퍼, 캄포 데 피오리는 관광가.",
-    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "rome-c059",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "파니노",
-    "Panino"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    6.0,
-    10.0
-   ],
-   "cau": 15.5,
-   "rip": 23.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 코프·콘ad 슈퍼, 캄포 데 피오리는 관광가.",
-    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "rome-c063",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "살루미 100g",
-    "Salumi, 100 g"
-   ],
-   "s": [
-    "재래시장",
-    "Local market"
-   ],
-   "f": [
-    5.0,
-    10.0
-   ],
-   "cau": 15.5,
-   "rip": 23.0,
-   "tg": [
-    "100g",
-    "Per 100 g"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 코프·콘ad 슈퍼, 캄포 데 피오리는 관광가.",
-    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "rome-c007",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "카르치오피 프리티",
-    "Fried artichoke"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    5.0,
-    9.0
-   ],
-   "cau": 14.0,
-   "rip": 20.5,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 코프·콘ad 슈퍼, 캄포 데 피오리는 관광가.",
-    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "rome-c064",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "호박꽃 5개",
-    "Zucchini flowers, 5"
-   ],
-   "s": [
-    "재래시장",
-    "Local market"
-   ],
-   "f": [
-    5.0,
-    9.0
-   ],
-   "cau": 14.0,
-   "rip": 20.5,
-   "tg": [
-    "5개",
-    "5 pcs"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 코프·콘ad 슈퍼, 캄포 데 피오리는 관광가.",
-    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "rome-c060",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "로마노 피자 조각",
-    "Pizza romana slice"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    4.0,
-    8.0
-   ],
-   "cau": 12.5,
-   "rip": 18.5,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "관광지(콜로세오 앞) 15~20유로, 트라스테베레 10~13유로. 코페르토(자릿세) 2~3유로 별도 — 메뉴에 적혀 있습니다.",
-    "Colosseum-area pasta is €15–20; Trastevere €10–13. Coperto (cover charge) of €2–3 is separate and should be on the menu."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "rome-c061",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "페코리노 100g",
-    "Pecorino, 100 g"
-   ],
-   "s": [
-    "재래시장",
-    "Local market"
-   ],
-   "f": [
-    4.0,
-    8.0
-   ],
-   "cau": 12.5,
-   "rip": 18.5,
-   "tg": [
-    "100g",
-    "Per 100 g"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 코프·콘ad 슈퍼, 캄포 데 피오리는 관광가.",
-    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "rome-c058",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "포카치아 조각",
-    "Focaccia slice"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    4.0,
-    7.0
-   ],
-   "cau": 11.0,
-   "rip": 16.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 코프·콘ad 슈퍼, 캄포 데 피오리는 관광가.",
-    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "rome-c025",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "아티초크 3개",
-    "Artichokes, 3"
-   ],
-   "s": [
-    "재래시장",
-    "Local market"
-   ],
-   "f": [
-    3.0,
-    6.0
-   ],
-   "cau": 9.5,
-   "rip": 14.0,
-   "tg": [
-    "3개",
-    "3 pcs"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 코프·콘ad 슈퍼, 캄포 데 피오리는 관광가.",
-    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "rome-c062",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "모차렐라 100g",
-    "Buffalo mozzarella, 100 g"
-   ],
-   "s": [
-    "재래시장",
-    "Local market"
-   ],
-   "f": [
-    3.0,
-    6.0
-   ],
-   "cau": 9.5,
-   "rip": 14.0,
-   "tg": [
-    "100g",
-    "Per 100 g"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 코프·콘ad 슈퍼, 캄포 데 피오리는 관광가.",
-    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "rome-rome-gelato",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "젤라토 2스쿱",
-    "Gelato, 2 scoops"
-   ],
-   "s": [
-    "젤라테리아 · 컵",
-    "Gelateria · cup"
-   ],
-   "f": [
-    3.5,
-    5.0
-   ],
-   "cau": 8.0,
-   "rip": 11.5,
-   "tg": [
-    "정찰제",
-    "Fixed"
-   ],
-   "tp": [
-    "관광지 1스쿱 €5 주의",
-    "€5 for one scoop at sights is a trap"
-   ],
-   "si": 0,
-   "im": "gelato",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "관광지 젤라토 5~7유로(색이 형광이면 피할 것). 동네 젤라테리아 2.5~3.5유로. 콘보다 컵이 양이 많습니다.",
-    "Tourist gelato €5–7 (avoid neon colours); neighbourhood gelaterie €2.5–3.5. Cups give more than cones."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "rome-c024",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "복숭아 1kg",
-    "Peaches, 1 kg"
-   ],
-   "s": [
-    "재래시장",
-    "Local market"
-   ],
-   "f": [
-    3.0,
-    5.0
-   ],
-   "cau": 8.0,
-   "rip": 11.5,
-   "tg": [
-    "1kg",
-    "Per kg"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "peach",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 코프·콘ad 슈퍼, 캄포 데 피오리는 관광가.",
-    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "rome-c057",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "타라리 1봉",
-    "Taralli"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    3.0,
-    5.0
-   ],
-   "cau": 8.0,
-   "rip": 11.5,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 코프·콘ad 슈퍼, 캄포 데 피오리는 관광가.",
-    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "rome-c065",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "레몬 1kg",
-    "Italian lemons, 1 kg"
-   ],
-   "s": [
-    "재래시장",
-    "Local market"
-   ],
-   "f": [
-    3.0,
-    5.0
-   ],
-   "cau": 8.0,
-   "rip": 11.5,
-   "tg": [
-    "1kg",
-    "Per kg"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 코프·콘ad 슈퍼, 캄포 데 피오리는 관광가.",
-    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "rom-pizza",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "피자 알 탈리오 1조각",
-    "Pizza al taglio"
-   ],
-   "s": [
-    "1조각",
-    "Per slice"
-   ],
-   "f": [
-    2.5,
-    4
-   ],
-   "cau": 5,
-   "rip": 7,
-   "tg": [
-    "€2.5~4",
-    "€2.5–4"
-   ],
-   "tp": [
-    "무게로 파는 집 확인",
-    "Some sell by weight"
-   ],
-   "si": 2,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "관광지(콜로세오 앞) 15~20유로, 트라스테베레 10~13유로. 코페르토(자릿세) 2~3유로 별도 — 메뉴에 적혀 있습니다.",
-    "Colosseum-area pasta is €15–20; Trastevere €10–13. Coperto (cover charge) of €2–3 is separate and should be on the menu."
-   ],
-   "ph": []
-  },
-  {
-   "id": "rom-gelato",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "젤라토 스몰컵",
-    "Gelato small cup"
-   ],
-   "s": [
-    "2가지 맛",
-    "Two flavours"
-   ],
-   "f": [
-    2.5,
-    4
-   ],
-   "cau": 5,
-   "rip": 6.5,
-   "tg": [
-    "€2.5~4",
-    "€2.5–4"
-   ],
-   "tp": [
-    "광장 두 블록 뒤",
-    "Two blocks from the square"
-   ],
-   "si": 2,
-   "im": "icecream",
-   "vl": "tourist",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "관광지 젤라토 5~7유로(색이 형광이면 피할 것). 동네 젤라테리아 2.5~3.5유로. 콘보다 컵이 양이 많습니다.",
-    "Tourist gelato €5–7 (avoid neon colours); neighbourhood gelaterie €2.5–3.5. Cups give more than cones."
-   ],
-   "ph": []
-  },
-  {
-   "id": "rome-c023",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "토마토 1kg",
-    "Tomatoes, 1 kg"
-   ],
-   "s": [
-    "재래시장",
-    "Local market"
-   ],
-   "f": [
-    2.0,
-    4.0
-   ],
-   "cau": 6.0,
-   "rip": 9.0,
-   "tg": [
-    "1kg",
-    "Per kg"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 코프·콘ad 슈퍼, 캄포 데 피오리는 관광가.",
-    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "rom-suppli",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "수플리 1개",
-    "Supplì"
-   ],
-   "s": [
-    "프리터리아",
-    "Fry shop"
-   ],
-   "f": [
-    2,
-    3
-   ],
-   "cau": 4,
-   "rip": 5.5,
-   "tg": [
-    "€2~3",
-    "€2–3"
-   ],
-   "tp": [
-    "관광지 €4",
-    "Tourist spots €4"
-   ],
-   "si": 2,
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 코프·콘ad 슈퍼, 캄포 데 피오리는 관광가.",
-    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
-   ],
-   "ph": []
-  },
-  {
    "id": "rome-pizza",
    "c": "dining",
    "ic": "food",
@@ -1617,7 +1139,6 @@
     "Local pizzerias are cheaper"
    ],
    "si": 0,
-   "im": "streetfood",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -2140,7 +1661,6 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "seafood",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -2262,6 +1782,43 @@
    "ph": []
   },
   {
+   "id": "rome-c059",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "파니노",
+    "Panino"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    6.0,
+    10.0
+   ],
+   "cau": 15.5,
+   "rip": 23.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 코프(Coop)·코나드(Conad) 슈퍼, 캄포 데 피오리는 관광가.",
+    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "rome-c019",
    "c": "dining",
    "ic": "food",
@@ -2294,6 +1851,43 @@
    "wt": [
     "트라스테베레가 콜로세오 앞보다 30% 쌉니다(코페르토 별도).",
     "Trastevere is 30% under the Colosseum area, with coperto extra."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "rome-c007",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "카르치오피 프리티",
+    "Fried artichoke"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    5.0,
+    9.0
+   ],
+   "cau": 14.0,
+   "rip": 20.5,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 코프(Coop)·코나드(Conad) 슈퍼, 캄포 데 피오리는 관광가.",
+    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
    ],
    "v5": 1,
    "ph": []
@@ -2476,13 +2070,87 @@
     "€12 at tourist cafes"
    ],
    "si": 0,
-   "im": "icecream",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
    "wt": [
     "트라스테베레가 콜로세오 앞보다 30% 쌉니다(코페르토 별도).",
     "Trastevere is 30% under the Colosseum area, with coperto extra."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "rome-c058",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "포카치아 조각",
+    "Focaccia slice"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    4.0,
+    7.0
+   ],
+   "cau": 11.0,
+   "rip": 16.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 코프(Coop)·코나드(Conad) 슈퍼, 캄포 데 피오리는 관광가.",
+    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "rome-rome-gelato",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "젤라토 2스쿱",
+    "Gelato, 2 scoops"
+   ],
+   "s": [
+    "젤라테리아 · 컵",
+    "Gelateria · cup"
+   ],
+   "f": [
+    3.5,
+    5.0
+   ],
+   "cau": 8.0,
+   "rip": 11.5,
+   "tg": [
+    "정찰제",
+    "Fixed"
+   ],
+   "tp": [
+    "관광지 1스쿱 €5 주의",
+    "€5 for one scoop at sights is a trap"
+   ],
+   "si": 0,
+   "im": "gelato",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "관광지 젤라토 5~7유로(색이 형광이면 피할 것). 동네 젤라테리아 2.5~3.5유로. 콘보다 컵이 양이 많습니다.",
+    "Tourist gelato €5–7 (avoid neon colours); neighbourhood gelaterie €2.5–3.5. Cups give more than cones."
    ],
    "v4": 1,
    "ph": []
@@ -2546,8 +2214,8 @@
    "cau": 8.0,
    "rip": 11.5,
    "tg": [
-    "1잔",
-    "Per cup"
+    "1개",
+    "Each"
    ],
    "tp": [
     "메뉴판·현지 표준가",
@@ -2562,6 +2230,78 @@
     "Trastevere is 30% under the Colosseum area, with coperto extra."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "rom-pizza",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "피자 알 탈리오 1조각",
+    "Pizza al taglio"
+   ],
+   "s": [
+    "1조각",
+    "Per slice"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "cau": 5,
+   "rip": 7,
+   "tg": [
+    "€2.5~4",
+    "€2.5–4"
+   ],
+   "tp": [
+    "무게로 파는 집 확인",
+    "Some sell by weight"
+   ],
+   "si": 2,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "관광지(콜로세오 앞) 15~20유로, 트라스테베레 10~13유로. 코페르토(자릿세) 2~3유로 별도 — 메뉴에 적혀 있습니다.",
+    "Colosseum-area pasta is €15–20; Trastevere €10–13. Coperto (cover charge) of €2–3 is separate and should be on the menu."
+   ],
+   "ph": []
+  },
+  {
+   "id": "rom-suppli",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "수플리 1개",
+    "Supplì"
+   ],
+   "s": [
+    "프리터리아",
+    "Fry shop"
+   ],
+   "f": [
+    2,
+    3
+   ],
+   "cau": 4,
+   "rip": 5.5,
+   "tg": [
+    "€2~3",
+    "€2–3"
+   ],
+   "tp": [
+    "관광지 €4",
+    "Tourist spots €4"
+   ],
+   "si": 2,
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 코프(Coop)·코나드(Conad) 슈퍼, 캄포 데 피오리는 관광가.",
+    "Fruit: Coop or Conad; Campo de' Fiori is tourist-priced."
+   ],
    "ph": []
   },
   {
@@ -3007,43 +2747,6 @@
    "ph": []
   },
   {
-   "id": "rome-tote",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "에코백",
-    "Tote bag"
-   ],
-   "s": [
-    "시장",
-    "Market"
-   ],
-   "f": [
-    11.0,
-    27.5
-   ],
-   "cau": 42.5,
-   "rip": 63.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "시장이 싸다",
-    "Markets are cheapest"
-   ],
-   "si": 0,
-   "im": "bag",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "슈퍼가 올리브오일·파스타 반값.",
-    "Supermarkets halve olive oil and pasta."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "rome-tea",
    "c": "gift",
    "ic": "gift",
@@ -3476,43 +3179,6 @@
    "wt": [
     "관광지(콜로세오 앞) 15~20유로, 트라스테베레 10~13유로. 코페르토(자릿세) 2~3유로 별도 — 메뉴에 적혀 있습니다.",
     "Colosseum-area pasta is €15–20; Trastevere €10–13. Coperto (cover charge) of €2–3 is separate and should be on the menu."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "rome-c033",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "마그넷",
-    "Fridge magnet"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    3.0,
-    6.0
-   ],
-   "cau": 9.5,
-   "rip": 14.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "magnet",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "관광지 상점 2배. 시내 슈퍼(코프·콘ad)가 올리브오일·파스타 반값. 캄포 데 피오리 시장은 관광가.",
-    "Tourist shops double it; supermarkets (Coop, Conad) halve olive oil and pasta. Campo de' Fiori is tourist-priced."
    ],
    "v5": 1,
    "ph": []
@@ -4055,7 +3721,6 @@
     "Sightseeing premium, up to 2x"
    ],
    "si": 0,
-   "im": "seafood",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -4294,8 +3959,8 @@
      "Airport to city"
     ],
     "b": [
-     "레오나르도 익스프레스 14유로(32분), 치암피노 버스 7유로. 택시 정액 50~60유로",
-     "Leonardo Express €14 (32 min), Ciampino bus €7, flat taxi €50–60"
+     "레오나르도 익스프레스 14유로(32분), 치암피노 버스 7유로. 택시 정액 55유로",
+     "Leonardo Express €14 (32 min), Ciampino bus €7, flat taxi €55"
     ]
    },
    {
@@ -4377,8 +4042,8 @@
     "Fiumicino: Leonardo Express €14 (32 min), airport bus €7 (50 min), fixed taxi €55."
    ],
    [
-    "참피노: 기차 2.7유로 + 지하철. 심야는 택시 60유로 선.",
-    "Ciampino: train €2.7 plus metro; at night a taxi is about €60."
+    "참피노: 기차 2.7유로 + 지하철. 택시 정액 40유로.",
+    "Ciampino: train €2.7 plus metro; a fixed taxi is €40."
    ],
    [
     "eSIM 또는 공항 SIM(15~30유로). 100분권 1.5유로, 24시간권 7유로.",
@@ -4475,5 +4140,31 @@
    "코페르토·물값, 관광지 식당. 메뉴 가격표 확인 후 입장.",
    "Coperto and water charges at tourist restaurants. Read the menu outside first."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "emergency",
+   "n": "112",
+   "t": [
+    "통합 긴급",
+    "Emergency"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "118",
+   "t": [
+    "구급",
+    "Ambulance"
+   ]
+  },
+  {
+   "k": "police",
+   "n": "113",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  }
+ ]
 }

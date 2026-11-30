@@ -838,230 +838,6 @@
    "ph": []
   },
   {
-   "id": "cun-taco",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "타코 3개",
-    "Tacos, 3"
-   ],
-   "s": [
-    "타코리아",
-    "Taqueria"
-   ],
-   "f": [
-    30,
-    60
-   ],
-   "cau": 85,
-   "rip": 120,
-   "tg": [
-    "30~60",
-    "30–60"
-   ],
-   "tp": [
-    "관광지 80",
-    "Tourist spots 80"
-   ],
-   "si": 1,
-   "top": 2,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "호텔존 250~350MXN, 시내(엘 센트로) 60~120MXN. 관광지 3배 — 시내 '타케리아'가 정답.",
-    "Hotel zone 250–350 MXN; downtown El Centro 60–120. Tourist spots triple it — downtown taquerías are the answer."
-   ],
-   "ph": []
-  },
-  {
-   "id": "cun-ceviche",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "세비체 1접시",
-    "Ceviche"
-   ],
-   "s": [
-    "식당",
-    "Restaurant"
-   ],
-   "f": [
-    150,
-    250
-   ],
-   "cau": 320,
-   "rip": 420,
-   "tg": [
-    "150~250",
-    "150–250"
-   ],
-   "tp": [
-    "관광지 300",
-    "Tourist spots 300"
-   ],
-   "si": 1,
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메르카도 28이 호텔존의 1/3.",
-    "Fruit: Mercado 28 is a third of the hotel zone."
-   ],
-   "ph": []
-  },
-  {
-   "id": "cancun-c002",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "토르타",
-    "Torta"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    80.0,
-    140.0
-   ],
-   "cau": 217.0,
-   "rip": 322.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메르카도 28이 호텔존의 1/3.",
-    "Fruit: Mercado 28 is a third of the hotel zone."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "cancun-c067",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "틀라유다",
-    "Tlayuda"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    80.0,
-    140.0
-   ],
-   "cau": 217.0,
-   "rip": 322.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메르카도 28이 호텔존의 1/3.",
-    "Fruit: Mercado 28 is a third of the hotel zone."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "cancun-cochinita",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "코치니타 피빌",
-    "Cochinita pibil"
-   ],
-   "s": [
-    "타코리아",
-    "Taqueria"
-   ],
-   "f": [
-    60.0,
-    100.0
-   ],
-   "cau": 155.0,
-   "rip": 230.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "아침에 먹는 게 현지식",
-    "Locals eat it in the morning"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메르카도 28이 호텔존의 1/3.",
-    "Fruit: Mercado 28 is a third of the hotel zone."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "cancun-c001",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "케사디야",
-    "Quesadilla"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    60.0,
-    100.0
-   ],
-   "cau": 155.0,
-   "rip": 230.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "호텔존 250~350MXN, 시내(엘 센트로) 60~120MXN. 관광지 3배 — 시내 '타케리아'가 정답.",
-    "Hotel zone 250–350 MXN; downtown El Centro 60–120. Tourist spots triple it — downtown taquerías are the answer."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "cancun-c021",
    "c": "fruit",
    "ic": "food",
@@ -1162,44 +938,6 @@
     "Local norm; haggling is normal"
    ],
    "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메르카도 28이 호텔존의 1/3.",
-    "Fruit: Mercado 28 is a third of the hotel zone."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "cancun-c050",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "츄로스",
-    "Churros"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    60.0,
-    100.0
-   ],
-   "cau": 155.0,
-   "rip": 230.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "churros",
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -1397,43 +1135,6 @@
    "ph": []
   },
   {
-   "id": "cancun-c007",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "타말레",
-    "Tamale"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    40.0,
-    80.0
-   ],
-   "cau": 124.0,
-   "rip": 184.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 메르카도 28이 호텔존의 1/3.",
-    "Fruit: Mercado 28 is a third of the hotel zone."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "cancun-elote",
    "c": "fruit",
    "ic": "food",
@@ -1623,6 +1324,43 @@
     "Mercado 28 downtown is a third of hotel-zone prices; fruit cups 40 MXN versus 120 at hotels."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cun-taco",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "타코 3개",
+    "Tacos, 3"
+   ],
+   "s": [
+    "타코리아",
+    "Taqueria"
+   ],
+   "f": [
+    30,
+    60
+   ],
+   "cau": 85,
+   "rip": 120,
+   "tg": [
+    "30~60",
+    "30–60"
+   ],
+   "tp": [
+    "관광지 80",
+    "Tourist spots 80"
+   ],
+   "si": 1,
+   "top": 2,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "호텔존 250~350MXN, 시내(엘 센트로) 60~120MXN. 관광지 3배 — 시내 '타케리아'가 정답.",
+    "Hotel zone 250–350 MXN; downtown El Centro 60–120. Tourist spots triple it — downtown taquerías are the answer."
+   ],
    "ph": []
   },
   {
@@ -1889,6 +1627,42 @@
     "Downtown taquerías cost a third of the hotel zone."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cun-ceviche",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "세비체 1접시",
+    "Ceviche"
+   ],
+   "s": [
+    "식당",
+    "Restaurant"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "cau": 320,
+   "rip": 420,
+   "tg": [
+    "150~250",
+    "150–250"
+   ],
+   "tp": [
+    "관광지 300",
+    "Tourist spots 300"
+   ],
+   "si": 1,
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메르카도 28이 호텔존의 1/3.",
+    "Fruit: Mercado 28 is a third of the hotel zone."
+   ],
    "ph": []
   },
   {
@@ -2299,6 +2073,80 @@
    "ph": []
   },
   {
+   "id": "cancun-c002",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "토르타",
+    "Torta"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    80.0,
+    140.0
+   ],
+   "cau": 217.0,
+   "rip": 322.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메르카도 28이 호텔존의 1/3.",
+    "Fruit: Mercado 28 is a third of the hotel zone."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cancun-c067",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "틀라유다",
+    "Tlayuda"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    80.0,
+    140.0
+   ],
+   "cau": 217.0,
+   "rip": 322.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메르카도 28이 호텔존의 1/3.",
+    "Fruit: Mercado 28 is a third of the hotel zone."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "cancun-c070",
    "c": "dining",
    "ic": "food",
@@ -2411,6 +2259,158 @@
    "ph": []
   },
   {
+   "id": "cancun-c050",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "츄로스",
+    "Churros"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    60.0,
+    100.0
+   ],
+   "cau": 155.0,
+   "rip": 230.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "churros",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메르카도 28이 호텔존의 1/3.",
+    "Fruit: Mercado 28 is a third of the hotel zone."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cancun-cochinita",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "코치니타 피빌",
+    "Cochinita pibil"
+   ],
+   "s": [
+    "타코리아",
+    "Taqueria"
+   ],
+   "f": [
+    60.0,
+    100.0
+   ],
+   "cau": 155.0,
+   "rip": 230.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "아침에 먹는 게 현지식",
+    "Locals eat it in the morning"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메르카도 28이 호텔존의 1/3.",
+    "Fruit: Mercado 28 is a third of the hotel zone."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "cancun-c001",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "케사디야",
+    "Quesadilla"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    60.0,
+    100.0
+   ],
+   "cau": 155.0,
+   "rip": 230.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "호텔존 250~350MXN, 시내(엘 센트로) 60~120MXN. 관광지 3배 — 시내 '타케리아'가 정답.",
+    "Hotel zone 250–350 MXN; downtown El Centro 60–120. Tourist spots triple it — downtown taquerías are the answer."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "cancun-c007",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "타말레",
+    "Tamale"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    40.0,
+    80.0
+   ],
+   "cau": 124.0,
+   "rip": 184.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 메르카도 28이 호텔존의 1/3.",
+    "Fruit: Mercado 28 is a third of the hotel zone."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "cancun-coffee",
    "c": "dining",
    "ic": "coffee",
@@ -2488,7 +2488,7 @@
   {
    "id": "cancun-c053",
    "c": "dining",
-   "ic": "food",
+   "ic": "coffee",
    "n": [
     "오르차타",
     "Horchata"
@@ -2512,7 +2512,6 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "tshirt",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -3582,7 +3581,6 @@
     "Official site is cheaper"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 0,
    "wt": [
@@ -3910,7 +3908,6 @@
     "Check the entry fee is included"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -4027,42 +4024,6 @@
     "호텔 스파 1,500MXN+, 시내 600~900. 해변 마사지 400~600.",
     "Hotel spas 1,500+ MXN, downtown 600–900; beach massage 400–600."
    ],
-   "ph": []
-  },
-  {
-   "id": "cancun-c039",
-   "c": "ticket",
-   "ic": "temple",
-   "n": [
-    "투룸",
-    "Tulum ruins"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    500.0,
-    800.0
-   ],
-   "cau": 1240.0,
-   "rip": 1840.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "온라인 15% 쌉니다.",
-    "Online tickets save 15%."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -4508,5 +4469,15 @@
    "택시 값 흥정, 달러 결제 바가지, 제트스키 보증금.",
    "Taxi haggling, dollar-payment markups, jet-ski deposits."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "emergency",
+   "n": "911",
+   "t": [
+    "통합 긴급",
+    "Emergency"
+   ]
+  }
+ ]
 }

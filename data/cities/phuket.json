@@ -21,10 +21,10 @@
   "Photograph the posted airport fare board (Patong 800 baht) first"
  ],
  "safety": {
-  "level": "양호",
+  "level": "보통",
   "note": [
-   "택시 카르텔과 젯스키 보증금 분쟁이 실제 다발.",
-   "Taxi cartels and jetski deposit disputes are common."
+   "택시 카르텔과 젯스키 보증금 분쟁이 실제 다발. 일반 치안은 크게 나쁘지 않지만 관광지 소매치기가 많습니다.",
+   "Taxi cartels and jetski deposit disputes are common. General safety is fine; sightseeing areas have many pickpockets."
   ],
   "methods": [
    {
@@ -812,43 +812,6 @@
    "ph": []
   },
   {
-   "id": "hkt-seafood",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "해산물 1kg",
-    "Seafood, 1 kg"
-   ],
-   "s": [
-    "라와이·반자안",
-    "Rawai"
-   ],
-   "f": [
-    250,
-    450
-   ],
-   "cau": 600,
-   "rip": 900,
-   "tg": [
-    "1kg 250~450",
-    "250–450/kg"
-   ],
-   "tp": [
-    "무게 달기 전 가격",
-    "Agree price before weighing"
-   ],
-   "si": 1,
-   "im": "seafood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "해변 식당(파통·라와이)은 방콕의 1.5~2배. 라와이 해산물 시장에서 사서 조리 맡기면 반값 — 무게 확인 필수.",
-    "Beach restaurants (Patong, Rawai) run 1.5–2× Bangkok. Buy at Rawai seafood market and have it cooked — half price, but watch the scale."
-   ],
-   "ph": []
-  },
-  {
    "id": "phuket-c032",
    "c": "fruit",
    "ic": "fruit",
@@ -882,84 +845,6 @@
    "wt": [
     "현지 시장(사쿠·카론)이 관광지보다 30% 쌉니다. 망고 1kg 80~120밧.",
     "Local markets (Sakhu, Karon) are 30% under tourist spots; mango 80–120 baht a kilo."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "phuket-mango-nam",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "남독마이 망고 3개",
-    "Nam Dok Mai mangoes, 3"
-   ],
-   "s": [
-    "과일 노점",
-    "Fruit stall"
-   ],
-   "f": [
-    140.0,
-    210.0
-   ],
-   "cau": 326.0,
-   "rip": 483.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "향이 강한 쪽이 잘 익은 것",
-    "Smell it — the fragrant one is ripe"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "mango",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "야시장(나카·카론) 60~100밧, 해변 식당 200밧+. 파통 푸드코트(정찰제)가 초행자에게 안전.",
-    "Night markets (Naka, Karon) 60–100 baht; beach restaurants 200+. The fixed-price Patong food court is safest for beginners."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "phuket-c001",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "망고 스티키 라이스",
-    "Mango sticky rice"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    100.0,
-    150.0
-   ],
-   "cau": 232.0,
-   "rip": 345.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "mangosticky",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "야시장(나카·카론) 60~100밧, 해변 식당 200밧+. 파통 푸드코트(정찰제)가 초행자에게 안전.",
-    "Night markets (Naka, Karon) 60–100 baht; beach restaurants 200+. The fixed-price Patong food court is safest for beginners."
    ],
    "v5": 1,
    "ph": []
@@ -1003,44 +888,6 @@
    "ph": []
   },
   {
-   "id": "phuket-c021",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "사테 10꼬치",
-    "Satay, 10"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    80.0,
-    140.0
-   ],
-   "cau": 217.0,
-   "rip": 322.0,
-   "tg": [
-    "10꼬치",
-    "10 sticks"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "satay",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 사쿠·카론 시장. 해변 노점 2배.",
-    "Fruit: Sakhu and Karon markets; beach stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "hkt-mango",
    "c": "fruit",
    "ic": "fruit",
@@ -1078,118 +925,6 @@
    "ph": []
   },
   {
-   "id": "hkt-padthai",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "팟타이",
-    "Pad Thai"
-   ],
-   "s": [
-    "노점·식당",
-    "Stalls"
-   ],
-   "f": [
-    80,
-    120
-   ],
-   "cau": 160,
-   "rip": 220,
-   "tg": [
-    "80~120밧",
-    "80–120"
-   ],
-   "tp": [
-    "파통 150",
-    "Patong 150"
-   ],
-   "si": 1,
-   "im": "padthai",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "야시장(나카·카론) 60~100밧, 해변 식당 200밧+. 파통 푸드코트(정찰제)가 초행자에게 안전.",
-    "Night markets (Naka, Karon) 60–100 baht; beach restaurants 200+. The fixed-price Patong food court is safest for beginners."
-   ],
-   "ph": []
-  },
-  {
-   "id": "phuket-c018",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "팟씨유",
-    "Pad see ew"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    60.0,
-    100.0
-   ],
-   "cau": 155.0,
-   "rip": 230.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 사쿠·카론 시장. 해변 노점 2배.",
-    "Fruit: Sakhu and Karon markets; beach stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "phuket-c019",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "꽈이띠아오",
-    "Noodle soup"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    60.0,
-    100.0
-   ],
-   "cau": 155.0,
-   "rip": 230.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "noodle",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 사쿠·카론 시장. 해변 노점 2배.",
-    "Fruit: Sakhu and Karon markets; beach stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "phuket-c033",
    "c": "fruit",
    "ic": "fruit",
@@ -1223,82 +958,6 @@
    "wt": [
     "과일은 사쿠·카론 시장. 해변 노점 2배.",
     "Fruit: Sakhu and Karon markets; beach stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "phuket-c007",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "로티 마타바",
-    "Roti mataba"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    50.0,
-    90.0
-   ],
-   "cau": 140.0,
-   "rip": 207.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "roti",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 사쿠·카론 시장. 해변 노점 2배.",
-    "Fruit: Sakhu and Karon markets; beach stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "phuket-c022",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "코코넛 아이스크림",
-    "Coconut ice cream"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    50.0,
-    90.0
-   ],
-   "cau": 140.0,
-   "rip": 207.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "현지 시장(사쿠·카론)이 관광지보다 30% 쌉니다. 망고 1kg 80~120밧.",
-    "Local markets (Sakhu, Karon) are 30% under tourist spots; mango 80–120 baht a kilo."
    ],
    "v5": 1,
    "ph": []
@@ -1384,84 +1043,6 @@
    "v4": 1
   },
   {
-   "id": "phuket-saiua",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "사이우아 100g",
-    "Sai ua sausage, 100 g"
-   ],
-   "s": [
-    "북부 음식점",
-    "Northern shop"
-   ],
-   "f": [
-    45.0,
-    85.0
-   ],
-   "cau": 132.0,
-   "rip": 195.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "허브 향 강한 북부식 소시지",
-    "Herb-heavy northern sausage"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 사쿠·카론 시장. 해변 노점 2배.",
-    "Fruit: Sakhu and Karon markets; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "phuket-c005",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "카오만가이",
-    "Khao man gai"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    50.0,
-    80.0
-   ],
-   "cau": 124.0,
-   "rip": 184.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "chickenrice",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 사쿠·카론 시장. 해변 노점 2배.",
-    "Fruit: Sakhu and Karon markets; beach stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "phuket-dragonfruit",
    "c": "fruit",
    "ic": "fruit",
@@ -1542,84 +1123,6 @@
    "v4": 1
   },
   {
-   "id": "phuket-oj",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "오렌지 주스 1컵",
-    "Fresh orange juice"
-   ],
-   "s": [
-    "노점 컵",
-    "Stall cup"
-   ],
-   "f": [
-    40.0,
-    70.0
-   ],
-   "cau": 108.0,
-   "rip": 161.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "얼음 빼 달라고 하면 진하다",
-    "Ask for no ice for more juice"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "orange",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 사쿠·카론 시장. 해변 노점 2배.",
-    "Fruit: Sakhu and Karon markets; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "phuket-c008",
-   "c": "fruit",
-   "ic": "fruit",
-   "n": [
-    "바나나 팬케이크",
-    "Banana pancake"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    40.0,
-    70.0
-   ],
-   "cau": 108.0,
-   "rip": 161.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "banana",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 사쿠·카론 시장. 해변 노점 2배.",
-    "Fruit: Sakhu and Karon markets; beach stalls double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "hkt-coconut",
    "c": "fruit",
    "ic": "fruit",
@@ -1694,126 +1197,6 @@
    "ph": []
   },
   {
-   "id": "phuket-kanombuang",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "카놈분 3개",
-    "Kanom buang, 3 pcs"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    35.0,
-    60.0
-   ],
-   "cau": 93.0,
-   "rip": 138.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "바삭할 때 바로 먹기",
-    "Eat while crisp"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 사쿠·카론 시장. 해변 노점 2배.",
-    "Fruit: Sakhu and Karon markets; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "phuket-todmun",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "똠문플라(어묵 튀김)",
-    "Tod mun pla, fish cakes"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    35.0,
-    60.0
-   ],
-   "cau": 93.0,
-   "rip": 138.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "오이 소스와 함께",
-    "Comes with cucumber dip"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 사쿠·카론 시장. 해변 노점 2배.",
-    "Fruit: Sakhu and Karon markets; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "phuket-corn",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "구운 옥수수",
-    "Grilled corn"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    30.0,
-    45.0
-   ],
-   "cau": 70.0,
-   "rip": 103.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "버터 바른 것 확인",
-    "Ask for butter"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 사쿠·카론 시장. 해변 노점 2배.",
-    "Fruit: Sakhu and Karon markets; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
    "id": "phuket-watermelon",
    "c": "fruit",
    "ic": "fruit",
@@ -1850,166 +1233,6 @@
    "wt": [
     "7-Eleven·패밀리마트 정찰. 해변 미니마트는 20% 비쌉니다.",
     "7-Eleven and FamilyMart are fixed-price; beach minimarts add 20%."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "phuket-kongwang",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "꽁왕(꽈배기)",
-    "Kong wang, fried dough"
-   ],
-   "s": [
-    "아침 노점",
-    "Morning stall"
-   ],
-   "f": [
-    25.0,
-    40.0
-   ],
-   "cau": 62.0,
-   "rip": 92.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "카스타드 소스에 찍어 먹기",
-    "Dip in custard sauce"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 사쿠·카론 시장. 해변 노점 2배.",
-    "Fruit: Sakhu and Karon markets; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "phuket-lookchin",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "룩친 꼬치",
-    "Fish-ball skewer"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    25.0,
-    40.0
-   ],
-   "cau": 62.0,
-   "rip": 92.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "칠리 소스는 필수",
-    "Get the chili sauce"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 사쿠·카론 시장. 해변 노점 2배.",
-    "Fruit: Sakhu and Karon markets; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "phuket-chickenskewer",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "닭꼬치",
-    "Grilled chicken skewer"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    20.0,
-    35.0
-   ],
-   "cau": 54.0,
-   "rip": 80.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "술안주로 2~3개",
-    "Order two or three"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "satay",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 사쿠·카론 시장. 해변 노점 2배.",
-    "Fruit: Sakhu and Karon markets; beach stalls double it."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "phuket-icepop",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "아이스팝",
-    "Ice pop"
-   ],
-   "s": [
-    "편의점·노점",
-    "Store / stall"
-   ],
-   "f": [
-    10.0,
-    25.0
-   ],
-   "cau": 39.0,
-   "rip": 57.0,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "코코넛맛이 무난",
-    "Coconut is the safe pick"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "과일은 사쿠·카론 시장. 해변 노점 2배.",
-    "Fruit: Sakhu and Karon markets; beach stalls double it."
    ],
    "v4": 1
   },
@@ -2154,7 +1377,6 @@
     "Price jumps with crab weight"
    ],
    "si": 0,
-   "im": "seafood",
    "vl": "local",
    "ng": 1,
    "fixed": 0,
@@ -2239,6 +1461,43 @@
     "Night markets (Naka, Karon) are 40% under beach restaurants."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "hkt-seafood",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "해산물 1kg",
+    "Seafood, 1 kg"
+   ],
+   "s": [
+    "라와이·반자안",
+    "Rawai"
+   ],
+   "f": [
+    250,
+    450
+   ],
+   "cau": 600,
+   "rip": 900,
+   "tg": [
+    "1kg 250~450",
+    "250–450/kg"
+   ],
+   "tp": [
+    "무게 달기 전 가격",
+    "Agree price before weighing"
+   ],
+   "si": 1,
+   "im": "seafood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "해변 식당(파통·라와이)은 방콕의 1.5~2배. 라와이 해산물 시장에서 사서 조리 맡기면 반값 — 무게 확인 필수.",
+    "Beach restaurants (Patong, Rawai) run 1.5–2× Bangkok. Buy at Rawai seafood market and have it cooked — half price, but watch the scale."
+   ],
    "ph": []
   },
   {
@@ -2656,6 +1915,44 @@
    "ph": []
   },
   {
+   "id": "phuket-c001",
+   "c": "dining",
+   "ic": "fruit",
+   "n": [
+    "망고 스티키 라이스",
+    "Mango sticky rice"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    100.0,
+    150.0
+   ],
+   "cau": 232.0,
+   "rip": 345.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "mangosticky",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "야시장(나카·카론) 60~100밧, 해변 식당 200밧+. 파통 푸드코트(정찰제)가 초행자에게 안전.",
+    "Night markets (Naka, Karon) 60–100 baht; beach restaurants 200+. The fixed-price Patong food court is safest for beginners."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "hkt-bangla",
    "c": "dining",
    "ic": "beer",
@@ -2727,6 +2024,44 @@
     "Night markets (Naka, Karon) are 40% under beach restaurants."
    ],
    "std": 1,
+   "ph": []
+  },
+  {
+   "id": "phuket-c021",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "사테 10꼬치",
+    "Satay, 10"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    80.0,
+    140.0
+   ],
+   "cau": 217.0,
+   "rip": 322.0,
+   "tg": [
+    "10꼬치",
+    "10 sticks"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "satay",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 사쿠·카론 시장. 해변 노점 2배.",
+    "Fruit: Sakhu and Karon markets; beach stalls double it."
+   ],
+   "v5": 1,
    "ph": []
   },
   {
@@ -2841,6 +2176,43 @@
     "Cafes 70–110 baht, Starbucks 140; convenience cup coffee 35."
    ],
    "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "hkt-padthai",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "팟타이",
+    "Pad Thai"
+   ],
+   "s": [
+    "노점·식당",
+    "Stalls"
+   ],
+   "f": [
+    80,
+    120
+   ],
+   "cau": 160,
+   "rip": 220,
+   "tg": [
+    "80~120밧",
+    "80–120"
+   ],
+   "tp": [
+    "파통 150",
+    "Patong 150"
+   ],
+   "si": 1,
+   "im": "padthai",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "야시장(나카·카론) 60~100밧, 해변 식당 200밧+. 파통 푸드코트(정찰제)가 초행자에게 안전.",
+    "Night markets (Naka, Karon) 60–100 baht; beach restaurants 200+. The fixed-price Patong food court is safest for beginners."
+   ],
    "ph": []
   },
   {
@@ -3114,6 +2486,44 @@
    "v4": 1
   },
   {
+   "id": "phuket-c019",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "꽈이띠아오",
+    "Noodle soup"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    60.0,
+    100.0
+   ],
+   "cau": 155.0,
+   "rip": 230.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "noodle",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 사쿠·카론 시장. 해변 노점 2배.",
+    "Fruit: Sakhu and Karon markets; beach stalls double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "phuket-khaopad",
    "c": "dining",
    "ic": "food",
@@ -3346,6 +2756,82 @@
    "ph": []
   },
   {
+   "id": "phuket-c007",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "로티 마타바",
+    "Roti mataba"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    50.0,
+    90.0
+   ],
+   "cau": 140.0,
+   "rip": 207.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "roti",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 사쿠·카론 시장. 해변 노점 2배.",
+    "Fruit: Sakhu and Karon markets; beach stalls double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "phuket-c022",
+   "c": "dining",
+   "ic": "fruit",
+   "n": [
+    "코코넛 아이스크림",
+    "Coconut ice cream"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    50.0,
+    90.0
+   ],
+   "cau": 140.0,
+   "rip": 207.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "icecream",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "현지 시장(사쿠·카론)이 관광지보다 30% 쌉니다. 망고 1kg 80~120밧.",
+    "Local markets (Sakhu, Karon) are 30% under tourist spots; mango 80–120 baht a kilo."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "phuket-c024",
    "c": "dining",
    "ic": "food",
@@ -3372,7 +2858,6 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "icecream",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -3410,7 +2895,6 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "icecream",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -3420,6 +2904,46 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "phuket-saiua",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "사이우아 100g",
+    "Sai ua sausage, 100 g"
+   ],
+   "s": [
+    "북부 음식점",
+    "Northern shop"
+   ],
+   "f": [
+    45.0,
+    85.0
+   ],
+   "cau": 132.0,
+   "rip": 195.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "허브 향 강한 북부식 소시지",
+    "Herb-heavy northern sausage"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 사쿠·카론 시장. 해변 노점 2배.",
+    "Fruit: Sakhu and Karon markets; beach stalls double it."
+   ],
+   "v4": 1
   },
   {
    "id": "phuket-kanomjeen",
@@ -3500,6 +3024,122 @@
    "ph": []
   },
   {
+   "id": "phuket-c005",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "카오만가이",
+    "Khao man gai"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    50.0,
+    80.0
+   ],
+   "cau": 124.0,
+   "rip": 184.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "chickenrice",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 사쿠·카론 시장. 해변 노점 2배.",
+    "Fruit: Sakhu and Karon markets; beach stalls double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "phuket-oj",
+   "c": "dining",
+   "ic": "fruit",
+   "n": [
+    "오렌지 주스 1컵",
+    "Fresh orange juice"
+   ],
+   "s": [
+    "노점 컵",
+    "Stall cup"
+   ],
+   "f": [
+    40.0,
+    70.0
+   ],
+   "cau": 108.0,
+   "rip": 161.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "얼음 빼 달라고 하면 진하다",
+    "Ask for no ice for more juice"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "orange",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 사쿠·카론 시장. 해변 노점 2배.",
+    "Fruit: Sakhu and Karon markets; beach stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "phuket-c008",
+   "c": "dining",
+   "ic": "fruit",
+   "n": [
+    "바나나 팬케이크",
+    "Banana pancake"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    40.0,
+    70.0
+   ],
+   "cau": 108.0,
+   "rip": 161.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "banana",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 사쿠·카론 시장. 해변 노점 2배.",
+    "Fruit: Sakhu and Karon markets; beach stalls double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "phuket-c023",
    "c": "dining",
    "ic": "coffee",
@@ -3536,6 +3176,286 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "phuket-kanombuang",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "카놈분 3개",
+    "Kanom buang, 3 pcs"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    35.0,
+    60.0
+   ],
+   "cau": 93.0,
+   "rip": 138.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "바삭할 때 바로 먹기",
+    "Eat while crisp"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 사쿠·카론 시장. 해변 노점 2배.",
+    "Fruit: Sakhu and Karon markets; beach stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "phuket-todmun",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "똠문플라(어묵 튀김)",
+    "Tod mun pla, fish cakes"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    35.0,
+    60.0
+   ],
+   "cau": 93.0,
+   "rip": 138.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "오이 소스와 함께",
+    "Comes with cucumber dip"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 사쿠·카론 시장. 해변 노점 2배.",
+    "Fruit: Sakhu and Karon markets; beach stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "phuket-corn",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "구운 옥수수",
+    "Grilled corn"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    30.0,
+    45.0
+   ],
+   "cau": 70.0,
+   "rip": 103.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "버터 바른 것 확인",
+    "Ask for butter"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 사쿠·카론 시장. 해변 노점 2배.",
+    "Fruit: Sakhu and Karon markets; beach stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "phuket-kongwang",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "꽁왕(꽈배기)",
+    "Kong wang, fried dough"
+   ],
+   "s": [
+    "아침 노점",
+    "Morning stall"
+   ],
+   "f": [
+    25.0,
+    40.0
+   ],
+   "cau": 62.0,
+   "rip": 92.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "카스타드 소스에 찍어 먹기",
+    "Dip in custard sauce"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 사쿠·카론 시장. 해변 노점 2배.",
+    "Fruit: Sakhu and Karon markets; beach stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "phuket-lookchin",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "룩친 꼬치",
+    "Fish-ball skewer"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    25.0,
+    40.0
+   ],
+   "cau": 62.0,
+   "rip": 92.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "칠리 소스는 필수",
+    "Get the chili sauce"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 사쿠·카론 시장. 해변 노점 2배.",
+    "Fruit: Sakhu and Karon markets; beach stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "phuket-chickenskewer",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "닭꼬치",
+    "Grilled chicken skewer"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    20.0,
+    35.0
+   ],
+   "cau": 54.0,
+   "rip": 80.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "술안주로 2~3개",
+    "Order two or three"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "satay",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 사쿠·카론 시장. 해변 노점 2배.",
+    "Fruit: Sakhu and Karon markets; beach stalls double it."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "phuket-icepop",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "아이스팝",
+    "Ice pop"
+   ],
+   "s": [
+    "편의점·노점",
+    "Store / stall"
+   ],
+   "f": [
+    10.0,
+    25.0
+   ],
+   "cau": 39.0,
+   "rip": 57.0,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "코코넛맛이 무난",
+    "Coconut is the safe pick"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "icecream",
+   "vl": "street",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "과일은 사쿠·카론 시장. 해변 노점 2배.",
+    "Fruit: Sakhu and Karon markets; beach stalls double it."
+   ],
+   "v4": 1
   },
   {
    "id": "phuket-c037",
@@ -3657,8 +3577,8 @@
     "Rattan bag"
    ],
    "s": [
-    "짜뚜짝 시장",
-    "Chatuchak market"
+    "푸켓 주말시장 시장",
+    "Phuket Weekend Market market"
    ],
    "f": [
     295.0,
@@ -4349,43 +4269,6 @@
     "Naka market and Old Town are cheapest; resort shops 2–3×."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "phuket-magnet",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "냉장고 자석",
-    "Fridge magnet"
-   ],
-   "s": [
-    "시장·기념품점",
-    "Market / souvenir shop"
-   ],
-   "f": [
-    60,
-    120
-   ],
-   "cau": 180.0,
-   "rip": 240.0,
-   "tg": [
-    "기념품 기본",
-    "Basic souvenir"
-   ],
-   "tp": [
-    "공항은 2배.",
-    "Airport shops cost double."
-   ],
-   "si": 0,
-   "im": "magnet",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "나카 야시장·올드타운이 최저가, 리조트 상점은 2~3배. 공항 면세 2배.",
-    "Naka night market and Old Town are cheapest; resort shops charge 2–3×; airport duty-free doubles it."
-   ],
-   "std": 1,
    "ph": []
   },
   {
@@ -5340,5 +5223,31 @@
    "방라 로드 호객과 제트스키 보증금 사기. 택시는 그랩 가격을 미리 확인하세요.",
    "Bangla Road touts and jet-ski deposit scams. Check the Grab price first."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "police",
+   "n": "191",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "1669",
+   "t": [
+    "구급",
+    "Ambulance"
+   ]
+  },
+  {
+   "k": "tourist",
+   "n": "1155",
+   "t": [
+    "관광경찰",
+    "Tourist police"
+   ]
+  }
+ ]
 }

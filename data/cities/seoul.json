@@ -766,117 +766,6 @@
    "ph": []
   },
   {
-   "id": "sel-gwangjang",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "광장시장 모둠전",
-    "Gwangjang modumjeon"
-   ],
-   "s": [
-    "빈대떡+완자",
-    "Mung-bean pancake"
-   ],
-   "f": [
-    12000,
-    15000
-   ],
-   "cau": 18000,
-   "rip": 22000,
-   "tg": [
-    "조각 수 확인",
-    "Count the pieces"
-   ],
-   "tp": [
-    "600g 정량 표시",
-    "600 g posted"
-   ],
-   "si": 1,
-   "top": 2,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
-    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
-   ],
-   "ph": []
-  },
-  {
-   "id": "sel-yukhoe",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "광장시장 육회",
-    "Gwangjang yukhoe"
-   ],
-   "s": [
-    "200~300g",
-    "200–300 g"
-   ],
-   "f": [
-    19000,
-    28000
-   ],
-   "cau": 32000,
-   "rip": 38000,
-   "tg": [
-    "g 먼저",
-    "Ask for grams"
-   ],
-   "tp": [
-    "부촌육회 21,000",
-    "Buchon 21,000"
-   ],
-   "si": 1,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
-    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
-   ],
-   "ph": []
-  },
-  {
-   "id": "seoul-friedchicken",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "후라이드 치킨 1마리",
-    "Fried chicken, whole"
-   ],
-   "s": [
-    "치킨집",
-    "Chicken shop"
-   ],
-   "f": [
-    18000,
-    26000
-   ],
-   "cau": 40300,
-   "rip": 59800,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "배달 앱이 더 비쌀 수 있음",
-    "Apps can add fees"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "광장시장·통인시장이 관광지 식당보다 30% 쌉니다. 치킨은 체인(BBQ·교촌) 18,000~23,000원, 배달앱 할인 확인.",
-    "Gwangjang and Tongin markets run 30% under tourist restaurants; chicken chains (BBQ, Kyochon) are ₩18,000–23,000 — check delivery-app coupons."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "seoul-strawberry",
    "c": "fruit",
    "ic": "fruit",
@@ -951,47 +840,6 @@
    ],
    "v4": 1,
    "ph": []
-  },
-  {
-   "id": "sel-myeongdong",
-   "c": "fruit",
-   "ic": "coffee",
-   "n": [
-    "명동 노점 스테이크",
-    "Myeongdong street steak"
-   ],
-   "s": [
-    "1컵",
-    "Per cup"
-   ],
-   "f": [
-    8000,
-    12000
-   ],
-   "cau": 15000,
-   "rip": 20000,
-   "tg": [
-    "값 먼저",
-    "Ask first"
-   ],
-   "tp": [
-    "골목 안쪽이 싸다",
-    "Side streets are cheaper"
-   ],
-   "si": 1,
-   "im": "tea",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
-    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
-   ],
-   "ph": [],
-   "note": [
-    "양 적고 값 높음",
-    "Small portion, high price"
-   ]
   },
   {
    "id": "seoul-tangerine",
@@ -1070,155 +918,6 @@
    "ph": []
   },
   {
-   "id": "seoul-sundae",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "순대 1인",
-    "Sundae"
-   ],
-   "s": [
-    "분식집",
-    "Snack shop"
-   ],
-   "f": [
-    5000,
-    8000
-   ],
-   "cau": 12400,
-   "rip": 18400,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "소금 찍어 먹기",
-    "Dip in salt"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
-    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "seoul-c003",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "튀김 5개",
-    "Twigim, 5"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    5000,
-    8000
-   ],
-   "cau": 12400,
-   "rip": 18400,
-   "tg": [
-    "5개",
-    "5 pcs"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "tempura",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
-    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "seoul-c008",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "광장시장 빈대떡",
-    "Gwangjang bindaetteok"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    5000,
-    8000
-   ],
-   "cau": 12400,
-   "rip": 18400,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
-    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "sel-tteok",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "떡볶이 1인",
-    "Tteokbokki"
-   ],
-   "s": [
-    "분식",
-    "Snack bar"
-   ],
-   "f": [
-    4000,
-    7000
-   ],
-   "cau": 9000,
-   "rip": 12000,
-   "tg": [
-    "4~7천원",
-    "4,000–7,000"
-   ],
-   "tp": [
-    "관광지 8,000",
-    "Tourist spots 8,000"
-   ],
-   "si": 1,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "광장시장·통인시장이 관광지 식당보다 30% 쌉니다. 치킨은 체인(BBQ·교촌) 18,000~23,000원, 배달앱 할인 확인.",
-    "Gwangjang and Tongin markets run 30% under tourist restaurants; chicken chains (BBQ, Kyochon) are ₩18,000–23,000 — check delivery-app coupons."
-   ],
-   "ph": []
-  },
-  {
    "id": "seoul-banana",
    "c": "fruit",
    "ic": "fruit",
@@ -1257,71 +956,33 @@
    "ph": []
   },
   {
-   "id": "seoul-yogurt",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "요거트 아이스크림",
-    "Frozen yogurt"
-   ],
-   "s": [
-    "카페",
-    "Cafe"
-   ],
-   "f": [
-    4000,
-    7000
-   ],
-   "cau": 10800,
-   "rip": 16100,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "토핑 무게 주의",
-    "Toppings are charged by weight"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
-    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "sel-gimbap",
-   "c": "fruit",
+   "id": "sel-gwangjang",
+   "c": "dining",
    "ic": "food",
    "n": [
-    "마약김밥 1줄",
-    "Mayak gimbap"
+    "광장시장 모둠전",
+    "Gwangjang modumjeon"
    ],
    "s": [
-    "광장시장",
-    "Gwangjang"
+    "빈대떡+완자",
+    "Mung-bean pancake"
    ],
    "f": [
-    4000,
-    6000
+    12000,
+    15000
    ],
-   "cau": 8000,
-   "rip": 10000,
+   "cau": 18000,
+   "rip": 22000,
    "tg": [
-    "4~6천원",
-    "4,000–6,000"
+    "조각 수 확인",
+    "Count the pieces"
    ],
    "tp": [
-    "3줄 12,000",
-    "Three rolls 12,000"
+    "600g 정량 표시",
+    "600 g posted"
    ],
    "si": 1,
-   "im": "rice",
+   "top": 2,
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -1329,306 +990,6 @@
     "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
     "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
    ],
-   "ph": []
-  },
-  {
-   "id": "seoul-c083",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "토스트 1개",
-    "Korean toast"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    3500,
-    6000
-   ],
-   "cau": 9300,
-   "rip": 13800,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
-    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "seoul-c078",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "컵밥",
-    "Cup rice"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    3500,
-    5500
-   ],
-   "cau": 8500,
-   "rip": 12600,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "rice",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
-    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "seoul-corndog",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "핫도그·명랑핫도그",
-    "Korean corn dog"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    3000,
-    5000
-   ],
-   "cau": 7800,
-   "rip": 11500,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "설탕 뿌린 버전",
-    "Sugar-coated is the trend"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
-    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "seoul-c007",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "계란빵",
-    "Egg bread"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    3000,
-    5000
-   ],
-   "cau": 7800,
-   "rip": 11500,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
-    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "sel-hotteok",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "호떡 1개",
-    "Hotteok"
-   ],
-   "s": [
-    "명동·남대문",
-    "Myeongdong"
-   ],
-   "f": [
-    2000,
-    3000
-   ],
-   "cau": 4000,
-   "rip": 5000,
-   "tg": [
-    "2~3천원",
-    "2,000–3,000"
-   ],
-   "tp": [
-    "명동 4,000",
-    "Myeongdong 4,000"
-   ],
-   "si": 1,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
-    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
-   ],
-   "ph": []
-  },
-  {
-   "id": "seoul-eomuk",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "어묵 꼬치",
-    "Fish-cake skewer"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    1500,
-    3000
-   ],
-   "cau": 4600,
-   "rip": 6900,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "국물은 무료",
-    "Broth is free"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
-    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "seoul-bungeo",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "붕어빵",
-    "Bungeoppang"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    2000,
-    3000
-   ],
-   "cau": 4600,
-   "rip": 6900,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "겨울 노점",
-    "Winter street food"
-   ],
-   "si": 0,
-   "im": "taiyaki",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
-    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "seoul-c084",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "편의점 삼각김밥",
-    "Triangle kimbap"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    1500,
-    2500
-   ],
-   "cau": 3900,
-   "rip": 5800,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "rice",
-   "vl": "street",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "CU·GS25 도시락 4,500~6,500원, 1+1 행사가 잦습니다. 관광지 점포가 10~20% 비쌉니다.",
-    "CU and GS25 bento are ₩4,500–6,500 with frequent 1+1 deals; tourist-area branches charge 10–20% more."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -2005,6 +1366,42 @@
    "ph": []
   },
   {
+   "id": "sel-yukhoe",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "광장시장 육회",
+    "Gwangjang yukhoe"
+   ],
+   "s": [
+    "200~300g",
+    "200–300 g"
+   ],
+   "f": [
+    19000,
+    28000
+   ],
+   "cau": 32000,
+   "rip": 38000,
+   "tg": [
+    "g 먼저",
+    "Ask for grams"
+   ],
+   "tp": [
+    "부촌육회 21,000",
+    "Buchon 21,000"
+   ],
+   "si": 1,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
+    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
+   ],
+   "ph": []
+  },
+  {
    "id": "seoul-c024",
    "c": "dining",
    "ic": "food",
@@ -2039,6 +1436,44 @@
     "Gwangjang and Tongin markets are 30% under tourist restaurants."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "seoul-friedchicken",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "후라이드 치킨 1마리",
+    "Fried chicken, whole"
+   ],
+   "s": [
+    "치킨집",
+    "Chicken shop"
+   ],
+   "f": [
+    18000,
+    26000
+   ],
+   "cau": 40300,
+   "rip": 59800,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "배달 앱이 더 비쌀 수 있음",
+    "Apps can add fees"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "광장시장·통인시장이 관광지 식당보다 30% 쌉니다. 치킨은 체인(BBQ·교촌) 18,000~23,000원, 배달앱 할인 확인.",
+    "Gwangjang and Tongin markets run 30% under tourist restaurants; chicken chains (BBQ, Kyochon) are ₩18,000–23,000 — check delivery-app coupons."
+   ],
+   "v4": 1,
    "ph": []
   },
   {
@@ -2606,6 +2041,47 @@
    "ph": []
   },
   {
+   "id": "sel-myeongdong",
+   "c": "dining",
+   "ic": "coffee",
+   "n": [
+    "명동 노점 스테이크",
+    "Myeongdong street steak"
+   ],
+   "s": [
+    "1컵",
+    "Per cup"
+   ],
+   "f": [
+    8000,
+    12000
+   ],
+   "cau": 15000,
+   "rip": 20000,
+   "tg": [
+    "값 먼저",
+    "Ask first"
+   ],
+   "tp": [
+    "골목 안쪽이 싸다",
+    "Side streets are cheaper"
+   ],
+   "si": 1,
+   "im": "tea",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
+    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
+   ],
+   "ph": [],
+   "note": [
+    "양 적고 값 높음",
+    "Small portion, high price"
+   ]
+  },
+  {
    "id": "seoul-gimbap2",
    "c": "dining",
    "ic": "food",
@@ -2985,6 +2461,119 @@
    "ph": []
   },
   {
+   "id": "seoul-c003",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "튀김 5개",
+    "Twigim, 5"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    5000,
+    8000
+   ],
+   "cau": 12400,
+   "rip": 18400,
+   "tg": [
+    "5개",
+    "5 pcs"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "tempura",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
+    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "seoul-sundae",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "순대 1인",
+    "Sundae"
+   ],
+   "s": [
+    "분식집",
+    "Snack shop"
+   ],
+   "f": [
+    5000,
+    8000
+   ],
+   "cau": 12400,
+   "rip": 18400,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "소금 찍어 먹기",
+    "Dip in salt"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
+    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "seoul-c008",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "광장시장 빈대떡",
+    "Gwangjang bindaetteok"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    5000,
+    8000
+   ],
+   "cau": 12400,
+   "rip": 18400,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
+    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "seoul-c039",
    "c": "dining",
    "ic": "coffee",
@@ -3061,41 +2650,77 @@
    "ph": []
   },
   {
-   "id": "seoul-c038",
+   "id": "seoul-yogurt",
    "c": "dining",
-   "ic": "coffee",
+   "ic": "ice",
    "n": [
-    "카페라테",
-    "Cafe latte"
+    "요거트 아이스크림",
+    "Frozen yogurt"
    ],
    "s": [
     "카페",
     "Cafe"
    ],
    "f": [
-    5000,
+    4000,
     7000
    ],
    "cau": 10800,
    "rip": 16100,
    "tg": [
-    "1잔",
-    "Per cup"
+    "현지가",
+    "Local price"
    ],
    "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
+    "토핑 무게 주의",
+    "Toppings are charged by weight"
    ],
    "si": 0,
-   "im": "coffee",
+   "im": "icecream",
    "vl": "local",
-   "ng": 0,
+   "ng": 1,
    "fixed": 0,
    "wt": [
-    "광장시장·통인시장이 관광지 식당보다 30% 쌉니다.",
-    "Gwangjang and Tongin markets are 30% under tourist restaurants."
+    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
+    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
    ],
-   "v5": 1,
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "sel-tteok",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "떡볶이 1인",
+    "Tteokbokki"
+   ],
+   "s": [
+    "분식",
+    "Snack bar"
+   ],
+   "f": [
+    4000,
+    7000
+   ],
+   "cau": 9000,
+   "rip": 12000,
+   "tg": [
+    "4~7천원",
+    "4,000–7,000"
+   ],
+   "tp": [
+    "관광지 8,000",
+    "Tourist spots 8,000"
+   ],
+   "si": 1,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "광장시장·통인시장이 관광지 식당보다 30% 쌉니다. 치킨은 체인(BBQ·교촌) 18,000~23,000원, 배달앱 할인 확인.",
+    "Gwangjang and Tongin markets run 30% under tourist restaurants; chicken chains (BBQ, Kyochon) are ₩18,000–23,000 — check delivery-app coupons."
+   ],
    "ph": []
   },
   {
@@ -3286,6 +2911,193 @@
    "ph": []
   },
   {
+   "id": "seoul-c083",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "토스트 1개",
+    "Korean toast"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    3500,
+    6000
+   ],
+   "cau": 9300,
+   "rip": 13800,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
+    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "sel-gimbap",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "마약김밥 1줄",
+    "Mayak gimbap"
+   ],
+   "s": [
+    "광장시장",
+    "Gwangjang"
+   ],
+   "f": [
+    4000,
+    6000
+   ],
+   "cau": 8000,
+   "rip": 10000,
+   "tg": [
+    "4~6천원",
+    "4,000–6,000"
+   ],
+   "tp": [
+    "3줄 12,000",
+    "Three rolls 12,000"
+   ],
+   "si": 1,
+   "im": "rice",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
+    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
+   ],
+   "ph": []
+  },
+  {
+   "id": "seoul-c078",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "컵밥",
+    "Cup rice"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    3500,
+    5500
+   ],
+   "cau": 8500,
+   "rip": 12600,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "rice",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
+    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "seoul-corndog",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "핫도그·명랑핫도그",
+    "Korean corn dog"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    3000,
+    5000
+   ],
+   "cau": 7800,
+   "rip": 11500,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "설탕 뿌린 버전",
+    "Sugar-coated is the trend"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
+    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "seoul-c007",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "계란빵",
+    "Egg bread"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    3000,
+    5000
+   ],
+   "cau": 7800,
+   "rip": 11500,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
+    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "seoul-coffee",
    "c": "dining",
    "ic": "coffee",
@@ -3321,6 +3133,156 @@
     "Mega Coffee and Compose run ₩1,500–2,500; Starbucks ₩4,500; canned convenience coffee ₩1,500."
    ],
    "std": 1,
+   "ph": []
+  },
+  {
+   "id": "sel-hotteok",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "호떡 1개",
+    "Hotteok"
+   ],
+   "s": [
+    "명동·남대문",
+    "Myeongdong"
+   ],
+   "f": [
+    2000,
+    3000
+   ],
+   "cau": 4000,
+   "rip": 5000,
+   "tg": [
+    "2~3천원",
+    "2,000–3,000"
+   ],
+   "tp": [
+    "명동 4,000",
+    "Myeongdong 4,000"
+   ],
+   "si": 1,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
+    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
+   ],
+   "ph": []
+  },
+  {
+   "id": "seoul-eomuk",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "어묵 꼬치",
+    "Fish-cake skewer"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    1500,
+    3000
+   ],
+   "cau": 4600,
+   "rip": 6900,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "국물은 무료",
+    "Broth is free"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
+    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "seoul-bungeo",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "붕어빵",
+    "Bungeoppang"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    2000,
+    3000
+   ],
+   "cau": 4600,
+   "rip": 6900,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "겨울 노점",
+    "Winter street food"
+   ],
+   "si": 0,
+   "im": "taiyaki",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 이마트·롯데마트가 편의점보다 30~40% 쌉니다.",
+    "Fruit: E-Mart and Lotte Mart are 30–40% under convenience stores."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "seoul-c084",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "편의점 삼각김밥",
+    "Triangle kimbap"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "cau": 3900,
+   "rip": 5800,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "rice",
+   "vl": "street",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "CU·GS25 도시락 4,500~6,500원, 1+1 행사가 잦습니다. 관광지 점포가 10~20% 비쌉니다.",
+    "CU and GS25 bento are ₩4,500–6,500 with frequent 1+1 deals; tourist-area branches charge 10–20% more."
+   ],
+   "v5": 1,
    "ph": []
   },
   {
@@ -3983,43 +3945,6 @@
    "ph": []
   },
   {
-   "id": "seoul-c058",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "자석 기념품",
-    "Fridge magnet"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    5000,
-    10000
-   ],
-   "cau": 15500,
-   "rip": 23000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "magnet",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "대형마트(이마트·롯데마트)가 편의점보다 30~40% 쌉니다. 공항 면세점은 1.5배. 김치는 마트 김치 코너가 가성비.",
-    "Hypermarkets (E-Mart, Lotte Mart) are 30–40% under convenience stores; the airport is 1.5×. Supermarket kimchi is the value pick."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "seoul-magnet",
    "c": "gift",
    "ic": "gift",
@@ -4301,7 +4226,6 @@
     "Shuttle costs extra"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -4409,7 +4333,6 @@
     "Online discounts"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -4697,7 +4620,6 @@
     "Secret Garden costs 5,000 more"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -4970,5 +4892,31 @@
    "심야 택시 할증 20%, 관광지 물가. 택시 앱 사용.",
    "Late-night taxis add 20%; tourist areas cost more. Use a taxi app."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "police",
+   "n": "112",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "119",
+   "t": [
+    "구급·소방",
+    "Ambulance / fire"
+   ]
+  },
+  {
+   "k": "help",
+   "n": "1345",
+   "t": [
+    "외국인 안내",
+    "Foreigner helpline"
+   ]
+  }
+ ]
 }

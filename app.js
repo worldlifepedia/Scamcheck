@@ -123,6 +123,13 @@
       guideNote: "2026년 12월 확인 기준입니다. 규정·요금은 바뀔 수 있으니 출발 전 공식 사이트에서 한 번 더 확인하세요.",
       guideEmpty: "이 항목은 준비 중입니다.",
       fixedBadge: "정찰제 · 메뉴판 가격", fixedNote: "부르는 값이 아니라 메뉴·정찰 가격입니다. 아래 팁과 주문 문장만 확인하세요.",
+      showTitle: "현장 쇼카드", showSub: "주문·응급 — 화면을 크게 띄워 그대로 보여주세요",
+      showTabOrder: "식당 주문", showTabHelp: "응급·연락", showJump: "현장 쇼카드 · 주문·응급",
+      orderHint: "식당·노점에서 이 카드를 눌러 크게 보여주세요",
+      emgTitle: "응급 번호", emgHint: "탭하면 바로 걸립니다", consular: "영사콜센터 (24시간)",
+      hotelTitle: "내 숙소 메모", hotelPh: "숙소 이름·주소 — 택시·경찰에 보여줄 메모", hotelSave: "저장", hotelSaved: "저장했습니다",
+      hotelOffline: "이 기기에만 저장됩니다", showBigHint: "이 화면을 그대로 보여주세요",
+      offFail: "이 브라우저 환경(시크릿 모드 등)에서는 오프라인 저장이 제한됩니다. 지금 저장한 도시는 이번 화면에서만 열립니다.",
     },
     en: {
       kicker: "2026 travel prices · overcharge check",
@@ -228,6 +235,13 @@
       guideNote: "Checked December 2026. Rules and fares change — confirm on the official site before you fly.",
       guideEmpty: "This section is being prepared.",
       fixedBadge: "Fixed price · as listed", fixedNote: "This is a listed menu or counter price, not a quote. Use the tip and the order phrase below.",
+      showTitle: "Show cards", showSub: "Ordering and emergencies — hold the screen up",
+      showTabOrder: "Ordering", showTabHelp: "Help & contacts", showJump: "Show cards · order & help",
+      orderHint: "Tap a card to show it full screen at the table",
+      emgTitle: "Emergency numbers", emgHint: "Tap to call", consular: "Korean consular centre (24h)",
+      hotelTitle: "My hotel note", hotelPh: "Hotel name and address — show a driver or the police", hotelSave: "Save", hotelSaved: "Saved",
+      hotelOffline: "Stored on this device only", showBigHint: "Show this screen as it is",
+      offFail: "This browser (private mode, for example) blocks offline saving. Cities saved now will only open in this session.",
     }
   };
   const t = (k) => I18N[state.lang][k];
@@ -249,6 +263,19 @@
     return v.toLocaleString(state.lang === "ko" ? "ko-KR" : "en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec });
   }
   function money(n, sym, cur) { return sym + fmtNum(n, cur); }
+  // iOS numeric keyboards give "12,5" in half of Europe and "1,200" means 1200.
+  function numVal(raw) {
+    let v = String(raw == null ? "" : raw).replace(/[^\d.,]/g, "");
+    if (v.includes(",") && v.includes(".")) v = v.replace(/,/g, "");
+    else if (v.includes(",")) {
+      const parts = v.split(",");
+      if (parts.length === 2 && parts[1].length <= 2) v = parts[0] + "." + parts[1];
+      else v = v.replace(/,/g, "");
+    }
+    const dots = v.split(".");
+    if (dots.length > 2) v = dots.shift() + "." + dots.join("");
+    return parseFloat(v);
+  }
   // VND/IDR/HUF/CLP run into the millions; a compact "k" keeps the range from
   // being clipped on a 360px row ("₫50,000–75,..." was the v4.4.6 bug).
   const BIG_CUR = { VND: 1, IDR: 1, HUF: 1, CLP: 1 };
@@ -356,17 +383,19 @@
     }
     if (parts.length) enterCity(parts[0], true);
     else {
+      renderedSlug = null;
       if (state.city) { state.city = null; showView("home"); }
       if (langChanged) { $("#homeFlag").textContent = homeC().flag; $("#homeCur").textContent = homeC().cur; renderHome(); }
     }
   }
-  function go(hash) { location.hash = hash; }
+  function go(hash) { hideMapPop(); location.hash = hash; }
   function showView(v) {
     $("#view-home").hidden = v !== "home";
     $("#view-city").hidden = v !== "city";
     document.body.classList.toggle("in-city", v === "city");
     renderQuickBar();
-    window.scrollTo({ top: 0, behavior: "instant" });
+    hideMapPop();
+    window.scrollTo({ top: 0, behavior: "auto" });
   }
 
   /* ---------- home ---------- */
@@ -431,6 +460,7 @@
   function quickItems() {
     if (state.city) return [
       { k: "search", ic: "search", label: t("qbSearch"), aria: t("qbSearchAria") },
+      { k: "show", ic: "chat", label: t("showTitle"), aria: t("showSub") },
       { k: "guide", ic: "globe", label: t("qbGuide"), aria: t("qbGuideAria") },
       { k: "scam", ic: "alert", label: t("qbScam"), aria: t("qbScamAria") },
       { k: "card", ic: "card", label: t("qbCard"), aria: t("qbCardAria") },
@@ -463,6 +493,7 @@
     if (k === "search") return focusCitySearch();
     if (k === "card") { const p = await cityPack(); if (p) openCard(p, false); return; }
     if (k === "guide") { const p = await cityPack(); if (p) openTips(p); return; }
+    if (k === "show") { const p = await cityPack(); if (p) openShowcards(p, "order"); return; }
     if (k === "scam") {
       const p = await cityPack(); if (!p) return;
       state.scamOnly = true; state.cat = "all"; state.q = "";
@@ -731,22 +762,27 @@
     const kr = state.home === "KR" && state.lang === "ko";
     if (kr) {
       const g = KR_GEAR.find(x => x.id === p) || KR_GEAR[0];
-      return `<a class="gear-card" href="${g.u}" target="_blank" rel="sponsored noopener">
+      return `<a class="gear-card" href="${g.u}" target="_blank" rel="sponsored noopener noreferrer">
         <img class="gear-img" src="${g.img}" alt="${esc(g.n)}" loading="lazy" width="62" height="62">
         <span class="gear-body"><span class="gear-brand">Coupang</span><b>${esc(g.n)}</b><em>${esc(g.d)}</em><span class="gear-meta"><span class="gear-price">${esc(g.p)}</span><span class="gear-rate">${esc(g.r)}</span></span></span>
         <span class="gear-cta coupang">${t("coupangSee")} →</span></a>`;
     }
     const m = M.products.find(x => x.id === p) || M.products[0];
-    return `<a class="gear-card" href="${AFF.amazon(m.asin)}" target="_blank" rel="sponsored noopener">
+    return `<a class="gear-card" href="${AFF.amazon(m.asin)}" target="_blank" rel="sponsored noopener noreferrer">
       <img class="gear-img" src="${m.img}" alt="${esc(m.name[1])}" loading="lazy" width="62" height="62">
       <span class="gear-body"><span class="gear-brand">Amazon</span><b>${esc(state.lang === "ko" ? m.name[0] : m.name[1])}</b><em>${esc(state.lang === "ko" ? m.why[0] : m.why[1])}</em><span class="gear-meta"><span class="gear-price">$${m.price}</span><span class="gear-rate">★${m.rating} (${m.reviews.toLocaleString("en-US")})</span></span></span>
       <span class="gear-cta">${t("amazonSee")} →</span></a>`;
   }
 
   /* ---------- city ---------- */
+  let renderedSlug = null, navSeq = 0;
   async function enterCity(slug, fromRoute) {
     const meta = state.list && state.list.find(c => c.slug === slug);
     if (!meta) return;
+    // hashchange fires after go("#/ko/<slug>"), so the same city must not render twice
+    if (fromRoute && renderedSlug === slug && state.city === slug && !$("#view-city").hidden) return;
+    const myNav = ++navSeq;
+    hideMapPop();
     state.city = slug; state.cat = "all"; state.q = ""; state.scamOnly = false; state.collapsed = {}; state.guideOpen = false;
     if (!fromRoute) go("#/" + state.lang + "/" + slug);
     showView("city");
@@ -761,7 +797,7 @@
     $("#cityMetrics").innerHTML = renderMetrics(meta, true);
     $("#cityWarn").innerHTML = `<svg><use href="#i-alert"/></svg><span>${esc(L(meta.warn))}</span>`;
     const pack = await loadCity(slug);
-    if (state.city !== slug) return;
+    if (myNav !== navSeq || state.city !== slug) return;
     renderCity(pack);
   }
 
@@ -777,17 +813,22 @@
     }).join("");
   }
 
+  const loadingPacks = {};      // one request per city even when two routes race
   async function loadCity(slug) {
     if (state.packs[slug]) return state.packs[slug];
-    try {
-      const r = await fetch("packs/" + slug + ".json", { cache: "no-cache" });
-      if (!r.ok) throw new Error("http");
-      const d = await r.json(); state.packs[slug] = d; S.setPack(slug, d); return d;
-    } catch (e) {
-      const c = S.pack(slug);
-      if (c) { state.packs[slug] = c; return c; }
-      throw e;
-    }
+    if (loadingPacks[slug]) return loadingPacks[slug];
+    loadingPacks[slug] = (async () => {
+      try {
+        const r = await fetch("packs/" + slug + ".json", { cache: "no-cache" });
+        if (!r.ok) throw new Error("http");
+        const d = await r.json(); state.packs[slug] = d; S.setPack(slug, d); return d;
+      } catch (e) {
+        const c = S.pack(slug);
+        if (c) { state.packs[slug] = c; return c; }
+        throw e;
+      } finally { delete loadingPacks[slug]; }
+    })();
+    return loadingPacks[slug];
   }
   function myItems() { return state.city ? S.myItems(state.city) : []; }
 
@@ -798,10 +839,10 @@
     const base = ko ? "ko/" : "en/";
     el.innerHTML = ko
       ? `<p><b>ScamCheck</b> · 데이터 기준 2026-11-30 · <a href="${base}methodology/">데이터 기준</a> · <a href="${base}about/">소개</a> · <a href="${base}privacy/">개인정보</a> · <a href="${base}affiliate/">제휴 고지</a></p>
-         <p>환율은 <a href="https://open.er-api.com" target="_blank" rel="noopener">open.er-api.com</a>의 공개 환율을 씁니다. 가격은 공개 요금표·현지 물가 자료를 교차한 범위이며 현장에서 달라질 수 있습니다.</p>
+         <p>환율은 <a href="https://open.er-api.com" target="_blank" rel="noopener noreferrer">open.er-api.com</a>의 공개 환율을 씁니다. 가격은 공개 요금표·현지 물가 자료를 교차한 범위이며 현장에서 달라질 수 있습니다.</p>
          <p>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. Amazon Associate로서 해당 구매에서 수수료를 받습니다.</p>`
       : `<p><b>ScamCheck</b> · data as of 2026-11-30 · <a href="${base}methodology/">How the data works</a> · <a href="${base}about/">About</a> · <a href="${base}privacy/">Privacy</a> · <a href="${base}affiliate/">Affiliate notice</a></p>
-         <p>Rates come from the public <a href="https://open.er-api.com" target="_blank" rel="noopener">open.er-api.com</a> feed. Prices are ranges cross-checked against public tariffs and local price data and can differ on the ground.</p>
+         <p>Rates come from the public <a href="https://open.er-api.com" target="_blank" rel="noopener noreferrer">open.er-api.com</a> feed. Prices are ranges cross-checked against public tariffs and local price data and can differ on the ground.</p>
          <p>We take part in the Coupang Partners programme and the Amazon Associates programme and may earn a commission on qualifying purchases.</p>`;
   }
 
@@ -811,10 +852,13 @@
     $("#cityEn").textContent = state.lang === "ko" ? city.name[1] : L(city.country);
     $("#cityCur").textContent = city.cur;
     $("#cityWarn").innerHTML = `<svg><use href="#i-alert"/></svg><span>${esc(L(city.warn))}</span>`;
+    renderedSlug = city.slug;
     const cmeta = (state.list && state.list.find(x => x.slug === city.slug)) || city;
     $("#cityMetrics").innerHTML = renderMetrics(cmeta, false);
     const gj = $("#guideJump");
     if (gj) gj.onclick = () => openTips(city);
+    const sj = $("#showJump");
+    if (sj) { sj.onclick = () => openShowcards(city, "order"); const sjt = $("#showJumpTxt"); if (sjt) sjt.textContent = t("showJump"); }
     const gjt = $("#guideJumpTxt"); if (gjt) gjt.textContent = t("guideJump");
     $("#cityQ").value = state.q;
     $("#cityQ").placeholder = t("searchIn");
@@ -869,8 +913,8 @@
     if (window.scrollY > y + 4) window.scrollTo({ top: y, behavior: reduceMotion() ? "auto" : "smooth" });
   }
   function catLabel(c) {
-    const ko = { taxi: "택시·교통", fruit: "과일·야시장", dining: "식당·카페", gift: "기념품·특산품", ticket: "마사지·투어·입장권", mart: "편의점·마트" };
-    const en = { taxi: "Transport", fruit: "Fruit & night markets", dining: "Restaurants & cafes", gift: "Souvenirs", ticket: "Massage, tours & tickets", mart: "Stores & marts" };
+    const ko = { taxi: "택시·교통", fruit: "과일·시장", dining: "먹거리·식당", gift: "기념품·특산품", ticket: "마사지·투어·입장권", mart: "편의점·마트" };
+    const en = { taxi: "Transport", fruit: "Fruit & produce", dining: "Food & dining", gift: "Souvenirs", ticket: "Massage, tours & tickets", mart: "Stores & marts" };
     return (state.lang === "ko" ? ko : en)[c];
   }
   function venueLabel(v) { const x = VENUE[v]; return x ? (state.lang === "ko" ? x[0] : x[1]) : ""; }
@@ -914,10 +958,16 @@
       const label = state.scamOnly ? t("scamOnly") : (state.cat === "all" ? t("all") : catLabel(state.cat));
       head.innerHTML = `<b>${esc(label)}</b><span>${items.length}${state.lang === "ko" ? "개" : " items"}</span>`;
       body.appendChild(head);
-      if (!items.length) { body.innerHTML = `<div class="empty">${t("noResult")}</div>`; return; }
-      const list = document.createElement("div"); list.className = "list";
-      items.forEach(it => list.appendChild(rowEl(it, city)));
-      body.appendChild(list);
+      if (!items.length) {
+        // keep the guide and the price note below — only the result area is empty
+        const e = document.createElement("div"); e.className = "empty";
+        e.textContent = t("noResult");
+        body.appendChild(e);
+      } else {
+        const list = document.createElement("div"); list.className = "list";
+        items.forEach(it => list.appendChild(rowEl(it, city)));
+        body.appendChild(list);
+      }
     } else {
       const utils = document.createElement("div"); utils.className = "utils";
       const card = document.createElement("button"); card.className = "util";
@@ -1039,7 +1089,7 @@
       </div>`}
       ${it.c === "taxi" ? taxiCompare(it, city) : ""}
       <div class="say">
-        <div class="say-head"><h3>${t("sayIt")}</h3><span>${t("sayHint")}</span></div>
+        <div class="say-head"><h3>${t("sayIt")}</h3><button class="say-more" id="sayShow">${esc(t("showJump"))} →</button></div>
         ${phrases.slice(0, 2).map((p, idx) => `<button class="phrase" data-show="${idx}" aria-label="${esc(lg === "ko" ? p.ko : p.en)}">
           <span class="ph-loc">${esc(p.loc)}</span>
           <span class="ph-rom">${esc(lg === "ko" && p.kr ? p.kr : p.rom)}</span>
@@ -1056,7 +1106,7 @@
         <div class="rep-head"><h3>${t("reports")}</h3><button class="btn-ghost" data-report>${t("reportShort")} +</button></div>
         <div id="repList">${reportRows(reportList, city, it)}</div>
       </div>
-      <div class="src"><b>${t("sources")}</b>${srcs.map(s => `<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)} · ${esc(s.d)}</a>`).join("<span> · </span>")}</div>
+      <div class="src"><b>${t("sources")}</b>${srcs.map(s => `<a href="${esc(s.u)}" target="_blank" rel="noopener noreferrer">${esc(s.t)} · ${esc(s.d)}</a>`).join("<span> · </span>")}</div>
     `;
     openSheet();
     const input = $("#jIn");
@@ -1065,8 +1115,9 @@
       input.addEventListener("focus", () => setTimeout(() => input.scrollIntoView({ block: "center", behavior: "smooth" }), 250));
     }
     sheet.querySelectorAll("[data-show]").forEach(b => b.onclick = () => showPhrase(phrases[+b.dataset.show], city));
+    const ss = $("#sayShow"); if (ss) ss.onclick = () => openShowcards(city, "order");
     const sj = $("#showJudge"); if (sj) sj.onclick = () => {
-      const v = parseFloat(($("#jIn").value || "").replace(/[^0-9.]/g, ""));
+      const v = numVal($("#jIn").value);
       const kind = verdictOf(it, v);
       if (kind === "fair" || !kind) showPhrase(phrases[0], city);
       else showOffer(city, it, it.f[0] + (it.f[1] - it.f[0]) * 0.4);
@@ -1102,8 +1153,7 @@
   }
 
   function updateJudge(it, city) {
-    const raw = $("#jIn").value.replace(/[^0-9.]/g, "");
-    const v = parseFloat(raw);
+    const v = numVal($("#jIn").value);
     const h = homeC();
     $("#jHome").textContent = isFinite(v) && v > 0 ? (h.cur === city.cur ? "" : "≈ " + h.sym + fmtNum(conv(v, city.cur, h.cur), h.cur)) : "";
     const max = Math.max(it.rip * 1.35, it.f[1] * 2.2, 1);
@@ -1126,7 +1176,7 @@
       vd.querySelector(".v-main").textContent = m[2];
       const gap = kind === "fair" ? 0 : Math.max(0, v - it.f[1]);
       vd.querySelector(".v-sub").textContent = kind === "fair" ? "" : (state.lang === "ko"
-        ? (kind === "nego" ? `${esc(money(gap, city.sym, city.cur))}만 깎으면 정상` : `정상 상한 ${esc(m[3])} · ${esc(money(gap, city.sym, city.cur))} 더 부름`)
+        ? (kind === "nego" ? `${money(gap, city.sym, city.cur)}만 깎으면 정상` : `정상 상한 ${m[3]} · ${money(gap, city.sym, city.cur)} 더 부름`)
         : (kind === "nego" ? `${money(gap, city.sym, city.cur)} less and it is fair` : `Fair top ${m[3]} · ${money(gap, city.sym, city.cur)} over`));
     }
   }
@@ -1134,15 +1184,15 @@
   function affFor(city, it) {
     const isAirport = /airport|공항/i.test(it.n[0] + it.n[1] + it.s[0] + it.s[1]) || it.id.includes("airport");
     if (isAirport) {
-      if (city.slug === "seoul") return `<a class="ctx-card" href="${AFF.klookArex}" target="_blank" rel="sponsored noopener"><span class="ctx-ico">🚐</span><span><b>${t("transfer")}</b><em>${t("transferSub")}</em></span><span class="ctx-cta">${t("transferSee")} →</span></a>`;
-      if (["tokyo", "osaka", "fukuoka"].includes(city.slug)) return `<a class="ctx-card" href="${AFF.klookJp}" target="_blank" rel="sponsored noopener"><span class="ctx-ico">🚄</span><span><b>${state.lang === "ko" ? "공항철도·패스 미리 예약" : "Airport rail & passes"}</b><em>${state.lang === "ko" ? "현장 발권 줄을 건너뛰세요" : "Skip the ticket line"}</em></span><span class="ctx-cta">${t("transferSee")} →</span></a>`;
+      if (city.slug === "seoul") return `<a class="ctx-card" href="${AFF.klookArex}" target="_blank" rel="sponsored noopener noreferrer"><span class="ctx-ico">🚐</span><span><b>${t("transfer")}</b><em>${t("transferSub")}</em></span><span class="ctx-cta">${t("transferSee")} →</span></a>`;
+      if (["tokyo", "osaka", "fukuoka"].includes(city.slug)) return `<a class="ctx-card" href="${AFF.klookJp}" target="_blank" rel="sponsored noopener noreferrer"><span class="ctx-ico">🚄</span><span><b>${state.lang === "ko" ? "공항철도·패스 미리 예약" : "Airport rail & passes"}</b><em>${state.lang === "ko" ? "현장 발권 줄을 건너뛰세요" : "Skip the ticket line"}</em></span><span class="ctx-cta">${t("transferSee")} →</span></a>`;
     }
     if (it.c === "ticket" && it.rip > it.f[1] * 2) {
       const s = it.si != null ? city.src[it.si] : city.src[0];
-      return `<a class="ctx-card" href="${esc(s ? s.u : "#")}" target="_blank" rel="noopener"><span class="ctx-ico">🎫</span><span><b>${t("official")}</b><em>${t("officialSub")}</em></span><span class="ctx-cta">${esc(s ? s.t : "")} →</span></a>`;
+      return `<a class="ctx-card" href="${esc(s ? s.u : "#")}" target="_blank" rel="noopener noreferrer"><span class="ctx-ico">🎫</span><span><b>${t("official")}</b><em>${t("officialSub")}</em></span><span class="ctx-cta">${esc(s ? s.t : "")} →</span></a>`;
     }
     if (city.slug === "bangkok" && it.id.includes("sim") || (it.id.includes("sim") && it.c === "mart")) {
-      return `<a class="ctx-card" href="${AFF.airalo}" target="_blank" rel="sponsored noopener"><span class="ctx-ico">📱</span><span><b>${t("esim")}</b><em>${t("esimSub")}</em></span><span class="ctx-cta">${t("esimSee")} →</span></a>`;
+      return `<a class="ctx-card" href="${AFF.airalo}" target="_blank" rel="sponsored noopener noreferrer"><span class="ctx-ico">📱</span><span><b>${t("esim")}</b><em>${t("esimSub")}</em></span><span class="ctx-cta">${t("esimSee")} →</span></a>`;
     }
     return "";
   }
@@ -1163,7 +1213,7 @@
   }
   function mgCard(key, label) {
     const g = gearItem(key);
-    return `<a class="mg" href="${g.href}" target="_blank" rel="sponsored noopener">
+    return `<a class="mg" href="${g.href}" target="_blank" rel="sponsored noopener noreferrer">
       <img src="${g.img}" alt="" width="46" height="46" loading="lazy" decoding="async">
       <span class="mg-t"><span class="mg-b">${esc(label)} · ${g.brand}</span><b>${esc(g.name)}</b><em>${esc(g.why)}</em><span class="mg-p">${esc(g.price)} <span>${esc(g.rate)}</span></span></span>
       <span class="mg-c">${esc(g.cta)}</span></a>`;
@@ -1202,7 +1252,7 @@
   function gearMini(key) {
     const g = gearItem(key);
     const lab = GEAR_LABEL[key] ? (GEAR_LABEL[key][state.lang === "ko" ? 0 : 1]) : (state.lang === "ko" ? "준비물" : "Gear");
-    return `<a class="mg-mini" href="${g.href}" target="_blank" rel="sponsored noopener"><b>${esc(lab)}</b><span>${esc(g.brand)} · ${esc(g.price)}</span><svg><use href="#i-chev"/></svg></a>`;
+    return `<a class="mg-mini" href="${g.href}" target="_blank" rel="sponsored noopener noreferrer"><b>${esc(lab)}</b><span>${esc(g.brand)} · ${esc(g.price)}</span><svg><use href="#i-chev"/></svg></a>`;
   }
   function scamSection(city) {
     const ms = (city.safety && city.safety.methods) || [];
@@ -1254,64 +1304,78 @@
     if (tab === "depart") add(tp.depart);
     return rows;
   }
+  function tipsParts(city, tab) {
+    const tp = city.tips || {};
+    const prac = tab === "prep" ? (tp.practical || []).map(x => {
+      const href = x.link && AFF_LINK[x.link] ? AFF_LINK[x.link]() : "";
+      const label = x.link && AFF_NAME[x.link] ? AFF_NAME[x.link][state.lang === "ko" ? 0 : 1] : "";
+      return `<div class="trow prac"><b>${esc(L(x.t))}</b><span>${esc(L(x.b))}</span>${href ? `<a class="tlink" href="${href}" target="_blank" rel="sponsored noopener noreferrer">${esc(label)}<svg><use href="#i-chev"/></svg></a>` : ""}</div>`;
+    }).join("") : "";
+    const rows = guideRows(tp, tab).map(r => `<li>${esc(L(r))}</li>`).join("");
+    const tabs = GUIDE_TABS.map(x => `<button class="gtab${x.k === tab ? " on" : ""}" data-gtab="${x.k}"><span>${x.ico}</span>${esc(t("tg" + x.k.charAt(0).toUpperCase() + x.k.slice(1)))}</button>`).join("");
+    const body = `
+        ${rows ? `<ul class="glist">${rows}</ul>` : `<p class="gempty">${esc(t("guideEmpty"))}</p>`}
+        ${prac ? `<div class="gsub">${esc(t("tipPractical"))}</div><div class="trows">${prac}</div>` : ""}
+        <p class="gnote">${esc(t("guideNote"))}</p>`;
+    return { tabs, body };
+  }
   function openTips(city) {
     const tp = city.tips || {};
     const tab = state.guideTab && guideRows(tp, state.guideTab).length ? state.guideTab : "prep";
     state.guideTab = tab;
+    const parts = tipsParts(city, tab);
     const body = $("#sheetBody");
-    const prac = tab === "prep" ? (tp.practical || []).map(x => {
-      const href = x.link && AFF_LINK[x.link] ? AFF_LINK[x.link]() : "";
-      const label = x.link && AFF_NAME[x.link] ? AFF_NAME[x.link][state.lang === "ko" ? 0 : 1] : "";
-      return `<div class="trow prac"><b>${esc(L(x.t))}</b><span>${esc(L(x.b))}</span>${href ? `<a class="tlink" href="${href}" target="_blank" rel="sponsored noopener">${esc(label)}<svg><use href="#i-chev"/></svg></a>` : ""}</div>`;
-    }).join("") : "";
-    const rows = guideRows(tp, tab).map(r => `<li>${esc(L(r))}</li>`).join("");
     body.innerHTML = `
       <div class="sheet-head"><span class="sh-ico" style="--ac:${city.accent}"><svg><use href="#i-globe"/></svg></span>
         <div class="sh-txt"><h2 id="sheetTitle">${esc(t("guideTitle"))}</h2><p>${esc(L(city.name))} · ${esc(t("guideSub"))}</p></div>
         <button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
-      <div class="gtabs">${GUIDE_TABS.map(x => `<button class="gtab${x.k === tab ? " on" : ""}" data-gtab="${x.k}"><span>${x.ico}</span>${esc(t("tg" + x.k.charAt(0).toUpperCase() + x.k.slice(1)))}</button>`).join("")}</div>
-      <div class="gbody">
-        ${rows ? `<ul class="glist">${rows}</ul>` : `<p class="gempty">${esc(t("guideEmpty"))}</p>`}
-        ${prac ? `<div class="gsub">${esc(t("tipPractical"))}</div><div class="trows">${prac}</div>` : ""}
-        <p class="gnote">${esc(t("guideNote"))}</p>
-      </div>`;
+      <div class="gtabs" id="gTabs">${parts.tabs}</div>
+      <div class="gbody" id="gBody">${parts.body}</div>`;
     openSheet();
     body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
-    body.querySelectorAll("[data-gtab]").forEach(b => b.onclick = () => {
+    // tab switch repaints the two panels only — never re-opens (or stacks) the sheet.
+    // onclick (not addEventListener) so a second open replaces the handler.
+    body.onclick = (e) => {
+      const b = e.target.closest("[data-gtab]");
+      if (!b) return;
       state.guideTab = b.dataset.gtab;
-      openTips(city);
-      const act = $("#sheetBody").querySelector(".gtab.on");
+      const nx = tipsParts(city, state.guideTab);
+      $("#gTabs").innerHTML = nx.tabs; $("#gBody").innerHTML = nx.body;
+      const act = $("#gTabs").querySelector(".gtab.on");
       if (act) act.scrollIntoView({ inline: "center", block: "nearest" });
       $("#sheet").scrollTop = 0;
-    });
+    };
   }
 
   /* ---------- offline sheet ---------- */
+  function offlineParts(list, cached) {
+    const rows = cached.length
+      ? cached.map(c => `<span class="off-chip">${esc(L(c.name))}</span>`).join("")
+      : `<p class="off-none">${esc(t("offlineNone"))}</p>`;
+    return `<div class="off-stat" id="offStat"><b>${cached.length}<span>/${list.length}</span></b><em>${esc(t("offlineCached"))}</em><small>${esc(t("offlineSize")(cached.length))}</small></div>
+      <div class="off-chips" id="offChips">${rows}</div>`;
+  }
   function openOffline() {
     const list = state.list || [];
     const cached = list.filter(c => S.pack(c.slug));
     const body = $("#sheetBody");
-    const rows = cached.length
-      ? cached.map(c => `<span class="off-chip">${esc(L(c.name))}</span>`).join("")
-      : `<p class="off-none">${esc(t("offlineNone"))}</p>`;
     body.innerHTML = `
       <div class="sheet-head"><span class="sh-ico" style="--ac:#38bdf8"><svg><use href="#i-plane"/></svg></span>
         <div class="sh-txt"><h2 id="sheetTitle">${esc(t("offlineTitle"))}</h2><p>${esc(t("offlineSub"))}</p></div>
         <button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
-      <div class="off-stat"><b>${cached.length}<span>/${list.length}</span></b><em>${esc(t("offlineCached"))}</em><small>${esc(t("offlineSize")(cached.length))}</small></div>
-      <div class="off-chips">${rows}</div>
+      <div id="offBody">${offlineParts(list, cached)}</div>
       <button class="btn-primary off-save" id="offSave">${esc(t("offlineSave"))}</button>
-      <p class="aff-note">${esc(t("offlineNeed"))}</p>`;
+      <p class="aff-note" id="offNote">${esc(t("offlineNeed"))}</p>`;
     openSheet();
     body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
     const btn = $("#offSave");
     btn.onclick = async () => {
       btn.disabled = true; btn.textContent = t("offlineSaving");
-      let ok = 0;
+      let ok = 0, failed = false;
       for (const c of list) {
         try {
           const r = await fetch("packs/" + c.slug + ".json", { cache: "no-cache" });
-          if (r.ok) { S.setPack(c.slug, await r.json()); ok++; }
+          if (r.ok) { if (S.setPack(c.slug, await r.json()) === false) failed = true; ok++; }
         } catch (e) { }
         btn.textContent = `${t("offlineSaving")} ${ok}/${list.length}`;
       }
@@ -1322,11 +1386,100 @@
       btn.textContent = `${t("offlineDone")} · ${ok}/${list.length}`;
       btn.disabled = false;
       toast(`${t("offlineDone")} · ${ok}/${list.length}`);
-      openOffline();
+      // repaint the two lists inside the open sheet instead of opening it again
+      const nowCached = list.filter(c => S.pack(c.slug));
+      $("#offBody").innerHTML = offlineParts(list, nowCached);
+      const note = $("#offNote");
+      if (failed || !S.available()) {
+        note.textContent = t("offFail"); note.classList.add("off-warn");
+      } else {
+        note.textContent = t("offlineNeed"); note.classList.remove("off-warn");
+      }
     };
   }
 
   /* ---------- phrases ---------- */
+  /* ---------- show cards: ordering + emergencies ---------- */
+  function bigCard(loc, sub, mean, foot) {
+    $("#showInner").innerHTML = `<div class="show-loc">${esc(loc)}</div>
+      ${sub ? `<div class="show-rom">${esc(sub)}</div>` : ""}
+      <div class="show-mean">${esc(mean)}</div>
+      <div class="show-foot">${esc(foot || t("showBigHint"))}</div>`;
+    $("#showCard").hidden = false;
+    document.body.classList.add("locked");
+  }
+  function orderPhrases(city) { return ((M.order || {})[city.countrySlug]) || []; }
+  function emgRows(city) {
+    const rows = (city.emg || []).map(e => ({ k: e.k, n: e.n, t: L(e.t), tel: String(e.n).replace(/[^0-9+]/g, "") }));
+    const cons = M.consular;
+    if (cons) rows.push({ k: "consular", n: cons.num, t: t("consular"), tel: cons.tel });
+    return rows;
+  }
+  function showCardsBody(city, tab) {
+    const lg = state.lang === "ko";
+    if (tab === "help") {
+      const emg = emgRows(city).map(e => `<a class="emg" href="tel:${esc(e.tel)}"><b>${esc(e.n)}</b><span>${esc(e.t)}</span></a>`).join("");
+      const hotel = S.prefs().hotel || "";
+      return `<div class="emg-title">${esc(t("emgTitle"))}<em>${esc(t("emgHint"))}</em></div>
+        <div class="emg-grid">${emg}</div>
+        <div class="hotel-box"><div class="hb-head"><b>${esc(t("hotelTitle"))}</b><em>${esc(t("hotelOffline"))}</em></div>
+          <input id="hotelNote" type="text" maxlength="90" placeholder="${esc(t("hotelPh"))}" value="${esc(hotel)}">
+          <div class="hb-acts"><button class="btn-ghost" id="hotelBig">${esc(t("showIt"))}</button><button class="btn-primary hb-save" id="hotelSave">${esc(t("hotelSave"))}</button></div></div>`;
+    }
+    const list = orderPhrases(city);
+    if (!list.length) return `<p class="gempty">${esc(t("guideEmpty"))}</p>`;
+    return `<p class="d-small show-hint">${esc(t("orderHint"))}</p>
+      <div class="show-list">${list.map((o, i) => `<button class="show-row" data-big="${i}">
+        <span class="sr-txt"><b>${esc(o.loc)}</b><em>${esc(lg && o.kr ? o.kr : o.rom)}</em></span>
+        <span class="sr-mean">${esc(lg ? o.ko : o.en)}</span>
+        <svg><use href="#i-chev"/></svg></button>`).join("")}</div>`;
+  }
+  function openShowcards(city, tab) {
+    if (!city) return;
+    state.showTab = tab || state.showTab || "order";
+    const body = $("#sheetBody");
+    const tbtn = (k, label) => `<button class="gtab${state.showTab === k ? " on" : ""}" data-stab="${k}">${esc(label)}</button>`;
+    body.innerHTML = `
+      <div class="sheet-head"><span class="sh-ico" style="--ac:${city.accent}"><svg><use href="#i-chat"/></svg></span>
+        <div class="sh-txt"><h2 id="sheetTitle">${esc(t("showTitle"))}</h2><p>${esc(L(city.name))} · ${esc(t("showSub"))}</p></div>
+        <button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
+      <div class="gtabs">${tbtn("order", t("showTabOrder"))}${tbtn("help", t("showTabHelp"))}</div>
+      <div class="gbody" id="showBody">${showCardsBody(city, state.showTab)}</div>`;
+    openSheet();
+    body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    bindShowSheet(city);
+  }
+  function bindShowSheet(city) {
+    const body = $("#sheetBody");
+    body.onclick = (e) => {
+      const tab = e.target.closest("[data-stab]");
+      if (tab) {
+        state.showTab = tab.dataset.stab;
+        body.querySelectorAll("[data-stab]").forEach(b => b.classList.toggle("on", b.dataset.stab === state.showTab));
+        $("#showBody").innerHTML = showCardsBody(city, state.showTab);
+        $("#sheet").scrollTop = 0;
+        return;
+      }
+      const big = e.target.closest("[data-big]");
+      if (big) {
+        const o = orderPhrases(city)[+big.dataset.big];
+        if (o) bigCard(o.loc, state.lang === "ko" && o.kr ? o.kr : o.rom, state.lang === "ko" ? o.ko : o.en);
+        return;
+      }
+      if (e.target.closest("#hotelSave")) {
+        const v = ($("#hotelNote").value || "").trim();
+        S.setPref("hotel", v);
+        toast(S.lastWriteOk() ? t("hotelSaved") : t("offFail"));
+        return;
+      }
+      if (e.target.closest("#hotelBig")) {
+        const v = ($("#hotelNote").value || "").trim();
+        if (!v) { $("#hotelNote").focus(); return; }
+        bigCard(v, "", t("hotelTitle"), t("showBigHint"));
+      }
+    };
+  }
+
   function showPhrase(p, city) {
     $("#showInner").innerHTML = `<div class="show-lang">${esc(L(city.name))}</div>
       <div class="show-loc">${esc(p.loc)}</div>
@@ -1431,18 +1584,18 @@
     const warnBox = $("#rWarn");
     const updateWarn = () => {
       if (!warnBox) return;
-      const v = parseFloat(price.value.replace(/[^0-9.]/g, ""));
+      const v = numVal(price.value);
       const off = !isNew && isFinite(v) && v > 0 && (v < it.f[0] * 0.4 || v > it.f[1] * 3.5);
       if (off) { warnBox.textContent = t("offWarn"); warnBox.hidden = false; } else { warnBox.hidden = true; }
     };
     price.addEventListener("input", () => {
-      const v = parseFloat(price.value.replace(/[^0-9.]/g, ""));
+      const v = numVal(price.value);
       $("#rHome").textContent = isFinite(v) && v > 0 && homeC().cur !== city.cur ? homeAmt(v, city.cur) : "";
       updateWarn();
     });
     $("#sheetBody").querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
     $("#rSubmit").onclick = () => {
-      const v = parseFloat(price.value.replace(/[^0-9.]/g, ""));
+      const v = numVal(price.value);
       if (!isFinite(v) || v <= 0) { toast(t("needPrice")); price.focus(); return; }
       const now = Date.now();
       if (S.lastReport && now - S.lastReport() < 30000) { toast(t("oneReport")); return; }
@@ -1463,14 +1616,23 @@
   }
 
   /* ---------- card payment calculator ---------- */
+  let cardSeq = 0;
   function openCard(city, homeMode) {
     const fromHome = homeMode !== undefined ? homeMode : !city;
+    const seq = ++cardSeq;
     if (!city) {
       const cached = state.packs["bangkok"];
       if (cached) return openCard(cached, true);
-      return loadCity("bangkok").then(p => openCard(p, true)).catch(() => openCard({ cur: "THB", sym: "฿", slug: "bangkok", name: ["방콕", "Bangkok"], phr: [] }, true));
+      return loadCity("bangkok")
+        .then(p => { if (seq === cardSeq) openCard(p, true); })
+        .catch(() => { if (seq === cardSeq) openCard({ cur: "THB", sym: "฿", slug: "bangkok", name: ["방콕", "Bangkok"], phr: [] }, true); });
     }
     const c = city, h = homeC();
+    // a card may carry no dcc phrase; the screen still needs a line to show
+    const dccP = (c.phr || []).find(p => p.id === "dcc") || {
+      loc: state.lang === "ko" ? "현지 통화(" + c.cur + ")로 결제해 주세요" : "Please charge me in " + c.cur,
+      rom: "", kr: "", ko: "현지 통화로 결제해 주세요", en: "Please charge me in the local currency"
+    };
     const cityOpts = fromHome && state.list ? state.list.map(x => `<option value="${x.slug}"${x.slug === c.slug ? " selected" : ""}>${esc(L(x.name))} · ${x.cur}</option>`).join("") : "";
     $("#sheetBody").innerHTML = `
       <div class="sheet-head"><span class="sh-ico" style="--ac:#f97316"><svg><use href="#i-card"/></svg></span><div class="sh-txt"><h2 id="sheetTitle">${t("cardTitle")}</h2><p>${t("cardSub")}</p></div><button class="iconbtn" data-close><svg><use href="#i-close"/></svg></button></div>
@@ -1481,7 +1643,7 @@
       </div>
       <div class="dcc-out" id="dccOut"><span>${t("cardEmpty")}</span></div>
       <div class="dcc-steps"><p>${t("cardTip")}</p><p>${t("cardSteps")}</p>
-        ${c.phr && c.phr.find(p => p.id === "dcc") ? `<button class="phrase small" id="dccPhrase"><span class="ph-loc">${esc(c.phr.find(p => p.id === "dcc").loc)}</span><span class="ph-rom">${esc(state.lang === "ko" && c.phr.find(p => p.id === "dcc").kr ? c.phr.find(p => p.id === "dcc").kr : c.phr.find(p => p.id === "dcc").rom)}</span><span class="ph-mean">${esc(state.lang === "ko" ? c.phr.find(p => p.id === "dcc").ko : c.phr.find(p => p.id === "dcc").en)}</span><span class="ph-open"><svg><use href="#i-chev"/></svg></span></button>` : ""}
+        <button class="phrase small" id="dccPhrase"><span class="ph-loc">${esc(dccP.loc)}</span><span class="ph-rom">${esc(state.lang === "ko" && dccP.kr ? dccP.kr : dccP.rom)}</span><span class="ph-mean">${esc(state.lang === "ko" ? dccP.ko : dccP.en)}</span><span class="ph-open"><svg><use href="#i-chev"/></svg></span></button>
       </div>`;
     openSheet();
     $("#sheetBody").querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
@@ -1489,13 +1651,13 @@
       const sel = $("#dccCity");
       if (sel) sel.onchange = () => {
         const nx = state.list.find(x => x.slug === sel.value);
-        if (nx) { const pack = state.packs[nx.slug]; if (pack) openCard(pack, true); else loadCity(nx.slug).then(p => openCard(p, true)); }
+        if (nx) { const pack = state.packs[nx.slug]; if (pack) openCard(pack, true); else loadCity(nx.slug).then(p => { if (seq === cardSeq) openCard(p, true); }); }
       };
     }
-    const dp = $("#dccPhrase"); if (dp) dp.onclick = () => { const p = c.phr.find(x => x.id === "dcc"); if (p) showPhrase(p, c); };
+    const dp = $("#dccPhrase"); if (dp) dp.onclick = () => showPhrase(dccP, c);
     const calc = () => {
-      const lv = parseFloat($("#dccLocal").value.replace(/[^0-9.]/g, ""));
-      const cv = parseFloat($("#dccCharged").value.replace(/[^0-9.]/g, ""));
+      const lv = numVal($("#dccLocal").value);
+      const cv = numVal($("#dccCharged").value);
       const out = $("#dccOut");
       if (!isFinite(lv) || lv <= 0 || !isFinite(cv) || cv <= 0) { out.className = "dcc-out"; out.innerHTML = `<span>${t("cardEmpty")}</span>`; return; }
       const fair = conv(lv, c.cur, h.cur);
@@ -1513,7 +1675,7 @@
         <div class="dcc-rows"><span>${t("cardRateNormal")}</span><b>1 ${c.cur} = ${fmtNum(fair / lv, h.cur)} ${h.cur}</b></div>
         ${pct > 1 ? `<div class="dcc-warn">${t("cardTip")}</div>` : ""}
         <button class="flash-mini" id="dccShow">📺 ${state.lang === "ko" ? "현지 통화로 결제해 주세요" : "Charge in local currency"}</button>`;
-      const db = $("#dccShow"); if (db) db.onclick = () => { const p = (c.phr || []).find(x => x.id === "dcc"); if (p) showPhrase(p, c); };
+      const db = $("#dccShow"); if (db) db.onclick = () => showPhrase(dccP, c);
     };
     $("#dccLocal").addEventListener("input", calc); $("#dccCharged").addEventListener("input", calc);
   }
@@ -1708,7 +1870,7 @@
   })();
 
   /* ---------- top bar & inputs ---------- */
-  $("#brandBtn").onclick = () => { state.city = null; go("#/" + state.lang); showView("home"); renderHome(); };
+  $("#brandBtn").onclick = () => { state.city = null; renderedSlug = null; go("#/" + state.lang); showView("home"); renderHome(); };
   $("#homeBtn").onclick = openHomeSheet;
   $$("#langSw button").forEach(b => b.onclick = () => {
     state.lang = b.dataset.lang; S.setPref("lang", state.lang); document.documentElement.lang = state.lang; syncLangButtons();
@@ -1721,7 +1883,7 @@
   $("#homeSearch").onclick = openSearch;
   $("#citySearchBtn").onclick = openSearch;
   $("#allCitiesBtn").onclick = openAllCities;
-  $("#cityBack").onclick = () => { state.city = null; go("#/" + state.lang); showView("home"); renderHome(); };
+  $("#cityBack").onclick = () => { state.city = null; renderedSlug = null; go("#/" + state.lang); showView("home"); renderHome(); };
   $("#mapToggle").onclick = () => {
     state.mapOpen = !state.mapOpen;
     $("#mapCard").hidden = !state.mapOpen;
@@ -1736,6 +1898,26 @@
     if (state.city && state.packs[state.city]) renderBody(state.packs[state.city]);
   });
   $("#searchWrap").querySelectorAll("[data-close]").forEach(b => b.onclick = () => { $("#searchWrap").hidden = true; document.body.classList.remove("locked"); });
+
+  // iOS: the sheet is 100dvh but the keyboard shrinks only the visual viewport.
+  // Mirror that height and pull the focused field into view.
+  (function keyboardGuard() {
+    const vv = window.visualViewport;
+    if (!vv) return;
+    const apply = () => {
+      const h = Math.round(vv.height);
+      document.documentElement.style.setProperty("--vvh", h + "px");
+      const wrap = $("#sheetWrap");
+      if (wrap && !wrap.hidden) wrap.style.height = h + "px";
+      const ae = document.activeElement;
+      if (ae && /^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName)) {
+        setTimeout(() => { try { ae.scrollIntoView({ block: "center", behavior: "smooth" }); } catch (_) { } }, 60);
+      }
+    };
+    vv.addEventListener("resize", apply);
+    vv.addEventListener("scroll", apply);
+    apply();
+  })();
 
   boot();
 })();

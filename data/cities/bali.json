@@ -21,10 +21,10 @@
   "Grab cannot pick up at arrivals — go to the car-park zone"
  ],
  "safety": {
-  "level": "양호",
+  "level": "보통",
   "note": [
-   "오토바이 날치기·환전 카운트·스쿠터 흠집이 실제 다발.",
-   "Motorbike snatches, exchange counting and scooter damage are common."
+   "오토바이 날치기·환전 카운트·스쿠터 흠집이 실제 다발. 일반 치안은 크게 나쁘지 않지만 관광지 소매치기가 많습니다.",
+   "Motorbike snatches, exchange counting and scooter damage are common. General safety is fine; sightseeing areas have many pickpockets."
   ],
   "methods": [
    {
@@ -807,123 +807,6 @@
    "ph": []
   },
   {
-   "id": "bli-nasigoreng",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "나시고렝",
-    "Nasi goreng"
-   ],
-   "s": [
-    "와룽",
-    "Warung"
-   ],
-   "f": [
-    25000,
-    50000
-   ],
-   "cau": 70000,
-   "rip": 100000,
-   "tg": [
-    "2.5~5만",
-    "25–50k"
-   ],
-   "tp": [
-    "관광지 8만",
-    "Tourist spots 80k"
-   ],
-   "si": 3,
-   "top": 2,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·찌앙구 와룽이 가장 저렴.",
-    "Warung meals are IDR 25,000–45,000 versus IDR 90,000+ at tourist restaurants; Ubud and Canggu warungs are cheapest."
-   ],
-   "ph": []
-  },
-  {
-   "id": "bali-babiguling",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "바비굴링",
-    "Babi guling"
-   ],
-   "s": [
-    "와룽",
-    "Warung"
-   ],
-   "f": [
-    735000,
-    1285000
-   ],
-   "cau": 1992000,
-   "rip": 2956000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "점심 전에 매진",
-    "Sells out before lunch"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "streetfood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·찌앙구 와룽이 가장 저렴.",
-    "Warung meals are IDR 25,000–45,000 versus IDR 90,000+ at tourist restaurants; Ubud and Canggu warungs are cheapest."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "bali-satay",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "사테 10개",
-    "Satay, 10 sticks"
-   ],
-   "s": [
-    "와룽",
-    "Warung"
-   ],
-   "f": [
-    550000,
-    915000
-   ],
-   "cau": 1418000,
-   "rip": 2104000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "땅콩 소스 따로",
-    "Extra peanut sauce"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "satay",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·찌앙구 와룽이 가장 저렴.",
-    "Warung meals are IDR 25,000–45,000 versus IDR 90,000+ at tourist restaurants; Ubud and Canggu warungs are cheapest."
-   ],
-   "v4": 1
-  },
-  {
    "id": "bali-c055",
    "c": "fruit",
    "ic": "fruit",
@@ -957,116 +840,6 @@
    "wt": [
     "전통시장(파사르 우붓·바둥) 1kg 20,000~35,000루피아. 슈퍼마켓(코코마트)은 20% 비싸지만 잘라 파는 팩이 편합니다.",
     "Traditional markets (Ubud, Badung) sell fruit at IDR 20,000–35,000 a kilo; Coco Mart is 20% more but sells cut packs."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bali-c008",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "테랑 불란",
-    "Terang bulan"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    40000,
-    80000
-   ],
-   "cau": 124000,
-   "rip": 184000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
-    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bli-babiguling",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "바비구링",
-    "Babi guling"
-   ],
-   "s": [
-    "와룽",
-    "Warung"
-   ],
-   "f": [
-    40000,
-    70000
-   ],
-   "cau": 95000,
-   "rip": 130000,
-   "tg": [
-    "4~7만",
-    "40–70k"
-   ],
-   "tp": [
-    "점심에 빨리 매진",
-    "Sells out at lunch"
-   ],
-   "si": 3,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·찌앙구 와룽이 가장 저렴.",
-    "Warung meals are IDR 25,000–45,000 versus IDR 90,000+ at tourist restaurants; Ubud and Canggu warungs are cheapest."
-   ],
-   "ph": []
-  },
-  {
-   "id": "bali-c007",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "마르타박",
-    "Martabak"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    30000,
-    60000
-   ],
-   "cau": 93000,
-   "rip": 138000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
-    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
    ],
    "v5": 1,
    "ph": []
@@ -1110,118 +883,6 @@
    "ph": []
   },
   {
-   "id": "bali-c030",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "사테 릴리트 5꼬치",
-    "Sate lilit, 5"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    30000,
-    50000
-   ],
-   "cau": 78000,
-   "rip": 115000,
-   "tg": [
-    "5꼬치",
-    "5 pcs"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "satay",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·찌앙구 와룽이 가장 저렴.",
-    "Warung meals are IDR 25,000–45,000 versus IDR 90,000+ at tourist restaurants; Ubud and Canggu warungs are cheapest."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bali-c013",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "에스 캄푸르",
-    "Es campur"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    25000,
-    45000
-   ],
-   "cau": 70000,
-   "rip": 103000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
-    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bali-c026",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "미고렝",
-    "Mie goreng"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    25000,
-    45000
-   ],
-   "cau": 70000,
-   "rip": 103000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·찌앙구 와룽이 가장 저렴.",
-    "Warung meals are IDR 25,000–45,000 versus IDR 90,000+ at tourist restaurants; Ubud and Canggu warungs are cheapest."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "bali-c054",
    "c": "fruit",
    "ic": "fruit",
@@ -1257,43 +918,6 @@
     "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
    ],
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bli-satay",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "사테 10꼬치",
-    "Satay, 10 sticks"
-   ],
-   "s": [
-    "노점",
-    "Stalls"
-   ],
-   "f": [
-    20000,
-    40000
-   ],
-   "cau": 55000,
-   "rip": 80000,
-   "tg": [
-    "2~4만",
-    "20–40k"
-   ],
-   "tp": [
-    "땅콩소스 포함",
-    "Includes peanut sauce"
-   ],
-   "si": 3,
-   "im": "satay",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·찌앙구 와룽이 가장 저렴.",
-    "Warung meals are IDR 25,000–45,000 versus IDR 90,000+ at tourist restaurants; Ubud and Canggu warungs are cheapest."
-   ],
    "ph": []
   },
   {
@@ -1371,80 +995,6 @@
    "ph": []
   },
   {
-   "id": "bali-c011",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "자잔 파사르",
-    "Jajan pasar"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    20000,
-    40000
-   ],
-   "cau": 62000,
-   "rip": 92000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
-    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bali-c041",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "나시 캉캉",
-    "Nasi kang kang"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    25000,
-    40000
-   ],
-   "cau": 62000,
-   "rip": 92000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
-    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "bli-coconut",
    "c": "fruit",
    "ic": "fruit",
@@ -1482,43 +1032,6 @@
    "ph": []
   },
   {
-   "id": "bali-c042",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "미 바크소",
-    "Mie bakso"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    20000,
-    35000
-   ],
-   "cau": 54000,
-   "rip": 80000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
-    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "bali-c044",
    "c": "fruit",
    "ic": "food",
@@ -1536,117 +1049,6 @@
    ],
    "cau": 54000,
    "rip": 80000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
-    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bali-c009",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "피상 고렝",
-    "Pisang goreng"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    15000,
-    30000
-   ],
-   "cau": 46000,
-   "rip": 69000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
-    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bali-c012",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "에스 다루만",
-    "Es daluman"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    15000,
-    30000
-   ],
-   "cau": 46000,
-   "rip": 69000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
-    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "bali-c035",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "나시 짬뽕",
-    "Nasi jinggo"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    15000,
-    25000
-   ],
-   "cau": 39000,
-   "rip": 57000,
    "tg": [
     "1개",
     "Each"
@@ -1818,41 +1220,40 @@
    "ph": []
   },
   {
-   "id": "bali-kopi",
+   "id": "bli-nasigoreng",
    "c": "dining",
-   "ic": "coffee",
+   "ic": "food",
    "n": [
-    "발리 커피",
-    "Balinese coffee"
+    "나시고렝",
+    "Nasi goreng"
    ],
    "s": [
     "와룽",
     "Warung"
    ],
    "f": [
-    275000,
-    550000
+    25000,
+    50000
    ],
-   "cau": 852000,
-   "rip": 1265000,
+   "cau": 70000,
+   "rip": 100000,
    "tg": [
-    "현지가",
-    "Local price"
+    "2.5~5만",
+    "25–50k"
    ],
    "tp": [
-    "루왁은 관광 가격",
-    "Luwak is tourist-priced"
+    "관광지 8만",
+    "Tourist spots 80k"
    ],
-   "si": 0,
-   "im": "coffee",
-   "vl": "local",
-   "ng": 0,
+   "si": 3,
+   "top": 2,
+   "vl": "street",
+   "ng": 1,
    "fixed": 0,
    "wt": [
-    "발리 커피(코피 발리) 25,000~35,000루피아, 스페셜티 카페 45,000+. 우붓 카페가 관광지보다 20% 쌉니다.",
-    "Balinese coffee is IDR 25,000–35,000, specialty cafes 45,000+; Ubud cafes run 20% under beach areas."
+    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·찌앙구 와룽이 가장 저렴.",
+    "Warung meals are IDR 25,000–45,000 versus IDR 90,000+ at tourist restaurants; Ubud and Canggu warungs are cheapest."
    ],
-   "v4": 1,
    "ph": []
   },
   {
@@ -2370,13 +1771,49 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "icecream",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
    "wt": [
     "와룽(로컬 식당)이 관광지 레스토랑의 절반입니다.",
     "Warungs cost half of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "bali-c008",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "테랑 불란",
+    "Terang bulan"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    40000,
+    80000
+   ],
+   "cau": 124000,
+   "rip": 184000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
+    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
    ],
    "v5": 1,
    "ph": []
@@ -2408,7 +1845,6 @@
     "Menu price, local norm"
    ],
    "si": 0,
-   "im": "icecream",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -2417,6 +1853,42 @@
     "Warungs cost half of tourist restaurants."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "bli-babiguling",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "바비구링",
+    "Babi guling"
+   ],
+   "s": [
+    "와룽",
+    "Warung"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "cau": 95000,
+   "rip": 130000,
+   "tg": [
+    "4~7만",
+    "40–70k"
+   ],
+   "tp": [
+    "점심에 빨리 매진",
+    "Sells out at lunch"
+   ],
+   "si": 3,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·찌앙구 와룽이 가장 저렴.",
+    "Warung meals are IDR 25,000–45,000 versus IDR 90,000+ at tourist restaurants; Ubud and Canggu warungs are cheapest."
+   ],
    "ph": []
   },
   {
@@ -2533,6 +2005,43 @@
    "ph": []
   },
   {
+   "id": "bali-c007",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "마르타박",
+    "Martabak"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    30000,
+    60000
+   ],
+   "cau": 93000,
+   "rip": 138000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
+    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "bali-meal",
    "c": "dining",
    "ic": "food",
@@ -2607,6 +2116,44 @@
    "ph": []
   },
   {
+   "id": "bali-c030",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "사테 릴리트 5꼬치",
+    "Sate lilit, 5"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "cau": 78000,
+   "rip": 115000,
+   "tg": [
+    "5꼬치",
+    "5 pcs"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "satay",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·찌앙구 와룽이 가장 저렴.",
+    "Warung meals are IDR 25,000–45,000 versus IDR 90,000+ at tourist restaurants; Ubud and Canggu warungs are cheapest."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "bli-bintang",
    "c": "dining",
    "ic": "beer",
@@ -2676,6 +2223,80 @@
    "wt": [
     "와룽(로컬 식당)이 관광지 레스토랑의 절반입니다.",
     "Warungs cost half of tourist restaurants."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "bali-c013",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "에스 캄푸르",
+    "Es campur"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    25000,
+    45000
+   ],
+   "cau": 70000,
+   "rip": 103000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
+    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "bali-c026",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "미고렝",
+    "Mie goreng"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    25000,
+    45000
+   ],
+   "cau": 70000,
+   "rip": 103000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·찌앙구 와룽이 가장 저렴.",
+    "Warung meals are IDR 25,000–45,000 versus IDR 90,000+ at tourist restaurants; Ubud and Canggu warungs are cheapest."
    ],
    "v5": 1,
    "ph": []
@@ -2905,16 +2526,90 @@
    "ph": []
   },
   {
-   "id": "bali-c049",
+   "id": "bli-satay",
    "c": "dining",
-   "ic": "beer",
+   "ic": "food",
    "n": [
-    "비스타نگ 맥주",
-    "Bintang beer"
+    "사테 10꼬치",
+    "Satay, 10 sticks"
    ],
    "s": [
-    "바·이자카야",
-    "Bar / izakaya"
+    "노점",
+    "Stalls"
+   ],
+   "f": [
+    20000,
+    40000
+   ],
+   "cau": 55000,
+   "rip": 80000,
+   "tg": [
+    "2~4만",
+    "20–40k"
+   ],
+   "tp": [
+    "땅콩소스 포함",
+    "Includes peanut sauce"
+   ],
+   "si": 3,
+   "im": "satay",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "와룽(로컬 식당) 25,000~45,000루피아, 관광지 레스토랑 90,000+. 우붓·찌앙구 와룽이 가장 저렴.",
+    "Warung meals are IDR 25,000–45,000 versus IDR 90,000+ at tourist restaurants; Ubud and Canggu warungs are cheapest."
+   ],
+   "ph": []
+  },
+  {
+   "id": "bali-c011",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "자잔 파사르",
+    "Jajan pasar"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    20000,
+    40000
+   ],
+   "cau": 62000,
+   "rip": 92000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
+    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "bali-c041",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "나시 캉캉",
+    "Nasi kang kang"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
    ],
    "f": [
     25000,
@@ -2923,21 +2618,131 @@
    "cau": 62000,
    "rip": 92000,
    "tg": [
-    "1병",
-    "Bottle"
+    "1개",
+    "Each"
    ],
    "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
    ],
    "si": 0,
-   "im": "beer",
-   "vl": "local",
-   "ng": 0,
+   "vl": "street",
+   "ng": 1,
    "fixed": 0,
    "wt": [
-    "인도마렛·알파마트가 정찰(생수 5,000루피아, 빈탕 35,000). 관광지 미니마트는 2배.",
-    "Indomaret and Alfamart are fixed-price (water IDR 5,000, Bintang 35,000); tourist minimarts double it."
+    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
+    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "bali-c042",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "미 바크소",
+    "Mie bakso"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "cau": 54000,
+   "rip": 80000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
+    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "bali-c009",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "피상 고렝",
+    "Pisang goreng"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    15000,
+    30000
+   ],
+   "cau": 46000,
+   "rip": 69000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
+    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "bali-c012",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "에스 다루만",
+    "Es daluman"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    15000,
+    30000
+   ],
+   "cau": 46000,
+   "rip": 69000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
+    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
    ],
    "v5": 1,
    "ph": []
@@ -2981,6 +2786,43 @@
    "ph": []
   },
   {
+   "id": "bali-c035",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "나시 짬뽕",
+    "Nasi jinggo"
+   ],
+   "s": [
+    "길거리·노점",
+    "Street stall"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "cau": 39000,
+   "rip": 57000,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 파사르(우붓·바둥)에서. 관광지 미니마트 2배.",
+    "Fruit: traditional markets (Ubud, Badung); tourist minimarts double it."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "bali-c034",
    "c": "dining",
    "ic": "food",
@@ -3016,45 +2858,6 @@
    ],
    "v5": 1,
    "ph": []
-  },
-  {
-   "id": "bali-woodcarving",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "목각 공예",
-    "Wood carving"
-   ],
-   "s": [
-    "우붓 시장",
-    "Ubud market"
-   ],
-   "f": [
-    1835000,
-    7335000
-   ],
-   "cau": 11369000,
-   "rip": 16870000,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "흥정 30%부터",
-    "Start 30% lower"
-   ],
-   "ph": [
-    "cheap"
-   ],
-   "si": 0,
-   "im": "woodcarving",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "우붓 시장은 흥정 필수(첫 값의 40~50%부터). 스미냑 부티크는 정찰이지만 2~3배. 수까와티 시장이 최저가.",
-    "Ubud market requires bargaining (start at 40–50% of the ask); Seminyak boutiques are fixed but 2–3×. Sukawati market is cheapest."
-   ],
-   "v4": 1
   },
   {
    "id": "bali-batik",
@@ -4018,43 +3821,6 @@
    "ph": []
   },
   {
-   "id": "bali-c067",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "발리 자석",
-    "Fridge magnet"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    20000,
-    40000
-   ],
-   "cau": 62000,
-   "rip": 92000,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "magnet",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "우붓·수까와티 시장이 최저가 — 흥정 필수.",
-    "Ubud and Sukawati markets are cheapest — bargain hard."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "bali-c082",
    "c": "ticket",
    "ic": "ticket",
@@ -4336,7 +4102,6 @@
     "Check if photos are included"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 0,
    "wt": [
@@ -5044,5 +4809,23 @@
    "환전 수수료 사기, 스쿠터 임대 흠집 보상 요구. 렌트 전 사진 촬영.",
    "Exchange-fee scams and scooter damage claims. Photograph the bike before renting."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "police",
+   "n": "110",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "118",
+   "t": [
+    "구급",
+    "Ambulance"
+   ]
+  }
+ ]
 }

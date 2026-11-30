@@ -733,46 +733,6 @@
    "ph": []
   },
   {
-   "id": "fuk-yatai-yakitori",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "야타이 야키토리 1개",
-    "Yatai yakitori skewer"
-   ],
-   "s": [
-    "야타이 · 1개",
-    "Yatai stall · per skewer"
-   ],
-   "f": [
-    300,
-    450
-   ],
-   "cau": 650,
-   "rip": 900,
-   "tg": [
-    "야타이",
-    "Yatai"
-   ],
-   "tp": [
-    "야타이는 1인 1음식이 기본, 값은 미리 확인",
-    "Yatai expect one dish per person — confirm prices first"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 2,
-   "im": "yakitori",
-   "top": 2,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "나카스 야타이는 1인 3,000~4,000엔(자릿세 포함). 하카타·텐진 야타이가 관광객 덜 붐빕니다.",
-    "Nakasu yatai run ¥3,000–4,000 a head with seating charges; Hakata and Tenjin stalls are less crowded with tourists."
-   ]
-  },
-  {
    "id": "fukuoka-melon",
    "c": "fruit",
    "ic": "food",
@@ -853,119 +813,6 @@
    "v4": 1
   },
   {
-   "id": "fukuoka-c010",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "야타이 1인",
-    "Yatai dinner"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    1500,
-    3000
-   ],
-   "cau": 4650,
-   "rip": 6900,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "나카스 야타이는 1인 3,000~4,000엔(자릿세 포함). 하카타·텐진 야타이가 관광객 덜 붐빕니다.",
-    "Nakasu yatai run ¥3,000–4,000 a head with seating charges; Hakata and Tenjin stalls are less crowded with tourists."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "fukuoka-c008",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "야타이 라멘",
-    "Yatai ramen"
-   ],
-   "s": [
-    "야시장",
-    "Night market"
-   ],
-   "f": [
-    900,
-    1300
-   ],
-   "cau": 2020,
-   "rip": 2990,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "현지인 표준가, 흥정 가능",
-    "Local norm; haggling is normal"
-   ],
-   "si": 0,
-   "im": "ramen",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "하카타역·텐진 라멘 800~1,000엔. 이치란은 관광객 가격(1,200엔+), 현지 체인 '신신' 700엔대가 가성비.",
-    "Hakata Station and Tenjin ramen run ¥800–1,000; Ichiran is tourist-priced (¥1,200+), while local chain Shin-Shin is around ¥700."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "fukuoka-crepe",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "크레페",
-    "Crepe"
-   ],
-   "s": [
-    "하라주쿠 노점",
-    "Harajuku stand"
-   ],
-   "f": [
-    640,
-    1100
-   ],
-   "cau": 1700,
-   "rip": 2530,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "생크림 많으면 무겁다",
-    "Cream-heavy ones are filling"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 산큐·맥스밸류 슈퍼. 텐진 노점은 1.5배.",
-    "Fruit: Sunkyu or MaxValu supermarkets; Tenjin stalls run 1.5×."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "fuk-mentaiko",
    "c": "fruit",
    "ic": "food",
@@ -999,44 +846,6 @@
     "하카타역 데이토스·텐진 이와타야가 명란·과자 정찰. 공항 면세는 1.2배. 냉장 명란은 보냉팩 필수.",
     "Hakata Station's Deitos and Tenjin's Iwata-ya are fixed-price for mentaiko and snacks; the airport is 1.2×. Chilled mentaiko needs a cold pack."
    ],
-   "ph": []
-  },
-  {
-   "id": "fukuoka-okonomiyaki",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "오코노미야키",
-    "Okonomiyaki"
-   ],
-   "s": [
-    "식당·노점",
-    "Shop / stall"
-   ],
-   "f": [
-    550,
-    920
-   ],
-   "cau": 1430,
-   "rip": 2120,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "돼지고기 버전이 기본",
-    "Pork is the standard"
-   ],
-   "si": 0,
-   "im": "okonomiyaki",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 산큐·맥스밸류 슈퍼. 텐진 노점은 1.5배.",
-    "Fruit: Sunkyu or MaxValu supermarkets; Tenjin stalls run 1.5×."
-   ],
-   "v4": 1,
    "ph": []
   },
   {
@@ -1154,84 +963,6 @@
    "v4": 1
   },
   {
-   "id": "fukuoka-takoyaki",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "타코야키 6개",
-    "Takoyaki, 6"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    370,
-    640
-   ],
-   "cau": 990,
-   "rip": 1470,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "바로 먹어야 뜨겁지 않다",
-    "Eat immediately"
-   ],
-   "ph": [
-    "howmuch"
-   ],
-   "si": 0,
-   "im": "takoyaki",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 산큐·맥스밸류 슈퍼. 텐진 노점은 1.5배.",
-    "Fruit: Sunkyu or MaxValu supermarkets; Tenjin stalls run 1.5×."
-   ],
-   "v4": 1
-  },
-  {
-   "id": "fukuoka-ikayaki",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "이카야키",
-    "Ikayaki, grilled squid"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    370,
-    640
-   ],
-   "cau": 990,
-   "rip": 1470,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "간장 맛",
-    "Soy-glazed"
-   ],
-   "si": 0,
-   "im": "seafood",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 산큐·맥스밸류 슈퍼. 텐진 노점은 1.5배.",
-    "Fruit: Sunkyu or MaxValu supermarkets; Tenjin stalls run 1.5×."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "fukuoka-peach",
    "c": "fruit",
    "ic": "food",
@@ -1312,44 +1043,6 @@
    "v4": 1
   },
   {
-   "id": "fukuoka-monaka",
-   "c": "fruit",
-   "ic": "ice",
-   "n": [
-    "모나카 아이스",
-    "Monaka ice cream"
-   ],
-   "s": [
-    "노점",
-    "Stall"
-   ],
-   "f": [
-    280,
-    460
-   ],
-   "cau": 710,
-   "rip": 1060,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "녹기 전에 바로",
-    "Melts fast"
-   ],
-   "si": 0,
-   "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 산큐·맥스밸류 슈퍼. 텐진 노점은 1.5배.",
-    "Fruit: Sunkyu or MaxValu supermarkets; Tenjin stalls run 1.5×."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "fukuoka-softserve",
    "c": "fruit",
    "ic": "food",
@@ -1377,81 +1070,6 @@
    ],
    "si": 0,
    "im": "icecream",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 산큐·맥스밸류 슈퍼. 텐진 노점은 1.5배.",
-    "Fruit: Sunkyu or MaxValu supermarkets; Tenjin stalls run 1.5×."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "fuk-yatai-oden",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "야타이 오뎅 1개",
-    "Yatai oden skewer"
-   ],
-   "s": [
-    "1개",
-    "Per skewer"
-   ],
-   "f": [
-    200,
-    400
-   ],
-   "cau": 500,
-   "rip": 700,
-   "tg": [
-    "200~400엔",
-    "¥200–400"
-   ],
-   "tp": [
-    "개수 세어 계산서 확인",
-    "Count skewers against the bill"
-   ],
-   "si": 2,
-   "im": "skewer",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "나카스 야타이는 1인 3,000~4,000엔(자릿세 포함). 하카타·텐진 야타이가 관광객 덜 붐빕니다.",
-    "Nakasu yatai run ¥3,000–4,000 a head with seating charges; Hakata and Tenjin stalls are less crowded with tourists."
-   ],
-   "ph": []
-  },
-  {
-   "id": "fukuoka-tamago",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "타마고야키 꼬치",
-    "Tamagoyaki skewer"
-   ],
-   "s": [
-    "시장",
-    "Market"
-   ],
-   "f": [
-    180,
-    370
-   ],
-   "cau": 570,
-   "rip": 850,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "츠키지 시장이 유명",
-    "Tsukiji is the classic stop"
-   ],
-   "si": 0,
-   "im": "streetfood",
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -1501,44 +1119,6 @@
     "Fruit: Sunkyu or MaxValu supermarkets; Tenjin stalls run 1.5×."
    ],
    "v4": 1
-  },
-  {
-   "id": "fukuoka-dorayaki",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "도라야키",
-    "Dorayaki"
-   ],
-   "s": [
-    "화과자점",
-    "Wagashi shop"
-   ],
-   "f": [
-    180,
-    320
-   ],
-   "cau": 500,
-   "rip": 740,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "팥 앙금이 기본",
-    "Red bean filling"
-   ],
-   "si": 0,
-   "im": "mochi",
-   "vl": "local",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 산큐·맥스밸류 슈퍼. 텐진 노점은 1.5배.",
-    "Fruit: Sunkyu or MaxValu supermarkets; Tenjin stalls run 1.5×."
-   ],
-   "v4": 1,
-   "ph": []
   },
   {
    "id": "fukuoka-imagawa",
@@ -1619,44 +1199,6 @@
    "v4": 1
   },
   {
-   "id": "fukuoka-yakitori-s",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "야키토리 꼬치 1개",
-    "Yakitori skewer"
-   ],
-   "s": [
-    "야키토리집",
-    "Yakitori bar"
-   ],
-   "f": [
-    140,
-    280
-   ],
-   "cau": 430,
-   "rip": 640,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "소금(시오)부터",
-    "Start with salt"
-   ],
-   "si": 0,
-   "im": "yakitori",
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 산큐·맥스밸류 슈퍼. 텐진 노점은 1.5배.",
-    "Fruit: Sunkyu or MaxValu supermarkets; Tenjin stalls run 1.5×."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "fukuoka-onigiri-s",
    "c": "fruit",
    "ic": "food",
@@ -1731,6 +1273,46 @@
    "ph": []
   },
   {
+   "id": "fuk-yatai-yakitori",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "야타이 야키토리 1개",
+    "Yatai yakitori skewer"
+   ],
+   "s": [
+    "야타이 · 1개",
+    "Yatai stall · per skewer"
+   ],
+   "f": [
+    300,
+    450
+   ],
+   "cau": 650,
+   "rip": 900,
+   "tg": [
+    "야타이",
+    "Yatai"
+   ],
+   "tp": [
+    "야타이는 1인 1음식이 기본, 값은 미리 확인",
+    "Yatai expect one dish per person — confirm prices first"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 2,
+   "im": "yakitori",
+   "top": 2,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "나카스 야타이는 1인 3,000~4,000엔(자릿세 포함). 하카타·텐진 야타이가 관광객 덜 붐빕니다.",
+    "Nakasu yatai run ¥3,000–4,000 a head with seating charges; Hakata and Tenjin stalls are less crowded with tourists."
+   ]
+  },
+  {
    "id": "fukuoka-yakiniku",
    "c": "dining",
    "ic": "food",
@@ -1795,7 +1377,6 @@
     "Pricey — check the set"
    ],
    "si": 0,
-   "im": "seafood",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -1833,7 +1414,6 @@
     "Ask about the otoshi charge"
    ],
    "si": 0,
-   "im": "beer",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -1842,6 +1422,43 @@
     "Tenjin and Nakasu izakaya average ¥3,000 a head; convenience beer ¥250. Local chains like Yobiko are good value."
    ],
    "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "fukuoka-c010",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "야타이 1인",
+    "Yatai dinner"
+   ],
+   "s": [
+    "야시장",
+    "Night market"
+   ],
+   "f": [
+    1500,
+    3000
+   ],
+   "cau": 4650,
+   "rip": 6900,
+   "tg": [
+    "1인",
+    "Per person"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "나카스 야타이는 1인 3,000~4,000엔(자릿세 포함). 하카타·텐진 야타이가 관광객 덜 붐빕니다.",
+    "Nakasu yatai run ¥3,000–4,000 a head with seating charges; Hakata and Tenjin stalls are less crowded with tourists."
+   ],
+   "v5": 1,
    "ph": []
   },
   {
@@ -2183,6 +1800,44 @@
    "ph": []
   },
   {
+   "id": "fukuoka-c008",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "야타이 라멘",
+    "Yatai ramen"
+   ],
+   "s": [
+    "야시장",
+    "Night market"
+   ],
+   "f": [
+    900,
+    1300
+   ],
+   "cau": 2020,
+   "rip": 2990,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "현지인 표준가, 흥정 가능",
+    "Local norm; haggling is normal"
+   ],
+   "si": 0,
+   "im": "ramen",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "하카타역·텐진 라멘 800~1,000엔. 이치란은 관광객 가격(1,200엔+), 현지 체인 '신신' 700엔대가 가성비.",
+    "Hakata Station and Tenjin ramen run ¥800–1,000; Ichiran is tourist-priced (¥1,200+), while local chain Shin-Shin is around ¥700."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "fukuoka-c016",
    "c": "dining",
    "ic": "food",
@@ -2254,6 +1909,43 @@
     "Hakata Station basement and Tenjin dining are 20–30% under tourist spots."
    ],
    "std": 1,
+   "ph": []
+  },
+  {
+   "id": "fukuoka-crepe",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "크레페",
+    "Crepe"
+   ],
+   "s": [
+    "텐진 노점",
+    "Tenjin stand"
+   ],
+   "f": [
+    640,
+    1100
+   ],
+   "cau": 1700,
+   "rip": 2530,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "생크림 많으면 무겁다",
+    "Cream-heavy ones are filling"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 산큐·맥스밸류 슈퍼. 텐진 노점은 1.5배.",
+    "Fruit: Sunkyu or MaxValu supermarkets; Tenjin stalls run 1.5×."
+   ],
+   "v4": 1,
    "ph": []
   },
   {
@@ -2365,6 +2057,44 @@
    "wt": [
     "하카타역·텐진 라멘 800~1,000엔. 이치란은 관광객 가격(1,200엔+), 현지 체인 '신신' 700엔대가 가성비.",
     "Hakata Station and Tenjin ramen run ¥800–1,000; Ichiran is tourist-priced (¥1,200+), while local chain Shin-Shin is around ¥700."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "fukuoka-okonomiyaki",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "오코노미야키",
+    "Okonomiyaki"
+   ],
+   "s": [
+    "식당·노점",
+    "Shop / stall"
+   ],
+   "f": [
+    550,
+    920
+   ],
+   "cau": 1430,
+   "rip": 2120,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "돼지고기 버전이 기본",
+    "Pork is the standard"
+   ],
+   "si": 0,
+   "im": "okonomiyaki",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 산큐·맥스밸류 슈퍼. 텐진 노점은 1.5배.",
+    "Fruit: Sunkyu or MaxValu supermarkets; Tenjin stalls run 1.5×."
    ],
    "v4": 1,
    "ph": []
@@ -2749,6 +2479,84 @@
    "ph": []
   },
   {
+   "id": "fukuoka-takoyaki",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "타코야키 6개",
+    "Takoyaki, 6"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    370,
+    640
+   ],
+   "cau": 990,
+   "rip": 1470,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "바로 먹어야 뜨겁지 않다",
+    "Eat immediately"
+   ],
+   "ph": [
+    "howmuch"
+   ],
+   "si": 0,
+   "im": "takoyaki",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 산큐·맥스밸류 슈퍼. 텐진 노점은 1.5배.",
+    "Fruit: Sunkyu or MaxValu supermarkets; Tenjin stalls run 1.5×."
+   ],
+   "v4": 1
+  },
+  {
+   "id": "fukuoka-ikayaki",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "이카야키",
+    "Ikayaki, grilled squid"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    370,
+    640
+   ],
+   "cau": 990,
+   "rip": 1470,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "간장 맛",
+    "Soy-glazed"
+   ],
+   "si": 0,
+   "im": "seafood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 산큐·맥스밸류 슈퍼. 텐진 노점은 1.5배.",
+    "Fruit: Sunkyu or MaxValu supermarkets; Tenjin stalls run 1.5×."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
    "id": "fukuoka-latte",
    "c": "dining",
    "ic": "coffee",
@@ -2813,7 +2621,6 @@
     "Sometimes cheaper than beer"
    ],
    "si": 0,
-   "im": "beer",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -2863,6 +2670,44 @@
    "ph": []
   },
   {
+   "id": "fukuoka-monaka",
+   "c": "dining",
+   "ic": "ice",
+   "n": [
+    "모나카 아이스",
+    "Monaka ice cream"
+   ],
+   "s": [
+    "노점",
+    "Stall"
+   ],
+   "f": [
+    280,
+    460
+   ],
+   "cau": 710,
+   "rip": 1060,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "녹기 전에 바로",
+    "Melts fast"
+   ],
+   "si": 0,
+   "im": "icecream",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 산큐·맥스밸류 슈퍼. 텐진 노점은 1.5배.",
+    "Fruit: Sunkyu or MaxValu supermarkets; Tenjin stalls run 1.5×."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
    "id": "fukuoka-tonjiru",
    "c": "dining",
    "ic": "food",
@@ -2896,6 +2741,157 @@
    "wt": [
     "하카타역 지하·텐진 식당가가 관광지보다 20~30% 쌉니다.",
     "Hakata Station basement and Tenjin dining are 20–30% under tourist spots."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "fuk-yatai-oden",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "야타이 오뎅 1개",
+    "Yatai oden skewer"
+   ],
+   "s": [
+    "1개",
+    "Per skewer"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "cau": 500,
+   "rip": 700,
+   "tg": [
+    "200~400엔",
+    "¥200–400"
+   ],
+   "tp": [
+    "개수 세어 계산서 확인",
+    "Count skewers against the bill"
+   ],
+   "si": 2,
+   "im": "skewer",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "나카스 야타이는 1인 3,000~4,000엔(자릿세 포함). 하카타·텐진 야타이가 관광객 덜 붐빕니다.",
+    "Nakasu yatai run ¥3,000–4,000 a head with seating charges; Hakata and Tenjin stalls are less crowded with tourists."
+   ],
+   "ph": []
+  },
+  {
+   "id": "fukuoka-tamago",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "타마고야키 꼬치",
+    "Tamagoyaki skewer"
+   ],
+   "s": [
+    "시장",
+    "Market"
+   ],
+   "f": [
+    180,
+    370
+   ],
+   "cau": 570,
+   "rip": 850,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "야나기바시 시장이 유명",
+    "Yanagibashi market is the classic stop"
+   ],
+   "si": 0,
+   "im": "streetfood",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 산큐·맥스밸류 슈퍼. 텐진 노점은 1.5배.",
+    "Fruit: Sunkyu or MaxValu supermarkets; Tenjin stalls run 1.5×."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "fukuoka-dorayaki",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "도라야키",
+    "Dorayaki"
+   ],
+   "s": [
+    "화과자점",
+    "Wagashi shop"
+   ],
+   "f": [
+    180,
+    320
+   ],
+   "cau": 500,
+   "rip": 740,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "팥 앙금이 기본",
+    "Red bean filling"
+   ],
+   "si": 0,
+   "im": "mochi",
+   "vl": "local",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 산큐·맥스밸류 슈퍼. 텐진 노점은 1.5배.",
+    "Fruit: Sunkyu or MaxValu supermarkets; Tenjin stalls run 1.5×."
+   ],
+   "v4": 1,
+   "ph": []
+  },
+  {
+   "id": "fukuoka-yakitori-s",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "야키토리 꼬치 1개",
+    "Yakitori skewer"
+   ],
+   "s": [
+    "야키토리집",
+    "Yakitori bar"
+   ],
+   "f": [
+    140,
+    280
+   ],
+   "cau": 430,
+   "rip": 640,
+   "tg": [
+    "현지가",
+    "Local price"
+   ],
+   "tp": [
+    "소금(시오)부터",
+    "Start with salt"
+   ],
+   "si": 0,
+   "im": "yakitori",
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "wt": [
+    "과일은 산큐·맥스밸류 슈퍼. 텐진 노점은 1.5배.",
+    "Fruit: Sunkyu or MaxValu supermarkets; Tenjin stalls run 1.5×."
    ],
    "v4": 1,
    "ph": []
@@ -3341,42 +3337,6 @@
     "Hakata Station's Deitos and Tenjin's Iwata-ya are fixed-price for mentaiko and snacks; the airport is 1.2×. Chilled mentaiko needs a cold pack."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "fukuoka-c030",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "텐구이 수건",
-    "Tenugui towel"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    900,
-    1800
-   ],
-   "cau": 2790,
-   "rip": 4140,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "하카타역 데이토스·이와타야가 정찰. 공항 1.2배.",
-    "Deitos at Hakata Station and Iwata-ya are fixed price; airport 1.2×."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -3854,43 +3814,6 @@
    "ph": []
   },
   {
-   "id": "fukuoka-c026",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "기념 자석",
-    "Fridge magnet"
-   ],
-   "s": [
-    "상점·기념품",
-    "Shop / souvenir"
-   ],
-   "f": [
-    400,
-    800
-   ],
-   "cau": 1240,
-   "rip": 1840,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
-   ],
-   "si": 0,
-   "im": "magnet",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "하카타역 데이토스·이와타야가 정찰. 공항 1.2배.",
-    "Deitos at Hakata Station and Iwata-ya are fixed price; airport 1.2×."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "fukuoka-daiso",
    "c": "gift",
    "ic": "gift",
@@ -4355,7 +4278,6 @@
     "20 min by bus from Hakata"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -4535,7 +4457,6 @@
     "Festival museum"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -4608,7 +4529,6 @@
     "Plum season is Feb–Mar"
    ],
    "si": 0,
-   "im": "temple",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -4873,5 +4793,23 @@
    "야타이 값은 미리 확인. 관광지 명란은 100g당 가격 비교.",
    "Confirm yatai prices first; compare mentaiko by the 100 g."
   ]
- }
+ },
+ "emg": [
+  {
+   "k": "police",
+   "n": "110",
+   "t": [
+    "경찰",
+    "Police"
+   ]
+  },
+  {
+   "k": "ambulance",
+   "n": "119",
+   "t": [
+    "구급·소방",
+    "Ambulance / fire"
+   ]
+  }
+ ]
 }
