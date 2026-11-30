@@ -1068,34 +1068,6 @@
    "si": 3
   },
   {
-   "id": "bkk-chang-711",
-   "c": "dining",
-   "ic": "beer",
-   "n": [
-    "창·싱하 맥주 (편의점)",
-    "Chang / Singha at 7-Eleven"
-   ],
-   "s": [
-    "큰 병 620ml",
-    "Large bottle 620 ml"
-   ],
-   "f": [
-    55,
-    75
-   ],
-   "cau": 95,
-   "rip": 130,
-   "tg": [
-    "큰 병 55~75",
-    "฿55–75"
-   ],
-   "tp": [
-    "오후 2~5시·자정 후 판매 제한",
-    "Sales restricted 14–17 and after midnight"
-   ],
-   "si": 3
-  },
-  {
    "id": "bkk-bar-beer",
    "c": "dining",
    "ic": "beer",
@@ -1150,39 +1122,6 @@
     "Check the pour and the bill"
    ],
    "si": 2
-  },
-  {
-   "id": "bkk-nana-tip",
-   "c": "dining",
-   "ic": "bar",
-   "n": [
-    "나나·소이코우보이 바",
-    "Nana / Soi Cowboy bar"
-   ],
-   "s": [
-    "1인 2~3잔",
-    "2–3 drinks"
-   ],
-   "f": [
-    800,
-    1500
-   ],
-   "cau": 2500,
-   "rip": 5000,
-   "note": [
-    "강제 팁 91점 사례",
-    "Forced tip reports"
-   ],
-   "tg": [
-    "차지 먼저 질문",
-    "Ask about charges"
-   ],
-   "tp": [
-    "입장 전 음료값·차지 확인",
-    "Confirm drink and bar fine first"
-   ],
-   "si": 3,
-   "scam": 1
   },
   {
    "id": "bkk-water",

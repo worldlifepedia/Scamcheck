@@ -298,6 +298,8 @@ def classify(c):
                 vl = "tourist"
             elif re.search(r"노점|야시장|시장|포장마차|stall|night market|market|street|푸드트럭|food truck|편의점|convenience", txt, re.I):
                 vl = "street"
+            elif cat == "fruit" and not re.search(r"카페|cafe|레스토랑|restaurant|식당|shop", txt, re.I):
+                vl = "street"
             else:
                 vl = "local"
         it["vl"] = vl

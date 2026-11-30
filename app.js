@@ -697,7 +697,8 @@
     $("#cityName").textContent = L(city.name);
     $("#cityEn").textContent = state.lang === "ko" ? city.name[1] : L(city.country);
     $("#cityWarn").innerHTML = `<svg><use href="#i-alert"/></svg><span>${esc(L(city.warn))}</span>`;
-    $("#cityMetrics").innerHTML = renderMetrics(city, false);
+    const cmeta = (state.list && state.list.find(x => x.slug === city.slug)) || city;
+    $("#cityMetrics").innerHTML = renderMetrics(cmeta, false);
     renderGuide(city);
     renderChips(city);
     renderBody(city);
