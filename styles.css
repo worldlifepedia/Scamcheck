@@ -189,7 +189,7 @@ main{max-width:1120px;margin:0 auto;padding:0 14px calc(104px + var(--safe-b))}
 .hb-flag{font-size:14px}
 .hb-t{font-weight:800}
 .hb-v{color:#475569}
-.hb-fx{margin-left:auto;font-size:10px;color:#64748B;background:var(--line2);padding:2px 7px;border-radius:6px}
+.hb-now{font-size:10px;font-weight:800;color:#0F766E;margin-left:3px}
 .city-sticky{position:sticky;top:50px;z-index:30;margin:12px -14px 0;padding:8px 14px 10px;background:var(--bg);box-shadow:0 12px 14px -16px rgba(15,23,42,.4)}
 .city-search{display:flex;align-items:center;gap:9px;height:46px;padding:0 13px;background:#fff;border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow-sm)}
 .city-search svg{width:17px;height:17px;color:var(--muted)}
@@ -943,8 +943,9 @@ body.locked .quickbar,body.sheet-open .quickbar{display:none}
   .homebar .hb-flag{display:none}
   .homebar .cflag{height:15px;min-width:22px;font-size:8.5px}
   .homebar .hb-t{font-size:10px;font-weight:800;color:var(--ink2);white-space:nowrap}
+  .homebar .hb-now{margin-left:3px;font-size:10px;font-weight:800;color:#0F766E;white-space:nowrap;letter-spacing:-.2px}
   .homebar .hb-v{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:10px;color:#667085}
-  .homebar .hb-fx{margin-left:0;font-size:8.5px;padding:1px 4px;border-radius:4px;background:#EEF1F5;color:#667085;white-space:nowrap}
+  .homebar .hb-edit{margin-left:0;font-size:10px;white-space:nowrap}
 
   .city-sticky{top:44px;margin-top:6px;padding:5px 14px 6px}
   .city-search{height:40px}
@@ -978,18 +979,20 @@ body.locked .quickbar,body.sheet-open .quickbar{display:none}
 .row-name{display:flex;align-items:flex-start;gap:6px;min-width:0}
 .row-name-txt{min-width:0;flex:1;overflow:hidden;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.25;word-break:keep-all}
 .row-top,.row-scam{flex-shrink:0;margin-top:2px}
+/* the TOP badge and the caution mark are two signals — keep 4px of air between them */
+.row-name .row-top+ .row-scam,.row-name .row-scam{margin-left:4px}
 .row-tag{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
 .row-tag i.ch-badge{font-style:normal;font-size:10px;font-weight:700;color:#64748B;background:rgba(15,23,42,.06);padding:2px 6px;border-radius:999px}
 .row-price{display:flex;flex-direction:column;align-items:flex-end;flex-shrink:0;gap:2px}
 .row-rip{font-style:normal;font-size:10.5px;font-weight:800;color:#B91C1C;white-space:nowrap}
 
 /* home baseline line: say out loud that the line is a button */
-.hb-edit{margin-left:6px;font-size:10.5px;font-weight:700;color:#2563EB;text-decoration:underline;white-space:nowrap}
+.hb-edit{margin-left:auto;font-size:10.5px;font-weight:700;color:#2563EB;text-decoration:underline;white-space:nowrap}
 
 /* 상황별 프리셋 — one scrollable line under the category chips */
-.scene-bar{display:flex;gap:6px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;padding:4px 0 1px;margin-top:0}
+.scene-bar{display:flex;gap:5px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;padding:4px 0 1px;margin-top:0}
 .scene-bar::-webkit-scrollbar{display:none}
-.scene-chip{flex:0 0 auto;font-size:11.5px;font-weight:750;padding:4px 10px;min-height:26px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink2);white-space:nowrap}
+.scene-chip{flex:0 0 auto;font-size:11px;font-weight:750;letter-spacing:-.2px;padding:4px 8px;min-height:26px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink2);white-space:nowrap;line-height:18px}
 .scene-chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
 .scene-banner{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:2px 0 8px;padding:10px 12px;border-radius:12px;background:#F8FAFC;border:1px solid rgba(15,23,42,.08);font-size:12px;color:#475569}
 .scene-banner b{display:block;font-size:12.5px;color:var(--ink);margin-bottom:2px}
@@ -1020,6 +1023,9 @@ body.locked .quickbar,body.sheet-open .quickbar{display:none}
 .tax-total span{font-weight:800}
 .tax-total b{font-size:17px;font-weight:900;letter-spacing:-.3px;font-variant-numeric:tabular-nums}
 .tax-total em{font-style:normal;font-size:11px;color:#98A2B3;margin-left:auto}
+.tax-split{border-bottom:0;border-top:1px dashed var(--line2);background:none;padding-top:5px;margin-top:2px;font-size:11.5px}
+.tax-split span{color:#64748B;font-weight:700}
+.tax-split b{font-weight:800;color:#334155}
 .tax-note{font-size:11px;color:var(--muted);line-height:1.5;margin-top:8px}
 .tax-plus{display:flex;align-items:center;gap:8px;margin-top:9px;font-size:12px;font-weight:750;color:#334155}
 .tax-plus input{width:16px;height:16px;accent-color:var(--ink)}

@@ -5088,11 +5088,11 @@
   "vat": 5,
   "svc": 10,
   "tip_pct": 10,
-  "inc": false,
+  "inc": true,
   "plus_plus": true,
   "note": [
-   "마트·일반 식당은 5% VAT 포함가 표기 흔하나 호텔·관광 식당은 10% 봉사료+10% 팁 별도 확인 필요",
-   "Marts and casual restaurants include 5% VAT; hotels and tourist restaurants often add 10% service plus a tip."
+   "마트·일반 식당은 5% VAT 포함가 표기 흔하나 호텔·관광 식당은 10% 봉사료·VAT 별도 및 10% 팁 확인 필요",
+   "Marts and casual spots usually include 5% VAT; hotels and tourist venues may add 10% service plus VAT and a ~10% tip."
   ]
  }
 }

@@ -16,6 +16,8 @@
 
 정적 파일: `index.html` · `styles.css` · `app.js` · `data.js` · `store.js`. 데이터는 `data/cities/*.json` 하나에서 `build.py`가 앱 팩과 정적 페이지를 함께 만든다.
 
-데이터 기준일 2026-12-01 · 갱신 2026-12-02 (v8.0, 로컬 빌드 — 미배포). 검사: `python3 build.py && python3 _build/audit.py && python3 _build/audit_deep.py && python3 _build/verify.py`.
+데이터 기준일 2026-12-01 · 갱신 2026-12-02 (v8.0.1, 로컬 빌드 — 미배포). 검사: `python3 build.py && python3 _build/audit.py && python3 _build/audit_deep.py && python3 _build/verify.py`.
+
+v8.0.1 (2026-12-02): 상황별 칩이 375px에서 잘리지 않게 라벨·패딩 정리, 기준 줄을 `서울 기준 · 실시간` 한 줄로 통합, 리스트 TOP·⚠ 간격, 되제안 금액 수정 시 원화 환산 동시 갱신, 일본 쇼카드 2번을 `포장 되나요?`로 교체, 마트 소분류 라벨 축약, 세금·팁 계산기에 `2인 더치페이 기준(1인)` 한 줄, DCC 계산기 빈 상태 안내·영수증 촬영 팁, 내 제보 품목 중복 카운트 제거. 영문판은 기본 기준 통화를 USD로 두고, `en/` 정적 페이지의 가이드·출처를 전부 영어로 출력하며 title·description·BreadcrumbList를 정리했다. 빅맥·암산 팁·세금/팁 팩트체크 6개 도시(bali·barcelona·dubai·london·paris·prague) 반영 — 프라하 빅맥 원화 1,740원 → 6,800원.
 
 As an Amazon Associate I earn from qualifying purchases.

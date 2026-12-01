@@ -875,11 +875,11 @@
     "en": "Less spicy, please"
    },
    {
-    "ko": "고수 빼 주세요",
-    "loc": "パクチー抜きでお願いします",
-    "rom": "pakuchii nuki de onegaishimasu",
-    "kr": "파쿠치 누키데 오네가이시마스",
-    "en": "No coriander, please"
+    "ko": "포장 되나요?",
+    "loc": "お持ち帰りできますか？",
+    "rom": "Omochi kaeri dekimasu ka?",
+    "kr": "오모치 카에리 데키마스 카?",
+    "en": "Can I get this to go?"
    },
    {
     "ko": "얼음 빼 주세요",

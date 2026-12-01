@@ -31,13 +31,14 @@
       qbGuideAria: "이 도시 여행 가이드 열기", qbScamAria: "이 도시 바가지 품목만 보기",
       priceNote: "가격은 2026년 공개 요금표와 현지 물가 자료를 교차한 범위입니다. 판정은 협상의 근거로 쓰세요.",
       baseLine: "기준", baseBigmac: "빅맥", baseMeal: "한 끼", baseAirport: "공항→시내", baseFxLive: "실시간 환율", baseFxBase: "기준 환율",
-      hbEdit: "통화·기준 변경",
-      sceneAll: "전체", sceneArrival: "공항 도착 직후", sceneMarket: "시장 흥정", sceneDining: "식당 계산", scenePay: "결제/ATM",
+      hbLive: "실시간", hbEdit: "통화·기준 변경",
+      sceneAll: "전체", sceneArrival: "공항 도착 직후", sceneMarket: "시장 흥정", sceneDining: "식당 계산", scenePay: "결제·ATM",
       sceneShowCard: "현장 쇼카드", sceneCardCheck: "DCC 계산기",
       martAll: "전체", martMeat: "정육·수산", martDairy: "유제품·계란", martVeg: "채소·과일",
-      martStaple: "쌀·빵·면", martDrink: "음료·주류·간식", martPantry: "조미료·생필품",
+      martStaple: "쌀·면·빵", martDrink: "음료·간식", martPantry: "조미료·생필",
       taxTitle: "세금·팁 계산기", taxSub: "메뉴판 금액에 ++와 팁을 더한 실제 청구액", taxMenu: "메뉴판 금액",
       taxVat: "부가세", taxSvc: "봉사료", taxTip: "팁", taxTotal: "예상 청구액", taxIncl: "포함",
+      taxSplit: "2인 더치페이 기준(1인)",
       taxMath: "암산 팁", taxEmpty: "메뉴판 금액을 넣으면 청구액을 계산합니다", taxPlus: "++ 별도 매장 (봉사료·부가세 추가)",
       chFixedMart: "마트·편의점 정찰", chFixedTicket: "매표소 정찰", chFixedMenu: "메뉴판 정찰",
       chMeter: "미터·흥정", chHaggle: "시장·흥정 가능",
@@ -104,7 +105,8 @@
       cardGood: "정상 범위", cardOk: "카드 수수료 범위", cardBad: "단말기 수수료 (손해)",cardRip: "바가지 수준",
       cardTip: "카드 단말기에 내 통화 버튼이 보이면 꼭 현지 통화를 누르세요.",
       cardSteps: "카드사 앱에서 ‘해외 원화결제 차단’을 켜 두면 강제로 원화 결제되는 것도 막힙니다.",
-      cardEmpty: "두 금액을 넣으면 초과율이 나옵니다", cardCity: "결제한 도시", cardOpen: "계산하기",
+      cardEmpty: "현지 통화 금액과 실제 청구 원화를 넣으면 수수료율이 계산됩니다", cardCity: "결제한 도시", cardOpen: "계산하기",
+      cardShot: "결제 직후 카드사 앱 알림과 차이가 크면 영수증·단말기 화면을 찍어두세요.",
       offline: "이 도시 저장", offlineDone: "저장했습니다 · 오프라인에서 열립니다", save: "저장",
       safety: "이 도시에서 조심할 것", safetySub: "실제로 많이 당하는 수법과 대처",
       safetyGear: "이 수법엔 이게 도움돼요",
@@ -224,7 +226,8 @@
       cardGood: "Normal", cardOk: "Card fee range", cardBad: "Terminal markup (loss)", cardRip: "Overcharged",
       cardTip: "If the terminal offers to charge your home currency, always press the local currency.",
       cardSteps: "Turn on ‘block home-currency billing’ in your card app to stop forced conversion.",
-      cardEmpty: "Enter both amounts to see the markup", cardCity: "City you paid in", cardOpen: "Calculate",
+      cardEmpty: "Enter the local amount and the won your card was charged to see the markup", cardCity: "City you paid in", cardOpen: "Calculate",
+      cardShot: "If your card app shows a very different won figure, photograph the receipt and the terminal screen.",
       offline: "Save this city", offlineDone: "Saved · opens offline", save: "Save",
       safety: "What to watch in this city", safetySub: "The scams that actually happen here",
       safetyGear: "Gear that answers this one",
@@ -261,13 +264,14 @@
       offerBtn: (m) => `Ask ${m} — show it big`,
       dccBig: "Charge me in the local currency, not in won", dccBigShow: "Show it big",
       baseLine: "baseline", baseBigmac: "Big Mac", baseMeal: "meal", baseAirport: "airport", baseFxLive: "live rate", baseFxBase: "ref rate",
-      hbEdit: "Change",
-      sceneAll: "All", sceneArrival: "Just landed", sceneMarket: "Market haggling", sceneDining: "Dining & bill", scenePay: "Card & ATM",
+      hbLive: "live", hbEdit: "Change",
+      sceneAll: "All", sceneArrival: "Just landed", sceneMarket: "Market", sceneDining: "Dining", scenePay: "Card & ATM",
       sceneShowCard: "Show card", sceneCardCheck: "DCC check",
       martAll: "All", martMeat: "Meat & fish", martDairy: "Dairy & eggs", martVeg: "Produce",
-      martStaple: "Rice, bread & noodles", martDrink: "Drinks & snacks", martPantry: "Pantry & household",
+      martStaple: "Rice, noodles & bread", martDrink: "Drinks & snacks", martPantry: "Pantry & home",
       taxTitle: "Tax & tip calculator", taxSub: "What the menu price becomes with ++ and a tip", taxMenu: "Menu price",
       taxVat: "VAT", taxSvc: "Service", taxTip: "Tip", taxTotal: "Estimated bill", taxIncl: "included",
+      taxSplit: "Split 2 ways (per person)",
       taxMath: "Quick maths", taxEmpty: "Enter the menu price to see the bill", taxPlus: "++ venue (service and VAT on top)",
       chFixedMart: "Fixed mart price", chFixedTicket: "Fixed ticket", chFixedMenu: "Fixed menu",
       chMeter: "Meter / haggle", chHaggle: "Market · haggle",
@@ -380,12 +384,25 @@
     } catch (e) { }
   }
 
+  // The home currency follows the language until the traveller picks one in the
+  // Change sheet. An English reader used to land on a KR KRW baseline while every
+  // page around them quoted dollars.
+  function applyLangHome(lang) {
+    if (S.prefs().homeSet) return;
+    const def = lang === "ko" ? "KR" : "US";
+    const saved = S.home();
+    // a third currency (EUR, JPY…) can only have been chosen on purpose
+    if (saved && saved !== "KR" && saved !== "US" && saved !== def) return;
+    state.home = def;
+  }
+
   /* ---------- boot ---------- */
   async function boot() {
     S.setPref("seen", 1);
     const sl = S.lang();
     state.lang = sl || ((navigator.language || "").toLowerCase().startsWith("ko") ? "ko" : "en");
     state.home = S.home() || (state.lang === "ko" ? "KR" : "US");
+    applyLangHome(state.lang);
     document.documentElement.lang = state.lang;
     syncLangButtons();
     syncHomePill();
@@ -432,7 +449,7 @@
     const h = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
     const parts = h.split("/").filter(Boolean);
     if (parts[0] === "ko" || parts[0] === "en") {
-      if (state.lang !== parts[0]) { state.lang = parts[0]; S.setPref("lang", parts[0]); document.documentElement.lang = parts[0]; syncLangButtons(); }
+      if (state.lang !== parts[0]) { state.lang = parts[0]; S.setPref("lang", parts[0]); document.documentElement.lang = parts[0]; applyLangHome(parts[0]); syncLangButtons(); }
       parts.shift();
     }
     if (parts.length) enterCity(parts[0], true);
@@ -904,7 +921,21 @@
     })();
     return loadingPacks[slug];
   }
-  function myItems() { return state.city ? S.myItems(state.city) : []; }
+  // v8.0.1: a saved report is stored under the city slug and the pack can later
+  // carry the same row (or keep it saved twice) — list and count each item once.
+  function myItems() {
+    if (!state.city) return [];
+    const pack = state.packs[state.city] || S.pack(state.city);
+    const seen = new Set(((pack && pack.items) || []).map(i => i && i.id).filter(Boolean));
+    const out = [];
+    for (const m of S.myItems(state.city)) {
+      const it = m && m.item ? m.item : m;
+      if (!it || !it.id || seen.has(it.id)) continue;
+      seen.add(it.id);
+      out.push(m && m.item ? m : { item: it });
+    }
+    return out;
+  }
   // A documented tout / extra ask (the note field) is what the 🚨 filter is for.
   // The data never sets a bare `scam` flag, so the chip used to filter to nothing.
   function isScam(it) { return !!(it && (it.scam || it.tout || (it.note && it.note.length))); }
@@ -924,6 +955,7 @@
   }
 
   function renderCity(city) {
+    // pack rows and my own rows are counted once each (myItems dedupes by id)
     $("#cityTopCount").textContent = city.items.length + myItems().length + (state.lang === "ko" ? "개 품목" : " items");
     $("#cityName").textContent = L(city.name);
     $("#cityEn").textContent = state.lang === "ko" ? city.name[1] : L(city.country);
@@ -1079,7 +1111,10 @@
     if (b.transfer) parts.push(`${t("baseAirport")} ${h.sym}${fmtNum(b.transfer, h.cur)}`);
     // v7.5: one quiet line under the metrics instead of a card at the top — the
     // first price rows have to clear the floating bar on a 375x812 screen.
-    el.innerHTML = `${flagBadge(h.code)}<b class="hb-t">${esc(h.short[state.lang === "ko" ? 0 : 1])} ${esc(t("baseLine"))}</b><span class="hb-v">${esc(parts.join(" · "))}</span><span class="hb-fx">${esc(state.fxLive ? t("baseFxLive") : t("baseFxBase"))}</span><span class="hb-edit">${esc(t("hbEdit"))}</span>`;
+    // v8.0.1: one stamp instead of a separate 칩 — "서울 기준 · 실시간" keeps the line
+    // on a single row at 375px, so the values are read once, not in two places.
+    const stamp = state.fxLive ? `<span class="hb-now">·&nbsp;${esc(t("hbLive"))}</span>` : "";
+    el.innerHTML = `${flagBadge(h.code)}<b class="hb-t">${esc(h.short[state.lang === "ko" ? 0 : 1])} ${esc(t("baseLine"))}${stamp}</b><span class="hb-v">${esc(parts.join(" · "))}</span><span class="hb-edit">${esc(t("hbEdit"))}</span>`;
     // 375px is the target: drop the last baseline instead of showing a cut price
     const v = el.querySelector(".hb-v");
     while (v && parts.length > 1 && v.scrollWidth > v.clientWidth + 1) { parts.pop(); v.textContent = parts.join(" · "); }
@@ -1340,18 +1375,30 @@
   function offerTargetFor(it, cur) {
     // the number at which the ask becomes normal — never above the fair top and
     // never below it either, so the card and the verdict sentence agree
-    return roundOffer(it.f[1], cur);
+    const top = Number(it.f[1]) || Number(it.f[0]) || 0;
+    const rounded = roundOffer(top, cur);
+    // floor can only land under the top; a step bigger than the top itself (a
+    // 5,000 VND item in a 10,000 step currency) must not overshoot it
+    return Math.min(rounded, top);
   }
   function renderOfferSlot(it, city, kind) {
     const slot = $("#offerSlot"); if (!slot) return;
     if (kind !== "nego" && kind !== "rip") { slot.innerHTML = ""; return; }
     const amt = offerTargetFor(it, city.cur);
-    const h = homeC();
-    const homeTxt = h.cur !== city.cur ? homeLabel(conv(amt, city.cur, h.cur)) : "";
+    // one converter for the first paint and for every edit, so the won next to the
+    // amount never keeps the old number after the traveller changes it
+    const homeTxt = (v) => (homeC().cur !== city.cur ? homeLabel(conv(v, city.cur, homeC().cur)) : "");
     const editLbl = state.lang === "ko" ? "금액 수정" : "Edit";
+    // the sub line has to describe the number above it: once the traveller edits the
+    // offer above the fair top, "normal at this price" would be a lie
+    const fairTop = Number(it.f[1]) || 0;
+    const subTxt = (v) => (fairTop && v > fairTop + 0.001)
+      ? (state.lang === "ko" ? `정상 상한 ${money(fairTop, city.sym, city.cur)}보다 높음`
+        : `Above the fair top of ${money(fairTop, city.sym, city.cur)}`)
+      : t("offerSub");
     slot.innerHTML = `<div class="offer-card">
-      <div class="oc-head"><span>${esc(t("offerTitle"))}</span><b id="offerCurAmt">${esc(money(amt, city.sym, city.cur))}</b><em>${esc(homeTxt)}</em></div>
-      <div class="oc-sub">${esc(t("offerSub"))}</div>
+      <div class="oc-head"><span>${esc(t("offerTitle"))}</span><b id="offerCurAmt">${esc(money(amt, city.sym, city.cur))}</b><em id="offerHomeAmt">${esc(homeTxt(amt))}</em></div>
+      <div class="oc-sub" id="offerSub">${esc(subTxt(amt))}</div>
       <div class="offer-edit">
         <input id="offerCustomAmt" type="text" inputmode="decimal" value="${esc(String(amt))}" aria-label="${esc(t("offerTitle"))}">
         <button type="button" id="offerApplyBtn">${esc(editLbl)}</button>
@@ -1364,6 +1411,10 @@
       const nextAmt = roundOffer(raw, city.cur);
       $("#offerCustomAmt").value = String(nextAmt);
       $("#offerCurAmt").textContent = money(nextAmt, city.sym, city.cur);
+      const homeEl = $("#offerHomeAmt");
+      if (homeEl) homeEl.textContent = homeTxt(nextAmt);
+      const subEl = $("#offerSub");
+      if (subEl) subEl.textContent = subTxt(nextAmt);
       const mainBtn = $("#offerMainBtn");
       mainBtn.dataset.offer = String(nextAmt);
       mainBtn.querySelector("span").textContent = t("offerBtn")(money(nextAmt, city.sym, city.cur));
@@ -1919,7 +1970,8 @@
       + row(`${t("taxVat")} ${vat}%`, addVat ? "+" + money(vatAmt, c.sym, c.cur) : t("taxIncl"))
       + (svc ? row(`${t("taxSvc")} ${svc}%`, "+" + money(svcAmt, c.sym, c.cur)) : "")
       + (tip ? row(`${t("taxTip")} ${tip}%`, "+" + money(tipAmt, c.sym, c.cur)) : "")
-      + `<div class="tax-total"><span>${esc(t("taxTotal"))}</span><b>${esc(money(total, c.sym, c.cur))}</b><em>${esc(homeAmt(total, c.cur))}</em></div>`;
+      + `<div class="tax-total"><span>${esc(t("taxTotal"))}</span><b>${esc(money(total, c.sym, c.cur))}</b><em>${esc(homeAmt(total, c.cur))}</em></div>`
+      + `<div class="tax-row tax-split"><span>${esc(t("taxSplit"))}</span><b>${esc(money(total / 2, c.sym, c.cur))}</b></div>`;
   }
 
   function openCard(city, homeMode) {
@@ -1948,7 +2000,7 @@
       </div>
       <button class="flash-btn dcc-flash" id="dccShowBig"><span class="fb-t">${esc(t("dccBig"))}</span><em>${esc(t("dccBigShow"))}</em></button>
       <div class="dcc-out" id="dccOut"><span>${t("cardEmpty")}</span></div>
-      <div class="dcc-steps"><p>${t("cardTip")}</p><p>${t("cardSteps")}</p>
+      <div class="dcc-steps"><p>${t("cardTip")}</p><p>${t("cardSteps")}</p><p>${t("cardShot")}</p>
         <button class="phrase small" id="dccPhrase"><span class="ph-loc">${esc(dccP.loc)}</span><span class="ph-rom">${esc(state.lang === "ko" && dccP.kr ? dccP.kr : dccP.rom)}</span><span class="ph-mean">${esc(state.lang === "ko" ? dccP.ko : dccP.en)}</span><span class="ph-open"><svg><use href="#i-chev"/></svg></span></button>
       </div>
       ${taxBlock(c)}`;
@@ -2002,7 +2054,7 @@
       $("#homeList").innerHTML = M.homeCountries.filter(h => !q || (h.name[0] + h.name[1] + h.code + h.cur).toLowerCase().includes(q)).map(h =>
         `<button class="home-row${h.code === state.home ? " on" : ""}" data-code="${h.code}"><span class="hr-flag">${flagBadge(h.code)}</span><b>${esc(h.name[lg === "ko" ? 0 : 1])}</b><em>${h.cur}</em>${h.code === state.home ? "✓" : ""}</button>`).join("");
       $("#homeList").querySelectorAll("[data-code]").forEach(b => b.onclick = () => {
-        state.home = b.dataset.code; S.setPref("home", state.home);
+        state.home = b.dataset.code; S.setPref("home", state.home); S.setPref("homeSet", 1);
         syncHomePill();
         closeSheet(); renderHomeBar(); renderCityPicker();
         if (state.city) { const c = state.packs[state.city]; if (c) renderCity(c); }
@@ -2183,7 +2235,7 @@
   $("#homeBtn").onclick = openHomeSheet;
   $("#cityTopHome").onclick = openHomeSheet;
   $$("#langSw button").forEach(b => b.onclick = () => {
-    state.lang = b.dataset.lang; S.setPref("lang", state.lang); document.documentElement.lang = state.lang; syncLangButtons();
+    state.lang = b.dataset.lang; S.setPref("lang", state.lang); document.documentElement.lang = state.lang; applyLangHome(state.lang); syncLangButtons();
     syncHomePill();
     if (state.city) { const c = state.packs[state.city]; if (c) { renderCity(c); renderHomeBar(); } }
     else renderHome();

@@ -47,8 +47,8 @@
      "Tuk-tuk gem shop tour"
     ],
     "h": [
-     "20밧 관광이라며 보석·양복점에 데려가 압박 판매",
-     "A 20-baht tour that detours to gem and tailor shops"
+     "฿20 관광이라며 보석·양복점에 데려가 압박 판매",
+     "A ฿20 tour that detours to gem and tailor shops"
     ],
     "f": [
      "경유지 거절, 목적지와 값을 먼저 정하기",
@@ -103,8 +103,8 @@
      "River boat touts"
     ],
     "h": [
-     "20밧 페리를 1,500밧 관광 보트로 부른다",
-     "A 20-baht crossing sold as a 1,500-baht cruise"
+     "฿20 페리를 ฿1,500 관광 보트로 부른다",
+     "A ฿20 crossing sold as a ฿1,500 cruise"
     ],
     "f": [
      "공식 부두에서 깃발 보트 타기",
@@ -367,8 +367,8 @@
     "Agree first"
    ],
    "tp": [
-    "20밧 “투어”는 보석상 쇼핑",
-    "A 20-baht “tour” is a gem shop"
+    "฿20 “투어”는 보석상 쇼핑",
+    "A ฿20 “tour” is a gem shop"
    ],
    "ph": [
     "cheap"
@@ -1598,8 +1598,8 @@
     "Local price"
    ],
    "tp": [
-    "얼음 넣은 컵이 더 시원",
-    "The iced cup is colder"
+    "얼음 넣어 달라고 하면 더 시원",
+    "Ask for iced"
    ],
    "ph": [
     "howmuch"
@@ -2111,7 +2111,7 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "네아우볶음밥",
+    "소고기 볶음밥(카오팟 느아)",
     "Beef fried rice"
    ],
    "s": [
@@ -2644,8 +2644,8 @@
    "c": "dining",
    "ic": "food",
    "n": [
-    "짜오 응아 1그릇",
-    "Chao nga"
+    "태국 쌀죽(족) 1그릇",
+    "Jok rice porridge"
    ],
    "s": [
     "로컬 식당",
@@ -5029,7 +5029,7 @@
     "฿40–80"
    ],
    "tp": [
-    "마트가 공항보다 2배 싸다",
+    "마트가 공항보다 반값(50% 수준)",
     "Supermarket is half airport price"
    ],
    "si": 3,
@@ -6931,8 +6931,8 @@
   ],
   "arrive": [
    [
-    "수완나품: 공항철도 ARL ฿45(05:30~24:00, 30분) → 파야타이 환승. 미터 택시 ฿350~400+톨 ฿75, 1층 4~7번 게이트 공식 큐.",
-    "Suvarnabhumi: Airport Rail Link ฿45 (05:30–24:00, 30 min) to Phaya Thai. Meter taxi ฿350–400 plus ฿75 tolls from the official Level 1 gates 4–7."
+    "수완나품: 공항철도 ARL ฿45(05:30~24:00, 30분) → 파야타이에서 BTS 수쿰빗선, 막까산에서 MRT 펫차부리로 환승. 숙소는 아속(BTS)·실롬(BTS)·수쿰빗 거점이 이동에 편합니다.",
+    "Suvarnabhumi: Airport Rail Link ฿45 (05:30–24:00, 30 min), changing to the BTS Sukhumvit line at Phaya Thai or the MRT at Makkasan. Asok, Silom and Sukhumvit are the handiest bases."
    ],
    [
     "돈므앙: SRT 레드라인 ฿33(06:00~24:00) → 방수에 환승. 심야 도착이면 그랩 ฿250~400이 호객 택시(฿600+)보다 안전합니다.",
@@ -7010,8 +7010,8 @@
  },
  "guide": {
   "air": [
-   "수완나품: 공항철도 ARL ฿45(26분) 또는 공식 택시 미터 ฿350–400+톨 ฿75. 1층 4–7번 게이트 큐.",
-   "Suvarnabhumi: Airport Rail Link ฿45 (26 min), or the official meter taxi ฿350–400 plus ฿75 tolls. Queue at Level 1 gates 4–7."
+   "수완나품: 1층 4–7번 게이트 공식 택시 큐(미터+공항료 ฿50+톨) 또는 B1 공항철도 ARL ฿45. 그랩은 1층 4번 게이트 바깥 지정 구역(24시간·PIN 대기)에서만 탑승, 볼트는 앱에 찍힌 픽업 지점을 따르세요.",
+   "Suvarnabhumi: the official metered queue at Level 1 gates 4–7 (meter + ฿50 airport fee + tolls) or the ARL from B1 at ฿45. Grab loads only at its marked area outside Level 1 Gate 4 (24 h, PIN queue); for Bolt follow the pin in the app."
   ],
   "tip": [
    "레스토랑은 서비스차지 10%가 붙고, 팁은 잔돈 ฿20–50. 노점·야시장 팁은 없습니다.",

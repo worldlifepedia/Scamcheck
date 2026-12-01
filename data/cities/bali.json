@@ -5785,8 +5785,8 @@
   "krw": 3500
  },
  "math_tip": [
-  "뒤에 0 세 개 떼고 × 80 하면 대략 원화(10,000루피아 = 약 800원)",
-  "Drop three zeros and multiply by 80 (10,000 rupiah ≈ ₩800)."
+  "0 세 개 떼고 × 72 하면 대략 원화 (10,000루피아 ≈ 720원)",
+  "Drop three zeros and multiply by ~72 (10,000 IDR ≈ ₩720)."
  ],
  "tax_tip": {
   "vat": 11,
@@ -5795,8 +5795,8 @@
   "inc": true,
   "plus_plus": true,
   "note": [
-   "마트는 11% VAT 포함가 표기, 카페·레스토랑은 봉사료(5~10%)·VAT(11%) 별도(++)가 많음",
-   "Marts include 11% VAT; cafes and restaurants often add 5–10% service plus 11% VAT (++)."
+   "마트는 11% VAT 포함가 표기, 레스토랑·비치클럽은 5~10% 봉사료와 11% VAT(++) 별도 붙는 곳이 많음",
+   "Marts include 11% VAT; restaurants and beach clubs often add 5–10% service plus 11% VAT (++)."
   ]
  }
 }

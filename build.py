@@ -805,7 +805,7 @@ def page_shell(lang, title, desc, rel, canonical, body, jsonld="", hreflang=None
 {jsonld}
 </head><body class="doc-body">
 <header class="doc-top"><a class="doc-brand" href="{rel}{lang}/">{esc('스캠체크' if lang=='ko' else 'ScamCheck')}</a>
-<nav class="doc-nav"><a href="{rel}{lang}/">{"도시" if lang=='ko' else "Cities"}</a><a href="{rel}{lang}/methodology/">{"기준" if lang=='ko' else "Method"}</a><a href="{rel}{lang}/about/">{"소개" if lang=='ko' else "About"}</a><a class="doc-lang" href="{rel}{'en' if lang=='ko' else 'ko'}/">{"EN" if lang=='ko' else "한국어"}</a></nav></header>
+<nav class="doc-nav"><a href="{rel}{lang}/">{"도시" if lang=='ko' else "Cities"}</a><a href="{rel}{lang}/methodology/">{"기준" if lang=='ko' else "Method"}</a><a href="{rel}{lang}/about/">{"소개" if lang=='ko' else "About"}</a><a class="doc-lang" href="{rel}{'en' if lang=='ko' else 'ko'}/">{"EN" if lang=='ko' else "Korean"}</a></nav></header>
 {body}
 <footer class="doc-foot"><p>{footer_aff}</p>
 <p><a href="{rel}{lang}/about/">{"소개" if lang=='ko' else "About"}</a> · <a href="{rel}{lang}/privacy/">{"개인정보" if lang=='ko' else "Privacy"}</a> · <a href="{rel}{lang}/methodology/">{"데이터 기준" if lang=='ko' else "Methodology"}</a> · <a href="{rel}{lang}/affiliate/">{"제휴 고지" if lang=='ko' else "Affiliate disclosure"}</a></p></footer>
@@ -1048,7 +1048,10 @@ def faq_for(c, lang):
 
 def guide_block(c, lang):
     """v7.0 city guide, summarised for the static landing page."""
-    ko = lang == 0
+    # lang arrives as the route string ("ko"/"en") from city_page — comparing it to
+    # 0 used to be True for the boolean the caller passed, which printed the Korean
+    # guide on every English page.
+    ko = lang == "ko" if isinstance(lang, str) else not lang
     g = c.get("guide") or {}
     tp = c.get("tips") or {}
 
@@ -1126,15 +1129,19 @@ def city_page(c, lang, cities, meta):
     name = c["name"][lang == "en"]
     country = c["country"][lang == "en"]
     ko = lang == "ko"
-    title = (f"{name} 물가·택시비 2026 — 정상 가격과 바가지 기준" if ko
-             else f"{name} Fair Prices & Tourist Scams (2026)")
+    title = (f"{name} 물가·택시비·대표음식 시세 (2026) — 바가지 기준·호객 사기 총정리" if ko
+             else f"{name} Prices & Scams 2026: Taxi, Food, Overcharge")
     hero = hero_of(c)
-    desc = (f"{name} {len(c['items'])}개 품목 2026 시세. "
-            + (f"{hero['n'][0]} {money(hero,c,lang)} ({ref_range(hero,c,False)}). " if hero else "")
-            + c["warn"][lang == "en"]) if ko else (
-        f"What things really cost in {name} in 2026: {len(c['items'])} fair-price ranges"
-        + (f", airport transfer {money(hero,c,lang)} ({ref_range(hero,c,True)})" if hero else "")
-        + ". Overcharge thresholds and the scams to expect.")
+    mets = {m["k"]: m for m in metrics_of(c)}
+    meal = mets.get("meal")
+    desc = (f"{name} 2026 물가 {len(c['items'])}개 품목. "
+            + (f"{mets['air']['n'][0]} {money(mets['air'],c,lang)}({ref_range(mets['air'],c,False)})" if 'air' in mets else "")
+            + (f", {meal['n'][0]} {money(meal,c,lang)}({ref_range(meal,c,False)}). " if meal else ". ")
+            + "정상 시세·흥정선·바가지 기준과 호객 사기 대처까지.") if ko else (
+        f"{name} 2026 prices: "
+        + (f"{mets['air']['n'][1].lower()} {money(mets['air'],c,lang)} ({ref_range(mets['air'],c,True)})" if 'air' in mets else "")
+        + (f", a local meal {money(meal,c,lang)} ({ref_range(meal,c,True)}). " if meal else ". ")
+        + f"{len(c['items'])} fair-price ranges, overcharge lines and the tourist scams to expect.")
 
     def price_cell(it):
         p = esc(money(it, c, lang))
@@ -1216,7 +1223,10 @@ def city_page(c, lang, cities, meta):
         for p in c["phr"][:6])
     if phr_note:
         phrases += f'<p class="d-small">{esc(phr_note[0 if ko else 1])}</p>'
-    srcs = "".join(f'<li>{esc(s["t"])} ({esc(s["d"])}) <a href="{esc(s["u"])}" rel="nofollow noopener">{esc(s["u"].split("/")[2])}</a></li>' for s in c["src"])
+    srcs = "".join(
+        (f'<li>{esc(s["t"])} ({esc(s["d"])}) <a href="{esc(s["u"])}" rel="nofollow noopener">{esc(s["u"].split("/")[2])}</a></li>' if ko else
+         f'<li><a href="{esc(s["u"])}" rel="nofollow noopener">{esc(s["u"].split("/")[2])}</a> · checked {esc(s["d"])}</li>')
+        for s in c["src"])
     faqs = faq_for(c, lang)
     faq_html = "".join(f'<details class="d-faq"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in faqs)
     quick = hero
@@ -1232,15 +1242,15 @@ def city_page(c, lang, cities, meta):
     links = "".join(f'<a class="d-chip" href="{rel}{lang}/{x["countrySlug"]}/{x["slug"]}/">{esc(x["name"][lang=="en"])}</a>' for x in others)
     cta = (f"{name} 전체 {len(c['items'])}개 품목 판정기로 보기" if ko else f"Open the {name} price checker")
     lang2 = "en" if ko else "ko"
-    lang_label = "Read in English" if ko else "한국어로 보기"
+    lang_label = "Read in English" if ko else "Read in Korean"
     body = f"""<main class="doc-main">
-<nav class="d-crumb"><a href="{rel}{lang}/">{"도시" if ko else "Cities"}</a> / <a href="{rel}{lang}/">{esc(country)}</a> / <span>{esc(name)}</span></nav>
+<nav class="d-crumb"><a href="{rel}{lang}/">{"도시" if ko else "Cities"}</a> / <span>{esc(country)}</span> / <span>{esc(name)}</span></nav>
 <h1>{esc(name)} {esc("물가·택시비 2026" if ko else "fair prices & tourist scams (2026)")}</h1>
 <p class="d-quick"><b>{esc(quick_txt)}</b></p>
 <p class="d-warn">⚠️ {esc(c["warn"][lang=="en"])}</p>
 <p><a class="d-cta" href="{rel}#/{lang}/{c['slug']}">{esc(cta)} →</a> <a class="d-alt" href="{rel}{lang2}/{c['countrySlug']}/{c['slug']}/">{lang_label}</a></p>
 {tables}
-{guide_block(c, lang==1)}
+{guide_block(c, lang)}
 <section class="d-sec"><h2>{"현지어로 말하기" if ko else "Say it in the local language"}</h2><div class="d-phrases">{phrases}</div></section>
 {showcards_block(c, meta, lang)}
 <section class="d-sec"><h2>{"조심할 수법" if ko else "Scams to know"}</h2><p>{esc(c["safety"]["note"][lang=="en"])}</p><ul class="d-list">{methods}</ul></section>
@@ -1254,8 +1264,7 @@ def city_page(c, lang, cities, meta):
                            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]}, ensure_ascii=False)
     crumb_json = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Cities" if lang == "en" else "도시", "item": f"{SITE}/{lang}/"},
-        {"@type": "ListItem", "position": 2, "name": country},
-        {"@type": "ListItem", "position": 3, "name": name, "item": canonical}]}, ensure_ascii=False)
+        {"@type": "ListItem", "position": 2, "name": name, "item": canonical}]}, ensure_ascii=False)
     jsonld = f'<script type="application/ld+json">{faq_json}</script><script type="application/ld+json">{crumb_json}</script>'
     outdir = os.path.join(ROOT, path)
     os.makedirs(outdir, exist_ok=True)
