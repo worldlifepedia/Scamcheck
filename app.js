@@ -25,16 +25,26 @@
       facts: (n, c) => `${c}개 도시 · ${n.toLocaleString("ko-KR")}개 품목`,
       searchPh: "도시·음식 검색 (예: 방콕 망고)",
       pickTitle: "어디로 가세요?",
-      pickSub: "도시를 고르면 공항 교통·한 끼·커피 시세부터 보여드립니다",
+      pickSub: "도시를 고르면 공항 교통·한 끼·빅맥 시세부터 보여드립니다",
       qbSearch: "검색", qbCard: "카드 결제", qbOffline: "오프라인", qbGuide: "가이드", qbScam: "스캠",
       qbSearchAria: "도시·품목 검색 열기", qbCardAria: "카드 결제 계산기 열기", qbOfflineAria: "오프라인 저장 열기",
       qbGuideAria: "이 도시 여행 가이드 열기", qbScamAria: "이 도시 바가지 품목만 보기",
       priceNote: "가격은 2026년 공개 요금표와 현지 물가 자료를 교차한 범위입니다. 판정은 협상의 근거로 쓰세요.",
-      baseLine: "기준", baseCoffee: "커피", baseMeal: "한 끼", baseAirport: "공항→시내", baseFxLive: "실시간 환율", baseFxBase: "기준 환율",
+      baseLine: "기준", baseBigmac: "빅맥", baseMeal: "한 끼", baseAirport: "공항→시내", baseFxLive: "실시간 환율", baseFxBase: "기준 환율",
+      hbEdit: "통화·기준 변경",
+      sceneAll: "전체", sceneArrival: "공항 도착 직후", sceneMarket: "시장 흥정", sceneDining: "식당 계산", scenePay: "결제/ATM",
+      sceneShowCard: "현장 쇼카드", sceneCardCheck: "DCC 계산기",
+      martAll: "전체", martMeat: "정육·수산", martDairy: "유제품·계란", martVeg: "채소·과일",
+      martStaple: "쌀·빵·면", martDrink: "음료·주류·간식", martPantry: "조미료·생필품",
+      taxTitle: "세금·팁 계산기", taxSub: "메뉴판 금액에 ++와 팁을 더한 실제 청구액", taxMenu: "메뉴판 금액",
+      taxVat: "부가세", taxSvc: "봉사료", taxTip: "팁", taxTotal: "예상 청구액", taxIncl: "포함",
+      taxMath: "암산 팁", taxEmpty: "메뉴판 금액을 넣으면 청구액을 계산합니다", taxPlus: "++ 별도 매장 (봉사료·부가세 추가)",
+      chFixedMart: "마트·편의점 정찰", chFixedTicket: "매표소 정찰", chFixedMenu: "메뉴판 정찰",
+      chMeter: "미터·흥정", chHaggle: "시장·흥정 가능",
       allCities: "도시 전체",
       mapOpen: "지도", mapClose: "목록",
       mapHint: "도시를 눌러 보기 · 두 손가락으로 확대",
-      metricAir: "공항→시내", metricMeal: "한 끼 식사", metricCoffee: "커피 한 잔",
+      metricAir: "공항→시내", metricMeal: "한 끼 식사", metricBigmac: "빅맥", metricCoffee: "커피 한 잔",
       metricNote: "정상 범위와 내 통화 환산",
       items: "개 품목", itemsShort: "개",
       regions: { all: "전체", asia: "아시아", europe: "유럽", mena: "중동", americas: "미주" },
@@ -61,7 +71,7 @@
       offlineSaving: "저장 중…",
       offlineDone: "저장 완료",
       offlineNeed: "와이파이에서 한 번만 눌러 두세요",
-      offlineSize: (n) => `${n}개 도시 · 약 ${n * 40}KB`,
+      offlineSize: (n) => `${n}개 도시 · 약 ${n * 80}KB`,
       iconNote: "전용 사진이 없는 품목은 종류 아이콘으로 표시합니다",
       open: "열기", go: "바로 열기",
       cityGuide: "현지 실전 정보",
@@ -146,7 +156,7 @@
       facts: (n, c) => `${c} cities · ${n.toLocaleString("en-US")} items`,
       searchPh: "Search city or food (e.g. Bangkok mango)",
       pickTitle: "Where to?",
-      pickSub: "Pick a city to see airport transfer, one meal and coffee prices first",
+      pickSub: "Pick a city to see airport transfer, one meal and Big Mac prices first",
       qbSearch: "Search", qbCard: "Card", qbOffline: "Offline", qbGuide: "Guide", qbScam: "Scams",
       qbSearchAria: "Search cities and items", qbCardAria: "Open the card payment calculator", qbOfflineAria: "Open offline saving",
       qbGuideAria: "Open this city travel guide", qbScamAria: "Show only overpriced items in this city",
@@ -154,7 +164,7 @@
       allCities: "All cities",
       mapOpen: "Map", mapClose: "List",
       mapHint: "Tap a city · pinch to zoom",
-      metricAir: "Airport → city", metricMeal: "One meal", metricCoffee: "Coffee",
+      metricAir: "Airport → city", metricMeal: "One meal", metricBigmac: "Big Mac", metricCoffee: "Coffee",
       metricNote: "Midpoint of the fair range, in your currency",
       items: "items", itemsShort: "",
       regions: { all: "All", asia: "Asia", europe: "Europe", mena: "Middle East", americas: "Americas" },
@@ -181,7 +191,7 @@
       offlineSaving: "Saving…",
       offlineDone: "Saved",
       offlineNeed: "Tap once on Wi-Fi and you are set",
-      offlineSize: (n) => `${n} cities · about ${n * 40}KB`,
+      offlineSize: (n) => `${n} cities · about ${n * 80}KB`,
       iconNote: "Items without a matching photo show a type icon",
       open: "Open", go: "Open",
       cityGuide: "Practical notes",
@@ -250,7 +260,17 @@
       offerTitle: "Your counter-offer", offerSub: "Fair top — normal at this price",
       offerBtn: (m) => `Ask ${m} — show it big`,
       dccBig: "Charge me in the local currency, not in won", dccBigShow: "Show it big",
-      baseLine: "baseline", baseCoffee: "coffee", baseMeal: "meal", baseAirport: "airport", baseFxLive: "live rate", baseFxBase: "ref rate",
+      baseLine: "baseline", baseBigmac: "Big Mac", baseMeal: "meal", baseAirport: "airport", baseFxLive: "live rate", baseFxBase: "ref rate",
+      hbEdit: "Change",
+      sceneAll: "All", sceneArrival: "Just landed", sceneMarket: "Market haggling", sceneDining: "Dining & bill", scenePay: "Card & ATM",
+      sceneShowCard: "Show card", sceneCardCheck: "DCC check",
+      martAll: "All", martMeat: "Meat & fish", martDairy: "Dairy & eggs", martVeg: "Produce",
+      martStaple: "Rice, bread & noodles", martDrink: "Drinks & snacks", martPantry: "Pantry & household",
+      taxTitle: "Tax & tip calculator", taxSub: "What the menu price becomes with ++ and a tip", taxMenu: "Menu price",
+      taxVat: "VAT", taxSvc: "Service", taxTip: "Tip", taxTotal: "Estimated bill", taxIncl: "included",
+      taxMath: "Quick maths", taxEmpty: "Enter the menu price to see the bill", taxPlus: "++ venue (service and VAT on top)",
+      chFixedMart: "Fixed mart price", chFixedTicket: "Fixed ticket", chFixedMenu: "Fixed menu",
+      chMeter: "Meter / haggle", chHaggle: "Market · haggle",
       homeTitle: "My country & currency",
       emgTitle: "Emergency numbers", emgHint: "Tap to call", consular: "Korean consular centre (24h)",
       hotelTitle: "My hotel note", hotelPh: "Hotel name and address — show a driver or the police", hotelSave: "Save", hotelSaved: "Saved",
@@ -262,12 +282,14 @@
     }
   };
   const t = (k) => I18N[state.lang][k];
-  const L = (arr) => (arr && arr[state.lang === "ko" ? 0 : 1]) || (arr && arr[0]) || "";
+  // a plain string is possible in old data; never index into it (that returned one letter)
+  const L = (arr) => (typeof arr === "string" ? arr : ((arr && arr[state.lang === "ko" ? 0 : 1]) || (arr && arr[0]) || ""));
 
   const state = {
     lang: "ko", home: "KR", city: null, cat: "all", q: "", scamOnly: false,
     rates: Object.assign({}, FALLBACK_FX), fxLive: false, list: null, packs: {}, search: null,
     collapsed: {}, region: "all", mapOpen: false, scamAll: false, guideTab: "prep",
+    scene: "all", martSc: "all",
   };
   const homeC = () => M.homeCountries.find(h => h.code === state.home) || M.homeCountries[0];
   const rate = (cur) => state.rates[cur] || FALLBACK_FX[cur] || 1;
@@ -517,11 +539,11 @@
   // One bar for both views. Home keeps the three things you need before a city is
   // chosen; the city bar jumps straight to that city's search, guide, scams and card.
   function quickItems() {
+    // v8.0: in a city the bar is three buttons; card and ATM live in the 상황별 filter
     if (state.city) return [
       { k: "search", ic: "search", label: t("qbSearch"), aria: t("qbSearchAria") },
       { k: "show", ic: "chat", label: t("showTitle"), aria: t("showSub") },
-      { k: "guide", ic: "globe", label: t("qbGuide"), aria: t("qbGuideAria") },
-      { k: "card", ic: "card", label: t("qbCard"), aria: t("qbCardAria") },
+      { k: "guide", ic: "book", label: t("qbGuide"), aria: t("qbGuideAria") },
     ];
     return [
       { k: "search", ic: "search", label: t("qbSearch"), aria: t("qbSearchAria") },
@@ -836,6 +858,7 @@
     const myNav = ++navSeq;
     hideMapPop();
     state.city = slug; state.cat = "all"; state.q = ""; state.scamOnly = false; state.collapsed = {}; state.guideOpen = false;
+    state.scene = "all"; state.martSc = "all";
     if (!fromRoute) go("#/" + state.lang + "/" + slug);
     showView("city");
     $("#cityTopName").textContent = L(meta.name);
@@ -844,7 +867,6 @@
     $("#cityName").textContent = L(meta.name);
     $("#cityEn").textContent = state.lang === "ko" ? meta.name[1] : L(meta.country);
     $("#cityCur").textContent = meta.cur;
-    $("#cityTopCount").textContent = meta.count + (state.lang === "ko" ? "개 품목" : " items");
     $("#cityBody").innerHTML = `<div class="loading">${state.lang === "ko" ? "불러오는 중…" : "Loading…"}</div>`;
     $("#cityMetrics").innerHTML = renderMetrics(meta, true);
     $("#cityWarn").innerHTML = `<svg><use href="#i-alert"/></svg><span>${esc(L(meta.warn))}</span>`;
@@ -913,6 +935,7 @@
     $("#cityQ").value = state.q;
     $("#cityQ").placeholder = t("searchIn");
     renderChips(city);
+    renderScenes(city);
     renderBody(city);
     syncHomePill();
     try { renderHomeBar(); } catch (e) { console.warn("homebar", e); }
@@ -943,6 +966,7 @@
       b.onclick = () => {
         if (id === "scam") { state.scamOnly = !state.scamOnly; state.cat = "all"; }
         else { state.cat = id; state.scamOnly = false; }
+        if (id !== "mart") state.martSc = "all";
         renderChips(city); renderBody(city); renderQuickBar();
         b.scrollIntoView({ inline: "nearest", block: "nearest", behavior: "smooth" });
         scrollToList();
@@ -958,6 +982,80 @@
     });
     add("scam", t("scamOnly"), state.scamOnly, city.items.concat(mine).filter(isScam).length);
   }
+
+  /* ---------- v8.0: 상황별 프리셋 + 마트 소분류 ---------- */
+  // Four standing situations a traveller actually stops at. Each one filters the
+  // list to the rows you need, and keeps the matching scam line in view.
+  const SCENES = {
+    arrival: {
+      key: "sceneArrival", scamIdx: 0, showTab: "help", action: "show",
+      match: (it) => it.c === "taxi" || /공항|airport|메트로|metro|철도|rail|셔틀|shuttle|유심|sim/i.test((it.n[0] || "") + " " + (it.n[1] || "")),
+    },
+    market: {
+      key: "sceneMarket", scamIdx: 1, showTab: "order", action: "show",
+      match: (it) => it.c === "fruit" || it.c === "gift" || (!it.fixed && it.ng !== 0),
+    },
+    dining: {
+      key: "sceneDining", scamIdx: 2, showTab: "order", action: "show",
+      match: (it) => it.c === "dining",
+    },
+    pay: {
+      key: "scenePay", scamIdx: 0, showTab: "help", action: "card",
+      match: (it) => it.c === "mart" || /환전|atm|카드|현금|cash|card/i.test((it.n[0] || "") + " " + (it.n[1] || "") + " " + ((it.tp && it.tp[0]) || "")),
+    },
+  };
+  function sceneLabel(k) { return SCENES[k] ? t(SCENES[k].key) : t("all"); }
+  function renderScenes(city) {
+    const bar = $("#sceneBar"); if (!bar) return;
+    const keys = ["arrival", "market", "dining", "pay"];
+    bar.innerHTML = `<button type="button" class="scene-chip${state.scene === "all" ? " on" : ""}" data-scene="all">${esc(t("sceneAll"))}</button>`
+      + keys.map(k => `<button type="button" class="scene-chip${state.scene === k ? " on" : ""}" data-scene="${k}">${esc(t(SCENES[k].key))}</button>`).join("");
+    bar.querySelectorAll("[data-scene]").forEach(btn => {
+      btn.onclick = () => {
+        const k = btn.dataset.scene;
+        state.scene = (k === "all" || state.scene === k) ? "all" : k;
+        renderScenes(city);
+        renderBody(city);
+      };
+    });
+  }
+  function sceneBanner(city) {
+    const sc = SCENES[state.scene];
+    if (!sc) return null;
+    const methods = (city.safety && city.safety.methods) || [];
+    const m = methods[sc.scamIdx] || methods[0];
+    const el = document.createElement("div");
+    el.className = "scene-banner";
+    const title = m ? L(m.t) : (state.lang === "ko" ? "현장 주의사항 확인" : "Check local caution");
+    const tip = m ? L(m.f) : "";
+    const btnLbl = sc.action === "card" ? t("sceneCardCheck") : t("sceneShowCard");
+    el.innerHTML = `<div><b>${esc(sceneLabel(state.scene))} · ${esc(title)}</b><span>${esc(tip)}</span></div><button type="button" id="sceneActBtn">${esc(btnLbl)}</button>`;
+    const b = el.querySelector("#sceneActBtn");
+    if (b) b.onclick = () => { if (sc.action === "card") openCard(city, false); else openShowcards(city, sc.showTab); };
+    return el;
+  }
+
+  const MART_SC = [
+    { k: "all", key: "martAll" }, { k: "meat", key: "martMeat" }, { k: "dairy", key: "martDairy" },
+    { k: "veg", key: "martVeg" }, { k: "staple", key: "martStaple" }, { k: "drink", key: "martDrink" },
+    { k: "pantry", key: "martPantry" },
+  ];
+  function martChips(city) {
+    const row = document.createElement("div");
+    row.className = "chips sc-chips";
+    const all = city.items.concat(myItems().map(m => m.item)).filter(i => i.c === "mart");
+    MART_SC.forEach(s => {
+      const n = s.k === "all" ? all.length : all.filter(i => i.sc === s.k).length;
+      if (!n) return;
+      const b = document.createElement("button");
+      b.className = "chip sc" + (state.martSc === s.k ? " on" : "");
+      b.innerHTML = `${esc(t(s.key))}<span class="cn">${n}</span>`;
+      b.onclick = () => { state.martSc = s.k; renderBody(city); };
+      row.appendChild(b);
+    });
+    return row;
+  }
+
   function scrollToList() {
     const sticky = $("#citySticky"); if (!sticky) return;
     const y = sticky.getBoundingClientRect().top + window.scrollY - 8;
@@ -975,12 +1073,13 @@
     const el = $("#homeBar"); if (!el) return;
     const b = h.base || {};
     const parts = [];
-    if (b.coffee) parts.push(`${t("baseCoffee")} ${h.sym}${fmtNum(b.coffee, h.cur)}`);
+    const bm = b.bigmac != null ? b.bigmac : b.coffee;
+    if (bm != null) parts.push(`${t("baseBigmac")} ${h.sym}${fmtNum(bm, h.cur)}`);
     if (b.meal) parts.push(`${t("baseMeal")} ${h.sym}${fmtNum(b.meal, h.cur)}`);
     if (b.transfer) parts.push(`${t("baseAirport")} ${h.sym}${fmtNum(b.transfer, h.cur)}`);
     // v7.5: one quiet line under the metrics instead of a card at the top — the
     // first price rows have to clear the floating bar on a 375x812 screen.
-    el.innerHTML = `${flagBadge(h.code)}<b class="hb-t">${esc(h.short[state.lang === "ko" ? 0 : 1])} ${esc(t("baseLine"))}</b><span class="hb-v">${esc(parts.join(" · "))}</span><span class="hb-fx">${esc(state.fxLive ? t("baseFxLive") : t("baseFxBase"))}</span>`;
+    el.innerHTML = `${flagBadge(h.code)}<b class="hb-t">${esc(h.short[state.lang === "ko" ? 0 : 1])} ${esc(t("baseLine"))}</b><span class="hb-v">${esc(parts.join(" · "))}</span><span class="hb-fx">${esc(state.fxLive ? t("baseFxLive") : t("baseFxBase"))}</span><span class="hb-edit">${esc(t("hbEdit"))}</span>`;
     // 375px is the target: drop the last baseline instead of showing a cut price
     const v = el.querySelector(".hb-v");
     while (v && parts.length > 1 && v.scrollWidth > v.clientWidth + 1) { parts.pop(); v.textContent = parts.join(" · "); }
@@ -1003,6 +1102,8 @@
     // so a search never lists an item the words do not match.
     let arr = city.items.concat(myItems().map(m => m.item));
     if (state.cat !== "all") arr = arr.filter(i => i.c === state.cat);
+    if (state.cat === "mart" && state.martSc !== "all") arr = arr.filter(i => i.sc === state.martSc);
+    if (state.scene !== "all" && SCENES[state.scene]) arr = arr.filter(SCENES[state.scene].match);
     if (state.q.trim()) {
       const toks = state.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
       arr = arr.filter(i => {
@@ -1019,10 +1120,13 @@
     let items = visibleItems(city);
     // screenshot/capture mode: render a short first screen only
     if (/[?&]cap=1/.test(location.search)) items = items.slice(0, 8);
-    const filtered = state.q.trim() || state.cat !== "all" || state.scamOnly;
+    if (state.scene !== "all") { const bn = sceneBanner(city); if (bn) body.appendChild(bn); }
+    if (state.cat === "mart") body.appendChild(martChips(city));
+    const filtered = state.q.trim() || state.cat !== "all" || state.scamOnly || state.scene !== "all";
     if (filtered) {
       const head = document.createElement("div"); head.className = "list-head";
-      const label = state.scamOnly ? t("scamOnly") : (state.cat === "all" ? t("all") : catLabel(state.cat));
+      const label = state.scene !== "all" ? sceneLabel(state.scene)
+        : (state.scamOnly ? t("scamOnly") : (state.cat === "all" ? t("all") : catLabel(state.cat)));
       head.innerHTML = `<b>${esc(label)}</b><span>${items.length}${state.lang === "ko" ? "개" : " items"}</span>`;
       body.appendChild(head);
       if (!items.length) {
@@ -1069,6 +1173,17 @@
     body.appendChild(foot);
   }
 
+  // v8.0: where the price comes from — a posted mart/counter price, a meter, or a haggle.
+  function channelBadge(it) {
+    if (it.fixed || it.ng === 0) {
+      if (it.c === "mart") return t("chFixedMart");
+      if (it.c === "ticket") return t("chFixedTicket");
+      return t("chFixedMenu");
+    }
+    if (it.c === "taxi") return t("chMeter");
+    return t("chHaggle");
+  }
+
   function rowEl(it, city) {
     const b = document.createElement("button"); b.className = "row" + (it.mine ? " mine" : "");
     const top = it.top === 1 ? `<span class="row-top">TOP</span>` : "";
@@ -1076,9 +1191,23 @@
     const pic = it.im
       ? `<img class="row-img" src="img/items/${esc(it.im)}-160.jpg" alt="" loading="lazy" decoding="async" width="48" height="48">`
       : `<span class="row-ico"><svg><use href="#i-${esc(it.ic || CAT_META[it.c].ic)}"/></svg></span>`;
+    // v8: the red line the verdict uses is `cau` (the calibrated ceiling), so the
+    // row badge and the gauge must quote the same number
+    const ripVal = Number(it.cau) || it.rip;
+    const ripTxt = (!it.fixed && ripVal)
+      ? `${esc(money(ripVal, city.sym, city.cur))}+ ${esc(t("ripShort"))}`
+      : "";
+    const chTxt = channelBadge(it);
+    // the tag often repeats the channel ("마트 정찰가" + "마트·편의점 정찰"): show one
+    const tgTxt = L(it.tg);
+    const tgIsMode = /정찰|흥정|고정|미터|정가|Fixed|Meter|Haggle/i.test(tgTxt);
     b.innerHTML = `${pic}
-      <span class="row-main"><span class="row-name">${esc(L(it.n))}${top}${scam}</span>${subTxt(it) === L(it.tg) ? "" : `<span class="row-sub">${esc(subTxt(it))}</span>`}<span class="row-tag">${it.vl ? `<i class="ven v-${it.vl}">${esc(venueLabel(it.vl))}</i>` : ""}<i class="tg">${esc(L(it.tg))}</i></span></span>
-      <span class="row-price"><b>${esc(range(it, city))}</b><em>${esc(homeRange(it, city.cur))}</em></span>
+      <span class="row-main">
+        <span class="row-name"><span class="row-name-txt">${esc(L(it.n))}</span>${top}${scam}</span>
+        ${subTxt(it) === L(it.tg) ? "" : `<span class="row-sub">${esc(subTxt(it))}</span>`}
+        <span class="row-tag">${it.vl ? `<i class="ven v-${it.vl}">${esc(venueLabel(it.vl))}</i>` : ""}${tgIsMode ? "" : `<i class="tg">${esc(tgTxt)}</i>`}<i class="ch-badge">${esc(chTxt)}</i></span>
+      </span>
+      <span class="row-price"><b>${esc(range(it, city))}</b><em>${esc(homeRange(it, city.cur))}</em>${ripTxt ? `<i class="row-rip">${ripTxt}</i>` : ""}</span>
       <svg class="row-chev"><use href="#i-chev"/></svg>`;
     b.onclick = () => openItem(city, it);
     return b;
@@ -1102,12 +1231,20 @@
   }
 
   let judgeCtx = null;   // the item sheet the counter-offer button belongs to
+  // v8.0: the verdict reads the whole price ladder (fair low → fair high → the yellow
+  // line stored as `cau` → the red line `rip`), and an ask far under the fair low is
+  // flagged too — that is usually a bait price that gets topped up later.
   function verdictOf(it, v) {
     if (!isFinite(v) || v <= 0) return null;
-    // A listed price has no bargaining step: anything above it is simply overcharging.
-    if (v <= it.f[1]) return "fair";
-    if (it.fixed || it.f[0] === it.f[1] || it.ng === 0) return "rip";
-    if (v < it.rip) return "nego";
+    const lo = Array.isArray(it.f) ? Number(it.f[0]) : 0;
+    const hi = Array.isArray(it.f) ? Number(it.f[1]) : 0;
+    if (lo > 0 && v < lo * 0.75) return "low";
+    if (v <= hi) return "fair";
+    if (it.fixed || lo === hi || it.ng === 0) return "rip";
+    const cau = Number(it.cau) || Math.min(Number(it.rip) || hi * 1.6, hi * 1.25);
+    const rip = Number(it.rip) || cau * 1.3;
+    if (v < cau) return "nego";
+    if (v < rip) return "rip";
     return "rip";
   }
 
@@ -1136,7 +1273,7 @@
         <div class="judge-home" id="jHome"></div>
         <div class="gauge" id="gauge">
           <div class="g-track"><i class="z-fair"></i><i class="z-nego"></i><i class="z-rip"></i><b class="g-mark" id="gMark"></b></div>
-          <div class="g-labels"><span>0</span><span class="gl-fair">${t("fair")} ${esc(money(it.f[1], sym, cur))}</span><span class="gl-rip">${t("ripShort")} ${esc(money(it.rip, sym, cur))}</span></div>
+          <div class="g-labels"><span>0</span><span class="gl-fair">${t("fair")} ${esc(money(it.f[1], sym, cur))}</span><span class="gl-rip">${t("ripShort")} ${esc(money(Number(it.cau) || it.rip, sym, cur))}</span></div>
         </div>
         <div class="verdict" id="verdict"><span class="v-chip">—</span><span class="v-main">${t("verdictIdle")}</span><span class="v-sub"></span></div>
         <div class="offer-slot" id="offerSlot"></div>
@@ -1184,13 +1321,6 @@
     sheet.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
   }
 
-  function validReports(list, it) { return list.filter(r => isFinite(r.price) && r.price >= it.f[0] * 0.4 && r.price <= it.f[1] * 3.5 && r.status !== "flagged"); }
-  function medianOf(arr) { if (!arr.length) return 0; const s = arr.slice().sort((a, b) => a - b); const m = Math.floor(s.length / 2); return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; }
-  function repBadge(r, it) {
-    if (r.price >= it.rip) return `<span class="rep-badge b-high">${state.lang === "ko" ? "바가지 주의" : "Overcharged"}</span>`;
-    if (r.price <= it.f[1]) return `<span class="rep-badge b-ok">${state.lang === "ko" ? "시세 일치" : "Matches range"}</span>`;
-    return `<span class="rep-badge b-mid">${state.lang === "ko" ? "조금 높음" : "A bit high"}</span>`;
-  }
   function reportRows(list, city, it) {
     if (!list.length) return `<div class="rep-empty-card"><span class="re-ico">📝</span><span class="re-txt"><b>${t("emptyRepTitle")}</b><em>${t("emptyRepSub")}</em></span><button class="re-btn" data-rep-empty>${t("reportNow")}</button></div>`;
     const head = `<div class="rep-sum"><b>${t("recentN")} ${list.length}${state.lang === "ko" ? "건" : ""}</b><span>${t("noVerified")}</span></div>`;
@@ -1218,23 +1348,41 @@
     const amt = offerTargetFor(it, city.cur);
     const h = homeC();
     const homeTxt = h.cur !== city.cur ? homeLabel(conv(amt, city.cur, h.cur)) : "";
+    const editLbl = state.lang === "ko" ? "금액 수정" : "Edit";
     slot.innerHTML = `<div class="offer-card">
-      <div class="oc-head"><span>${esc(t("offerTitle"))}</span><b>${esc(money(amt, city.sym, city.cur))}</b><em>${esc(homeTxt)}</em></div>
+      <div class="oc-head"><span>${esc(t("offerTitle"))}</span><b id="offerCurAmt">${esc(money(amt, city.sym, city.cur))}</b><em>${esc(homeTxt)}</em></div>
       <div class="oc-sub">${esc(t("offerSub"))}</div>
-      <button class="offer-btn" data-offer="${amt}"><span>${esc(t("offerBtn")(money(amt, city.sym, city.cur)))}</span></button>
+      <div class="offer-edit">
+        <input id="offerCustomAmt" type="text" inputmode="decimal" value="${esc(String(amt))}" aria-label="${esc(t("offerTitle"))}">
+        <button type="button" id="offerApplyBtn">${esc(editLbl)}</button>
+      </div>
+      <button class="offer-btn" id="offerMainBtn" data-offer="${amt}"><span>${esc(t("offerBtn")(money(amt, city.sym, city.cur)))}</span></button>
     </div>`;
+    const apply = () => {
+      const raw = numVal($("#offerCustomAmt").value);
+      if (!isFinite(raw) || raw <= 0) return;
+      const nextAmt = roundOffer(raw, city.cur);
+      $("#offerCustomAmt").value = String(nextAmt);
+      $("#offerCurAmt").textContent = money(nextAmt, city.sym, city.cur);
+      const mainBtn = $("#offerMainBtn");
+      mainBtn.dataset.offer = String(nextAmt);
+      mainBtn.querySelector("span").textContent = t("offerBtn")(money(nextAmt, city.sym, city.cur));
+    };
+    const ap = $("#offerApplyBtn"); if (ap) ap.onclick = apply;
+    const ci = $("#offerCustomAmt"); if (ci) ci.addEventListener("change", apply);
   }
 
   function updateJudge(it, city) {
     const v = numVal($("#jIn").value);
     const h = homeC();
     $("#jHome").textContent = isFinite(v) && v > 0 && h.cur !== city.cur ? homeLabel(conv(v, city.cur, h.cur)) : "";
-    const max = Math.max(it.rip * 1.35, it.f[1] * 2.2, 1);
+    const redLine = Number(it.cau) || it.rip;
+    const max = Math.max(redLine * 1.35, it.f[1] * 2.2, 1);
     const pos = Math.max(0, Math.min(100, (v / max) * 100));
     $("#gMark").style.left = (isFinite(v) && v > 0 ? pos : 0) + "%";
     $("#gMark").classList.toggle("show", isFinite(v) && v > 0);
     const g = $("#gauge");
-    if (g) { g.style.setProperty("--pos-fair", (it.f[1] / max) * 100 + "%"); g.style.setProperty("--pos-rip", (it.rip / max) * 100 + "%"); }
+    if (g) { g.style.setProperty("--pos-fair", (it.f[1] / max) * 100 + "%"); g.style.setProperty("--pos-rip", (redLine / max) * 100 + "%"); }
     const vd = $("#verdict");
     const kind = verdictOf(it, v);
     vd.className = "verdict" + (kind ? " v-" + kind : "");
@@ -1242,15 +1390,25 @@
       vd.querySelector(".v-chip").textContent = "—";
       vd.querySelector(".v-main").textContent = t("verdictIdle");
       vd.querySelector(".v-sub").textContent = "";
+    } else if (kind === "low") {
+      vd.querySelector(".v-chip").textContent = t("low");
+      vd.querySelector(".v-main").textContent = state.lang === "ko" ? "정상 하한보다 많이 낮아요" : "Well below the fair range";
+      vd.querySelector(".v-sub").textContent = state.lang === "ko" ? `정상 범위 ${range(it, city)} 확인` : `Fair range ${range(it, city)}`;
     } else {
-      const map = { fair: [t("fair"), "🟢", t("payFair"), ""], nego: [t("negotiable"), "🟡", t("payNego"), money(it.f[1], city.sym, city.cur)], rip: [t("rip"), "🔴", t("payRip"), money(it.f[1], city.sym, city.cur)] };
+      const targetAmt = offerTargetFor(it, city.cur);
+      const targetTxt = money(targetAmt, city.sym, city.cur);
+      const map = {
+        fair: [t("fair"), "🟢", t("payFair"), ""],
+        nego: [t("negotiable"), "🟡", t("payNego"), targetTxt],
+        rip: [t("rip"), "🔴", t("payRip"), targetTxt],
+      };
       const m = map[kind];
       vd.querySelector(".v-chip").textContent = m[0];
       vd.querySelector(".v-main").textContent = m[2];
-      const gap = kind === "fair" ? 0 : Math.max(0, v - it.f[1]);
+      const gap = kind === "fair" ? 0 : Math.max(0, v - targetAmt);
       vd.querySelector(".v-sub").textContent = kind === "fair" ? "" : (state.lang === "ko"
-        ? (kind === "nego" ? `${money(gap, city.sym, city.cur)}만 깎으면 정상` : `정상 상한 ${m[3]} · ${money(gap, city.sym, city.cur)} 더 부름`)
-        : (kind === "nego" ? `${money(gap, city.sym, city.cur)} less and it is fair` : `Fair top ${m[3]} · ${money(gap, city.sym, city.cur)} over`));
+        ? (kind === "nego" ? `제안 목표 ${targetTxt} · ${money(gap, city.sym, city.cur)} 조정` : `제안 목표 ${targetTxt} · ${money(gap, city.sym, city.cur)} 초과`)
+        : (kind === "nego" ? `Target ${targetTxt} · ${money(gap, city.sym, city.cur)} to trim` : `Target ${targetTxt} · ${money(gap, city.sym, city.cur)} over`));
     }
     renderOfferSlot(it, city, kind);
   }
@@ -1727,6 +1885,43 @@
 
   /* ---------- card payment calculator ---------- */
   let cardSeq = 0;
+  /* ---------- v8.0: ++ / 팁 미니 계산기 (카드 시트 안) ---------- */
+  function taxBlock(c) {
+    const tt = c.tax_tip;
+    if (!tt) return "";
+    const showMath = c.math_tip && (state.home === "KR" || state.lang === "ko");
+    return `<section class="taxbox">
+      <div class="tax-head"><b>${esc(t("taxTitle"))}</b><span>${esc(t("taxSub"))}</span></div>
+      ${showMath ? `<div class="tax-math"><b>${esc(t("taxMath"))}</b> ${esc(L(c.math_tip))}</div>` : ""}
+      <label class="fld"><span>${esc(t("taxMenu"))} · ${esc(c.cur)}</span><div class="price-in"><b>${esc(c.sym)}</b><input id="taxIn" type="text" inputmode="decimal" autocomplete="off" placeholder="0"></div></label>
+      ${tt.plus_plus ? `<label class="tax-plus"><input type="checkbox" id="taxPlus">${esc(t("taxPlus"))}</label>` : ""}
+      <div class="tax-out" id="taxOut"><span>${esc(t("taxEmpty"))}</span></div>
+      <p class="tax-note">${esc(L(tt.note))}</p>
+    </section>`;
+  }
+  function taxCalc(c) {
+    const tt = c.tax_tip; const out = $("#taxOut");
+    if (!tt || !out) return;
+    const amt = numVal($("#taxIn").value);
+    if (!isFinite(amt) || amt <= 0) { out.innerHTML = `<span>${esc(t("taxEmpty"))}</span>`; return; }
+    const inc = tt.inc !== false;
+    const plusEl = $("#taxPlus");
+    const plus = !!(plusEl && plusEl.checked);
+    const addVat = !inc || plus;
+    const vat = Number(tt.vat) || 0, svc = Number(tt.svc) || 0, tip = Number(tt.tip_pct) || 0;
+    const vatAmt = addVat ? amt * vat / 100 : 0;
+    const svcAmt = amt * svc / 100;
+    const tipAmt = amt * tip / 100;
+    const total = amt + vatAmt + svcAmt + tipAmt;
+    const row = (label, val) => `<div class="tax-row"><span>${esc(label)}</span><b>${esc(val)}</b></div>`;
+    out.className = "tax-out on";
+    out.innerHTML = row(t("taxMenu"), money(amt, c.sym, c.cur))
+      + row(`${t("taxVat")} ${vat}%`, addVat ? "+" + money(vatAmt, c.sym, c.cur) : t("taxIncl"))
+      + (svc ? row(`${t("taxSvc")} ${svc}%`, "+" + money(svcAmt, c.sym, c.cur)) : "")
+      + (tip ? row(`${t("taxTip")} ${tip}%`, "+" + money(tipAmt, c.sym, c.cur)) : "")
+      + `<div class="tax-total"><span>${esc(t("taxTotal"))}</span><b>${esc(money(total, c.sym, c.cur))}</b><em>${esc(homeAmt(total, c.cur))}</em></div>`;
+  }
+
   function openCard(city, homeMode) {
     const fromHome = homeMode !== undefined ? homeMode : !city;
     const seq = ++cardSeq;
@@ -1755,7 +1950,8 @@
       <div class="dcc-out" id="dccOut"><span>${t("cardEmpty")}</span></div>
       <div class="dcc-steps"><p>${t("cardTip")}</p><p>${t("cardSteps")}</p>
         <button class="phrase small" id="dccPhrase"><span class="ph-loc">${esc(dccP.loc)}</span><span class="ph-rom">${esc(state.lang === "ko" && dccP.kr ? dccP.kr : dccP.rom)}</span><span class="ph-mean">${esc(state.lang === "ko" ? dccP.ko : dccP.en)}</span><span class="ph-open"><svg><use href="#i-chev"/></svg></span></button>
-      </div>`;
+      </div>
+      ${taxBlock(c)}`;
     openSheet();
     $("#sheetBody").querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
     if (fromHome) {
@@ -1788,6 +1984,9 @@
         ${pct > 1 ? `<div class="dcc-warn">${t("cardTip")}</div>` : ""}`;
     };
     $("#dccLocal").addEventListener("input", calc); $("#dccCharged").addEventListener("input", calc);
+    const ti = $("#taxIn");
+    if (ti) { ti.addEventListener("input", () => taxCalc(c)); ti.addEventListener("change", () => taxCalc(c)); }
+    const tp = $("#taxPlus"); if (tp) tp.addEventListener("change", () => taxCalc(c));
   }
 
   /* ---------- home country ---------- */

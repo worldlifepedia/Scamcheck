@@ -4926,6 +4926,1068 @@
     "Local diners VND 25,000–45,000; beachfront restaurants 70,000+. The inner districts are local-priced."
    ],
    "ph": []
+  },
+  {
+   "id": "nha-trang-m26",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "와인/전통주 1병",
+    "Wine or local spirit bottle"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    140000,
+    420000
+   ],
+   "cau": 520000,
+   "rip": 680000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "wine"
+  },
+  {
+   "id": "nha-trang-m02",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "소고기 500g",
+    "Beef 500g"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    125000,
+    195000
+   ],
+   "cau": 245000,
+   "rip": 310000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m28",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "선물용 커피/차",
+    "Gift coffee or tea"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    65000,
+    190000
+   ],
+   "cau": 240000,
+   "rip": 310000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "tea"
+  },
+  {
+   "id": "nha-trang-m04",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "연어/생선 필렛 300g",
+    "Salmon or fish fillet 300g"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    85000,
+    165000
+   ],
+   "cau": 205000,
+   "rip": 260000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m09",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "치즈 200g",
+    "Cheese 200g"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    75000,
+    135000
+   ],
+   "cau": 165000,
+   "rip": 210000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "cheese"
+  },
+  {
+   "id": "nha-trang-m08",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "버터 200g",
+    "Butter 200g"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    65000,
+    115000
+   ],
+   "cau": 140000,
+   "rip": 180000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m18",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "사과 1kg",
+    "Apple 1kg"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    65000,
+    115000
+   ],
+   "cau": 140000,
+   "rip": 180000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "apple"
+  },
+  {
+   "id": "nha-trang-m01",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "돼지고기 500g",
+    "Pork 500g"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    68000,
+    100000
+   ],
+   "cau": 125000,
+   "rip": 155000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m19",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "오렌지 1kg",
+    "Orange 1kg"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    55000,
+    95000
+   ],
+   "cau": 120000,
+   "rip": 155000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "orange"
+  },
+  {
+   "id": "nha-trang-m34",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "세탁세제 1L",
+    "Laundry detergent 1L"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    48000,
+    88000
+   ],
+   "cau": 110000,
+   "rip": 145000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m03",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "닭고기 500g",
+    "Chicken 500g"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    45000,
+    75000
+   ],
+   "cau": 95000,
+   "rip": 120000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m05",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "햄/소시지 1팩",
+    "Ham or sausage pack"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    35000,
+    72000
+   ],
+   "cau": 90000,
+   "rip": 115000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "ham"
+  },
+  {
+   "id": "nha-trang-m33",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "생수 1.5L×6팩",
+    "Bottled water 1.5L×6"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    48000,
+    72000
+   ],
+   "cau": 90000,
+   "rip": 115000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "water"
+  },
+  {
+   "id": "nha-trang-m23",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "파스타면 500g",
+    "Pasta 500g"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    35000,
+    68000
+   ],
+   "cau": 85000,
+   "rip": 110000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m30",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "식용유 1L",
+    "Cooking oil 1L"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    42000,
+    68000
+   ],
+   "cau": 85000,
+   "rip": 110000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m35",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "휴지 6롤",
+    "Toilet paper 6 rolls"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    38000,
+    68000
+   ],
+   "cau": 85000,
+   "rip": 110000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m21",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "쌀 2kg",
+    "Rice 2kg"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    38000,
+    64000
+   ],
+   "cau": 80000,
+   "rip": 105000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m07",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "우유 1L",
+    "Milk 1L"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    35000,
+    48000
+   ],
+   "cau": 60000,
+   "rip": 75000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m10",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "요거트 400g",
+    "Yogurt 400g"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    28000,
+    48000
+   ],
+   "cau": 60000,
+   "rip": 78000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m20",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "깎은 과일 1팩",
+    "Cut fruit pack"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    25000,
+    48000
+   ],
+   "cau": 60000,
+   "rip": 78000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "fruitmarket"
+  },
+  {
+   "id": "nha-trang-m12",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "감자 1kg",
+    "Potato 1kg"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    28000,
+    45000
+   ],
+   "cau": 56000,
+   "rip": 72000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m06",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "계란 10알",
+    "Eggs 10-pack"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    29000,
+    44000
+   ],
+   "cau": 54000,
+   "rip": 68000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m13",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "토마토 1kg",
+    "Tomato 1kg"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    25000,
+    42000
+   ],
+   "cau": 52000,
+   "rip": 68000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m27",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "인기 현지 과자",
+    "Popular local snack"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    15000,
+    42000
+   ],
+   "cau": 52000,
+   "rip": 68000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "snack"
+  },
+  {
+   "id": "nha-trang-m11",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양파 1kg",
+    "Onion 1kg"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    24000,
+    38000
+   ],
+   "cau": 48000,
+   "rip": 62000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m17",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "바나나 1kg (마트)",
+    "Banana 1kg (supermarket)"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    22000,
+    38000
+   ],
+   "cau": 48000,
+   "rip": 62000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "banana"
+  },
+  {
+   "id": "nha-trang-m22",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "식빵 1봉",
+    "Sliced bread loaf"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    24000,
+    38000
+   ],
+   "cau": 48000,
+   "rip": 62000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m15",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "당근 1kg",
+    "Carrot 1kg"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    22000,
+    36000
+   ],
+   "cau": 45000,
+   "rip": 58000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m24",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "밀가루 1kg",
+    "Wheat flour 1kg"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    22000,
+    36000
+   ],
+   "cau": 45000,
+   "rip": 58000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m32",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "설탕 1kg",
+    "Sugar 1kg"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    24000,
+    36000
+   ],
+   "cau": 45000,
+   "rip": 58000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m16",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양상추/배추 1포기",
+    "Lettuce or cabbage head"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    18000,
+    35000
+   ],
+   "cau": 45000,
+   "rip": 58000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m14",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "마늘 200g",
+    "Garlic 200g"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    15000,
+    28000
+   ],
+   "cau": 35000,
+   "rip": 45000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "nha-trang-m25",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "현지 캔맥주 1캔",
+    "Local canned beer"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    16000,
+    25000
+   ],
+   "cau": 32000,
+   "rip": 42000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "beer"
+  },
+  {
+   "id": "nha-trang-m29",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "컵라면/간편식",
+    "Cup noodles or instant meal"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    9000,
+    22000
+   ],
+   "cau": 28000,
+   "rip": 38000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "instant"
+  },
+  {
+   "id": "nha-trang-m31",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "소금 500g",
+    "Salt 500g"
+   ],
+   "s": [
+    "WinMart 기준",
+    "At WinMart"
+   ],
+   "f": [
+    8000,
+    15000
+   ],
+   "cau": 20000,
+   "rip": 26000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "WinMart 매장·온라인 기준",
+    "Big C / WinMart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
   }
  ],
  "tips": {
@@ -5189,5 +6251,25 @@
     "Fire"
    ]
   }
- ]
+ ],
+ "mart_name": "WinMart",
+ "bigmac": {
+  "local": 76000,
+  "krw": 3900
+ },
+ "math_tip": [
+  "0 하나 빼고 반 나누기 (100,000동 → 10,000 반 = 약 5,000원)",
+  "Drop a zero and halve it (100,000 dong ≈ ₩5,000)."
+ ],
+ "tax_tip": {
+  "vat": 8,
+  "svc": 5,
+  "tip_pct": 0,
+  "inc": true,
+  "plus_plus": true,
+  "note": [
+   "일반 식당·마트는 8% VAT 포함가 표기, 호텔·양식당은 5% 봉사료·VAT 별도 확인 필요",
+   "Diner and mart prices usually include 8% VAT; hotels and Western restaurants may add 5% service and VAT separately."
+  ]
+ }
 }

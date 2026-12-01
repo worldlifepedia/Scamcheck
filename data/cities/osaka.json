@@ -113,6 +113,34 @@
      "Hold your bag and walk away"
     ],
     "gear": "sling"
+   },
+   {
+    "t": [
+     "신용카드 DCC 원화 결제",
+     "Card DCC yen-to-KRW markup"
+    ],
+    "h": [
+     "면세점·식당 카드 단말기에서 원화(KRW) 결제를 유도해 3~8% 환전 수수료를 뗀다",
+     "Card terminals prompt KRW billing with a 3–8% conversion markup"
+    ],
+    "f": [
+     "반드시 엔화(JPY) 선택 요청",
+     "Always select JPY"
+    ]
+   },
+   {
+    "t": [
+     "무허가 백택시·공항 호객",
+     "Unlicensed airport touts"
+    ],
+    "h": [
+     "간사이공항 도착장이나 난바 심야에 정액 요금을 부르며 접근한다",
+     "Touts quote flat fares at KIX arrivals or Namba late at night"
+    ],
+    "f": [
+     "GO·Uber 앱이나 공식 승차장 이용",
+     "Use GO/Uber or official taxi stands"
+    ]
    }
   ],
   "risk": "낮음",
@@ -200,9 +228,9 @@
   {
    "id": "osaka-c049",
    "c": "taxi",
-   "ic": "taxi",
+   "ic": "train",
    "n": [
-    "난카이 라피트 → 난바",
+    "난카이 라피트 특급 → 난바",
     "Nankai Rapi:t → Namba"
    ],
    "s": [
@@ -524,6 +552,37 @@
    "ph": []
   },
   {
+   "id": "osaka-nankai-express",
+   "c": "taxi",
+   "ic": "train",
+   "n": [
+    "난카이 공항급행 → 난바",
+    "Nankai Airport Express → Namba"
+   ],
+   "s": [
+    "약 45분, 자유석",
+    "45 min, unreserved"
+   ],
+   "f": [
+    970,
+    970
+   ],
+   "cau": 970,
+   "rip": 970,
+   "tg": [
+    "정가 970엔",
+    "¥970 fixed"
+   ],
+   "tp": [
+    "라피트보다 520엔 저렴",
+    "¥520 cheaper than Rapi:t"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 1,
+   "ph": []
+  },
+  {
    "id": "osaka-c051",
    "c": "taxi",
    "ic": "taxi",
@@ -536,11 +595,11 @@
     "Taxi"
    ],
    "f": [
-    500,
-    600
+    680,
+    700
    ],
-   "cau": 930,
-   "rip": 1380,
+   "cau": 1100,
+   "rip": 1500,
    "tg": [
     "편도",
     "One way"
@@ -598,7 +657,7 @@
   {
    "id": "osaka-c046",
    "c": "taxi",
-   "ic": "taxi",
+   "ic": "train",
    "n": [
     "JR 1회",
     "JR ride"
@@ -1805,6 +1864,38 @@
     "Umeda and Namba basement dining run 30% under tourist strips."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "osaka-gyoza-set",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "교자 정식 · 라멘 세트",
+    "Gyoza or ramen lunch set"
+   ],
+   "s": [
+    "로컬 식당 · 점심",
+    "Local shop · lunch"
+   ],
+   "f": [
+    850,
+    1250
+   ],
+   "cau": 1800,
+   "rip": 2400,
+   "tg": [
+    "점심 가성비",
+    "Lunch value"
+   ],
+   "tp": [
+    "11~14시 런치 세트 확인",
+    "Check 11:00–14:00 lunch sets"
+   ],
+   "si": 0,
+   "vl": "local",
+   "ng": 0,
+   "fixed": 0,
    "ph": []
   },
   {
@@ -3636,43 +3727,6 @@
    "ph": []
   },
   {
-   "id": "osaka-tokyobanana",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "도쿄바나나 8개",
-    "Tokyo Banana, 8"
-   ],
-   "s": [
-    "역·공항",
-    "Station / airport"
-   ],
-   "f": [
-    1040,
-    1520
-   ],
-   "cau": 2360,
-   "rip": 3500,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "공항에서 마지막에 사기",
-    "Buy at the airport last"
-   ],
-   "si": 0,
-   "im": "snack",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "신사이바시 스지 상점가가 도톤보리보다 20~30% 쌉니다.",
-    "Shinsaibashi-suji shops are 20–30% under Dotonbori."
-   ],
-   "v4": 1,
-   "ph": []
-  },
-  {
    "id": "osaka-c032",
    "c": "gift",
    "ic": "gift",
@@ -3928,43 +3982,6 @@
     "Shinsaibashi-suji shops are 20–30% under Dotonbori."
    ],
    "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "osaka-shiroi",
-   "c": "gift",
-   "ic": "gift",
-   "n": [
-    "시로이코이비토 12개",
-    "Shiroi Koibito, 12"
-   ],
-   "s": [
-    "기념품점",
-    "Souvenir shop"
-   ],
-   "f": [
-    660,
-    1140
-   ],
-   "cau": 1770,
-   "rip": 2620,
-   "tg": [
-    "현지가",
-    "Local price"
-   ],
-   "tp": [
-    "홋카이도산이지만 전국 판매",
-    "Hokkaido-made, sold everywhere"
-   ],
-   "si": 0,
-   "im": "snack",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "신사이바시 스지 상점가가 도톤보리보다 20~30% 쌉니다.",
-    "Shinsaibashi-suji shops are 20–30% under Dotonbori."
-   ],
-   "v4": 1,
    "ph": []
   },
   {
@@ -4276,8 +4293,8 @@
     8600,
     10400
    ],
-   "cau": 12000,
-   "rip": 15000,
+   "cau": 10400,
+   "rip": 10400,
    "tg": [
     "8,600~10,400엔",
     "¥8,600–10,400"
@@ -4288,7 +4305,7 @@
    ],
    "si": 1,
    "ng": 0,
-   "fixed": 0,
+   "fixed": 1,
    "wt": [
     "USJ·가이유칸은 온라인 사전권이 현장보다 500~1,000엔 싸고 입장 줄이 짧습니다. 주유패스 가맹 시설은 패스로.",
     "USJ and Kaiyukan online tickets are ¥500–1,000 cheaper than the gate and skip a queue; Amazing Pass partners are covered by the pass."
@@ -4411,7 +4428,7 @@
   {
    "id": "osaka-c065",
    "c": "ticket",
-   "ic": "clock",
+   "ic": "ticket",
    "n": [
     "공항 라운지",
     "Airport lounge"
@@ -4442,6 +4459,37 @@
     "Kansai Airport to Namba: Nankai Rapi:t ¥1,490, airport express ¥970 (45 min). The Osaka Amazing Pass at ¥3,500 pays off after four subway rides."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "osaka-icoca-charge",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "ICOCA·Suica 충전",
+    "ICOCA / Suica top-up"
+   ],
+   "s": [
+    "역 무인기 · 현금",
+    "Station machine · cash"
+   ],
+   "f": [
+    1000,
+    3000
+   ],
+   "cau": 3000,
+   "rip": 3000,
+   "tg": [
+    "현금 충전",
+    "Cash top-up"
+   ],
+   "tp": [
+    "역 기기 대부분 현금 전용",
+    "Most station machines take cash"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 1,
    "ph": []
   },
   {
@@ -4767,6 +4815,1068 @@
    ],
    "v4": 1,
    "ph": []
+  },
+  {
+   "id": "osaka-m02",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "소고기 500g",
+    "Beef 500g"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    1200,
+    2600
+   ],
+   "cau": 3200,
+   "rip": 4200,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m26",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "와인/전통주 1병",
+    "Wine or local spirit bottle"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    850,
+    2500
+   ],
+   "cau": 3100,
+   "rip": 4000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "wine"
+  },
+  {
+   "id": "osaka-m21",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "쌀 2kg",
+    "Rice 2kg"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    1600,
+    2050
+   ],
+   "cau": 2500,
+   "rip": 3100,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m28",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "선물용 커피/차",
+    "Gift coffee or tea"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    500,
+    1800
+   ],
+   "cau": 2200,
+   "rip": 2900,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "tea"
+  },
+  {
+   "id": "osaka-m04",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "연어/생선 필렛 300g",
+    "Salmon or fish fillet 300g"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    650,
+    1350
+   ],
+   "cau": 1650,
+   "rip": 2150,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m18",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "사과 1kg",
+    "Apple 1kg"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    550,
+    980
+   ],
+   "cau": 1200,
+   "rip": 1550,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "apple"
+  },
+  {
+   "id": "osaka-m01",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "돼지고기 500g",
+    "Pork 500g"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    620,
+    950
+   ],
+   "cau": 1150,
+   "rip": 1450,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m13",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "토마토 1kg",
+    "Tomato 1kg"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    450,
+    880
+   ],
+   "cau": 1080,
+   "rip": 1400,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m03",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "닭고기 500g",
+    "Chicken 500g"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    450,
+    850
+   ],
+   "cau": 1050,
+   "rip": 1350,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m19",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "오렌지 1kg",
+    "Orange 1kg"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    400,
+    750
+   ],
+   "cau": 920,
+   "rip": 1200,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "orange"
+  },
+  {
+   "id": "osaka-m35",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "휴지 6~12롤",
+    "Toilet paper 6-12 rolls"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    350,
+    720
+   ],
+   "cau": 900,
+   "rip": 1150,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m08",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "버터 200g",
+    "Butter 200g"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    420,
+    680
+   ],
+   "cau": 820,
+   "rip": 1050,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m09",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "치즈 200g",
+    "Cheese 200g"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    380,
+    680
+   ],
+   "cau": 820,
+   "rip": 1050,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "cheese"
+  },
+  {
+   "id": "osaka-m33",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "생수 1.5L×6팩",
+    "Bottled water 1.5L×6"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    420,
+    680
+   ],
+   "cau": 850,
+   "rip": 1100,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "water"
+  },
+  {
+   "id": "osaka-m34",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "세탁세제 1L",
+    "Laundry detergent 1L"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    350,
+    680
+   ],
+   "cau": 850,
+   "rip": 1100,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m30",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "식용유 1L",
+    "Cooking oil 1L"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    380,
+    650
+   ],
+   "cau": 800,
+   "rip": 1050,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m12",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "감자 1kg",
+    "Potato 1kg"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    320,
+    580
+   ],
+   "cau": 720,
+   "rip": 920,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m05",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "햄/소시지 1팩",
+    "Ham or sausage pack"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    250,
+    550
+   ],
+   "cau": 680,
+   "rip": 880,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "ham"
+  },
+  {
+   "id": "osaka-m14",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "마늘 200g",
+    "Garlic 200g"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    280,
+    520
+   ],
+   "cau": 650,
+   "rip": 850,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m20",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "깎은 과일 1팩",
+    "Cut fruit pack"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    250,
+    480
+   ],
+   "cau": 600,
+   "rip": 780,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "fruitmarket"
+  },
+  {
+   "id": "osaka-m11",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양파 1kg",
+    "Onion 1kg"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    260,
+    450
+   ],
+   "cau": 550,
+   "rip": 700,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m15",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "당근 1kg",
+    "Carrot 1kg"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    250,
+    450
+   ],
+   "cau": 550,
+   "rip": 720,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m17",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "바나나 1kg",
+    "Banana 1kg"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    250,
+    420
+   ],
+   "cau": 520,
+   "rip": 680,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "banana"
+  },
+  {
+   "id": "osaka-m23",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "파스타면 500g",
+    "Pasta 500g"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    220,
+    420
+   ],
+   "cau": 520,
+   "rip": 680,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m16",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양상추/배추 1포기",
+    "Lettuce or cabbage head"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    180,
+    380
+   ],
+   "cau": 480,
+   "rip": 620,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m24",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "밀가루 1kg",
+    "Wheat flour 1kg"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    220,
+    380
+   ],
+   "cau": 480,
+   "rip": 620,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m32",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "설탕 1kg",
+    "Sugar 1kg"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    220,
+    380
+   ],
+   "cau": 480,
+   "rip": 620,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m06",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "계란 10알",
+    "Eggs 10-pack"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    250,
+    360
+   ],
+   "cau": 430,
+   "rip": 550,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m10",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "요거트 400g",
+    "Yogurt 400g"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    180,
+    320
+   ],
+   "cau": 400,
+   "rip": 520,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m22",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "식빵 1봉",
+    "Sliced bread loaf"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    160,
+    320
+   ],
+   "cau": 400,
+   "rip": 520,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m29",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "컵라면/간편식",
+    "Cup noodles or instant meal"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    150,
+    320
+   ],
+   "cau": 400,
+   "rip": 520,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "instant"
+  },
+  {
+   "id": "osaka-m07",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "우유 1L",
+    "Milk 1L"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    210,
+    280
+   ],
+   "cau": 340,
+   "rip": 420,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "osaka-m27",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "인기 현지 과자",
+    "Popular local snack"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    120,
+    280
+   ],
+   "cau": 350,
+   "rip": 450,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "snack"
+  },
+  {
+   "id": "osaka-m25",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "현지 캔맥주 1캔",
+    "Local canned beer"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    180,
+    260
+   ],
+   "cau": 320,
+   "rip": 420,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "beer"
+  },
+  {
+   "id": "osaka-m31",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "소금 500g",
+    "Salt 500g"
+   ],
+   "s": [
+    "AEON 기준",
+    "At AEON"
+   ],
+   "f": [
+    100,
+    220
+   ],
+   "cau": 280,
+   "rip": 360,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "AEON 매장·온라인 기준",
+    "AEON retail"
+   ],
+   "fixed": 1,
+   "ng": 0
   }
  ],
  "phr_note": [
@@ -5057,5 +6167,25 @@
     "Ambulance / fire"
    ]
   }
- ]
+ ],
+ "mart_name": "AEON",
+ "bigmac": {
+  "local": 500,
+  "krw": 4100
+ },
+ "math_tip": [
+  "엔화는 0 하나 빼고 약 8.2~9 곱하기 (1,000엔 = 약 8,200~9,000원)",
+  "Drop a zero and multiply by about 8.5 (1,000 yen ≈ ₩8,500)."
+ ],
+ "tax_tip": {
+  "vat": 10,
+  "svc": 0,
+  "tip_pct": 0,
+  "inc": true,
+  "plus_plus": false,
+  "note": [
+   "소비세 10%(식음료·테이크아웃 8% 경감세율) 포함가 표기 흔함, 팁 문화 없음",
+   "Prices usually include 10% consumption tax (8% for takeaway food); there is no tipping."
+  ]
+ }
 }

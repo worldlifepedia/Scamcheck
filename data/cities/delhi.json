@@ -153,6 +153,48 @@
      "Ask for a written notice or a station"
     ],
     "gear": "belt"
+   },
+   {
+    "t": [
+     "뉴델리역 ‘열차 취소·매진’ 공무원 사칭 사기",
+     "Fake railway official 'train cancelled' scam at NDLS"
+    ],
+    "h": [
+     "역 입구·육교에서 표를 보자며 오늘 열차가 취소·연기됐으니 공식 관광안내소에서 재발권하라고 사설 여행사로 유인",
+     "At station gates touts claim your train is cancelled and steer you to a private agency"
+    ],
+    "f": [
+     "역 밖 호객꾼에게 절대 표를 보여주지 말고 플랫폼 전광판 및 1층 외국인 창구로 직행",
+     "Never show your ticket outside; use the 1F Foreign Tourist Bureau"
+    ]
+   },
+   {
+    "t": [
+     "‘정부 공식 공방·보석/대리석’ 기사 커미션 낚시",
+     "'Government emporium' gem & marble workshop detour"
+    ],
+    "h": [
+     "릭샤·택시 기사가 시내 투어 중 정부 지원 카펫·보석·타지마할 대리석 공방에 잠시 들르자며 고가 매입 유도",
+     "Drivers push a 'government-approved' gem, carpet or marble shop for commission"
+    ],
+    "f": [
+     "탑승 전 '노 쇼핑, 직행(No shopping, direct)'을 못 박고 기사가 추천하는 매장 결제는 거절",
+     "Say 'No shopping, direct' before boarding; refuse store stops"
+    ]
+   },
+   {
+    "t": [
+     "뱀·원숭이·낙타 기습 사진 및 구걸 요구",
+     "Unsolicited snake/monkey/camel photo & tip trap"
+    ],
+    "h": [
+     "관광지 입구에서 코브라·원숭이를 보여주거나 어깨에 올려 사진을 찍게 한 뒤 500~2,000루피 강요",
+     "Handlers thrust snakes or monkeys into frame/onto your shoulder and demand ₹500–2,000"
+    ],
+    "f": [
+     "동물을 든 사람이 다가오면 카메라를 내리고 눈을 마주치지 않은 채 빠르게 이동",
+     "Lower your camera, avoid eye contact, and walk away immediately when handlers approach"
+    ]
    }
   ],
   "risk": "높음",
@@ -450,7 +492,7 @@
   {
    "id": "delhi-c066",
    "c": "taxi",
-   "ic": "train",
+   "ic": "ticket",
    "n": [
     "기차 2S석",
     "Train, second class"
@@ -466,15 +508,15 @@
    "cau": 465.0,
    "rip": 690.0,
    "tg": [
-    "1인",
-    "Per person"
+    "매표소 정찰가",
+    "Ticket office fixed"
    ],
    "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
+    "근거리 일반좌석(2S), IRCTC/역 창구 예매",
+    "Short-distance 2S seat, book via IRCTC or station counter"
    ],
    "si": 0,
-   "im": "tea",
+   "im": "train",
    "ng": 0,
    "fixed": 0,
    "wt": [
@@ -703,8 +745,8 @@
     "Airport Express"
    ],
    "s": [
-    "1인, 25분",
-    "Per person"
+    "뉴델리역 직통, 약 20분",
+    "Direct to New Delhi Stn, ~20 min"
    ],
    "f": [
     60,
@@ -713,12 +755,12 @@
    "cau": 110,
    "rip": 150,
    "tg": [
-    "60~80",
-    "60–80"
+    "정찰 ₹60",
+    "₹60 fixed"
    ],
    "tp": [
-    "T3 지하",
-    "T3 basement"
+    "T3 지하 연결, 05:00~23:30 운행",
+    "Connected to T3 basement, 05:00–23:30"
    ],
    "si": 0,
    "ng": 0,
@@ -901,43 +943,6 @@
    "tg": [
     "200g",
     "Per 200 g"
-   ],
-   "tp": [
-    "시장·마트 정찰가",
-    "Market scale price — fixed"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 로컬 과일가게, 호텔 3배.",
-    "Fruit: local fruit carts; hotels triple it."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "delhi-c014",
-   "c": "fruit",
-   "ic": "food",
-   "n": [
-    "모모 8개",
-    "Momos, 8"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    60.0,
-    120.0
-   ],
-   "cau": 186.0,
-   "rip": 276.0,
-   "tg": [
-    "8개",
-    "8 pcs"
    ],
    "tp": [
     "시장·마트 정찰가",
@@ -1852,43 +1857,6 @@
    "ph": []
   },
   {
-   "id": "delhi-c011",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "치킨 65",
-    "Chicken 65"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    250.0,
-    400.0
-   ],
-   "cau": 620.0,
-   "rip": 920.0,
-   "tg": [
-    "1인분",
-    "Per person"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "로컬 식당이 카나트 플레이스의 절반.",
-    "Local diners are half of Connaught Place."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "delhi-c039",
    "c": "dining",
    "ic": "food",
@@ -2151,43 +2119,6 @@
    "ph": []
   },
   {
-   "id": "delhi-c015",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "툭파",
-    "Thukpa"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    120.0,
-    200.0
-   ],
-   "cau": 310.0,
-   "rip": 460.0,
-   "tg": [
-    "1인분",
-    "Per person"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "로컬 식당이 카나트 플레이스의 절반.",
-    "Local diners are half of Connaught Place."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "delhi-c046",
    "c": "dining",
    "ic": "beer",
@@ -2263,43 +2194,6 @@
     "Fruit: local fruit carts; hotels triple it."
    ],
    "v4": 1
-  },
-  {
-   "id": "delhi-c002",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "파브 바지",
-    "Pav bhaji"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    100.0,
-    180.0
-   ],
-   "cau": 279.0,
-   "rip": 414.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "메뉴판 정찰가",
-    "Menu price — fixed"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 로컬 과일가게, 호텔 3배.",
-    "Fruit: local fruit carts; hotels triple it."
-   ],
-   "v5": 1,
-   "ph": []
   },
   {
    "id": "delhi-c001",
@@ -2557,43 +2451,6 @@
    "wt": [
     "로컬 식당이 카나트 플레이스의 절반.",
     "Local diners are half of Connaught Place."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "delhi-c003",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "바다 파브",
-    "Vada pav"
-   ],
-   "s": [
-    "길거리·노점",
-    "Street stall"
-   ],
-   "f": [
-    30.0,
-    60.0
-   ],
-   "cau": 93.0,
-   "rip": 138.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "메뉴판 정찰가",
-    "Menu price — fixed"
-   ],
-   "si": 0,
-   "vl": "street",
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "과일은 로컬 과일가게, 호텔 3배.",
-    "Fruit: local fruit carts; hotels triple it."
    ],
    "v5": 1,
    "ph": []
@@ -3034,8 +2891,8 @@
    ],
    "si": 0,
    "im": "tea",
-   "ng": 1,
-   "fixed": 0,
+   "ng": 0,
+   "fixed": 1,
    "wt": [
     "정부 엠포리움(델리 하트)이 정찰·정품. 카나트 플레이스 상점은 흥정. '카슈미르 양모' 사기는 흔합니다.",
     "Government emporiums (Delhi Haat) are fixed-price and genuine; Connaught Place shops bargain. 'Kashmiri pashmina' scams are common."
@@ -3818,26 +3675,26 @@
    "c": "ticket",
    "ic": "ticket",
    "n": [
-    "타지마할 (외국인)",
-    "Taj Mahal, foreigner"
+    "타지마할 외국인 통합 입장료",
+    "Taj Mahal foreign entry (incl. mausoleum)"
    ],
    "s": [
-    "1인",
-    "Per person"
+    "아그라, 단지 ₹1,100 + 영묘 ₹200",
+    "Agra, complex ₹1,100 + mausoleum ₹200"
    ],
    "f": [
-    1100.0,
-    1100.0
+    1300,
+    1300
    ],
-   "cau": 1100.0,
-   "rip": 1100.0,
+   "cau": 1300,
+   "rip": 1500,
    "tg": [
-    "정찰제",
-    "Fixed"
+    "정찰 ₹1,300",
+    "₹1,300 fixed"
    ],
    "tp": [
-    "금요일 휴관",
-    "Closed Fridays"
+    "창구·ASI 온라인 공식가, 금요일 휴무",
+    "Official ASI counter/online, closed Fridays"
    ],
    "si": 0,
    "ng": 0,
@@ -3848,6 +3705,40 @@
    ],
    "v4": 1,
    "ph": []
+  },
+  {
+   "id": "del-agra-cc",
+   "c": "ticket",
+   "ic": "ticket",
+   "im": "train",
+   "n": [
+    "델리-아그라 특급 열차 (CC석)",
+    "Delhi–Agra Express train (AC Chair Car)"
+   ],
+   "s": [
+    "가티만·샤탑디급, 약 1시간 40분",
+    "Gatimaan/Shatabdi, ~1h 40m"
+   ],
+   "f": [
+    750,
+    1100
+   ],
+   "cau": 1300,
+   "rip": 2000,
+   "note": [
+    "역 앞 가짜 매표소 2,500+",
+    "Fake station offices 2,500+"
+   ],
+   "tg": [
+    "매표소 정찰가",
+    "Ticket office fixed"
+   ],
+   "tp": [
+    "IRCTC 앱 또는 뉴델리역 1층 외국인 전용 창구 이용",
+    "Use IRCTC app or New Delhi Stn 1F Foreign Tourist Bureau"
+   ],
+   "fixed": 1,
+   "ng": 0
   },
   {
    "id": "del-agrafort",
@@ -3882,43 +3773,6 @@
     "타지마할 1,300루피(외국인) — 온라인 예약. 아그라 당일 투어 3,000~5,000루피, 기차가 편합니다.",
     "Taj Mahal 1,300 rupees for foreigners — book online. Agra day tours 3,000–5,000; the train is easier."
    ],
-   "ph": []
-  },
-  {
-   "id": "delhi-c021",
-   "c": "ticket",
-   "ic": "gem",
-   "n": [
-    "국립 박물관",
-    "National Museum"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    300.0,
-    650.0
-   ],
-   "cau": 1008.0,
-   "rip": 1495.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "im": "water",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "생수 20루피. 수돗물·얼음 금지, 호텔 물만.",
-    "Bottled water 20 rupees; avoid tap water and ice except at hotels."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -4030,33 +3884,69 @@
    "ph": []
   },
   {
-   "id": "delhi-c072",
+   "id": "delhi-c021",
    "c": "ticket",
    "ic": "ticket",
    "n": [
-    "자마 마스지드",
-    "Jama Masjid"
+    "국립 박물관",
+    "National Museum"
    ],
    "s": [
     "관광지",
     "At the sights"
    ],
    "f": [
-    50.0,
-    300.0
+    500,
+    500
    ],
-   "cau": 465.0,
-   "rip": 690.0,
+   "cau": 500,
+   "rip": 800,
    "tg": [
-    "1인",
-    "Per person"
+    "매표소 정찰가",
+    "Ticket office fixed"
    ],
    "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
+    "외국인 정찰가 ₹500 (오디오 가이드 포함)",
+    "Foreigner fixed price ₹500 (incl. audio guide)"
    ],
    "si": 0,
-   "im": "honey",
+   "ng": 0,
+   "fixed": 1,
+   "wt": [
+    "생수 20루피. 수돗물·얼음 금지, 호텔 물만.",
+    "Bottled water 20 rupees; avoid tap water and ice except at hotels."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "delhi-c072",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "자마 마스지드 카메라 티켓",
+    "Jama Masjid camera ticket"
+   ],
+   "s": [
+    "구시가지, 입장 무료·촬영 유료",
+    "Old Delhi, free entry, camera fee"
+   ],
+   "f": [
+    300,
+    300
+   ],
+   "cau": 300,
+   "rip": 600,
+   "tg": [
+    "매표소 정찰가",
+    "Ticket office fixed"
+   ],
+   "tp": [
+    "입장 무료, 폰/카메라 반입만 ₹300(복장 단정 필수)",
+    "Entry free, camera/phone permit ₹300 (modest dress)"
+   ],
+   "si": 0,
+   "im": "masjid",
    "ng": 0,
    "fixed": 0,
    "wt": [
@@ -4071,26 +3961,26 @@
    "c": "ticket",
    "ic": "temple",
    "n": [
-    "악샤르담 사원 (전시관)",
-    "Akshardham (exhibition)"
+    "악샤르담 사원 전시관",
+    "Akshardham Temple exhibitions"
    ],
    "s": [
-    "무료, 보안검색",
-    "Free entry"
+    "경내 무료, 전시·보트 유료",
+    "Grounds free, exhibitions/boat paid"
    ],
    "f": [
     220,
     220
    ],
    "cau": 220,
-   "rip": 220,
+   "rip": 400,
    "tg": [
-    "무료",
-    "Free"
+    "매표소 정찰가",
+    "Ticket office fixed"
    ],
    "tp": [
-    "입장은 무료, 전시관만 220루피. 전자기기 반입 금지.",
-    "Entry is free; exhibitions cost ₹220. No electronics inside."
+    "사원 입장은 무료, 전시관만 220루피(월요일 휴관)",
+    "Temple entry free, exhibitions ₹220 (closed Mon)"
    ],
    "si": 2,
    "ng": 0,
@@ -4136,6 +4026,1100 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "del-water-1l",
+   "c": "mart",
+   "ic": "market",
+   "im": "water",
+   "n": [
+    "생수 1L (Bisleri·Kinley)",
+    "Bottled water 1L (Bisleri/Kinley)"
+   ],
+   "s": [
+    "병 표기 MRP 정찰가",
+    "Printed MRP fixed price"
+   ],
+   "f": [
+    20,
+    20
+   ],
+   "cau": 20,
+   "rip": 40,
+   "note": [
+    "관광지 40–60 요구",
+    "Tourist stalls ask 40–60"
+   ],
+   "tg": [
+    "시장·마트 정찰가",
+    "Fixed MRP"
+   ],
+   "tp": [
+    "병목에 찍힌 MRP(20루피) 확인, 봉인 씰 필수",
+    "Check printed MRP (₹20) on neck & unbroken seal"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "top": 1
+  },
+  {
+   "id": "delhi-m28",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "선물용 커피/차",
+    "Gift coffee or tea"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    220,
+    550
+   ],
+   "cau": 685,
+   "rip": 890,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "tea"
+  },
+  {
+   "id": "delhi-m01",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "양고기/소고기 500g",
+    "Lamb or beef 500g"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    320,
+    480
+   ],
+   "cau": 600,
+   "rip": 780,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m02",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "소고기 다짐육 500g",
+    "Minced beef 500g"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    280,
+    440
+   ],
+   "cau": 550,
+   "rip": 715,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m35",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "휴지 6~12롤",
+    "Toilet paper 6-12 rolls"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    180,
+    340
+   ],
+   "cau": 425,
+   "rip": 550,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m04",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "생선 필렛 300g",
+    "Fish fillet 300g"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    180,
+    320
+   ],
+   "cau": 400,
+   "rip": 520,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m34",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "세탁세제 1L",
+    "Laundry detergent 1L"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    140,
+    260
+   ],
+   "cau": 325,
+   "rip": 420,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m05",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "치킨 소시지 1팩",
+    "Chicken sausage pack"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    140,
+    240
+   ],
+   "cau": 300,
+   "rip": 390,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m18",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "사과 1kg",
+    "Apple 1kg"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    130,
+    220
+   ],
+   "cau": 275,
+   "rip": 355,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "apple"
+  },
+  {
+   "id": "delhi-m30",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "식용유 1L",
+    "Cooking oil 1L"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    130,
+    220
+   ],
+   "cau": 275,
+   "rip": 355,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m03",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "닭고기 500g",
+    "Chicken 500g"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    130,
+    210
+   ],
+   "cau": 260,
+   "rip": 340,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m21",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "쌀 2kg",
+    "Rice 2kg"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    120,
+    210
+   ],
+   "cau": 260,
+   "rip": 340,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m09",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "치즈 200g",
+    "Cheese 200g"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    110,
+    180
+   ],
+   "cau": 225,
+   "rip": 290,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "cheese"
+  },
+  {
+   "id": "delhi-m26",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "마살라 차이/민트티 1박스",
+    "Masala chai or mint tea box"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    90,
+    180
+   ],
+   "cau": 225,
+   "rip": 290,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m08",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "버터 200g",
+    "Butter 200g"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    105,
+    145
+   ],
+   "cau": 180,
+   "rip": 235,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m19",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "오렌지 1kg",
+    "Orange 1kg"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    85,
+    145
+   ],
+   "cau": 180,
+   "rip": 235,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "orange"
+  },
+  {
+   "id": "delhi-m33",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "생수 1.5L×6팩",
+    "Bottled water 1.5L×6"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    90,
+    145
+   ],
+   "cau": 180,
+   "rip": 235,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "water"
+  },
+  {
+   "id": "delhi-m23",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "파스타면 500g",
+    "Pasta 500g"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    75,
+    135
+   ],
+   "cau": 170,
+   "rip": 220,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m20",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "깎은 과일 1팩",
+    "Cut fruit pack"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    70,
+    125
+   ],
+   "cau": 155,
+   "rip": 200,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "fruitmarket"
+  },
+  {
+   "id": "delhi-m06",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "계란 10~12알",
+    "Eggs 10-12 pack"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    75,
+    115
+   ],
+   "cau": 145,
+   "rip": 185,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m17",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "바나나 1kg",
+    "Banana 1kg"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    55,
+    90
+   ],
+   "cau": 112,
+   "rip": 145,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "banana"
+  },
+  {
+   "id": "delhi-m29",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "컵라면/간편식",
+    "Cup noodles or instant meal"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    45,
+    85
+   ],
+   "cau": 105,
+   "rip": 135,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "instant"
+  },
+  {
+   "id": "delhi-m14",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "마늘 200g",
+    "Garlic 200g"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    45,
+    80
+   ],
+   "cau": 100,
+   "rip": 130,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m10",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "요거트 400g",
+    "Yogurt 400g"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    45,
+    75
+   ],
+   "cau": 95,
+   "rip": 120,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m13",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "토마토 1kg",
+    "Tomato 1kg"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    40,
+    75
+   ],
+   "cau": 95,
+   "rip": 120,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m15",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "당근 1kg",
+    "Carrot 1kg"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    45,
+    75
+   ],
+   "cau": 95,
+   "rip": 120,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m24",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "밀가루 1kg",
+    "Wheat flour 1kg"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    45,
+    75
+   ],
+   "cau": 95,
+   "rip": 120,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m27",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "인기 현지 과자",
+    "Popular local snack"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    30,
+    75
+   ],
+   "cau": 95,
+   "rip": 120,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "snack"
+  },
+  {
+   "id": "delhi-m07",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "우유 1L",
+    "Milk 1L"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    58,
+    74
+   ],
+   "cau": 92,
+   "rip": 120,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m32",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "설탕 1kg",
+    "Sugar 1kg"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    48,
+    70
+   ],
+   "cau": 88,
+   "rip": 115,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m11",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양파 1kg",
+    "Onion 1kg"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    35,
+    65
+   ],
+   "cau": 80,
+   "rip": 105,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m16",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양상추/배추 1포기",
+    "Lettuce or cabbage head"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    35,
+    65
+   ],
+   "cau": 80,
+   "rip": 105,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m22",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "식빵 1봉",
+    "Sliced bread loaf"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    40,
+    65
+   ],
+   "cau": 80,
+   "rip": 105,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m12",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "감자 1kg",
+    "Potato 1kg"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    35,
+    60
+   ],
+   "cau": 75,
+   "rip": 98,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m25",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "논알콜 맥주/탄산 1캔",
+    "Non-alcoholic beer or soda can"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    35,
+    60
+   ],
+   "cau": 75,
+   "rip": 98,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "delhi-m31",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "소금 500g",
+    "Salt 500g"
+   ],
+   "s": [
+    "Blinkit 기준",
+    "At Blinkit"
+   ],
+   "f": [
+    15,
+    28
+   ],
+   "cau": 35,
+   "rip": 45,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Blinkit 온라인 기준",
+    "Blinkit retail"
+   ],
+   "fixed": 1,
+   "ng": 0
   }
  ],
  "tips": {
@@ -4302,6 +5286,10 @@
   ],
   "arrive": [
    [
+    "인디라 간디 공항(DEL) T3에서 뉴델리역까지 공항 메트로 익스프레스가 약 20분(₹60)입니다. 밤 도착 시 우버·올라(₹350~550) 또는 터미널 내부 프리페이드 택시 창구를 이용하세요.",
+    "From Delhi Airport (DEL) T3 the Airport Express reaches New Delhi station in about 20 minutes (₹60). Arriving late, use Uber/Ola (₹350–550) or the prepaid taxi counter inside the terminal."
+   ],
+   [
     "델리공항: 에어포트 익스프레스 60루피(20분, 04:45~23:30) → 뉴델리역. 우버 400~600루피.",
     "Delhi Airport: Airport Express 60 rupees (20 min, 04:45–23:30) to New Delhi station; Uber 400–600."
    ],
@@ -4351,6 +5339,10 @@
    ]
   ],
   "plan": [
+   [
+    "타지마할(금요일 휴무, 외국인 통합 ₹1,300), 후마윤 묘지(₹600), 쿠툽 미나르(₹600), 국립박물관(₹500)은 온라인 사전 예매가 줄을 크게 줄입니다. 악샤르담 사원은 경내 무료·전시관 ₹220(월요일 휴무)입니다.",
+    "Book the Taj Mahal (closed Fridays, foreign ticket ₹1,300), Humayun's Tomb (₹600), Qutb Minar (₹600) and the National Museum (₹500) online to skip the longest queues. Akshardham is free to enter, with exhibitions at ₹220 (closed Mondays)."
+   ],
    [
     "반나절: 자마 마스지드 → 찬드니 초크 → 레드포트. 4시간.",
     "Half day: Jama Masjid → Chandni Chowk → Red Fort. Four hours."
@@ -4430,5 +5422,25 @@
     "Ambulance"
    ]
   }
- ]
+ ],
+ "mart_name": "Blinkit",
+ "bigmac": {
+  "local": 227,
+  "krw": 3260
+ },
+ "math_tip": [
+  "인도 루피 × 14원이 대략 원화 (100 INR = 약 1,400원)",
+  "Rupee × 14 (100 INR ≈ ₩1,400)."
+ ],
+ "tax_tip": {
+  "vat": 5,
+  "svc": 10,
+  "tip_pct": 10,
+  "inc": true,
+  "plus_plus": true,
+  "note": [
+   "소매가는 GST 포함 표기 흔하나 식당은 5% GST+10% 봉사료 별도 청구 여부 및 앱 수수료 확인 필요",
+   "Retail prices usually include GST; restaurants add 5% GST and often 10% service — check the bill."
+  ]
+ }
 }

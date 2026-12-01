@@ -3782,6 +3782,1068 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "new-york-m26",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "와인/전통주 1병",
+    "Wine or local spirit bottle"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    5,
+    15
+   ],
+   "cau": 19,
+   "rip": 24,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "wine"
+  },
+  {
+   "id": "new-york-m28",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "선물용 커피/차",
+    "Gift coffee or tea"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    5,
+    14
+   ],
+   "cau": 17.5,
+   "rip": 22.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "tea"
+  },
+  {
+   "id": "new-york-m02",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "소고기 500g",
+    "Beef 500g"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    6.5,
+    11.5
+   ],
+   "cau": 14.5,
+   "rip": 19,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m04",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "연어/생선 필렛 300g",
+    "Salmon or fish fillet 300g"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    6,
+    10.5
+   ],
+   "cau": 13,
+   "rip": 17,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m34",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "세탁세제 1L",
+    "Laundry detergent 1L"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    4.5,
+    9
+   ],
+   "cau": 11,
+   "rip": 14.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m35",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "휴지 6~12롤",
+    "Toilet paper 6-12 rolls"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    4.5,
+    9
+   ],
+   "cau": 11,
+   "rip": 14.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m30",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "식용유 1L",
+    "Cooking oil 1L"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    3.5,
+    8.5
+   ],
+   "cau": 10.5,
+   "rip": 13.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m01",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "돼지고기 500g",
+    "Pork 500g"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    4.5,
+    7.5
+   ],
+   "cau": 9.5,
+   "rip": 12,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m03",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "닭고기 500g",
+    "Chicken 500g"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    3.8,
+    6.5
+   ],
+   "cau": 8,
+   "rip": 10.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m05",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "햄/소시지 1팩",
+    "Ham or sausage pack"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    3.5,
+    6.5
+   ],
+   "cau": 8,
+   "rip": 10.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "ham"
+  },
+  {
+   "id": "new-york-m21",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "쌀 2kg",
+    "Rice 2kg"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    3.5,
+    6
+   ],
+   "cau": 7.5,
+   "rip": 9.8,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m20",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "깎은 과일 1팩",
+    "Cut fruit pack"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    3,
+    5.2
+   ],
+   "cau": 6.5,
+   "rip": 8.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "fruitmarket"
+  },
+  {
+   "id": "new-york-m09",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "치즈 200g",
+    "Cheese 200g"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    2.8,
+    5
+   ],
+   "cau": 6.2,
+   "rip": 8,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "cheese"
+  },
+  {
+   "id": "new-york-m06",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "계란 12알",
+    "Eggs 12-pack"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    3,
+    4.8
+   ],
+   "cau": 6,
+   "rip": 7.8,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m33",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "생수 1.5L×6팩",
+    "Bottled water 1.5L×6"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    2.5,
+    4.8
+   ],
+   "cau": 6,
+   "rip": 7.8,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "water"
+  },
+  {
+   "id": "new-york-m13",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "토마토 1kg",
+    "Tomato 1kg"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "cau": 5.6,
+   "rip": 7.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m18",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "사과 1kg",
+    "Apple 1kg"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "cau": 5.6,
+   "rip": 7.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "apple"
+  },
+  {
+   "id": "new-york-m27",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "인기 현지 과자",
+    "Popular local snack"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    2,
+    4.5
+   ],
+   "cau": 5.6,
+   "rip": 7.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "snack"
+  },
+  {
+   "id": "new-york-m22",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "식빵 1봉",
+    "Sliced bread loaf"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    2.5,
+    4.2
+   ],
+   "cau": 5.2,
+   "rip": 6.8,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m19",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "오렌지 1kg",
+    "Orange 1kg"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    2.2,
+    4
+   ],
+   "cau": 5,
+   "rip": 6.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "orange"
+  },
+  {
+   "id": "new-york-m08",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "버터 200g",
+    "Butter 200g"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    2.2,
+    3.8
+   ],
+   "cau": 4.8,
+   "rip": 6.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m29",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "컵라면/간편식",
+    "Cup noodles or instant meal"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    1.8,
+    3.8
+   ],
+   "cau": 4.8,
+   "rip": 6.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "instant"
+  },
+  {
+   "id": "new-york-m10",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "요거트 400g",
+    "Yogurt 400g"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    1.8,
+    3.2
+   ],
+   "cau": 4,
+   "rip": 5.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m12",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "감자 1kg",
+    "Potato 1kg"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    1.8,
+    3.2
+   ],
+   "cau": 4,
+   "rip": 5.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m32",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "설탕 1kg",
+    "Sugar 1kg"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    1.8,
+    3.2
+   ],
+   "cau": 4,
+   "rip": 5.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m11",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양파 1kg",
+    "Onion 1kg"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    1.5,
+    2.8
+   ],
+   "cau": 3.5,
+   "rip": 4.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m14",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "마늘 200g",
+    "Garlic 200g"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    1.5,
+    2.8
+   ],
+   "cau": 3.5,
+   "rip": 4.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m16",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양상추/배추 1포기",
+    "Lettuce or cabbage head"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    1.5,
+    2.8
+   ],
+   "cau": 3.5,
+   "rip": 4.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m24",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "밀가루 1kg",
+    "Wheat flour 1kg"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    1.5,
+    2.8
+   ],
+   "cau": 3.5,
+   "rip": 4.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m25",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "현지 캔맥주 1캔",
+    "Local canned beer"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    1.5,
+    2.8
+   ],
+   "cau": 3.5,
+   "rip": 4.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "beer"
+  },
+  {
+   "id": "new-york-m15",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "당근 1kg",
+    "Carrot 1kg"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    1.5,
+    2.6
+   ],
+   "cau": 3.2,
+   "rip": 4.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m07",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "우유 1L",
+    "Milk 1L"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "cau": 3.2,
+   "rip": 4.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m23",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "파스타면 500g",
+    "Pasta 500g"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    1.2,
+    2.4
+   ],
+   "cau": 3,
+   "rip": 3.9,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "new-york-m17",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "바나나 1kg",
+    "Banana 1kg"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    1.2,
+    2.2
+   ],
+   "cau": 2.8,
+   "rip": 3.6,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "banana"
+  },
+  {
+   "id": "new-york-m31",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "소금 500g",
+    "Salt 500g"
+   ],
+   "s": [
+    "Trader Joe's 기준",
+    "At Trader Joe's"
+   ],
+   "f": [
+    1,
+    2
+   ],
+   "cau": 2.5,
+   "rip": 3.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Trader Joe's 매장 기준",
+    "Trader Joe's retail"
+   ],
+   "fixed": 1,
+   "ng": 0
   }
  ],
  "tips": {
@@ -4060,5 +5122,25 @@
     "Emergency"
    ]
   }
- ]
+ ],
+ "mart_name": "Trader Joe's",
+ "bigmac": {
+  "local": 6.22,
+  "krw": 8260
+ },
+ "math_tip": [
+  "달러 × 1,330원이 대략 원화 (10 USD = 약 13,300원)",
+  "Dollar × 1,330 (10 USD ≈ ₩13,300)."
+ ],
+ "tax_tip": {
+  "vat": 8,
+  "svc": 0,
+  "tip_pct": 18,
+  "inc": false,
+  "plus_plus": false,
+  "note": [
+   "세금(주·시별 판매세) 별도 표기 흔함, 식당 팁 15~20%+ 별도",
+   "Menu prices exclude state and city sales tax; add a 15–20% tip at restaurants."
+  ]
+ }
 }

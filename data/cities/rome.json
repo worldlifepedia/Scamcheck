@@ -3864,6 +3864,1068 @@
     "Book on the official site; walk-up queues run two hours."
    ],
    "ph": []
+  },
+  {
+   "id": "rome-m26",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "와인/전통주 1병",
+    "Wine or local spirit bottle"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    4.5,
+    14
+   ],
+   "cau": 17.5,
+   "rip": 23,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "wine"
+  },
+  {
+   "id": "rome-m02",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "소고기 500g",
+    "Beef 500g"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    7.5,
+    13
+   ],
+   "cau": 16,
+   "rip": 21,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m28",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "선물용 커피/차",
+    "Gift coffee or tea"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    4.5,
+    12
+   ],
+   "cau": 15,
+   "rip": 19.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "tea"
+  },
+  {
+   "id": "rome-m04",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "연어/생선 필렛 300g",
+    "Salmon or fish fillet 300g"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    6.5,
+    11.5
+   ],
+   "cau": 14.5,
+   "rip": 19,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m30",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "식용유 1L",
+    "Cooking oil 1L"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    2.8,
+    9.5
+   ],
+   "cau": 12,
+   "rip": 15.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m03",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "닭고기 500g",
+    "Chicken 500g"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    4.5,
+    7.5
+   ],
+   "cau": 9.5,
+   "rip": 12.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m01",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "돼지고기 500g",
+    "Pork 500g"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    4.2,
+    6.8
+   ],
+   "cau": 8.5,
+   "rip": 11,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m21",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "쌀 2kg",
+    "Rice 2kg"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    3.6,
+    6.2
+   ],
+   "cau": 7.8,
+   "rip": 10,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m34",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "세탁세제 1L",
+    "Laundry detergent 1L"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    2.8,
+    5.8
+   ],
+   "cau": 7.2,
+   "rip": 9.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m35",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "휴지 6~12롤",
+    "Toilet paper 6-12 rolls"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    2.5,
+    5.2
+   ],
+   "cau": 6.5,
+   "rip": 8.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m05",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "햄/소시지 1팩",
+    "Ham or sausage pack"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    2.5,
+    5
+   ],
+   "cau": 6.5,
+   "rip": 8.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "ham"
+  },
+  {
+   "id": "rome-m09",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "치즈 200g",
+    "Cheese 200g"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    2.6,
+    4.8
+   ],
+   "cau": 6,
+   "rip": 8,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "cheese"
+  },
+  {
+   "id": "rome-m06",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "계란 10알",
+    "Eggs 10-pack"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    2.4,
+    3.8
+   ],
+   "cau": 4.8,
+   "rip": 6.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m20",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "깎은 과일 1팩",
+    "Cut fruit pack"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    2.2,
+    3.8
+   ],
+   "cau": 4.8,
+   "rip": 6.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "fruitmarket"
+  },
+  {
+   "id": "rome-m08",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "버터 200g",
+    "Butter 200g"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    2.1,
+    3.5
+   ],
+   "cau": 4.5,
+   "rip": 5.8,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m29",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "컵라면/간편식",
+    "Cup noodles or instant meal"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    1.5,
+    3.5
+   ],
+   "cau": 4.4,
+   "rip": 5.8,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "instant"
+  },
+  {
+   "id": "rome-m13",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "토마토 1kg (마트)",
+    "Tomato 1kg (supermarket)"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    1.8,
+    3.4
+   ],
+   "cau": 4.2,
+   "rip": 5.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m18",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "사과 1kg",
+    "Apple 1kg"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    1.8,
+    3.2
+   ],
+   "cau": 4,
+   "rip": 5.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "apple"
+  },
+  {
+   "id": "rome-m27",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "인기 현지 과자",
+    "Popular local snack"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    1.5,
+    3.2
+   ],
+   "cau": 4,
+   "rip": 5.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "snack"
+  },
+  {
+   "id": "rome-m33",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "생수 1.5L×6팩",
+    "Bottled water 1.5L×6"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    1.6,
+    3.2
+   ],
+   "cau": 4,
+   "rip": 5.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "water"
+  },
+  {
+   "id": "rome-m19",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "오렌지 1kg",
+    "Orange 1kg"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    1.6,
+    3
+   ],
+   "cau": 3.8,
+   "rip": 5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "orange"
+  },
+  {
+   "id": "rome-m10",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "요거트 400g",
+    "Yogurt 400g"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    1.5,
+    2.8
+   ],
+   "cau": 3.6,
+   "rip": 4.8,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m22",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "식빵 1봉",
+    "Sliced bread loaf"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    1.5,
+    2.8
+   ],
+   "cau": 3.5,
+   "rip": 4.6,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m17",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "바나나 1kg",
+    "Banana 1kg"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    1.6,
+    2.6
+   ],
+   "cau": 3.2,
+   "rip": 4.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "banana"
+  },
+  {
+   "id": "rome-m12",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "감자 1kg",
+    "Potato 1kg"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    1.3,
+    2.4
+   ],
+   "cau": 3,
+   "rip": 4,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m14",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "마늘 200g",
+    "Garlic 200g"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    1.2,
+    2.4
+   ],
+   "cau": 3,
+   "rip": 4,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m11",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양파 1kg",
+    "Onion 1kg"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    1.2,
+    2.2
+   ],
+   "cau": 2.8,
+   "rip": 3.8,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m16",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양상추/배추 1포기",
+    "Lettuce or cabbage head"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    1.1,
+    2.2
+   ],
+   "cau": 2.8,
+   "rip": 3.8,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m15",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "당근 1kg",
+    "Carrot 1kg"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    1.1,
+    2
+   ],
+   "cau": 2.5,
+   "rip": 3.4,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m25",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "현지 캔맥주 1캔",
+    "Local canned beer"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    1.1,
+    2
+   ],
+   "cau": 2.5,
+   "rip": 3.4,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "beer"
+  },
+  {
+   "id": "rome-m32",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "설탕 1kg",
+    "Sugar 1kg"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    1.2,
+    2
+   ],
+   "cau": 2.5,
+   "rip": 3.3,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m07",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "우유 1L",
+    "Milk 1L"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    1.2,
+    1.9
+   ],
+   "cau": 2.4,
+   "rip": 3.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m23",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "파스타면 500g",
+    "Pasta 500g"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    0.9,
+    1.9
+   ],
+   "cau": 2.4,
+   "rip": 3.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m24",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "밀가루 1kg",
+    "Wheat flour 1kg"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    0.9,
+    1.8
+   ],
+   "cau": 2.2,
+   "rip": 3,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "rome-m31",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "소금 500g",
+    "Salt 500g"
+   ],
+   "s": [
+    "Conad 기준",
+    "At Conad"
+   ],
+   "f": [
+    0.5,
+    1.2
+   ],
+   "cau": 1.5,
+   "rip": 2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Conad 매장·온라인 기준",
+    "Conad retail"
+   ],
+   "fixed": 1,
+   "ng": 0
   }
  ],
  "tips": {
@@ -4158,5 +5220,25 @@
     "Police"
    ]
   }
- ]
+ ],
+ "mart_name": "Conad",
+ "bigmac": {
+  "local": 6.56,
+  "krw": 9460
+ },
+ "math_tip": [
+  "유로 × 1,450원이 대략 원화 (10€ = 약 14,500원)",
+  "Euro × 1,450 (€10 ≈ ₩14,500)."
+ ],
+ "tax_tip": {
+  "vat": 10,
+  "svc": 0,
+  "tip_pct": 0,
+  "inc": true,
+  "plus_plus": false,
+  "note": [
+   "마트·식당은 부가세(10%) 포함가 표기 흔하나 일부 식당은 coperto(자릿세·빵값 1~3€) 별도 청구",
+   "Prices usually include 10% VAT; some restaurants add coperto (a €1–3 cover and bread charge)."
+  ]
+ }
 }

@@ -153,6 +153,34 @@
      "HUF 결제",
      "Choose forint"
     ]
+   },
+   {
+    "t": [
+     "비공식 유람선·티켓 호객",
+     "Unofficial boat & sight touts"
+    ],
+    "h": [
+     "강변이나 어부의 요새·성당 주변에서 현장가보다 비싼 표나 취소된 크루즈를 판다",
+     "Touts near the river or sights sell overpriced or cancelled cruise tickets"
+    ],
+    "f": [
+     "공식 선착장·공식 웹사이트에서만 구매",
+     "Buy only at official docks or websites"
+    ]
+   },
+   {
+    "t": [
+     "무허가 스트리트 택시(비-Bolt)",
+     "Non-Bolt street taxis"
+    ],
+    "h": [
+     "앱 호출 없이 서 있는 차에 타면 미터 조작이나 할증을 붙인다",
+     "Unhailed street cars inflate meters or add surcharges"
+    ],
+    "f": [
+     "Bolt 앱 호출 또는 100E 버스 이용",
+     "Book via Bolt or take Bus 100E"
+    ]
    }
   ],
   "risk": "보통",
@@ -352,8 +380,8 @@
     "Ride-hail, 5 km"
    ],
    "s": [
-    "그랩·볼트·우버",
-    "Grab / Bolt / Uber"
+    "볼트·우버",
+    "Bolt / Uber"
    ],
    "f": [
     2500,
@@ -452,41 +480,9 @@
    "std": 1
   },
   {
-   "id": "budapest-c062",
-   "c": "taxi",
-   "ic": "bike",
-   "n": [
-    "마르기트 섬 자전거",
-    "Margaret Island bike"
-   ],
-   "s": [
-    "대중교통",
-    "Public transport"
-   ],
-   "f": [
-    2500.0,
-    4000.0
-   ],
-   "cau": 6200.0,
-   "rip": 9200.0,
-   "tg": [
-    "1시간",
-    "1 hour"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "budapest-daypass",
    "c": "taxi",
-   "ic": "taxi",
+   "ic": "ticket",
    "n": [
     "교통 1일권",
     "Transit day pass"
@@ -557,7 +553,7 @@
   {
    "id": "budapest-c026",
    "c": "taxi",
-   "ic": "taxi",
+   "ic": "ticket",
    "n": [
     "24시간권",
     "24-hour ticket"
@@ -583,111 +579,6 @@
    "si": 0,
    "ng": 0,
    "fixed": 1,
-   "wt": [
-    "국회의사당 12,000HUF(EU 6,000) — 온라인 예약 필수. 다뉴브 야경 크루즈 5,000~8,000HUF.",
-    "Parliament 12,000 HUF (6,000 for EU) — book online. Danube night cruises 5,000–8,000."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "budapest-c072",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "부다성 푸니쿨라",
-    "Buda funicular"
-   ],
-   "s": [
-    "대중교통",
-    "Public transport"
-   ],
-   "f": [
-    1500.0,
-    2500.0
-   ],
-   "cau": 3875.0,
-   "rip": 5750.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "budapest-c076",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "온천 수건 대여",
-    "Bath towel rental"
-   ],
-   "s": [
-    "대중교통",
-    "Public transport"
-   ],
-   "f": [
-    1000.0,
-    2000.0
-   ],
-   "cau": 3100.0,
-   "rip": 4600.0,
-   "tg": [
-    "1개",
-    "Each"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "im": "hotspring",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "세체니 온천 1일권 9,000HUF(주중), 주말 10,000+. 겔레르트 8,000HUF. 수건 대여 2,000HUF.",
-    "Széchenyi day ticket 9,000 HUF weekdays, 10,000+ weekends; Gellért 8,000. Towel hire 2,000."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "budapest-c063",
-   "c": "taxi",
-   "ic": "boat",
-   "n": [
-    "다뉴브 페리",
-    "Danube ferry"
-   ],
-   "s": [
-    "대중교통",
-    "Public transport"
-   ],
-   "f": [
-    800.0,
-    1200.0
-   ],
-   "cau": 1860.0,
-   "rip": 2760.0,
-   "tg": [
-    "1회",
-    "One ride"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
    "wt": [
     "국회의사당 12,000HUF(EU 6,000) — 온라인 예약 필수. 다뉴브 야경 크루즈 5,000~8,000HUF.",
     "Parliament 12,000 HUF (6,000 for EU) — book online. Danube night cruises 5,000–8,000."
@@ -1523,8 +1414,8 @@
     "Gundel palacsinta"
    ],
    "s": [
-    "카페",
-    "Cafe"
+    "카페 · 디저트",
+    "Cafe · dessert"
    ],
    "f": [
     2500.0,
@@ -1533,8 +1424,8 @@
    "cau": 5425.0,
    "rip": 8050.0,
    "tg": [
-    "1잔",
-    "Per cup"
+    "1인분",
+    "Per serving"
    ],
    "tp": [
     "메뉴판·현지 표준가",
@@ -1634,8 +1525,8 @@
     "Somlói galuska"
    ],
    "s": [
-    "카페",
-    "Cafe"
+    "카페 · 디저트",
+    "Cafe · dessert"
    ],
    "f": [
     1800.0,
@@ -1644,8 +1535,8 @@
    "cau": 4340.0,
    "rip": 6440.0,
    "tg": [
-    "1잔",
-    "Per cup"
+    "1인분",
+    "Per serving"
    ],
    "tp": [
     "메뉴판·현지 표준가",
@@ -1847,6 +1738,40 @@
    "ph": []
   },
   {
+   "id": "budapest-chimney-stall",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "굴뚝빵(쿠르트슈칼라치) · 관광지 노점",
+    "Kürtőskalács · tourist stall"
+   ],
+   "s": [
+    "노점 · 1개",
+    "Stall · each"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "cau": 3500,
+   "rip": 4800,
+   "tg": [
+    "관광지 주의",
+    "Watch tourist stalls"
+   ],
+   "tp": [
+    "바치거리·성당 앞은 비싼 편",
+    "Váci and Basilica stalls cost more"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "ph": [
+    "howmuch"
+   ]
+  },
+  {
    "id": "budapest-c047",
    "c": "dining",
    "ic": "food",
@@ -1892,8 +1817,8 @@
     "Mákos guba"
    ],
    "s": [
-    "카페",
-    "Cafe"
+    "카페 · 디저트",
+    "Cafe · dessert"
    ],
    "f": [
     1500.0,
@@ -1902,8 +1827,8 @@
    "cau": 3410.0,
    "rip": 5060.0,
    "tg": [
-    "1잔",
-    "Per cup"
+    "1인분",
+    "Per serving"
    ],
    "tp": [
     "메뉴판·현지 표준가",
@@ -2622,7 +2547,7 @@
     "Market or shop price"
    ],
    "si": 0,
-   "im": "tea",
+   "im": "silk",
    "ng": 1,
    "fixed": 0,
    "wt": [
@@ -3071,6 +2996,39 @@
    "ph": []
   },
   {
+   "id": "budapest-paprika-box",
+   "c": "gift",
+   "ic": "gift",
+   "n": [
+    "훈제·매운 파프리카 틴케이스",
+    "Hungarian paprika tin"
+   ],
+   "s": [
+    "중앙시장 · 1개",
+    "Market Hall · each"
+   ],
+   "f": [
+    1200,
+    2800
+   ],
+   "cau": 4200,
+   "rip": 6000,
+   "tg": [
+    "1층 마켓 기준",
+    "Ground floor benchmark"
+   ],
+   "tp": [
+    "저울 달아 파는 벌크는 무게 확인",
+    "Watch the scale on loose paprika"
+   ],
+   "si": 0,
+   "ng": 1,
+   "fixed": 0,
+   "ph": [
+    "cheap"
+   ]
+  },
+  {
    "id": "budapest-magnet",
    "c": "gift",
    "ic": "gift",
@@ -3364,6 +3322,42 @@
    "ph": []
   },
   {
+   "id": "budapest-c059",
+   "c": "ticket",
+   "ic": "temple",
+   "n": [
+    "대유대교회당",
+    "Great Synagogue"
+   ],
+   "s": [
+    "관광지",
+    "At the sights"
+   ],
+   "f": [
+    12000,
+    14000
+   ],
+   "cau": 16000,
+   "rip": 20000,
+   "tg": [
+    "1인",
+    "Per person"
+   ],
+   "tp": [
+    "관광지 기준, 2배까지 부른다",
+    "Sightseeing premium, up to 2x"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "국회의사당은 온라인 예약 필수.",
+    "Parliament requires online booking."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "bud-szechenyi",
    "c": "ticket",
    "ic": "massage",
@@ -3546,42 +3540,6 @@
    "ph": []
   },
   {
-   "id": "budapest-c059",
-   "c": "ticket",
-   "ic": "temple",
-   "n": [
-    "대유대교회당",
-    "Great Synagogue"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    9000.0,
-    9000.0
-   ],
-   "cau": 9000.0,
-   "rip": 9000.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 1,
-   "wt": [
-    "국회의사당은 온라인 예약 필수.",
-    "Parliament requires online booking."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "budapest-bud-parliament",
    "c": "ticket",
    "ic": "ticket",
@@ -3724,6 +3682,37 @@
     "Széchenyi day ticket 9,000 HUF weekdays, 10,000+ weekends; Gellért 8,000. Towel hire 2,000."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "budapest-bkk-72h",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "BKK 72시간 교통권",
+    "Budapest 72-hour pass"
+   ],
+   "s": [
+    "1인 · 72시간",
+    "Per person · 72h"
+   ],
+   "f": [
+    5500,
+    5500
+   ],
+   "cau": 5500,
+   "rip": 5500,
+   "tg": [
+    "정가 5,500Ft",
+    "5,500 HUF fixed"
+   ],
+   "tp": [
+    "BudapestGO 앱 구매 가능",
+    "Available in BudapestGO app"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 1,
    "ph": []
   },
   {
@@ -3874,6 +3863,38 @@
    "ph": []
   },
   {
+   "id": "budapest-c062",
+   "c": "ticket",
+   "ic": "bike",
+   "n": [
+    "마르기트 섬 자전거",
+    "Margaret Island bike"
+   ],
+   "s": [
+    "대여 · 1시간",
+    "Rental · 1 hour"
+   ],
+   "f": [
+    2500.0,
+    4000.0
+   ],
+   "cau": 6200.0,
+   "rip": 9200.0,
+   "tg": [
+    "1시간",
+    "1 hour"
+   ],
+   "tp": [
+    "공식 요금·앱 견적 기준",
+    "Official fare or app quote"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "budapest-c058",
    "c": "ticket",
    "ic": "ticket",
@@ -3977,6 +3998,75 @@
    "wt": [
     "국회의사당은 온라인 예약 필수.",
     "Parliament requires online booking."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "budapest-c072",
+   "c": "ticket",
+   "ic": "train",
+   "n": [
+    "부다성 푸니쿨라",
+    "Buda funicular"
+   ],
+   "s": [
+    "편도 · 성인",
+    "One-way · adult"
+   ],
+   "f": [
+    1500.0,
+    2500.0
+   ],
+   "cau": 3875.0,
+   "rip": 5750.0,
+   "tg": [
+    "1인",
+    "Per person"
+   ],
+   "tp": [
+    "공식 요금·앱 견적 기준",
+    "Official fare or app quote"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "budapest-c076",
+   "c": "ticket",
+   "ic": "massage",
+   "n": [
+    "온천 수건 대여",
+    "Bath towel rental"
+   ],
+   "s": [
+    "온천 · 대여",
+    "Bath · rental"
+   ],
+   "f": [
+    1000.0,
+    2000.0
+   ],
+   "cau": 3100.0,
+   "rip": 4600.0,
+   "tg": [
+    "1개",
+    "Each"
+   ],
+   "tp": [
+    "공식 요금·앱 견적 기준",
+    "Official fare or app quote"
+   ],
+   "si": 0,
+   "im": "hotspring",
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "세체니 온천 1일권 9,000HUF(주중), 주말 10,000+. 겔레르트 8,000HUF. 수건 대여 2,000HUF.",
+    "Széchenyi day ticket 9,000 HUF weekdays, 10,000+ weekends; Gellért 8,000. Towel hire 2,000."
    ],
    "v5": 1,
    "ph": []
@@ -4090,6 +4180,42 @@
    "ph": []
   },
   {
+   "id": "budapest-c063",
+   "c": "ticket",
+   "ic": "boat",
+   "n": [
+    "다뉴브 페리",
+    "Danube ferry"
+   ],
+   "s": [
+    "대중교통",
+    "Public transport"
+   ],
+   "f": [
+    800.0,
+    1200.0
+   ],
+   "cau": 1860.0,
+   "rip": 2760.0,
+   "tg": [
+    "1회",
+    "One ride"
+   ],
+   "tp": [
+    "공식 요금·앱 견적 기준",
+    "Official fare or app quote"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "국회의사당 12,000HUF(EU 6,000) — 온라인 예약 필수. 다뉴브 야경 크루즈 5,000~8,000HUF.",
+    "Parliament 12,000 HUF (6,000 for EU) — book online. Danube night cruises 5,000–8,000."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "bud-exchange",
    "c": "ticket",
    "ic": "ticket",
@@ -4127,6 +4253,1068 @@
     "나쁜 환율로 손해",
     "Bad rate costs more"
    ]
+  },
+  {
+   "id": "budapest-m26",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "와인/전통주 1병",
+    "Wine or local spirit bottle"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    1300,
+    4200
+   ],
+   "cau": 5200,
+   "rip": 6800,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "wine"
+  },
+  {
+   "id": "budapest-m02",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "소고기 500g",
+    "Beef 500g"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    2100,
+    3600
+   ],
+   "cau": 4500,
+   "rip": 5800,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m28",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "선물용 커피/차",
+    "Gift coffee or tea"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    1200,
+    3500
+   ],
+   "cau": 4400,
+   "rip": 5600,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "tea"
+  },
+  {
+   "id": "budapest-m04",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "연어/생선 필렛 300g",
+    "Salmon or fish fillet 300g"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    1850,
+    3200
+   ],
+   "cau": 4000,
+   "rip": 5200,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m34",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "세탁세제 1L",
+    "Laundry detergent 1L"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    1050,
+    2100
+   ],
+   "cau": 2600,
+   "rip": 3400,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m30",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "식용유 1L",
+    "Cooking oil 1L"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    650,
+    1850
+   ],
+   "cau": 2300,
+   "rip": 3000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m35",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "휴지 6~12롤",
+    "Toilet paper 6-12 rolls"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    850,
+    1750
+   ],
+   "cau": 2200,
+   "rip": 2800,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m01",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "돼지고기 500g",
+    "Pork 500g"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    1050,
+    1650
+   ],
+   "cau": 2050,
+   "rip": 2650,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m03",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "닭고기 500g",
+    "Chicken 500g"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    950,
+    1550
+   ],
+   "cau": 1900,
+   "rip": 2500,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m21",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "쌀 2kg",
+    "Rice 2kg"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    850,
+    1450
+   ],
+   "cau": 1800,
+   "rip": 2300,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m05",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "햄/소시지 1팩",
+    "Ham or sausage pack"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    650,
+    1300
+   ],
+   "cau": 1600,
+   "rip": 2100,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "ham"
+  },
+  {
+   "id": "budapest-m08",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "버터 200g",
+    "Butter 200g"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    750,
+    1250
+   ],
+   "cau": 1550,
+   "rip": 2000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m09",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "치즈 200g",
+    "Cheese 200g"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    700,
+    1250
+   ],
+   "cau": 1550,
+   "rip": 2000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "cheese"
+  },
+  {
+   "id": "budapest-m06",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "계란 10알",
+    "Eggs 10-pack"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    650,
+    1050
+   ],
+   "cau": 1300,
+   "rip": 1700,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m13",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "토마토 1kg",
+    "Tomato 1kg"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    550,
+    980
+   ],
+   "cau": 1200,
+   "rip": 1550,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m20",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "깎은 과일 1팩",
+    "Cut fruit pack"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    550,
+    950
+   ],
+   "cau": 1200,
+   "rip": 1550,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "fruitmarket"
+  },
+  {
+   "id": "budapest-m19",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "오렌지 1kg (마트)",
+    "Orange 1kg (supermarket)"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    500,
+    880
+   ],
+   "cau": 1100,
+   "rip": 1400,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "orange"
+  },
+  {
+   "id": "budapest-m33",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "생수 1.5L×6팩",
+    "Bottled water 1.5L×6"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    450,
+    820
+   ],
+   "cau": 1000,
+   "rip": 1300,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "water"
+  },
+  {
+   "id": "budapest-m18",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "사과 1kg (마트)",
+    "Apple 1kg (supermarket)"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    450,
+    780
+   ],
+   "cau": 980,
+   "rip": 1250,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "apple"
+  },
+  {
+   "id": "budapest-m27",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "인기 현지 과자",
+    "Popular local snack"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    350,
+    780
+   ],
+   "cau": 980,
+   "rip": 1250,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "snack"
+  },
+  {
+   "id": "budapest-m17",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "바나나 1kg (마트)",
+    "Banana 1kg (supermarket)"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    450,
+    750
+   ],
+   "cau": 950,
+   "rip": 1200,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "banana"
+  },
+  {
+   "id": "budapest-m22",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "식빵 1봉",
+    "Sliced bread loaf"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    420,
+    750
+   ],
+   "cau": 950,
+   "rip": 1200,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m10",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "요거트 400g",
+    "Yogurt 400g"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    400,
+    720
+   ],
+   "cau": 900,
+   "rip": 1150,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m14",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "마늘 200g",
+    "Garlic 200g"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    380,
+    680
+   ],
+   "cau": 850,
+   "rip": 1100,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m16",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양상추/배추 1포기",
+    "Lettuce or cabbage head"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    320,
+    620
+   ],
+   "cau": 780,
+   "rip": 1000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m23",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "파스타면 500g",
+    "Pasta 500g"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    320,
+    620
+   ],
+   "cau": 780,
+   "rip": 1000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m12",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "감자 1kg",
+    "Potato 1kg"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    320,
+    580
+   ],
+   "cau": 720,
+   "rip": 950,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m29",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "컵라면/간편식",
+    "Cup noodles or instant meal"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    280,
+    580
+   ],
+   "cau": 720,
+   "rip": 950,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "instant"
+  },
+  {
+   "id": "budapest-m32",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "설탕 1kg",
+    "Sugar 1kg"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    350,
+    580
+   ],
+   "cau": 720,
+   "rip": 950,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m07",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "우유 1L",
+    "Milk 1L"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    320,
+    520
+   ],
+   "cau": 650,
+   "rip": 850,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m11",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양파 1kg",
+    "Onion 1kg"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    300,
+    520
+   ],
+   "cau": 650,
+   "rip": 850,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m15",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "당근 1kg",
+    "Carrot 1kg"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    300,
+    520
+   ],
+   "cau": 650,
+   "rip": 850,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m25",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "현지 캔맥주 1캔",
+    "Local canned beer"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    260,
+    450
+   ],
+   "cau": 560,
+   "rip": 720,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "beer"
+  },
+  {
+   "id": "budapest-m24",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "밀가루 1kg",
+    "Wheat flour 1kg"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    220,
+    380
+   ],
+   "cau": 480,
+   "rip": 620,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "budapest-m31",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "소금 500g",
+    "Salt 500g"
+   ],
+   "s": [
+    "Aldi 기준",
+    "At Aldi"
+   ],
+   "f": [
+    150,
+    280
+   ],
+   "cau": 350,
+   "rip": 450,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Aldi 매장·온라인 기준",
+    "Aldi retail"
+   ],
+   "fixed": 1,
+   "ng": 0
   }
  ],
  "tips": {
@@ -4384,8 +5572,8 @@
    "Mostly card; markets take cash."
   ],
   "fx": [
-   "환전소 수수료 0%인 곳만. 공항은 불리.",
-   "Use 0%-commission exchanges; the airport is poor."
+   "'0% 수수료' 환전소도 환율이 불리한 곳이 많음 — 시중 은행·ATM 또는 카드 결제 권장.",
+   "Even '0% fee' booths often give poor rates — prefer bank ATMs or card."
   ],
   "trap": [
    "택시 호객과 환전 수수료 함정. 공식 택시 앱 사용.",
@@ -4417,5 +5605,25 @@
     "Police"
    ]
   }
- ]
+ ],
+ "mart_name": "Aldi",
+ "bigmac": {
+  "local": 1660,
+  "krw": 6300
+ },
+ "math_tip": [
+  "포린트 1,000Ft = 약 3,800원 (0 두 개 빼고 × 3.8)",
+  "1,000 forint ≈ ₩3,800 (drop two zeros, × 3.8)."
+ ],
+ "tax_tip": {
+  "vat": 27,
+  "svc": 0,
+  "tip_pct": 10,
+  "inc": true,
+  "plus_plus": false,
+  "note": [
+   "마트·식당은 27% 부가세 포함가 표기 흔하나 일부 식당은 봉사료·10% 팁 관행 확인 필요",
+   "Mart and restaurant prices usually include the 27% VAT; some restaurants add service — check, and tip around 10%."
+  ]
+ }
 }

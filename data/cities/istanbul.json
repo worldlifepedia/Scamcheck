@@ -4138,6 +4138,1068 @@
    ],
    "v4": 1,
    "ph": []
+  },
+  {
+   "id": "istanbul-m26",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "와인/전통주 1병",
+    "Wine or local spirit bottle"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    350,
+    1100
+   ],
+   "cau": 1350,
+   "rip": 1750,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "wine"
+  },
+  {
+   "id": "istanbul-m02",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "소고기 500g",
+    "Beef 500g"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    280,
+    460
+   ],
+   "cau": 575,
+   "rip": 740,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m01",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "돼지고기 500g",
+    "Pork 500g"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    220,
+    380
+   ],
+   "cau": 475,
+   "rip": 610,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m04",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "연어/생선 필렛 300g",
+    "Salmon or fish fillet 300g"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    190,
+    340
+   ],
+   "cau": 425,
+   "rip": 550,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m28",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "선물용 커피/차",
+    "Gift coffee or tea"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    120,
+    340
+   ],
+   "cau": 425,
+   "rip": 550,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "tea"
+  },
+  {
+   "id": "istanbul-m30",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "식용유 1L",
+    "Cooking oil 1L"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    75,
+    240
+   ],
+   "cau": 300,
+   "rip": 390,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m34",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "세탁세제 1L",
+    "Laundry detergent 1L"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    110,
+    220
+   ],
+   "cau": 275,
+   "rip": 355,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m03",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "닭고기 500g",
+    "Chicken 500g"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    110,
+    185
+   ],
+   "cau": 230,
+   "rip": 300,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m05",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "햄/소시지 1팩",
+    "Ham or sausage pack"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    95,
+    185
+   ],
+   "cau": 230,
+   "rip": 300,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "ham"
+  },
+  {
+   "id": "istanbul-m35",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "휴지 6~12롤",
+    "Toilet paper 6-12 rolls"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    85,
+    175
+   ],
+   "cau": 220,
+   "rip": 285,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m08",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "버터 200g",
+    "Butter 200g"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    95,
+    165
+   ],
+   "cau": 205,
+   "rip": 265,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m21",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "쌀 2kg",
+    "Rice 2kg"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    95,
+    165
+   ],
+   "cau": 205,
+   "rip": 265,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m09",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "치즈 200g",
+    "Cheese 200g"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    90,
+    160
+   ],
+   "cau": 200,
+   "rip": 260,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "cheese"
+  },
+  {
+   "id": "istanbul-m25",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "현지 캔맥주 1캔",
+    "Local canned beer"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    75,
+    120
+   ],
+   "cau": 150,
+   "rip": 195,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "beer"
+  },
+  {
+   "id": "istanbul-m17",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "바나나 1kg",
+    "Banana 1kg"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    65,
+    115
+   ],
+   "cau": 140,
+   "rip": 185,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "banana"
+  },
+  {
+   "id": "istanbul-m06",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "계란 10~12알",
+    "Eggs 10-12 pack"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    65,
+    110
+   ],
+   "cau": 135,
+   "rip": 175,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m20",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "깎은 과일 1팩",
+    "Cut fruit pack"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    45,
+    85
+   ],
+   "cau": 105,
+   "rip": 135,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "fruitmarket"
+  },
+  {
+   "id": "istanbul-m18",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "사과 1kg",
+    "Apple 1kg"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    45,
+    82
+   ],
+   "cau": 100,
+   "rip": 130,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "apple"
+  },
+  {
+   "id": "istanbul-m33",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "생수 1.5L×6팩",
+    "Bottled water 1.5L×6"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    45,
+    80
+   ],
+   "cau": 100,
+   "rip": 130,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "water"
+  },
+  {
+   "id": "istanbul-m13",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "토마토 1kg",
+    "Tomato 1kg"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    35,
+    68
+   ],
+   "cau": 85,
+   "rip": 110,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m14",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "마늘 200g",
+    "Garlic 200g"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    35,
+    65
+   ],
+   "cau": 80,
+   "rip": 105,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m19",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "오렌지 1kg",
+    "Orange 1kg"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    35,
+    65
+   ],
+   "cau": 80,
+   "rip": 105,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "orange"
+  },
+  {
+   "id": "istanbul-m22",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "식빵 1봉",
+    "Sliced bread loaf"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    35,
+    65
+   ],
+   "cau": 80,
+   "rip": 105,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m10",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "요거트 400g",
+    "Yogurt 400g"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    35,
+    62
+   ],
+   "cau": 78,
+   "rip": 100,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m07",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "우유 1L",
+    "Milk 1L"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    38,
+    58
+   ],
+   "cau": 72,
+   "rip": 95,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m32",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "설탕 1kg",
+    "Sugar 1kg"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    35,
+    58
+   ],
+   "cau": 72,
+   "rip": 95,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m27",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "인기 현지 과자",
+    "Popular local snack"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    25,
+    55
+   ],
+   "cau": 68,
+   "rip": 90,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "snack"
+  },
+  {
+   "id": "istanbul-m16",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양상추/배추 1포기",
+    "Lettuce or cabbage head"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    28,
+    52
+   ],
+   "cau": 65,
+   "rip": 85,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m23",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "파스타면 500g",
+    "Pasta 500g"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    25,
+    48
+   ],
+   "cau": 60,
+   "rip": 78,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m12",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "감자 1kg",
+    "Potato 1kg"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "cau": 56,
+   "rip": 72,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m15",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "당근 1kg",
+    "Carrot 1kg"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "cau": 56,
+   "rip": 72,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m24",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "밀가루 1kg",
+    "Wheat flour 1kg"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "cau": 56,
+   "rip": 72,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m29",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "컵라면/간편식",
+    "Cup noodles or instant meal"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    22,
+    45
+   ],
+   "cau": 56,
+   "rip": 72,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "instant"
+  },
+  {
+   "id": "istanbul-m11",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양파 1kg",
+    "Onion 1kg"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    22,
+    40
+   ],
+   "cau": 50,
+   "rip": 65,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "istanbul-m31",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "소금 500g",
+    "Salt 500g"
+   ],
+   "s": [
+    "Migros 기준",
+    "At Migros"
+   ],
+   "f": [
+    12,
+    24
+   ],
+   "cau": 30,
+   "rip": 39,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Migros 매장·온라인 기준",
+    "Migros retail"
+   ],
+   "fixed": 1,
+   "ng": 0
   }
  ],
  "tips": {
@@ -4412,5 +5474,25 @@
     "Emergency"
    ]
   }
- ]
+ ],
+ "mart_name": "Migros",
+ "bigmac": {
+  "local": 325,
+  "krw": 9500
+ },
+ "math_tip": [
+  "리라 × 30이 대략 원화 (100 TRY = 약 3,000원)",
+  "Lira × 30 (100 TRY ≈ ₩3,000)."
+ ],
+ "tax_tip": {
+  "vat": 10,
+  "svc": 0,
+  "tip_pct": 10,
+  "inc": true,
+  "plus_plus": false,
+  "note": [
+   "식음료·마트는 부가세 포함가 표기 흔하나 관광지 식당은 10% 팁·서비스차지 별도 청구 확인 필요",
+   "Food and mart prices usually include VAT; tourist restaurants may add a 10% service charge or expect a tip."
+  ]
+ }
 }

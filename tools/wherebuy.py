@@ -279,7 +279,7 @@ RULES["istanbul"] = [
 RULES["dubai"] = [
     (r"샤와르마|shawarma|팔라펠|falafel|후무스|hummus|만디|mandi", "몰 푸드코트 25~40AED, 로컬 식당(데이라·카라마) 12~20AED. 관광지 60+.", "Mall food courts 25–40 AED, local restaurants (Deira, Karama) 12–20; tourist spots 60+."),
     (r"커피|coffee|라떼|아메리카노", "카페 15~22AED, 몰 25~30. 편의점 커피 8AED. 아랍식 카르다멈 커피 3~5AED.", "Cafes 15–22 AED, malls 25–30; convenience coffee 8. Arabic qahwa with cardamom 3–5."),
-    (r"금|gold|금수저|금값", "골드 수크가 국제 시세+수공임(8~15%). 몰 매장은 20%+ 비쌉니다. 무게·순도 확인 후 흥정.", "Gold Souk prices at international rate plus 8–15% making; mall shops add 20%+. Check weight and purity, then bargain."),
+    (r"(?<![소현])금|gold|금수저|금값", "골드 수크가 국제 시세+수공임(8~15%). 몰 매장은 20%+ 비쌉니다. 무게·순도 확인 후 흥정.", "Gold Souk prices at international rate plus 8–15% making; mall shops add 20%+. Check weight and purity, then bargain."),
     (r"교통|지하철|metro|버스|bus|공항|airport|택시|taxi", "공항→시내 지하철 8AED(30분), 택시 60~80AED(마리나 90~130). NOL 카드 25AED(잔액 포함).", "Airport to town: metro 8 AED (30 min), taxi 60–80 (Marina 90–130). A NOL card is 25 AED including credit."),
     (r"기념품|souvenir|향수|perfume|오우드|oud|대추야자|dates", "골드 수크·스파이스 수크가 몰보다 30% 쌉니다. 공항 면세는 1.2배. 대추야자는 슈퍼가 신선.", "Gold and Spice souks are 30% under malls; the airport is 1.2×. Supermarket dates are fresher."),
     (r"입장권|ticket|투어|tour|부르즈|burj|사막|desert|프레임|frame", "부르즈 할리파 124층 169AED(온라인 149), 일몰대 2배. 사막 투어 150~250AED. 온라인 예약이 15% 쌉니다.", "Burj Khalifa floor 124 is 169 AED (149 online) and double at sunset; desert safari 150–250. Online booking saves 15%."),

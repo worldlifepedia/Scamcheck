@@ -4442,6 +4442,1068 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "bali-m26",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "와인/전통주 1병",
+    "Wine or local spirit bottle"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    160000,
+    450000
+   ],
+   "cau": 560000,
+   "rip": 720000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "wine"
+  },
+  {
+   "id": "bali-m02",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "소고기 500g",
+    "Beef 500g"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    85000,
+    165000
+   ],
+   "cau": 205000,
+   "rip": 260000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m04",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "연어/생선 필렛 300g",
+    "Salmon or fish fillet 300g"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    65000,
+    135000
+   ],
+   "cau": 170000,
+   "rip": 220000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m28",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "선물용 커피/차",
+    "Gift coffee or tea"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    45000,
+    125000
+   ],
+   "cau": 155000,
+   "rip": 200000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "tea"
+  },
+  {
+   "id": "bali-m01",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "돼지고기 500g",
+    "Pork 500g"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    55000,
+    120000
+   ],
+   "cau": 150000,
+   "rip": 195000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m09",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "치즈 200g",
+    "Cheese 200g"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    48000,
+    88000
+   ],
+   "cau": 110000,
+   "rip": 145000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "cheese"
+  },
+  {
+   "id": "bali-m08",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "버터 200g",
+    "Butter 200g"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    45000,
+    82000
+   ],
+   "cau": 105000,
+   "rip": 135000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m18",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "사과 1kg",
+    "Apple 1kg"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    45000,
+    78000
+   ],
+   "cau": 98000,
+   "rip": 125000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "apple"
+  },
+  {
+   "id": "bali-m05",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "햄/소시지 1팩",
+    "Ham or sausage pack"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    35000,
+    68000
+   ],
+   "cau": 85000,
+   "rip": 110000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "ham"
+  },
+  {
+   "id": "bali-m19",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "오렌지 1kg",
+    "Orange 1kg"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    38000,
+    68000
+   ],
+   "cau": 85000,
+   "rip": 110000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "orange"
+  },
+  {
+   "id": "bali-m03",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "닭고기 500g",
+    "Chicken 500g"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    26000,
+    52000
+   ],
+   "cau": 65000,
+   "rip": 85000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m21",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "쌀 2kg",
+    "Rice 2kg"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    32000,
+    52000
+   ],
+   "cau": 65000,
+   "rip": 85000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m34",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "세탁세제 1L",
+    "Laundry detergent 1L"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    28000,
+    52000
+   ],
+   "cau": 65000,
+   "rip": 85000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m33",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "생수 1.5L×6팩",
+    "Bottled water 1.5L×6"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    32000,
+    48000
+   ],
+   "cau": 60000,
+   "rip": 78000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "water"
+  },
+  {
+   "id": "bali-m10",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "요거트 400g",
+    "Yogurt 400g"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    25000,
+    45000
+   ],
+   "cau": 56000,
+   "rip": 72000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m11",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양파 1kg",
+    "Onion 1kg"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    28000,
+    45000
+   ],
+   "cau": 55000,
+   "rip": 70000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m23",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "파스타면 500g",
+    "Pasta 500g"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    24000,
+    45000
+   ],
+   "cau": 56000,
+   "rip": 72000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m35",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "휴지 6롤",
+    "Toilet paper 6 rolls"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    26000,
+    45000
+   ],
+   "cau": 56000,
+   "rip": 72000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m12",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "감자 1kg",
+    "Potato 1kg"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    26000,
+    42000
+   ],
+   "cau": 52000,
+   "rip": 68000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m20",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "깎은 과일 1팩",
+    "Cut fruit pack"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    22000,
+    42000
+   ],
+   "cau": 52000,
+   "rip": 68000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "fruitmarket"
+  },
+  {
+   "id": "bali-m25",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "현지 캔맥주 1캔",
+    "Local canned beer"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    28000,
+    42000
+   ],
+   "cau": 52000,
+   "rip": 68000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "beer"
+  },
+  {
+   "id": "bali-m06",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "계란 10알",
+    "Eggs 10-pack"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    24000,
+    38000
+   ],
+   "cau": 48000,
+   "rip": 62000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m13",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "토마토 1kg",
+    "Tomato 1kg"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    22000,
+    38000
+   ],
+   "cau": 48000,
+   "rip": 62000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m07",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "우유 1L",
+    "Milk 1L"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    24000,
+    36000
+   ],
+   "cau": 45000,
+   "rip": 58000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m30",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "식용유 1L",
+    "Cooking oil 1L"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    22000,
+    36000
+   ],
+   "cau": 45000,
+   "rip": 58000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m15",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "당근 1kg",
+    "Carrot 1kg"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "cau": 44000,
+   "rip": 56000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m27",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "인기 현지 과자",
+    "Popular local snack"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    12000,
+    35000
+   ],
+   "cau": 45000,
+   "rip": 58000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "snack"
+  },
+  {
+   "id": "bali-m17",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "바나나 1kg",
+    "Banana 1kg"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    18000,
+    32000
+   ],
+   "cau": 40000,
+   "rip": 52000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "banana"
+  },
+  {
+   "id": "bali-m22",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "식빵 1봉",
+    "Sliced bread loaf"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    18000,
+    32000
+   ],
+   "cau": 40000,
+   "rip": 52000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m16",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양상추/배추 1포기",
+    "Lettuce or cabbage head"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    15000,
+    28000
+   ],
+   "cau": 35000,
+   "rip": 45000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m32",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "설탕 1kg",
+    "Sugar 1kg"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    17000,
+    26000
+   ],
+   "cau": 32000,
+   "rip": 42000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m14",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "마늘 200g",
+    "Garlic 200g"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    12000,
+    22000
+   ],
+   "cau": 28000,
+   "rip": 36000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m24",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "밀가루 1kg",
+    "Wheat flour 1kg"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    13000,
+    22000
+   ],
+   "cau": 28000,
+   "rip": 36000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "bali-m29",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "컵라면/간편식",
+    "Cup noodles or instant meal"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    4000,
+    18000
+   ],
+   "cau": 24000,
+   "rip": 32000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "instant"
+  },
+  {
+   "id": "bali-m31",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "소금 500g",
+    "Salt 500g"
+   ],
+   "s": [
+    "GrandLucky 기준",
+    "At GrandLucky"
+   ],
+   "f": [
+    10000,
+    18000
+   ],
+   "cau": 23000,
+   "rip": 30000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "GrandLucky 매장·온라인 기준",
+    "GrandLucky retail"
+   ],
+   "fixed": 1,
+   "ng": 0
   }
  ],
  "tips": {
@@ -4716,5 +5778,25 @@
     "Ambulance"
    ]
   }
- ]
+ ],
+ "mart_name": "GrandLucky",
+ "bigmac": {
+  "local": 43000,
+  "krw": 3500
+ },
+ "math_tip": [
+  "뒤에 0 세 개 떼고 × 80 하면 대략 원화(10,000루피아 = 약 800원)",
+  "Drop three zeros and multiply by 80 (10,000 rupiah ≈ ₩800)."
+ ],
+ "tax_tip": {
+  "vat": 11,
+  "svc": 10,
+  "tip_pct": 0,
+  "inc": true,
+  "plus_plus": true,
+  "note": [
+   "마트는 11% VAT 포함가 표기, 카페·레스토랑은 봉사료(5~10%)·VAT(11%) 별도(++)가 많음",
+   "Marts include 11% VAT; cafes and restaurants often add 5–10% service plus 11% VAT (++)."
+  ]
+ }
 }

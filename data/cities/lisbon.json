@@ -153,6 +153,48 @@
      "유로 결제",
      "Choose euros"
     ]
+   },
+   {
+    "t": [
+     "바이샤·바이루 알투 가짜 약물·향신료 호객",
+     "Fake drug / pressed herb touts in Baixa & Bairro Alto"
+    ],
+    "h": [
+     "후아 아우구스타·호시우 광장·밤거리에서 다가와 대마·코카인이라며 월계수 잎이나 밀가루를 들이밀고 현금을 요구",
+     "Men offer 'hash or cocaine' (bay leaves or flour) on Rua Augusta and demand cash"
+    ],
+    "f": [
+     "대꾸하지 않고 걸음을 멈추지 말 것(소매치기 시선 분산용 미끼인 경우도 많음)",
+     "Ignore completely and keep walking (often used as a distraction for pickpockets)"
+    ]
+   },
+   {
+    "t": [
+     "사복 경찰 사칭 위조지폐·지갑 검사 절도",
+     "Fake plainclothes police 'counterfeit bill check' theft"
+    ],
+    "h": [
+     "경찰 배지를 언뜻 보여주며 위조지폐·마약 단속 중이니 지갑과 현금을 꺼내 보이라고 요구한 뒤 지폐를 빼감",
+     "A fake badge claims a counterfeit check and lifts bills from your wallet"
+    ],
+    "f": [
+     "포르투갈 경찰은 길에서 지갑·현금 검사를 하지 않으므로 거절하고 인근 상점·호텔 안으로 이동",
+     "Portuguese police never inspect cash on the street; refuse and step inside a shop or hotel"
+    ]
+   },
+   {
+    "t": [
+     "전망대·광장 팔찌·로즈마리 강매",
+     "Wristband & rosemary sprig 'free gift' trap at viewpoints"
+    ],
+    "h": [
+     "산타 루지아 전망대나 광장에서 행운의 팔찌·로즈마리를 손에 쥐여주거나 묶은 뒤 5~20유로 요구",
+     "Vendors tie string bracelets or hand rosemary sprigs at miradouros and demand €5–20"
+    ],
+    "f": [
+     "손을 내밀지 말고 'Não, obrigado(아니요, 괜찮습니다)'라며 즉시 거리를 둘 것",
+     "Keep hands away, say 'Não, obrigado', and walk past"
+    ]
    }
   ],
   "risk": "높음",
@@ -525,26 +567,26 @@
    "c": "taxi",
    "ic": "taxi",
    "n": [
-    "24시간권",
-    "24-hour ticket"
+    "Carris/Metro 24시간 교통권",
+    "Carris/Metro 24h transport pass"
    ],
    "s": [
-    "대중교통",
-    "Public transport"
+    "메트로·버스·28번 트램 무제한",
+    "Unlimited metro, bus & Tram 28"
    ],
    "f": [
-    7.0,
-    7.0
+    7.25,
+    7.25
    ],
-   "cau": 7.0,
-   "rip": 7.0,
+   "cau": 7.25,
+   "rip": 12.0,
    "tg": [
-    "1일",
-    "Per day"
+    "정찰 €7.25",
+    "€7.25 fixed"
    ],
    "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
+    "지하철역 자동발매기 구매(카드 €0.50 별도), 28번 트램 현금 탑승(€3.30)보다 유리",
+    "Buy at metro machines (+€0.50 card); beats paying €3.30 cash on Tram 28"
    ],
    "si": 0,
    "ng": 0,
@@ -569,14 +611,14 @@
     "Public transport"
    ],
    "f": [
-    7.0,
-    7.0
+    7.25,
+    7.25
    ],
-   "cau": 7.0,
-   "rip": 7.0,
+   "cau": 7.25,
+   "rip": 12.0,
    "tg": [
-    "1인",
-    "Per person"
+    "정찰 €7.25",
+    "€7.25 fixed"
    ],
    "tp": [
     "공식 요금·앱 견적 기준",
@@ -631,7 +673,7 @@
   {
    "id": "lisbon-c054",
    "c": "taxi",
-   "ic": "train",
+   "ic": "ticket",
    "n": [
     "리스본-신트라 기차",
     "Lisbon-Sintra train"
@@ -647,15 +689,15 @@
    "cau": 5.0,
    "rip": 5.0,
    "tg": [
-    "1회",
-    "One ride"
+    "매표소 정찰가",
+    "Ticket office fixed"
    ],
    "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
+    "호시우(Rossio)역 출발 편도 €2.45 (도심 24h권 미포함, Zapping 충전 카드 사용)",
+    "From Rossio Stn €2.45 one-way (not covered by city 24h pass; use Zapping)"
    ],
    "si": 0,
-   "im": "tea",
+   "im": "train",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -738,41 +780,6 @@
    "ph": []
   },
   {
-   "id": "lis-metro",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "메트로 1회",
-    "Metro ride"
-   ],
-   "s": [
-    "1회",
-    "Single"
-   ],
-   "f": [
-    1.8,
-    2
-   ],
-   "cau": 3,
-   "rip": 4,
-   "tg": [
-    "€1.8~2",
-    "€1.8–2"
-   ],
-   "tp": [
-    "24시간권 €7.25",
-    "24h pass €7.25"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "공항→시내 지하철 2유로(20분), 택시 12~18유로. 비바 비아지 24시간권 6.8유로. 28번 트램은 소매치기 주의.",
-    "Airport to town: metro €2 (20 min), taxi €12–18. A 24-hour Viva Viagem pass is €6.8; watch for pickpockets on tram 28."
-   ],
-   "ph": []
-  },
-  {
    "id": "lisbon-c052",
    "c": "taxi",
    "ic": "train",
@@ -806,6 +813,41 @@
     "Airport to town: metro €2 (20 min), taxi €12–18. A 24-hour Viva Viagem pass is €6.8; watch for pickpockets on tram 28."
    ],
    "v5": 1,
+   "ph": []
+  },
+  {
+   "id": "lis-metro",
+   "c": "taxi",
+   "ic": "train",
+   "n": [
+    "메트로 1회권 (공항 포함)",
+    "Metro single ticket (incl. airport)"
+   ],
+   "s": [
+    "Navegante 카드 발급 €0.50 별도",
+    "Plus €0.50 Navegante card"
+   ],
+   "f": [
+    1.72,
+    1.9
+   ],
+   "cau": 2.5,
+   "rip": 4.0,
+   "tg": [
+    "매표소 정찰가",
+    "Ticket office fixed"
+   ],
+   "tp": [
+    "일반 1회 €1.90, Zapping 충전 시 €1.72 (카드 보증금 €0.50 별도)",
+    "Single €1.90, Zapping €1.72 (plus €0.50 reusable card)"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "공항→시내 지하철 2유로(20분), 택시 12~18유로. 비바 비아지 24시간권 6.8유로. 28번 트램은 소매치기 주의.",
+    "Airport to town: metro €2 (20 min), taxi €12–18. A 24-hour Viva Viagem pass is €6.8; watch for pickpockets on tram 28."
+   ],
    "ph": []
   },
   {
@@ -939,8 +981,8 @@
    "cau": 9.5,
    "rip": 14.0,
    "tg": [
-    "1kg",
-    "Per kg"
+    "500g",
+    "Per 500g"
    ],
    "tp": [
     "시장·마트 정찰가",
@@ -1236,8 +1278,8 @@
    "cau": 4.5,
    "rip": 7.0,
    "tg": [
-    "1kg",
-    "Per kg"
+    "1개",
+    "Per piece"
    ],
    "tp": [
     "시장·마트 정찰가",
@@ -1779,43 +1821,6 @@
    "ph": []
   },
   {
-   "id": "lisbon-c001",
-   "c": "dining",
-   "ic": "food",
-   "n": [
-    "프란세지냐",
-    "Francesinha"
-   ],
-   "s": [
-    "로컬 식당",
-    "Local restaurant"
-   ],
-   "f": [
-    10.0,
-    15.0
-   ],
-   "cau": 23.0,
-   "rip": 34.5,
-   "tg": [
-    "1인분",
-    "Per person"
-   ],
-   "tp": [
-    "메뉴판·현지 표준가",
-    "Menu price, local norm"
-   ],
-   "si": 0,
-   "vl": "local",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "동네 식당이 알파마 관광지의 절반.",
-    "Neighbourhood restaurants are half of Alfama tourist spots."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "lisbon-kebab",
    "c": "dining",
    "ic": "food",
@@ -2057,8 +2062,8 @@
    "cau": 11.0,
    "rip": 16.0,
    "tg": [
-    "1인분",
-    "Per person"
+    "1잔",
+    "Per glass"
    ],
    "tp": [
     "메뉴판·현지 표준가",
@@ -2079,7 +2084,7 @@
   {
    "id": "lisbon-c078",
    "c": "dining",
-   "ic": "ice",
+   "ic": "food",
    "n": [
     "푸딩",
     "Pudim"
@@ -2111,7 +2116,8 @@
     "Neighbourhood restaurants are half of Alfama tourist spots."
    ],
    "v5": 1,
-   "ph": []
+   "ph": [],
+   "im": "cake"
   },
   {
    "id": "lisbon-c003",
@@ -2238,8 +2244,8 @@
     "Travesseiro"
    ],
    "s": [
-    "카페",
-    "Cafe"
+    "신트라 아몬드·에그 크림 페이스트리, 1개",
+    "Sintra almond & egg pastry, 1 pc"
    ],
    "f": [
     2.0,
@@ -2248,8 +2254,8 @@
    "cau": 6.0,
    "rip": 9.0,
    "tg": [
-    "1잔",
-    "Per cup"
+    "1개",
+    "Per piece"
    ],
    "tp": [
     "메뉴판·현지 표준가",
@@ -2265,6 +2271,40 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "lis-restaurant-water",
+   "c": "dining",
+   "ic": "water",
+   "im": "water",
+   "n": [
+    "식당 생수 0.75L (병물)",
+    "Restaurant bottled water (0.75L)"
+   ],
+   "s": [
+    "수돗물(Água da torneira) 요청 시 무료",
+    "Tap water (Água da torneira) is free"
+   ],
+   "f": [
+    2.0,
+    3.8
+   ],
+   "cau": 4.5,
+   "rip": 7.0,
+   "note": [
+    "말 없이 물 달라면 유료 병물 제공",
+    "Asking just for 'water' brings paid bottles"
+   ],
+   "tg": [
+    "메뉴판 정찰가",
+    "Menu fixed price"
+   ],
+   "tp": [
+    "무료 수돗물을 원하면 'Água da torneira, por favor'라고 명확히 요청",
+    "Ask specifically for 'Água da torneira, por favor' for free tap water"
+   ],
+   "fixed": 1,
+   "ng": 0
   },
   {
    "id": "lis-ginjinha",
@@ -2311,8 +2351,8 @@
     "Queijada"
    ],
    "s": [
-    "카페",
-    "Cafe"
+    "신트라 전통 치즈 타르트, 1개",
+    "Sintra traditional cheese tart, 1 pc"
    ],
    "f": [
     1.5,
@@ -2321,8 +2361,8 @@
    "cau": 4.5,
    "rip": 7.0,
    "tg": [
-    "1잔",
-    "Per cup"
+    "1개",
+    "Per piece"
    ],
    "tp": [
     "메뉴판·현지 표준가",
@@ -2342,7 +2382,7 @@
   {
    "id": "lis-bacalhau",
    "c": "dining",
-   "ic": "ice",
+   "ic": "food",
    "n": [
     "바칼라우 크로켓",
     "Codfish cake"
@@ -2366,7 +2406,6 @@
     "Tourist spots €4"
    ],
    "si": 1,
-   "im": "cake",
    "vl": "street",
    "ng": 1,
    "fixed": 0,
@@ -2479,7 +2518,7 @@
     "Tourist spots €3"
    ],
    "si": 1,
-   "im": "spa",
+   "im": "coffee",
    "vl": "local",
    "ng": 0,
    "fixed": 0,
@@ -2554,8 +2593,8 @@
    ],
    "si": 0,
    "im": "bag",
-   "ng": 1,
-   "fixed": 0,
+   "ng": 0,
+   "fixed": 1,
    "wt": [
     "관광지 상점 2배. 국립 코르크 상점·시장이 정찰. 정어리 통조림은 슈퍼가 절반.",
     "Tourist shops double it; cork shops and markets are fixed. Supermarket sardine tins are half."
@@ -3202,12 +3241,12 @@
    "cau": 12.5,
    "rip": 18.5,
    "tg": [
-    "1개",
-    "Each"
+    "시장·마트 정찰가",
+    "Shop fixed price"
    ],
    "tp": [
-    "시장·상점가 기준",
-    "Market or shop price"
+    "바이샤·리베이라 시장 기념품점 정찰, 여러 개 묶음 구매 시 소폭 할인",
+    "Fixed price at Baixa/Ribeira souvenir shops; minor bundle discounts"
    ],
    "si": 0,
    "im": "magnet",
@@ -3290,42 +3329,6 @@
     "Markets and cork shops are fixed price; tourist shops double it."
    ],
    "v4": 1,
-   "ph": []
-  },
-  {
-   "id": "lisbon-c097",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "포르투 당일투어",
-    "Porto day tour"
-   ],
-   "s": [
-    "투어·입장권",
-    "Tour / ticket"
-   ],
-   "f": [
-    90.0,
-    150.0
-   ],
-   "cau": 232.5,
-   "rip": 345.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 1,
-   "fixed": 0,
-   "wt": [
-    "제로니무스 수도원 18유로, 신트라 페냐궁 20유로 — 온라인 예약 필수. 신트라 기차 4.8유로 왕복.",
-    "Jerónimos €18, Pena Palace €20 — book online. Sintra return train €4.8."
-   ],
-   "v5": 1,
    "ph": []
   },
   {
@@ -3438,6 +3441,42 @@
    "ph": []
   },
   {
+   "id": "lisbon-c018",
+   "c": "ticket",
+   "ic": "ticket",
+   "n": [
+    "리스보아 카드 (24/48/72시간)",
+    "Lisboa Card (24/48/72h)"
+   ],
+   "s": [
+    "관광지",
+    "At the sights"
+   ],
+   "f": [
+    31,
+    62
+   ],
+   "cau": 68,
+   "rip": 85,
+   "tg": [
+    "매표소 정찰가",
+    "Ticket office fixed"
+   ],
+   "tp": [
+    "24h €31 / 48h €51 / 72h €62, 대중교통+제로니무스·산타주스타 포함",
+    "24h €31 / 48h €51 / 72h €62, includes transit + Jerónimos & Santa Justa"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "온라인 예약 필수(페냐궁·제로니무스).",
+    "Book online for Pena and Jerónimos."
+   ],
+   "v5": 1,
+   "ph": []
+  },
+  {
    "id": "lis-fado",
    "c": "ticket",
    "ic": "ticket",
@@ -3473,42 +3512,6 @@
    "ph": []
   },
   {
-   "id": "lisbon-c018",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "리스본 카드",
-    "Lisbon Card"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    27.0,
-    42.0
-   ],
-   "cau": 65.0,
-   "rip": 96.5,
-   "tg": [
-    "1일",
-    "Per day"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "온라인 예약 필수(페냐궁·제로니무스).",
-    "Book online for Pena and Jerónimos."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "lisbon-c019",
    "c": "ticket",
    "ic": "ticket",
@@ -3537,42 +3540,6 @@
    "si": 0,
    "ng": 0,
    "fixed": 0,
-   "wt": [
-    "온라인 예약 필수(페냐궁·제로니무스).",
-    "Book online for Pena and Jerónimos."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "lisbon-c060",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "리스본 시티패스",
-    "Lisboa Card 24h"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    27.0,
-    27.0
-   ],
-   "cau": 27.0,
-   "rip": 27.0,
-   "tg": [
-    "1일",
-    "Per day"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 1,
    "wt": [
     "온라인 예약 필수(페냐궁·제로니무스).",
     "Book online for Pena and Jerónimos."
@@ -3665,18 +3632,18 @@
     "Adult"
    ],
    "f": [
-    12,
-    12
+    18,
+    18
    ],
-   "cau": 12,
-   "rip": 12,
+   "cau": 18,
+   "rip": 30,
    "tg": [
-    "정가 €12",
-    "€12 fixed"
+    "정찰 €18",
+    "€18 fixed"
    ],
    "tp": [
-    "온라인 예약",
-    "Book online"
+    "성인 정찰 €18 (성당 입장은 무료, 회랑 유료·온라인 사전 예매 필수)",
+    "Adult fixed €18 (church free, cloisters paid; book online ahead)"
    ],
    "si": 2,
    "ng": 0,
@@ -3833,7 +3800,7 @@
   {
    "id": "lisbon-c091",
    "c": "ticket",
-   "ic": "gem",
+   "ic": "ticket",
    "n": [
     "타일 박물관",
     "Tile Museum"
@@ -3857,7 +3824,6 @@
     "Sightseeing premium, up to 2x"
    ],
    "si": 0,
-   "im": "water",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -3868,112 +3834,37 @@
    "ph": []
   },
   {
-   "id": "lisbon-c087",
-   "c": "ticket",
-   "ic": "temple",
-   "n": [
-    "마프라 수도원",
-    "Mafra Palace"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    6.0,
-    6.0
-   ],
-   "cau": 6.0,
-   "rip": 6.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 1,
-   "wt": [
-    "온라인 예약 필수(페냐궁·제로니무스).",
-    "Book online for Pena and Jerónimos."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "lisbon-c088",
+   "id": "lis-santa-justa",
    "c": "ticket",
    "ic": "ticket",
    "n": [
-    "알코바사 수도원",
-    "Alcobaça"
+    "산타 주스타 엘리베이터 (왕복+전망대)",
+    "Santa Justa Lift (round-trip + viewpoint)"
    ],
    "s": [
-    "관광지",
-    "At the sights"
+    "24시간 교통권 탑승 포함(전망대 €1.50)",
+    "Free with 24h pass; viewpoint €1.50"
    ],
    "f": [
-    6.0,
-    6.0
+    6.1,
+    6.1
    ],
-   "cau": 6.0,
-   "rip": 6.0,
+   "cau": 6.1,
+   "rip": 12.0,
+   "note": [
+    "현장 티켓 €6.10, 24h권 있으면 탑승 무료",
+    "Walk-up ticket €6.10; ride free with 24h pass"
+   ],
    "tg": [
-    "1인",
-    "Per person"
+    "매표소 정찰가",
+    "Ticket office fixed"
    ],
    "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
+    "24시간 교통권·리스보아 카드로 탑승 가능, 최상층 전망대만 별도 €1.50",
+    "24h pass & Lisboa Card cover the ride; top viewpoint is €1.50 extra"
    ],
-   "si": 0,
-   "ng": 0,
    "fixed": 1,
-   "wt": [
-    "온라인 예약 필수(페냐궁·제로니무스).",
-    "Book online for Pena and Jerónimos."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
-   "id": "lisbon-c089",
-   "c": "ticket",
-   "ic": "ticket",
-   "n": [
-    "바탈랴 수도원",
-    "Batalha"
-   ],
-   "s": [
-    "관광지",
-    "At the sights"
-   ],
-   "f": [
-    6.0,
-    6.0
-   ],
-   "cau": 6.0,
-   "rip": 6.0,
-   "tg": [
-    "1인",
-    "Per person"
-   ],
-   "tp": [
-    "관광지 기준, 2배까지 부른다",
-    "Sightseeing premium, up to 2x"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 1,
-   "wt": [
-    "온라인 예약 필수(페냐궁·제로니무스).",
-    "Book online for Pena and Jerónimos."
-   ],
-   "v5": 1,
-   "ph": []
+   "ng": 0
   },
   {
    "id": "lisbon-c093",
@@ -4050,7 +3941,7 @@
   {
    "id": "lisbon-c092",
    "c": "ticket",
-   "ic": "gem",
+   "ic": "ticket",
    "n": [
     "파두 박물관",
     "Fado Museum"
@@ -4074,7 +3965,6 @@
     "Sightseeing premium, up to 2x"
    ],
    "si": 0,
-   "im": "water",
    "ng": 0,
    "fixed": 1,
    "wt": [
@@ -4118,6 +4008,1068 @@
     "Airport to town: metro €2 (20 min), taxi €12–18. A 24-hour Viva Viagem pass is €6.8; watch for pickpockets on tram 28."
    ],
    "ph": []
+  },
+  {
+   "id": "lisbon-m26",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "와인/전통주 1병",
+    "Wine or local spirit bottle"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    3.5,
+    12
+   ],
+   "cau": 15,
+   "rip": 19.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "wine"
+  },
+  {
+   "id": "lisbon-m02",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "소고기 500g",
+    "Beef 500g"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    5.8,
+    10.5
+   ],
+   "cau": 13,
+   "rip": 17,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m28",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "선물용 커피/차",
+    "Gift coffee or tea"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    3.5,
+    10
+   ],
+   "cau": 12.5,
+   "rip": 16.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "tea"
+  },
+  {
+   "id": "lisbon-m04",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "연어/생선 필렛 300g",
+    "Salmon or fish fillet 300g"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    5.2,
+    9.5
+   ],
+   "cau": 12,
+   "rip": 15.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m30",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "식용유 1L",
+    "Cooking oil 1L"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    2.2,
+    8.5
+   ],
+   "cau": 10.5,
+   "rip": 14,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m01",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "돼지고기 500g",
+    "Pork 500g"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    3.2,
+    5.5
+   ],
+   "cau": 6.8,
+   "rip": 9,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m03",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "닭고기 500g",
+    "Chicken 500g"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    3,
+    5.2
+   ],
+   "cau": 6.5,
+   "rip": 8.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m34",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "세탁세제 1L",
+    "Laundry detergent 1L"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    2.5,
+    5.2
+   ],
+   "cau": 6.5,
+   "rip": 8.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m35",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "휴지 6~12롤",
+    "Toilet paper 6-12 rolls"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    2.2,
+    4.8
+   ],
+   "cau": 6,
+   "rip": 7.8,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m05",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "햄/소시지 1팩",
+    "Ham or sausage pack"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    2.2,
+    4.5
+   ],
+   "cau": 5.8,
+   "rip": 7.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "ham"
+  },
+  {
+   "id": "lisbon-m21",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "쌀 2kg",
+    "Rice 2kg"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "cau": 5.6,
+   "rip": 7.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m09",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "치즈 200g",
+    "Cheese 200g"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    2.2,
+    4.2
+   ],
+   "cau": 5.2,
+   "rip": 6.8,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "cheese"
+  },
+  {
+   "id": "lisbon-m06",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "계란 10~12알",
+    "Eggs 10-12 pack"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    2.2,
+    3.6
+   ],
+   "cau": 4.5,
+   "rip": 6,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m20",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "깎은 과일 1팩",
+    "Cut fruit pack"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "cau": 4.4,
+   "rip": 5.8,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "fruitmarket"
+  },
+  {
+   "id": "lisbon-m08",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "버터 200g",
+    "Butter 200g"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    1.9,
+    3.2
+   ],
+   "cau": 4,
+   "rip": 5.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m13",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "토마토 1kg (마트)",
+    "Tomato 1kg (supermarket)"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    1.6,
+    3
+   ],
+   "cau": 3.8,
+   "rip": 5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m18",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "사과 1kg (마트)",
+    "Apple 1kg (supermarket)"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    1.7,
+    3
+   ],
+   "cau": 3.8,
+   "rip": 5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "apple"
+  },
+  {
+   "id": "lisbon-m29",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "컵라면/간편식",
+    "Cup noodles or instant meal"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    1.3,
+    3
+   ],
+   "cau": 3.8,
+   "rip": 5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "instant"
+  },
+  {
+   "id": "lisbon-m27",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "인기 현지 과자",
+    "Popular local snack"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    1.2,
+    2.8
+   ],
+   "cau": 3.5,
+   "rip": 4.6,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "snack"
+  },
+  {
+   "id": "lisbon-m33",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "생수 1.5L×6팩",
+    "Bottled water 1.5L×6"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    1.4,
+    2.8
+   ],
+   "cau": 3.5,
+   "rip": 4.6,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "water"
+  },
+  {
+   "id": "lisbon-m19",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "오렌지 1kg (마트)",
+    "Orange 1kg (supermarket)"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    1.4,
+    2.6
+   ],
+   "cau": 3.2,
+   "rip": 4.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "orange"
+  },
+  {
+   "id": "lisbon-m22",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "식빵 1봉",
+    "Sliced bread loaf"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    1.4,
+    2.5
+   ],
+   "cau": 3.2,
+   "rip": 4.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m10",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "요거트 400g",
+    "Yogurt 400g"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    1.3,
+    2.4
+   ],
+   "cau": 3,
+   "rip": 4,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m12",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "감자 1kg",
+    "Potato 1kg"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    1.1,
+    2.2
+   ],
+   "cau": 2.8,
+   "rip": 3.6,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m17",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "바나나 1kg (마트)",
+    "Banana 1kg (supermarket)"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    1.3,
+    2.2
+   ],
+   "cau": 2.8,
+   "rip": 3.6,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "banana"
+  },
+  {
+   "id": "lisbon-m11",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양파 1kg",
+    "Onion 1kg"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    1.1,
+    2
+   ],
+   "cau": 2.5,
+   "rip": 3.3,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m14",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "마늘 200g",
+    "Garlic 200g"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    1,
+    2
+   ],
+   "cau": 2.5,
+   "rip": 3.3,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m16",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양상추/배추 1포기",
+    "Lettuce or cabbage head"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    1,
+    2
+   ],
+   "cau": 2.5,
+   "rip": 3.3,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m32",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "설탕 1kg",
+    "Sugar 1kg"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    1.1,
+    1.9
+   ],
+   "cau": 2.4,
+   "rip": 3.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m15",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "당근 1kg",
+    "Carrot 1kg"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    1,
+    1.8
+   ],
+   "cau": 2.3,
+   "rip": 3,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m23",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "파스타면 500g",
+    "Pasta 500g"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    0.8,
+    1.7
+   ],
+   "cau": 2.2,
+   "rip": 2.9,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m25",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "현지 캔맥주 1캔",
+    "Local canned beer"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    0.9,
+    1.7
+   ],
+   "cau": 2.2,
+   "rip": 2.9,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "beer"
+  },
+  {
+   "id": "lisbon-m24",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "밀가루 1kg",
+    "Wheat flour 1kg"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    0.8,
+    1.6
+   ],
+   "cau": 2,
+   "rip": 2.6,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m07",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "우유 1L",
+    "Milk 1L"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    0.9,
+    1.5
+   ],
+   "cau": 1.9,
+   "rip": 2.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "lisbon-m31",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "소금 500g",
+    "Salt 500g"
+   ],
+   "s": [
+    "Continente 기준",
+    "At Continente"
+   ],
+   "f": [
+    0.4,
+    1
+   ],
+   "cau": 1.3,
+   "rip": 1.7,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Continente 매장·온라인 기준",
+    "Continente retail"
+   ],
+   "fixed": 1,
+   "ng": 0
   }
  ],
  "tips": {
@@ -4151,6 +5103,10 @@
   ],
   "shop": [
    [
+    "코르크 제품은 지갑 €12~25, 가방 €35~85가 정상가입니다. 아울렛(프리포트 리스보아 패션 아울렛)은 강 건너 알코셰트에 위치해 버스로 약 35분 걸립니다.",
+    "Cork wallets run €12–25 and bags €35–85. The Freeport Lisboa outlet is across the river in Alcochete, about 35 minutes by bus."
+   ],
+   [
     "아브니다 다 리베르다지·시알두: 정가·면세",
     "Avenida da Liberdade and Chiado for full price and tax refunds"
    ],
@@ -4170,6 +5126,17 @@
    ]
   ],
   "practical": [
+   {
+    "ico": "💡",
+    "t": [
+     "알아두기",
+     "Good to know"
+    ],
+    "b": [
+     "28번 트램 현금 탑승(€3.30)보다 메트로역 발매기에서 24시간권(€7.25)을 끊어 타는 것이 훨씬 경제적입니다. 제로니무스 수도원(€18)은 현장 줄이 길어 온라인 사전 예매가 필수입니다.",
+     "Skip the €3.30 cash fare on Tram 28: buy the €7.25 24-hour pass from a metro machine. Jerónimos Monastery (€18) has long walk-up queues, so book online."
+    ]
+   },
    {
     "ico": "📶",
     "t": [
@@ -4280,6 +5247,10 @@
   ],
   "arrive": [
    [
+    "리스본 공항(LIS)에서 시내까지 메트로 레드라인이 가장 빠르고 저렴합니다(1회 €1.90 + Navegante 카드 €0.50, 24시간권 €7.25). 우버·볼트는 도심까지 €10~16 선입니다.",
+    "From Lisbon Airport (LIS) the red metro line is the fastest and cheapest way in: €1.90 single plus a €0.50 Navegante card, or a 24-hour pass for €7.25. Uber and Bolt run €10–16 to the centre."
+   ],
+   [
     "리스본공항: 지하철 2유로(20분, 06:30~01:00) → 시내. 택시 12~18유로, 우버 8~12.",
     "Lisbon Airport: metro €2 (20 min, 06:30–01:00) to town; taxi €12–18, Uber €8–12."
    ],
@@ -4330,6 +5301,10 @@
   ],
   "plan": [
    [
+    "벨렘 지구(제로니무스 수도원 €18·벨렘탑 €15)는 월요일 휴관이며, 국립 아줄레주 박물관(샤브레가스 위치, €10)도 월요일에 문을 닫습니다.",
+    "Belém (Jerónimos €18, Belém Tower €15) closes on Mondays, and the National Tile Museum in Xabregas (€10) also closes on Mondays."
+   ],
+   [
     "반나절: 알파마 → 카스텔루 → 바이샤 → 카이스 두 소드레. 4시간 도보(언덕).",
     "Half day: Alfama → Castelo → Baixa → Cais do Sodré, four hilly hours on foot."
    ],
@@ -4371,8 +5346,8 @@
    "Tip 5–10%; a €1–2 cover charge may appear."
   ],
   "cash": [
-   "카드 대부분. 트램은 현금·바이바 비바.",
-   "Mostly card; trams take cash or Viva Viagem."
+   "카드 결제가 보편적입니다. 대중교통은 Navegante(구 Viva Viagem) 충전식 카드를 지하철역 발매기에서 구매(€0.50)해 사용하며, 노면 트램 현금 결제는 잔돈을 준비하세요.",
+   "Cards are accepted almost everywhere. For public transport, buy a rechargeable Navegante (formerly Viva Viagem) card from a metro machine (€0.50); keep small change to pay cash on trams."
   ],
   "fx": [
    "ATM 위주. 환전소 수수료 확인.",
@@ -4392,5 +5367,25 @@
     "Emergency"
    ]
   }
- ]
+ ],
+ "mart_name": "Continente",
+ "bigmac": {
+  "local": 5.65,
+  "krw": 8150
+ },
+ "math_tip": [
+  "유로 × 1,450원이 대략 원화 (10€ = 약 14,500원)",
+  "Euro × 1,450 (€10 ≈ ₩14,500)."
+ ],
+ "tax_tip": {
+  "vat": 13,
+  "svc": 0,
+  "tip_pct": 0,
+  "inc": true,
+  "plus_plus": false,
+  "note": [
+   "식음료·마트는 부가세 포함가 표기 흔하며, 식당에서 올리브·빵·전채(couvert)를 내놓으면 별도 청구될 수 있음",
+   "Food and mart prices usually include VAT; restaurants may charge for couvert (bread and olives brought to the table)."
+  ]
+ }
 }

@@ -16,9 +16,9 @@
    "sym": "₩",
    "base": {
     "taxi": 4800,
-    "coffee": 5381,
     "meal": 12000,
-    "transfer": 70000
+    "transfer": 70000,
+    "bigmac": 5700
    },
    "src": "Numbeo 2026.11·서울시"
   },
@@ -37,9 +37,9 @@
    "sym": "$",
    "base": {
     "taxi": 3,
-    "coffee": 6.74,
     "meal": 30,
-    "transfer": 70
+    "transfer": 70,
+    "bigmac": 6.22
    },
    "src": "Numbeo 2026.11·NYC TLC"
   },
@@ -58,8 +58,8 @@
    "sym": "¥",
    "base": {
     "taxi": 500,
-    "coffee": 464,
-    "meal": 1000
+    "meal": 1000,
+    "bigmac": 500
    },
    "src": "국토교통성·Numbeo"
   },
@@ -78,8 +78,8 @@
    "sym": "¥",
    "base": {
     "taxi": 13,
-    "coffee": 30,
-    "meal": 35
+    "meal": 35,
+    "bigmac": 26
    },
    "src": "Numbeo 2026.11"
   },
@@ -98,8 +98,8 @@
    "sym": "NT$",
    "base": {
     "taxi": 85,
-    "coffee": 104,
-    "meal": 150
+    "meal": 150,
+    "bigmac": 78
    },
    "src": "Numbeo 2026.11"
   },
@@ -118,8 +118,8 @@
    "sym": "HK$",
    "base": {
     "taxi": 29,
-    "coffee": 38,
-    "meal": 75
+    "meal": 75,
+    "bigmac": 24
    },
    "src": "Numbeo 2026.11"
   },
@@ -138,8 +138,8 @@
    "sym": "฿",
    "base": {
     "taxi": 35,
-    "coffee": 70,
-    "meal": 70
+    "meal": 70,
+    "bigmac": 135
    },
    "src": "AOT·Numbeo"
   },
@@ -158,8 +158,8 @@
    "sym": "₫",
    "base": {
     "taxi": 15000,
-    "coffee": 49700,
-    "meal": 52500
+    "meal": 52500,
+    "bigmac": 76000
    },
    "src": "Numbeo 2026.11"
   },
@@ -178,8 +178,8 @@
    "sym": "Rp",
    "base": {
     "taxi": 8000,
-    "coffee": 30000,
-    "meal": 45000
+    "meal": 45000,
+    "bigmac": 43000
    },
    "src": "Numbeo 2026.11"
   },
@@ -198,8 +198,8 @@
    "sym": "₱",
    "base": {
     "taxi": 45,
-    "coffee": 150,
-    "meal": 250
+    "meal": 250,
+    "bigmac": 165
    },
    "src": "Numbeo 2026.11"
   },
@@ -218,8 +218,8 @@
    "sym": "RM",
    "base": {
     "taxi": 5,
-    "coffee": 11,
-    "meal": 15
+    "meal": 15,
+    "bigmac": 12.5
    },
    "src": "Numbeo 2026.11"
   },
@@ -238,8 +238,8 @@
    "sym": "S$",
    "base": {
     "taxi": 4.6,
-    "coffee": 6.75,
-    "meal": 15
+    "meal": 15,
+    "bigmac": 7.95
    },
    "src": "Numbeo 2026.11"
   },
@@ -258,8 +258,8 @@
    "sym": "₹",
    "base": {
     "taxi": 100,
-    "coffee": 180,
-    "meal": 300
+    "meal": 300,
+    "bigmac": 227
    },
    "src": "Numbeo 2026.11"
   },
@@ -278,9 +278,9 @@
    "sym": "Dh",
    "base": {
     "taxi": 5,
-    "coffee": 21.7,
     "meal": 47,
-    "transfer": 20
+    "transfer": 20,
+    "bigmac": 24
    },
    "src": "RTA·Numbeo"
   },
@@ -299,8 +299,8 @@
    "sym": "﷼",
    "base": {
     "taxi": 12,
-    "coffee": 16,
-    "meal": 30
+    "meal": 30,
+    "bigmac": 17
    },
    "src": "Numbeo 2026.11"
   },
@@ -319,8 +319,8 @@
    "sym": "₺",
    "base": {
     "taxi": 71.94,
-    "coffee": 95,
-    "meal": 450
+    "meal": 450,
+    "bigmac": 325
    },
    "src": "이스탄불시·Numbeo"
   },
@@ -339,8 +339,8 @@
    "sym": "E£",
    "base": {
     "taxi": 40,
-    "coffee": 70,
-    "meal": 250
+    "meal": 250,
+    "bigmac": 145
    },
    "src": "Numbeo 2026.11"
   },
@@ -359,8 +359,8 @@
    "sym": "DH",
    "base": {
     "taxi": 20,
-    "coffee": 20,
-    "meal": 60
+    "meal": 60,
+    "bigmac": 42
    },
    "src": "Numbeo 2026.11"
   },
@@ -379,8 +379,8 @@
    "sym": "Ft",
    "base": {
     "taxi": 1300,
-    "coffee": 800,
-    "meal": 3500
+    "meal": 3500,
+    "bigmac": 1660
    },
    "src": "KSH·Numbeo 2026.11"
   },
@@ -399,8 +399,8 @@
    "sym": "€",
    "base": {
     "taxi": 4.3,
-    "coffee": 3.8,
-    "meal": 15
+    "meal": 15,
+    "bigmac": 5.9
    },
    "src": "Numbeo 2026.11"
   },
@@ -419,9 +419,9 @@
    "sym": "€",
    "base": {
     "taxi": 4.48,
-    "coffee": 4.62,
     "meal": 17,
-    "transfer": 56
+    "transfer": 56,
+    "bigmac": 5.9
    },
    "src": "2026 파리 관보·Numbeo"
   },
@@ -440,8 +440,8 @@
    "sym": "€",
    "base": {
     "taxi": 3.5,
-    "coffee": 1.35,
-    "meal": 18
+    "meal": 18,
+    "bigmac": 6.56
    },
    "src": "로마시 요금·Numbeo"
   },
@@ -460,8 +460,8 @@
    "sym": "€",
    "base": {
     "taxi": 3,
-    "coffee": 2.3,
-    "meal": 15
+    "meal": 15,
+    "bigmac": 5.4
    },
    "src": "Numbeo 2026.11"
   },
@@ -480,8 +480,8 @@
    "sym": "€",
    "base": {
     "taxi": 3.5,
-    "coffee": 1.2,
-    "meal": 12
+    "meal": 12,
+    "bigmac": 5.65
    },
    "src": "Numbeo 2026.11"
   },
@@ -500,8 +500,8 @@
    "sym": "€",
    "base": {
     "taxi": 4.2,
-    "coffee": 3.9,
-    "meal": 18
+    "meal": 18,
+    "bigmac": 6.26
    },
    "src": "Numbeo 2026.11"
   },
@@ -520,8 +520,8 @@
    "sym": "Kč",
    "base": {
     "taxi": 40,
-    "coffee": 70,
-    "meal": 200
+    "meal": 200,
+    "bigmac": 115
    },
    "src": "Numbeo 2026.11"
   },
@@ -540,8 +540,8 @@
    "sym": "£",
    "base": {
     "taxi": 4.4,
-    "coffee": 4.22,
-    "meal": 20
+    "meal": 20,
+    "bigmac": 5.29
    },
    "src": "Numbeo 2026.11"
   },
@@ -560,8 +560,8 @@
    "sym": "Fr",
    "base": {
     "taxi": 7,
-    "coffee": 5.2,
-    "meal": 28
+    "meal": 28,
+    "bigmac": 7.5
    },
    "src": "Numbeo 2026.11"
   },
@@ -580,8 +580,8 @@
    "sym": "kr",
    "base": {
     "taxi": 60,
-    "coffee": 45,
-    "meal": 140
+    "meal": 140,
+    "bigmac": 65
    },
    "src": "Numbeo 2026.11"
   },
@@ -600,8 +600,8 @@
    "sym": "kr",
    "base": {
     "taxi": 90,
-    "coffee": 52,
-    "meal": 200
+    "meal": 200,
+    "bigmac": 75
    },
    "src": "Numbeo 2026.11"
   },
@@ -620,8 +620,8 @@
    "sym": "zł",
    "base": {
     "taxi": 8,
-    "coffee": 13,
-    "meal": 40
+    "meal": 40,
+    "bigmac": 20
    },
    "src": "Numbeo 2026.11"
   },
@@ -640,8 +640,8 @@
    "sym": "A$",
    "base": {
     "taxi": 5.17,
-    "coffee": 5.6,
-    "meal": 25
+    "meal": 25,
+    "bigmac": 7.2
    },
    "src": "Numbeo 2026.11"
   },
@@ -660,8 +660,8 @@
    "sym": "NZ$",
    "base": {
     "taxi": 4.5,
-    "coffee": 5.8,
-    "meal": 25
+    "meal": 25,
+    "bigmac": 7.6
    },
    "src": "Numbeo 2026.11"
   },
@@ -680,8 +680,8 @@
    "sym": "C$",
    "base": {
     "taxi": 4.25,
-    "coffee": 5.5,
-    "meal": 25
+    "meal": 25,
+    "bigmac": 6.9
    },
    "src": "Numbeo 2026.11"
   },
@@ -700,8 +700,8 @@
    "sym": "R$",
    "base": {
     "taxi": 6,
-    "coffee": 12,
-    "meal": 40
+    "meal": 40,
+    "bigmac": 26
    },
    "src": "Numbeo 2026.11"
   },
@@ -720,8 +720,8 @@
    "sym": "MX$",
    "base": {
     "taxi": 20,
-    "coffee": 50,
-    "meal": 180
+    "meal": 180,
+    "bigmac": 109
    },
    "src": "Numbeo 2026.11"
   }
@@ -868,21 +868,21 @@
   ],
   "japan": [
    {
-    "ko": "안 맵게",
-    "loc": "辛くしないでください",
-    "rom": "karaku shinaide kudasai",
-    "kr": "카라쿠 시나이데 쿠다사이",
-    "en": "Not spicy, please"
+    "ko": "덜 맵게 해 주세요",
+    "loc": "辛さ控えめでお願いします",
+    "rom": "karasa hikaeme de onegaishimasu",
+    "kr": "카라사 히카에메데 오네가이시마스",
+    "en": "Less spicy, please"
    },
    {
-    "ko": "고수 빼고",
+    "ko": "고수 빼 주세요",
     "loc": "パクチー抜きでお願いします",
     "rom": "pakuchii nuki de onegaishimasu",
     "kr": "파쿠치 누키데 오네가이시마스",
     "en": "No coriander, please"
    },
    {
-    "ko": "얼음 빼고",
+    "ko": "얼음 빼 주세요",
     "loc": "氷なしでお願いします",
     "rom": "koori nashi de onegaishimasu",
     "kr": "코오리 나시데 오네가이시마스",
@@ -896,7 +896,7 @@
     "en": "Water, please"
    },
    {
-    "ko": "계산서 주세요",
+    "ko": "계산할게요",
     "loc": "お会計お願いします",
     "rom": "okaikei onegaishimasu",
     "kr": "오카이케이 오네가이시마스",
@@ -910,25 +910,25 @@
     "en": "How much is this?"
    },
    {
-    "ko": "너무 비싸요, 좀 깎아 주세요",
-    "loc": "ちょっと高いです、もう少し安くできますか？",
-    "rom": "chotto takai desu, moo sukoshi yasuku dekimasu ka",
-    "kr": "춋토 타카이 데스, 모오 스코시 야스쿠 데키마스까",
-    "en": "A bit pricey, can it be a little cheaper?"
+    "ko": "면세 되나요?",
+    "loc": "免税できますか？",
+    "rom": "menzei dekimasu ka",
+    "kr": "멘제이 데키마스까",
+    "en": "Is tax-free available?"
    },
    {
-    "ko": "미터기 켜 주세요",
-    "loc": "メーターをつけてください",
-    "rom": "meetaa o tsukete kudasai",
-    "kr": "메에타아 오 츠케테 쿠다사이",
-    "en": "Please turn on the meter"
+    "ko": "남은 음식 포장해 주세요",
+    "loc": "持ち帰り用に包んでいただけますか？",
+    "rom": "mochikaeri-yoo ni tsutsunde itadakemasu ka",
+    "kr": "모치카에리요오니 츠츤데 이타다케마스까",
+    "en": "Can I get a takeaway pack?"
    },
    {
-    "ko": "여기 세워 주세요",
-    "loc": "ここで止めてください",
-    "rom": "koko de tomete kudasai",
-    "kr": "코코데 토메테 쿠다사이",
-    "en": "Please stop here"
+    "ko": "영수증 주세요",
+    "loc": "領収書をください",
+    "rom": "ryooshoosho o kudasai",
+    "kr": "료오슈우쇼 오 쿠다사이",
+    "en": "Receipt, please"
    },
    {
     "ko": "화장실 어디예요?",
@@ -1270,11 +1270,11 @@
     "en": "How much is this?"
    },
    {
-    "ko": "너무 비싸요, 좀 깎아 주세요",
-    "loc": "너무 비싸요, 좀 깎아 주세요",
-    "rom": "neomu bissayo, jom kkakka juseyo",
-    "kr": "너무 비싸요, 좀 깎아 주세요",
-    "en": "Too expensive, please give a discount"
+    "ko": "영수증 주세요",
+    "loc": "영수증 주세요",
+    "rom": "yeongsujeung juseyo",
+    "kr": "영수증 주세요",
+    "en": "Receipt, please"
    },
    {
     "ko": "미터기 켜 주세요",
@@ -1300,28 +1300,28 @@
   ],
   "spain": [
    {
-    "ko": "안 맵게",
+    "ko": "안 맵게 해 주세요",
     "loc": "Sin picante, por favor",
     "rom": "seen pee-KAN-teh",
     "kr": "신 피깐떼",
     "en": "Not spicy, please"
    },
    {
-    "ko": "고수 빼고",
-    "loc": "Sin cilantro, por favor",
-    "rom": "seen see-LAHN-tro",
-    "kr": "신 실란트로",
-    "en": "No coriander, please"
+    "ko": "서비스비(자릿세) 포함인가요?",
+    "loc": "¿Está incluido el servicio?",
+    "rom": "es-TAH in-kloo-EE-doh el ser-VEE-syoh",
+    "kr": "에스따 인클루이도 엘 세르비시오",
+    "en": "Is service charge included?"
    },
    {
-    "ko": "얼음 빼고",
+    "ko": "얼음 빼 주세요",
     "loc": "Sin hielo, por favor",
     "rom": "seen YEH-lo",
     "kr": "신 옐로",
     "en": "No ice, please"
    },
    {
-    "ko": "물 주세요",
+    "ko": "수돗물 주세요",
     "loc": "Agua del grifo, por favor",
     "rom": "AH-gwa del GREE-fo",
     "kr": "아과 델 그리포",
@@ -1342,11 +1342,11 @@
     "en": "How much is this?"
    },
    {
-    "ko": "너무 비싸요, 좀 깎아 주세요",
-    "loc": "Es muy caro, ¿me hace un descuento?",
-    "rom": "es MOOY KAH-roh, meh AH-seh oon des-KWEN-toh",
-    "kr": "에스 무이 까로, 메 아세 운 데스꾸엔또",
-    "en": "It's very expensive, can you give a discount?"
+    "ko": "유로(현지통화)로 결제할게요",
+    "loc": "En euros, por favor",
+    "rom": "en EH-oo-rohs por fah-VOR",
+    "kr": "엔 에우로스 포르 파보르",
+    "en": "In euros (local currency), please"
    },
    {
     "ko": "미터기 켜 주세요",
@@ -1372,28 +1372,28 @@
   ],
   "france": [
    {
-    "ko": "안 맵게",
+    "ko": "안 맵게 해 주세요",
     "loc": "Pas épicé, s'il vous plaît",
     "rom": "pah zay-pee-SAY",
     "kr": "빠 제피세",
     "en": "Not spicy, please"
    },
    {
-    "ko": "고수 빼고",
-    "loc": "Sans coriandre, s'il vous plaît",
-    "rom": "sahn koh-ryahn-DR",
-    "kr": "쌍 코리앙드",
-    "en": "No coriander, please"
+    "ko": "서비스비 포함인가요?",
+    "loc": "Service compris ?",
+    "rom": "ser-VEES kohn-PREE",
+    "kr": "세르비스 콩프리",
+    "en": "Is service included?"
    },
    {
-    "ko": "얼음 빼고",
+    "ko": "얼음 빼 주세요",
     "loc": "Sans glaçons, s'il vous plaît",
     "rom": "sahn glah-SON",
     "kr": "쌍 글라송",
     "en": "No ice, please"
    },
    {
-    "ko": "물 주세요",
+    "ko": "수돗물(카라프) 주세요",
     "loc": "Une carafe d'eau, s'il vous plaît",
     "rom": "ewn kah-RAF doh",
     "kr": "윈 카라프 도",
@@ -1414,11 +1414,11 @@
     "en": "How much is this?"
    },
    {
-    "ko": "너무 비싸요, 좀 깎아 주세요",
-    "loc": "C'est trop cher, vous pouvez faire un geste ?",
-    "rom": "seh troh SHAIR, voo poo-VAY fair ewn ZHEST",
-    "kr": "세 뜨로 쉐르, 부 푸베 페르 윈 줴스트",
-    "en": "Too expensive, can you do a little better?"
+    "ko": "유로(현지통화)로 결제할게요",
+    "loc": "En euros, s'il vous plaît",
+    "rom": "ahn er-OH seel voo PLEH",
+    "kr": "앙 네로 실 부 플레",
+    "en": "In euros (local currency), please"
    },
    {
     "ko": "미터기 켜 주세요",
@@ -1444,28 +1444,28 @@
   ],
   "italy": [
    {
-    "ko": "안 맵게",
+    "ko": "안 맵게 해 주세요",
     "loc": "Non piccante, per favore",
     "rom": "non peek-KAHN-teh",
     "kr": "논 피깐떼",
     "en": "Not spicy, please"
    },
    {
-    "ko": "고수 빼고",
-    "loc": "Senza coriandolo, per favore",
-    "rom": "SEN-tsah koh-ryan-DOH-loh",
-    "kr": "센차 코리안돌로",
-    "en": "No coriander, please"
+    "ko": "자릿세(코페르토) 붙나요?",
+    "loc": "Il coperto è incluso?",
+    "rom": "eel koh-PER-toh eh in-KLOO-zoh",
+    "kr": "일 꼬뻬르또 에 인꿀루조",
+    "en": "Is coperto (cover charge) included?"
    },
    {
-    "ko": "얼음 빼고",
+    "ko": "얼음 빼 주세요",
     "loc": "Senza ghiaccio, per favore",
     "rom": "SEN-tsah GYAH-choh",
     "kr": "센차 기아초",
     "en": "No ice, please"
    },
    {
-    "ko": "물 주세요",
+    "ko": "수돗물 주세요",
     "loc": "Acqua del rubinetto, per favore",
     "rom": "AHK-wah del roo-bee-NET-toh",
     "kr": "아쿠아 델 루비네또",
@@ -1486,11 +1486,11 @@
     "en": "How much is this?"
    },
    {
-    "ko": "너무 비싸요, 좀 깎아 주세요",
-    "loc": "È troppo caro, mi fa uno sconto?",
-    "rom": "eh TROP-poh KAH-roh, mee fah OO-noh SKON-toh",
-    "kr": "에 뜨로뽀 까로, 미 파 우노 스콘또",
-    "en": "Too expensive, can you give a discount?"
+    "ko": "유로(현지통화)로 결제할게요",
+    "loc": "In euro, per favore",
+    "rom": "een EH-oo-roh per fah-VOH-reh",
+    "kr": "인 에우로 페르 파보레",
+    "en": "In euros (local currency), please"
    },
    {
     "ko": "미터기 켜 주세요",
@@ -1516,28 +1516,28 @@
   ],
   "portugal": [
    {
-    "ko": "안 맵게",
+    "ko": "안 맵게 해 주세요",
     "loc": "Não picante, por favor",
     "rom": "nown pee-KAHN-tuh",
     "kr": "나운 피깐트",
     "en": "Not spicy, please"
    },
    {
-    "ko": "고수 빼고",
-    "loc": "Sem coentros, por favor",
-    "rom": "seng KWEN-troosh",
-    "kr": "셍 쿠엔트루쉬",
-    "en": "No coriander, please"
+    "ko": "서비스비 포함인가요?",
+    "loc": "O serviço está incluído?",
+    "rom": "oo ser-VEE-soo es-TAH in-kloo-EE-doh",
+    "kr": "우 세르비스 에스따 인클루이두",
+    "en": "Is service included?"
    },
    {
-    "ko": "얼음 빼고",
+    "ko": "얼음 빼 주세요",
     "loc": "Sem gelo, por favor",
     "rom": "seng ZHEH-loo",
     "kr": "셍 젤루",
     "en": "No ice, please"
    },
    {
-    "ko": "물 주세요",
+    "ko": "수돗물 주세요",
     "loc": "Água da torneira, por favor",
     "rom": "AH-gwah dah tor-NAY-rah",
     "kr": "아구아 다 토르네이라",
@@ -1558,11 +1558,11 @@
     "en": "How much is this?"
    },
    {
-    "ko": "너무 비싸요, 좀 깎아 주세요",
-    "loc": "É muito caro, faz desconto?",
-    "rom": "eh MWEN-too KAH-roo, fahzh desh-KON-too",
-    "kr": "에 무인투 까루, 파즈 데쉬콘투",
-    "en": "Very expensive, any discount?"
+    "ko": "유로(현지통화)로 결제할게요",
+    "loc": "Em euros, por favor",
+    "rom": "eng EH-oo-roosh poor fah-VOR",
+    "kr": "엥 에우루쉬 푸르 파보르",
+    "en": "In euros (local currency), please"
    },
    {
     "ko": "미터기 켜 주세요",
@@ -1595,11 +1595,11 @@
     "en": "Not spicy, please"
    },
    {
-    "ko": "고수 빼고",
-    "loc": "Bez koriandru, prosím",
-    "rom": "bez ko-ree-AN-droo PRO-seem",
-    "kr": "베즈 코리안드루 프로심",
-    "en": "No coriander, please"
+    "ko": "서비스비 포함인가요?",
+    "loc": "Je servis v ceně?",
+    "rom": "ye SER-vis f TSE-nye",
+    "kr": "예 세르비스 프 체녜",
+    "en": "Is service included?"
    },
    {
     "ko": "얼음 빼고",
@@ -1667,11 +1667,11 @@
     "en": "Not spicy, please"
    },
    {
-    "ko": "고수 빼고",
-    "loc": "Koriander nélkül",
-    "rom": "KO-ree-an-der NEL-kool",
-    "kr": "코리안데르 넬퀼",
-    "en": "No coriander, please"
+    "ko": "서비스비 포함인가요?",
+    "loc": "A szervizdíj benne van?",
+    "rom": "ah SER-viz-deey BEN-neh von",
+    "kr": "아 세르비즈디이 벤네 반",
+    "en": "Is service charge included?"
    },
    {
     "ko": "얼음 빼고",
@@ -2099,11 +2099,11 @@
     "en": "Not spicy, please"
    },
    {
-    "ko": "고수 빼고",
-    "loc": "Zonder koriander, alstublieft",
-    "rom": "ZON-der ko-ree-AN-der ahl-stoo-BLEEFT",
-    "kr": "존더 코리안데르 알스투블리프트",
-    "en": "No coriander, please"
+    "ko": "서비스비 포함인가요?",
+    "loc": "Is de service inbegrepen?",
+    "rom": "is duh ser-VEE-suh IN-buh-gray-puh",
+    "kr": "이스 더 세르비스 인버그레펜",
+    "en": "Is service included?"
    },
    {
     "ko": "얼음 빼고",
@@ -2171,11 +2171,11 @@
     "en": "Not spicy, please"
    },
    {
-    "ko": "고수 빼고",
-    "loc": "No coriander, please",
-    "rom": "no ko-ree-AN-der",
-    "kr": "노 코리앤더",
-    "en": "No coriander, please"
+    "ko": "서비스차지 붙어 있나요?",
+    "loc": "Is service charge included?",
+    "rom": "is SER-viss charj in-KLOO-did",
+    "kr": "이즈 서비스 차지 인클루디드",
+    "en": "Is service charge included?"
    },
    {
     "ko": "얼음 빼고",

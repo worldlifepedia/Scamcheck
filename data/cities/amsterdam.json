@@ -154,6 +154,34 @@
      "유로 결제",
      "Choose euros"
     ]
+   },
+   {
+    "t": [
+     "안네 프랑크·미술관 위조/리셀 표",
+     "Fake or marked-up museum tickets"
+    ],
+    "h": [
+     "매진된 안네 프랑크 하우스나 미술관 티켓을 비공식 사이트에서 몇 배 가격으로 판다",
+     "Third-party sites resell sold-out Anne Frank House or museum tickets at huge markups"
+    ],
+    "f": [
+     "공식 홈페이지 시간 지정 예매만 이용",
+     "Book strictly via official timed slots"
+    ]
+   },
+   {
+    "t": [
+     "현금 거절 매장 미확인",
+     "Card-only checkout surprise"
+    ],
+    "h": [
+     "일부 카페·슈퍼·자판기가 현금을 받지 않아 결제에 당황하게 된다",
+     "Some cafes, shops and machines are card-only"
+    ],
+    "f": [
+     "비접촉 카드·애플페이/구글페이 준비",
+     "Keep contactless card or mobile pay ready"
+    ]
    }
   ],
   "risk": "높음",
@@ -256,8 +284,8 @@
     "Check the meter"
    ],
    "tp": [
-    "기차 €6, 15분",
-    "Train €6, 15 min"
+    "기차 €6.60, 약 17분",
+    "Train €6.60, ~17 min"
    ],
    "si": 0,
    "top": 1,
@@ -272,6 +300,42 @@
     "정액 €100",
     "Flat €100"
    ]
+  },
+  {
+   "id": "amsterdam-daypass",
+   "c": "taxi",
+   "ic": "ticket",
+   "n": [
+    "교통 1일권",
+    "Transit day pass"
+   ],
+   "s": [
+    "1일 무제한",
+    "Unlimited 1 day"
+   ],
+   "f": [
+    9,
+    21
+   ],
+   "cau": 25,
+   "rip": 32,
+   "tg": [
+    "3회 이상이면 이득",
+    "Worth it at 3+ rides"
+   ],
+   "tp": [
+    "1일 3회 이상 타면 이득.",
+    "Buy it if you ride three times or more."
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 0,
+   "wt": [
+    "스키폴→중앙역 기차 6.6유로(17분). GVB 1일권 9유로, 3일 21유로. 시내는 자전거가 가장 빠릅니다.",
+    "Schiphol to Centraal by train is €6.6 (17 min). GVB day pass €9, three days €21 — a bike is fastest in town."
+   ],
+   "std": 1,
+   "ph": []
   },
   {
    "id": "amsterdam-app5",
@@ -348,74 +412,6 @@
    "std": 1
   },
   {
-   "id": "amsterdam-daypass",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "교통 1일권",
-    "Transit day pass"
-   ],
-   "s": [
-    "1일 무제한",
-    "Unlimited 1 day"
-   ],
-   "f": [
-    9,
-    20
-   ],
-   "cau": 30.0,
-   "rip": 38.0,
-   "tg": [
-    "3회 이상이면 이득",
-    "Worth it at 3+ rides"
-   ],
-   "tp": [
-    "1일 3회 이상 타면 이득.",
-    "Buy it if you ride three times or more."
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "스키폴→중앙역 기차 6.6유로(17분). GVB 1일권 9유로, 3일 21유로. 시내는 자전거가 가장 빠릅니다.",
-    "Schiphol to Centraal by train is €6.6 (17 min). GVB day pass €9, three days €21 — a bike is fastest in town."
-   ],
-   "std": 1,
-   "ph": []
-  },
-  {
-   "id": "amsterdam-c050",
-   "c": "taxi",
-   "ic": "bike",
-   "n": [
-    "바이크 렌탈 1일",
-    "Bike rental"
-   ],
-   "s": [
-    "대중교통",
-    "Public transport"
-   ],
-   "f": [
-    12.0,
-    20.0
-   ],
-   "cau": 31.0,
-   "rip": 46.0,
-   "tg": [
-    "1일",
-    "Per day"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "ng": 0,
-   "fixed": 0,
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "amsterdam-short2",
    "c": "taxi",
    "ic": "taxi",
@@ -448,39 +444,6 @@
    "ng": 0,
    "fixed": 0,
    "std": 1
-  },
-  {
-   "id": "amsterdam-c072",
-   "c": "taxi",
-   "ic": "taxi",
-   "n": [
-    "워터피츠",
-    "Waterfiets"
-   ],
-   "s": [
-    "대중교통",
-    "Public transport"
-   ],
-   "f": [
-    8.0,
-    12.0
-   ],
-   "cau": 18.5,
-   "rip": 27.5,
-   "tg": [
-    "1시간",
-    "1 hour"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "im": "water",
-   "ng": 0,
-   "fixed": 0,
-   "v5": 1,
-   "ph": []
   },
   {
    "id": "amsterdam-airbus",
@@ -521,7 +484,7 @@
   {
    "id": "amsterdam-ams-gvb",
    "c": "taxi",
-   "ic": "taxi",
+   "ic": "ticket",
    "n": [
     "GVB 24시간권",
     "GVB 24-hour pass"
@@ -554,7 +517,7 @@
   {
    "id": "amsterdam-c013",
    "c": "taxi",
-   "ic": "taxi",
+   "ic": "ticket",
    "n": [
     "OV 칩카르트",
     "OV-chipkaart"
@@ -621,43 +584,6 @@
    "ph": []
   },
   {
-   "id": "amsterdam-c053",
-   "c": "taxi",
-   "ic": "train",
-   "n": [
-    "공항 기차",
-    "Schiphol train"
-   ],
-   "s": [
-    "공항",
-    "Airport"
-   ],
-   "f": [
-    5.5,
-    6.5
-   ],
-   "cau": 10.0,
-   "rip": 15.0,
-   "tg": [
-    "1회",
-    "One ride"
-   ],
-   "tp": [
-    "공식 요금·앱 견적 기준",
-    "Official fare or app quote"
-   ],
-   "si": 0,
-   "im": "tea",
-   "ng": 0,
-   "fixed": 0,
-   "wt": [
-    "스키폴→중앙역 기차 6.6유로(17분). GVB 1일권 9유로, 3일 21유로. 시내는 자전거가 가장 빠릅니다.",
-    "Schiphol to Centraal by train is €6.6 (17 min). GVB day pass €9, three days €21 — a bike is fastest in town."
-   ],
-   "v5": 1,
-   "ph": []
-  },
-  {
    "id": "amsterdam-transit",
    "c": "taxi",
    "ic": "train",
@@ -696,7 +622,7 @@
   {
    "id": "amsterdam-c051",
    "c": "taxi",
-   "ic": "taxi",
+   "ic": "ticket",
    "n": [
     "GVB 1시간",
     "GVB 1-hour ticket"
@@ -706,11 +632,11 @@
     "Public transport"
    ],
    "f": [
-    3.0,
-    3.5
+    3.4,
+    4.0
    ],
-   "cau": 5.5,
-   "rip": 8.0,
+   "cau": 6.5,
+   "rip": 8.5,
    "tg": [
     "1회",
     "One ride"
@@ -2111,6 +2037,40 @@
    "ph": []
   },
   {
+   "id": "amsterdam-friet-sauce",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "네덜란드 감자튀김(프리트)",
+    "Dutch fries (patat/friet)"
+   ],
+   "s": [
+    "스낵바 · 1컵/콘",
+    "Snack bar · 1 serving"
+   ],
+   "f": [
+    3.5,
+    5.5
+   ],
+   "cau": 8.0,
+   "rip": 11.0,
+   "tg": [
+    "소스 추가 확인",
+    "Check sauce add-on"
+   ],
+   "tp": [
+    "마요·오를로그 소스 별도인 곳 확인",
+    "Mayo or oorlog sauce is often extra"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "ph": [
+    "howmuch"
+   ]
+  },
+  {
    "id": "amsterdam-ams-brown",
    "c": "dining",
    "ic": "beer",
@@ -2297,6 +2257,40 @@
    ],
    "v4": 1,
    "ph": []
+  },
+  {
+   "id": "amsterdam-stroopwafel-market",
+   "c": "dining",
+   "ic": "food",
+   "n": [
+    "스트룹와플 · 관광지 매장",
+    "Stroopwafel · tourist shops"
+   ],
+   "s": [
+    "알버트 카위프 시장",
+    "Albert Cuyp market"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "cau": 8.0,
+   "rip": 12.0,
+   "tg": [
+    "시장 기준",
+    "Market price"
+   ],
+   "tp": [
+    "Damrak 관광 매장은 2~3배 가격",
+    "Damrak tourist shops charge 2–3×"
+   ],
+   "si": 0,
+   "vl": "street",
+   "ng": 1,
+   "fixed": 0,
+   "ph": [
+    "howmuch"
+   ]
   },
   {
    "id": "amsterdam-tshirt",
@@ -3756,16 +3750,47 @@
    "ph": []
   },
   {
-   "id": "amsterdam-ams-bike",
+   "id": "amsterdam-gvb-3day",
    "c": "ticket",
    "ic": "ticket",
+   "n": [
+    "GVB 72시간 교통권",
+    "GVB 3-day pass"
+   ],
+   "s": [
+    "1인 · 3일",
+    "Per person · 3 days"
+   ],
+   "f": [
+    21.0,
+    21.0
+   ],
+   "cau": 21.0,
+   "rip": 21.0,
+   "tg": [
+    "정가 €21",
+    "€21 fixed"
+   ],
+   "tp": [
+    "트램·버스·지하철·일부 페리 이용",
+    "Covers trams, buses, metro and ferries"
+   ],
+   "si": 0,
+   "ng": 0,
+   "fixed": 1,
+   "ph": []
+  },
+  {
+   "id": "amsterdam-ams-bike",
+   "c": "ticket",
+   "ic": "bike",
    "n": [
     "자전거 대여 1일",
     "Bike rental, 1 day"
    ],
    "s": [
-    "1일",
-    "Per day"
+    "대여 · 1일",
+    "Rental · 1 day"
    ],
    "f": [
     12.0,
@@ -3975,6 +4000,1068 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "amsterdam-m26",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "와인/전통주 1병",
+    "Wine or local spirit bottle"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    4.5,
+    14
+   ],
+   "cau": 17.5,
+   "rip": 23,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "wine"
+  },
+  {
+   "id": "amsterdam-m02",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "소고기 500g",
+    "Beef 500g"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    7.5,
+    13.5
+   ],
+   "cau": 16.5,
+   "rip": 21.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m28",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "선물용 커피/차",
+    "Gift coffee or tea"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    4.5,
+    12
+   ],
+   "cau": 15,
+   "rip": 19.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "tea"
+  },
+  {
+   "id": "amsterdam-m04",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "연어/생선 필렛 300g",
+    "Salmon or fish fillet 300g"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    6.5,
+    11
+   ],
+   "cau": 13.5,
+   "rip": 17.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m30",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "식용유 1L",
+    "Cooking oil 1L"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    2.5,
+    8.5
+   ],
+   "cau": 10.5,
+   "rip": 14,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m03",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "닭고기 500g",
+    "Chicken 500g"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    4.8,
+    8
+   ],
+   "cau": 10,
+   "rip": 13,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m01",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "돼지고기 500g",
+    "Pork 500g"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    4.2,
+    6.8
+   ],
+   "cau": 8.5,
+   "rip": 11,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m34",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "세탁세제 1L",
+    "Laundry detergent 1L"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    3.2,
+    6.8
+   ],
+   "cau": 8.5,
+   "rip": 11,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m21",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "쌀 2kg",
+    "Rice 2kg"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    3.2,
+    5.8
+   ],
+   "cau": 7.2,
+   "rip": 9.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m35",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "휴지 6~12롤",
+    "Toilet paper 6-12 rolls"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    2.8,
+    5.8
+   ],
+   "cau": 7.2,
+   "rip": 9.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m05",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "햄/소시지 1팩",
+    "Ham or sausage pack"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    2.5,
+    4.8
+   ],
+   "cau": 6,
+   "rip": 8,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "ham"
+  },
+  {
+   "id": "amsterdam-m09",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "치즈 200g",
+    "Cheese 200g"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "cau": 5.6,
+   "rip": 7.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "cheese"
+  },
+  {
+   "id": "amsterdam-m06",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "계란 10~12알",
+    "Eggs 10-12 pack"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    2.6,
+    4.2
+   ],
+   "cau": 5.2,
+   "rip": 6.8,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m20",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "깎은 과일 1팩",
+    "Cut fruit pack"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    2.5,
+    4.2
+   ],
+   "cau": 5.2,
+   "rip": 6.8,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "fruitmarket"
+  },
+  {
+   "id": "amsterdam-m13",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "토마토 1kg",
+    "Tomato 1kg"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    2.2,
+    3.8
+   ],
+   "cau": 4.8,
+   "rip": 6.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m18",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "사과 1kg",
+    "Apple 1kg"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    2,
+    3.6
+   ],
+   "cau": 4.5,
+   "rip": 5.8,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "apple"
+  },
+  {
+   "id": "amsterdam-m33",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "생수 1.5L×6팩",
+    "Bottled water 1.5L×6"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    1.8,
+    3.6
+   ],
+   "cau": 4.5,
+   "rip": 6,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "water"
+  },
+  {
+   "id": "amsterdam-m08",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "버터 200g",
+    "Butter 200g"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    2,
+    3.4
+   ],
+   "cau": 4.2,
+   "rip": 5.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m29",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "컵라면/간편식",
+    "Cup noodles or instant meal"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    1.5,
+    3.4
+   ],
+   "cau": 4.2,
+   "rip": 5.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "instant"
+  },
+  {
+   "id": "amsterdam-m19",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "오렌지 1kg",
+    "Orange 1kg"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    1.8,
+    3.2
+   ],
+   "cau": 4,
+   "rip": 5.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "orange"
+  },
+  {
+   "id": "amsterdam-m27",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "인기 현지 과자",
+    "Popular local snack"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    1.5,
+    3.2
+   ],
+   "cau": 4,
+   "rip": 5.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "snack"
+  },
+  {
+   "id": "amsterdam-m17",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "바나나 1kg",
+    "Banana 1kg"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    1.6,
+    2.6
+   ],
+   "cau": 3.2,
+   "rip": 4.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "banana"
+  },
+  {
+   "id": "amsterdam-m22",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "식빵 1봉",
+    "Sliced bread loaf"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    1.4,
+    2.6
+   ],
+   "cau": 3.2,
+   "rip": 4.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m12",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "감자 1kg",
+    "Potato 1kg"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    1.4,
+    2.5
+   ],
+   "cau": 3.2,
+   "rip": 4.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m14",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "마늘 200g",
+    "Garlic 200g"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    1.3,
+    2.5
+   ],
+   "cau": 3.2,
+   "rip": 4.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m10",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "요거트 400g",
+    "Yogurt 400g"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    1.3,
+    2.4
+   ],
+   "cau": 3,
+   "rip": 4,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m16",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양상추/배추 1포기",
+    "Lettuce or cabbage head"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    1.2,
+    2.4
+   ],
+   "cau": 3,
+   "rip": 4,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m11",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양파 1kg",
+    "Onion 1kg"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    1.2,
+    2.2
+   ],
+   "cau": 2.8,
+   "rip": 3.6,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m15",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "당근 1kg",
+    "Carrot 1kg"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    1.2,
+    2.2
+   ],
+   "cau": 2.8,
+   "rip": 3.6,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m23",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "파스타면 500g",
+    "Pasta 500g"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    1,
+    2.2
+   ],
+   "cau": 2.8,
+   "rip": 3.6,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m32",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "설탕 1kg",
+    "Sugar 1kg"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    1.3,
+    2.2
+   ],
+   "cau": 2.8,
+   "rip": 3.6,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m25",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "현지 캔맥주 1캔",
+    "Local canned beer"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    1.1,
+    2.1
+   ],
+   "cau": 2.6,
+   "rip": 3.5,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "beer"
+  },
+  {
+   "id": "amsterdam-m07",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "우유 1L",
+    "Milk 1L"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    1.2,
+    1.9
+   ],
+   "cau": 2.4,
+   "rip": 3.2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m24",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "밀가루 1kg",
+    "Wheat flour 1kg"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    1,
+    1.8
+   ],
+   "cau": 2.3,
+   "rip": 3,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "amsterdam-m31",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "소금 500g",
+    "Salt 500g"
+   ],
+   "s": [
+    "Albert Heijn 기준",
+    "At Albert Heijn"
+   ],
+   "f": [
+    0.5,
+    1.2
+   ],
+   "cau": 1.5,
+   "rip": 2,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert Heijn 매장·온라인 기준",
+    "Albert Heijn retail"
+   ],
+   "fixed": 1,
+   "ng": 0
   }
  ],
  "tips": {
@@ -4249,5 +5336,25 @@
     "Emergency"
    ]
   }
- ]
+ ],
+ "mart_name": "Albert Heijn",
+ "bigmac": {
+  "local": 6.26,
+  "krw": 9030
+ },
+ "math_tip": [
+  "유로 × 1,450원이 대략 원화 (10€ = 약 14,500원)",
+  "Euro × 1,450 (€10 ≈ ₩14,500)."
+ ],
+ "tax_tip": {
+  "vat": 9,
+  "svc": 0,
+  "tip_pct": 0,
+  "inc": true,
+  "plus_plus": false,
+  "note": [
+   "식음료(9% 감면세율)·마트는 부가세 포함가 표기, 팁은 의무 아님(반올림·소액 정도)",
+   "Food (9% reduced rate) and mart prices include VAT; tipping is optional — round up or leave a small amount."
+  ]
+ }
 }

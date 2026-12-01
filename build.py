@@ -14,13 +14,14 @@ except Exception as _e:  # pragma: no cover
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
-CATS = ["taxi", "fruit", "dining", "gift", "ticket"]
+CATS = ["taxi", "fruit", "dining", "gift", "ticket", "mart"]
 CAT_LABEL = {
     "taxi": ["🚕 택시·교통", "🚕 Transport"],
     "fruit": ["🥭 과일·시장", "🥭 Fruit & produce"],
     "dining": ["🍜 먹거리·식당", "🍜 Food & dining"],
     "gift": ["🎁 특산품·기념품", "🎁 Souvenirs"],
     "ticket": ["🎟️ 마사지·티켓", "🎟️ Tickets & services"],
+    "mart": ["🏪 마트·편의점", "🏪 Mart & stores"],
 }
 LANGS = ["ko", "en"]
 LOCALE = {"ko": "ko_KR", "en": "en_US"}
@@ -291,6 +292,10 @@ def img_for(it):
     """
     if it.get("im"):
         return it["im"]
+    # A supermarket row shows the packaged product or nothing: a name match here used
+    # to put a grilled-beef photo on raw beef, so mart rows only use the curated key.
+    if it.get("c") == "mart":
+        return ""
     txt = (it["n"][0] + " " + it["n"][1]).lower()
     for pat, key in (BEER_IMG, WINE_IMG):
         if re.search(pat, txt):
@@ -320,6 +325,8 @@ def icon_for(it):
     """Type icon used when the item has no photo of its own."""
     txt = (it["n"][0] + " " + it["n"][1]).lower()
     cat = it["c"]
+    if cat == "mart":
+        return "market"
     if cat == "taxi":
         if re.search(r"페리|ferry|보트|boat|크루즈|cruise|유람선|수상택시|water taxi|아브라|abra|갠트|gondola", txt): return "boat"
         if re.search(r"바이크|bike|자전거|bicycle|오토바이|스쿠터|scooter", txt): return "bike"
@@ -478,8 +485,7 @@ def merge_expand(c, rows):
 def metrics_of(c):
     """Three labelled reference prices per city — the real route, never a blended guess."""
     want = [
-            ("meal", "-meal", ("한 끼 식사", "One meal"), (r"로컬 한 끼|local meal",)),
-            ("coffee", "-coffee", ("커피 한 잔", "Coffee"), (r"아메리카노|americano",))]
+            ("meal", "-meal", ("한 끼 식사", "One meal"), (r"로컬 한 끼|local meal",))]
     out = []
     h = hero_of(c)
     t = h["n"][0]
@@ -501,6 +507,11 @@ def metrics_of(c):
         if not it:
             continue
         out.append({"k": key, "n": list(label), "f": it["f"]})
+    # v8.0: the third card is a Big Mac, not a coffee — one item every city sells at a
+    # posted price, so the number is comparable across the list and the home baseline.
+    bm = c.get("bigmac") or {}
+    if bm.get("local"):
+        out.append({"k": "bigmac", "n": ["빅맥", "Big Mac"], "f": [bm["local"], bm["local"]]})
     return out
 
 
@@ -602,7 +613,7 @@ def canon_name(n):
 
 QUAL = re.compile(r"(1인분|1인|1개|2인|60분|1시간|30분|500g|200g|100g|1kg|1병|1잔|1장|1세트|1팩|1통|1봉|관광지|현지가|정찰제|기념품|메뉴판|· 관광지)")
 KEEP_APART = [("택시", ""), ("발마사지", "마사지"), ("48시간", "72시간"), ("24시간", "48시간"), ("24시간", "72시간"), ("앱", "택시"), ("쌀국수 보", "쌀국수 가"), ("미고렝", "바미"),
-              ("칙킨", "사테"), ("슬링", "키트"), ("갈비", "닭갈비"), ("가든스", "온실"), ("택시", "버스")]
+              ("칙킨", "사테"), ("슬링", "키트"), ("갈비", "닭갈비"), ("가든스", "온실"), ("택시", "버스"), ("관광", "")]
 
 
 def _core(name):
@@ -635,6 +646,11 @@ def cleanup(c):
                 it["n"][0] = v
         name = it["n"][0] + " " + it["n"][1]
         if BANNED_ITEM.search(name) or DROP_NAME.search(it["n"][0]) or DROP_NAME.search(it["n"][1]):
+            continue
+        # A mart row is the supermarket price of a product the market list may also
+        # carry (치즈 200g vs 체다 치즈 200g). Both are useful; never fuzzy-drop it.
+        if it["c"] == "mart":
+            out.append(it)
             continue
         key = canon_name(it["n"][0])
         if key and key in seen:
@@ -849,7 +865,7 @@ def ref_range(it, c, lang=0):
 UNIT_RE = re.compile(r"(\d+(?:\.\d+)?\s?(?:kg|g|ml|L|l|개|장|병|잔|인분|인|명|팩|봉|미|입|벌|세트|송이|통|컵|회|일|시간|분|km|마리|꼬치|관|정|캔|접시|그릇|판|대|척))")
 UNIT_BAD = re.compile(r"현지가|정찰|기념품 기본|점심 기준|카페 기준|흥정|미터|교통카드|정가|앱|타기 전|가격표|공식|무시|정식|전액|총액|^편도$|^왕복$|^카드$|\d+\s*[~–—-]\s*\d+|Fixed|Local price|Negotiable|Meter|Official|App price|As listed|Menu price", re.I)
 CAT_UNIT = {"taxi": ["편도", "One way"], "fruit": ["1개", "Each"], "dining": ["1인분", "Per person"],
-            "gift": ["1개", "Each"], "ticket": ["1인", "Per person"]}
+            "gift": ["1개", "Each"], "ticket": ["1인", "Per person"], "mart": ["1개", "Each"]}
 
 
 

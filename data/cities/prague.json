@@ -3808,6 +3808,1068 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "prague-m26",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "와인/전통주 1병",
+    "Wine or local spirit bottle"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    90,
+    290
+   ],
+   "cau": 360,
+   "rip": 470,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "wine"
+  },
+  {
+   "id": "prague-m02",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "소고기 500g",
+    "Beef 500g"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    135,
+    230
+   ],
+   "cau": 280,
+   "rip": 365,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m28",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "선물용 커피/차",
+    "Gift coffee or tea"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    80,
+    220
+   ],
+   "cau": 275,
+   "rip": 355,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "tea"
+  },
+  {
+   "id": "prague-m04",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "연어/생선 필렛 300g",
+    "Salmon or fish fillet 300g"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    120,
+    210
+   ],
+   "cau": 260,
+   "rip": 340,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m34",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "세탁세제 1L",
+    "Laundry detergent 1L"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    65,
+    130
+   ],
+   "cau": 160,
+   "rip": 210,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m30",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "식용유 1L",
+    "Cooking oil 1L"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    40,
+    120
+   ],
+   "cau": 150,
+   "rip": 195,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m03",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "닭고기 500g",
+    "Chicken 500g"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    65,
+    110
+   ],
+   "cau": 135,
+   "rip": 175,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m35",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "휴지 6~12롤",
+    "Toilet paper 6-12 rolls"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    55,
+    110
+   ],
+   "cau": 135,
+   "rip": 175,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m01",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "돼지고기 500g",
+    "Pork 500g"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    65,
+    105
+   ],
+   "cau": 130,
+   "rip": 170,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m21",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "쌀 2kg",
+    "Rice 2kg"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    55,
+    95
+   ],
+   "cau": 120,
+   "rip": 155,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m05",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "햄/소시지 1팩",
+    "Ham or sausage pack"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    45,
+    90
+   ],
+   "cau": 115,
+   "rip": 150,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "ham"
+  },
+  {
+   "id": "prague-m09",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "치즈 200g",
+    "Cheese 200g"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    45,
+    85
+   ],
+   "cau": 105,
+   "rip": 135,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "cheese"
+  },
+  {
+   "id": "prague-m06",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "계란 10알",
+    "Eggs 10-pack"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    45,
+    75
+   ],
+   "cau": 95,
+   "rip": 125,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m08",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "버터 200g",
+    "Butter 200g"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    45,
+    75
+   ],
+   "cau": 95,
+   "rip": 125,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m20",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "깎은 과일 1팩",
+    "Cut fruit pack"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "cau": 88,
+   "rip": 115,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "fruitmarket"
+  },
+  {
+   "id": "prague-m13",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "토마토 1kg",
+    "Tomato 1kg"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    35,
+    65
+   ],
+   "cau": 80,
+   "rip": 105,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m18",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "사과 1kg (마트)",
+    "Apple 1kg (supermarket)"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    32,
+    58
+   ],
+   "cau": 72,
+   "rip": 95,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "apple"
+  },
+  {
+   "id": "prague-m19",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "오렌지 1kg (마트)",
+    "Orange 1kg (supermarket)"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    32,
+    58
+   ],
+   "cau": 72,
+   "rip": 95,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "orange"
+  },
+  {
+   "id": "prague-m27",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "인기 현지 과자",
+    "Popular local snack"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    25,
+    55
+   ],
+   "cau": 68,
+   "rip": 90,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "snack"
+  },
+  {
+   "id": "prague-m33",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "생수 1.5L×6팩",
+    "Bottled water 1.5L×6"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    30,
+    55
+   ],
+   "cau": 68,
+   "rip": 90,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "water"
+  },
+  {
+   "id": "prague-m22",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "식빵 1봉",
+    "Sliced bread loaf"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    28,
+    48
+   ],
+   "cau": 60,
+   "rip": 78,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m10",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "요거트 400g",
+    "Yogurt 400g"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "cau": 56,
+   "rip": 72,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m14",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "마늘 200g",
+    "Garlic 200g"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "cau": 56,
+   "rip": 72,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m17",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "바나나 1kg (마트)",
+    "Banana 1kg (supermarket)"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    28,
+    45
+   ],
+   "cau": 56,
+   "rip": 72,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "banana"
+  },
+  {
+   "id": "prague-m29",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "컵라면/간편식",
+    "Cup noodles or instant meal"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    20,
+    45
+   ],
+   "cau": 56,
+   "rip": 72,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "instant"
+  },
+  {
+   "id": "prague-m23",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "파스타면 500g",
+    "Pasta 500g"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    20,
+    42
+   ],
+   "cau": 52,
+   "rip": 68,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m16",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양상추/배추 1포기",
+    "Lettuce or cabbage head"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "cau": 50,
+   "rip": 65,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m12",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "감자 1kg",
+    "Potato 1kg"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "cau": 44,
+   "rip": 58,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m15",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "당근 1kg",
+    "Carrot 1kg"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "cau": 44,
+   "rip": 58,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m07",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "우유 1L",
+    "Milk 1L"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    20,
+    32
+   ],
+   "cau": 40,
+   "rip": 52,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m11",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양파 1kg",
+    "Onion 1kg"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    18,
+    32
+   ],
+   "cau": 40,
+   "rip": 52,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m32",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "설탕 1kg",
+    "Sugar 1kg"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    18,
+    32
+   ],
+   "cau": 40,
+   "rip": 52,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m24",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "밀가루 1kg",
+    "Wheat flour 1kg"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    16,
+    28
+   ],
+   "cau": 35,
+   "rip": 46,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "prague-m25",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "현지 캔맥주 1캔",
+    "Local canned beer"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    16,
+    28
+   ],
+   "cau": 35,
+   "rip": 46,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "beer"
+  },
+  {
+   "id": "prague-m31",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "소금 500g",
+    "Salt 500g"
+   ],
+   "s": [
+    "Albert 기준",
+    "At Albert"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "cau": 25,
+   "rip": 33,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Albert 매장·온라인 기준",
+    "Albert retail"
+   ],
+   "fixed": 1,
+   "ng": 0
   }
  ],
  "tips": {
@@ -4102,5 +5164,25 @@
     "Police"
    ]
   }
- ]
+ ],
+ "mart_name": "Albert",
+ "bigmac": {
+  "local": 115,
+  "krw": 1740
+ },
+ "math_tip": [
+  "코루나 × 65가 대략 원화 (100 CZK = 약 6,500원)",
+  "Koruna × 65 (100 CZK ≈ ₩6,500)."
+ ],
+ "tax_tip": {
+  "vat": 12,
+  "svc": 0,
+  "tip_pct": 10,
+  "inc": true,
+  "plus_plus": false,
+  "note": [
+   "식음료·마트는 부가세 포함가 표기 흔하며, 식당에서 만족 시 5~10% 정도 팁 관행",
+   "Food and mart prices usually include VAT; a 5–10% tip is customary when you are happy."
+  ]
+ }
 }

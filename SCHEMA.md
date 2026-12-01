@@ -60,6 +60,34 @@
   Sans Thai file (byte-identical to `fonts/NotoSansThai-subset.woff2`); a system Thai font in the
   same engine draws them correctly, so this is the capture environment, not the CSS.
 
+## v8.0 notes (local build, not deployed)
+- **Mart catalogue**: every city carries 35 supermarket rows (`c: "mart"`, id `{slug}-m01`…`{slug}-m35`)
+  with a sub-category in `sc` (`meat`, `dairy`, `veg`, `staple`, `drink`, `pantry`). Delhi also keeps the
+  patch's own `del-water-1l` mart row (36 mart rows there). The mart tab shows one chip line
+  (`전체 · 정육·수산 · 유제품·계란 · 채소·과일 · 쌀·빵·면 · 음료·주류·간식 · 조미료·생필품`) and filters on `sc`.
+- **City-level price aids**: `bigmac: {local, krw}`, `mart_name`, `math_tip: [ko,en]` and
+  `tax_tip: {vat, svc, tip_pct, inc, note:[ko,en]}`. `inc` says the menu price already carries VAT;
+  the card-sheet `++` calculator adds VAT only when `inc` is false, always adds service and tip.
+- **Third metric is a Big Mac**, not a coffee: `metrics_of()` reads `bigmac.local`, and the home
+  baseline (`data/meta.json` → `homeCountries[].base.bigmac`) uses the same item (Seoul ₩5,700).
+- **Photos**: mart rows use only a curated `im` that really shows the product (wine, beer, water,
+  banana, apple, orange, cut fruit, snack, instant noodles, cheese, ham, tea). Everything else
+  falls back to the `i-market` icon; `img_for()` never name-matches a photo for a mart row, so no
+  grilled-meat photo lands on raw beef and no key can 404. `icon_for()` returns `market` for mart.
+- **Dedupe**: the fuzzy duplicate pass skips `mart` rows on purpose (a supermarket price and a
+  market price of the same product are two useful rows), and `KEEP_APART` keeps a `관광` row apart
+  from the local row (Budapest chimney cake, Amsterdam stroopwafel).
+- **UI (v8)**: verdict reads `f[0]*0.75 → f[1] → cau → rip` (a far-too-low ask is `low`); list rows
+  clamp the name to two lines and print `rip+` under the price plus a channel badge; city quick bar
+  is three buttons (search/show/guide, `i-book`); four situation presets live under the category
+  chips; the counter-offer amount is editable before the show card; `#cityBody` reserves 88 px for
+  the floating bar.
+- **Show cards**: Japan loses the bargaining line (면세·포장·영수증 instead), Korea swaps it for a
+  receipt ask, and the European second line asks about service/coperto instead of coriander.
+- **Audits**: `_build/audit_deep.py` accepts the `market` and `water` symbols; `_build/v80_patch.py`
+  is the re-runnable data merge (`_build/v80_city_patch.json`, `v80_mart.json`, `v80_order.json`),
+  and `_build/v80_shots.py` is the 375×812 Playwright verifier (screens/v80/).
+
 ## City JSON schema (short keys)
 ```
 {
@@ -81,6 +109,7 @@
  ]}
 ```
 - `c`: taxi | fruit | dining | gift | ticket | mart  (`fruit` = produce & market goods, `dining` = anything cooked, baked or poured)
+- `sc` (mart only): meat | dairy | veg | staple | drink | pantry — the sub-category chip on the mart tab
 - `f`: [fair low, fair high] in city currency; `cau`: yellow starts; `rip`: red starts.
 - `si`: index in `src` (optional). `top`: 1–3 highlight (optional). `ph`: phrase ids (optional).
 - `emg`: `[{"k":"police","n":"191","t":["경찰","Police"]}]` — the numbers the show card dials.

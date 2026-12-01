@@ -3401,6 +3401,1065 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "marrakech-m28",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "선물용 커피/차",
+    "Gift coffee or tea"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    45,
+    120
+   ],
+   "cau": 150,
+   "rip": 195,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "tea"
+  },
+  {
+   "id": "marrakech-m02",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "소고기 다짐육 500g",
+    "Minced beef 500g"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    45,
+    72
+   ],
+   "cau": 90,
+   "rip": 115,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m01",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "양고기/소고기 500g",
+    "Lamb or beef 500g"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    42,
+    68
+   ],
+   "cau": 85,
+   "rip": 110,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m30",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "식용유 1L",
+    "Cooking oil 1L"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    22,
+    55
+   ],
+   "cau": 68,
+   "rip": 88,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m34",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "세탁세제 1L",
+    "Laundry detergent 1L"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    25,
+    52
+   ],
+   "cau": 65,
+   "rip": 85,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m04",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "생선 필렛 300g",
+    "Fish fillet 300g"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    28,
+    50
+   ],
+   "cau": 62,
+   "rip": 80,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m35",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "휴지 6~12롤",
+    "Toilet paper 6-12 rolls"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    22,
+    45
+   ],
+   "cau": 56,
+   "rip": 72,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m21",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "쌀 2kg",
+    "Rice 2kg"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    22,
+    38
+   ],
+   "cau": 48,
+   "rip": 62,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m09",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "치즈 200g",
+    "Cheese 200g"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    20,
+    36
+   ],
+   "cau": 45,
+   "rip": 58,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "cheese"
+  },
+  {
+   "id": "marrakech-m03",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "닭고기 500g",
+    "Chicken 500g"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    18,
+    32
+   ],
+   "cau": 40,
+   "rip": 52,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m05",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "치킨 소시지 1팩",
+    "Chicken sausage pack"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    16,
+    30
+   ],
+   "cau": 38,
+   "rip": 48,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m08",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "버터 200g",
+    "Butter 200g"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    18,
+    30
+   ],
+   "cau": 38,
+   "rip": 48,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m26",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "마살라 차이/민트티 1박스",
+    "Masala chai or mint tea box"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    14,
+    28
+   ],
+   "cau": 35,
+   "rip": 45,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m33",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "생수 1.5L×6팩",
+    "Bottled water 1.5L×6"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    16,
+    28
+   ],
+   "cau": 35,
+   "rip": 45,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "water"
+  },
+  {
+   "id": "marrakech-m06",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "계란 10~12알",
+    "Eggs 10-12 pack"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    15,
+    24
+   ],
+   "cau": 30,
+   "rip": 38,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m18",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "사과 1kg",
+    "Apple 1kg"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    14,
+    24
+   ],
+   "cau": 30,
+   "rip": 39,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "apple"
+  },
+  {
+   "id": "marrakech-m20",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "깎은 과일 1팩",
+    "Cut fruit pack"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    12,
+    22
+   ],
+   "cau": 28,
+   "rip": 36,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "fruitmarket"
+  },
+  {
+   "id": "marrakech-m23",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "파스타면 500g",
+    "Pasta 500g"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "cau": 25,
+   "rip": 32,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m17",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "바나나 1kg",
+    "Banana 1kg"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    11,
+    18
+   ],
+   "cau": 22,
+   "rip": 29,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "banana"
+  },
+  {
+   "id": "marrakech-m22",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "식빵 1봉",
+    "Sliced bread loaf"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    10,
+    18
+   ],
+   "cau": 22,
+   "rip": 29,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m27",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "인기 현지 과자",
+    "Popular local snack"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "cau": 22,
+   "rip": 29,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "snack"
+  },
+  {
+   "id": "marrakech-m10",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "요거트 400g",
+    "Yogurt 400g"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    9,
+    16
+   ],
+   "cau": 20,
+   "rip": 26,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m29",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "컵라면/간편식",
+    "Cup noodles or instant meal"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    8,
+    16
+   ],
+   "cau": 20,
+   "rip": 26,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "instant"
+  },
+  {
+   "id": "marrakech-m13",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "토마토 1kg",
+    "Tomato 1kg"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    7,
+    13
+   ],
+   "cau": 16,
+   "rip": 21,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m14",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "마늘 200g",
+    "Garlic 200g"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    7,
+    13
+   ],
+   "cau": 16,
+   "rip": 21,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m19",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "오렌지 1kg (마트)",
+    "Orange 1kg (supermarket)"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    7,
+    13
+   ],
+   "cau": 16,
+   "rip": 21,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "orange"
+  },
+  {
+   "id": "marrakech-m24",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "밀가루 1kg",
+    "Wheat flour 1kg"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    7,
+    13
+   ],
+   "cau": 16,
+   "rip": 21,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m32",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "설탕 1kg",
+    "Sugar 1kg"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    8,
+    13
+   ],
+   "cau": 16,
+   "rip": 21,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m12",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "감자 1kg",
+    "Potato 1kg"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    6.5,
+    12
+   ],
+   "cau": 15,
+   "rip": 19,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m16",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양상추/배추 1포기",
+    "Lettuce or cabbage head"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    6,
+    12
+   ],
+   "cau": 15,
+   "rip": 19,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m07",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "우유 1L",
+    "Milk 1L"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    7.5,
+    11
+   ],
+   "cau": 14,
+   "rip": 18,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m11",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양파 1kg",
+    "Onion 1kg"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    6,
+    11
+   ],
+   "cau": 14,
+   "rip": 18,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m15",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "당근 1kg",
+    "Carrot 1kg"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    6,
+    11
+   ],
+   "cau": 14,
+   "rip": 18,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m25",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "논알콜 맥주/탄산 1캔",
+    "Non-alcoholic beer or soda can"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "cau": 11,
+   "rip": 14,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "marrakech-m31",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "소금 500g",
+    "Salt 500g"
+   ],
+   "s": [
+    "Marjane 기준",
+    "At Marjane"
+   ],
+   "f": [
+    3.5,
+    7
+   ],
+   "cau": 9,
+   "rip": 12,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Marjane 매장·온라인 기준",
+    "Marjane retail"
+   ],
+   "fixed": 1,
+   "ng": 0
   }
  ],
  "tips": {
@@ -3707,5 +4766,25 @@
     "Gendarmerie"
    ]
   }
- ]
+ ],
+ "mart_name": "Marjane",
+ "bigmac": {
+  "local": 42,
+  "krw": 5540
+ },
+ "math_tip": [
+  "모로코 디르함 × 132원이 대략 원화 (10 MAD = 약 1,320원)",
+  "Dirham × 132 (10 MAD ≈ ₩1,320)."
+ ],
+ "tax_tip": {
+  "vat": 10,
+  "svc": 0,
+  "tip_pct": 10,
+  "inc": true,
+  "plus_plus": false,
+  "note": [
+   "마트·식당은 부가세 포함가 표기 흔하며, 식당·카페에서 10% 팁(pourboire) 관행",
+   "Mart and restaurant prices usually include VAT; a 10% pourboire is customary."
+  ]
+ }
 }

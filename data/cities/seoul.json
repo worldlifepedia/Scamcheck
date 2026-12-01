@@ -4516,6 +4516,1068 @@
    ],
    "v4": 1,
    "ph": []
+  },
+  {
+   "id": "seoul-m02",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "소고기 500g",
+    "Beef 500g"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    18000,
+    38000
+   ],
+   "cau": 46000,
+   "rip": 58000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m28",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "선물용 커피/차",
+    "Gift coffee or tea"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    8000,
+    25000
+   ],
+   "cau": 31000,
+   "rip": 40000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "tea"
+  },
+  {
+   "id": "seoul-m04",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "연어/생선 필렛 300g",
+    "Salmon or fish fillet 300g"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    12000,
+    22000
+   ],
+   "cau": 27000,
+   "rip": 35000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m26",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "와인/전통주 1병",
+    "Wine or local spirit bottle"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    3500,
+    18000
+   ],
+   "cau": 22000,
+   "rip": 29000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "wine"
+  },
+  {
+   "id": "seoul-m01",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "돼지고기 500g",
+    "Pork 500g"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    11000,
+    16500
+   ],
+   "cau": 20000,
+   "rip": 25000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m35",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "휴지 6~12롤",
+    "Toilet paper 6-12 rolls"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    6500,
+    13000
+   ],
+   "cau": 16000,
+   "rip": 21000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m18",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "사과 1kg",
+    "Apple 1kg"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    6000,
+    11000
+   ],
+   "cau": 13500,
+   "rip": 17500,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "apple"
+  },
+  {
+   "id": "seoul-m34",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "세탁세제 1L",
+    "Laundry detergent 1L"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    5500,
+    11000
+   ],
+   "cau": 13500,
+   "rip": 17500,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m05",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "햄/소시지 1팩",
+    "Ham or sausage pack"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    5500,
+    10500
+   ],
+   "cau": 13000,
+   "rip": 16500,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "ham"
+  },
+  {
+   "id": "seoul-m03",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "닭고기 500g",
+    "Chicken 500g"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    4500,
+    8500
+   ],
+   "cau": 10500,
+   "rip": 13500,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m09",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "치즈 200g",
+    "Cheese 200g"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    4800,
+    8500
+   ],
+   "cau": 10500,
+   "rip": 13500,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "cheese"
+  },
+  {
+   "id": "seoul-m13",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "토마토 1kg",
+    "Tomato 1kg"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    4500,
+    8500
+   ],
+   "cau": 10500,
+   "rip": 13500,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m20",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "깎은 과일 1팩",
+    "Cut fruit pack"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    4500,
+    8500
+   ],
+   "cau": 10500,
+   "rip": 13500,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "fruitmarket"
+  },
+  {
+   "id": "seoul-m21",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "쌀 2kg",
+    "Rice 2kg"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    5500,
+    8500
+   ],
+   "cau": 10500,
+   "rip": 13500,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m30",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "식용유 1L",
+    "Cooking oil 1L"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    4500,
+    8500
+   ],
+   "cau": 10500,
+   "rip": 13500,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m19",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "오렌지 1kg",
+    "Orange 1kg"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    4500,
+    8000
+   ],
+   "cau": 10000,
+   "rip": 13000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "orange"
+  },
+  {
+   "id": "seoul-m08",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "버터 200g",
+    "Butter 200g"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    4500,
+    7800
+   ],
+   "cau": 9500,
+   "rip": 12000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m10",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "요거트 400g",
+    "Yogurt 400g"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    3200,
+    5800
+   ],
+   "cau": 7200,
+   "rip": 9200,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m12",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "감자 1kg",
+    "Potato 1kg"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    2800,
+    5000
+   ],
+   "cau": 6200,
+   "rip": 8000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m16",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양상추/배추 1포기",
+    "Lettuce or cabbage head"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    2200,
+    4800
+   ],
+   "cau": 6000,
+   "rip": 7800,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m17",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "바나나 1kg",
+    "Banana 1kg"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    2800,
+    4800
+   ],
+   "cau": 6000,
+   "rip": 7800,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "banana"
+  },
+  {
+   "id": "seoul-m06",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "계란 10~12알",
+    "Eggs 10-12 pack"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    2800,
+    4500
+   ],
+   "cau": 5500,
+   "rip": 7000,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m22",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "식빵 1봉",
+    "Sliced bread loaf"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    2500,
+    4500
+   ],
+   "cau": 5500,
+   "rip": 7200,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m14",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "마늘 200g",
+    "Garlic 200g"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    2200,
+    4200
+   ],
+   "cau": 5200,
+   "rip": 6800,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m33",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "생수 1.5L×6팩",
+    "Bottled water 1.5L×6"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    2400,
+    4200
+   ],
+   "cau": 5200,
+   "rip": 6800,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "water"
+  },
+  {
+   "id": "seoul-m15",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "당근 1kg",
+    "Carrot 1kg"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    2200,
+    4000
+   ],
+   "cau": 5000,
+   "rip": 6500,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m23",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "파스타면 500g",
+    "Pasta 500g"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    2000,
+    3800
+   ],
+   "cau": 4800,
+   "rip": 6200,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m32",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "설탕 1kg",
+    "Sugar 1kg"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    2200,
+    3800
+   ],
+   "cau": 4800,
+   "rip": 6200,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m11",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양파 1kg",
+    "Onion 1kg"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    2000,
+    3500
+   ],
+   "cau": 4500,
+   "rip": 5800,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m27",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "인기 현지 과자",
+    "Popular local snack"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    1500,
+    3500
+   ],
+   "cau": 4500,
+   "rip": 5800,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "snack"
+  },
+  {
+   "id": "seoul-m07",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "우유 1L",
+    "Milk 1L"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    2600,
+    3400
+   ],
+   "cau": 4200,
+   "rip": 5200,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m24",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "밀가루 1kg",
+    "Wheat flour 1kg"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    1800,
+    3200
+   ],
+   "cau": 4000,
+   "rip": 5200,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "seoul-m25",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "현지 캔맥주 1캔",
+    "Local canned beer"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    1800,
+    3200
+   ],
+   "cau": 4000,
+   "rip": 5200,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "beer"
+  },
+  {
+   "id": "seoul-m29",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "컵라면/간편식",
+    "Cup noodles or instant meal"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    1200,
+    3200
+   ],
+   "cau": 4000,
+   "rip": 5200,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "instant"
+  },
+  {
+   "id": "seoul-m31",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "소금 500g",
+    "Salt 500g"
+   ],
+   "s": [
+    "이마트 기준",
+    "At E-Mart"
+   ],
+   "f": [
+    1200,
+    2500
+   ],
+   "cau": 3200,
+   "rip": 4200,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "이마트 매장·온라인 기준",
+    "E-Mart retail"
+   ],
+   "fixed": 1,
+   "ng": 0
   }
  ],
  "tips": {
@@ -4806,5 +5868,25 @@
     "Foreigner helpline"
    ]
   }
- ]
+ ],
+ "mart_name": "이마트",
+ "bigmac": {
+  "local": 5700,
+  "krw": 5700
+ },
+ "math_tip": [
+  "원화 그대로 표기 (10,000원 = 1만 원)",
+  "Won as shown (₩10,000)."
+ ],
+ "tax_tip": {
+  "vat": 10,
+  "svc": 0,
+  "tip_pct": 0,
+  "inc": true,
+  "plus_plus": false,
+  "note": [
+   "마트·일반 식당은 부가세 10% 포함가 표기, 팁 문화 없음",
+   "Mart and restaurant prices include 10% VAT; there is no tipping."
+  ]
+ }
 }

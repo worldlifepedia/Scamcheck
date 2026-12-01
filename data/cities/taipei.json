@@ -4215,6 +4215,1068 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "taipei-m26",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "와인/전통주 1병",
+    "Wine or local spirit bottle"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    250,
+    750
+   ],
+   "cau": 920,
+   "rip": 1200,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "wine"
+  },
+  {
+   "id": "taipei-m28",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "선물용 커피/차",
+    "Gift coffee or tea"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    180,
+    550
+   ],
+   "cau": 680,
+   "rip": 880,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "tea"
+  },
+  {
+   "id": "taipei-m02",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "소고기 500g",
+    "Beef 500g"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    220,
+    380
+   ],
+   "cau": 460,
+   "rip": 580,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m04",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "연어/생선 필렛 300g",
+    "Salmon or fish fillet 300g"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    140,
+    260
+   ],
+   "cau": 320,
+   "rip": 410,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m01",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "돼지고기 500g",
+    "Pork 500g"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    130,
+    195
+   ],
+   "cau": 240,
+   "rip": 300,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m21",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "쌀 2kg",
+    "Rice 2kg"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    105,
+    175
+   ],
+   "cau": 215,
+   "rip": 280,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m34",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "세탁세제 1L",
+    "Laundry detergent 1L"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    95,
+    175
+   ],
+   "cau": 215,
+   "rip": 280,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m08",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "버터 200g",
+    "Butter 200g"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    95,
+    165
+   ],
+   "cau": 205,
+   "rip": 260,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m35",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "휴지 6~12롤",
+    "Toilet paper 6-12 rolls"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    85,
+    165
+   ],
+   "cau": 205,
+   "rip": 260,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m09",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "치즈 200g",
+    "Cheese 200g"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    90,
+    155
+   ],
+   "cau": 190,
+   "rip": 245,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "cheese"
+  },
+  {
+   "id": "taipei-m18",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "사과 1kg",
+    "Apple 1kg"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    85,
+    155
+   ],
+   "cau": 190,
+   "rip": 245,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "apple"
+  },
+  {
+   "id": "taipei-m03",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "닭고기 500g",
+    "Chicken 500g"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    85,
+    145
+   ],
+   "cau": 180,
+   "rip": 230,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m19",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "오렌지 1kg",
+    "Orange 1kg"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    75,
+    135
+   ],
+   "cau": 165,
+   "rip": 215,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "orange"
+  },
+  {
+   "id": "taipei-m30",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "식용유 1L",
+    "Cooking oil 1L"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    75,
+    130
+   ],
+   "cau": 160,
+   "rip": 205,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m05",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "햄/소시지 1팩",
+    "Ham or sausage pack"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    65,
+    125
+   ],
+   "cau": 155,
+   "rip": 200,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "ham"
+  },
+  {
+   "id": "taipei-m07",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "우유 1L",
+    "Milk 1L"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    85,
+    115
+   ],
+   "cau": 140,
+   "rip": 170,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m13",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "토마토 1kg",
+    "Tomato 1kg"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    65,
+    115
+   ],
+   "cau": 140,
+   "rip": 180,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m10",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "요거트 400g",
+    "Yogurt 400g"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    65,
+    110
+   ],
+   "cau": 135,
+   "rip": 175,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m06",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "계란 10알",
+    "Eggs 10-pack"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    65,
+    95
+   ],
+   "cau": 115,
+   "rip": 145,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m20",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "깎은 과일 1팩",
+    "Cut fruit pack"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    50,
+    95
+   ],
+   "cau": 120,
+   "rip": 155,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "fruitmarket"
+  },
+  {
+   "id": "taipei-m23",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "파스타면 500g",
+    "Pasta 500g"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    55,
+    95
+   ],
+   "cau": 120,
+   "rip": 155,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m33",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "생수 1.5L×6팩",
+    "Bottled water 1.5L×6"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    55,
+    95
+   ],
+   "cau": 120,
+   "rip": 155,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "water"
+  },
+  {
+   "id": "taipei-m12",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "감자 1kg",
+    "Potato 1kg"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    55,
+    90
+   ],
+   "cau": 110,
+   "rip": 145,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m22",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "식빵 1봉",
+    "Sliced bread loaf"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    45,
+    80
+   ],
+   "cau": 100,
+   "rip": 130,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m11",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양파 1kg",
+    "Onion 1kg"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    45,
+    75
+   ],
+   "cau": 95,
+   "rip": 120,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m17",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "바나나 1kg",
+    "Banana 1kg"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    45,
+    75
+   ],
+   "cau": 95,
+   "rip": 120,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "banana"
+  },
+  {
+   "id": "taipei-m24",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "밀가루 1kg",
+    "Wheat flour 1kg"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    45,
+    75
+   ],
+   "cau": 95,
+   "rip": 120,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m27",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "인기 현지 과자",
+    "Popular local snack"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    30,
+    75
+   ],
+   "cau": 95,
+   "rip": 120,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "snack"
+  },
+  {
+   "id": "taipei-m15",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "당근 1kg",
+    "Carrot 1kg"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "cau": 88,
+   "rip": 115,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m16",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양상추/배추 1포기",
+    "Lettuce or cabbage head"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    35,
+    70
+   ],
+   "cau": 88,
+   "rip": 115,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m32",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "설탕 1kg",
+    "Sugar 1kg"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    40,
+    68
+   ],
+   "cau": 85,
+   "rip": 110,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m14",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "마늘 200g",
+    "Garlic 200g"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    35,
+    65
+   ],
+   "cau": 80,
+   "rip": 105,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "taipei-m25",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "현지 캔맥주 1캔",
+    "Local canned beer"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    35,
+    55
+   ],
+   "cau": 70,
+   "rip": 90,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "beer"
+  },
+  {
+   "id": "taipei-m29",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "컵라면/간편식",
+    "Cup noodles or instant meal"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    25,
+    55
+   ],
+   "cau": 70,
+   "rip": 90,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "instant"
+  },
+  {
+   "id": "taipei-m31",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "소금 500g",
+    "Salt 500g"
+   ],
+   "s": [
+    "Carrefour 기준",
+    "At Carrefour"
+   ],
+   "f": [
+    20,
+    38
+   ],
+   "cau": 48,
+   "rip": 62,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Carrefour 매장·온라인 기준",
+    "Carrefour retail"
+   ],
+   "fixed": 1,
+   "ng": 0
   }
  ],
  "tips": {
@@ -4497,5 +5559,25 @@
     "Ambulance / fire"
    ]
   }
- ]
+ ],
+ "mart_name": "Carrefour",
+ "bigmac": {
+  "local": 78,
+  "krw": 3500
+ },
+ "math_tip": [
+  "대만달러 × 45가 대략 원화 (100TWD = 약 4,500원)",
+  "Multiply by about 45 (100 TWD ≈ ₩4,500)."
+ ],
+ "tax_tip": {
+  "vat": 5,
+  "svc": 10,
+  "tip_pct": 0,
+  "inc": true,
+  "plus_plus": false,
+  "note": [
+   "마트·야시장은 5% 세금 포함가 표기, 식당은 10% 봉사료(+10%)가 별도 붙는 곳 많음",
+   "Marts and night markets include the 5% tax; many restaurants add a 10% service charge."
+  ]
+ }
 }

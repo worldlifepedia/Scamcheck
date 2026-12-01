@@ -4587,6 +4587,1061 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "barcelona-m02",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "소고기 500g (다짐~스테이크)",
+    "Beef 500 g (mince to steak)"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    4.5,
+    9.5
+   ],
+   "cau": 12.35,
+   "rip": 16.15,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m04",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "연어 필렛 300g",
+    "Salmon fillet 300 g"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    4.3,
+    6.8
+   ],
+   "cau": 8.84,
+   "rip": 11.56,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m26",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "와인 75cl 1병 (리오하 등)",
+    "Wine 75 cl (e.g. Rioja)"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    2.0,
+    6.5
+   ],
+   "cau": 8.45,
+   "rip": 11.05,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m35",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "휴지 12롤",
+    "Toilet paper 12 rolls"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    3.0,
+    5.5
+   ],
+   "cau": 7.15,
+   "rip": 9.35,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m01",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "돼지고기 500g (등심·갈비류)",
+    "Pork 500 g (loin/ribs)"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    3.0,
+    4.6
+   ],
+   "cau": 5.98,
+   "rip": 7.82,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m28",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "선물용 분쇄 커피 250g",
+    "Ground coffee 250 g"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "cau": 5.85,
+   "rip": 7.65,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m03",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "닭가슴살 500g",
+    "Chicken breast 500 g"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    3.0,
+    4.3
+   ],
+   "cau": 5.59,
+   "rip": 7.31,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m34",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "세탁세제 1L (액체)",
+    "Laundry liquid 1 L"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    1.8,
+    4.0
+   ],
+   "cau": 5.2,
+   "rip": 6.8,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m21",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "쌀 2kg",
+    "Rice 2 kg"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    2.4,
+    3.9
+   ],
+   "cau": 5.07,
+   "rip": 6.63,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m06",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "계란 12알 (M)",
+    "Eggs, 12 (M)"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    2.6,
+    3.6
+   ],
+   "cau": 4.68,
+   "rip": 6.12,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m13",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "토마토 1kg (마트)",
+    "Tomatoes 1 kg (supermarket)"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    1.8,
+    3.5
+   ],
+   "cau": 4.55,
+   "rip": 5.95,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m05",
+   "c": "mart",
+   "sc": "meat",
+   "ic": "market",
+   "n": [
+    "햄 1팩 (슬라이스)",
+    "Sliced ham, 1 pack"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    1.8,
+    3.4
+   ],
+   "cau": 4.42,
+   "rip": 5.78,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m09",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "세미큐어드 치즈 200g",
+    "Semi-cured cheese 200 g"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    1.7,
+    3.2
+   ],
+   "cau": 4.16,
+   "rip": 5.44,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m08",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "버터 200g (250g 팩 환산)",
+    "Butter 200 g (from 250 g pack)"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    2.0,
+    3.0
+   ],
+   "cau": 3.9,
+   "rip": 5.1,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m20",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "깎은 과일 1팩",
+    "Cut fruit, 1 pack"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    1.6,
+    3.0
+   ],
+   "cau": 3.9,
+   "rip": 5.1,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "fruitmarket"
+  },
+  {
+   "id": "barcelona-m18",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "사과 1kg (마트)",
+    "Apples 1 kg (supermarket)"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    1.7,
+    2.7
+   ],
+   "cau": 3.51,
+   "rip": 4.59,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "apple"
+  },
+  {
+   "id": "barcelona-m17",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "바나나 1kg (마트)",
+    "Bananas 1 kg (supermarket)"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    1.6,
+    2.4
+   ],
+   "cau": 3.12,
+   "rip": 4.08,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "banana"
+  },
+  {
+   "id": "barcelona-m33",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "생수 1.5L×6팩",
+    "Water 1.5 L x 6"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    1.2,
+    2.4
+   ],
+   "cau": 3.12,
+   "rip": 4.08,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "water"
+  },
+  {
+   "id": "barcelona-m27",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "인기 과자 (마리아 쿠키 800g 등)",
+    "Popular biscuits (e.g. Galletas Maria 800 g)"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    1.0,
+    2.2
+   ],
+   "cau": 2.86,
+   "rip": 3.74,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m30",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "해바라기유 1L",
+    "Sunflower oil 1 L"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    1.65,
+    2.2
+   ],
+   "cau": 2.86,
+   "rip": 3.74,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m14",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "마늘 200g",
+    "Garlic 200 g"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    1.1,
+    2.0
+   ],
+   "cau": 2.6,
+   "rip": 3.4,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m19",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "오렌지 1kg (마트)",
+    "Oranges 1 kg (supermarket)"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    1.0,
+    2.0
+   ],
+   "cau": 2.6,
+   "rip": 3.4,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0,
+   "im": "orange"
+  },
+  {
+   "id": "barcelona-m11",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양파 1kg",
+    "Onions 1 kg"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    1.0,
+    1.9
+   ],
+   "cau": 2.47,
+   "rip": 3.23,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m29",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "컵라면·간편 누들 1개",
+    "Instant noodle cup"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    0.7,
+    1.8
+   ],
+   "cau": 2.34,
+   "rip": 3.06,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m22",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "식빵 1봉",
+    "Sliced bread, 1 bag"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    0.95,
+    1.7
+   ],
+   "cau": 2.21,
+   "rip": 2.89,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m12",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "감자 1kg",
+    "Potatoes 1 kg"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    0.9,
+    1.6
+   ],
+   "cau": 2.08,
+   "rip": 2.72,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m32",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "설탕 1kg",
+    "Sugar 1 kg"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    1.05,
+    1.6
+   ],
+   "cau": 2.08,
+   "rip": 2.72,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m15",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "당근 1kg",
+    "Carrots 1 kg"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    0.9,
+    1.5
+   ],
+   "cau": 1.95,
+   "rip": 2.55,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m16",
+   "c": "mart",
+   "sc": "veg",
+   "ic": "market",
+   "n": [
+    "양상추 1포기 (아이스버그)",
+    "Iceberg lettuce, 1 head"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    0.8,
+    1.5
+   ],
+   "cau": 1.95,
+   "rip": 2.55,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m24",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "밀가루 1kg",
+    "Flour 1 kg"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    0.85,
+    1.4
+   ],
+   "cau": 1.82,
+   "rip": 2.38,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m10",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "플레인 요거트 400g",
+    "Plain yogurt 400 g"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    0.6,
+    1.3
+   ],
+   "cau": 1.69,
+   "rip": 2.21,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m25",
+   "c": "mart",
+   "sc": "drink",
+   "ic": "market",
+   "n": [
+    "캔맥주 33cl 1캔 (마우·에스트레야 등)",
+    "Canned beer 33 cl"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    0.5,
+    1.2
+   ],
+   "cau": 1.56,
+   "rip": 2.04,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m23",
+   "c": "mart",
+   "sc": "staple",
+   "ic": "market",
+   "n": [
+    "파스타면 500g",
+    "Pasta 500 g"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    0.6,
+    1.1
+   ],
+   "cau": 1.43,
+   "rip": 1.87,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m07",
+   "c": "mart",
+   "sc": "dairy",
+   "ic": "market",
+   "n": [
+    "우유 1L",
+    "Milk, 1 L"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    0.82,
+    1.05
+   ],
+   "cau": 1.37,
+   "rip": 1.78,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
+  },
+  {
+   "id": "barcelona-m31",
+   "c": "mart",
+   "sc": "pantry",
+   "ic": "market",
+   "n": [
+    "소금 500g",
+    "Salt 500 g"
+   ],
+   "s": [
+    "Mercadona 기준",
+    "At Mercadona"
+   ],
+   "f": [
+    0.25,
+    0.55
+   ],
+   "cau": 0.72,
+   "rip": 0.94,
+   "tg": [
+    "마트 정찰가",
+    "Supermarket fixed"
+   ],
+   "tp": [
+    "Mercadona 매장·온라인 기준",
+    "Mercadona retail"
+   ],
+   "fixed": 1,
+   "ng": 0
   }
  ],
  "tips": {
@@ -4865,5 +5920,25 @@
     "Emergency"
    ]
   }
- ]
+ ],
+ "mart_name": "Mercadona",
+ "bigmac": {
+  "local": 5.4,
+  "krw": 8000
+ },
+ "math_tip": [
+  "유로×1,500원 (실제 약 1,480원): €10 ≈ 1.5만 원",
+  "Euro × 1,500 (about 1,480): €10 ≈ ₩15,000."
+ ],
+ "tax_tip": {
+  "vat": 21,
+  "svc": 0,
+  "tip_pct": 0,
+  "inc": true,
+  "plus_plus": false,
+  "note": [
+   "메뉴판 가격에 IVA 포함(식당 10%·일반 21%). 팁 의무 아님, 잔돈 €1~2 또는 좋은 서비스에 5~10%",
+   "Menu prices include IVA (10% food, 21% general); tipping is optional (€1–2, or 5–10% for good service)."
+  ]
+ }
 }
