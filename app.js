@@ -27,6 +27,8 @@
       pickTitle: "어디로 가세요?",
       pickSub: "도시를 고르면 공항 교통·한 끼·빅맥 시세부터 보여드립니다",
       qbSearch: "검색", qbCard: "카드 결제", qbOffline: "오프라인", qbGuide: "가이드", qbScam: "스캠",
+      qbCheck: "체크리스트", qbComm: "커뮤니티", qbSet: "설정",
+      qbCheckAria: "나라별 준비물 체크리스트 열기", qbCommAria: "도시별 커뮤니티 게시판 열기", qbSetAria: "설정 열기",
       qbSearchAria: "도시·품목 검색 열기", qbCardAria: "카드 결제 계산기 열기", qbOfflineAria: "오프라인 저장 열기",
       qbGuideAria: "이 도시 여행 가이드 열기", qbScamAria: "이 도시 바가지 품목만 보기",
       priceNote: "가격은 2026년 공개 요금표와 현지 물가 자료를 교차한 범위입니다. 판정은 협상의 근거로 쓰세요.",
@@ -160,6 +162,8 @@
       pickTitle: "Where to?",
       pickSub: "Pick a city to see airport transfer, one meal and Big Mac prices first",
       qbSearch: "Search", qbCard: "Card", qbOffline: "Offline", qbGuide: "Guide", qbScam: "Scams",
+      qbCheck: "Checklist", qbComm: "Community", qbSet: "Settings",
+      qbCheckAria: "Open the country packing checklist", qbCommAria: "Open the city community board", qbSetAria: "Open settings",
       qbSearchAria: "Search cities and items", qbCardAria: "Open the card payment calculator", qbOfflineAria: "Open offline saving",
       qbGuideAria: "Open this city travel guide", qbScamAria: "Show only overpriced items in this city",
       priceNote: "Prices come from 2026 public tariffs and local price data, not field surveys. Use the verdict as leverage, not a guarantee.",
@@ -294,6 +298,7 @@
     rates: Object.assign({}, FALLBACK_FX), fxLive: false, list: null, packs: {}, search: null,
     collapsed: {}, region: "all", mapOpen: false, scamAll: false, guideTab: "prep",
     scene: "all", martSc: "all",
+    chkCountry: null, commCity: null, commCat: "all", finger: null,
   };
   const homeC = () => M.homeCountries.find(h => h.code === state.home) || M.homeCountries[0];
   const rate = (cur) => state.rates[cur] || FALLBACK_FX[cur] || 1;
@@ -404,6 +409,7 @@
     state.home = S.home() || (state.lang === "ko" ? "KR" : "US");
     applyLangHome(state.lang);
     document.documentElement.lang = state.lang;
+    applyTheme(S.prefs().theme === "dark" ? "dark" : "light");
     syncLangButtons();
     syncHomePill();
     loadFx();
@@ -562,10 +568,14 @@
       { k: "show", ic: "chat", label: t("showTitle"), aria: t("showSub") },
       { k: "guide", ic: "book", label: t("qbGuide"), aria: t("qbGuideAria") },
     ];
+    // v8.2: the home bar is the four things you reach for before a city is chosen.
+    // Card payment and offline saving moved: DCC stays inside the city's 결제·ATM
+    // preset and the 카드 sheet, offline saving lives in 설정.
     return [
       { k: "search", ic: "search", label: t("qbSearch"), aria: t("qbSearchAria") },
-      { k: "card", ic: "card", label: t("qbCard"), aria: t("qbCardAria") },
-      { k: "offline", ic: "plane", label: t("qbOffline"), aria: t("qbOfflineAria") },
+      { k: "check", ic: "check", label: t("qbCheck"), aria: t("qbCheckAria") },
+      { k: "comm", ic: "chat", label: t("qbComm"), aria: t("qbCommAria") },
+      { k: "settings", ic: "gear", label: t("qbSet"), aria: t("qbSetAria") },
     ];
   }
   function renderQuickBar() {
@@ -583,6 +593,9 @@
   async function quickGo(k) {
     if (!state.city) {
       if (k === "search") return openSearch();
+      if (k === "check") return openChecklist(state.city ? (state.list.find(c => c.slug === state.city) || {}).countrySlug : null);
+      if (k === "comm") return openCommunity(state.city);
+      if (k === "settings") return openSettings();
       if (k === "card") return openCard(null, true);
       if (k === "offline") return openOffline();
       return;
@@ -1156,6 +1169,8 @@
     // screenshot/capture mode: render a short first screen only
     if (/[?&]cap=1/.test(location.search)) items = items.slice(0, 8);
     if (state.scene !== "all") { const bn = sceneBanner(city); if (bn) body.appendChild(bn); }
+    // [1] the arrival preset opens with the 30-minute survival card, before any price row
+    if (state.scene === "arrival") body.appendChild(arrivalSprintCard(city));
     if (state.cat === "mart") body.appendChild(martChips(city));
     const filtered = state.q.trim() || state.cat !== "all" || state.scamOnly || state.scene !== "all";
     if (filtered) {
@@ -1339,6 +1354,12 @@
       <div class="src"><b>${t("sources")}</b>${srcs.map(s => `<a href="${esc(s.u)}" target="_blank" rel="noopener noreferrer">${esc(s.t)} · ${esc(s.d)}</a>`).join("<span> · </span>")}</div>
     `;
     openSheet();
+    // the multiplier badge belongs to this item only: clear any badge left by the
+    // previous open before inserting, so a second item never shows a stale number
+    sheet.querySelectorAll(".home-ratio-badge").forEach(n => n.remove());
+    const ratioBadge = renderHomeMultiplierBadge(it, city);
+    const titleEl = sheet.querySelector("#sheetTitle");
+    if (ratioBadge && titleEl) titleEl.insertAdjacentHTML("afterend", ratioBadge);
     const input = $("#jIn");
     if (input) {
       input.addEventListener("input", () => updateJudge(it, city));
@@ -1372,14 +1393,28 @@
 
   // v7.5: the verdict ends in an action — the number to counter with, ready as a
   // full-screen show card in the country's own language.
+  function offerStep(cur) {
+    return { VND: 10000, IDR: 10000, KRW: 1000, JPY: 100, HUF: 100, THB: 10, EGP: 10, INR: 10, TWD: 10, CZK: 10 }[cur]
+      || (["USD", "EUR", "GBP", "SGD", "AED", "MAD", "TRY", "MXN"].includes(cur) ? 0.5 : 1);
+  }
   function offerTargetFor(it, cur) {
-    // the number at which the ask becomes normal — never above the fair top and
-    // never below it either, so the card and the verdict sentence agree
-    const top = Number(it.f[1]) || Number(it.f[0]) || 0;
-    const rounded = roundOffer(top, cur);
-    // floor can only land under the top; a step bigger than the top itself (a
-    // 5,000 VND item in a 10,000 step currency) must not overshoot it
-    return Math.min(rounded, top);
+    // the number at which the ask becomes normal — never above the fair top, and
+    // floored to a step a person can say out loud, so card and verdict agree
+    const top = Number(it.f && it.f[1]) || Number(it.f && it.f[0]) || 0;
+    if (!(top > 0)) return 0;
+    const step = offerStep(cur);
+    if (top <= step) return top;
+    return Math.min(top, Math.floor(top / step) * step);
+  }
+  // the gauge keeps the normal band readable: 0–36% fair, 36–70% over, 70–100% rip
+  function gaugePosPct(val, fairHi, redLine) {
+    if (!isFinite(val) || val <= 0) return 0;
+    const fair = Math.max(Number(fairHi) || 0, 1e-6);
+    const red = Math.max(Number(redLine) || fair * 1.5, fair * 1.15);
+    if (val <= fair) return Math.max(2, Math.min(36, (val / fair) * 36));
+    if (val <= red) return 36 + ((val - fair) / Math.max(red - fair, 1e-6)) * 34;
+    const over = Math.min(1, (val - red) / Math.max(red * 0.8, 1e-6));
+    return Math.min(98, 70 + over * 28);
   }
   function renderOfferSlot(it, city, kind) {
     const slot = $("#offerSlot"); if (!slot) return;
@@ -1428,12 +1463,11 @@
     const h = homeC();
     $("#jHome").textContent = isFinite(v) && v > 0 && h.cur !== city.cur ? homeLabel(conv(v, city.cur, h.cur)) : "";
     const redLine = Number(it.cau) || it.rip;
-    const max = Math.max(redLine * 1.35, it.f[1] * 2.2, 1);
-    const pos = Math.max(0, Math.min(100, (v / max) * 100));
+    const pos = gaugePosPct(v, it.f[1], redLine);
     $("#gMark").style.left = (isFinite(v) && v > 0 ? pos : 0) + "%";
     $("#gMark").classList.toggle("show", isFinite(v) && v > 0);
     const g = $("#gauge");
-    if (g) { g.style.setProperty("--pos-fair", (it.f[1] / max) * 100 + "%"); g.style.setProperty("--pos-rip", (redLine / max) * 100 + "%"); }
+    if (g) { g.style.setProperty("--pos-fair", "36%"); g.style.setProperty("--pos-rip", "70%"); }
     const vd = $("#verdict");
     const kind = verdictOf(it, v);
     vd.className = "verdict" + (kind ? " v-" + kind : "");
@@ -1462,6 +1496,7 @@
         : (kind === "nego" ? `Target ${targetTxt} · ${money(gap, city.sym, city.cur)} to trim` : `Target ${targetTxt} · ${money(gap, city.sym, city.cur)} over`));
     }
     renderOfferSlot(it, city, kind);
+    syncHaggleLadder(it, city, isFinite(v) && v > 0 ? v : 0);
   }
 
   function affFor(city, it) {
@@ -1618,7 +1653,7 @@
     body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
     // tab switch repaints the two panels only — never re-opens (or stacks) the sheet.
     // onclick (not addEventListener) so a second open replaces the handler.
-    body.onclick = (e) => {
+    bindSheetDelegate((e) => {
       const b = e.target.closest("[data-gtab]");
       if (!b) return;
       state.guideTab = b.dataset.gtab;
@@ -1627,7 +1662,7 @@
       const act = $("#gTabs").querySelector(".gtab.on");
       if (act) act.scrollIntoView({ inline: "center", block: "nearest" });
       $("#sheet").scrollTop = 0;
-    };
+    });
   }
 
   /* ---------- offline sheet ---------- */
@@ -1739,7 +1774,8 @@
         <div class="emg-grid">${emg}</div>
         <div class="hotel-box"><div class="hb-head"><b>${esc(t("hotelTitle"))}</b><em>${esc(t("hotelOffline"))} · ${esc(L(city.name))}</em></div>
           <input id="hotelNote" type="text" maxlength="90" placeholder="${esc(t("hotelPh"))}" value="${esc(hotel)}">
-          <div class="hb-acts"><button class="btn-ghost" id="hotelBig">${esc(t("showIt"))}</button><button class="btn-primary hb-save" id="hotelSave">${esc(t("hotelSave"))}</button></div></div>`;
+          <div class="hb-acts"><button class="btn-ghost" id="hotelBig">${esc(t("showIt"))}</button><button class="btn-primary hb-save" id="hotelSave">${esc(t("hotelSave"))}</button></div></div>
+        ${refusalThreeCardBlock(city)}`;
     }
     const list = orderPhrases(city);
     if (!list.length) return `<p class="gempty">${esc(t("guideEmpty"))}</p>`;
@@ -1756,7 +1792,8 @@
       <div class="show-list">${arr.map((o, k) => row(o, k + off)).join("")}</div>` : "");
     return `<p class="d-small show-hint">${esc(t("orderHint"))}</p>
       ${group(t("showGroupOrder"), list.slice(0, cut), 0)}
-      ${group(t("showGroupAsk"), list.slice(cut), cut)}`;
+      ${group(t("showGroupAsk"), list.slice(cut), cut)}
+      ${fingerOrderPanel(city)}`;
   }
   function openShowcards(city, tab) {
     if (!city) return;
@@ -1774,14 +1811,22 @@
     body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
     bindShowSheet(city);
   }
-  function bindShowSheet(city) {
+  function bindShowSheet(city, fingerState) {
     const body = $("#sheetBody");
-    body.onclick = (e) => {
+    // one order-board state per open: quantity, base phrase and option picks
+    const finger = fingerState || { qty: 1, mods: new Set(), idx: 0 };
+    state.finger = finger;
+    bindFingerOrder(city, finger);
+    bindRefusalThreeCard(city);
+    bindSheetDelegate((e) => {
       const tab = e.target.closest("[data-stab]");
       if (tab) {
         state.showTab = tab.dataset.stab;
         body.querySelectorAll("[data-stab]").forEach(b => b.classList.toggle("on", b.dataset.stab === state.showTab));
         $("#showBody").innerHTML = showCardsBody(city, state.showTab);
+        // the tab swap replaces the HTML, so both boards are bound again
+        bindFingerOrder(city, finger);
+        bindRefusalThreeCard(city);
         $("#sheet").scrollTop = 0;
         return;
       }
@@ -1810,7 +1855,7 @@
         if (!v) { $("#hotelNote").focus(); return; }
         bigCard(v, "", t("hotelTitle"), t("showBigHint"));
       }
-    };
+    });
   }
 
   function showPhrase(p, city) {
@@ -1831,8 +1876,7 @@
   }
   function roundOffer(amt, cur) {
     // a number a person can actually say out loud
-    const step = { VND: 10000, IDR: 10000, KRW: 1000, JPY: 100, HUF: 100, THB: 10, EGP: 10, INR: 10, TWD: 10, CZK: 10 }[cur]
-      || (["USD", "EUR", "GBP", "SGD", "AED", "MAD", "TRY", "MXN"].includes(cur) ? 0.5 : 1);
+    const step = offerStep(cur);
     return Math.max(step, Math.floor(amt / step) * step);
   }
   function showOffer(city, it, amt) {
@@ -1861,7 +1905,7 @@
       <div class="cmp-col bad"><span>${state.lang === "ko" ? "호객·정액 요구" : "Tout / flat quote"}</span><b>${esc(tout)}</b><em>${state.lang === "ko" ? "이 값이면 거절" : "Walk away"}</em></div>
     </div>`;
   }
-  $("#showClose").onclick = () => { $("#showCard").hidden = true; document.body.classList.remove("locked", "sheet-open"); };
+  $("#showClose").onclick = () => closeShowCard();
   // the counter-offer card under the verdict, and the DCC card button, both open the
   // same full-screen show card — one tap from a number to something to hold up.
   document.addEventListener("click", (e) => {
@@ -2003,7 +2047,8 @@
       <div class="dcc-steps"><p>${t("cardTip")}</p><p>${t("cardSteps")}</p><p>${t("cardShot")}</p>
         <button class="phrase small" id="dccPhrase"><span class="ph-loc">${esc(dccP.loc)}</span><span class="ph-rom">${esc(state.lang === "ko" && dccP.kr ? dccP.kr : dccP.rom)}</span><span class="ph-mean">${esc(state.lang === "ko" ? dccP.ko : dccP.en)}</span><span class="ph-open"><svg><use href="#i-chev"/></svg></span></button>
       </div>
-      ${taxBlock(c)}`;
+      ${taxBlock(c)}
+      ${groupSplitWidget(c)}`;
     openSheet();
     $("#sheetBody").querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
     if (fromHome) {
@@ -2039,6 +2084,7 @@
     const ti = $("#taxIn");
     if (ti) { ti.addEventListener("input", () => taxCalc(c)); ti.addEventListener("change", () => taxCalc(c)); }
     const tp = $("#taxPlus"); if (tp) tp.addEventListener("change", () => taxCalc(c));
+    bindGroupSplit(c);
   }
 
   /* ---------- home country ---------- */
@@ -2062,6 +2108,614 @@
     };
     list(); $("#hq").addEventListener("input", list);
     $("#sheetBody").querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+  }
+
+  /* ======================================================================
+     v8.2 — arrival sprint, my-country multiplier, haggle ladder,
+     finger order board, refusal cards, group split
+     ====================================================================== */
+
+  /* ---------- [1] airport 30-minute survival check ---------- */
+  function arrivalSprintCard(city) {
+    const ko = state.lang === "ko";
+    const meta = (state.list || []).find(c => c.slug === city.slug) || {};
+    const air = (meta.m || []).find(m => m.k === "air" || m.k === "transfer" || m.k === "airport") || null;
+    const airTxt = air ? (air.f[0] === air.f[1] ? money(air.f[0], city.sym, city.cur)
+      : city.sym + shortNum(air.f[0], city.cur) + "–" + shortNum(air.f[1], city.cur)) : "";
+    const airTip = (city.guide && city.guide.air) ? L(city.guide.air) : "";
+    const box = document.createElement("section");
+    box.className = "scam-sec arrival-sprint";
+    box.innerHTML = `
+      <div class="scam-top">
+        <span class="scam-ico"><svg><use href="#i-plane"/></svg></span>
+        <span class="scam-tt">
+          <b>${ko ? "공항 도착 30분 생존 체크" : "First 30 minutes after landing"}</b>
+          <em>${ko ? "데이터 · 이동수단 · 현금 · 응급카드만 먼저" : "Data, ride, cash and help card first"}</em>
+        </span>
+      </div>
+      <div class="scam-list">
+        <div class="scam-row">
+          <b>1. ${ko ? "데이터부터 연결" : "Get data first"}</b>
+          <span>${ko ? "공항 와이파이 인증 전에 eSIM을 켜 두면 지도·호출앱이 바로 열립니다." : "Turn the eSIM on before the airport wifi dance — maps and ride apps open at once."}</span>
+          <a class="tlink" href="${esc(AFF.airalo)}" target="_blank" rel="sponsored noopener noreferrer">${ko ? "eSIM 옵션 보기" : "See eSIM options"}<svg><use href="#i-chev"/></svg></a>
+        </div>
+        <div class="scam-row">
+          <b>2. ${ko ? "공항 → 시내 기준가" : "Airport → city baseline"}${airTxt ? " · " + esc(airTxt) : ""}</b>
+          <span>${esc(airTip || (ko ? "호객 정액보다 공식 철도·버스·호출앱 요금을 먼저 비교하세요." : "Compare official rail, bus or ride-app fares before any flat quote."))}</span>
+        </div>
+        <div class="scam-row">
+          <b>3. ${ko ? "현금 · 카드 · 응급 쇼카드" : "Cash, card and help showcard"}</b>
+          <span>${ko ? "소액 현금을 확보하고, 숙소 주소와 비상연락처를 한 화면에 띄워 두세요." : "Keep small bills handy and have your hotel address and emergency number on one screen."}</span>
+        </div>
+      </div>
+      <div class="scam-acts">
+        <button type="button" class="scam-more" id="sprintShowBtn">${ko ? "응급·숙소 쇼카드" : "Help & hotel card"}</button>
+        <button type="button" class="scam-all" id="sprintGuideBtn">${ko ? "입국·이동 상세" : "Arrival guide"}<svg><use href="#i-chev"/></svg></button>
+      </div>`;
+    const sb = box.querySelector("#sprintShowBtn");
+    if (sb) sb.onclick = () => openShowcards(city, "help");
+    const gb = box.querySelector("#sprintGuideBtn");
+    if (gb) gb.onclick = () => { state.guideTab = "arrive"; openTips(city); };
+    return box;
+  }
+
+  /* ---------- [6] how many times my home country ---------- */
+  function homeRatioInfo(amtInHome, cat) {
+    const h = homeC();
+    if (!h || !h.base || !isFinite(amtInHome) || amtInHome <= 0) return null;
+    const b = h.base;
+    // the closest thing the traveller already pays at home, per category
+    const ref = cat === "taxi" ? (b.taxi || b.transfer || b.meal)
+      : cat === "dining" ? (b.meal || b.bigmac)
+        : (b.bigmac || b.meal);
+    if (!ref || ref <= 0) return null;
+    const mult = amtInHome / ref;
+    if (!isFinite(mult) || mult <= 0) return null;
+    const rounded = mult < 0.2 ? mult.toFixed(2) : mult.toFixed(1);
+    const label = state.lang === "ko"
+      ? `${h.short[0]} 대비 ${rounded}배`
+      : `~${rounded}x vs ${h.short[1]}`;
+    const tone = mult <= 0.8 ? "good" : (mult >= 1.4 ? "bad" : "mid");
+    return { mult, rounded, label, tone };
+  }
+  function renderHomeMultiplierBadge(it, city) {
+    const h = homeC();
+    if (!h || h.cur === city.cur || !it || !it.f) return "";
+    const inHome = conv(mid(it.f), city.cur, h.cur);
+    const info = homeRatioInfo(inHome, it.c);
+    if (!info) return "";
+    return `<span class="home-ratio-badge ${info.tone}">${esc(info.label)}</span>`;
+  }
+
+  /* ---------- [7] three-step haggle ladder ---------- */
+  function buildHaggleLadder(it, city, quoted) {
+    const cur = city.cur;
+    const fairLo = Number(it.f && it.f[0]) || 0;
+    const fairHi = Number(it.f && it.f[1]) || fairLo;
+    const cau = Number(it.cau) || fairHi * 1.25;
+    const rip = Number(it.rip) || cau * 1.3;
+    const rawStart = fairLo > 0 ? Math.min(fairHi, Math.max(fairLo * 0.85, fairLo)) : fairHi * 0.7;
+    const startAmt = roundOffer(isFinite(quoted) && quoted > rawStart ? Math.min(rawStart, quoted * 0.65) : rawStart, cur);
+    const midAmt = roundOffer(offerTargetFor(it, cur), cur);
+    const walkAmt = roundOffer(Math.max(midAmt, Math.min(cau, rip * 0.9)), cur);
+    const ko = state.lang === "ko";
+    return [
+      { n: 1, tag: ko ? "시작가" : "Open", amt: startAmt, desc: ko ? "여유 있게 낮춰 부르는 첫 제안" : "Low opening counter" },
+      { n: 2, tag: ko ? "타협가" : "Target", amt: midAmt, desc: ko ? "정상 상한 · 합의 목표가" : "Fair ceiling target" },
+      { n: 3, tag: ko ? "철수선" : "Walk-away", amt: walkAmt, desc: ko ? "이 선을 넘기면 거절하고 이동" : "Refuse and walk above this" },
+    ];
+  }
+  function renderHaggleLadder(it, city, quoted) {
+    if (!it || it.fixed || it.ng === 0) return "";
+    const steps = buildHaggleLadder(it, city, quoted);
+    const ko = state.lang === "ko";
+    return `<div class="haggle-ladder">
+      <div class="hl-title">${ko ? "3단계 협상 사다리 · 누르면 쇼카드" : "3-step ladder · tap for the card"}</div>
+      ${steps.map(s => `<button type="button" class="show-row hl-step" data-ladder-amt="${s.amt}">
+        <span class="hl-n">${s.n}</span>
+        <span class="hl-txt"><b>${esc(s.tag)} · ${esc(money(s.amt, city.sym, city.cur))}</b><em>${esc(s.desc)}</em></span>
+        <span class="hl-cta">${ko ? "카드" : "Card"}</span>
+      </button>`).join("")}
+    </div>`;
+  }
+  function syncHaggleLadder(it, city, quoted) {
+    const slot = $("#offerSlot"); if (!slot) return;
+    const old = slot.querySelector(".haggle-ladder"); if (old) old.remove();
+    if (!(quoted > 0) || verdictOf(it, quoted) === "fair") return;
+    const html = renderHaggleLadder(it, city, quoted);
+    if (!html) return;
+    slot.insertAdjacentHTML("beforeend", html);
+    slot.querySelectorAll("[data-ladder-amt]").forEach(btn => {
+      btn.onclick = (e) => { e.preventDefault(); e.stopPropagation(); showOffer(city, it, +btn.dataset.ladderAmt); };
+    });
+  }
+
+  /* ---------- [2] night-market / restaurant finger order board ---------- */
+  // 옵션은 실제 문장 목록에서 고른다: base 문장 자신은 옵션에서 빠지므로 같은 말이 두 번
+  // 찍히지 않는다. 인덱스는 orderPhrases 목록 기준이라 base 를 바꿔도 유지된다.
+  const FINGER_MOD_RE = /맵|고수|얼음|포장|빼|덜/;
+  function modIndices(city, baseIdx) {
+    const list = orderPhrases(city);
+    const hit = list.map((o, i) => i).filter(i => i !== baseIdx && FINGER_MOD_RE.test(list[i].ko)).slice(0, 4);
+    return hit.length ? hit : list.map((o, i) => i).filter(i => i !== baseIdx).slice(0, 3);
+  }
+  function buildFingerOrder(base, qty, mods) {
+    const ko = state.lang === "ko";
+    const n = Math.max(1, Math.min(3, Number(qty) || 1));
+    const lines = [n > 1 ? base.loc + " ×" + n : base.loc].concat(mods.map(m => m.loc));
+    const meanBits = [ko ? base.ko : base.en];
+    if (n > 1) meanBits.push(ko ? `${n}인분` : `${n} servings`);
+    if (mods.length) meanBits.push(mods.map(m => (ko ? m.ko : m.en)).join(" · "));
+    return {
+      loc: lines.join("\n"),
+      sub: ko ? (base.kr || base.rom) : base.rom,
+      mean: meanBits.join(" · "),
+      foot: ko ? "이 화면을 보여주고 손가락으로 수량·옵션을 짚어 주세요" : "Show this screen and point to the quantity and options",
+    };
+  }
+  function fingerOrderPanel(city) {
+    const ko = state.lang === "ko";
+    const list = orderPhrases(city);
+    if (!list.length) return "";
+    const mods = modIndices(city, 0).map(i => list[i]);
+    return `<div class="hotel-box" id="fingerBoard">
+      <div class="hb-head"><b>${ko ? "손가락 주문판" : "Finger order board"}</b><em>${ko ? "수량·옵션을 고르고 크게 띄우기" : "Pick count and options, then show it big"}</em></div>
+      <div class="finger-label">${ko ? "수량" : "How many"}</div>
+      <div class="finger-chips" id="fingerQty">${[1, 2, 3].map(n => `<button type="button" class="chip${n === 1 ? " on" : ""}" data-fqty="${n}">${ko ? `${n}인분` : `×${n}`}</button>`).join("")}</div>
+      <div class="finger-label">${ko ? "기본 문장" : "Phrase"}</div>
+      <div class="finger-chips" id="fingerBase">${list.slice(0, 4).map((o, i) => `<button type="button" class="chip${i === 0 ? " on" : ""}" data-fidx="${i}">${esc(ko ? o.ko : o.en)}</button>`).join("")}</div>
+      <div class="finger-label">${ko ? "옵션 (여러 개 선택)" : "Options (pick any)"}</div>
+      <div class="finger-chips" id="fingerMods">${mods.map((o, i) => `<button type="button" class="chip" data-fmod="${modIndices(city, 0)[i]}">${esc(ko ? o.ko : o.en)}</button>`).join("")}</div>
+      <div class="hb-acts"><button type="button" class="btn-primary hb-save" id="fingerLaunchBtn">${ko ? "주문 카드 크게 보기" : "Open the order card"}</button></div>
+    </div>`;
+  }
+  function bindFingerOrder(city, st) {
+    const board = $("#fingerBoard"); if (!board) return;
+    const list = orderPhrases(city);
+    const ko = state.lang === "ko";
+    const paint = () => {
+      board.querySelectorAll("[data-fqty]").forEach(b => b.classList.toggle("on", +b.dataset.fqty === st.qty));
+      board.querySelectorAll("[data-fidx]").forEach(b => b.classList.toggle("on", +b.dataset.fidx === st.idx));
+      board.querySelectorAll("[data-fmod]").forEach(b => b.classList.toggle("on", st.mods.has(+b.dataset.fmod)));
+    };
+    // the option row follows the base sentence: the base never appears as its own option
+    const paintMods = () => {
+      const wrap = board.querySelector("#fingerMods"); if (!wrap) return;
+      const idx = modIndices(city, st.idx);
+      for (const m of Array.from(st.mods)) if (!idx.includes(m)) st.mods.delete(m);
+      wrap.innerHTML = idx.map(i => `<button type="button" class="chip" data-fmod="${i}">${esc(ko ? list[i].ko : list[i].en)}</button>`).join("");
+      wrap.querySelectorAll("[data-fmod]").forEach(b => b.onclick = () => {
+        const i = +b.dataset.fmod;
+        if (st.mods.has(i)) st.mods.delete(i); else st.mods.add(i);
+        paint();
+      });
+      paint();
+    };
+    board.querySelectorAll("[data-fqty]").forEach(b => b.onclick = () => { st.qty = +b.dataset.fqty; paint(); });
+    board.querySelectorAll("[data-fidx]").forEach(b => b.onclick = () => { st.idx = +b.dataset.fidx; paintMods(); });
+    paintMods();
+    const launch = board.querySelector("#fingerLaunchBtn");
+    if (launch) launch.onclick = () => {
+      const base = list[st.idx] || list[0];
+      if (!base) return;
+      const chosen = Array.from(st.mods).sort((a, b) => a - b).map(i => list[i]).filter(Boolean);
+      const built = buildFingerOrder(base, st.qty, chosen);
+      bigCard(built.loc, built.sub, built.mean, built.foot);
+    };
+  }
+
+  /* ---------- [4] three refusal showcards (no sound) ---------- */
+  function refusalCardsFor(city) {
+    const ko = state.lang === "ko";
+    const ph = (id) => (city.phr || []).find(p => p.id === id) || null;
+    const build = (id, titleKo, titleEn, whyKo, whyEn, fallback) => {
+      const p = ph(id);
+      return {
+        title: ko ? titleKo : titleEn,
+        why: ko ? whyKo : whyEn,
+        loc: p ? p.loc : fallback,
+        read: p ? (ko ? p.kr : p.rom) : "",
+        mean: p ? (ko ? p.ko : p.en) : (ko ? titleKo : titleEn),
+      };
+    };
+    return [
+      build("meter", "미터기 켜 주세요", "Turn on the meter", "정액 흥정 대신 미터 요금", "Meter fare instead of a flat quote", "Please turn on the meter"),
+      build("toomuch", "너무 비싸요", "Too expensive", "시세보다 높을 때 선 긋기", "Push back when the quote is high", "That is too expensive"),
+      build("no", "안 살게요, 갈게요", "No thanks, I'll pass", "협상이 안 될 때 정중히 마무리", "Polite exit when bargaining stops", "No thank you"),
+    ];
+  }
+  function refusalThreeCardBlock(city) {
+    const ko = state.lang === "ko";
+    const cards = refusalCardsFor(city);
+    return `<div class="refusal-block">
+      <div class="emg-title">${ko ? "거절 쇼카드 3종" : "3 refusal showcards"}<em>${ko ? "누르면 전체 화면" : "Tap for full screen"}</em></div>
+      <div class="show-list">
+        ${cards.map((c, i) => `<button type="button" class="show-row" data-refuse-idx="${i}">
+          <span class="sr-txt"><b>${esc(c.title)}</b><span class="sr-loc">${esc(c.loc)}</span><em>${esc(c.why)}</em></span>
+          <svg><use href="#i-chev"/></svg></button>`).join("")}
+      </div>
+    </div>`;
+  }
+  function bindRefusalThreeCard(city) {
+    const cards = refusalCardsFor(city);
+    $$("#sheetBody [data-refuse-idx]").forEach(btn => {
+      btn.onclick = () => {
+        const c = cards[+btn.dataset.refuseIdx];
+        if (!c) return;
+        bigCard(c.loc, c.read, c.mean, state.lang === "ko" ? "상대에게 이 화면을 보여주세요" : "Show this screen to them");
+      };
+    });
+  }
+
+  /* ---------- [5] split bill for 2–6 people ---------- */
+  function buildGroupSplitSummary(city, total, head, breakdown) {
+    const ko = state.lang === "ko";
+    const n = Math.max(2, Math.min(6, Number(head) || 2));
+    const h = homeC();
+    const per = total / n;
+    const perHome = h.cur !== city.cur ? homeLabel(conv(per, city.cur, h.cur)) : "";
+    const totalHome = h.cur !== city.cur ? homeLabel(conv(total, city.cur, h.cur)) : "";
+    const loc = money(total, city.sym, city.cur), perLoc = money(per, city.sym, city.cur);
+    if (ko) {
+      return [
+        `[${L(city.name)} 더치페이 · ${n}인]`,
+        `총액: ${loc}${totalHome ? ` (${totalHome})` : ""}`,
+        `1인당: ${perLoc}${perHome ? ` (${perHome})` : ""}`,
+        breakdown ? `내역: ${breakdown}` : "",
+      ].filter(Boolean).join("\n");
+    }
+    return [
+      `[${L(city.name)} split · ${n} people]`,
+      `Total: ${loc}${totalHome ? ` (${totalHome})` : ""}`,
+      `Per person: ${perLoc}${perHome ? ` (${perHome})` : ""}`,
+      breakdown ? `Breakdown: ${breakdown}` : "",
+    ].filter(Boolean).join("\n");
+  }
+  function groupSplitWidget(city) {
+    const ko = state.lang === "ko";
+    return `<div class="hotel-box" id="groupSplitBox">
+      <div class="hb-head"><b>${ko ? "2~6인 더치페이" : "Split the bill (2–6)"}</b><em>${ko ? "1인당 금액과 단톡방 문구" : "Per-person share and a chat-ready line"}</em></div>
+      <div class="finger-chips" id="splitHead">${[2, 3, 4, 5, 6].map(n => `<button type="button" class="chip${n === 2 ? " on" : ""}" data-split-n="${n}">${ko ? `${n}인` : `${n}p`}</button>`).join("")}</div>
+      <label class="fld"><span>${ko ? `정산할 총액 (${city.cur})` : `Total to split (${city.cur})`}</span>
+        <div class="price-in"><b>${esc(city.sym)}</b><input id="splitTotalIn" type="text" inputmode="decimal" autocomplete="off" placeholder="0"></div></label>
+      <div class="tax-out" id="splitOut"><span>${ko ? "총액을 입력하면 1인당 금액과 복사 문구가 만들어집니다" : "Enter the total for the per-person share"}</span></div>
+      <div class="hb-acts"><button type="button" class="btn-primary hb-save" id="splitCopyBtn">${ko ? "단톡방 문구 복사" : "Copy for chat"}</button></div>
+    </div>`;
+  }
+  function bindGroupSplit(city) {
+    const box = $("#groupSplitBox"); if (!box) return;
+    let n = 2;
+    const refresh = () => {
+      const out = $("#splitOut"); if (!out) return;
+      const total = numVal($("#splitTotalIn").value);
+      const ko = state.lang === "ko";
+      if (!isFinite(total) || total <= 0) {
+        out.className = "tax-out";
+        out.innerHTML = `<span>${ko ? "총액을 입력하면 1인당 금액과 복사 문구가 만들어집니다" : "Enter the total for the per-person share"}</span>`;
+        return;
+      }
+      const per = total / n;
+      out.className = "tax-out on";
+      out.innerHTML = `<div class="tax-total"><span>${ko ? `1인당 (${n}인)` : `Per person (${n})`}</span><b>${esc(money(per, city.sym, city.cur))}</b><em>${esc(homeAmt(per, city.cur))}</em></div>`;
+    };
+    box.querySelectorAll("[data-split-n]").forEach(b => b.onclick = () => {
+      box.querySelectorAll("[data-split-n]").forEach(x => x.classList.remove("on"));
+      b.classList.add("on"); n = +b.dataset.splitN; refresh();
+    });
+    const inp = $("#splitTotalIn");
+    if (inp) inp.addEventListener("input", refresh);
+    const cp = $("#splitCopyBtn");
+    if (cp) cp.onclick = () => {
+      const total = numVal($("#splitTotalIn").value);
+      if (!isFinite(total) || total <= 0) { toast(t("needPrice")); if (inp) inp.focus(); return; }
+      const taxOut = $("#taxOut");
+      const note = taxOut && taxOut.classList.contains("on") ? taxOut.innerText.replace(/\s+/g, " ").trim() : "";
+      copyText(buildGroupSplitSummary(city, total, n, note));
+    };
+  }
+
+  /* ======================================================================
+     v8.2 — settings, theme, country checklist, community
+     ====================================================================== */
+
+  /* ---------- theme ---------- */
+  const isDark = () => document.documentElement.getAttribute("data-theme") === "dark";
+  function applyTheme(mode) {
+    const dark = mode === "dark";
+    if (dark) document.documentElement.setAttribute("data-theme", "dark");
+    else document.documentElement.removeAttribute("data-theme");
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", dark ? "#141210" : "#FAF8F5");
+    const tgl = $("#setDark");
+    if (tgl) {
+      tgl.classList.toggle("on", dark);
+      tgl.setAttribute("aria-checked", dark ? "true" : "false");
+    }
+  }
+  // One place that changes the language: the top bar and the settings sheet both call it.
+  function setLang(lang) {
+    if (lang !== "ko" && lang !== "en") return;
+    state.lang = lang; S.setPref("lang", lang);
+    document.documentElement.lang = lang;
+    applyLangHome(lang); syncLangButtons(); syncHomePill();
+    if (state.city) { const c = state.packs[state.city]; if (c) { renderCity(c); renderHomeBar(); } }
+    else renderHome();
+    renderQuickBar();
+    history.replaceState(null, "", "#/" + lang + "/" + (state.city || ""));
+  }
+
+  /* ---------- settings ---------- */
+  function openSettings() {
+    const ko = state.lang === "ko";
+    const h = homeC();
+    const dark = isDark();
+    const body = $("#sheetBody");
+    body.innerHTML = `
+      <div class="sheet-head"><span class="sh-ico" style="--ac:var(--brand)"><svg><use href="#i-gear"/></svg></span>
+        <div class="sh-txt"><h2 id="sheetTitle">${ko ? "설정" : "Settings"}</h2><p>${ko ? "화면·저장·기준 통화를 한곳에서" : "Display, offline saving, currency"}</p></div>
+        <button class="iconbtn" data-close aria-label="${ko ? "닫기" : "Close"}"><svg><use href="#i-close"/></svg></button></div>
+      <div class="set-group">
+        <div class="set-row static">
+          <span class="set-ico"><svg><use href="#i-wallet"/></svg></span>
+          <span class="set-txt"><b>${ko ? "야간 모드" : "Night mode"}</b><em>${ko ? "어두운 화면으로 보기" : "Warm dark theme"}</em></span>
+          <button type="button" class="switch${dark ? " on" : ""}" id="setDark" role="switch" aria-checked="${dark ? "true" : "false"}" aria-label="${ko ? "야간 모드" : "Night mode"}"><i></i></button>
+        </div>
+        <button type="button" class="set-row" id="setOffline">
+          <span class="set-ico"><svg><use href="#i-plane"/></svg></span>
+          <span class="set-txt"><b>${ko ? "오프라인 저장" : "Save for offline"}</b><em>${ko ? "도시 데이터를 기기에 내려받기" : "Download city data to this device"}</em></span>
+          <svg class="set-chev"><use href="#i-chev"/></svg>
+        </button>
+        <button type="button" class="set-row" id="setHome">
+          <span class="set-ico">${flagBadge(h.code)}</span>
+          <span class="set-txt"><b>${ko ? "기준 통화" : "Baseline currency"}</b><em>${esc(h.name[ko ? 0 : 1])} · ${esc(h.cur)}</em></span>
+          <svg class="set-chev"><use href="#i-chev"/></svg>
+        </button>
+        <div class="set-row static">
+          <span class="set-ico"><svg><use href="#i-globe"/></svg></span>
+          <span class="set-txt"><b>${ko ? "언어" : "Language"}</b><em>${ko ? "화면 문구와 쇼카드" : "Screen copy and show cards"}</em></span>
+          <div class="langsw set-lang"><button data-setlang="ko">KO</button><button data-setlang="en">EN</button></div>
+        </div>
+      </div>
+      <p class="set-note">${ko ? "LocalBible v8.2 · 데이터 기준 2026-12-01 · 설정은 이 기기에만 저장됩니다." : "LocalBible v8.2 · data as of 2026-12-01 · settings stay on this device."}</p>`;
+    openSheet();
+    body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    const tgl = $("#setDark");
+    if (tgl) tgl.onclick = () => {
+      const next = isDark() ? "light" : "dark";
+      applyTheme(next); S.setPref("theme", next);
+    };
+    const off = $("#setOffline"); if (off) off.onclick = () => openOffline();
+    const hm = $("#setHome"); if (hm) hm.onclick = () => openHomeSheet();
+    body.querySelectorAll("[data-setlang]").forEach(b => {
+      b.classList.toggle("on", b.dataset.setlang === state.lang);
+      b.onclick = () => setLang(b.dataset.setlang);
+    });
+  }
+
+  /* ---------- country checklist ---------- */
+  // Entry rules, plugs and ride apps per country, as [한국어, English]. Each line is a
+  // reminder to check the official page, not a substitute for it.
+  const CHECK_DATA = {
+    thailand: { entry: [["무비자 90일", "Visa-free 90 days"], ["태국 디지털 입국카드(TDAC) 사전 작성 — 도착 3일 전부터", "Thailand Digital Arrival Card (TDAC) — open 3 days before arrival"]], plug: ["220V · A/C형(납작·둥근 혼용)", "220V · type A/C"], apps: ["Grab, Bolt, LINE MAN", "Grab, Bolt, LINE MAN"] },
+    vietnam: { entry: [["무비자 단기 체류 — 여권 잔여 유효기간 6개월 확인", "Visa-free short stay — passport valid 6+ months"]], plug: ["220V · A/C형", "220V · type A/C"], apps: ["Grab, Be", "Grab, Be"] },
+    japan: { entry: [["무비자 90일", "Visa-free 90 days"], ["Visit Japan Web 사전 등록(입국·세관 QR)", "Visit Japan Web pre-registration (immigration + customs QR)"]], plug: ["100V · A형(납작 2핀) · 50/60Hz", "100V · type A · 50/60Hz"], apps: ["Suica/PASMO, GO, PayPay", "Suica/PASMO, GO, PayPay"] },
+    taiwan: { entry: [["무비자 90일", "Visa-free 90 days"], ["출국항공권·숙소 주소 준비", "Have your return ticket and hotel address ready"]], plug: ["110V · A형", "110V · type A"], apps: ["Uber, EasyCard(悠遊卡)", "Uber, EasyCard"] },
+    singapore: { entry: [["무비자 90일", "Visa-free 90 days"], ["SG Arrival Card — 입국 3일 전부터 무료 작성", "SG Arrival Card — free, from 3 days before arrival"]], plug: ["230V · G형(영국식 3핀)", "230V · type G"], apps: ["Grab, SimplyGo, Google Maps", "Grab, SimplyGo, Google Maps"] },
+    indonesia: { entry: [["도착비자(e-VOA) 또는 사전 비자", "Visa on arrival (e-VOA) or pre-arranged visa"], ["발리 관광세 별도 납부", "Bali tourist levy paid separately"]], plug: ["230V · C/F형", "230V · type C/F"], apps: ["Grab, Gojek", "Grab, Gojek"] },
+    india: { entry: [["전자비자(e-Visa) 사전 발급 필수", "e-Visa must be issued before you fly"], ["도착 공항에서 비자 확인 줄 별도", "Expect a separate visa check queue on arrival"]], plug: ["230V · C/D형", "230V · type C/D"], apps: ["Uber, Ola", "Uber, Ola"] },
+    "south-korea": { entry: [["국내 여행 — 신분증 챙기기", "Domestic trip — bring photo ID"]], plug: ["220V · C/F형", "220V · type C/F"], apps: ["카카오T, 카카오맵", "Kakao T, Kakao Map"] },
+    france: { entry: [["솅겐 무비자 90/180일", "Schengen visa-free 90/180 days"], ["ETIAS 시행 여부 출발 전 확인", "Check whether ETIAS is live before you fly"]], plug: ["230V · C/E형", "230V · type C/E"], apps: ["Uber, Bolt, Citymapper", "Uber, Bolt, Citymapper"] },
+    spain: { entry: [["솅겐 무비자 90/180일", "Schengen visa-free 90/180 days"], ["바르셀로나 등 관광지 소매치기 주의", "Pickpockets in Barcelona and other sights"]], plug: ["230V · C/F형", "230V · type C/F"], apps: ["Uber, Bolt, Cabify", "Uber, Bolt, Cabify"] },
+    "united-kingdom": { entry: [["무비자 6개월", "Visa-free 6 months"], ["영국 ETA(전자여행허가) 사전 신청 — 한국인도 대상", "UK ETA (electronic travel authorisation) — required for Koreans"]], plug: ["230V · G형", "230V · type G"], apps: ["Uber, Bolt, Citymapper", "Uber, Bolt, Citymapper"] },
+    italy: { entry: [["솅겐 무비자 90/180일", "Schengen visa-free 90/180 days"], ["주요 유적지 사전 예약", "Book the big sights in advance"]], plug: ["230V · C/F/L형", "230V · type C/F/L"], apps: ["FreeNow, Trenitalia", "FreeNow, Trenitalia"] },
+    netherlands: { entry: [["솅겐 무비자 90/180일", "Schengen visa-free 90/180 days"]], plug: ["230V · C/F형", "230V · type C/F"], apps: ["9292, Uber", "9292, Uber"] },
+    czechia: { entry: [["솅겐 무비자 90/180일", "Schengen visa-free 90/180 days"], ["프라하 환전소 수수료 확인", "Check the fee at Prague exchange offices"]], plug: ["230V · C/E형", "230V · type C/E"], apps: ["Bolt, PID Lítačka", "Bolt, PID Lítačka"] },
+    portugal: { entry: [["솅겐 무비자 90/180일", "Schengen visa-free 90/180 days"]], plug: ["230V · C/F형", "230V · type C/F"], apps: ["Uber, Bolt", "Uber, Bolt"] },
+    hungary: { entry: [["솅겐 무비자 90/180일", "Schengen visa-free 90/180 days"], ["부다페스트 승차권은 탑승 전 검표", "Validate the Budapest ticket before boarding"]], plug: ["230V · C/F형", "230V · type C/F"], apps: ["Bolt, BudapestGO", "Bolt, BudapestGO"] },
+    turkiye: { entry: [["무비자 90일", "Visa-free 90 days"]], plug: ["230V · C/F형", "230V · type C/F"], apps: ["BiTaksi, Uber", "BiTaksi, Uber"] },
+    uae: { entry: [["무비자 90일", "Visa-free 90 days"], ["두바이 호텔 관광세 별도", "Dubai hotel tourist fee charged separately"]], plug: ["230V · G형", "230V · type G"], apps: ["Careem, Uber", "Careem, Uber"] },
+    morocco: { entry: [["무비자 90일", "Visa-free 90 days"], ["입국 카드는 기내에서 작성", "Fill the arrival card on the plane"]], plug: ["220V · C/E형", "220V · type C/E"], apps: ["Careem, inDrive", "Careem, inDrive"] },
+    egypt: { entry: [["무비자 30일(관광)", "Visa-free 30 days (tourist)"], ["카이로 공항 비자 스티커 줄 확인", "Check the visa-sticker queue at Cairo airport"]], plug: ["220V · C/F형", "220V · type C/F"], apps: ["Uber, Careem", "Uber, Careem"] },
+    "united-states": { entry: [["ESTA 사전 승인 필수(유료)", "ESTA approval required (paid)"], ["여권 유효기간 6개월 이상", "Passport valid 6+ months"]], plug: ["120V · A/B형", "120V · type A/B"], apps: ["Uber, Lyft", "Uber, Lyft"] },
+    mexico: { entry: [["무비자 90일", "Visa-free 90 days"], ["칸쿤 Visitax(킨타나로오 관광세) 별도", "Cancún Visitax (Quintana Roo tourist tax) separately"]], plug: ["120V · A/B형", "120V · type A/B"], apps: ["Uber, DiDi", "Uber, DiDi"] },
+  };
+  const CHECK_COMMON = [
+    { id: "esim", t: ["eSIM 또는 유심", "eSIM or local SIM"], hint: ["출국 전 개통해 두면 공항에서 지도·호출앱이 바로 열립니다", "Activate before landing so maps and ride apps open at the airport"] },
+    { id: "card", t: ["트래블월렛·트래블로그 카드", "Travel debit card"], hint: ["현금 없이 결제하고 ATM 인출까지", "Pay and withdraw without cash"] },
+    { id: "cash", t: ["소액 현금", "Small cash"], hint: ["시장·노점·택시 잔돈용", "For markets, stalls and taxi change"] },
+    { id: "meds", t: ["상비약", "Basic medicine"], hint: ["해열·소화·지사제, 처방전 사본", "Fever, stomach, prescription copy"] },
+    { id: "copy", t: ["여권 사본·사진", "Passport copy"], hint: ["분실 대비 종이·휴대폰 사본", "Paper and phone copy in case of loss"] },
+    { id: "adapter", t: ["멀티 어댑터", "Multi adapter"], hint: ["A·C·G형 한 번에", "Covers A, C and G plugs"] },
+  ];
+  const CHECK_SEC = { entry: ["입국·비자·사전신고", "Entry & pre-arrival"], plug: ["전원·콘센트", "Power & plug"], apps: ["현지 필수 앱", "Local apps"], kit: ["기본 준비물", "Basic kit"] };
+  function checkGroups(slug) {
+    const i = state.lang === "ko" ? 0 : 1;
+    const d = CHECK_DATA[slug] || {};
+    const rows = [];
+    (d.entry || []).forEach((x, n) => rows.push({ id: "visa" + n, sec: "entry", t: x[i], d: "" }));
+    if (d.plug) rows.push({ id: "plug", sec: "plug", t: d.plug[i], d: "" });
+    if (d.apps) rows.push({ id: "apps", sec: "apps", t: d.apps[i], d: "" });
+    CHECK_COMMON.forEach(c => rows.push({ id: c.id, sec: "kit", t: c.t[i], d: c.hint[i] }));
+    return rows;
+  }
+  const chkKey = (c, id) => "chk_" + c + "_" + id;
+  function openChecklist(slug) {
+    const ko = state.lang === "ko";
+    const countries = [];
+    (state.list || []).forEach(c => {
+      let g = countries.find(x => x.slug === c.countrySlug);
+      if (!g) { g = { slug: c.countrySlug, name: c.country, cities: [] }; countries.push(g); }
+      g.cities.push(c);
+    });
+    const cur = slug || state.chkCountry || (state.city && (state.list || []).find(c => c.slug === state.city) || {}).countrySlug || "thailand";
+    state.chkCountry = cur;
+    const body = $("#sheetBody");
+    body.innerHTML = `
+      <div class="sheet-head"><span class="sh-ico" style="--ac:var(--teal)"><svg><use href="#i-check"/></svg></span>
+        <div class="sh-txt"><h2 id="sheetTitle">${ko ? "준비물 체크리스트" : "Packing checklist"}</h2><p>${ko ? "나라를 고르면 입국·전원·앱까지" : "Pick a country: entry, power, apps"}</p></div>
+        <button class="iconbtn" data-close aria-label="${ko ? "닫기" : "Close"}"><svg><use href="#i-close"/></svg></button></div>
+      <label class="fld chk-country"><span>${ko ? "나라 · 도시" : "Country / city"}</span>
+        <select id="chkSel">${countries.map(x => `<option value="${x.slug}"${x.slug === cur ? " selected" : ""}>${esc(x.name[ko ? 0 : 1])} · ${esc(x.cities.map(c => c.name[ko ? 0 : 1]).join(" / "))}</option>`).join("")}</select>
+      </label>
+      <div id="chkBody"></div>`;
+    openSheet();
+    body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    const sel = $("#chkSel");
+    if (sel) sel.onchange = () => { state.chkCountry = sel.value; paintChecklist(); };
+    paintChecklist();
+    bindSheetDelegate((e) => {
+      const row = e.target.closest("[data-chk]");
+      if (!row) return;
+      const c = state.chkCountry, id = row.dataset.chk;
+      const k = chkKey(c, id);
+      const prefs = Object.assign({}, S.prefs().chk || {});
+      if (prefs[k]) delete prefs[k]; else prefs[k] = 1;
+      S.setPref("chk", prefs);
+      paintChecklist();
+    });
+  }
+  function paintChecklist() {
+    const box = $("#chkBody"); if (!box) return;
+    const ko = state.lang === "ko";
+    const c = state.chkCountry;
+    const rows = checkGroups(c);
+    const prefs = S.prefs().chk || {};
+    const done = rows.filter(r => prefs[chkKey(c, r.id)]).length;
+    const pct = rows.length ? Math.round((done / rows.length) * 100) : 0;
+    box.innerHTML = `
+      <div class="chk-progress">
+        <div class="chk-bar"><i style="width:${pct}%"></i></div>
+        <span>${done}/${rows.length} ${ko ? "완료" : "done"}</span>
+      </div>
+      ${["entry", "plug", "apps", "kit"].map(g => {
+        const list = rows.filter(r => r.sec === g);
+        if (!list.length) return "";
+        return `<div class="chk-sec">${esc(CHECK_SEC[g][ko ? 0 : 1])}</div>
+          ${list.map(r => {
+            const on = !!prefs[chkKey(c, r.id)];
+            return `<button type="button" class="chk-row${on ? " on" : ""}" data-chk="${esc(r.id)}" aria-pressed="${on}">
+              <span class="chk-box"><svg><use href="#i-check"/></svg></span>
+              <span class="chk-txt"><b>${esc(r.t)}</b>${r.d ? `<em>${esc(r.d)}</em>` : ""}</span></button>`;
+          }).join("")}`;
+      }).join("")}
+      <p class="chk-note">${ko ? "체크한 항목은 이 기기에 저장됩니다. 입국 규정은 출발 전 공식 사이트에서 한 번 더 확인하세요." : "Ticks stay on this device. Re-check entry rules on the official site before you fly."}</p>`;
+  }
+
+  /* ---------- community ---------- */
+  // Seed posts are labelled 가이드 in the list: they come from the city guide data, not
+  // from other travellers. Only posts written on this device are marked 내 글.
+  const COMM_SEED = [
+    { city: "bangkok", cat: "tip", by: "가이드", ts: 1795536000000, title: "공항철도 ARL이 제일 싸요", body: "수완나품에서 시내까지 ฿45, 26분. 호객 택시가 부르는 ฿350~580과 비교하면 8배 차이입니다." },
+    { city: "bangkok", cat: "warn", by: "가이드", ts: 1795526000000, title: "왕궁 앞 “오늘 문 닫았다”는 호객", body: "공식 매표소에서 휴관일을 직접 확인하세요. 근처 투어로 유인하는 말은 대부분 수수료를 받는 호객입니다." },
+    { city: "tokyo", cat: "tip", by: "가이드", ts: 1795516000000, title: "공항철도 vs 리무진버스", body: "나리타에서 시내까지는 스카이라이너·게이세이선이 빠르고, 짐이 많으면 리무진버스가 편합니다. 택시는 2만엔 이상입니다." },
+    { city: "tokyo", cat: "tip", by: "가이드", ts: 1795506000000, title: "편의점은 교통카드 한 장으로", body: "Suica에 충전해 두면 편의점·자판기·버스까지 됩니다. 현금만 되는 곳은 드뭅니다." },
+    { city: "paris", cat: "warn", by: "가이드", ts: 1795496000000, title: "에펠탑 앞 ‘친구 만들기’ 제안 주의", body: "서명받기·팔찌 씌우기·설문이 모두 소매치기 수법입니다. 가방은 앞으로, 지퍼는 손 닿는 곳에." },
+    { city: "paris", cat: "price", by: "가이드", ts: 1795486000000, title: "테라스석과 바 가격이 다릅니다", body: "메뉴판에 comptoir(바)와 salle(홀) 가격이 따로 적혀 있어요. 서서 마시면 더 쌉니다." },
+    { city: "da-nang", cat: "tip", by: "가이드", ts: 1795476000000, title: "공항은 그랩이 정액 흥정보다 쌉니다", body: "차량 번호 확인 후 탑승하세요. 호텔 픽업보다 30% 정도 저렴합니다." },
+    { city: "barcelona", cat: "warn", by: "가이드", ts: 1795466000000, title: "람블라스 소매치기 3대 수법", body: "지도 보며 서 있기, 가방 열린 채 사진 찍기, 인파 속 셀카가 표적입니다. 한 손은 항상 가방에." },
+    { city: "singapore", cat: "price", by: "가이드", ts: 1795456000000, title: "호커센터가 호텔 조식보다 낫습니다", body: "차이펀 3~5 SGD, 콥티 1.2 SGD. 관광지 몰 푸드코트는 1.5~2배입니다." },
+    { city: "london", cat: "tip", by: "가이드", ts: 1795446000000, title: "Oyster 대신 컨택리스 카드", body: "같은 요금에 카드 등록 없이 탑승할 수 있고 1일 상한액이 자동 적용됩니다." },
+    { city: "taipei", cat: "tip", by: "가이드", ts: 1795436000000, title: "야시장은 18시 이후가 활발", body: "스린·닝샤 야시장 모두 18시 이후에 열기가 올라갑니다. 지하철 2호선으로 접근하세요." },
+    { city: "istanbul", cat: "warn", by: "가이드", ts: 1795426000000, title: "그랜드바자르는 시작가의 3분의 1부터", body: "첫 제안의 30~40%부터 부르세요. 카드 결제 시 수수료를 붙이는 가게도 있습니다." },
+  ];
+  const COMM_CATS = { price: ["물가 제보", "Price"], tip: ["꿀팁", "Tips"], warn: ["주의사항", "Warning"], meet: ["동행", "Meet-up"] };
+  function commPosts() {
+    const mine = (S.prefs().commPosts || []).map(p => Object.assign({ mine: true }, p));
+    return mine.concat(COMM_SEED);
+  }
+  function openCommunity(slug) {
+    const ko = state.lang === "ko";
+    state.commCity = slug || state.commCity || (state.city || "all");
+    state.commCat = state.commCat || "all";
+    const body = $("#sheetBody");
+    const cities = (state.list || []).filter(c => c.slug);
+    body.innerHTML = `
+      <div class="sheet-head"><span class="sh-ico" style="--ac:var(--brand)"><svg><use href="#i-chat"/></svg></span>
+        <div class="sh-txt"><h2 id="sheetTitle">${ko ? "커뮤니티" : "Community"}</h2><p>${ko ? "도시별 물가 제보 · 꿀팁 · 주의사항" : "Price reports, tips and warnings by city"}</p></div>
+        <button class="iconbtn" data-close aria-label="${ko ? "닫기" : "Close"}"><svg><use href="#i-close"/></svg></button></div>
+      <p class="comm-mode">${ko ? "현재 기기 저장 모드 — 서버 연동 전입니다. 내가 쓴 글은 이 기기에만 남습니다." : "Device-only mode — not synced to a server yet. Your posts stay on this device."}</p>
+      <div class="comm-filters">
+        <select id="commCity" aria-label="${ko ? "도시" : "City"}">
+          <option value="all"${state.commCity === "all" ? " selected" : ""}>${ko ? "모든 도시" : "All cities"}</option>
+          ${cities.map(c => `<option value="${c.slug}"${c.slug === state.commCity ? " selected" : ""}>${esc(c.name[ko ? 0 : 1])}</option>`).join("")}
+        </select>
+        <button type="button" class="comm-write" id="commWrite">${ko ? "글쓰기" : "Write"}</button>
+      </div>
+      <div class="finger-chips" id="commCat">${["all", "price", "tip", "warn", "meet"].map(k => `<button type="button" class="chip${state.commCat === k ? " on" : ""}" data-ccat="${k}">${k === "all" ? (ko ? "전체" : "All") : COMM_CATS[k][ko ? 0 : 1]}</button>`).join("")}</div>
+      <div id="commForm"></div>
+      <div id="commList" class="comm-list"></div>`;
+    openSheet();
+    body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    const sel = $("#commCity");
+    if (sel) sel.onchange = () => { state.commCity = sel.value; paintCommunity(); };
+    bindSheetDelegate((e) => {
+      const chip = e.target.closest("[data-ccat]");
+      if (chip) { state.commCat = chip.dataset.ccat; paintCommunity(); return; }
+      if (e.target.closest("#commWrite")) {
+        $("#commForm").innerHTML = commForm();
+        bindCommForm();
+        return;
+      }
+    });
+    paintCommunity();
+  }
+  function paintCommunity() {
+    const list = $("#commList"); if (!list) return;
+    const ko = state.lang === "ko";
+    const cat = $("#commCat");
+    if (cat) cat.querySelectorAll("[data-ccat]").forEach(b => b.classList.toggle("on", b.dataset.ccat === state.commCat));
+    const all = commPosts().filter(p => (state.commCity === "all" || p.city === state.commCity) && (state.commCat === "all" || p.cat === state.commCat));
+    all.sort((a, b) => b.ts - a.ts);
+    if (!all.length) {
+      list.innerHTML = `<p class="comm-empty">${ko ? "이 도시에는 아직 글이 없어요. 첫 글을 남겨 보세요." : "No posts for this city yet. Start the first one."}</p>`;
+      return;
+    }
+    list.innerHTML = all.map(p => {
+      const city = (state.list || []).find(c => c.slug === p.city);
+      return `<article class="comm-post">
+        <div class="cp-top"><span class="cp-cat c-${esc(p.cat)}">${esc((COMM_CATS[p.cat] || COMM_CATS.tip)[ko ? 0 : 1])}</span>${city ? `<span class="cp-city">${esc(city.name[ko ? 0 : 1])}</span>` : ""}<span class="${p.mine ? "cp-mine" : "cp-seed"}">${p.mine ? (ko ? "내 글" : "Mine") : (ko ? "가이드" : "Guide")}</span><span class="cp-when">${esc(fmtDate(p.ts))}</span></div>
+        <b>${esc(p.title)}</b>${p.body ? `<p>${esc(p.body)}</p>` : ""}
+        <span class="cp-by">${esc(p.by || "")}</span>
+      </article>`;
+    }).join("");
+  }
+  function commForm() {
+    const ko = state.lang === "ko";
+    const cities = (state.list || []).filter(c => c.slug);
+    const pre = state.commCity !== "all" ? state.commCity : (state.city || "bangkok");
+    return `<div class="comm-form">
+      <div class="cf-head"><b>${ko ? "글쓰기" : "New post"}</b><button type="button" class="cf-x" data-cfclose>${ko ? "취소" : "Cancel"}</button></div>
+      <label class="fld"><span>${ko ? "도시" : "City"}</span><select id="cfCity">${cities.map(c => `<option value="${c.slug}"${c.slug === pre ? " selected" : ""}>${esc(c.name[ko ? 0 : 1])}</option>`).join("")}</select></label>
+      <div class="fld"><span>${ko ? "분류" : "Category"}</span><div class="chips" id="cfCat">${Object.keys(COMM_CATS).map((k, i) => `<button type="button" class="chip${i === 0 ? " on" : ""}" data-cfcat="${k}">${esc(COMM_CATS[k][ko ? 0 : 1])}</button>`).join("")}</div></div>
+      <label class="fld"><span>${ko ? "제목" : "Title"}</span><input id="cfTitle" type="text" maxlength="60" placeholder="${ko ? "예: 이 식당 이 가격 맞나요?" : "e.g. Is this price normal?"}"></label>
+      <label class="fld"><span>${ko ? "내용" : "Body"}</span><input id="cfBody" type="text" maxlength="300" placeholder="${ko ? "어디서 얼마를 불렀는지 적어 주세요" : "Where and how much were you quoted?"}"></label>
+      <button type="button" class="btn-primary submit" id="cfSubmit">${ko ? "올리기" : "Post"}</button>
+      <p class="rep-note">${ko ? "이 기기에만 저장됩니다 · 서버 전송 없음" : "Saved in this browser only · not sent to a server"}</p>
+    </div>`;
+  }
+  function bindCommForm() {
+    const ko = state.lang === "ko";
+    let cat = "price";
+    const chips = $$("#cfCat .chip");
+    chips.forEach(b => b.onclick = () => { chips.forEach(x => x.classList.remove("on")); b.classList.add("on"); cat = b.dataset.cfcat; });
+    const x = $("[data-cfclose]");
+    if (x) x.onclick = () => { const box = $("#commForm"); if (box) box.innerHTML = ""; };
+    const sub = $("#cfSubmit");
+    if (!sub) return;
+    sub.onclick = () => {
+      const title = ($("#cfTitle").value || "").trim();
+      const text = ($("#cfBody").value || "").trim();
+      if (!title) { toast(ko ? "제목을 입력하세요" : "Add a title"); $("#cfTitle").focus(); return; }
+      const post = { id: "c" + Date.now().toString(36), city: $("#cfCity").value, cat, title, body: text, by: ko ? "나" : "Me", ts: Date.now() };
+      const arr = S.prefs().commPosts || [];
+      arr.unshift(post);
+      S.setPref("commPosts", arr.slice(0, 60));
+      state.commCity = post.city; state.commCat = "all";
+      const sel = $("#commCity"); if (sel) sel.value = post.city;
+      $("#commForm").innerHTML = "";
+      paintCommunity();
+      toast(S.lastWriteOk() ? (ko ? "글을 올렸습니다 (이 기기에만 저장)" : "Posted (this device only)") : t("offFail"));
+    };
   }
 
   /* ---------- search ---------- */
@@ -2099,12 +2753,9 @@
       return `<div class="sr-group"><div class="sr-city">${esc(L(c.name))} · ${esc(L(c.country))}</div>${groups[slug].map(r =>
         `<button class="sr-row" data-c="${slug}" data-i="${esc(r.i)}"><span>${esc(r.n[state.lang === "ko" ? 0 : 1])}</span><b>${money(r.f[0], c.sym, c.cur)}${r.f[1] !== r.f[0] ? "–" + fmtNum(r.f[1], c.cur) : ""}</b></button>`).join("")}</div>`;
     }).join("");
-    box.querySelectorAll("[data-c]").forEach(b => b.onclick = async () => {
-      const slug = b.dataset.c, iid = b.dataset.i;
+    box.querySelectorAll("[data-c]").forEach(b => b.onclick = () => {
       $("#searchWrap").hidden = true; document.body.classList.remove("locked", "sheet-open");
-      await enterCity(slug);
-      const pack = state.packs[slug];
-      if (pack) { const it = pack.items.find(x => x.id === iid); if (it) setTimeout(() => openItem(pack, it), 140); }
+      openCityItem(b.dataset.c, b.dataset.i, { delay: 140 });
     });
   }
 
@@ -2129,22 +2780,48 @@
     $("#sheetBody").querySelectorAll("[data-slug]").forEach(b => b.onclick = () => { closeSheet(); enterCity(b.dataset.slug); });
   }
 
-  async function openCityItem(slug, id) {
+  // Search results, deep links and any future widget land on one item: open the city
+  // first when needed, then the item sheet, without a second full page render.
+  async function openCityItem(slug, id, opts = {}) {
     try {
       const pack = await loadCity(slug);
-      const it = pack.items.find(i => i.id === id);
-      if (it) openItem(pack, it);
+      const it = (pack.items || []).find(i => i.id === id);
+      if (!it) { toast(t("noResult")); return; }
+      if (state.city !== slug) await enterCity(slug, opts.fromRoute);
+      setTimeout(() => openItem(pack, it), opts.delay || 0);
     } catch (e) { toast(t("cityLoadFail")); }
   }
 
   /* ---------- sheets ---------- */
-  function openSheet() { $("#sheetWrap").hidden = false; document.body.classList.add("locked", "sheet-open"); $("#sheet").scrollTop = 0; }
-  function closeSheet() { $("#sheetWrap").hidden = true; document.body.classList.remove("locked", "sheet-open"); }
+  // One delegated click handler per sheet body. openTips() and bindShowSheet() both used
+  // to assign body.onclick, so the later one silently took over every tap inside the
+  // sheet and an unrelated sheet kept the previous handler alive after it was replaced.
+  function bindSheetDelegate(handler) {
+    const body = $("#sheetBody");
+    if (!body) return;
+    body.onclick = (e) => {
+      if (e.target.closest("[data-close]")) { closeSheet(); return; }
+      if (handler) handler(e);
+    };
+  }
+  function resetOverlays() {
+    $("#sheetWrap").hidden = true;
+    $("#searchWrap").hidden = true;
+    $("#showCard").hidden = true;
+    judgeCtx = null;
+    document.body.classList.remove("locked", "sheet-open");
+  }
+  function closeShowCard() {
+    $("#showCard").hidden = true;
+    // the item sheet can still be open behind the card: keep the scroll lock then
+    if (!$("#sheetWrap").hidden) document.body.classList.add("locked", "sheet-open");
+    else document.body.classList.remove("locked", "sheet-open");
+  }
+  function openSheet() { $("#sheetWrap").hidden = false; document.body.classList.add("locked", "sheet-open"); $("#sheet").scrollTop = 0; bindSheetDelegate(null); }
+  function closeSheet() { $("#sheetWrap").hidden = true; judgeCtx = null; document.body.classList.remove("locked", "sheet-open"); }
   $$("#sheetWrap [data-close]").forEach(b => b.onclick = closeSheet);
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") { closeSheet(); $("#searchWrap").hidden = true; $("#showCard").hidden = true; document.body.classList.remove("locked", "sheet-open"); }
-  });
-  $("#showCard").addEventListener("click", (e) => { if (e.target.id === "showCard") { $("#showCard").hidden = true; document.body.classList.remove("locked", "sheet-open"); } });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") resetOverlays(); });
+  $("#showCard").addEventListener("click", (e) => { if (e.target.id === "showCard") closeShowCard(); });
 
   let toastT = null;
   function toast(msg) { const el = $("#toast"); el.textContent = msg; el.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => el.hidden = true, 2400); }
@@ -2234,14 +2911,7 @@
   $("#brandBtn").onclick = () => { state.city = null; renderedSlug = null; go("#/" + state.lang); showView("home"); renderHome(); };
   $("#homeBtn").onclick = openHomeSheet;
   $("#cityTopHome").onclick = openHomeSheet;
-  $$("#langSw button").forEach(b => b.onclick = () => {
-    state.lang = b.dataset.lang; S.setPref("lang", state.lang); document.documentElement.lang = state.lang; applyLangHome(state.lang); syncLangButtons();
-    syncHomePill();
-    if (state.city) { const c = state.packs[state.city]; if (c) { renderCity(c); renderHomeBar(); } }
-    else renderHome();
-    renderQuickBar();
-    history.replaceState(null, "", "#/" + state.lang + "/" + (state.city || ""));
-  });
+  $$("#langSw button").forEach(b => b.onclick = () => setLang(b.dataset.lang));
   $("#homeSearch").onclick = openSearch;
   $("#allCitiesBtn").onclick = openAllCities;
   $("#cityBack").onclick = () => { state.city = null; renderedSlug = null; go("#/" + state.lang); showView("home"); renderHome(); };

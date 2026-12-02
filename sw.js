@@ -1,8 +1,8 @@
-/* LocalBible v8.1.0 service worker
+/* LocalBible v8.2.0 service worker
    Network-first for HTML / JS / CSS / JSON so a new deploy is visible on the next open,
    cache-first only for images and fonts. skipWaiting + clients.claim so the phone swaps
    to the new version immediately. */
-const V = "lb-v8-2";
+const V = "lb-v8-3";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "store.js", "data.js", "map.js",
   "manifest.json", "favicon.svg", "data/citylist.json", "data/search.json",
   "fonts/NotoSansThai-subset.woff2"];
