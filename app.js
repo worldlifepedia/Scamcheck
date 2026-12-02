@@ -20,8 +20,8 @@
   const I18N = {
     ko: {
       kicker: "2026 여행지 물가 · 바가지 판정",
-      heroTitle: "부른 값, 정상일까?",
-      heroSub: "공항 택시부터 야시장 망고까지, 정상가 3초 판정",
+      heroTitle: "혹시 지금 바가지?",
+      heroSub: "택시부터 야시장까지, 현지 실제 물가 3초 확인",
       facts: (n, c) => `${c}개 도시 · ${n.toLocaleString("ko-KR")}개 품목`,
       searchPh: "도시·음식 검색 (예: 방콕 망고)",
       pickTitle: "어디로 가세요?",
@@ -153,8 +153,8 @@
     },
     en: {
       kicker: "2026 travel prices · overcharge check",
-      heroTitle: "Is that price normal?",
-      heroSub: "Airport taxi to market mango: 3-second check",
+      heroTitle: "Are you getting ripped off?",
+      heroSub: "Taxis, street food, markets — check real local prices in 3 sec.",
       facts: (n, c) => `${c} cities · ${n.toLocaleString("en-US")} items`,
       searchPh: "Search city or food (e.g. Bangkok mango)",
       pickTitle: "Where to?",
