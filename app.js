@@ -154,7 +154,7 @@
     en: {
       kicker: "2026 travel prices · overcharge check",
       heroTitle: "Are you getting ripped off?",
-      heroSub: "Taxis, street food, markets — check real local prices in 3 sec.",
+      heroSub: "Taxis, street food, markets — check real local prices in 3 sec.",
       facts: (n, c) => `${c} cities · ${n.toLocaleString("en-US")} items`,
       searchPh: "Search city or food (e.g. Bangkok mango)",
       pickTitle: "Where to?",
