@@ -1,6 +1,8 @@
-# ScamCheck
+# LocalBible (로컬바이블)
 
-**Real Street Prices & Scam Alerts** — 여행지에서 "이 가격, 내도 되나?"를 3초 안에 판정하는 웹앱.
+**The Local Travel Bible — Real Street Prices & Scam Alerts** — 여행지에서 "이 가격, 내도 되나?"를 3초 안에 판정하는 웹앱.
+
+v8.1.0 (2026-12-02): `ScamCheck` → `LocalBible`(로컬바이블) 전면 리브랜딩. 앱 헤더 워드마크·title·og/twitter·manifest·서비스워커 캐시(`lb-v8-2`)를 교체하고, 정적 66장(도시 56 + 언어·안내 10)을 `python3 build.py`로 재생성했다. 영문 부제 `The Local Travel Bible`, 한글 부제 `현지 여행 바이블`.
 
 - 28개 도시 4,068개 품목 · 공항 교통 / 야시장·과일 / 로컬 식당(장소 등급) / 기념품·특산품 / 마사지·투어·입장권 / 마트·편의점 35종(정육·수산·유제품·채소·쌀·음료·조미료 소분류)
 - 숫자 입력 → 🟢 정상 / 🟡 흥정 / 🔴 바가지 + 정상 상한 금액의 현지어 역제안 카드
@@ -16,7 +18,7 @@
 
 정적 파일: `index.html` · `styles.css` · `app.js` · `data.js` · `store.js`. 데이터는 `data/cities/*.json` 하나에서 `build.py`가 앱 팩과 정적 페이지를 함께 만든다.
 
-데이터 기준일 2026-12-01 · 갱신 2026-12-02 (v8.0.1, 배포 완료 — 홈 헤드라인 `혹시 지금 바가지?` / `Are you getting ripped off?`). 검사: `python3 build.py && python3 _build/audit.py && python3 _build/audit_deep.py && python3 _build/verify.py`.
+데이터 기준일 2026-12-01 · 갱신 2026-12-02 (v8.1.0 LocalBible 리브랜딩, 배포 완료; 직전 v8.0.1 — 홈 헤드라인 `혹시 지금 바가지?` / `Are you getting ripped off?`). 검사: `python3 build.py && python3 _build/audit.py && python3 _build/audit_deep.py && python3 _build/verify.py`.
 
 v8.0.1 (2026-12-02): 홈 헤드라인을 `혹시 지금 바가지?`(KO) · `Are you getting ripped off?`(EN)와 새 서브카피로 교체하고, 375px에서 영문 서브카피가 잘리지 않도록 두 줄까지 허용했다(숫자와 단위는 붙여서 줄바꿈). 상황별 칩이 375px에서 잘리지 않게 라벨·패딩 정리, 기준 줄을 `서울 기준 · 실시간` 한 줄로 통합, 리스트 TOP·⚠ 간격, 되제안 금액 수정 시 원화 환산 동시 갱신, 일본 쇼카드 2번을 `포장 되나요?`로 교체, 마트 소분류 라벨 축약, 세금·팁 계산기에 `2인 더치페이 기준(1인)` 한 줄, DCC 계산기 빈 상태 안내·영수증 촬영 팁, 내 제보 품목 중복 카운트 제거. 영문판은 기본 기준 통화를 USD로 두고, `en/` 정적 페이지의 가이드·출처를 전부 영어로 출력하며 title·description·BreadcrumbList를 정리했다. 빅맥·암산 팁·세금/팁 팩트체크 6개 도시(bali·barcelona·dubai·london·paris·prague) 반영 — 프라하 빅맥 원화 1,740원 → 6,800원.
 
