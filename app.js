@@ -2305,30 +2305,36 @@
   }
 
   /* ---------- [4] three refusal showcards (no sound) ---------- */
+  // 거절 카드는 도시 문장집에서 만든다: 제목도 현지어 원문에서 가져와야 화면의 큰 글씨와
+  // 제목이 어긋나지 않는다(도쿄의 meter 문장은 "이 금액이 총액인가요?"다). 문장이 없는
+  // 도시는 그 카드를 빼고 남은 카드만 보여준다 — 영어 카드를 섞지 않는다.
   function refusalCardsFor(city) {
     const ko = state.lang === "ko";
     const ph = (id) => (city.phr || []).find(p => p.id === id) || null;
-    const build = (id, titleKo, titleEn, whyKo, whyEn, fallback) => {
-      const p = ph(id);
-      return {
-        title: ko ? titleKo : titleEn,
-        why: ko ? whyKo : whyEn,
-        loc: p ? p.loc : fallback,
-        read: p ? (ko ? p.kr : p.rom) : "",
-        mean: p ? (ko ? p.ko : p.en) : (ko ? titleKo : titleEn),
-      };
-    };
-    return [
-      build("meter", "미터기 켜 주세요", "Turn on the meter", "정액 흥정 대신 미터 요금", "Meter fare instead of a flat quote", "Please turn on the meter"),
-      build("toomuch", "너무 비싸요", "Too expensive", "시세보다 높을 때 선 긋기", "Push back when the quote is high", "That is too expensive"),
-      build("no", "안 살게요, 갈게요", "No thanks, I'll pass", "협상이 안 될 때 정중히 마무리", "Polite exit when bargaining stops", "No thank you"),
+    const defs = [
+      { id: "meter", why: ["미터기·총액부터 확인", "Check the meter or the total first"] },
+      { id: "toomuch", alt: "cheap", why: ["시세보다 높을 때 선 긋기", "Push back when the quote is high"] },
+      { id: "no", why: ["협상이 안 될 때 정중히 마무리", "Polite exit when bargaining stops"] },
     ];
+    const out = [];
+    for (const d of defs) {
+      const p = ph(d.id) || (d.alt ? ph(d.alt) : null);
+      if (!p) continue;
+      out.push({
+        title: ko ? p.ko : p.en,
+        why: d.why[ko ? 0 : 1],
+        loc: p.loc,
+        read: ko ? p.kr : p.rom,
+        mean: ko ? p.ko : p.en,
+      });
+    }
+    return out;
   }
   function refusalThreeCardBlock(city) {
     const ko = state.lang === "ko";
     const cards = refusalCardsFor(city);
     return `<div class="refusal-block">
-      <div class="emg-title">${ko ? "거절 쇼카드 3종" : "3 refusal showcards"}<em>${ko ? "누르면 전체 화면" : "Tap for full screen"}</em></div>
+      <div class="emg-title">${ko ? `거절 쇼카드 ${cards.length}종` : `${cards.length} refusal showcards`}<em>${ko ? "누르면 전체 화면" : "Tap for full screen"}</em></div>
       <div class="show-list">
         ${cards.map((c, i) => `<button type="button" class="show-row" data-refuse-idx="${i}">
           <span class="sr-txt"><b>${esc(c.title)}</b><span class="sr-loc">${esc(c.loc)}</span><em>${esc(c.why)}</em></span>
