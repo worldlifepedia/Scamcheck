@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# ScamCheck v2.0 build: validate data, emit data.js / citylist / search index / static pages / sitemap
+# LocalBible build: validate data, emit data.js / citylist / search index / static pages / sitemap
 import json, os, re, glob, html, shutil, sys, difflib
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
@@ -790,21 +790,21 @@ def page_shell(lang, title, desc, rel, canonical, body, jsonld="", hreflang=None
         for l, href in hreflang.items():
             hre += f'<link rel="alternate" hreflang="{l}" href="{href}">\n'
     og_img = og_img or (SITE + "/img/cities/bangkok.jpg")
-    footer_aff = ("ScamCheck · 데이터 기준 2026-12-01 · Amazon Associate로서 해당 구매에서 수수료를 받습니다. 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다."
+    footer_aff = ("© 2026 LocalBible · worldlifepedia · 데이터 기준 2026-12-01 · Amazon Associate로서 해당 구매에서 수수료를 받습니다. 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다."
                   if lang == "ko" else
-                  "ScamCheck · data as of 2026-12-01 · As an Amazon Associate I earn from qualifying purchases.")
+                  "© 2026 LocalBible · worldlifepedia · data as of 2026-12-01 · As an Amazon Associate I earn from qualifying purchases.")
     return f"""<!DOCTYPE html><html lang="{lang}"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{canonical}">{hre}
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
-<meta property="og:type" content="website"><meta property="og:locale" content="{LOCALE[lang]}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{og_img}">
+<meta property="og:site_name" content="LocalBible"><meta property="og:type" content="website"><meta property="og:locale" content="{LOCALE[lang]}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{og_img}">
 <meta name="theme-color" content="#0c0f14">
 <link rel="icon" href="{rel}favicon.svg">
 <link rel="stylesheet" href="{rel}styles.css">
 {jsonld}
 </head><body class="doc-body">
-<header class="doc-top"><a class="doc-brand" href="{rel}{lang}/">{esc('스캠체크' if lang=='ko' else 'ScamCheck')}</a>
+<header class="doc-top"><a class="doc-brand" href="{rel}{lang}/">{esc('로컬바이블' if lang=='ko' else 'LocalBible')}</a>
 <nav class="doc-nav"><a href="{rel}{lang}/">{"도시" if lang=='ko' else "Cities"}</a><a href="{rel}{lang}/methodology/">{"기준" if lang=='ko' else "Method"}</a><a href="{rel}{lang}/about/">{"소개" if lang=='ko' else "About"}</a><a class="doc-lang" href="{rel}{'en' if lang=='ko' else 'ko'}/">{"EN" if lang=='ko' else "Korean"}</a></nav></header>
 {body}
 <footer class="doc-foot"><p>{footer_aff}</p>
@@ -1129,8 +1129,8 @@ def city_page(c, lang, cities, meta):
     name = c["name"][lang == "en"]
     country = c["country"][lang == "en"]
     ko = lang == "ko"
-    title = (f"{name} 물가·택시비·대표음식 시세 (2026) — 바가지 기준·호객 사기 총정리" if ko
-             else f"{name} Prices & Scams 2026: Taxi, Food, Overcharge")
+    title = (f"{name} 물가·택시비·대표음식 시세 (2026) — 바가지 기준·호객 사기 총정리 | LocalBible" if ko
+             else f"{name} Prices & Tourist Scams (2026) — The Local Travel Bible")
     hero = hero_of(c)
     mets = {m["k"]: m for m in metrics_of(c)}
     meal = mets.get("meal")
@@ -1287,28 +1287,28 @@ def lang_index(cities, lang):
     outdir = os.path.join(ROOT, lang)
     os.makedirs(outdir, exist_ok=True)
     open(os.path.join(outdir, "index.html"), "w", encoding="utf-8").write(
-        page_shell(lang, ("ScamCheck — " + name) if lang == "ko" else "ScamCheck — " + name, name, rel, f"{SITE}/{lang}/", body))
+        page_shell(lang, "LocalBible — " + name, name, rel, f"{SITE}/{lang}/", body))
 
 INFO = {
  "about": {
-   "ko": ("소개", "ScamCheck는 여행지에서 불린 값이 정상인지 3초 안에 판정하는 도구입니다.", [
+   "ko": ("소개", "로컬바이블은 여행지에서 불린 값이 정상인지 3초 안에 판정하는 도구입니다.", [
      ("무엇을 하는가", "도시를 고르면 택시 구간, 과일·길거리 음식, 식당·카페, 기념품, 입장권·마사지까지 2026년 시세를 정상 범위와 바가지 기준으로 보여줍니다. 숫자를 넣으면 🟢 정가 / 🟡 흥정 / 🔴 바가지로 판정하고, 필요하면 현지어 문장을 크게 띄워 보여줄 수 있습니다."),
-     ("왜 만들었나", "여행 정보는 넘치는데, 정작 공항 택시를 타기 직전이나 야시장에서 값을 부를 때 쓸 판단은 없습니다. ScamCheck는 그 순간에 필요한 숫자와 문장만 남깁니다."),
+     ("왜 만들었나", "여행 정보는 넘치는데, 정작 공항 택시를 타기 직전이나 야시장에서 값을 부를 때 쓸 판단은 없습니다. 로컬바이블은 그 순간에 필요한 숫자와 문장만 남깁니다."),
      ("어떻게 쓰나", "지도에서 도시를 누르고 품목을 누른 뒤, 상인이 부른 값을 입력하세요. 오프라인에서도 최근 본 도시는 열립니다."),
      ("연락", "worldlifepedia@gmail.com")]),
-   "en": ("About", "ScamCheck tells you in three seconds whether the price you were quoted is normal.", [
+   "en": ("About", "LocalBible tells you in three seconds whether the price you were quoted is normal.", [
      ("What it does", "Pick a city and see 2026 price ranges for airport and city transport, fruit and street food, restaurants and cafes, souvenirs, tickets and massage, each with a fair range and an overcharge threshold. Type a quoted price and it answers fair, negotiable or overcharged, with a local-language line you can show the driver or vendor."),
-     ("Why", "Travel advice is everywhere; the number you need at the taxi rank is not. ScamCheck keeps only that number and the sentence."),
+     ("Why", "Travel advice is everywhere; the number you need at the taxi rank is not. LocalBible keeps only that number and the sentence."),
      ("How to use", "Open the map, tap a city, tap an item, type the quoted price. Cities you opened stay available offline."),
      ("Contact", "worldlifepedia@gmail.com")])},
  "privacy": {
-   "ko": ("개인정보처리방침", "ScamCheck의 개인정보 처리 방침.", [
+   "ko": ("개인정보처리방침", "로컬바이블의 개인정보 처리 방침.", [
      ("수집하는 정보", "가격 제보와 설정(언어·통화·최근 도시)은 이용자 브라우저(localStorage)에만 저장됩니다. 서버로 전송하지 않습니다."),
      ("환율", "환율 표시를 위해 open.er-api.com에 익명 요청을 보냅니다. 이름·계정 정보는 전송하지 않습니다."),
      ("쿠키·광고", "현재 광고·추적 쿠키를 사용하지 않습니다. 제휴 링크 클릭 시 아마존 어소시에이트 쿠키가 설정될 수 있습니다."),
      ("오프라인 저장", "오프라인으로 저장한 도시 팩(pack_*), 도시 목록, 검색 색인이 브라우저 저장소에 남습니다. 셋 다 서버로 전송되지 않고, 지우면 함께 삭제됩니다."),
      ("삭제", "브라우저 사이트 데이터를 지우면 제보와 설정이 모두 삭제됩니다.")]),
-   "en": ("Privacy", "How ScamCheck handles your data.", [
+   "en": ("Privacy", "How LocalBible handles your data.", [
      ("What is stored", "Price reports and settings (language, currency, recent cities) stay in your browser's localStorage. They are not sent to a server."),
      ("Exchange rates", "We call open.er-api.com anonymously to show home-currency values. No name or account data is sent."),
      ("Cookies and ads", "No ad or tracking cookies. Clicking an affiliate link may set an Amazon Associates cookie."),
@@ -1329,7 +1329,7 @@ INFO = {
      ("Limits", "Prices move with FX, inflation and season. A verdict is a bargaining reference, not a legal ruling. In an emergency contact local police or your embassy.")])},
  "affiliate": {
    "ko": ("제휴 고지", "제휴 링크와 수익에 관한 고지.", [
-     ("아마존", "ScamCheck는 Amazon Associates 프로그램의 참여자이며, 자격을 갖춘 구매에서 수수료를 받습니다. 링크에는 rel=\"sponsored\"가 붙습니다."),
+     ("아마존", "로컬바이블은 Amazon Associates 프로그램의 참여자이며, 자격을 갖춘 구매에서 수수료를 받습니다. 링크에는 rel=\"sponsored\"가 붙습니다."),
      ("쿠팡", "쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 한국 사용자에게는 쿠팡 상품 링크가 표시됩니다."),
      ("독립성", "제휴 수수료는 가격 데이터와 판정에 영향을 주지 않습니다. 광고·제휴 업체의 가격을 정상가로 올리지 않습니다."),
      ("광고", "공항 호객·비공식 업체 광고는 받지 않습니다.")]),
@@ -1350,7 +1350,7 @@ def info_pages(cities):
             outdir = os.path.join(ROOT, lang, key)
             os.makedirs(outdir, exist_ok=True)
             open(os.path.join(outdir, "index.html"), "w", encoding="utf-8").write(
-                page_shell(lang, f"{title} — ScamCheck", desc, rel, f"{SITE}/{lang}/{key}/", body))
+                page_shell(lang, f"{title} — LocalBible", desc, rel, f"{SITE}/{lang}/{key}/", body))
 
 def sync_index(cities, total):
     """Keep the static shell's meta description in step with the real data count."""
