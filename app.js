@@ -782,14 +782,30 @@
     if (!cl) return ko ? "날씨 정보 없음" : "no weather data";
     return `${cl.lo}~${cl.hi}°${cl.rain ? (ko ? ` · 비 ${cl.rain}일` : ` · ${cl.rain}d wet`) : (ko ? " · 비 거의 없음" : " · mostly dry")}`;
   }
+  // A weekly/seasonal habit (Sunday closures, lunch break, monsoon) does not fit on a
+  // 165px card line, so it is collected here for the briefing: every day of the stay is
+  // checked and the heaviest habit is named.
+  function patternsInWindow(cs, t) {
+    if (!cs || !cs.patterns) return [];
+    const seen = new Set(), out = [];
+    const rank = { high: 3, medium: 2, low: 1 };
+    for (let i = 0; i < Math.min(spanDays(t.start, t.end), 62); i++) {
+      patternHits(cs, addDays(t.start, i)).forEach(p => { if (!seen.has(p.id)) { seen.add(p.id); out.push(p); } });
+    }
+    return out.sort((a, b) => (rank[b.severity] || 0) - (rank[a.severity] || 0));
+  }
   function briefRows(cs, t, fc, ko) {
     const hits = holidayHits(cs, t.start, t.end);
     const warn = hits.filter(x => x.h.severity === "high" || x.h.severity === "medium");
     const fest = hits.filter(x => x.h.type === "festival");
     const fmt = (x, max) => (x.date ? mmdd(x.date) + " " : "") + shortName(x.h.name, ko, ko ? max : Math.round(max * 1.8));
+    // one habit, said in full: the sentence is the point here, not a badge
+    const pats = patternsInWindow(cs, t).slice(0, 1)
+      .map(p => (p.title && (ko ? p.title.ko : p.title.en)) || "");
     return {
       warn: { icon: warn.length ? "⚠" : "", text: warn.length ? warn.slice(0, 2).map(x => fmt(x, 12)).join(" · ") : (ko ? "이 기간에 숨는 가게는 없어요" : "no closures flagged") },
       fest: { icon: fest.length ? "🎉" : "", text: fest.length ? fest.slice(0, 2).map(x => fmt(x, 14)).join(" · ") : (ko ? "이 기간엔 큰 축제가 없어요" : "no major festivals") },
+      pat: { icon: pats.length ? "💡" : "", text: pats.filter(Boolean).join(" · ") },
       wx: { icon: "☀", text: wxLine(cs, t.start, t.end, fc, ko) },
     };
   }
@@ -823,6 +839,7 @@
       <div class="hb-rows">
         <p class="hb-row warn"><span>${rows.warn.icon}</span>${esc(rows.warn.text)}</p>
         <p class="hb-row fest"><span>${rows.fest.icon}</span>${esc(rows.fest.text)}</p>
+        ${rows.pat.text ? `<p class="hb-row pat"><span>${rows.pat.icon}</span>${esc(rows.pat.text)}</p>` : ""}
         <p class="hb-row wx"><span>${rows.wx.icon}</span>${esc(rows.wx.text)}</p>
       </div>
       <button type="button" class="hb-toggle" aria-expanded="false"><span>${ko ? "날짜별 날씨·휴무 보기" : "Day-by-day weather & closures"}</span><svg><use href="#i-chev"/></svg></button>
