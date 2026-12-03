@@ -1,4 +1,4 @@
-/* LocalBible shared-report client (Supabase REST, 의존성 없음)
+/* LocalVible shared-report client (Supabase REST, 의존성 없음)
  *
  * - 사이트는 빌드 없는 바닐라 JS라 supabase-js 를 쓰지 않고 fetch 로 /rest/v1/rpc/* 만 호출한다.
  * - 설정이 비어 있으면(window.SC_CLOUD.url 없음) 조용히 꺼진 채로 동작하고, 앱은 지금처럼 localStorage 만 쓴다.

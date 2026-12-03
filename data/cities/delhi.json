@@ -275,6 +275,690 @@
  ],
  "items": [
   {
+   "id": "delhi-v9-011",
+   "c": "taxi",
+   "n": [
+    "기사 포함 렌터카 1일",
+    "Car with driver, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    2000,
+    3000
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "호텔 픽업",
+    "hotel pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "8시간 2,000루피, 연료·기사 포함. 팁은 200루피입니다.",
+    "Posted fare at hotel pickup; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 4050,
+   "rip": 6000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-199",
+   "c": "taxi",
+   "n": [
+    "델리 → 암리차르 버스",
+    "Delhi → Amritsar bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    800,
+    1200
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "카슈미르 게이트 버스터미널",
+    "Kashmere Gate"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "8시간 800루피. 기차는 6시간, 300루피입니다.",
+    "Posted fare at Kashmere Gate; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-003",
+   "c": "taxi",
+   "n": [
+    "공항 → 구르가온 택시",
+    "Airport → Gurgaon taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    600,
+    800
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "인디라 간디공항 3터미널",
+    "IGI T3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30분 600루피. 메트로 공항선은 60루피입니다.",
+    "Posted fare at IGI T3; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-010",
+   "c": "taxi",
+   "n": [
+    "버스 리시케시",
+    "Bus to Rishikesh"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    500,
+    700
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "카슈미르 게이트 버스터미널",
+    "Kashmere Gate"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "6시간 500루피. 야간 버스가 시간을 아낍니다.",
+    "Posted fare at Kashmere Gate; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-197",
+   "c": "taxi",
+   "n": [
+    "델리 → 아그라 버스",
+    "Delhi → Agra bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    400,
+    600
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "카슈미르 게이트 버스터미널",
+    "Kashmere Gate"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 30분 400루피. 기차 2S는 150루피, 2시간입니다.",
+    "Posted fare at Kashmere Gate; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-198",
+   "c": "taxi",
+   "n": [
+    "델리 → 자이푸르 버스",
+    "Delhi → Jaipur bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    400,
+    600
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "카슈미르 게이트 버스터미널",
+    "Kashmere Gate"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "6시간 400루피. 야간 버스가 시간을 아낍니다.",
+    "Posted fare at Kashmere Gate; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-001",
+   "c": "taxi",
+   "n": [
+    "공항 → 파하르간즈 택시",
+    "Airport → Paharganj taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    400,
+    500
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "인디라 간디공항 3터미널",
+    "IGI T3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "공항 메트로로 뉴델리역까지 60루피, 20분입니다.",
+    "Posted fare at IGI T3; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-002",
+   "c": "taxi",
+   "n": [
+    "공항 → 카롤 바그 택시",
+    "Airport → Karol Bagh taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    400,
+    500
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "인디라 간디공항 3터미널",
+    "IGI T3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "우버 400루피, 30분. 정체 시간대는 50분 걸립니다.",
+    "Posted fare at IGI T3; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-009",
+   "c": "taxi",
+   "n": [
+    "기차 자이푸르",
+    "Train to Jaipur"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    300,
+    450
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "뉴델리역",
+    "New Delhi Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5시간 300루피. 버스는 500루피, 6시간입니다.",
+    "Posted fare at New Delhi Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-200",
+   "c": "taxi",
+   "n": [
+    "델리 메트로 3일권",
+    "Delhi metro 3-day pass"
+   ],
+   "s": [
+    "1일권",
+    "pass"
+   ],
+   "f": [
+    350,
+    450
+   ],
+   "tg": [
+    "1일권",
+    "pass"
+   ],
+   "tp": [
+    "메트로역",
+    "metro stations"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "350루피, 3일 무제한. 공항선은 별도입니다.",
+    "Posted fare at metro stations; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-004",
+   "c": "taxi",
+   "n": [
+    "올라 15km",
+    "Ola cab, 15 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "델리 시내",
+    "central Delhi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "15km 200루피부터. 우버와 20루피 차이입니다.",
+    "Posted fare at central Delhi; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-005",
+   "c": "taxi",
+   "n": [
+    "오토 8km",
+    "Auto rickshaw, 8 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "델리 시내",
+    "central Delhi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "8km 150루피, 미터로 달라고 먼저 말하세요.",
+    "Posted fare at central Delhi; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-008",
+   "c": "taxi",
+   "n": [
+    "기차 아그라 2S석",
+    "Train to Agra, second class"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "뉴델리역",
+    "New Delhi Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 150루피. 1등석은 750루피입니다.",
+    "Posted fare at New Delhi Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-015",
+   "c": "taxi",
+   "n": [
+    "공항 셔틀버스",
+    "Airport shuttle bus"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "인디라 간디공항",
+    "IGI"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100~200루피, 40분. 택시 호객보다 훨씬 쌉니다.",
+    "Posted fare at IGI; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-007",
+   "c": "taxi",
+   "n": [
+    "자전거 리크샤 1시간",
+    "Cycle rickshaw, 1 hour"
+   ],
+   "s": [
+    "hour",
+    "hour"
+   ],
+   "f": [
+    100,
+    150
+   ],
+   "tg": [
+    "hour",
+    "hour"
+   ],
+   "tp": [
+    "찬드니 초크",
+    "Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 100루피, 골목 투어용. 2인승입니다.",
+    "Posted fare at Chandni Chowk; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bike",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-006",
+   "c": "taxi",
+   "n": [
+    "전기 오토 3km",
+    "E-rickshaw, 3 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    80,
+    120
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "파하르간즈·찬드니 초크",
+    "Paharganj / Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3km 80루피, 현금만 받습니다.",
+    "Posted fare at Paharganj / Chandni Chowk; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-012",
+   "c": "taxi",
+   "n": [
+    "휘발유 1L",
+    "Petrol, 1 litre"
+   ],
+   "s": [
+    "1L",
+    "1 litre"
+   ],
+   "f": [
+    105,
+    110
+   ],
+   "tg": [
+    "1L",
+    "1 litre"
+   ],
+   "tp": [
+    "인디안 오일 주유소",
+    "Indian Oil"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1L 105~110루피. 델리 안에서 가장 비싼 편입니다.",
+    "Posted fare at Indian Oil; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 148,
+   "rip": 220,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-013",
+   "c": "taxi",
+   "n": [
+    "메트로 공항선",
+    "Airport metro line"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    60,
+    80
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "뉴델리역",
+    "New Delhi Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "60루피, 20분, 10분 간격. 짐이 크면 마지막 칸을 쓰세요.",
+    "Posted fare at New Delhi Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-201",
+   "c": "taxi",
+   "n": [
+    "델리 공항 → 구르가온 버스",
+    "Delhi airport → Gurgaon bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "인디라 간디공항",
+    "IGI"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40분 50루피, 30분 간격입니다.",
+    "Posted fare at IGI; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
    "id": "del-airport",
    "c": "taxi",
    "ic": "taxi",
@@ -806,6 +1490,690 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "delhi-v9-128",
+   "c": "fruit",
+   "n": [
+    "캐슈넛 500g 마트",
+    "Cashews, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    450,
+    750
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "카롤 바그 시장",
+    "Karol Bagh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카롤 바그 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Karol Bagh price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1013,
+   "rip": 1500,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-127",
+   "c": "fruit",
+   "n": [
+    "아몬드 500g 마트",
+    "Almonds, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "카롤 바그 시장",
+    "Karol Bagh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카롤 바그 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Karol Bagh price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-119",
+   "c": "fruit",
+   "n": [
+    "사과 2kg 마트",
+    "Apples, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "사로지니 시장",
+    "Sarojini Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "사로지니 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Sarojini Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-120",
+   "c": "fruit",
+   "n": [
+    "오렌지 2kg 마트",
+    "Oranges, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    160,
+    260
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "사로지니 시장",
+    "Sarojini Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "사로지니 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Sarojini Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 351,
+   "rip": 520,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-115",
+   "c": "fruit",
+   "n": [
+    "망고 2kg 마트",
+    "Mangoes, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "사로지니 시장",
+    "Sarojini Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "사로지니 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Sarojini Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-124",
+   "c": "fruit",
+   "n": [
+    "키위 6개 마트",
+    "Kiwis, six"
+   ],
+   "s": [
+    "6개",
+    "six"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "6개",
+    "six"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "supermarket price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-126",
+   "c": "fruit",
+   "n": [
+    "건대추 500g",
+    "Dried dates, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "카롤 바그 시장",
+    "Karol Bagh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카롤 바그 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Karol Bagh price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-265",
+   "c": "fruit",
+   "n": [
+    "델리 석류 주스용 3개",
+    "Three pomegranates for juice"
+   ],
+   "s": [
+    "3개",
+    "three"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "3개",
+    "three"
+   ],
+   "tp": [
+    "사로지니 시장",
+    "Sarojini Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "사로지니 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Sarojini Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-116",
+   "c": "fruit",
+   "n": [
+    "석류 2개 마트",
+    "Pomegranates, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "사로지니 시장",
+    "Sarojini Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "사로지니 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Sarojini Market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-262",
+   "c": "fruit",
+   "n": [
+    "델리 배 3개",
+    "Pears, three"
+   ],
+   "s": [
+    "3개",
+    "three"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "3개",
+    "three"
+   ],
+   "tp": [
+    "사로지니 시장",
+    "Sarojini Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "사로지니 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Sarojini Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-264",
+   "c": "fruit",
+   "n": [
+    "델리 복숭아 500g",
+    "Peaches, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "사로지니 시장",
+    "Sarojini Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "사로지니 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Sarojini Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-123",
+   "c": "fruit",
+   "n": [
+    "포도 1kg 마트",
+    "Grapes, 1 kg at a market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "사로지니 시장",
+    "Sarojini Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "사로지니 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Sarojini Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-263",
+   "c": "fruit",
+   "n": [
+    "델리 자두 500g",
+    "Plums, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "사로지니 시장",
+    "Sarojini Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "사로지니 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Sarojini Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-283",
+   "c": "fruit",
+   "n": [
+    "델리 바나나 2kg",
+    "Bananas, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    100,
+    170
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "사로지니 시장",
+    "Sarojini Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "사로지니 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Sarojini Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 230,
+   "rip": 340,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-122",
+   "c": "fruit",
+   "n": [
+    "수박 1통 마트",
+    "Watermelon, whole"
+   ],
+   "s": [
+    "1통",
+    "whole"
+   ],
+   "f": [
+    80,
+    150
+   ],
+   "tg": [
+    "1통",
+    "whole"
+   ],
+   "tp": [
+    "사로지니 시장",
+    "Sarojini Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "사로지니 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Sarojini Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-121",
+   "c": "fruit",
+   "n": [
+    "파파야 2kg 마트",
+    "Papaya, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    80,
+    140
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "사로지니 시장",
+    "Sarojini Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "사로지니 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Sarojini Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 189,
+   "rip": 280,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-117",
+   "c": "fruit",
+   "n": [
+    "구아바 1kg 마트",
+    "Guava, 1 kg at a market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    70,
+    120
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "사로지니 시장",
+    "Sarojini Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "사로지니 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Sarojini Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-284",
+   "c": "fruit",
+   "n": [
+    "델리 수박 컵",
+    "Watermelon cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "사로지니 시장",
+    "Sarojini Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "사로지니 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Sarojini Market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-125",
+   "c": "fruit",
+   "n": [
+    "레몬 6개 마트",
+    "Lemons, six"
+   ],
+   "s": [
+    "6개",
+    "six"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "6개",
+    "six"
+   ],
+   "tp": [
+    "사로지니 시장",
+    "Sarojini Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "사로지니 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Sarojini Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
   },
   {
    "id": "delhi-c049",
@@ -1404,6 +2772,1842 @@
     "Chai 10–20 rupees, lassi 40–60; tourist spots 100+. Only drink street chai that is boiled."
    ],
    "ph": []
+  },
+  {
+   "id": "delhi-v9-101",
+   "c": "dining",
+   "n": [
+    "호텔 뷔페",
+    "Hotel buffet"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    1200,
+    2500
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "찬카푸리 호텔",
+    "Chanakyapuri hotels"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "찬카푸리 호텔 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Chanakyapuri hotels tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 3375,
+   "rip": 5000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-100",
+   "c": "dining",
+   "n": [
+    "루프탑 바 1잔",
+    "Rooftop bar drink"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "하우스 카스·콘노트",
+    "Hauz Khas / Connaught"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "하우스 카스·콘노트 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Hauz Khas / Connaught price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-080",
+   "c": "dining",
+   "n": [
+    "탄두리 치킨 마트",
+    "Tandoori chicken at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    400,
+    650
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "펀자비 바그",
+    "Punjabi Bagh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "펀자비 바그 시세. 무게를 재기 전에 값을 정하세요.",
+    "Punjabi Bagh price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 878,
+   "rip": 1300,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-210",
+   "c": "dining",
+   "n": [
+    "델리 니하리 세트 2인",
+    "Delhi nihari set for two"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    400,
+    650
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "자마 마스지드",
+    "Jama Masjid"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "자마 마스지드 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Jama Masjid local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 878,
+   "rip": 1300,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-102",
+   "c": "dining",
+   "n": [
+    "칸 마켓 카페 세트",
+    "Khan Market cafe set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    300,
+    550
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "칸 마켓",
+    "Khan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 마켓 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Khan Market price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 742,
+   "rip": 1100,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-103",
+   "c": "dining",
+   "n": [
+    "하우스 카스 카페",
+    "Hauz Khas cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    300,
+    550
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "하우스 카스",
+    "Hauz Khas"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "하우스 카스 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Hauz Khas price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 742,
+   "rip": 1100,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-106",
+   "c": "dining",
+   "n": [
+    "공항 푸드코트",
+    "Airport food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    300,
+    550
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "인디라 간디공항",
+    "IGI"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "인디라 간디공항 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "IGI dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 742,
+   "rip": 1100,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-056",
+   "c": "dining",
+   "n": [
+    "버러 케밥",
+    "Burrah kebab"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "니자무딘",
+    "Nizamuddin"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "니자무딘 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Nizamuddin local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-099",
+   "c": "dining",
+   "n": [
+    "인도 와인 1잔",
+    "Indian wine glass"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    250,
+    450
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "칸 마켓",
+    "Khan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 마켓 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Khan Market price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-104",
+   "c": "dining",
+   "n": [
+    "사켓 몰 푸드코트",
+    "Saket mall food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    250,
+    450
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "사켓",
+    "Saket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "사켓 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Saket dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-105",
+   "c": "dining",
+   "n": [
+    "구르가온 푸드코트",
+    "Gurgaon food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    250,
+    450
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구르가온",
+    "Gurgaon"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구르가온 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Gurgaon dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-111",
+   "c": "dining",
+   "n": [
+    "맥도날드 델리 세트",
+    "McDonald's Delhi set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    300,
+    450
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "맥도날드",
+    "McDonald's"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "맥도날드 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "McDonald's posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-112",
+   "c": "dining",
+   "n": [
+    "KFC 델리 세트",
+    "KFC Delhi set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    280,
+    420
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "KFC",
+    "KFC"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "KFC 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "KFC posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 567,
+   "rip": 840,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-055",
+   "c": "dining",
+   "n": [
+    "카코리 케밥",
+    "Kakori kebab"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "니자무딘",
+    "Nizamuddin"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "니자무딘 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Nizamuddin local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-208",
+   "c": "dining",
+   "n": [
+    "델리 닭 카레 접시",
+    "Delhi chicken curry plate"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "델리 시내",
+    "central Delhi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "델리 시내 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "central Delhi local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-209",
+   "c": "dining",
+   "n": [
+    "델리 치킨 케밥 세트",
+    "Delhi chicken kebab set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "델리 시내",
+    "central Delhi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "델리 시내 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "central Delhi local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-054",
+   "c": "dining",
+   "n": [
+    "갈루티 케밥 마트",
+    "Galouti kebab at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "니자무딘",
+    "Nizamuddin"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "니자무딘 시세. 무게를 재기 전에 값을 정하세요.",
+    "Nizamuddin price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-109",
+   "c": "dining",
+   "n": [
+    "파하르간즈 여행자 식당",
+    "Paharganj traveller diner"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "파하르간즈",
+    "Paharganj"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "파하르간즈 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Paharganj local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-110",
+   "c": "dining",
+   "n": [
+    "스타벅스 델리 라떼",
+    "Starbucks Delhi latte"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    250,
+    350
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "스타벅스",
+    "Starbucks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스타벅스 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Starbucks posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-113",
+   "c": "dining",
+   "n": [
+    "하바더스 델리 세트",
+    "Haldiram's set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "할디람",
+    "Haldiram's"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "할디람 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Haldiram's posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-212",
+   "c": "dining",
+   "n": [
+    "델리 채식 탈리 마트",
+    "Vegetarian thali"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "델리 대학가",
+    "Delhi University"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "델리 대학가 시세. 무게를 재기 전에 값을 정하세요.",
+    "Delhi University price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-107",
+   "c": "dining",
+   "n": [
+    "델리 하트 푸드",
+    "Dilli Haat food stall"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 시세. 무게를 재기 전에 값을 정하세요.",
+    "Dilli Haat price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-052",
+   "c": "dining",
+   "n": [
+    "니하리 마트",
+    "Nihari at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "자마 마스지드",
+    "Jama Masjid"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "자마 마스지드 시세. 무게를 재기 전에 값을 정하세요.",
+    "Jama Masjid price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-108",
+   "c": "dining",
+   "n": [
+    "찬드니 초크 길거리 세트",
+    "Chandni Chowk street set"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    120,
+    220
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "찬드니 초크",
+    "Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "찬드니 초크 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Chandni Chowk; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 297,
+   "rip": 440,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-053",
+   "c": "dining",
+   "n": [
+    "파야 마트",
+    "Paya soup at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "자마 마스지드",
+    "Jama Masjid"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "자마 마스지드 시세. 무게를 재기 전에 값을 정하세요.",
+    "Jama Masjid price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-060",
+   "c": "dining",
+   "n": [
+    "파라타 골목 세트",
+    "Paratha lane set"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "찬드니 초크",
+    "Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "찬드니 초크 시세. 무게를 재기 전에 값을 정하세요.",
+    "Chandni Chowk price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-211",
+   "c": "dining",
+   "n": [
+    "델리 라씨 2잔",
+    "Two lassi"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "찬드니 초크",
+    "Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "찬드니 초크 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Chandni Chowk price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-269",
+   "c": "dining",
+   "n": [
+    "델리 시장 아침",
+    "Market breakfast plate"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "찬드니 초크",
+    "Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "찬드니 초크 시세. 무게를 재기 전에 값을 정하세요.",
+    "Chandni Chowk price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-061",
+   "c": "dining",
+   "n": [
+    "다울라트 키 차트",
+    "Daulat ki chaat"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    80,
+    150
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "찬드니 초크",
+    "Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "찬드니 초크 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Chandni Chowk; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-077",
+   "c": "dining",
+   "n": [
+    "쿨피 팔루다",
+    "Kulfi falooda"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    80,
+    150
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "찬드니 초크",
+    "Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "찬드니 초크 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Chandni Chowk; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-058",
+   "c": "dining",
+   "n": [
+    "촐레 쿨체 마트",
+    "Chole kulche at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    80,
+    140
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "찬드니 초크",
+    "Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "찬드니 초크 시세. 무게를 재기 전에 값을 정하세요.",
+    "Chandni Chowk price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189,
+   "rip": 280,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-270",
+   "c": "dining",
+   "n": [
+    "델리 올리브 플레이트",
+    "Salad plate"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    80,
+    140
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "칸 마켓",
+    "Khan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 마켓 시세. 무게를 재기 전에 값을 정하세요.",
+    "Khan Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189,
+   "rip": 280,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-068",
+   "c": "dining",
+   "n": [
+    "라시 마트",
+    "Lassi at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    60,
+    120
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "찬드니 초크",
+    "Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "찬드니 초크 시세. 무게를 재기 전에 값을 정하세요.",
+    "Chandni Chowk price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-075",
+   "c": "dining",
+   "n": [
+    "라브리 마트",
+    "Rabri at a sweets shop"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    60,
+    120
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "찬드니 초크",
+    "Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "찬드니 초크 시세. 무게를 재기 전에 값을 정하세요.",
+    "Chandni Chowk price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-076",
+   "c": "dining",
+   "n": [
+    "젤레비 마트",
+    "Jalebi at a sweets shop"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    60,
+    120
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "찬드니 초크",
+    "Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "찬드니 초크 시세. 무게를 재기 전에 값을 정하세요.",
+    "Chandni Chowk price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-114",
+   "c": "dining",
+   "n": [
+    "인도 아이스크림 마트",
+    "Indian ice cream at a shop"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    60,
+    120
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "델리 시내",
+    "central Delhi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "델리 시내 시세. 무게를 재기 전에 값을 정하세요.",
+    "central Delhi price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-059",
+   "c": "dining",
+   "n": [
+    "알루 파라타 마트",
+    "Aloo paratha at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    60,
+    110
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "찬드니 초크",
+    "Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "찬드니 초크 시세. 무게를 재기 전에 값을 정하세요.",
+    "Chandni Chowk price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 148,
+   "rip": 220,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-063",
+   "c": "dining",
+   "n": [
+    "파프리 차트",
+    "Papri chaat"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    60,
+    110
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "콘노트 플레이스",
+    "Connaught Place"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "콘노트 플레이스 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Connaught Place; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 148,
+   "rip": 220,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-070",
+   "c": "dining",
+   "n": [
+    "감자 티키 차트",
+    "Aloo tikki chaat"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    60,
+    110
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "콘노트 플레이스",
+    "Connaught Place"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "콘노트 플레이스 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Connaught Place; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 148,
+   "rip": 220,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-079",
+   "c": "dining",
+   "n": [
+    "라스말라이",
+    "Rasmalai"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    60,
+    110
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "벵갈리 시장",
+    "Bengali Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "벵갈리 시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Bengali Market; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 148,
+   "rip": 220,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-078",
+   "c": "dining",
+   "n": [
+    "굴랍 자문 마트",
+    "Gulab jamun at a sweets shop"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    50,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "찬드니 초크",
+    "Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "찬드니 초크 시세. 무게를 재기 전에 값을 정하세요.",
+    "Chandni Chowk price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-092",
+   "c": "dining",
+   "n": [
+    "람루티 2개",
+    "Roomali roti, two"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "자마 마스지드",
+    "Jama Masjid"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "자마 마스지드 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Jama Masjid; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-057",
+   "c": "dining",
+   "n": [
+    "쿨차 마트",
+    "Kulcha at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "찬드니 초크",
+    "Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "찬드니 초크 시세. 무게를 재기 전에 값을 정하세요.",
+    "Chandni Chowk price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-064",
+   "c": "dining",
+   "n": [
+    "다히 발라 플레이트",
+    "Dahi bhalla plate"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "콘노트 플레이스",
+    "Connaught Place"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "콘노트 플레이스 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Connaught Place; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-067",
+   "c": "dining",
+   "n": [
+    "베드미 푸리",
+    "Bedmi puri"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "찬드니 초크",
+    "Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "찬드니 초크 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Chandni Chowk; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-096",
+   "c": "dining",
+   "n": [
+    "탄다이 마트",
+    "Thandai at a stall"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "찬드니 초크",
+    "Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "찬드니 초크 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Chandni Chowk; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-062",
+   "c": "dining",
+   "n": [
+    "골구파 6개",
+    "Golgappa, six"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    40,
+    80
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "콘노트 플레이스",
+    "Connaught Place"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "콘노트 플레이스 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Connaught Place; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-066",
+   "c": "dining",
+   "n": [
+    "카초리 마트",
+    "Kachori at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    30,
+    60
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "델리 시내",
+    "central Delhi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "델리 시내 시세. 무게를 재기 전에 값을 정하세요.",
+    "central Delhi price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81,
+   "rip": 120,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-095",
+   "c": "dining",
+   "n": [
+    "님부 파니",
+    "Nimbu pani"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    30,
+    60
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "델리 시내",
+    "central Delhi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "델리 시내 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At central Delhi; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81,
+   "rip": 120,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-065",
+   "c": "dining",
+   "n": [
+    "사모사 2개 마트",
+    "Samosas, two"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "델리 시내",
+    "central Delhi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "델리 시내 시세. 무게를 재기 전에 값을 정하세요.",
+    "central Delhi price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 68,
+   "rip": 100,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-069",
+   "c": "dining",
+   "n": [
+    "차스",
+    "Chaas"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "델리 시내",
+    "central Delhi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "델리 시내 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At central Delhi; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 68,
+   "rip": 100,
+   "fixed": 0
   },
   {
    "id": "delhi-pizza",
@@ -2531,6 +5735,1590 @@
    "ph": []
   },
   {
+   "id": "delhi-v9-245",
+   "c": "gift",
+   "n": [
+    "델리 은 팔찌",
+    "Delhi silver bracelet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    800,
+    1800
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dilli Haat shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 2430,
+   "rip": 3600,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-253",
+   "c": "gift",
+   "n": [
+    "델리 견과 1kg 마트",
+    "Indian nuts, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    900,
+    1600
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "카롤 바그 시장",
+    "Karol Bagh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카롤 바그 시장 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Karol Bagh price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 2160,
+   "rip": 3200,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-258",
+   "c": "gift",
+   "n": [
+    "델리 은반지",
+    "Delhi silver ring"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    600,
+    1400
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dilli Haat shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1890,
+   "rip": 2800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-254",
+   "c": "gift",
+   "n": [
+    "델리 건과일 1kg 마트",
+    "Indian dried fruit, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    700,
+    1300
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "카롤 바그 시장",
+    "Karol Bagh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카롤 바그 시장 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Karol Bagh price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1755,
+   "rip": 2600,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-190",
+   "c": "gift",
+   "n": [
+    "인도 가죽 지갑",
+    "Indian leather wallet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    500,
+    1200
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Dilli Haat price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-246",
+   "c": "gift",
+   "n": [
+    "델리 가죽 지갑",
+    "Delhi leather wallet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    500,
+    1200
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Dilli Haat price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-281",
+   "c": "gift",
+   "n": [
+    "델리 실크 스카프 2",
+    "Delhi silk scarf"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    500,
+    1200
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Dilli Haat price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-248",
+   "c": "gift",
+   "n": [
+    "델리 실크 쿠션",
+    "Delhi silk cushion"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    500,
+    1100
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dilli Haat shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1485,
+   "rip": 2200,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-181",
+   "c": "gift",
+   "n": [
+    "델리 티셔츠",
+    "Delhi T-shirt"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    400,
+    900
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "파하르간즈",
+    "Paharganj"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "파하르간즈 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Paharganj shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-192",
+   "c": "gift",
+   "n": [
+    "인도 자수 쿠션",
+    "Embroidered Indian cushion"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    400,
+    900
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dilli Haat shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-244",
+   "c": "gift",
+   "n": [
+    "델리 도자기 주전자",
+    "Delhi ceramic pot"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    400,
+    900
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dilli Haat shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-247",
+   "c": "gift",
+   "n": [
+    "델리 가죽 벨트",
+    "Delhi leather belt"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    400,
+    900
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Dilli Haat price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-250",
+   "c": "gift",
+   "n": [
+    "델리 나무 상자",
+    "Delhi wooden box"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    400,
+    900
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Dilli Haat price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-257",
+   "c": "gift",
+   "n": [
+    "델리 도장",
+    "Delhi seal"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    400,
+    900
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Dilli Haat price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-260",
+   "c": "gift",
+   "n": [
+    "델리 나무 쟁반",
+    "Indian wooden tray"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    400,
+    900
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Dilli Haat price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-195",
+   "c": "gift",
+   "n": [
+    "인도 커피 원두",
+    "Indian coffee beans"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    400,
+    800
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "칸 마켓",
+    "Khan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 마켓 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Khan Market shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-252",
+   "c": "gift",
+   "n": [
+    "델리 커피 분말 선물",
+    "Delhi coffee gift"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    400,
+    800
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "칸 마켓",
+    "Khan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 마켓 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Khan Market shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-178",
+   "c": "gift",
+   "n": [
+    "인도 차 선물",
+    "Indian tea gift"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    300,
+    700
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dilli Haat shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-179",
+   "c": "gift",
+   "n": [
+    "인도 꿀 500g 선물",
+    "Indian honey gift"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    350,
+    700
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dilli Haat shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-184",
+   "c": "gift",
+   "n": [
+    "델리 에코백",
+    "Delhi tote bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    700
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "파하르간즈",
+    "Paharganj"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "파하르간즈 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Paharganj price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-187",
+   "c": "gift",
+   "n": [
+    "인도 목각 인형",
+    "Indian wooden doll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    700
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Dilli Haat price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-189",
+   "c": "gift",
+   "n": [
+    "인도 직조 가방",
+    "Woven Indian bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    700
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Dilli Haat price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-193",
+   "c": "gift",
+   "n": [
+    "인도 나무 그릇",
+    "Carved wooden bowl"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    700
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Dilli Haat price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-243",
+   "c": "gift",
+   "n": [
+    "델리 마블 접시",
+    "Delhi marbled plate"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    700
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Dilli Haat price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-251",
+   "c": "gift",
+   "n": [
+    "델리 크리스탈 찻잔",
+    "Delhi crystal tea glass"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    700
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 마켓",
+    "Khan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 마켓 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Khan Market price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-255",
+   "c": "gift",
+   "n": [
+    "델리 목각 인형",
+    "Delhi wooden doll, small"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    700
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Dilli Haat price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-256",
+   "c": "gift",
+   "n": [
+    "델리 직조 가방",
+    "Woven Delhi bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    700
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Dilli Haat price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-280",
+   "c": "gift",
+   "n": [
+    "델리 가죽 필통",
+    "Delhi leather pencil case"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    700
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Dilli Haat price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-282",
+   "c": "gift",
+   "n": [
+    "델리 도자기 그릇",
+    "Indian ceramic bowl"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    700
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Dilli Haat price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-186",
+   "c": "gift",
+   "n": [
+    "인도 도자기 컵",
+    "Indian ceramic cup"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    250,
+    550
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Dilli Haat price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 742,
+   "rip": 1100,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-180",
+   "c": "gift",
+   "n": [
+    "인도 초콜릿 선물",
+    "Indian chocolate gift"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    250,
+    500
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "칸 마켓",
+    "Khan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 마켓 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Khan Market price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-185",
+   "c": "gift",
+   "n": [
+    "델리 머그컵",
+    "Delhi mug"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    250,
+    500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 마켓",
+    "Khan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 마켓 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Khan Market price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-175",
+   "c": "gift",
+   "n": [
+    "마살라 상자 마트",
+    "Masala box"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    200,
+    450
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "카롤 바그 시장",
+    "Karol Bagh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카롤 바그 시장 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Karol Bagh price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-188",
+   "c": "gift",
+   "n": [
+    "인도 향초",
+    "Indian scented candle"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    450
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 마켓",
+    "Khan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 마켓 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Khan Market price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-259",
+   "c": "gift",
+   "n": [
+    "델리 타월",
+    "Delhi towel"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    200,
+    450
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dilli Haat shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-194",
+   "c": "gift",
+   "n": [
+    "인도 비누 세트",
+    "Indian soap set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    150,
+    400
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "칸 마켓",
+    "Khan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 마켓 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Khan Market shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-196",
+   "c": "gift",
+   "n": [
+    "인도 헤나 세트",
+    "Henna kit"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    150,
+    400
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "찬드니 초크",
+    "Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "찬드니 초크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Chandni Chowk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-182",
+   "c": "gift",
+   "n": [
+    "델리 자석 3개",
+    "Delhi magnets, 3"
+   ],
+   "s": [
+    "3개",
+    "3 pcs"
+   ],
+   "f": [
+    150,
+    350
+   ],
+   "tg": [
+    "3개",
+    "3 pcs"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dilli Haat shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-249",
+   "c": "gift",
+   "n": [
+    "델리 자수 손수건",
+    "Delhi embroidered handkerchief"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    150,
+    350
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dilli Haat shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-183",
+   "c": "gift",
+   "n": [
+    "델리 엽서 10장",
+    "Delhi postcards, 10"
+   ],
+   "s": [
+    "10장",
+    "10 sheets"
+   ],
+   "f": [
+    100,
+    300
+   ],
+   "tg": [
+    "10장",
+    "10 sheets"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Dilli Haat price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-191",
+   "c": "gift",
+   "n": [
+    "인도 손수건",
+    "Indian handkerchief"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    100,
+    300
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "찬드니 초크",
+    "Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "찬드니 초크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Chandni Chowk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-261",
+   "c": "gift",
+   "n": [
+    "델리 엽서 세트",
+    "Delhi postcard set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    100,
+    250
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Dilli Haat price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-273",
+   "c": "gift",
+   "n": [
+    "델리 홍차 티백 20개",
+    "Black tea bags, 20"
+   ],
+   "s": [
+    "20개",
+    "20 bags"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "20개",
+    "20 bags"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 판매가. 공항 면세점은 1.3~2배입니다.",
+    "supermarket shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-177",
+   "c": "gift",
+   "n": [
+    "인도 향 스틱",
+    "Indian incense sticks"
+   ],
+   "s": [
+    "1묶음",
+    "one bundle"
+   ],
+   "f": [
+    80,
+    200
+   ],
+   "tg": [
+    "1묶음",
+    "one bundle"
+   ],
+   "tp": [
+    "딜리 하트",
+    "Dilli Haat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "딜리 하트 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Dilli Haat price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
    "id": "delhi-pashmina",
    "c": "gift",
    "ic": "gift",
@@ -3415,6 +8203,1554 @@
    "ph": []
   },
   {
+   "id": "delhi-v9-031",
+   "c": "ticket",
+   "n": [
+    "암리차르 2일",
+    "Amritsar two days"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    4000,
+    6000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "델리 픽업",
+    "Delhi pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2일 4,000루피, 황금 사원 포함. 기차 6시간입니다.",
+    "Posted gate price at Delhi pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 8100,
+   "rip": 12000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-030",
+   "c": "ticket",
+   "n": [
+    "리시케시 2일",
+    "Rishikesh two days"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    3000,
+    5000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "델리 픽업",
+    "Delhi pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2일 3,000루피, 숙소 포함. 래프팅은 1,000루피 추가입니다.",
+    "Posted gate price at Delhi pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 6750,
+   "rip": 10000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-028",
+   "c": "ticket",
+   "n": [
+    "자이푸르 투어",
+    "Jaipur day tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    2500,
+    4000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "델리 픽업",
+    "Delhi pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 2,500루피, 점심 포함. 기차로 혼자 가면 400루피입니다.",
+    "Posted gate price at Delhi pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 5400,
+   "rip": 8000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-032",
+   "c": "ticket",
+   "n": [
+    "타지마할 일출 투어",
+    "Taj Mahal sunrise tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    2500,
+    4000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "델리 픽업",
+    "Delhi pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "새벽 3시 출발 2,500루피, 입장료 1,300루피 별도입니다.",
+    "Posted gate price at Delhi pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 5400,
+   "rip": 8000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-038",
+   "c": "ticket",
+   "n": [
+    "요가 1주",
+    "Yoga week pass"
+   ],
+   "s": [
+    "1주",
+    "1 week"
+   ],
+   "f": [
+    2000,
+    4000
+   ],
+   "tg": [
+    "1주",
+    "1 week"
+   ],
+   "tp": [
+    "하우스 카스·사켓",
+    "Hauz Khas / Saket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1주 2,000루피, 하루 2회. 1회 체험은 500루피입니다.",
+    "Posted gate price at Hauz Khas / Saket; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 5400,
+   "rip": 8000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-051",
+   "c": "ticket",
+   "n": [
+    "헤리티지 사진 촬영",
+    "Heritage photo shoot"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    2000,
+    4000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "니자무딘·후마윤",
+    "Nizamuddin / Humayun"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 2,000루피, 의상 포함. 원본 전체는 4,000루피입니다.",
+    "Posted gate price at Nizamuddin / Humayun; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 5400,
+   "rip": 8000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-027",
+   "c": "ticket",
+   "n": [
+    "아그라 투어",
+    "Agra day tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    2000,
+    3500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "델리 픽업",
+    "Delhi pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 2,000루피, 타지 입장료 별도. 새벽 6시 출발이 좋습니다.",
+    "Posted gate price at Delhi pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 4725,
+   "rip": 7000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-029",
+   "c": "ticket",
+   "n": [
+    "브린다반 투어",
+    "Vrindavan tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "델리 픽업",
+    "Delhi pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "반나절 1,500루피, 사원 3곳. 홀리 축제철은 2배입니다.",
+    "Posted gate price at Delhi pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 3375,
+   "rip": 5000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-044",
+   "c": "ticket",
+   "n": [
+    "사진 투어",
+    "Photo walk"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "찬드니 초크",
+    "Chandni Chowk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 1,500루피, 보정본 20장. 오전 8시가 가장 좋습니다.",
+    "Posted gate price at Chandni Chowk; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 3375,
+   "rip": 5000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-050",
+   "c": "ticket",
+   "n": [
+    "구르가온 스파 90분",
+    "Gurgaon spa, 90 min"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구르가온",
+    "Gurgaon"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90분 1,500루피, 사우나 포함. 호텔 스파는 3,000루피입니다.",
+    "Posted gate price at Gurgaon; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 3375,
+   "rip": 5000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-202",
+   "c": "ticket",
+   "n": [
+    "델리 사진 촬영",
+    "Delhi photo shoot"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "후마윤·로디",
+    "Humayun / Lodhi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 1,500루피, 원본 30장. 일출이 가장 좋습니다.",
+    "Posted gate price at Humayun / Lodhi; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 3375,
+   "rip": 5000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-203",
+   "c": "ticket",
+   "n": [
+    "델리 스파 90분",
+    "Delhi spa, 90 min"
+   ],
+   "s": [
+    "90분",
+    "90 min"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "tg": [
+    "90분",
+    "90 min"
+   ],
+   "tp": [
+    "하우스 카스·사켓",
+    "Hauz Khas / Saket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90분 1,500루피, 사우나 포함. 예약이 필요합니다.",
+    "Posted gate price at Hauz Khas / Saket; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 3375,
+   "rip": 5000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-033",
+   "c": "ticket",
+   "n": [
+    "아유르베다 90분",
+    "Ayurveda massage, 90 min"
+   ],
+   "s": [
+    "90분",
+    "90 min"
+   ],
+   "f": [
+    1200,
+    2000
+   ],
+   "tg": [
+    "90분",
+    "90 min"
+   ],
+   "tp": [
+    "하우스 카스·사켓",
+    "Hauz Khas / Saket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90분 1,200루피, 오일 포함. 남녀 치료사가 따로 있습니다.",
+    "Posted gate price at Hauz Khas / Saket; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 2700,
+   "rip": 4000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-043",
+   "c": "ticket",
+   "n": [
+    "쿠킹 클래스",
+    "Indian cooking class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1200,
+    2000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "하우스 카스·사켓",
+    "Hauz Khas / Saket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 1,200루피, 4접시. 시장 장보기 포함은 2,000루피입니다.",
+    "Posted gate price at Hauz Khas / Saket; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2700,
+   "rip": 4000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-045",
+   "c": "ticket",
+   "n": [
+    "도보 투어",
+    "Walking tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    800,
+    1500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "콘노트 플레이스",
+    "Connaught Place"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 800루피, 무료 투어는 팁제입니다.",
+    "Posted gate price at Connaught Place; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-206",
+   "c": "ticket",
+   "n": [
+    "델리 도예 교실",
+    "Delhi pottery class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1000,
+    1500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "하우스 카스",
+    "Hauz Khas"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 1,000루피, 재료 포함. 완성품은 일주일 뒤 찾습니다.",
+    "Posted gate price at Hauz Khas; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-046",
+   "c": "ticket",
+   "n": [
+    "공항 라운지",
+    "Airport lounge"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    800,
+    1200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "인디라 간디공항 3터미널",
+    "IGI T3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "800~1,200루피, 3시간. 카드 무료 라운지를 먼저 확인하세요.",
+    "Posted gate price at IGI T3; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-034",
+   "c": "ticket",
+   "n": [
+    "발마사지 45분",
+    "Foot massage, 45 min"
+   ],
+   "s": [
+    "45분",
+    "45 min"
+   ],
+   "f": [
+    600,
+    1000
+   ],
+   "tg": [
+    "45분",
+    "45 min"
+   ],
+   "tp": [
+    "파하르간즈·콘노트",
+    "Paharganj / Connaught"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "45분 600루피. 관광지 상점은 1,200루피입니다.",
+    "Posted gate price at Paharganj / Connaught; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 1350,
+   "rip": 2000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-041",
+   "c": "ticket",
+   "n": [
+    "클럽 입장",
+    "Club entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    1000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "하우스 카스·구르가온",
+    "Hauz Khas / Gurgaon"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "입장 500루피, 테이블 미니멈 2,000루피 별도입니다.",
+    "Posted gate price at Hauz Khas / Gurgaon; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1350,
+   "rip": 2000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-267",
+   "c": "ticket",
+   "n": [
+    "델리 마사지 45분 마트",
+    "Delhi massage, 45 min"
+   ],
+   "s": [
+    "45분",
+    "45 min"
+   ],
+   "f": [
+    600,
+    1000
+   ],
+   "tg": [
+    "45분",
+    "45 min"
+   ],
+   "tp": [
+    "하우스 카스·사켓",
+    "Hauz Khas / Saket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "45분 600루피, 어깨·등 위주입니다.",
+    "Posted gate price at Hauz Khas / Saket; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 1350,
+   "rip": 2000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-048",
+   "c": "ticket",
+   "n": [
+    "승마 1시간",
+    "Horse ride, 1 hour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "로디 가든 인근",
+    "near Lodhi Garden"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 500루피, 헬멧 포함. 말 관리 상태를 먼저 보세요.",
+    "Posted gate price at near Lodhi Garden; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-204",
+   "c": "ticket",
+   "n": [
+    "델리 사우나 1회",
+    "Delhi sauna session"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "사켓·구르가온",
+    "Saket / Gurgaon"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 500루피, 수건 포함. 남녀 시간대가 나뉩니다.",
+    "Posted gate price at Saket / Gurgaon; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-042",
+   "c": "ticket",
+   "n": [
+    "재즈 클럽 커버",
+    "Jazz club cover"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "콘노트·칸 마켓",
+    "Connaught / Khan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "커버 300루피, 음료 별도. 21시 공연이 좋습니다.",
+    "Posted gate price at Connaught / Khan Market; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-021",
+   "c": "ticket",
+   "n": [
+    "국립 현대미술관",
+    "National Gallery of Modern Art"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "인디아 게이트",
+    "India Gate"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "500루피, 1시간 반. 인도 현대미술이 정리되어 있습니다.",
+    "Posted gate price at India Gate; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 1
+  },
+  {
+   "id": "delhi-v9-037",
+   "c": "ticket",
+   "n": [
+    "헤나 1회",
+    "Henna application"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200,
+    500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "찬드니 초크·사로지니",
+    "Chandni Chowk / Sarojini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "200루피부터, 양손 500루피. 15분이면 마릅니다.",
+    "Posted gate price at Chandni Chowk / Sarojini; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-040",
+   "c": "ticket",
+   "n": [
+    "영화관 1회",
+    "Cinema ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "사켓·콘노트",
+    "Saket / Connaught"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "250~400루피, 영어 자막 여부를 확인하세요.",
+    "Posted gate price at Saket / Connaught; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-207",
+   "c": "ticket",
+   "n": [
+    "델리 자전거 대여 1일",
+    "Delhi bike rental, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "하우스 카스",
+    "Hauz Khas"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 200루피, 자물쇠 포함. 큰길은 피하세요.",
+    "Posted gate price at Hauz Khas; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-268",
+   "c": "ticket",
+   "n": [
+    "델리 영화관 마트",
+    "Delhi cinema ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "사켓·콘노트",
+    "Saket / Connaught"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "250~400루피, 영어 자막 여부를 확인하세요.",
+    "Posted gate price at Saket / Connaught; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-039",
+   "c": "ticket",
+   "n": [
+    "볼링 1게임",
+    "Bowling, one game"
+   ],
+   "s": [
+    "1게임",
+    "one game"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1게임",
+    "one game"
+   ],
+   "tp": [
+    "사켓·구르가온",
+    "Saket / Gurgaon"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1게임 200루피, 신발 50루피입니다.",
+    "Posted gate price at Saket / Gurgaon; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-017",
+   "c": "ticket",
+   "n": [
+    "자하르 만타르",
+    "Jantar Mantar"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "콘노트 플레이스",
+    "Connaught Place"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "300루피, 30분. 천문 관측 시설이 남아 있습니다.",
+    "Posted gate price at Connaught Place; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 1
+  },
+  {
+   "id": "delhi-v9-018",
+   "c": "ticket",
+   "n": [
+    "사프다르중 묘",
+    "Safdarjung Tomb"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "로디 로드",
+    "Lodhi Road"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "300루피, 30분. 사람이 적어 사진이 좋습니다.",
+    "Posted gate price at Lodhi Road; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 1
+  },
+  {
+   "id": "delhi-v9-019",
+   "c": "ticket",
+   "n": [
+    "푸라나 킬라",
+    "Purana Qila"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "프라가티 마이단",
+    "Pragati Maidan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "300루피, 1시간. 성벽 위 산책로가 있습니다.",
+    "Posted gate price at Pragati Maidan; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 1
+  },
+  {
+   "id": "delhi-v9-024",
+   "c": "ticket",
+   "n": [
+    "술라브 화장실 박물관",
+    "Sulabh Toilet Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "마후리",
+    "Mahavir Enclave"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "300루피, 40분. 색다른 전시로 유명합니다.",
+    "Posted gate price at Mahavir Enclave; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 1
+  },
+  {
+   "id": "delhi-v9-035",
+   "c": "ticket",
+   "n": [
+    "이발",
+    "Haircut"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "콘노트·카롤 바그",
+    "Connaught / Karol Bagh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "150~300루피, 30분. 남성 이발소가 많습니다.",
+    "Posted gate price at Connaught / Karol Bagh; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-022",
+   "c": "ticket",
+   "n": [
+    "크래프츠 뮤지엄",
+    "Crafts Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200,
+    200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "프라가티 마이단",
+    "Pragati Maidan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "200루피, 1시간 반. 공예품이 마당까지 전시됩니다.",
+    "Posted gate price at Pragati Maidan; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 1
+  },
+  {
+   "id": "delhi-v9-036",
+   "c": "ticket",
+   "n": [
+    "면도",
+    "Shave"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "콘노트·카롤 바그",
+    "Connaught / Karol Bagh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100~200루피, 15분. 새 면도날을 요구하세요.",
+    "Posted gate price at Connaught / Karol Bagh; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-047",
+   "c": "ticket",
+   "n": [
+    "짐 보관 1일",
+    "Luggage storage, 1 day"
+   ],
+   "s": [
+    "1개",
+    "per bag"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1개",
+    "per bag"
+   ],
+   "tp": [
+    "뉴델리역",
+    "New Delhi Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1개 100루피, 24시간. 역 안 보관소가 가장 쌉니다.",
+    "Posted gate price at New Delhi Station; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-020",
+   "c": "ticket",
+   "n": [
+    "간디 스미티",
+    "Gandhi Smriti"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    100
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "티무르 나가르",
+    "Tilak Marg"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100루피, 1시간. 간디가 마지막으로 머문 집입니다.",
+    "Posted gate price at Tilak Marg; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 1
+  },
+  {
+   "id": "delhi-v9-023",
+   "c": "ticket",
+   "n": [
+    "레일 뮤지엄",
+    "Rail Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    100
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "찬카푸리",
+    "Chanakyapuri"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100루피, 1시간. 증기기관차가 전시됩니다.",
+    "Posted gate price at Chanakyapuri; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 1
+  },
+  {
+   "id": "delhi-v9-025",
+   "c": "ticket",
+   "n": [
+    "네루 플래네타리움",
+    "Nehru Planetarium"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    100
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "틴 무르티 마르그",
+    "Teen Murti Marg"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100루피, 40분. 영어 쇼 시간을 확인하세요.",
+    "Posted gate price at Teen Murti Marg; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 1
+  },
+  {
+   "id": "delhi-v9-026",
+   "c": "ticket",
+   "n": [
+    "선더 너서리",
+    "Sunder Nursery"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    100
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "니자무딘",
+    "Nizamuddin"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100루피, 2시간. 정원이 넓고 조용합니다.",
+    "Posted gate price at Nizamuddin; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 1
+  },
+  {
+   "id": "delhi-v9-016",
+   "c": "ticket",
+   "n": [
+    "로터스 템플",
+    "Lotus Temple"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "칼카지",
+    "Kalkaji"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "입장 무료, 신발 보관 20루피. 조용히 관람해야 합니다.",
+    "Posted gate price at Kalkaji; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 68,
+   "rip": 100,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-205",
+   "c": "ticket",
+   "n": [
+    "델리 사진 인화",
+    "Delhi photo print"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    20,
+    50
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "콘노트 플레이스",
+    "Connaught Place"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1장 20루피, 10분. 4x6 기준입니다.",
+    "Posted gate price at Connaught Place; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 68,
+   "rip": 100,
+   "fixed": 0
+  },
+  {
    "id": "delhi-c073",
    "c": "ticket",
    "ic": "ticket",
@@ -4026,6 +10362,2526 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "delhi-v9-152",
+   "c": "mart",
+   "n": [
+    "인도 위스키 750ml",
+    "Indian whisky, 750 ml"
+   ],
+   "s": [
+    "750ml",
+    "750 ml"
+   ],
+   "f": [
+    800,
+    1500
+   ],
+   "tg": [
+    "750ml",
+    "750 ml"
+   ],
+   "tp": [
+    "리커스토어",
+    "liquor store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리커스토어 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "liquor store price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-163",
+   "c": "mart",
+   "n": [
+    "보조배터리",
+    "Power bank"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    800,
+    1500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가",
+    "electronics shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "electronics shops shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-240",
+   "c": "mart",
+   "n": [
+    "델리 보조배터리",
+    "Power bank, 20000 mAh"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    800,
+    1500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가",
+    "electronics shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "electronics shops shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-132",
+   "c": "mart",
+   "n": [
+    "기 1L",
+    "Ghee, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    600,
+    900
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-144",
+   "c": "mart",
+   "n": [
+    "양고기 1kg 마트",
+    "Mutton, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    600,
+    900
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-129",
+   "c": "mart",
+   "n": [
+    "바스마티 쌀 5kg",
+    "Basmati rice, 5 kg"
+   ],
+   "s": [
+    "5kg",
+    "5 kg"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "5kg",
+    "5 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-224",
+   "c": "mart",
+   "n": [
+    "델리 닭고기 2kg",
+    "Chicken, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    450,
+    700
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-229",
+   "c": "mart",
+   "n": [
+    "델리 커피 500g",
+    "Coffee, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-231",
+   "c": "mart",
+   "n": [
+    "델리 꿀 1kg",
+    "Honey, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-136",
+   "c": "mart",
+   "n": [
+    "다즐링 잎 250g",
+    "Darjeeling leaf, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-162",
+   "c": "mart",
+   "n": [
+    "접이식 우산",
+    "Folding umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-239",
+   "c": "mart",
+   "n": [
+    "델리 우산 1개",
+    "Umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-223",
+   "c": "mart",
+   "n": [
+    "델리 치즈 1kg",
+    "Paneer, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    350,
+    550
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 742,
+   "rip": 1100,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-236",
+   "c": "mart",
+   "n": [
+    "델리 휴지 12롤",
+    "Toilet paper, 12 rolls"
+   ],
+   "s": [
+    "12롤",
+    "12 rolls"
+   ],
+   "f": [
+    320,
+    500
+   ],
+   "tg": [
+    "12롤",
+    "12 rolls"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-237",
+   "c": "mart",
+   "n": [
+    "델리 세제 2L",
+    "Laundry detergent, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    300,
+    480
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 648,
+   "rip": 960,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-166",
+   "c": "mart",
+   "n": [
+    "건과일 500g 마트",
+    "Dried fruit, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    250,
+    450
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "카롤 바그 시장",
+    "Karol Bagh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카롤 바그 시장 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Karol Bagh shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-134",
+   "c": "mart",
+   "n": [
+    "마살라 세트 마트",
+    "Masala gift set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-143",
+   "c": "mart",
+   "n": [
+    "닭고기 1kg 마트",
+    "Chicken, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-232",
+   "c": "mart",
+   "n": [
+    "델리 과자 1상자 마트",
+    "Indian sweets box"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-238",
+   "c": "mart",
+   "n": [
+    "델리 수건 2장",
+    "Towels, 2"
+   ],
+   "s": [
+    "2장",
+    "2 pcs"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "2장",
+    "2 pcs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-275",
+   "c": "mart",
+   "n": [
+    "델리 아보카도 2개 마트",
+    "Avocados, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-145",
+   "c": "mart",
+   "n": [
+    "생선 1kg 마트",
+    "Fish, 1 kg at a market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-158",
+   "c": "mart",
+   "n": [
+    "샴푸 1병 마트",
+    "Shampoo at a supermarket"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "약국·마트",
+    "pharmacy / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "약국·마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "pharmacy / supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-225",
+   "c": "mart",
+   "n": [
+    "델리 생선 1kg 마트",
+    "Fish, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-233",
+   "c": "mart",
+   "n": [
+    "델리 아이스크림 1통",
+    "Ice cream tub"
+   ],
+   "s": [
+    "1통",
+    "per tub"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1통",
+    "per tub"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-235",
+   "c": "mart",
+   "n": [
+    "델리 샴푸 1병",
+    "Shampoo bottle"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-142",
+   "c": "mart",
+   "n": [
+    "치즈 400g 마트",
+    "Paneer, 400 g"
+   ],
+   "s": [
+    "400g",
+    "400 g"
+   ],
+   "f": [
+    200,
+    320
+   ],
+   "tg": [
+    "400g",
+    "400 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 432,
+   "rip": 640,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-159",
+   "c": "mart",
+   "n": [
+    "휴지 6롤 마트",
+    "Toilet paper, 6 rolls"
+   ],
+   "s": [
+    "6롤",
+    "6 rolls"
+   ],
+   "f": [
+    180,
+    300
+   ],
+   "tg": [
+    "6롤",
+    "6 rolls"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-164",
+   "c": "mart",
+   "n": [
+    "수건 1장 마트",
+    "Towel at a supermarket"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-234",
+   "c": "mart",
+   "n": [
+    "델리 치약 2개",
+    "Toothpaste, 2"
+   ],
+   "s": [
+    "2개",
+    "2 pcs"
+   ],
+   "f": [
+    180,
+    300
+   ],
+   "tg": [
+    "2개",
+    "2 pcs"
+   ],
+   "tp": [
+    "약국·마트",
+    "pharmacy / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "약국·마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "pharmacy / supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-161",
+   "c": "mart",
+   "n": [
+    "벌레 퇴치 스프레이",
+    "Insect repellent spray"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    280
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "약국·마트",
+    "pharmacy / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "약국·마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "pharmacy / supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 378,
+   "rip": 560,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-214",
+   "c": "mart",
+   "n": [
+    "델리 오렌지 2kg",
+    "Oranges, two kilos"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    160,
+    260
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 351,
+   "rip": 520,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-274",
+   "c": "mart",
+   "n": [
+    "델리 버터 250g 마트",
+    "Butter, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-160",
+   "c": "mart",
+   "n": [
+    "세탁세제 1L 마트",
+    "Laundry detergent refill, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    140,
+    240
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 324,
+   "rip": 480,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-133",
+   "c": "mart",
+   "n": [
+    "식용유 1L 마트",
+    "Cooking oil refill, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    130,
+    220
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 297,
+   "rip": 440,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-135",
+   "c": "mart",
+   "n": [
+    "차이 파우더 250g",
+    "Chai powder, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    120,
+    220
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 297,
+   "rip": 440,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-213",
+   "c": "mart",
+   "n": [
+    "델리 사과 1kg 마트",
+    "Apples, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    130,
+    220
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 297,
+   "rip": 440,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-230",
+   "c": "mart",
+   "n": [
+    "델리 잼 1병",
+    "Jam jar"
+   ],
+   "s": [
+    "1병",
+    "per jar"
+   ],
+   "f": [
+    120,
+    220
+   ],
+   "tg": [
+    "1병",
+    "per jar"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 297,
+   "rip": 440,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-157",
+   "c": "mart",
+   "n": [
+    "비누 4개 마트",
+    "Soap, 4 bars"
+   ],
+   "s": [
+    "4개",
+    "4 bars"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "4개",
+    "4 bars"
+   ],
+   "tp": [
+    "약국·마트",
+    "pharmacy / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "약국·마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "pharmacy / supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-130",
+   "c": "mart",
+   "n": [
+    "달 1kg",
+    "Lentils, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-272",
+   "c": "mart",
+   "n": [
+    "델리 주스 1L 마트",
+    "Juice, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-156",
+   "c": "mart",
+   "n": [
+    "치약 1개 마트",
+    "Toothpaste at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    90,
+    160
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "약국·마트",
+    "pharmacy / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "약국·마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "pharmacy / supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 216,
+   "rip": 320,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-220",
+   "c": "mart",
+   "n": [
+    "델리 계란 18알",
+    "Eggs, 18"
+   ],
+   "s": [
+    "18알",
+    "18 eggs"
+   ],
+   "f": [
+    100,
+    160
+   ],
+   "tg": [
+    "18알",
+    "18 eggs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 216,
+   "rip": 320,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-226",
+   "c": "mart",
+   "n": [
+    "델리 감자 3kg",
+    "Potatoes, 3 kg"
+   ],
+   "s": [
+    "3kg",
+    "3 kg"
+   ],
+   "f": [
+    100,
+    160
+   ],
+   "tg": [
+    "3kg",
+    "3 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 216,
+   "rip": 320,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-131",
+   "c": "mart",
+   "n": [
+    "병아리콩 1kg 마트",
+    "Chickpeas, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-138",
+   "c": "mart",
+   "n": [
+    "요구르트 1kg 마트",
+    "Yoghurt, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-221",
+   "c": "mart",
+   "n": [
+    "델리 우유 2L",
+    "Milk, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    110,
+    150
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-227",
+   "c": "mart",
+   "n": [
+    "델리 양파 3kg 마트",
+    "Onions, 3 kg"
+   ],
+   "s": [
+    "3kg",
+    "3 kg"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "3kg",
+    "3 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-165",
+   "c": "mart",
+   "n": [
+    "생수 6병 팩 마트",
+    "Water six-pack"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    90,
+    145
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 196,
+   "rip": 290,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-241",
+   "c": "mart",
+   "n": [
+    "델리 생수 6병",
+    "Water pack, 6 bottles"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    90,
+    145
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 196,
+   "rip": 290,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-242",
+   "c": "mart",
+   "n": [
+    "델리 콜라 2L",
+    "Cola, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    90,
+    140
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 189,
+   "rip": 280,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-147",
+   "c": "mart",
+   "n": [
+    "양파 2kg 마트",
+    "Onions, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    70,
+    130
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 176,
+   "rip": 260,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-219",
+   "c": "mart",
+   "n": [
+    "델리 요구르트 6입",
+    "Yoghurt, 6-pack"
+   ],
+   "s": [
+    "6입",
+    "6 packs"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "6입",
+    "6 packs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 176,
+   "rip": 260,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-139",
+   "c": "mart",
+   "n": [
+    "계란 12알 마트",
+    "Eggs, 12 at a supermarket"
+   ],
+   "s": [
+    "12알",
+    "12 eggs"
+   ],
+   "f": [
+    80,
+    120
+   ],
+   "tg": [
+    "12알",
+    "12 eggs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-146",
+   "c": "mart",
+   "n": [
+    "감자 2kg 마트",
+    "Potatoes, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    70,
+    120
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-154",
+   "c": "mart",
+   "n": [
+    "아이스크림 1개 마트",
+    "Ice cream at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60,
+    120
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-228",
+   "c": "mart",
+   "n": [
+    "델리 토마토 2kg",
+    "Tomatoes, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    70,
+    120
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-141",
+   "c": "mart",
+   "n": [
+    "난 6장",
+    "Naan, six"
+   ],
+   "s": [
+    "6장",
+    "6 pcs"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "6장",
+    "6 pcs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-150",
+   "c": "mart",
+   "n": [
+    "콜라 1.25L 마트",
+    "Cola, 1.25 L"
+   ],
+   "s": [
+    "1.25L",
+    "1.25 L"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1.25L",
+    "1.25 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-215",
+   "c": "mart",
+   "n": [
+    "델리 바나나 1kg 마트",
+    "Bananas, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    55,
+    90
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-155",
+   "c": "mart",
+   "n": [
+    "컵라면 1개 마트",
+    "Cup noodles at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    45,
+    85
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 115,
+   "rip": 170,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-148",
+   "c": "mart",
+   "n": [
+    "토마토 1kg 마트",
+    "Tomatoes, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40,
+    75
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 101,
+   "rip": 150,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-153",
+   "c": "mart",
+   "n": [
+    "과자 1봉 마트",
+    "Snack bag at a supermarket"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    30,
+    75
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 101,
+   "rip": 150,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-216",
+   "c": "mart",
+   "n": [
+    "델리 당근 1kg 마트",
+    "Carrots, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    45,
+    75
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 101,
+   "rip": 150,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-137",
+   "c": "mart",
+   "n": [
+    "우유 1L 마트",
+    "Milk, 1 L at a supermarket"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    58,
+    74
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 100,
+   "rip": 148,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-140",
+   "c": "mart",
+   "n": [
+    "식빵 1봉 마트",
+    "Bread loaf at a supermarket"
+   ],
+   "s": [
+    "1봉",
+    "one loaf"
+   ],
+   "f": [
+    40,
+    65
+   ],
+   "tg": [
+    "1봉",
+    "one loaf"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 88,
+   "rip": 130,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-222",
+   "c": "mart",
+   "n": [
+    "델리 빵 1봉 마트",
+    "Bread loaf"
+   ],
+   "s": [
+    "1봉",
+    "one loaf"
+   ],
+   "f": [
+    40,
+    65
+   ],
+   "tg": [
+    "1봉",
+    "one loaf"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 88,
+   "rip": 130,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-217",
+   "c": "mart",
+   "n": [
+    "델리 오이 1kg",
+    "Cucumbers, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    35,
+    60
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81,
+   "rip": 120,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-218",
+   "c": "mart",
+   "n": [
+    "델리 양배추 1통",
+    "Cabbage head"
+   ],
+   "s": [
+    "1통",
+    "each"
+   ],
+   "f": [
+    30,
+    55
+   ],
+   "tg": [
+    "1통",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74,
+   "rip": 110,
+   "fixed": 0
+  },
+  {
+   "id": "delhi-v9-149",
+   "c": "mart",
+   "n": [
+    "생수 1L 마트",
+    "Water, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    20,
+    30
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40,
+   "rip": 60,
+   "fixed": 0
   },
   {
    "id": "del-water-1l",

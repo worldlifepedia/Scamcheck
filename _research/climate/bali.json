@@ -1,0 +1,97 @@
+{
+ "slug": "bali",
+ "name": [
+  "발리",
+  "Bali"
+ ],
+ "tz": "Asia/Makassar",
+ "lat": -8.4095,
+ "lng": 115.1889,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 26.7,
+   "lo": 21.7,
+   "rain_mm": 341,
+   "rain_days": 27.8
+  },
+  {
+   "m": 2,
+   "hi": 26.8,
+   "lo": 21.6,
+   "rain_mm": 421,
+   "rain_days": 27.0
+  },
+  {
+   "m": 3,
+   "hi": 27.0,
+   "lo": 21.6,
+   "rain_mm": 348,
+   "rain_days": 28.8
+  },
+  {
+   "m": 4,
+   "hi": 26.8,
+   "lo": 21.6,
+   "rain_mm": 234,
+   "rain_days": 24.8
+  },
+  {
+   "m": 5,
+   "hi": 26.4,
+   "lo": 21.4,
+   "rain_mm": 131,
+   "rain_days": 21.0
+  },
+  {
+   "m": 6,
+   "hi": 25.6,
+   "lo": 20.7,
+   "rain_mm": 143,
+   "rain_days": 20.7
+  },
+  {
+   "m": 7,
+   "hi": 24.5,
+   "lo": 19.8,
+   "rain_mm": 155,
+   "rain_days": 22.3
+  },
+  {
+   "m": 8,
+   "hi": 24.8,
+   "lo": 19.6,
+   "rain_mm": 140,
+   "rain_days": 19.9
+  },
+  {
+   "m": 9,
+   "hi": 25.8,
+   "lo": 20.1,
+   "rain_mm": 131,
+   "rain_days": 19.8
+  },
+  {
+   "m": 10,
+   "hi": 26.9,
+   "lo": 20.8,
+   "rain_mm": 164,
+   "rain_days": 22.1
+  },
+  {
+   "m": 11,
+   "hi": 27.1,
+   "lo": 21.5,
+   "rain_mm": 319,
+   "rain_days": 27.3
+  },
+  {
+   "m": 12,
+   "hi": 26.8,
+   "lo": 21.7,
+   "rain_mm": 345,
+   "rain_days": 28.8
+  }
+ ]
+}

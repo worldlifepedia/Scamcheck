@@ -1,0 +1,97 @@
+{
+ "slug": "dubai",
+ "name": [
+  "두바이",
+  "Dubai"
+ ],
+ "tz": "Asia/Dubai",
+ "lat": 25.2048,
+ "lng": 55.2708,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 24.1,
+   "lo": 15.0,
+   "rain_mm": 23,
+   "rain_days": 2.3
+  },
+  {
+   "m": 2,
+   "hi": 25.2,
+   "lo": 16.1,
+   "rain_mm": 16,
+   "rain_days": 1.8
+  },
+  {
+   "m": 3,
+   "hi": 28.4,
+   "lo": 18.5,
+   "rain_mm": 15,
+   "rain_days": 2.2
+  },
+  {
+   "m": 4,
+   "hi": 32.5,
+   "lo": 21.5,
+   "rain_mm": 15,
+   "rain_days": 1.0
+  },
+  {
+   "m": 5,
+   "hi": 36.8,
+   "lo": 25.0,
+   "rain_mm": 2,
+   "rain_days": 0.1
+  },
+  {
+   "m": 6,
+   "hi": 39.7,
+   "lo": 28.1,
+   "rain_mm": 0,
+   "rain_days": 0.0
+  },
+  {
+   "m": 7,
+   "hi": 41.1,
+   "lo": 30.5,
+   "rain_mm": 3,
+   "rain_days": 0.3
+  },
+  {
+   "m": 8,
+   "hi": 41.2,
+   "lo": 30.1,
+   "rain_mm": 0,
+   "rain_days": 0.1
+  },
+  {
+   "m": 9,
+   "hi": 39.2,
+   "lo": 27.7,
+   "rain_mm": 1,
+   "rain_days": 0.3
+  },
+  {
+   "m": 10,
+   "hi": 35.3,
+   "lo": 24.7,
+   "rain_mm": 2,
+   "rain_days": 0.5
+  },
+  {
+   "m": 11,
+   "hi": 30.7,
+   "lo": 20.9,
+   "rain_mm": 6,
+   "rain_days": 1.2
+  },
+  {
+   "m": 12,
+   "hi": 26.4,
+   "lo": 17.1,
+   "rain_mm": 7,
+   "rain_days": 1.2
+  }
+ ]
+}

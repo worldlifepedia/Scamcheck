@@ -1,0 +1,97 @@
+{
+ "slug": "delhi",
+ "name": [
+  "델리·아그라",
+  "Delhi & Agra"
+ ],
+ "tz": "Asia/Kolkata",
+ "lat": 28.6139,
+ "lng": 77.209,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 19.2,
+   "lo": 7.9,
+   "rain_mm": 32,
+   "rain_days": 3.6
+  },
+  {
+   "m": 2,
+   "hi": 23.7,
+   "lo": 11.1,
+   "rain_mm": 24,
+   "rain_days": 3.3
+  },
+  {
+   "m": 3,
+   "hi": 29.2,
+   "lo": 15.9,
+   "rain_mm": 33,
+   "rain_days": 4.6
+  },
+  {
+   "m": 4,
+   "hi": 36.2,
+   "lo": 21.6,
+   "rain_mm": 11,
+   "rain_days": 2.9
+  },
+  {
+   "m": 5,
+   "hi": 38.9,
+   "lo": 25.3,
+   "rain_mm": 34,
+   "rain_days": 4.8
+  },
+  {
+   "m": 6,
+   "hi": 38.4,
+   "lo": 27.7,
+   "rain_mm": 64,
+   "rain_days": 8.7
+  },
+  {
+   "m": 7,
+   "hi": 33.7,
+   "lo": 26.6,
+   "rain_mm": 242,
+   "rain_days": 22.6
+  },
+  {
+   "m": 8,
+   "hi": 32.5,
+   "lo": 26.1,
+   "rain_mm": 164,
+   "rain_days": 19.9
+  },
+  {
+   "m": 9,
+   "hi": 32.6,
+   "lo": 24.7,
+   "rain_mm": 121,
+   "rain_days": 11.3
+  },
+  {
+   "m": 10,
+   "hi": 32.0,
+   "lo": 19.9,
+   "rain_mm": 18,
+   "rain_days": 2.5
+  },
+  {
+   "m": 11,
+   "hi": 27.0,
+   "lo": 14.7,
+   "rain_mm": 6,
+   "rain_days": 1.2
+  },
+  {
+   "m": 12,
+   "hi": 21.5,
+   "lo": 9.5,
+   "rain_mm": 7,
+   "rain_days": 1.3
+  }
+ ]
+}

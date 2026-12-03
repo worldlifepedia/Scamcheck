@@ -1,0 +1,182 @@
+[
+ {
+  "date": "2026-01-01",
+  "name": "New Year's Day",
+  "countryCode": "KR",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-02-16",
+  "name": "Lunar New Year",
+  "countryCode": "KR",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-02-17",
+  "name": "Lunar New Year",
+  "countryCode": "KR",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-02-18",
+  "name": "Lunar New Year",
+  "countryCode": "KR",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-03-01",
+  "name": "Independence Movement Day",
+  "countryCode": "KR",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-05-01",
+  "name": "Labour Day",
+  "countryCode": "KR",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-05-05",
+  "name": "Children's Day",
+  "countryCode": "KR",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-05-24",
+  "name": "Buddha's Birthday",
+  "countryCode": "KR",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-06-03",
+  "name": "Local Election Day",
+  "countryCode": "KR",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-06-06",
+  "name": "Memorial Day",
+  "countryCode": "KR",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-07-17",
+  "name": "Constitution Day",
+  "countryCode": "KR",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-08-15",
+  "name": "Liberation Day",
+  "countryCode": "KR",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-09-24",
+  "name": "Chuseok",
+  "countryCode": "KR",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-09-25",
+  "name": "Chuseok",
+  "countryCode": "KR",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-09-26",
+  "name": "Chuseok",
+  "countryCode": "KR",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-10-03",
+  "name": "National Foundation Day",
+  "countryCode": "KR",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-10-09",
+  "name": "Hangul Day",
+  "countryCode": "KR",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "name": "Christmas Day",
+  "countryCode": "KR",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ }
+]

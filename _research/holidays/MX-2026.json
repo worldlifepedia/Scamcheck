@@ -1,0 +1,96 @@
+[
+ {
+  "date": "2026-01-01",
+  "name": "New Year's Day",
+  "countryCode": "MX",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-02-02",
+  "name": "Constitution Day",
+  "countryCode": "MX",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-03-16",
+  "name": "Benito Juárez's birthday",
+  "countryCode": "MX",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-04-02",
+  "name": "Maundy Thursday",
+  "countryCode": "MX",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Bank",
+   "School",
+   "Authorities"
+  ]
+ },
+ {
+  "date": "2026-04-03",
+  "name": "Good Friday",
+  "countryCode": "MX",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Bank",
+   "School",
+   "Authorities"
+  ]
+ },
+ {
+  "date": "2026-05-01",
+  "name": "Labour Day",
+  "countryCode": "MX",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-09-16",
+  "name": "Independence Day",
+  "countryCode": "MX",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-11-16",
+  "name": "Revolution Day",
+  "countryCode": "MX",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "name": "Christmas Day",
+  "countryCode": "MX",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ }
+]

@@ -1,0 +1,97 @@
+{
+ "slug": "da-nang",
+ "name": [
+  "다낭",
+  "Da Nang"
+ ],
+ "tz": "Asia/Ho_Chi_Minh",
+ "lat": 16.0544,
+ "lng": 108.2022,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 23.8,
+   "lo": 20.1,
+   "rain_mm": 167,
+   "rain_days": 20.0
+  },
+  {
+   "m": 2,
+   "hi": 24.4,
+   "lo": 20.1,
+   "rain_mm": 84,
+   "rain_days": 12.9
+  },
+  {
+   "m": 3,
+   "hi": 27.1,
+   "lo": 22.4,
+   "rain_mm": 51,
+   "rain_days": 9.6
+  },
+  {
+   "m": 4,
+   "hi": 29.6,
+   "lo": 24.4,
+   "rain_mm": 76,
+   "rain_days": 8.0
+  },
+  {
+   "m": 5,
+   "hi": 31.8,
+   "lo": 26.3,
+   "rain_mm": 72,
+   "rain_days": 12.7
+  },
+  {
+   "m": 6,
+   "hi": 33.6,
+   "lo": 27.2,
+   "rain_mm": 67,
+   "rain_days": 10.2
+  },
+  {
+   "m": 7,
+   "hi": 32.6,
+   "lo": 26.7,
+   "rain_mm": 115,
+   "rain_days": 16.0
+  },
+  {
+   "m": 8,
+   "hi": 33.0,
+   "lo": 26.7,
+   "rain_mm": 114,
+   "rain_days": 16.7
+  },
+  {
+   "m": 9,
+   "hi": 30.7,
+   "lo": 25.7,
+   "rain_mm": 245,
+   "rain_days": 21.7
+  },
+  {
+   "m": 10,
+   "hi": 28.1,
+   "lo": 24.3,
+   "rain_mm": 458,
+   "rain_days": 26.0
+  },
+  {
+   "m": 11,
+   "hi": 26.7,
+   "lo": 23.2,
+   "rain_mm": 351,
+   "rain_days": 24.3
+  },
+  {
+   "m": 12,
+   "hi": 24.3,
+   "lo": 21.3,
+   "rain_mm": 339,
+   "rain_days": 25.4
+  }
+ ]
+}

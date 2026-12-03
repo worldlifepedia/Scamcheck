@@ -1,0 +1,97 @@
+{
+ "slug": "rome",
+ "name": [
+  "로마",
+  "Rome"
+ ],
+ "tz": "Europe/Rome",
+ "lat": 41.9028,
+ "lng": 12.4964,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 12.3,
+   "lo": 3.7,
+   "rain_mm": 65,
+   "rain_days": 9.7
+  },
+  {
+   "m": 2,
+   "hi": 14.3,
+   "lo": 4.9,
+   "rain_mm": 78,
+   "rain_days": 8.3
+  },
+  {
+   "m": 3,
+   "hi": 16.3,
+   "lo": 6.3,
+   "rain_mm": 87,
+   "rain_days": 10.6
+  },
+  {
+   "m": 4,
+   "hi": 19.5,
+   "lo": 8.8,
+   "rain_mm": 60,
+   "rain_days": 9.4
+  },
+  {
+   "m": 5,
+   "hi": 23.4,
+   "lo": 13.0,
+   "rain_mm": 76,
+   "rain_days": 11.8
+  },
+  {
+   "m": 6,
+   "hi": 29.2,
+   "lo": 17.6,
+   "rain_mm": 35,
+   "rain_days": 5.3
+  },
+  {
+   "m": 7,
+   "hi": 33.1,
+   "lo": 21.0,
+   "rain_mm": 16,
+   "rain_days": 4.0
+  },
+  {
+   "m": 8,
+   "hi": 32.5,
+   "lo": 21.1,
+   "rain_mm": 29,
+   "rain_days": 4.8
+  },
+  {
+   "m": 9,
+   "hi": 27.2,
+   "lo": 17.1,
+   "rain_mm": 91,
+   "rain_days": 9.2
+  },
+  {
+   "m": 10,
+   "hi": 22.5,
+   "lo": 13.3,
+   "rain_mm": 103,
+   "rain_days": 11.2
+  },
+  {
+   "m": 11,
+   "hi": 17.2,
+   "lo": 9.2,
+   "rain_mm": 142,
+   "rain_days": 12.7
+  },
+  {
+   "m": 12,
+   "hi": 13.7,
+   "lo": 5.2,
+   "rain_mm": 92,
+   "rain_days": 9.3
+  }
+ ]
+}

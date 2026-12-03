@@ -1,0 +1,132 @@
+[
+ {
+  "date": "2026-01-01",
+  "name": "New Year's Day",
+  "countryCode": "HU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-03-15",
+  "name": "1848 Revolution Memorial Day",
+  "countryCode": "HU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-04-03",
+  "name": "Good Friday",
+  "countryCode": "HU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-04-05",
+  "name": "Easter Sunday",
+  "countryCode": "HU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-04-06",
+  "name": "Easter Monday",
+  "countryCode": "HU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-05-01",
+  "name": "Labour day",
+  "countryCode": "HU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-05-24",
+  "name": "Pentecost",
+  "countryCode": "HU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-05-25",
+  "name": "Whit Monday",
+  "countryCode": "HU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-08-20",
+  "name": "State Foundation Day",
+  "countryCode": "HU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-10-23",
+  "name": "1956 Revolution Memorial Day",
+  "countryCode": "HU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-11-01",
+  "name": "All Saints Day",
+  "countryCode": "HU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "name": "Christmas Day",
+  "countryCode": "HU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "name": "St. Stephen's Day",
+  "countryCode": "HU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ }
+]

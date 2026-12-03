@@ -232,6 +232,438 @@
  ],
  "items": [
   {
+   "id": "cancun-v9-004",
+   "c": "taxi",
+   "n": [
+    "ADO 메리다 버스",
+    "ADO bus to Merida"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    700,
+    900
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "칸쿤 ADO 터미널",
+    "ADO terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "4시간 700페소부터. 1등석은 900페소입니다.",
+    "Posted fare at ADO terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 1215.0,
+   "rip": 1800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-006",
+   "c": "taxi",
+   "n": [
+    "렌터카 1일 소형",
+    "Compact rental car, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "공항·다운타운 렌터카",
+    "airport / downtown desks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "보험료 하루 250페소 별도. 보험 미가입 시 보증금이 큽니다.",
+    "Posted fare at airport / downtown desks; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 1215.0,
+   "rip": 1800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-011",
+   "c": "taxi",
+   "n": [
+    "스쿠터 렌탈 1일",
+    "Scooter rental, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "플라야 델 카르멘",
+    "Playa del Carmen"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 400페소, 헬멧 2개 포함. 국제면허를 요구하는 곳이 있습니다.",
+    "Posted fare at Playa del Carmen; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bike",
+   "cau": 945.0,
+   "rip": 1400.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-005",
+   "c": "taxi",
+   "n": [
+    "ADO 발라도리드 버스",
+    "ADO bus to Valladolid"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    350,
+    450
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "칸쿤 ADO 터미널",
+    "ADO terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 30분 350페소. 치첸이차에서 내릴 수 있습니다.",
+    "Posted fare at ADO terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-012",
+   "c": "taxi",
+   "n": [
+    "공항 셔틀밴",
+    "Shared airport shuttle"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "칸쿤공항",
+    "CUN"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1인 250페소부터, 3~4곳을 돌아갑니다. 호텔존까지 1시간 걸립니다.",
+    "Posted fare at CUN; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-003",
+   "c": "taxi",
+   "n": [
+    "호텔존 → 푸에르토 후아레스 택시",
+    "Hotel Zone → Puerto Juarez taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    250,
+    350
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "호텔존",
+    "Zona Hotelera"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "무헤레스 페리 선착장까지 25분. 버스 R1은 20페소입니다.",
+    "Posted fare at Zona Hotelera; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-002",
+   "c": "taxi",
+   "n": [
+    "공항 → 툴룸 버스",
+    "Airport → Tulum bus"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    250,
+    330
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "칸쿤공항",
+    "CUN"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "ADO 버스 250페소, 2시간 30분. 유적 입장은 별도입니다.",
+    "Posted fare at CUN; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 445.5,
+   "rip": 660.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-010",
+   "c": "taxi",
+   "n": [
+    "자전거 대여 1일",
+    "Bicycle rental, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "다운타운·플라야",
+    "Downtown / Playa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 150페소, 자물쇠 포함. 호텔존 도로는 자전거가 위험합니다.",
+    "Posted fare at Downtown / Playa; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bike",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-001",
+   "c": "taxi",
+   "n": [
+    "공항 → 플라야 델 카르멘 버스",
+    "Airport → Playa del Carmen bus"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    180,
+    230
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "칸쿤공항",
+    "CUN"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "ADO 버스 180~230페소, 1시간 10분. 택시는 1,200페소입니다.",
+    "Posted fare at CUN; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 310.5,
+   "rip": 460.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-008",
+   "c": "taxi",
+   "n": [
+    "우버 5km",
+    "Ride app, 5 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    100,
+    150
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "다운타운·호텔존",
+    "Downtown / Hotel Zone"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5km 100페소부터. 호텔존에서 호출이 잡히지 않는 시간대가 있습니다.",
+    "Posted fare at Downtown / Hotel Zone; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-009",
+   "c": "taxi",
+   "n": [
+    "콜렉티보 툴룸",
+    "Colectivo to Tulum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다운타운 콜렉티보 정류장",
+    "downtown colectivo stop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "60~90페소, 2시간. 에어컨이 없고 중간에 자주 섭니다.",
+    "Posted fare at downtown colectivo stop; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-007",
+   "c": "taxi",
+   "n": [
+    "휘발유 1L",
+    "Petrol, 1 litre"
+   ],
+   "s": [
+    "1L",
+    "1 litre"
+   ],
+   "f": [
+    24,
+    26
+   ],
+   "tg": [
+    "1L",
+    "1 litre"
+   ],
+   "tp": [
+    "PEMEX 주유소",
+    "PEMEX"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1L 24~26페소. 직원이 계량기를 0으로 맞추는지 확인하세요.",
+    "Posted fare at PEMEX; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 35.1,
+   "rip": 52.0,
+   "fixed": 0
+  },
+  {
    "id": "cun-airport",
    "c": "taxi",
    "ic": "taxi",
@@ -655,6 +1087,582 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "cancun-v9-266",
+   "c": "fruit",
+   "n": [
+    "칸쿤 수박 1통 마트",
+    "Watermelon, whole"
+   ],
+   "s": [
+    "1통",
+    "whole"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1통",
+    "whole"
+   ],
+   "tp": [
+    "메르카도 23",
+    "Mercado 23"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 23 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Mercado 23 price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-281",
+   "c": "fruit",
+   "n": [
+    "칸쿤 파파야 2개",
+    "Papayas, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "메르카도 23",
+    "Mercado 23"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 23 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Mercado 23 price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-131",
+   "c": "fruit",
+   "n": [
+    "피타야 1개",
+    "Pitaya, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Mercado 28 price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-130",
+   "c": "fruit",
+   "n": [
+    "마메이 1개",
+    "Mamey, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 23",
+    "Mercado 23"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 23 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Mercado 23 price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-262",
+   "c": "fruit",
+   "n": [
+    "칸쿤 사포테 1kg",
+    "Zapote, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "메르카도 23",
+    "Mercado 23"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 23 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Mercado 23 price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-129",
+   "c": "fruit",
+   "n": [
+    "구아바 1kg",
+    "Guava, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40,
+    65
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "메르카도 23",
+    "Mercado 23"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 23 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Mercado 23 price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 87.75,
+   "rip": 130.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-133",
+   "c": "fruit",
+   "n": [
+    "코코넛 1개 노점",
+    "Coconut at a stall"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "해변 노점",
+    "beach stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "해변 노점 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "beach stalls price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-134",
+   "c": "fruit",
+   "n": [
+    "컷과일 컵",
+    "Fruit cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "파르케 데 라스 팔라파스",
+    "Parque de las Palapas"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "파르케 데 라스 팔라파스 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Parque de las Palapas price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-135",
+   "c": "fruit",
+   "n": [
+    "망고 컵",
+    "Mango cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Downtown price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-125",
+   "c": "fruit",
+   "n": [
+    "수박 컵",
+    "Watermelon cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "해변 노점",
+    "beach stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "해변 노점 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "beach stalls price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-126",
+   "c": "fruit",
+   "n": [
+    "파인애플 1개",
+    "Pineapple, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 23",
+    "Mercado 23"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 23 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Mercado 23 price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-136",
+   "c": "fruit",
+   "n": [
+    "감귤 1kg",
+    "Tangerines, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "메르카도 23",
+    "Mercado 23"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 23 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Mercado 23 price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-124",
+   "c": "fruit",
+   "n": [
+    "바나나 1손",
+    "Bananas, one hand"
+   ],
+   "s": [
+    "1손",
+    "one hand"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1손",
+    "one hand"
+   ],
+   "tp": [
+    "메르카도 23",
+    "Mercado 23"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 23 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Mercado 23 price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-128",
+   "c": "fruit",
+   "n": [
+    "레몬 500g",
+    "Limes, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "메르카도 23",
+    "Mercado 23"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 23 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Mercado 23 price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-132",
+   "c": "fruit",
+   "n": [
+    "튜나 열매 1개",
+    "Tuna fruit, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 23",
+    "Mercado 23"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 23 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Mercado 23 price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-263",
+   "c": "fruit",
+   "n": [
+    "칸쿤 칠리 500g",
+    "Fresh chillies, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "메르카도 23",
+    "Mercado 23"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 23 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Mercado 23 price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
   },
   {
    "id": "cancun-c021",
@@ -1144,6 +2152,2202 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "cancun-v9-082",
+   "c": "dining",
+   "n": [
+    "호텔 레스토랑 1인",
+    "Hotel restaurant, per person"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호텔존 호텔",
+    "Hotel Zone hotels"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호텔존 호텔 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Hotel Zone hotels tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 945.0,
+   "rip": 1400.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-098",
+   "c": "dining",
+   "n": [
+    "아르헨티나 스테이크",
+    "Argentinian steak"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    350,
+    600
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "플라야 델 카르멘",
+    "Playa del Carmen"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "플라야 델 카르멘 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Playa del Carmen tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 810.0,
+   "rip": 1200.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-095",
+   "c": "dining",
+   "n": [
+    "스시 세트",
+    "Sushi set"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    250,
+    450
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호텔존",
+    "Zona Hotelera"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호텔존 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Zona Hotelera tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-081",
+   "c": "dining",
+   "n": [
+    "비치클럽 요리",
+    "Beach club dish"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호텔존",
+    "Zona Hotelera"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호텔존 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Zona Hotelera tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-096",
+   "c": "dining",
+   "n": [
+    "이탈리안 파스타",
+    "Italian pasta"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "플라야 델 카르멘",
+    "Playa del Carmen"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "플라야 델 카르멘 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Playa del Carmen tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-099",
+   "c": "dining",
+   "n": [
+    "한국식 치킨",
+    "Korean fried chicken"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Downtown local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-118",
+   "c": "dining",
+   "n": [
+    "세노테 식당 1인",
+    "Cenote restaurant, per person"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "도스 오호스 근처",
+    "near Dos Ojos"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "도스 오호스 근처 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "near Dos Ojos tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-083",
+   "c": "dining",
+   "n": [
+    "툴룸 비치 카페",
+    "Tulum beach cafe"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "툴룸",
+    "Tulum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "툴룸 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Tulum tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-085",
+   "c": "dining",
+   "n": [
+    "이슬라 무헤레스 식당",
+    "Isla Mujeres restaurant"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "이슬라 무헤레스",
+    "Isla Mujeres"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "이슬라 무헤레스 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Isla Mujeres tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-097",
+   "c": "dining",
+   "n": [
+    "인도 커리 세트",
+    "Indian curry set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "플라야 델 카르멘",
+    "Playa del Carmen"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "플라야 델 카르멘 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Playa del Carmen local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-119",
+   "c": "dining",
+   "n": [
+    "이슬라 무헤레스 세비체",
+    "Isla Mujeres ceviche"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "이슬라 무헤레스",
+    "Isla Mujeres"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "이슬라 무헤레스 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Isla Mujeres local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-070",
+   "c": "dining",
+   "n": [
+    "티킨 시크",
+    "Tikin xic fish"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    180,
+    280
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "푸에르토 모렐로스",
+    "Puerto Morelos"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "푸에르토 모렐로스 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Puerto Morelos local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 378.0,
+   "rip": 560.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-069",
+   "c": "dining",
+   "n": [
+    "아로스 아 라 툼바다",
+    "Arroz a la tumbada"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "푸에르토 후아레스",
+    "Puerto Juarez"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "푸에르토 후아레스 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Puerto Juarez local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-071",
+   "c": "dining",
+   "n": [
+    "캄페차노 새우",
+    "Campechana shrimp"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "푸에르토 모렐로스",
+    "Puerto Morelos"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "푸에르토 모렐로스 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Puerto Morelos local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-084",
+   "c": "dining",
+   "n": [
+    "플라야 5번가 카페",
+    "Playa 5th Avenue cafe"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "플라야 델 카르멘",
+    "Playa del Carmen"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "플라야 델 카르멘 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Playa del Carmen tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-106",
+   "c": "dining",
+   "n": [
+    "푸에르토 모렐로스 새우 타코",
+    "Puerto Morelos shrimp tacos"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "푸에르토 모렐로스",
+    "Puerto Morelos"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "푸에르토 모렐로스 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Puerto Morelos local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-066",
+   "c": "dining",
+   "n": [
+    "세비체 마트",
+    "Ceviche at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    150,
+    230
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 시세. 무게를 재기 전에 값을 정하세요.",
+    "Mercado 28 price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 310.5,
+   "rip": 460.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-058",
+   "c": "dining",
+   "n": [
+    "포소레 마트",
+    "Pozole at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    150,
+    220
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 시세. 무게를 재기 전에 값을 정하세요.",
+    "Mercado 28 price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 297.0,
+   "rip": 440.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-068",
+   "c": "dining",
+   "n": [
+    "틸라피아 프리토",
+    "Tilapia frito"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Downtown local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-107",
+   "c": "dining",
+   "n": [
+    "바칼라 아침",
+    "Bacalar breakfast"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바칼라",
+    "Bacalar"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바칼라 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Bacalar local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-108",
+   "c": "dining",
+   "n": [
+    "공항 푸드코트",
+    "Airport food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "칸쿤공항",
+    "CUN"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸쿤공항 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "CUN dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-092",
+   "c": "dining",
+   "n": [
+    "우에보스 모투레뇨스",
+    "Huevos motulenos"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    120,
+    180
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Downtown price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-109",
+   "c": "dining",
+   "n": [
+    "라 플라야 몰 푸드코트",
+    "La Isla mall food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "라 이슬라 몰",
+    "La Isla Mall"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "라 이슬라 몰 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "La Isla Mall dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-120",
+   "c": "dining",
+   "n": [
+    "오픈바 칵테일",
+    "Open-bar cocktail"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "호텔존",
+    "Zona Hotelera"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호텔존 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Zona Hotelera price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-065",
+   "c": "dining",
+   "n": [
+    "구아카몰레 마트",
+    "Guacamole at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    100,
+    160
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 시세. 무게를 재기 전에 값을 정하세요.",
+    "Mercado 28 price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 216.0,
+   "rip": 320.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-116",
+   "c": "dining",
+   "n": [
+    "다운타운 아침 세트",
+    "Downtown breakfast set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    100,
+    160
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Downtown price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 216.0,
+   "rip": 320.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-111",
+   "c": "dining",
+   "n": [
+    "맥도날드 칸쿤 세트",
+    "McDonald's Cancun set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    100,
+    150
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "맥도날드",
+    "McDonald's"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "맥도날드 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "McDonald's posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-113",
+   "c": "dining",
+   "n": [
+    "버거킹 칸쿤 세트",
+    "Burger King Cancun set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    100,
+    150
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "버거킹",
+    "Burger King"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "버거킹 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Burger King posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-221",
+   "c": "dining",
+   "n": [
+    "칸쿤 포야",
+    "Pollo a la plancha"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Downtown local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-271",
+   "c": "dining",
+   "n": [
+    "칸쿤 토르티야 수프",
+    "Mexican tortilla soup"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Downtown local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-112",
+   "c": "dining",
+   "n": [
+    "KFC 칸쿤 세트",
+    "KFC Cancun set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    90,
+    140
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "KFC",
+    "KFC"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "KFC 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "KFC posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-220",
+   "c": "dining",
+   "n": [
+    "칸쿤 케사비야",
+    "Quesabirria"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    80,
+    140
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "플라야 델 카르멘",
+    "Playa del Carmen"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "플라야 델 카르멘 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Playa del Carmen; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-224",
+   "c": "dining",
+   "n": [
+    "칸쿤 파파다술 마트",
+    "Papadzules at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    90,
+    140
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 시세. 무게를 재기 전에 값을 정하세요.",
+    "Mercado 28 price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-086",
+   "c": "dining",
+   "n": [
+    "토르타 1개 마트",
+    "Torta at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 시세. 무게를 재기 전에 값을 정하세요.",
+    "Mercado 28 price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 175.5,
+   "rip": 260.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-100",
+   "c": "dining",
+   "n": [
+    "타코스 데 카나스타 세트",
+    "Tacos de canasta set of ten"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Downtown; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 175.5,
+   "rip": 260.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-284",
+   "c": "dining",
+   "n": [
+    "칸쿤 시장 아침 마트",
+    "Market breakfast plate"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메르카도 23",
+    "Mercado 23"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 23 시세. 무게를 재기 전에 값을 정하세요.",
+    "Mercado 23 price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 175.5,
+   "rip": 260.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-088",
+   "c": "dining",
+   "n": [
+    "우아라체",
+    "Huarache"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    70,
+    110
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Downtown; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 148.5,
+   "rip": 220.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-269",
+   "c": "dining",
+   "n": [
+    "칸쿤 코치니타 타코",
+    "Cochinita tacos"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    70,
+    110
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메르카도 23",
+    "Mercado 23"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 23 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Mercado 23; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 148.5,
+   "rip": 220.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-055",
+   "c": "dining",
+   "n": [
+    "살부테스 마트",
+    "Salbutes at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메르카도 23",
+    "Mercado 23"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 23 시세. 무게를 재기 전에 값을 정하세요.",
+    "Mercado 23 price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-056",
+   "c": "dining",
+   "n": [
+    "파누초스 마트",
+    "Panuchos at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메르카도 23",
+    "Mercado 23"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 23 시세. 무게를 재기 전에 값을 정하세요.",
+    "Mercado 23 price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-063",
+   "c": "dining",
+   "n": [
+    "타코 알 파스토 5개",
+    "Tacos al pastor, five"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Downtown; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-110",
+   "c": "dining",
+   "n": [
+    "스타벅스 칸쿤 라떼",
+    "Starbucks Cancun latte"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    70,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "스타벅스",
+    "Starbucks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스타벅스 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Starbucks posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-114",
+   "c": "dining",
+   "n": [
+    "편의점 도시락 멕시코",
+    "Convenience-store lunch"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "OXXO",
+    "OXXO"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "OXXO 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "OXXO posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-285",
+   "c": "dining",
+   "n": [
+    "칸쿤 올리브 플레이트",
+    "Olive plate"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 시세. 무게를 재기 전에 값을 정하세요.",
+    "Mercado 28 price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-076",
+   "c": "dining",
+   "n": [
+    "초콜릿 마야 음료",
+    "Maya chocolate drink"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Downtown price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-062",
+   "c": "dining",
+   "n": [
+    "츄로스 마트",
+    "Churros at a stand"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "파르케 데 라스 팔라파스",
+    "Parque de las Palapas"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "파르케 데 라스 팔라파스 시세. 무게를 재기 전에 값을 정하세요.",
+    "Parque de las Palapas price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-087",
+   "c": "dining",
+   "n": [
+    "소페스",
+    "Sopes"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Downtown; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-101",
+   "c": "dining",
+   "n": [
+    "코코넛 아이스크림 마트",
+    "Coconut ice cream"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "이슬라 무헤레스",
+    "Isla Mujeres"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "이슬라 무헤레스 시세. 무게를 재기 전에 값을 정하세요.",
+    "Isla Mujeres price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-064",
+   "c": "dining",
+   "n": [
+    "타코 데 카나스타",
+    "Tacos de canasta"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Downtown; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-090",
+   "c": "dining",
+   "n": [
+    "타말레 마트",
+    "Tamales at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메르카도 23",
+    "Mercado 23"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 23 시세. 무게를 재기 전에 값을 정하세요.",
+    "Mercado 23 price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-102",
+   "c": "dining",
+   "n": [
+    "플란 마트",
+    "Flan at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 시세. 무게를 재기 전에 값을 정하세요.",
+    "Mercado 28 price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-059",
+   "c": "dining",
+   "n": [
+    "엘로테 마트",
+    "Elote at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메르카도 23",
+    "Mercado 23"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 23 시세. 무게를 재기 전에 값을 정하세요.",
+    "Mercado 23 price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-060",
+   "c": "dining",
+   "n": [
+    "에스키테스",
+    "Esquites"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "파르케 데 라스 팔라파스",
+    "Parque de las Palapas"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "파르케 데 라스 팔라파스 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Parque de las Palapas; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-075",
+   "c": "dining",
+   "n": [
+    "카페 데 오야",
+    "Cafe de olla"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Downtown price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-105",
+   "c": "dining",
+   "n": [
+    "엘로테 아사도",
+    "Elote asado"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "플라야 델 카르멘",
+    "Playa del Carmen"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "플라야 델 카르멘 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Playa del Carmen; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-093",
+   "c": "dining",
+   "n": [
+    "키비스",
+    "Kibis"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Downtown; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-094",
+   "c": "dining",
+   "n": [
+    "아과 프레스카",
+    "Agua fresca"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "파르케 데 라스 팔라파스",
+    "Parque de las Palapas"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "파르케 데 라스 팔라파스 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Parque de las Palapas; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-115",
+   "c": "dining",
+   "n": [
+    "OXO 초콜릿 음료",
+    "OXXO chocolate drink"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "OXXO",
+    "OXXO"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "OXXO 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "OXXO posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-117",
+   "c": "dining",
+   "n": [
+    "파르케 팔라파스 타코",
+    "Parque de las Palapas tacos"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "파르케 데 라스 팔라파스",
+    "Parque de las Palapas"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "파르케 데 라스 팔라파스 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Parque de las Palapas; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-222",
+   "c": "dining",
+   "n": [
+    "칸쿤 아과 데 호라타",
+    "Agua de horchata"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Downtown; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-270",
+   "c": "dining",
+   "n": [
+    "칸쿤 아과 데 하마이카",
+    "Agua de jamaica"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "파르케 데 라스 팔라파스",
+    "Parque de las Palapas"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "파르케 데 라스 팔라파스 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Parque de las Palapas; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
   },
   {
    "id": "cun-taco",
@@ -2453,6 +5657,1518 @@
    "ph": []
   },
   {
+   "id": "cancun-v9-189",
+   "c": "gift",
+   "n": [
+    "은 목걸이 마트",
+    "Silver necklace"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    500,
+    1200
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "플라야 델 카르멘",
+    "Playa del Carmen"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "플라야 델 카르멘 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Playa del Carmen price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1620.0,
+   "rip": 2400.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-188",
+   "c": "gift",
+   "n": [
+    "은 팔찌 마트",
+    "Silver link bracelet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    400,
+    900
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Mercado 28 shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1215.0,
+   "rip": 1800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-191",
+   "c": "gift",
+   "n": [
+    "테킬라 선물 세트",
+    "Tequila gift set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    400,
+    800
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "마트·면세점",
+    "supermarket / duty-free"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·면세점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "supermarket / duty-free shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1080.0,
+   "rip": 1600.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-204",
+   "c": "gift",
+   "n": [
+    "멕시코 가죽 지갑",
+    "Mexican leather wallet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    700
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Mercado 28 price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945.0,
+   "rip": 1400.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-257",
+   "c": "gift",
+   "n": [
+    "칸쿤 은 반지",
+    "Silver ring"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    700
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Mercado 28 shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945.0,
+   "rip": 1400.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-185",
+   "c": "gift",
+   "n": [
+    "해먹 소형",
+    "Small hammock"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Mercado 28 price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 810.0,
+   "rip": 1200.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-254",
+   "c": "gift",
+   "n": [
+    "칸쿤 가죽 샌들",
+    "Leather sandals"
+   ],
+   "s": [
+    "1켤레",
+    "a pair"
+   ],
+   "f": [
+    250,
+    550
+   ],
+   "tg": [
+    "1켤레",
+    "a pair"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Mercado 28 price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 742.5,
+   "rip": 1100.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-203",
+   "c": "gift",
+   "n": [
+    "코파 카페 세트",
+    "Mexican coffee cup set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    250,
+    500
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Mercado 28 shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-205",
+   "c": "gift",
+   "n": [
+    "멕시코 가죽 벨트",
+    "Mexican leather belt"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    250,
+    500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Mercado 28 price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-193",
+   "c": "gift",
+   "n": [
+    "로컬 꿀 500g 선물",
+    "Local honey gift, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    250,
+    450
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Mercado 28 shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-194",
+   "c": "gift",
+   "n": [
+    "칸쿤 티셔츠",
+    "Cancun T-shirt"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    250,
+    450
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "호텔존 기념품점",
+    "Hotel Zone souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호텔존 기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Hotel Zone souvenir shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-200",
+   "c": "gift",
+   "n": [
+    "칠기 목공예 소품",
+    "Olinala lacquer box"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    450
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Mercado 28 price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-209",
+   "c": "gift",
+   "n": [
+    "멕시코 도자기 화분",
+    "Mexican ceramic pot"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    450
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Mercado 28 price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-255",
+   "c": "gift",
+   "n": [
+    "칸쿤 자수 쿠션",
+    "Embroidered cushion"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    450
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Mercado 28 shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-296",
+   "c": "gift",
+   "n": [
+    "칸쿤 실크 스카프 2",
+    "Mexican silk scarf"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    200,
+    450
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Mercado 28 price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-183",
+   "c": "gift",
+   "n": [
+    "흑요석 마스크",
+    "Obsidian mask"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    400
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Mercado 28 price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-199",
+   "c": "gift",
+   "n": [
+    "마야 조각상",
+    "Maya figurine"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    400
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "치첸이차 기념품점",
+    "Chichen Itza shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "치첸이차 기념품점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Chichen Itza shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-208",
+   "c": "gift",
+   "n": [
+    "멕시코 직조 가방",
+    "Woven Mexican bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Mercado 28 price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-211",
+   "c": "gift",
+   "n": [
+    "칸쿤 비치 타월",
+    "Cancun beach towel"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "호텔존 기념품점",
+    "Hotel Zone shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호텔존 기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Hotel Zone shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-256",
+   "c": "gift",
+   "n": [
+    "칸쿤 목각 조각",
+    "Carved wooden figure"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    180,
+    400
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Mercado 28 price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-258",
+   "c": "gift",
+   "n": [
+    "칸쿤 직조 가방",
+    "Woven bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    180,
+    400
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Mercado 28 price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-280",
+   "c": "gift",
+   "n": [
+    "칸쿤 가죽 벨트",
+    "Cancun leather belt"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    180,
+    400
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Mercado 28 price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-291",
+   "c": "gift",
+   "n": [
+    "칸쿤 타월 마트",
+    "Cancun towel, small"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "호텔존 상점",
+    "Hotel Zone shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호텔존 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Hotel Zone shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-292",
+   "c": "gift",
+   "n": [
+    "칸쿤 나무 쟁반",
+    "Mexican wooden tray"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    180,
+    400
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Mercado 28 price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-198",
+   "c": "gift",
+   "n": [
+    "마야 달력 천",
+    "Maya calendar cloth"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    150,
+    350
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Mercado 28 price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-251",
+   "c": "gift",
+   "n": [
+    "칸쿤 아즈텍 달력 천",
+    "Aztec calendar cloth"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    150,
+    350
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Mercado 28 price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-279",
+   "c": "gift",
+   "n": [
+    "칸쿤 마블 접시",
+    "Cancun marbled plate"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    350
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Mercado 28 price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-297",
+   "c": "gift",
+   "n": [
+    "칸쿤 도자기 그릇",
+    "Mexican ceramic bowl"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    350
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Mercado 28 price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-201",
+   "c": "gift",
+   "n": [
+    "멕시코 머그컵",
+    "Mexican mug"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "호텔존 기념품점",
+    "Hotel Zone shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호텔존 기념품점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Hotel Zone shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-202",
+   "c": "gift",
+   "n": [
+    "멕시코 향초",
+    "Mexican scented candle"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Mercado 28 price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-253",
+   "c": "gift",
+   "n": [
+    "칸쿤 마야 머그",
+    "Maya mug"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "호텔존 상점",
+    "Hotel Zone shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호텔존 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Hotel Zone shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-252",
+   "c": "gift",
+   "n": [
+    "칸쿤 마야 피라미드 모형",
+    "Maya pyramid model"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    120,
+    280
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "치첸이차 기념품점",
+    "Chichen Itza shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "치첸이차 기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Chichen Itza shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 378.0,
+   "rip": 560.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-295",
+   "c": "gift",
+   "n": [
+    "칸쿤 가죽 필통",
+    "Mexican leather pencil case"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    120,
+    280
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Mercado 28 price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 378.0,
+   "rip": 560.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-261",
+   "c": "gift",
+   "n": [
+    "칸쿤 향초",
+    "Scented candle"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    120,
+    250
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "플라야 델 카르멘",
+    "Playa del Carmen"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "플라야 델 카르멘 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Playa del Carmen price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-195",
+   "c": "gift",
+   "n": [
+    "칸쿤 자석 3개",
+    "Cancun magnets, 3"
+   ],
+   "s": [
+    "3개",
+    "3 pcs"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "3개",
+    "3 pcs"
+   ],
+   "tp": [
+    "호텔존 기념품점",
+    "Hotel Zone shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호텔존 기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Hotel Zone shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-206",
+   "c": "gift",
+   "n": [
+    "멕시코 허브 티",
+    "Mexican herbal tea"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Mercado 28 price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-197",
+   "c": "gift",
+   "n": [
+    "멕시코 손수건",
+    "Mexican handkerchief"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    80,
+    180
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Mercado 28 price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-259",
+   "c": "gift",
+   "n": [
+    "칸쿤 손수건",
+    "Mexican cotton handkerchief"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    80,
+    180
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "메르카도 28",
+    "Mercado 28"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메르카도 28 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Mercado 28 shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-207",
+   "c": "gift",
+   "n": [
+    "멕시코 바닐라 캔디",
+    "Vanilla candy"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    80,
+    160
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "마트·공항",
+    "supermarket / airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·공항 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "supermarket / airport price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 216.0,
+   "rip": 320.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-210",
+   "c": "gift",
+   "n": [
+    "마야 상형문자 냉장고 자석",
+    "Maya glyph magnet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    80,
+    150
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "치첸이차 기념품점",
+    "Chichen Itza shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "치첸이차 기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Chichen Itza shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-196",
+   "c": "gift",
+   "n": [
+    "칸쿤 엽서 10장",
+    "Cancun postcards, 10"
+   ],
+   "s": [
+    "10장",
+    "10 sheets"
+   ],
+   "f": [
+    60,
+    120
+   ],
+   "tg": [
+    "10장",
+    "10 sheets"
+   ],
+   "tp": [
+    "호텔존 기념품점",
+    "Hotel Zone shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호텔존 기념품점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Hotel Zone shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-293",
+   "c": "gift",
+   "n": [
+    "칸쿤 엽서 세트 마트",
+    "Cancun postcards, five"
+   ],
+   "s": [
+    "5장",
+    "5 sheets"
+   ],
+   "f": [
+    40,
+    90
+   ],
+   "tg": [
+    "5장",
+    "5 sheets"
+   ],
+   "tp": [
+    "호텔존 상점",
+    "Hotel Zone shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호텔존 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Hotel Zone shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
    "id": "cancun-can-silver",
    "c": "gift",
    "ic": "gift",
@@ -3224,6 +7940,1734 @@
    "ph": []
   },
   {
+   "id": "cancun-v9-023",
+   "c": "ticket",
+   "n": [
+    "고래상어 투어",
+    "Whale shark tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    2500,
+    3500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "푸에르토 후아레스",
+    "Puerto Juarez"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2,500~3,500페소, 6~9월만 운영. 장비·점심 포함입니다.",
+    "Posted gate price at Puerto Juarez; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 4725.0,
+   "rip": 7000.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-024",
+   "c": "ticket",
+   "n": [
+    "코즈멜 다이빙 2회",
+    "Cozumel two-tank dive"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1800,
+    2800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "코즈멜",
+    "Cozumel"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2회 1,800페소, 장비 포함. 페리는 별도 300페소입니다.",
+    "Posted gate price at Cozumel; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 3780.0,
+   "rip": 5600.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-013",
+   "c": "ticket",
+   "n": [
+    "시안 칸 투어",
+    "Sian Ka'an tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "툴룸 픽업",
+    "Tulum pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 1,500페소, 보트·점심 포함. 생물권 보호구역 입장료가 포함됩니다.",
+    "Posted gate price at Tulum pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 3375.0,
+   "rip": 5000.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-019",
+   "c": "ticket",
+   "n": [
+    "코코 봉고",
+    "Coco Bongo show"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호텔존",
+    "Zona Hotelera"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1,500~2,500페소, 오픈바 포함. 23시 이후 입장은 30% 쌉니다.",
+    "Posted gate price at Zona Hotelera; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 3375.0,
+   "rip": 5000.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-033",
+   "c": "ticket",
+   "n": [
+    "엑사바지",
+    "Xavage park"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1800,
+    2500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호텔존 남쪽",
+    "south Hotel Zone"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1,800~2,500페소, 래프팅·짚라인 포함. 점심 값이 따로입니다.",
+    "Posted gate price at south Hotel Zone; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 3375.0,
+   "rip": 5000.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-043",
+   "c": "ticket",
+   "n": [
+    "낚시 투어 4시간",
+    "Fishing trip, 4 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "푸에르토 후아레스",
+    "Puerto Juarez"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "4시간 1,500페소, 장비 포함. 잡은 물고기는 식당에서 조리해 줍니다.",
+    "Posted gate price at Puerto Juarez; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 3375.0,
+   "rip": 5000.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-213",
+   "c": "ticket",
+   "n": [
+    "칸쿤 사진 촬영",
+    "Cancun photo shoot"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "플라야 델 카르멘",
+    "Playa del Carmen"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 1,500페소, 원본 40장. 세노테 촬영은 입장료 별도입니다.",
+    "Posted gate price at Playa del Carmen; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 3375.0,
+   "rip": 5000.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-027",
+   "c": "ticket",
+   "n": [
+    "홀복 투어",
+    "Holbox day trip"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1500,
+    2200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "칸쿤 픽업",
+    "Cancun pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 1,500페소, 페리 포함. 플라밍고 시즌은 5~9월입니다.",
+    "Posted gate price at Cancun pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2970.0,
+   "rip": 4400.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-034",
+   "c": "ticket",
+   "n": [
+    "쇼시밀코",
+    "Xoximilco night cruise"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1500,
+    2000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호텔존 남쪽",
+    "south Hotel Zone"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1,500~2,000페소, 멕시코 음악·저녁 포함. 3시간 30분입니다.",
+    "Posted gate price at south Hotel Zone; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 2700.0,
+   "rip": 4000.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-025",
+   "c": "ticket",
+   "n": [
+    "코즈멜 스노클",
+    "Cozumel snorkel trip"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1200,
+    1800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "코즈멜",
+    "Cozumel"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1,200~1,800페소, 3정류장. 점심 포함 상품도 있습니다.",
+    "Posted gate price at Cozumel; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2430.0,
+   "rip": 3600.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-026",
+   "c": "ticket",
+   "n": [
+    "바칼라 투어",
+    "Bacalar lagoon tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1200,
+    1800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바칼라 픽업",
+    "Bacalar pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 1,200페소, 보트 포함. 시내에서 4시간 거리입니다.",
+    "Posted gate price at Bacalar pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2430.0,
+   "rip": 3600.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-049",
+   "c": "ticket",
+   "n": [
+    "마야 의식 체험",
+    "Maya ceremony experience"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1000,
+    1800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "툴룸·바야르타",
+    "Tulum / Vallarta"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 1,000페소, 가이드 포함. 사진 촬영은 추가 300페소입니다.",
+    "Posted gate price at Tulum / Vallarta; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2430.0,
+   "rip": 3600.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-035",
+   "c": "ticket",
+   "n": [
+    "스파 90분",
+    "Spa, 90 min"
+   ],
+   "s": [
+    "90분",
+    "90 min"
+   ],
+   "f": [
+    900,
+    1500
+   ],
+   "tg": [
+    "90분",
+    "90 min"
+   ],
+   "tp": [
+    "호텔존",
+    "Zona Hotelera"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90분 900페소부터, 팁 10%가 관행입니다.",
+    "Posted gate price at Zona Hotelera; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 2025.0,
+   "rip": 3000.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-040",
+   "c": "ticket",
+   "n": [
+    "사진 투어",
+    "Photo walk"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    800,
+    1500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "플라야 델 카르멘",
+    "Playa del Carmen"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 800페소, 보정본 20장. 세노테 촬영은 입장료 별도입니다.",
+    "Posted gate price at Playa del Carmen; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2025.0,
+   "rip": 3000.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-044",
+   "c": "ticket",
+   "n": [
+    "선셋 카타마란",
+    "Sunset catamaran"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    900,
+    1400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호텔존 선착장",
+    "Hotel Zone pier"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 900페소, 음료 포함. 일몰 40분 전 출발입니다.",
+    "Posted gate price at Hotel Zone pier; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1890.0,
+   "rip": 2800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-028",
+   "c": "ticket",
+   "n": [
+    "발라도리드 투어",
+    "Valladolid tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    900,
+    1300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "칸쿤 픽업",
+    "Cancun pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 900페소, 세노테 포함. 식민지 건축이 볼 만합니다.",
+    "Posted gate price at Cancun pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1755.0,
+   "rip": 2600.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-029",
+   "c": "ticket",
+   "n": [
+    "코바 유적 투어",
+    "Coba ruins tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    800,
+    1200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "칸쿤 픽업",
+    "Cancun pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 800페소, 자전거 대여 100페소 별도입니다.",
+    "Posted gate price at Cancun pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1620.0,
+   "rip": 2400.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-041",
+   "c": "ticket",
+   "n": [
+    "쿠킹 클래스",
+    "Mexican cooking class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    800,
+    1200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "플라야 델 카르멘",
+    "Playa del Carmen"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 800페소, 3접시. 시장 장보기 포함은 1,200페소입니다.",
+    "Posted gate price at Playa del Carmen; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1620.0,
+   "rip": 2400.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-015",
+   "c": "ticket",
+   "n": [
+    "MUSA 스노클 투어",
+    "MUSA underwater museum snorkel"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    700,
+    1000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호텔존 선착장",
+    "Hotel Zone pier"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "700~1,000페소, 장비 포함. 3시간이면 충분합니다.",
+    "Posted gate price at Hotel Zone pier; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1350.0,
+   "rip": 2000.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-017",
+   "c": "ticket",
+   "n": [
+    "벤투라 파크",
+    "Ventura Park"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    700,
+    1000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호텔존",
+    "Zona Hotelera"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "700~1,000페소, 워터슬라이드 포함. 수건은 50페소입니다.",
+    "Posted gate price at Zona Hotelera; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1350.0,
+   "rip": 2000.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-021",
+   "c": "ticket",
+   "n": [
+    "정글 투어",
+    "Jungle tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    700,
+    1000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호텔존 선착장",
+    "Hotel Zone pier"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 700페소, 스노클·보트 포함. 오전 투어가 물이 맑습니다.",
+    "Posted gate price at Hotel Zone pier; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1350.0,
+   "rip": 2000.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-030",
+   "c": "ticket",
+   "n": [
+    "익 킬 세노테",
+    "Ik Kil cenote"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    700,
+    1000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "치첸이차 근처",
+    "near Chichen Itza"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "700~1,000페소, 수건·락커 포함. 구명조끼는 50페소입니다.",
+    "Posted gate price at near Chichen Itza; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1350.0,
+   "rip": 2000.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-047",
+   "c": "ticket",
+   "n": [
+    "클럽 입장",
+    "Nightclub entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    1000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호텔존",
+    "Zona Hotelera"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "입장 500페소, 오픈바 1,000페소. 12시 이후가 가장 붐빕니다.",
+    "Posted gate price at Zona Hotelera; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1350.0,
+   "rip": 2000.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-022",
+   "c": "ticket",
+   "n": [
+    "서브시 보트",
+    "Subsee submarine ride"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    600,
+    900
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호텔존 선착장",
+    "Hotel Zone pier"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 600페소, 4인승 잠수정. 아이도 탈 수 있습니다.",
+    "Posted gate price at Hotel Zone pier; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 1215.0,
+   "rip": 1800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-031",
+   "c": "ticket",
+   "n": [
+    "수이툰 세노테",
+    "Suytun cenote"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    600,
+    900
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "발라도리드 근처",
+    "near Valladolid"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "600~900페소, 빛이 들어오는 구멍이 유명합니다.",
+    "Posted gate price at near Valladolid; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1215.0,
+   "rip": 1800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-032",
+   "c": "ticket",
+   "n": [
+    "그란 세노테",
+    "Gran Cenote"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    600,
+    900
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "툴룸",
+    "Tulum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "600~900페소, 스노클 대여 100페소. 오전 9시가 가장 맑습니다.",
+    "Posted gate price at Tulum; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1215.0,
+   "rip": 1800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-018",
+   "c": "ticket",
+   "n": [
+    "웻 앤 와일드",
+    "Wet n Wild"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호텔존",
+    "Zona Hotelera"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "500~800페소, 1일권. 평일이 30% 쌉니다.",
+    "Posted gate price at Zona Hotelera; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1080.0,
+   "rip": 1600.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-020",
+   "c": "ticket",
+   "n": [
+    "세뇨르 프로그스",
+    "Senor Frogs entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호텔존",
+    "Zona Hotelera"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "최소 소비 500페소, 테이블은 800페소입니다.",
+    "Posted gate price at Zona Hotelera; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1080.0,
+   "rip": 1600.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-050",
+   "c": "ticket",
+   "n": [
+    "공항 라운지",
+    "Airport lounge"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "칸쿤공항 3터미널",
+    "CUN T3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "500~800페소, 3시간. 카드 무료 라운지를 먼저 확인하세요.",
+    "Posted gate price at CUN T3; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1080.0,
+   "rip": 1600.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-051",
+   "c": "ticket",
+   "n": [
+    "자전거 투어",
+    "Bicycle tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "플라야 델 카르멘",
+    "Playa del Carmen"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 500페소, 자전거·헬멧 포함. 세노테 코스는 800페소입니다.",
+    "Posted gate price at Playa del Carmen; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1080.0,
+   "rip": 1600.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-216",
+   "c": "ticket",
+   "n": [
+    "칸쿤 도자기 교실",
+    "Cancun pottery class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "플라야 델 카르멘",
+    "Playa del Carmen"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 500페소, 재료 포함. 완성품은 일주일 뒤 찾습니다.",
+    "Posted gate price at Playa del Carmen; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1080.0,
+   "rip": 1600.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-048",
+   "c": "ticket",
+   "n": [
+    "브런치 뷔페",
+    "Brunch buffet"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호텔존 호텔",
+    "Hotel Zone hotels"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "400~700페소, 11시까지. 주말은 예약이 필요합니다.",
+    "Posted gate price at Hotel Zone hotels; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 945.0,
+   "rip": 1400.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-036",
+   "c": "ticket",
+   "n": [
+    "발마사지 45분",
+    "Foot massage, 45 min"
+   ],
+   "s": [
+    "45분",
+    "45 min"
+   ],
+   "f": [
+    400,
+    600
+   ],
+   "tg": [
+    "45분",
+    "45 min"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "45분 400페소. 호텔존 스파는 2배입니다.",
+    "Posted gate price at Downtown; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 810.0,
+   "rip": 1200.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-282",
+   "c": "ticket",
+   "n": [
+    "칸쿤 마사지 45분 마트",
+    "Cancun massage, 45 min"
+   ],
+   "s": [
+    "45분",
+    "45 min"
+   ],
+   "f": [
+    400,
+    600
+   ],
+   "tg": [
+    "45분",
+    "45 min"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "45분 400페소, 어깨·등 위주입니다.",
+    "Posted gate price at Downtown; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 810.0,
+   "rip": 1200.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-016",
+   "c": "ticket",
+   "n": [
+    "인터랙티브 아쿠아리움",
+    "Interactive Aquarium"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    350,
+    500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호텔존",
+    "Zona Hotelera"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "350~500페소, 돌고래 프로그램은 1,500페소부터입니다.",
+    "Posted gate price at Zona Hotelera; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-037",
+   "c": "ticket",
+   "n": [
+    "네일 1회",
+    "Manicure"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "300페소부터, 젤은 500페소입니다.",
+    "Posted gate price at Downtown; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-042",
+   "c": "ticket",
+   "n": [
+    "살사 클래스 1시간",
+    "Salsa class, 1 hour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 300페소, 첫 수업은 기초만 합니다. 2인 할인도 있습니다.",
+    "Posted gate price at Downtown; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-219",
+   "c": "ticket",
+   "n": [
+    "칸쿤 카약 1시간",
+    "Cancun kayak, 1 hour"
+   ],
+   "s": [
+    "1시간",
+    "1 hour"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1시간",
+    "1 hour"
+   ],
+   "tp": [
+    "이슬라 무헤레스",
+    "Isla Mujeres"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 250페소, 구명조끼 포함. 라군 쪽이 잔잔합니다.",
+    "Posted gate price at Isla Mujeres; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-267",
+   "c": "ticket",
+   "n": [
+    "칸쿤 사우나 1회",
+    "Cancun sauna session"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호텔존",
+    "Zona Hotelera"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 250페소, 수건 포함. 남녀 시간대가 나뉩니다.",
+    "Posted gate price at Zona Hotelera; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-038",
+   "c": "ticket",
+   "n": [
+    "이발",
+    "Haircut"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "200~350페소, 30분. 예약 없이 들어갑니다.",
+    "Posted gate price at Downtown; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-039",
+   "c": "ticket",
+   "n": [
+    "요가 클래스 1회",
+    "Yoga class, drop-in"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호텔존·플라야",
+    "Hotel Zone / Playa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 200페소, 매트 대여 무료. 해변 수업은 6~7시입니다.",
+    "Posted gate price at Hotel Zone / Playa; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-215",
+   "c": "ticket",
+   "n": [
+    "칸쿤 요가 1회",
+    "Cancun yoga class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호텔존·툴룸",
+    "Hotel Zone / Tulum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 200페소, 매트 포함. 해변 수업은 7시입니다.",
+    "Posted gate price at Hotel Zone / Tulum; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-217",
+   "c": "ticket",
+   "n": [
+    "칸쿤 스노클 장비 대여",
+    "Snorkel set hire"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "호텔존 선착장",
+    "Hotel Zone pier"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 200페소, 마스크·핀 포함입니다.",
+    "Posted gate price at Hotel Zone pier; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-218",
+   "c": "ticket",
+   "n": [
+    "칸쿤 비치 체어 세트",
+    "Beach chair set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "호텔존·툴룸 해변",
+    "Hotel Zone / Tulum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "의자 2개+우산 200페소. 호텔 전용 구역은 별도입니다.",
+    "Posted gate price at Hotel Zone / Tulum; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-045",
+   "c": "ticket",
+   "n": [
+    "볼링 1게임",
+    "Bowling, one game"
+   ],
+   "s": [
+    "1게임",
+    "one game"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1게임",
+    "one game"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1게임 150페소, 신발 40페소입니다.",
+    "Posted gate price at Downtown; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-046",
+   "c": "ticket",
+   "n": [
+    "영화관 1회",
+    "Cinema ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    160
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다운타운 몰",
+    "downtown mall"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100~160페소, 영어 자막 여부를 확인하세요.",
+    "Posted gate price at downtown mall; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 216.0,
+   "rip": 320.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-283",
+   "c": "ticket",
+   "n": [
+    "칸쿤 영화관 마트",
+    "Cancun cinema ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    160
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다운타운 몰",
+    "downtown mall"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100~160페소, 영어 자막 여부를 확인하세요.",
+    "Posted gate price at downtown mall; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 216.0,
+   "rip": 320.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-014",
+   "c": "ticket",
+   "n": [
+    "마야 박물관",
+    "Cancun Maya Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    150
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호텔존",
+    "Zona Hotelera"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100~150페소, 1시간. 엘 레이 유적이 바로 옆입니다.",
+    "Posted gate price at Zona Hotelera; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
    "id": "cun-visitax",
    "c": "ticket",
    "ic": "ticket",
@@ -3914,6 +10358,2742 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "cancun-v9-177",
+   "c": "mart",
+   "n": [
+    "보조배터리",
+    "Power bank"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    250,
+    450
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가",
+    "electronics shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "electronics shops shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-145",
+   "c": "mart",
+   "n": [
+    "럼 750ml",
+    "Rum, 750 ml"
+   ],
+   "s": [
+    "750ml",
+    "750 ml"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "750ml",
+    "750 ml"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-232",
+   "c": "mart",
+   "n": [
+    "칸쿤 소고기 1kg",
+    "Beef, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    200,
+    300
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-154",
+   "c": "mart",
+   "n": [
+    "소고기 1kg 마트",
+    "Beef, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    180,
+    280
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 378.0,
+   "rip": 560.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-079",
+   "c": "mart",
+   "n": [
+    "메스칼 시음 세트",
+    "Mezcal tasting set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "플라야 델 카르멘",
+    "Playa del Carmen"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "플라야 델 카르멘 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Playa del Carmen shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-240",
+   "c": "mart",
+   "n": [
+    "칸쿤 커피 500g",
+    "Coffee, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-242",
+   "c": "mart",
+   "n": [
+    "칸쿤 꿀 1kg",
+    "Honey, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-249",
+   "c": "mart",
+   "n": [
+    "칸쿤 우산 1개",
+    "Umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-229",
+   "c": "mart",
+   "n": [
+    "칸쿤 치즈 1kg",
+    "Cheese, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    150,
+    240
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 324.0,
+   "rip": 480.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-278",
+   "c": "mart",
+   "n": [
+    "칸쿤 수건 2장 마트",
+    "Towels set, 2"
+   ],
+   "s": [
+    "2장",
+    "2 pcs"
+   ],
+   "f": [
+    130,
+    220
+   ],
+   "tg": [
+    "2장",
+    "2 pcs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 297.0,
+   "rip": 440.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-176",
+   "c": "mart",
+   "n": [
+    "접이식 우산",
+    "Folding umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-233",
+   "c": "mart",
+   "n": [
+    "칸쿤 생선 1kg",
+    "Fish, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-248",
+   "c": "mart",
+   "n": [
+    "칸쿤 수건 2장",
+    "Towels, 2"
+   ],
+   "s": [
+    "2장",
+    "2 pcs"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "2장",
+    "2 pcs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-153",
+   "c": "mart",
+   "n": [
+    "돼지고기 1kg 마트",
+    "Pork, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    120,
+    190
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 256.5,
+   "rip": 380.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-142",
+   "c": "mart",
+   "n": [
+    "세르베사 6캔",
+    "Cerveza, 6 cans"
+   ],
+   "s": [
+    "6캔",
+    "6 cans"
+   ],
+   "f": [
+    120,
+    180
+   ],
+   "tg": [
+    "6캔",
+    "6 cans"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-247",
+   "c": "mart",
+   "n": [
+    "칸쿤 세제 2L",
+    "Laundry detergent, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    100,
+    160
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 216.0,
+   "rip": 320.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-169",
+   "c": "mart",
+   "n": [
+    "꿀 500g 마트",
+    "Honey, 500 g at a supermarket"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-178",
+   "c": "mart",
+   "n": [
+    "수건 1장 마트",
+    "Towel at a supermarket"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    80,
+    150
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-179",
+   "c": "mart",
+   "n": [
+    "선풍기 손풍기",
+    "Handheld fan"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    80,
+    150
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-230",
+   "c": "mart",
+   "n": [
+    "칸쿤 햄 500g",
+    "Ham, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-246",
+   "c": "mart",
+   "n": [
+    "칸쿤 휴지 12롤",
+    "Toilet paper, 12 rolls"
+   ],
+   "s": [
+    "12롤",
+    "12 rolls"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "12롤",
+    "12 rolls"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-245",
+   "c": "mart",
+   "n": [
+    "칸쿤 샴푸 1병",
+    "Shampoo bottle"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    80,
+    140
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-152",
+   "c": "mart",
+   "n": [
+    "닭고기 1kg 마트",
+    "Chicken, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 175.5,
+   "rip": 260.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-231",
+   "c": "mart",
+   "n": [
+    "칸쿤 닭고기 1kg",
+    "Chicken, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 175.5,
+   "rip": 260.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-167",
+   "c": "mart",
+   "n": [
+    "커피 분말 1팩",
+    "Ground coffee, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    70,
+    120
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-175",
+   "c": "mart",
+   "n": [
+    "벌레 퇴치 스프레이",
+    "Insect repellent spray"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    70,
+    120
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트·약국",
+    "supermarket / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·약국 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket / pharmacy shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-250",
+   "c": "mart",
+   "n": [
+    "칸쿤 수면 안대",
+    "Sleep mask"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60,
+    120
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-288",
+   "c": "mart",
+   "n": [
+    "칸쿤 차 20봉 마트",
+    "Tea, 20 bags"
+   ],
+   "s": [
+    "20봉",
+    "20 bags"
+   ],
+   "f": [
+    60,
+    110
+   ],
+   "tg": [
+    "20봉",
+    "20 bags"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 148.5,
+   "rip": 220.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-160",
+   "c": "mart",
+   "n": [
+    "아보카도 1kg 마트",
+    "Avocados, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-172",
+   "c": "mart",
+   "n": [
+    "샴푸 1병 마트",
+    "Shampoo at a supermarket"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-244",
+   "c": "mart",
+   "n": [
+    "칸쿤 치약 2개",
+    "Toothpaste, 2"
+   ],
+   "s": [
+    "2개",
+    "2 pcs"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "2개",
+    "2 pcs"
+   ],
+   "tp": [
+    "마트·약국",
+    "supermarket / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·약국 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket / pharmacy price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-286",
+   "c": "mart",
+   "n": [
+    "칸쿤 생수 12병",
+    "Water, 12 bottles"
+   ],
+   "s": [
+    "12병",
+    "12 bottles"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "12병",
+    "12 bottles"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-289",
+   "c": "mart",
+   "n": [
+    "칸쿤 버터 250g 마트",
+    "Butter, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-174",
+   "c": "mart",
+   "n": [
+    "세탁세제 1L 마트",
+    "Laundry detergent refill, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    50,
+    85
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 114.75,
+   "rip": 170.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-155",
+   "c": "mart",
+   "n": [
+    "쌀 2kg 마트",
+    "Rice, 2 kg at a supermarket"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-226",
+   "c": "mart",
+   "n": [
+    "칸쿤 계란 18알",
+    "Eggs, 18"
+   ],
+   "s": [
+    "18알",
+    "18 eggs"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "18알",
+    "18 eggs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-234",
+   "c": "mart",
+   "n": [
+    "칸쿤 감자 2kg",
+    "Potatoes, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-173",
+   "c": "mart",
+   "n": [
+    "휴지 6롤 마트",
+    "Toilet paper, 6 rolls"
+   ],
+   "s": [
+    "6롤",
+    "6 rolls"
+   ],
+   "f": [
+    45,
+    75
+   ],
+   "tg": [
+    "6롤",
+    "6 rolls"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 101.25,
+   "rip": 150.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-151",
+   "c": "mart",
+   "n": [
+    "햄 200g 마트",
+    "Ham, 200 g at a supermarket"
+   ],
+   "s": [
+    "200g",
+    "200 g"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "200g",
+    "200 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-239",
+   "c": "mart",
+   "n": [
+    "칸쿤 사과 1kg",
+    "Apples, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    45,
+    70
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-241",
+   "c": "mart",
+   "n": [
+    "칸쿤 잼 1병",
+    "Jam jar"
+   ],
+   "s": [
+    "1병",
+    "per jar"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1병",
+    "per jar"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-272",
+   "c": "mart",
+   "n": [
+    "칸쿤 사포테 1kg 마트",
+    "Zapote fruit, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-290",
+   "c": "mart",
+   "n": [
+    "칸쿤 아보카도 500g 마트",
+    "Avocados, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-156",
+   "c": "mart",
+   "n": [
+    "콩 1kg",
+    "Beans, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40,
+    65
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 87.75,
+   "rip": 130.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-237",
+   "c": "mart",
+   "n": [
+    "칸쿤 오렌지 2kg",
+    "Oranges, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    40,
+    65
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 87.75,
+   "rip": 130.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-149",
+   "c": "mart",
+   "n": [
+    "식빵 1봉 마트",
+    "Bread loaf at a supermarket"
+   ],
+   "s": [
+    "1봉",
+    "one loaf"
+   ],
+   "f": [
+    35,
+    60
+   ],
+   "tg": [
+    "1봉",
+    "one loaf"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-163",
+   "c": "mart",
+   "n": [
+    "살사 1병",
+    "Salsa, 1 jar"
+   ],
+   "s": [
+    "1병",
+    "per jar"
+   ],
+   "f": [
+    35,
+    60
+   ],
+   "tg": [
+    "1병",
+    "per jar"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-170",
+   "c": "mart",
+   "n": [
+    "치약 1개 마트",
+    "Toothpaste at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    35,
+    60
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트·약국",
+    "supermarket / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·약국 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket / pharmacy shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-171",
+   "c": "mart",
+   "n": [
+    "비누 3개 마트",
+    "Soap, 3 bars"
+   ],
+   "s": [
+    "3개",
+    "3 bars"
+   ],
+   "f": [
+    35,
+    60
+   ],
+   "tg": [
+    "3개",
+    "3 bars"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-227",
+   "c": "mart",
+   "n": [
+    "칸쿤 우유 2L",
+    "Milk, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-273",
+   "c": "mart",
+   "n": [
+    "칸쿤 생수 6병 마트",
+    "Water pack, 6 bottles"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    35,
+    60
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-276",
+   "c": "mart",
+   "n": [
+    "칸쿤 케첩 1병",
+    "Ketchup, 1 jar"
+   ],
+   "s": [
+    "1병",
+    "per jar"
+   ],
+   "f": [
+    35,
+    60
+   ],
+   "tg": [
+    "1병",
+    "per jar"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-287",
+   "c": "mart",
+   "n": [
+    "칸쿤 주스 1L 마트",
+    "Juice, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    35,
+    60
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-139",
+   "c": "mart",
+   "n": [
+    "옥소 샌드위치 세트",
+    "OXO sandwich set"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    35,
+    55
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "OXO",
+    "OXXO"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "OXO 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "OXXO price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74.25,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-148",
+   "c": "mart",
+   "n": [
+    "계란 12알 마트",
+    "Eggs, 12 at a supermarket"
+   ],
+   "s": [
+    "12알",
+    "12 eggs"
+   ],
+   "f": [
+    35,
+    55
+   ],
+   "tg": [
+    "12알",
+    "12 eggs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74.25,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-165",
+   "c": "mart",
+   "n": [
+    "아이스크림 1개 마트",
+    "Ice cream at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    30,
+    55
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74.25,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-180",
+   "c": "mart",
+   "n": [
+    "생수 6병 팩 마트",
+    "Water six-pack"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    35,
+    55
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74.25,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-225",
+   "c": "mart",
+   "n": [
+    "칸쿤 요구르트 6입",
+    "Yoghurt, 6-pack"
+   ],
+   "s": [
+    "6입",
+    "6 packs"
+   ],
+   "f": [
+    35,
+    55
+   ],
+   "tg": [
+    "6입",
+    "6 packs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74.25,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-228",
+   "c": "mart",
+   "n": [
+    "칸쿤 빵 1봉",
+    "Bread loaf"
+   ],
+   "s": [
+    "1봉",
+    "one loaf"
+   ],
+   "f": [
+    35,
+    55
+   ],
+   "tg": [
+    "1봉",
+    "one loaf"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74.25,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-137",
+   "c": "mart",
+   "n": [
+    "옥소 과카몰레 팩",
+    "Guacamole pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "OXO·마트",
+    "OXXO / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "OXO·마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "OXXO / supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-147",
+   "c": "mart",
+   "n": [
+    "요구르트 1kg",
+    "Yoghurt, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-161",
+   "c": "mart",
+   "n": [
+    "라임 1kg 마트",
+    "Limes, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-238",
+   "c": "mart",
+   "n": [
+    "칸쿤 라임 1kg",
+    "Limes, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-274",
+   "c": "mart",
+   "n": [
+    "칸쿤 콜라 2L 마트",
+    "Cola bottle, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-141",
+   "c": "mart",
+   "n": [
+    "콜라 2L",
+    "Cola, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    30,
+    45
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "OXO·마트",
+    "OXXO / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "OXO·마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "OXXO / supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-157",
+   "c": "mart",
+   "n": [
+    "토마토 1kg 마트",
+    "Tomatoes, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-159",
+   "c": "mart",
+   "n": [
+    "감자 1kg 마트",
+    "Potatoes, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    26,
+    45
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-162",
+   "c": "mart",
+   "n": [
+    "고추 500g",
+    "Chillies, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-243",
+   "c": "mart",
+   "n": [
+    "칸쿤 캔디 1봉",
+    "Candy bag"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-164",
+   "c": "mart",
+   "n": [
+    "옥소 스낵 1봉",
+    "Snack bag"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "OXO",
+    "OXXO"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "OXO 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "OXXO shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-235",
+   "c": "mart",
+   "n": [
+    "칸쿤 양파 1kg",
+    "Onions, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-158",
+   "c": "mart",
+   "n": [
+    "양파 1kg 마트",
+    "Onions, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    22,
+    38
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 51.3,
+   "rip": 76.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-138",
+   "c": "mart",
+   "n": [
+    "토르티야 1팩",
+    "Tortillas, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-166",
+   "c": "mart",
+   "n": [
+    "컵라면 1개 마트",
+    "Cup noodles at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "OXO·마트",
+    "OXXO / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "OXO·마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "OXXO / supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-146",
+   "c": "mart",
+   "n": [
+    "우유 1L 마트",
+    "Milk, 1 L at a supermarket"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    22,
+    34
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 45.9,
+   "rip": 68.0,
+   "fixed": 0
+  },
+  {
+   "id": "cancun-v9-236",
+   "c": "mart",
+   "n": [
+    "칸쿤 바나나 1kg",
+    "Bananas, one kilo"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    20,
+    32
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 43.2,
+   "rip": 64.0,
+   "fixed": 0
   },
   {
    "id": "cancun-m26",

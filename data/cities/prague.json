@@ -233,6 +233,690 @@
  ],
  "items": [
   {
+   "id": "prague-v9-008",
+   "c": "taxi",
+   "n": [
+    "렌터카 1일 소형",
+    "Compact rental car, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    1200,
+    2000
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "공항·중앙역 렌터카",
+    "airport / station desks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "보험료 하루 400코루나 별도. 구시가지는 진입이 제한됩니다.",
+    "Posted fare at airport / station desks; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 2700.0,
+   "rip": 4000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-214",
+   "c": "taxi",
+   "n": [
+    "프라하 → 부다페스트 기차",
+    "Prague → Budapest train"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    900,
+    1200
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "중앙역",
+    "Main Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "7시간 900코루나. 야간 침대칸은 1,500코루나입니다.",
+    "Posted fare at Main Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 1620.0,
+   "rip": 2400.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-012",
+   "c": "taxi",
+   "n": [
+    "체스키 크룸로프 셔틀",
+    "Cesky Krumlov shuttle"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    800,
+    1000
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "호텔 픽업",
+    "hotel pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 800코루나, 문 앞 픽업. 기차는 2회 환승입니다.",
+    "Posted fare at hotel pickup; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 1350.0,
+   "rip": 2000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-213",
+   "c": "taxi",
+   "n": [
+    "프라하 → 드레스덴 기차",
+    "Prague → Dresden train"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    700,
+    900
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "중앙역",
+    "Main Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 20분 700코루나. 자유석이면 500코루나입니다.",
+    "Posted fare at Main Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 1215.0,
+   "rip": 1800.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-002",
+   "c": "taxi",
+   "n": [
+    "공항 → 주지코프 택시",
+    "Airport → Zizkov taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    500,
+    700
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "바츨라프 하벨 공항",
+    "Václav Havel Airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "주지코프까지 35분. 볼트 견적은 430코루나 안팎입니다.",
+    "Posted fare at Václav Havel Airport; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 945.0,
+   "rip": 1400.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-001",
+   "c": "taxi",
+   "n": [
+    "공항 → 안델 택시",
+    "Airport → Andel taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    450,
+    600
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "바츨라프 하벨 공항",
+    "Václav Havel Airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "공항버스 100번+지하철로 50분, 40코루나입니다.",
+    "Posted fare at Václav Havel Airport; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 810.0,
+   "rip": 1200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-217",
+   "c": "taxi",
+   "n": [
+    "공항 → 카를린 택시",
+    "Airport → Karlin taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    450,
+    600
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "바츨라프 하벨 공항",
+    "Václav Havel Airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "25분 450코루나. 119번 버스는 40코루나입니다.",
+    "Posted fare at Václav Havel Airport; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 810.0,
+   "rip": 1200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-003",
+   "c": "taxi",
+   "n": [
+    "공항 → 홀레쇼비체 택시",
+    "Airport → Holesovice taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    350,
+    500
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "바츨라프 하벨 공항",
+    "Václav Havel Airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "20분 350코루나. 119번 버스는 40코루나입니다.",
+    "Posted fare at Václav Havel Airport; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-005",
+   "c": "taxi",
+   "n": [
+    "공항 → 시내 볼트",
+    "Airport → centre by app"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    350,
+    500
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "공항 1터미널",
+    "Terminal 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "볼트 350코루나부터. 택시 정류장보다 100코루나 쌉니다.",
+    "Posted fare at Terminal 1; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-010",
+   "c": "taxi",
+   "n": [
+    "자전거 대여 1일",
+    "Bicycle rental, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "나플라브카·레트나",
+    "Naplavka / Letna"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 300코루나, 자물쇠 포함. 구시가지는 자전거 통행이 어렵습니다.",
+    "Posted fare at Naplavka / Letna; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bike",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-011",
+   "c": "taxi",
+   "n": [
+    "보트 대여 1시간",
+    "Rowboat, 1 hour"
+   ],
+   "s": [
+    "hour",
+    "hour"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "hour",
+    "hour"
+   ],
+   "tp": [
+    "슬로반스키 섬",
+    "Slovansky ostrov"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 300코루나, 4인승. 블타바 강 중간에서 보는 카를교가 좋습니다.",
+    "Posted fare at Slovansky ostrov; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-212",
+   "c": "taxi",
+   "n": [
+    "프라하 → 카를로비 바리 기차",
+    "Prague → Karlovy Vary train"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    350,
+    450
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "중앙역",
+    "Main Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 20분 350코루나. 버스는 2시간 15분, 250코루나입니다.",
+    "Posted fare at Main Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-215",
+   "c": "taxi",
+   "n": [
+    "프라하 → 체스키 크룸로프 버스",
+    "Prague → Cesky Krumlov bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    300,
+    400
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "나 크니제치 버스터미널",
+    "Na Knizeci"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 300코루나. 기차는 2회 환승입니다.",
+    "Posted fare at Na Knizeci; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-013",
+   "c": "taxi",
+   "n": [
+    "카를로비 바리 버스",
+    "Karlovy Vary bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    250,
+    350
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "플로렌츠 버스터미널",
+    "Florenc terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 15분, 250코루나. 온천수 마시는 곳은 무료입니다.",
+    "Posted fare at Florenc terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-014",
+   "c": "taxi",
+   "n": [
+    "쿠트나 호라 기차",
+    "Kutna Hora train"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    200,
+    300
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "중앙역",
+    "Main Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 200코루나. 뼈 교회까지 버스로 10분 더 갑니다.",
+    "Posted fare at Main Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-216",
+   "c": "taxi",
+   "n": [
+    "프라하 → 플젠 기차",
+    "Prague → Plzen train"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    200,
+    300
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "중앙역",
+    "Main Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 20분 200코루나. 맥주 양조장 투어가 있습니다.",
+    "Posted fare at Main Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-007",
+   "c": "taxi",
+   "n": [
+    "중앙역 → 구시가지 택시",
+    "Main Station → Old Town taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "프라하 중앙역",
+    "Praha hlavní nádraží"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "도보 15분, 트램 1정거장 39코루나입니다.",
+    "Posted fare at Praha hlavní nádraží; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-004",
+   "c": "taxi",
+   "n": [
+    "공항 익스프레스 버스",
+    "Airport Express bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    100,
+    150
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "공항 1터미널",
+    "Terminal 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100~150코루나, 중앙역까지 35분. 교통권과 별도입니다.",
+    "Posted fare at Terminal 1; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-009",
+   "c": "taxi",
+   "n": [
+    "휘발유 95 1L",
+    "Petrol 95, 1 litre"
+   ],
+   "s": [
+    "1L",
+    "1 litre"
+   ],
+   "f": [
+    38,
+    42
+   ],
+   "tg": [
+    "1L",
+    "1 litre"
+   ],
+   "tp": [
+    "OMV·벤진카 주유소",
+    "OMV / Benzina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1L 38~42코루나. 고속도로 주유소는 4코루나 비쌉니다.",
+    "Posted fare at OMV / Benzina; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 56.7,
+   "rip": 84.0,
+   "fixed": 0
+  },
+  {
    "id": "prg-airport",
    "c": "taxi",
    "ic": "taxi",
@@ -696,6 +1380,690 @@
    "ph": []
   },
   {
+   "id": "prague-v9-124",
+   "c": "fruit",
+   "n": [
+    "체리 1kg",
+    "Cherries, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "하블리치키 시장",
+    "Havlicek Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "하블리치키 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Havlicek Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-127",
+   "c": "fruit",
+   "n": [
+    "복숭아 1kg",
+    "Peaches, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "시장 노점",
+    "market stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 노점 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "market stalls price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-132",
+   "c": "fruit",
+   "n": [
+    "무화과 4개",
+    "Figs, four"
+   ],
+   "s": [
+    "4개",
+    "four"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "4개",
+    "four"
+   ],
+   "tp": [
+    "시장 노점",
+    "market stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 노점 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "market stalls price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-233",
+   "c": "fruit",
+   "n": [
+    "체코 복숭아 1kg 마트",
+    "Peaches, 1 kg at a market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "하블리치키 시장",
+    "Havlicek Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "하블리치키 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Havlicek Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-133",
+   "c": "fruit",
+   "n": [
+    "멜론 1개",
+    "Melon, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    80,
+    140
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 시세. 제철이 아니면 2배까지 오릅니다.",
+    "supermarket price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-137",
+   "c": "fruit",
+   "n": [
+    "블루베리 250g",
+    "Blueberries, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    80,
+    140
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "supermarket price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-126",
+   "c": "fruit",
+   "n": [
+    "살구 1kg",
+    "Apricots, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "시장 노점",
+    "market stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 노점 시세. 제철이 아니면 2배까지 오릅니다.",
+    "market stalls price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 175.5,
+   "rip": 260.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-232",
+   "c": "fruit",
+   "n": [
+    "체코 살구 1kg 마트",
+    "Apricots, 1 kg at a market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "하블리치키 시장",
+    "Havlicek Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "하블리치키 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Havlicek Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 175.5,
+   "rip": 260.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-130",
+   "c": "fruit",
+   "n": [
+    "방울토마토 500g",
+    "Cherry tomatoes, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    60,
+    110
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "supermarket price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 148.5,
+   "rip": 220.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-125",
+   "c": "fruit",
+   "n": [
+    "자두 1kg",
+    "Plums, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "시장 노점",
+    "market stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 노점 시세. 제철이 아니면 2배까지 오릅니다.",
+    "market stalls price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-131",
+   "c": "fruit",
+   "n": [
+    "아보카도 2개",
+    "Avocados, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "supermarket price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-134",
+   "c": "fruit",
+   "n": [
+    "수박 1/4쪽",
+    "Watermelon, quarter"
+   ],
+   "s": [
+    "1/4쪽",
+    "quarter"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1/4쪽",
+    "quarter"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "supermarket price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-231",
+   "c": "fruit",
+   "n": [
+    "체코 자두 1kg 마트",
+    "Plums, 1 kg at a market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "하블리치키 시장",
+    "Havlicek Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "하블리치키 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Havlicek Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-235",
+   "c": "fruit",
+   "n": [
+    "체코 사과 5개 마트",
+    "Apples, five"
+   ],
+   "s": [
+    "5개",
+    "five"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "5개",
+    "five"
+   ],
+   "tp": [
+    "하블리치키 시장",
+    "Havlicek Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "하블리치키 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Havlicek Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-236",
+   "c": "fruit",
+   "n": [
+    "체코 오렌지 4개 마트",
+    "Oranges, four"
+   ],
+   "s": [
+    "4개",
+    "four"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "4개",
+    "four"
+   ],
+   "tp": [
+    "하블리치키 시장",
+    "Havlicek Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "하블리치키 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Havlicek Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-128",
+   "c": "fruit",
+   "n": [
+    "키위 3개",
+    "Kiwis, three"
+   ],
+   "s": [
+    "3개",
+    "three"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "3개",
+    "three"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "supermarket price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-135",
+   "c": "fruit",
+   "n": [
+    "감 4개",
+    "Persimmons, four"
+   ],
+   "s": [
+    "4개",
+    "four"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "4개",
+    "four"
+   ],
+   "tp": [
+    "시장 노점",
+    "market stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 노점 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "market stalls price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-234",
+   "c": "fruit",
+   "n": [
+    "체코 포도 500g 마트",
+    "Grapes, 500 g at a market"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "하블리치키 시장",
+    "Havlicek Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "하블리치키 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Havlicek Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-129",
+   "c": "fruit",
+   "n": [
+    "레몬 3개",
+    "Lemons, three"
+   ],
+   "s": [
+    "3개",
+    "three"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "3개",
+    "three"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "supermarket price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
    "id": "prague-c003",
    "c": "fruit",
    "ic": "food",
@@ -995,6 +2363,2598 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "prague-v9-100",
+   "c": "dining",
+   "n": [
+    "호텔 뷔페",
+    "Hotel buffet"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지 호텔",
+    "Old Town hotels"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 호텔 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Old Town hotels tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1215.0,
+   "rip": 1800.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-098",
+   "c": "dining",
+   "n": [
+    "구시가지 광장 레스토랑",
+    "Old Town Square restaurant"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지 광장",
+    "Old Town Square"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 광장 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Old Town Square tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 945.0,
+   "rip": 1400.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-099",
+   "c": "dining",
+   "n": [
+    "말라 스트라나 레스토랑",
+    "Mala Strana restaurant"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    350,
+    600
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "말라 스트라나",
+    "Mala Strana"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "말라 스트라나 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Mala Strana tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 810.0,
+   "rip": 1200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-065",
+   "c": "dining",
+   "n": [
+    "송아지 슈니첼",
+    "Veal schnitzel"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    300,
+    450
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-066",
+   "c": "dining",
+   "n": [
+    "오리 구이 반마리",
+    "Roast duck, half"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    300,
+    450
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-067",
+   "c": "dining",
+   "n": [
+    "송어 구이",
+    "Grilled trout"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-091",
+   "c": "dining",
+   "n": [
+    "태국 커리",
+    "Thai curry"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-094",
+   "c": "dining",
+   "n": [
+    "이탈리안 파스타",
+    "Italian pasta"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Old Town tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-096",
+   "c": "dining",
+   "n": [
+    "브런치 세트",
+    "Brunch set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "빈오흐라디",
+    "Vinohrady"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈오흐라디 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Vinohrady price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-108",
+   "c": "dining",
+   "n": [
+    "카를린 브런치",
+    "Karlin brunch"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "카를린",
+    "Karlin"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카를린 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Karlin price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-089",
+   "c": "dining",
+   "n": [
+    "일본 라멘",
+    "Japanese ramen"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    250,
+    350
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "빈오흐라디",
+    "Vinohrady"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈오흐라디 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Vinohrady local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-090",
+   "c": "dining",
+   "n": [
+    "인도 커리 세트",
+    "Indian curry set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-093",
+   "c": "dining",
+   "n": [
+    "멕시칸 타코",
+    "Mexican tacos"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    250,
+    350
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Old Town tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-106",
+   "c": "dining",
+   "n": [
+    "마니페스토 마켓",
+    "Manifesto Market dish"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "마니페스토",
+    "Manifesto Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마니페스토 시세. 무게를 재기 전에 값을 정하세요.",
+    "Manifesto Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-112",
+   "c": "dining",
+   "n": [
+    "공항 푸드코트",
+    "Airport food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바츨라프 하벨 공항",
+    "Václav Havel Airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바츨라프 하벨 공항 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Václav Havel Airport dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-103",
+   "c": "dining",
+   "n": [
+    "맥주홀 굴라시",
+    "Beer hall goulash"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    200,
+    300
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Old Town price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-113",
+   "c": "dining",
+   "n": [
+    "팔라디움 푸드코트",
+    "Palladium food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    180,
+    300
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "팔라디움",
+    "Palladium"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "팔라디움 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Palladium dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-114",
+   "c": "dining",
+   "n": [
+    "노비 스미호프 몰",
+    "Novy Smichov food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    180,
+    300
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "노비 스미호프",
+    "Novy Smichov"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "노비 스미호프 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Novy Smichov dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-223",
+   "c": "dining",
+   "n": [
+    "스파넬스키 프타체크",
+    "Spanelsky ptacek"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    200,
+    300
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-063",
+   "c": "dining",
+   "n": [
+    "돼지 슈니첼",
+    "Pork schnitzel"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    180,
+    280
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 378.0,
+   "rip": 560.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-224",
+   "c": "dining",
+   "n": [
+    "모라프스키 브라베츠",
+    "Moravsky vrabec"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    180,
+    280
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 378.0,
+   "rip": 560.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-230",
+   "c": "dining",
+   "n": [
+    "타르타르",
+    "Beef tartare spread"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    180,
+    260
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 351.0,
+   "rip": 520.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-064",
+   "c": "dining",
+   "n": [
+    "닭 슈니첼",
+    "Chicken schnitzel"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    160,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-092",
+   "c": "dining",
+   "n": [
+    "중국 볶음면",
+    "Chinese fried noodles"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-095",
+   "c": "dining",
+   "n": [
+    "아침 세트",
+    "Breakfast set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Old Town price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-107",
+   "c": "dining",
+   "n": [
+    "빈오흐라디 카페 코스",
+    "Vinohrady cafe set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "빈오흐라디",
+    "Vinohrady"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈오흐라디 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Vinohrady price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-225",
+   "c": "dining",
+   "n": [
+    "플네나 파프리카",
+    "Pl­nena paprika"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    160,
+    240
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 324.0,
+   "rip": 480.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-060",
+   "c": "dining",
+   "n": [
+    "세게딘스키 굴라시",
+    "Segedinsky gulas"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    220
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 297.0,
+   "rip": 440.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-061",
+   "c": "dining",
+   "n": [
+    "라즈스카",
+    "Rajska sauce"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    220
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 297.0,
+   "rip": 440.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-062",
+   "c": "dining",
+   "n": [
+    "코프로바",
+    "Kopr sauce"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    220
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 297.0,
+   "rip": 440.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-088",
+   "c": "dining",
+   "n": [
+    "베트남 쌀국수",
+    "Vietnamese pho"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    220
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "홀레쇼비체·삽파",
+    "Holesovice / SAPA"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "홀레쇼비체·삽파 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Holesovice / SAPA local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 297.0,
+   "rip": 440.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-226",
+   "c": "dining",
+   "n": [
+    "리조토 체코식",
+    "Czech risotto"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    220
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "카를린",
+    "Karlin"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카를린 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Karlin local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 297.0,
+   "rip": 440.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-104",
+   "c": "dining",
+   "n": [
+    "시장 치즈 플레이트",
+    "Market cheese plate"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "하블리치키 시장",
+    "Havlicek Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "하블리치키 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Havlicek Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-097",
+   "c": "dining",
+   "n": [
+    "카페 디저트",
+    "Cafe dessert"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Old Town price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-105",
+   "c": "dining",
+   "n": [
+    "나플라브카 시장 스낵",
+    "Naplavka market snack"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "나플라브카",
+    "Naplavka"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "나플라브카 시세. 무게를 재기 전에 값을 정하세요.",
+    "Naplavka price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-109",
+   "c": "dining",
+   "n": [
+    "주지코프 펍 스낵",
+    "Zizkov pub snack"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "주지코프",
+    "Zizkov"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "주지코프 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Zizkov price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-111",
+   "c": "dining",
+   "n": [
+    "비셰흐라드 카페",
+    "Vysehrad cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "비셰흐라드",
+    "Vysehrad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "비셰흐라드 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Vysehrad price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-115",
+   "c": "dining",
+   "n": [
+    "베이커리 아침",
+    "Bakery breakfast"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Old Town price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-119",
+   "c": "dining",
+   "n": [
+    "딸기 크네들리키",
+    "Strawberry dumplings"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    120,
+    180
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-227",
+   "c": "dining",
+   "n": [
+    "리반체",
+    "Livance pancakes"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    120,
+    180
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Old Town price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-229",
+   "c": "dining",
+   "n": [
+    "키누테 크네들리키",
+    "Kynute knedliky"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    120,
+    180
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지 제과점",
+    "Old Town sweet shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 제과점 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Old Town sweet shops price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-054",
+   "c": "dining",
+   "n": [
+    "트르들니크 초콜릿",
+    "Trdelnik with chocolate"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지 노점",
+    "Old Town stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 노점 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Town stalls; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-071",
+   "c": "dining",
+   "n": [
+    "소시지 구이 마트",
+    "Grilled sausage stand"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지 노점",
+    "Old Town stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 노점 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Town stalls; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-101",
+   "c": "dining",
+   "n": [
+    "U 플레쿠 맥주",
+    "U Fleku beer"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    100,
+    150
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Old Town price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-120",
+   "c": "dining",
+   "n": [
+    "브라우니 카페",
+    "Cafe brownie"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "카를린",
+    "Karlin"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카를린 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Karlin price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-055",
+   "c": "dining",
+   "n": [
+    "셰카나",
+    "Sekana, meatloaf"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    90,
+    140
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-057",
+   "c": "dining",
+   "n": [
+    "쿨라이자",
+    "Kulajda soup"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    90,
+    140
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-058",
+   "c": "dining",
+   "n": [
+    "체르니 코렌",
+    "Cerny koren soup"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    90,
+    140
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-059",
+   "c": "dining",
+   "n": [
+    "드르슈트코바",
+    "Drstkova soup"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    90,
+    140
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-116",
+   "c": "dining",
+   "n": [
+    "체코식 감자 샐러드",
+    "Czech potato salad"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    80,
+    140
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-228",
+   "c": "dining",
+   "n": [
+    "브돌키",
+    "Vdolky"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    80,
+    140
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지 베이커리",
+    "Old Town bakeries"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 베이커리 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Old Town bakeries price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-069",
+   "c": "dining",
+   "n": [
+    "랑고시",
+    "Langos"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    80,
+    120
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지 노점",
+    "Old Town stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 노점 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Town stalls; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-056",
+   "c": "dining",
+   "n": [
+    "흘레비치키 세트",
+    "Chlebicky set"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    60,
+    110
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "나플라브카·구시가지",
+    "Naplavka / Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "나플라브카·구시가지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Naplavka / Old Town; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 148.5,
+   "rip": 220.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-068",
+   "c": "dining",
+   "n": [
+    "마늘 토스타",
+    "Garlic topinka"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Old Town price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-084",
+   "c": "dining",
+   "n": [
+    "스바르자크",
+    "Svarak, mulled wine"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지 노점",
+    "Old Town stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 노점 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Town stalls; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-121",
+   "c": "dining",
+   "n": [
+    "아이스크림 2구",
+    "Ice cream, two scoops"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Town; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-122",
+   "c": "dining",
+   "n": [
+    "핫도그 스탠드",
+    "Hot dog stand"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바츨라프 광장",
+    "Wenceslas Square"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바츨라프 광장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Wenceslas Square; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-070",
+   "c": "dining",
+   "n": [
+    "파르키 인 롤리크",
+    "Parky v rohliku"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바츨라프 광장",
+    "Wenceslas Square"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바츨라프 광장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Wenceslas Square; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-074",
+   "c": "dining",
+   "n": [
+    "크레메시",
+    "Kremrole"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지 베이커리",
+    "Old Town bakeries"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 베이커리 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Old Town bakeries price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-075",
+   "c": "dining",
+   "n": [
+    "필스너 우르켈 0.5L",
+    "Pilsner Urquell, 0.5 L"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    65,
+    90
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지·레트나",
+    "Old Town / Letna"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지·레트나 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Old Town / Letna price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-079",
+   "c": "dining",
+   "n": [
+    "크래프트 맥주 0.3L",
+    "Craft beer, 0.3 L"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "빈오흐라디·카를린",
+    "Vinohrady / Karlin"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈오흐라디·카를린 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Vinohrady / Karlin price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-081",
+   "c": "dining",
+   "n": [
+    "베헤로프카 1잔",
+    "Becherovka shot"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Old Town price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-082",
+   "c": "dining",
+   "n": [
+    "슬리보비체 1잔",
+    "Slivovice shot"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Old Town price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-085",
+   "c": "dining",
+   "n": [
+    "그로그",
+    "Grog"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Old Town price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-087",
+   "c": "dining",
+   "n": [
+    "레모네이드 0.5L",
+    "Homemade lemonade"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Old Town price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-073",
+   "c": "dining",
+   "n": [
+    "콜라치 마트",
+    "Kolac at a bakery"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    40,
+    80
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지 베이커리",
+    "Old Town bakeries"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 베이커리 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Old Town bakeries price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-102",
+   "c": "dining",
+   "n": [
+    "로칼 필스너",
+    "Lokal Pilsner"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    55,
+    75
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지·빈오흐라디",
+    "Old Town / Vinohrady"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지·빈오흐라디 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Old Town / Vinohrady price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 101.25,
+   "rip": 150.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-072",
+   "c": "dining",
+   "n": [
+    "부흐티",
+    "Buchty"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지 베이커리",
+    "Old Town bakeries"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 베이커리 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Old Town bakeries price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-076",
+   "c": "dining",
+   "n": [
+    "코젤 0.5L",
+    "Kozel, 0.5 L"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    45,
+    65
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Old Town price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 87.75,
+   "rip": 130.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-077",
+   "c": "dining",
+   "n": [
+    "스타로프라멘 0.5L",
+    "Staropramen, 0.5 L"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    45,
+    65
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "스미호프·안델",
+    "Smichov / Andel"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스미호프·안델 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Smichov / Andel price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 87.75,
+   "rip": 130.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-078",
+   "c": "dining",
+   "n": [
+    "감브리누스 0.5L",
+    "Gambrinus, 0.5 L"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Old Town price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-080",
+   "c": "dining",
+   "n": [
+    "라들러 0.5L",
+    "Radler, 0.5 L"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Old Town price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
   },
   {
    "id": "prg-beer",
@@ -2387,6 +6347,1194 @@
    "ph": []
   },
   {
+   "id": "prague-v9-195",
+   "c": "gift",
+   "n": [
+    "가넷 팔찌",
+    "Garnet bracelet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    800,
+    2500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 보석점",
+    "Old Town jewellers"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 보석점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Old Town jewellers price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 3375.0,
+   "rip": 5000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-182",
+   "c": "gift",
+   "n": [
+    "체코 크리스탈 목걸이",
+    "Czech crystal necklace"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    500,
+    1500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 유리점",
+    "Old Town glass shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 유리점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Old Town glass shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 2025.0,
+   "rip": 3000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-183",
+   "c": "gift",
+   "n": [
+    "보헤미아 유리 화병",
+    "Bohemian glass vase"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    400,
+    1200
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 유리점",
+    "Old Town glass shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 유리점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Old Town glass shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1620.0,
+   "rip": 2400.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-267",
+   "c": "gift",
+   "n": [
+    "체코 목각 마리오네트",
+    "Carved marionette"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    400,
+    900
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 인형점",
+    "Old Town puppet shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 인형점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Old Town puppet shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1215.0,
+   "rip": 1800.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-187",
+   "c": "gift",
+   "n": [
+    "체코 맥주잔 세트",
+    "Czech beer glass set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    300,
+    700
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "구시가지 기념품점",
+    "Old Town souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Old Town souvenir shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945.0,
+   "rip": 1400.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-196",
+   "c": "gift",
+   "n": [
+    "체코 목각 인형",
+    "Czech wooden doll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    700
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 공예점",
+    "Old Town craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 공예점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Old Town craft shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945.0,
+   "rip": 1400.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-209",
+   "c": "gift",
+   "n": [
+    "체코 도자기 찻잔",
+    "Czech porcelain cup"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    700
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Town shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Old Town shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945.0,
+   "rip": 1400.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-185",
+   "c": "gift",
+   "n": [
+    "나무 인형 피노키오",
+    "Wooden Pinocchio toy"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 장난감점",
+    "Old Town toy shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 장난감점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Old Town toy shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 810.0,
+   "rip": 1200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-188",
+   "c": "gift",
+   "n": [
+    "체코 꿀 500g 선물",
+    "Czech honey gift, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "시장·마트",
+    "market / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장·마트 판매가. 공항 면세점은 1.3~2배입니다.",
+    "market / supermarket shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 810.0,
+   "rip": 1200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-194",
+   "c": "gift",
+   "n": [
+    "체코 티셔츠",
+    "Czech T-shirt"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Town shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Old Town shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 810.0,
+   "rip": 1200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-207",
+   "c": "gift",
+   "n": [
+    "압생트 기프트 세트",
+    "Absinthe gift set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Town shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Old Town shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 810.0,
+   "rip": 1200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-273",
+   "c": "gift",
+   "n": [
+    "체코 아마 인형",
+    "Czech linen doll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 장난감점",
+    "Old Town toy shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 장난감점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Old Town toy shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 810.0,
+   "rip": 1200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-276",
+   "c": "gift",
+   "n": [
+    "프라하 티셔츠",
+    "Prague T-shirt"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Town shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Old Town shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 810.0,
+   "rip": 1200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-204",
+   "c": "gift",
+   "n": [
+    "체코 에코백",
+    "Czech tote bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    250,
+    550
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Town shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Old Town shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 742.5,
+   "rip": 1100.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-198",
+   "c": "gift",
+   "n": [
+    "체코 도자기 머그컵",
+    "Czech ceramic mug"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    250,
+    500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Town shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Old Town shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-200",
+   "c": "gift",
+   "n": [
+    "체코 와인 1병 선물",
+    "Moravian wine gift"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    250,
+    500
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "마트·와인숍",
+    "supermarket / wine shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·와인숍 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "supermarket / wine shop price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-206",
+   "c": "gift",
+   "n": [
+    "체코 목각 동물",
+    "Carved wooden animal"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 공예점",
+    "Old Town craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 공예점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Old Town craft shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-266",
+   "c": "gift",
+   "n": [
+    "체코 도자기 컵 마트",
+    "Czech ceramic cup"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    250,
+    500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Town shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Old Town shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-272",
+   "c": "gift",
+   "n": [
+    "체코 와인 1병 마트",
+    "Czech wine bottle"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    250,
+    500
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "와인숍",
+    "wine shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "와인숍 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "wine shop price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-275",
+   "c": "gift",
+   "n": [
+    "프라하 머그컵",
+    "Prague mug"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    250,
+    500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Town shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Old Town shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-190",
+   "c": "gift",
+   "n": [
+    "체코 초콜릿 세트",
+    "Czech chocolate set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    200,
+    450
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Town shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Old Town shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-199",
+   "c": "gift",
+   "n": [
+    "체코 향초",
+    "Czech scented candle"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    450
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Town shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Old Town shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-208",
+   "c": "gift",
+   "n": [
+    "체코 퍼즐",
+    "Czech wooden puzzle"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    450
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 장난감점",
+    "Old Town toy shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 장난감점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Old Town toy shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-210",
+   "c": "gift",
+   "n": [
+    "체코 허브 티 세트",
+    "Czech herbal tea set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    200,
+    450
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "마트·상점",
+    "supermarket / shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "supermarket / shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-269",
+   "c": "gift",
+   "n": [
+    "체코 크리스탈 비즈",
+    "Czech crystal beads"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    200,
+    450
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "구시가지 공예점",
+    "Old Town craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 공예점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Old Town craft shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-205",
+   "c": "gift",
+   "n": [
+    "체코 유리 비즈",
+    "Czech glass beads"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    150,
+    400
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "구시가지 공예점",
+    "Old Town craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 공예점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Old Town craft shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-197",
+   "c": "gift",
+   "n": [
+    "체코 자수 손수건",
+    "Czech embroidered handkerchief"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    150,
+    350
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Town shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Old Town shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-211",
+   "c": "gift",
+   "n": [
+    "체코 꿀 과자",
+    "Czech honey sweets"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    150,
+    350
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Town shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Old Town shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-202",
+   "c": "gift",
+   "n": [
+    "체코 자석 3개",
+    "Czech magnets, 3"
+   ],
+   "s": [
+    "3개",
+    "3 pcs"
+   ],
+   "f": [
+    120,
+    250
+   ],
+   "tg": [
+    "3개",
+    "3 pcs"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Town shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Old Town shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-277",
+   "c": "gift",
+   "n": [
+    "체코 손수건 마트",
+    "Czech handkerchief"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    100,
+    250
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Town shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Old Town shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-278",
+   "c": "gift",
+   "n": [
+    "체코 도장 마트",
+    "Czech wooden stamp"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    100,
+    250
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Town shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Old Town shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-193",
+   "c": "gift",
+   "n": [
+    "체코 엽서 10장",
+    "Czech postcards, 10"
+   ],
+   "s": [
+    "10장",
+    "10 sheets"
+   ],
+   "f": [
+    60,
+    150
+   ],
+   "tg": [
+    "10장",
+    "10 sheets"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Town shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Old Town shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-265",
+   "c": "gift",
+   "n": [
+    "프라하 엽서 세트",
+    "Prague postcard set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    60,
+    150
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Town shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Old Town shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
    "id": "prg-garnet",
    "c": "gift",
    "ic": "gift",
@@ -3191,6 +8339,1518 @@
    "ph": []
   },
   {
+   "id": "prague-v9-033",
+   "c": "ticket",
+   "n": [
+    "드레스덴 1일",
+    "Dresden day trip"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1500,
+    2000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지 픽업",
+    "Old Town pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 1,500코루나. 국경을 넘으니 여권을 챙기세요.",
+    "Posted gate price at Old Town pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2700.0,
+   "rip": 4000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-031",
+   "c": "ticket",
+   "n": [
+    "체스키 크룸로프 1일",
+    "Cesky Krumlov day trip"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1200,
+    1800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지 픽업",
+    "Old Town pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 1,200코루나, 성 입장 별도. 12시간 일정입니다.",
+    "Posted gate price at Old Town pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2430.0,
+   "rip": 3600.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-044",
+   "c": "ticket",
+   "n": [
+    "체코 요리 클래스",
+    "Czech cooking class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1200,
+    1800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 1,200코루나, 3접시. 시장 장보기 포함은 1,800코루나입니다.",
+    "Posted gate price at Old Town; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2430.0,
+   "rip": 3600.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-036",
+   "c": "ticket",
+   "n": [
+    "오페라 관람",
+    "Opera ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    1500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "국립극장·스타브노프스케",
+    "National / Estates Theatre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "500코루나부터, 발코니석 1,500코루나. 복장은 편하게 입어도 됩니다.",
+    "Posted gate price at National / Estates Theatre; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2025.0,
+   "rip": 3000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-040",
+   "c": "ticket",
+   "n": [
+    "타이 마사지 60분",
+    "Thai massage, 60 min"
+   ],
+   "s": [
+    "60분",
+    "60 min"
+   ],
+   "f": [
+    1000,
+    1500
+   ],
+   "tg": [
+    "60분",
+    "60 min"
+   ],
+   "tp": [
+    "구시가지·빈오흐라디",
+    "Old Town / Vinohrady"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "60분 1,000코루나, 오일 포함. 예약 없이 되는 곳이 많습니다.",
+    "Posted gate price at Old Town / Vinohrady; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 2025.0,
+   "rip": 3000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-032",
+   "c": "ticket",
+   "n": [
+    "카를로비 바리 1일",
+    "Karlovy Vary day trip"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    900,
+    1400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지 픽업",
+    "Old Town pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 900코루나, 미네랄 워터 시음 포함. 버스로 혼자 가면 300코루나입니다.",
+    "Posted gate price at Old Town pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1890.0,
+   "rip": 2800.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-034",
+   "c": "ticket",
+   "n": [
+    "디너 크루즈",
+    "Dinner cruise on the Vltava"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    900,
+    1400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "체흐 부리지",
+    "Cechuv Bridge pier"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 900코루나, 식사 포함. 창가 자리는 200코루나 추가입니다.",
+    "Posted gate price at Cechuv Bridge pier; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 1890.0,
+   "rip": 2800.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-047",
+   "c": "ticket",
+   "n": [
+    "사진 투어",
+    "Photo walk"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    900,
+    1400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지·카를교",
+    "Old Town / Charles Bridge"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 900코루나, 보정본 20장. 일출 시간대가 사람이 적습니다.",
+    "Posted gate price at Old Town / Charles Bridge; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1890.0,
+   "rip": 2800.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-030",
+   "c": "ticket",
+   "n": [
+    "쿠트나 호라 투어",
+    "Kutna Hora tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    800,
+    1200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지 픽업",
+    "Old Town pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 800코루나, 뼈 교회 포함. 기차로 혼자 가면 300코루나입니다.",
+    "Posted gate price at Old Town pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1620.0,
+   "rip": 2400.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-042",
+   "c": "ticket",
+   "n": [
+    "맥주 투어",
+    "Prague beer tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    700,
+    1200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "4곳 700코루나, 맥주 4잔 포함. 15시 시작이 가장 좋습니다.",
+    "Posted gate price at Old Town; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1620.0,
+   "rip": 2400.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-029",
+   "c": "ticket",
+   "n": [
+    "테레진 투어",
+    "Terezin tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    700,
+    1000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지 픽업",
+    "Old Town pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "반나절 700코루나, 입장료 포함. 이동 1시간입니다.",
+    "Posted gate price at Old Town pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1350.0,
+   "rip": 2000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-039",
+   "c": "ticket",
+   "n": [
+    "발마사지 45분",
+    "Foot massage, 45 min"
+   ],
+   "s": [
+    "45분",
+    "45 min"
+   ],
+   "f": [
+    700,
+    1000
+   ],
+   "tg": [
+    "45분",
+    "45 min"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "45분 700코루나. 관광지 상점은 1,200코루나를 부릅니다.",
+    "Posted gate price at Old Town; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 1350.0,
+   "rip": 2000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-045",
+   "c": "ticket",
+   "n": [
+    "자전거 투어",
+    "Bicycle tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    700,
+    1000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 700코루나, 자전거 포함. 언덕 구간이 있어 전기 자전거가 편합니다.",
+    "Posted gate price at Old Town; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1350.0,
+   "rip": 2000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-048",
+   "c": "ticket",
+   "n": [
+    "공항 라운지",
+    "Airport lounge"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    700,
+    1000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바츨라프 하벨 공항",
+    "Václav Havel Airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "700~1,000코루나, 3시간. 카드 무료 라운지를 먼저 확인하세요.",
+    "Posted gate price at Václav Havel Airport; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1350.0,
+   "rip": 2000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-052",
+   "c": "ticket",
+   "n": [
+    "몰다우 강 카약",
+    "Vltava kayak, 2 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "나플라브카",
+    "Naplavka"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 500코루나, 구명조끼 포함. 초보는 가이드와 함께 타세요.",
+    "Posted gate price at Naplavka; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1080.0,
+   "rip": 1600.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-043",
+   "c": "ticket",
+   "n": [
+    "양조장 투어",
+    "Brewery tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "스타로프라멘·코젤",
+    "Staropramen / Kozel"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 400코루나, 시음 2잔 포함. 영어 투어 시간을 확인하세요.",
+    "Posted gate price at Staropramen / Kozel; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 945.0,
+   "rip": 1400.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-035",
+   "c": "ticket",
+   "n": [
+    "인형극 공연",
+    "Marionette theatre show"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    350,
+    600
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "350~600코루나, 1시간. 아이와 함께 보기 좋습니다.",
+    "Posted gate price at Old Town; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 810.0,
+   "rip": 1200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-041",
+   "c": "ticket",
+   "n": [
+    "사우나 2시간",
+    "Sauna, 2 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "주지코프·홀레쇼비체",
+    "Zizkov / Holesovice"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 300코루나, 수건 대여 50코루나입니다.",
+    "Posted gate price at Zizkov / Holesovice; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 810.0,
+   "rip": 1200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-046",
+   "c": "ticket",
+   "n": [
+    "도보 투어",
+    "Walking tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지 광장",
+    "Old Town Square"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 300코루나부터, 팁 별도인 무료 투어도 있습니다.",
+    "Posted gate price at Old Town Square; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 810.0,
+   "rip": 1200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-021",
+   "c": "ticket",
+   "n": [
+    "국립 미술관",
+    "National Gallery"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "트라드니 갤러리",
+    "Trade Fair Palace"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "500코루나, 4층 현대미술이 볼 만합니다.",
+    "Posted gate price at Trade Fair Palace; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 1
+  },
+  {
+   "id": "prague-v9-037",
+   "c": "ticket",
+   "n": [
+    "재즈 클럽 커버",
+    "Jazz club cover"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지·말라 스트라나",
+    "Old Town / Mala Strana"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "커버 300코루나, 음료 별도. 21시 공연이 가장 좋습니다.",
+    "Posted gate price at Old Town / Mala Strana; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-051",
+   "c": "ticket",
+   "n": [
+    "실내 클라이밍",
+    "Indoor climbing"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "홀레쇼비체·카를린",
+    "Holesovice / Karlin"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 300코루나, 슈즈 대여 100코루나입니다.",
+    "Posted gate price at Holesovice / Karlin; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-219",
+   "c": "ticket",
+   "n": [
+    "클레멘티눔 전망대",
+    "Clementinum tower"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "300~400코루나, 전망대 입장. 도서관 투어와 별도입니다.",
+    "Posted gate price at Old Town; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-221",
+   "c": "ticket",
+   "n": [
+    "프라하 성 야간 입장",
+    "Prague Castle evening entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "프라하성",
+    "Prague Castle"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "300~400코루나, 야간 회랑. 21시 이후 사람이 적습니다.",
+    "Posted gate price at Prague Castle; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-025",
+   "c": "ticket",
+   "n": [
+    "무하 박물관",
+    "Mucha Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    380,
+    380
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바츨라프 광장",
+    "Wenceslas Square"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "380코루나, 45분. 포스터 원본이 전시됩니다.",
+    "Posted gate price at Wenceslas Square; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 513.0,
+   "rip": 760.0,
+   "fixed": 1
+  },
+  {
+   "id": "prague-v9-015",
+   "c": "ticket",
+   "n": [
+    "구 신관 회당",
+    "Old-New Synagogue"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    350,
+    350
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "요세포프",
+    "Josefov"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "350코루나, 30분. 남녀 좌석이 나뉘어 있습니다.",
+    "Posted gate price at Josefov; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 1
+  },
+  {
+   "id": "prague-v9-016",
+   "c": "ticket",
+   "n": [
+    "핀카소 회당",
+    "Pinkas Synagogue"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    350,
+    350
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "요세포프",
+    "Josefov"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "350코루나, 벽에 새긴 이름 8만 개를 봅니다.",
+    "Posted gate price at Josefov; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 1
+  },
+  {
+   "id": "prague-v9-017",
+   "c": "ticket",
+   "n": [
+    "스페인 회당",
+    "Spanish Synagogue"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    350,
+    350
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "요세포프",
+    "Josefov"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "350코루나, 내부 장식이 가장 화려합니다.",
+    "Posted gate price at Josefov; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 1
+  },
+  {
+   "id": "prague-v9-018",
+   "c": "ticket",
+   "n": [
+    "클레멘티눔 도서관",
+    "Clementinum library"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    350,
+    350
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "350코루나, 45분 가이드 투어만 입장됩니다.",
+    "Posted gate price at Old Town; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 1
+  },
+  {
+   "id": "prague-v9-020",
+   "c": "ticket",
+   "n": [
+    "비셰흐라드 성벽",
+    "Vysehrad ramparts"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    350,
+    350
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "비셰흐라드",
+    "Vysehrad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "350코루나, 성벽 위 산책로. 묘지는 무료입니다.",
+    "Posted gate price at Vysehrad; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 1
+  },
+  {
+   "id": "prague-v9-222",
+   "c": "ticket",
+   "n": [
+    "유대인 묘지 입장",
+    "Old Jewish Cemetery entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    350,
+    350
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "요세포프",
+    "Josefov"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "350코루나, 회당 4곳 포함. 남녀 복장 규정이 있습니다.",
+    "Posted gate price at Josefov; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 1
+  },
+  {
+   "id": "prague-v9-019",
+   "c": "ticket",
+   "n": [
+    "시청사 전망대",
+    "Old Town Hall tower"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지 광장",
+    "Old Town Square"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "300코루나, 엘리베이터 있음. 정각 천문시계를 위에서 봅니다.",
+    "Posted gate price at Old Town Square; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 1
+  },
+  {
+   "id": "prague-v9-022",
+   "c": "ticket",
+   "n": [
+    "테크니컬 박물관",
+    "Technical Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "레트나",
+    "Letna"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "300코루나, 자동차·항공 전시. 아이와 가기 좋습니다.",
+    "Posted gate price at Letna; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 1
+  },
+  {
+   "id": "prague-v9-023",
+   "c": "ticket",
+   "n": [
+    "농업 박물관",
+    "Museum of Agriculture"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "레트나",
+    "Letna"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "300코루나, 옥상 전망이 무료급입니다.",
+    "Posted gate price at Letna; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 1
+  },
+  {
+   "id": "prague-v9-024",
+   "c": "ticket",
+   "n": [
+    "공산주의 박물관",
+    "Museum of Communism"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바츨라프 광장",
+    "Wenceslas Square"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "300코루나, 1시간. 영상 자료가 많습니다.",
+    "Posted gate price at Wenceslas Square; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 1
+  },
+  {
+   "id": "prague-v9-026",
+   "c": "ticket",
+   "n": [
+    "카프카 박물관",
+    "Kafka Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "말라 스트라나",
+    "Mala Strana"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "300코루나, 1시간. 카프카 생가 옆입니다.",
+    "Posted gate price at Mala Strana; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 1
+  },
+  {
+   "id": "prague-v9-027",
+   "c": "ticket",
+   "n": [
+    "레고 박물관",
+    "Lego Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바츨라프 광장",
+    "Wenceslas Square"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "300코루나, 아이 동반 가족에게 좋습니다.",
+    "Posted gate price at Wenceslas Square; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 1
+  },
+  {
+   "id": "prague-v9-049",
+   "c": "ticket",
+   "n": [
+    "볼링 1게임",
+    "Bowling, one game"
+   ],
+   "s": [
+    "1게임",
+    "one game"
+   ],
+   "f": [
+    200,
+    300
+   ],
+   "tg": [
+    "1게임",
+    "one game"
+   ],
+   "tp": [
+    "빈오흐라디·안델",
+    "Vinohrady / Andel"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1게임 200코루나, 신발 50코루나입니다.",
+    "Posted gate price at Vinohrady / Andel; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-050",
+   "c": "ticket",
+   "n": [
+    "영화관 1회",
+    "Cinema ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200,
+    300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지·안델",
+    "Old Town / Andel"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "200~300코루나, 영어 자막 상영관을 확인하세요.",
+    "Posted gate price at Old Town / Andel; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-028",
+   "c": "ticket",
+   "n": [
+    "프라하 식물원",
+    "Prague Botanical Garden"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    250,
+    250
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "트로야",
+    "Troja"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "250코루나, 온실 포함. 동물원과 이어서 보기 좋습니다.",
+    "Posted gate price at Troja; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 1
+  },
+  {
+   "id": "prague-v9-053",
+   "c": "ticket",
+   "n": [
+    "레트나 맥주가든 세트",
+    "Letna beer garden set"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "레트나",
+    "Letna"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "맥주 1잔과 소시지 세트 150코루나. 자리는 먼저 잡아야 합니다.",
+    "Posted gate price at Letna; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-220",
+   "c": "ticket",
+   "n": [
+    "스트라호프 수도원 도서관",
+    "Strahov monastery library"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "스트라호프",
+    "Strahov"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "150~250코루나, 40분 가이드. 사진 촬영권이 따로 있습니다.",
+    "Posted gate price at Strahov; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
    "id": "prague-c097",
    "c": "ticket",
    "ic": "ticket",
@@ -3808,6 +10468,2274 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "prague-v9-170",
+   "c": "mart",
+   "n": [
+    "보조배터리",
+    "Power bank"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가",
+    "electronics shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "electronics shops shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 810.0,
+   "rip": 1200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-261",
+   "c": "mart",
+   "n": [
+    "체코 보조배터리",
+    "Power bank, slim"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가",
+    "electronics shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "electronics shops shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 810.0,
+   "rip": 1200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-237",
+   "c": "mart",
+   "n": [
+    "코젤 6캔",
+    "Kozel, 6 cans"
+   ],
+   "s": [
+    "6캔",
+    "6 cans"
+   ],
+   "f": [
+    250,
+    350
+   ],
+   "tg": [
+    "6캔",
+    "6 cans"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-169",
+   "c": "mart",
+   "n": [
+    "접이식 우산",
+    "Folding umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트·편의점",
+    "supermarket / convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·편의점 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket / convenience store shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-176",
+   "c": "mart",
+   "n": [
+    "커피 원두 250g",
+    "Coffee beans, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-248",
+   "c": "mart",
+   "n": [
+    "체코 커피 250g 마트",
+    "Czech coffee, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-260",
+   "c": "mart",
+   "n": [
+    "체코 우산 마트",
+    "Czech umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-262",
+   "c": "mart",
+   "n": [
+    "체코 수건 2장",
+    "Towels, 2"
+   ],
+   "s": [
+    "2장",
+    "2 pcs"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "2장",
+    "2 pcs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-250",
+   "c": "mart",
+   "n": [
+    "체코 꿀 500g 마트",
+    "Czech honey, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    150,
+    280
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 378.0,
+   "rip": 560.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-144",
+   "c": "mart",
+   "n": [
+    "카를로바 스투덴카 6병",
+    "Karlova Studanka, 6 bottles"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-259",
+   "c": "mart",
+   "n": [
+    "체코 세제 2L",
+    "Laundry detergent, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    130,
+    240
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 324.0,
+   "rip": 480.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-178",
+   "c": "mart",
+   "n": [
+    "꿀 500g",
+    "Honey, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    120,
+    220
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 297.0,
+   "rip": 440.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-145",
+   "c": "mart",
+   "n": [
+    "마틴카 6병",
+    "Mattoni, 6 bottles"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-171",
+   "c": "mart",
+   "n": [
+    "수건 1장",
+    "Towel"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-258",
+   "c": "mart",
+   "n": [
+    "체코 휴지 12롤",
+    "Toilet paper, 12 rolls"
+   ],
+   "s": [
+    "12롤",
+    "12 rolls"
+   ],
+   "f": [
+    110,
+    190
+   ],
+   "tg": [
+    "12롤",
+    "12 rolls"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 256.5,
+   "rip": 380.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-240",
+   "c": "mart",
+   "n": [
+    "체코 치즈 400g 마트",
+    "Czech cheese, 400 g"
+   ],
+   "s": [
+    "400g",
+    "400 g"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "400g",
+    "400 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-164",
+   "c": "mart",
+   "n": [
+    "샴푸 1병 마트",
+    "Shampoo at a supermarket"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    90,
+    160
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "드러그스토어·마트",
+    "drugstore / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어·마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "drugstore / supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 216.0,
+   "rip": 320.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-257",
+   "c": "mart",
+   "n": [
+    "체코 샴푸 마트",
+    "Czech shampoo"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    90,
+    160
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "drugstore shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 216.0,
+   "rip": 320.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-180",
+   "c": "mart",
+   "n": [
+    "냉동 만두 1팩",
+    "Frozen dumplings"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-181",
+   "c": "mart",
+   "n": [
+    "닭가슴살 1팩",
+    "Chicken breast"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-238",
+   "c": "mart",
+   "n": [
+    "체코 소시지 1팩 마트",
+    "Czech sausage pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    80,
+    150
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-168",
+   "c": "mart",
+   "n": [
+    "세탁세제 1L 마트",
+    "Laundry detergent refill, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    65,
+    130
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 175.5,
+   "rip": 260.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-249",
+   "c": "mart",
+   "n": [
+    "체코 잼 1병 마트",
+    "Czech jam, 1 jar"
+   ],
+   "s": [
+    "1병",
+    "per jar"
+   ],
+   "f": [
+    70,
+    130
+   ],
+   "tg": [
+    "1병",
+    "per jar"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 175.5,
+   "rip": 260.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-172",
+   "c": "mart",
+   "n": [
+    "배터리 AA 4개",
+    "AA batteries, 4"
+   ],
+   "s": [
+    "4개",
+    "4 pcs"
+   ],
+   "f": [
+    60,
+    120
+   ],
+   "tg": [
+    "4개",
+    "4 pcs"
+   ],
+   "tp": [
+    "마트·편의점",
+    "supermarket / convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·편의점 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket / convenience store shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-177",
+   "c": "mart",
+   "n": [
+    "차 티백 20개",
+    "Tea bags, 20"
+   ],
+   "s": [
+    "20개",
+    "20 bags"
+   ],
+   "f": [
+    60,
+    120
+   ],
+   "tg": [
+    "20개",
+    "20 bags"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-263",
+   "c": "mart",
+   "n": [
+    "체코 차 20봉",
+    "Czech tea, 20 bags"
+   ],
+   "s": [
+    "20봉",
+    "20 bags"
+   ],
+   "f": [
+    60,
+    120
+   ],
+   "tg": [
+    "20봉",
+    "20 bags"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-153",
+   "c": "mart",
+   "n": [
+    "소시지 1팩",
+    "Sausages, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    60,
+    110
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 148.5,
+   "rip": 220.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-167",
+   "c": "mart",
+   "n": [
+    "휴지 6롤 마트",
+    "Toilet paper, 6 rolls"
+   ],
+   "s": [
+    "6롤",
+    "6 rolls"
+   ],
+   "f": [
+    55,
+    110
+   ],
+   "tg": [
+    "6롤",
+    "6 rolls"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 148.5,
+   "rip": 220.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-179",
+   "c": "mart",
+   "n": [
+    "잼 1병",
+    "Jam, one jar"
+   ],
+   "s": [
+    "1병",
+    "per jar"
+   ],
+   "f": [
+    60,
+    110
+   ],
+   "tg": [
+    "1병",
+    "per jar"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 148.5,
+   "rip": 220.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-241",
+   "c": "mart",
+   "n": [
+    "체코 요구르트 6입",
+    "Czech yoghurt, 6-pack"
+   ],
+   "s": [
+    "6입",
+    "6 packs"
+   ],
+   "f": [
+    60,
+    110
+   ],
+   "tg": [
+    "6입",
+    "6 packs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 148.5,
+   "rip": 220.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-143",
+   "c": "mart",
+   "n": [
+    "트르들니크 반죽",
+    "Trdelnik dough"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-242",
+   "c": "mart",
+   "n": [
+    "체코 계란 10알 마트",
+    "Eggs, ten at a supermarket"
+   ],
+   "s": [
+    "10알",
+    "10 eggs"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "10알",
+    "10 eggs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-152",
+   "c": "mart",
+   "n": [
+    "햄 1팩",
+    "Ham pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    45,
+    90
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-165",
+   "c": "mart",
+   "n": [
+    "치약 1개 마트",
+    "Toothpaste at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "drugstore shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-166",
+   "c": "mart",
+   "n": [
+    "비누 3개",
+    "Soap, 3 bars"
+   ],
+   "s": [
+    "3개",
+    "3 bars"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "3개",
+    "3 bars"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "drugstore price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-244",
+   "c": "mart",
+   "n": [
+    "체코 감자 2kg 마트",
+    "Potatoes, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-251",
+   "c": "mart",
+   "n": [
+    "체코 초콜릿 1팩 마트",
+    "Czech chocolate pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    40,
+    90
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-255",
+   "c": "mart",
+   "n": [
+    "체코 치약 마트",
+    "Czech toothpaste"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "drugstore price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-256",
+   "c": "mart",
+   "n": [
+    "체코 비누 마트",
+    "Czech soap"
+   ],
+   "s": [
+    "3개",
+    "3 bars"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "3개",
+    "3 bars"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "drugstore shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-151",
+   "c": "mart",
+   "n": [
+    "치즈 200g 마트",
+    "Cheese, 200 g at a supermarket"
+   ],
+   "s": [
+    "200g",
+    "200 g"
+   ],
+   "f": [
+    50,
+    85
+   ],
+   "tg": [
+    "200g",
+    "200 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 114.75,
+   "rip": 170.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-157",
+   "c": "mart",
+   "n": [
+    "계란 10알 마트",
+    "Eggs, 10 at a supermarket"
+   ],
+   "s": [
+    "10알",
+    "10 eggs"
+   ],
+   "f": [
+    45,
+    75
+   ],
+   "tg": [
+    "10알",
+    "10 eggs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 101.25,
+   "rip": 150.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-162",
+   "c": "mart",
+   "n": [
+    "칠리 소스 1병",
+    "Chili sauce, 1 bottle"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-160",
+   "c": "mart",
+   "n": [
+    "초콜릿 1개",
+    "Chocolate bar"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    30,
+    60
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트·편의점",
+    "supermarket / convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·편의점 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket / convenience store shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-161",
+   "c": "mart",
+   "n": [
+    "오폴라트키",
+    "Oplatky wafers"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    30,
+    60
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-163",
+   "c": "mart",
+   "n": [
+    "케첩 1병",
+    "Ketchup, 1 bottle"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    35,
+    60
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-245",
+   "c": "mart",
+   "n": [
+    "체코 양파 1kg 마트",
+    "Onions, one kilo"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    30,
+    60
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-252",
+   "c": "mart",
+   "n": [
+    "체코 과자 1봉 마트",
+    "Czech snack bag"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    30,
+    60
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-159",
+   "c": "mart",
+   "n": [
+    "감자칩 1봉",
+    "Potato chips"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    30,
+    55
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74.25,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-173",
+   "c": "mart",
+   "n": [
+    "물 6병 팩",
+    "Water six-pack"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    30,
+    55
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74.25,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-150",
+   "c": "mart",
+   "n": [
+    "요구르트 4입",
+    "Yoghurt, 4-pack"
+   ],
+   "s": [
+    "4입",
+    "4 packs"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "4입",
+    "4 packs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-154",
+   "c": "mart",
+   "n": [
+    "식빵 1봉 마트",
+    "Bread loaf at a supermarket"
+   ],
+   "s": [
+    "1봉",
+    "one loaf"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1봉",
+    "one loaf"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-174",
+   "c": "mart",
+   "n": [
+    "아이스크림 1개",
+    "Ice cream, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    25,
+    50
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트·편의점",
+    "supermarket / convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·편의점 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket / convenience store price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-175",
+   "c": "mart",
+   "n": [
+    "젤리 1봉",
+    "Jelly pack"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-247",
+   "c": "mart",
+   "n": [
+    "체코 콜라 1.5L 마트",
+    "Cola bottle, 1.5 L"
+   ],
+   "s": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-253",
+   "c": "mart",
+   "n": [
+    "체코 아이스크림 마트",
+    "Czech ice cream"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    25,
+    50
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-147",
+   "c": "mart",
+   "n": [
+    "콜라 1.5L",
+    "Cola, 1.5 L"
+   ],
+   "s": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "f": [
+    30,
+    45
+   ],
+   "tg": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-158",
+   "c": "mart",
+   "n": [
+    "라면 컵 1개",
+    "Cup noodles, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트·편의점",
+    "supermarket / convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·편의점 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket / convenience store shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-254",
+   "c": "mart",
+   "n": [
+    "체코 컵라면 마트",
+    "Czech cup noodles"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-155",
+   "c": "mart",
+   "n": [
+    "감자 1kg 마트",
+    "Potatoes, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-149",
+   "c": "mart",
+   "n": [
+    "우유 1L 마트",
+    "Milk, 1 L at a supermarket"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    20,
+    32
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 43.2,
+   "rip": 64.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-156",
+   "c": "mart",
+   "n": [
+    "양파 1kg 마트",
+    "Onions, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    18,
+    32
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 43.2,
+   "rip": 64.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-239",
+   "c": "mart",
+   "n": [
+    "체코 빵 1개 마트",
+    "Czech bread roll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "베이커리",
+    "bakery"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "베이커리 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "bakery shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "prague-v9-246",
+   "c": "mart",
+   "n": [
+    "체코 생수 1.5L 마트",
+    "Water, 1.5 L"
+   ],
+   "s": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 0
   },
   {
    "id": "prague-m26",

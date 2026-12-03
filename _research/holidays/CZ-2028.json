@@ -1,0 +1,132 @@
+[
+ {
+  "date": "2028-01-01",
+  "name": "New Year's Day",
+  "countryCode": "CZ",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-04-14",
+  "name": "Good Friday",
+  "countryCode": "CZ",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-04-17",
+  "name": "Easter Monday",
+  "countryCode": "CZ",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-05-01",
+  "name": "Labour Day",
+  "countryCode": "CZ",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-05-08",
+  "name": "Liberation Day",
+  "countryCode": "CZ",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-07-05",
+  "name": "Saints Cyril and Methodius Day",
+  "countryCode": "CZ",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-07-06",
+  "name": "Jan Hus Day",
+  "countryCode": "CZ",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-09-28",
+  "name": "St. Wenceslas Day",
+  "countryCode": "CZ",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-10-28",
+  "name": "Independent Czechoslovak State Day",
+  "countryCode": "CZ",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-11-17",
+  "name": "Struggle for Freedom and Democracy Day",
+  "countryCode": "CZ",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-12-24",
+  "name": "Christmas Eve",
+  "countryCode": "CZ",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-12-25",
+  "name": "Christmas Day",
+  "countryCode": "CZ",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-12-26",
+  "name": "St. Stephen's Day",
+  "countryCode": "CZ",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ }
+]

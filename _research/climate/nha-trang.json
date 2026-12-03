@@ -1,0 +1,97 @@
+{
+ "slug": "nha-trang",
+ "name": [
+  "나트랑",
+  "Nha Trang"
+ ],
+ "tz": "Asia/Ho_Chi_Minh",
+ "lat": 12.2388,
+ "lng": 109.1967,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 26.3,
+   "lo": 21.7,
+   "rain_mm": 83,
+   "rain_days": 13.5
+  },
+  {
+   "m": 2,
+   "hi": 26.9,
+   "lo": 21.6,
+   "rain_mm": 53,
+   "rain_days": 9.1
+  },
+  {
+   "m": 3,
+   "hi": 29.0,
+   "lo": 22.9,
+   "rain_mm": 40,
+   "rain_days": 8.6
+  },
+  {
+   "m": 4,
+   "hi": 30.7,
+   "lo": 24.6,
+   "rain_mm": 55,
+   "rain_days": 9.6
+  },
+  {
+   "m": 5,
+   "hi": 32.1,
+   "lo": 26.2,
+   "rain_mm": 87,
+   "rain_days": 15.4
+  },
+  {
+   "m": 6,
+   "hi": 32.9,
+   "lo": 26.5,
+   "rain_mm": 77,
+   "rain_days": 11.9
+  },
+  {
+   "m": 7,
+   "hi": 32.2,
+   "lo": 26.1,
+   "rain_mm": 100,
+   "rain_days": 16.8
+  },
+  {
+   "m": 8,
+   "hi": 32.6,
+   "lo": 26.1,
+   "rain_mm": 109,
+   "rain_days": 16.1
+  },
+  {
+   "m": 9,
+   "hi": 31.1,
+   "lo": 25.4,
+   "rain_mm": 175,
+   "rain_days": 20.8
+  },
+  {
+   "m": 10,
+   "hi": 29.1,
+   "lo": 24.3,
+   "rain_mm": 255,
+   "rain_days": 25.9
+  },
+  {
+   "m": 11,
+   "hi": 27.8,
+   "lo": 23.6,
+   "rain_mm": 375,
+   "rain_days": 23.3
+  },
+  {
+   "m": 12,
+   "hi": 26.5,
+   "lo": 22.6,
+   "rain_mm": 227,
+   "rain_days": 19.1
+  }
+ ]
+}

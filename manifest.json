@@ -1,7 +1,7 @@
 {
-  "name": "LocalBible — 혹시 지금 바가지?",
-  "short_name": "LocalBible",
-  "description": "로컬바이블 · 2026 해외여행 실전 물가와 바가지 방지. 도시별 정상 시세와 현지어 대응 문장.",
+  "name": "LocalVible — 혹시 지금 바가지?",
+  "short_name": "LocalVible",
+  "description": "LocalVible · 2026 해외여행 실전 물가와 바가지 방지. 도시별 정상 시세와 현지어 대응 문장.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -9,6 +9,9 @@
   "theme_color": "#FFFFFF",
   "lang": "ko",
   "icons": [
-    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }

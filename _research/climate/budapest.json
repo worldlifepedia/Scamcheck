@@ -1,0 +1,97 @@
+{
+ "slug": "budapest",
+ "name": [
+  "부다페스트",
+  "Budapest"
+ ],
+ "tz": "Europe/Budapest",
+ "lat": 47.4979,
+ "lng": 19.0402,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 4.1,
+   "lo": -2.4,
+   "rain_mm": 41,
+   "rain_days": 9.4
+  },
+  {
+   "m": 2,
+   "hi": 8.0,
+   "lo": -0.1,
+   "rain_mm": 45,
+   "rain_days": 8.8
+  },
+  {
+   "m": 3,
+   "hi": 12.0,
+   "lo": 1.8,
+   "rain_mm": 40,
+   "rain_days": 7.6
+  },
+  {
+   "m": 4,
+   "hi": 16.9,
+   "lo": 6.1,
+   "rain_mm": 46,
+   "rain_days": 8.5
+  },
+  {
+   "m": 5,
+   "hi": 21.1,
+   "lo": 11.2,
+   "rain_mm": 78,
+   "rain_days": 12.3
+  },
+  {
+   "m": 6,
+   "hi": 26.3,
+   "lo": 16.2,
+   "rain_mm": 73,
+   "rain_days": 11.4
+  },
+  {
+   "m": 7,
+   "hi": 28.4,
+   "lo": 17.9,
+   "rain_mm": 65,
+   "rain_days": 8.9
+  },
+  {
+   "m": 8,
+   "hi": 28.4,
+   "lo": 17.7,
+   "rain_mm": 55,
+   "rain_days": 8.0
+  },
+  {
+   "m": 9,
+   "hi": 22.7,
+   "lo": 13.0,
+   "rain_mm": 69,
+   "rain_days": 7.9
+  },
+  {
+   "m": 10,
+   "hi": 16.6,
+   "lo": 7.7,
+   "rain_mm": 56,
+   "rain_days": 8.0
+  },
+  {
+   "m": 11,
+   "hi": 9.6,
+   "lo": 2.9,
+   "rain_mm": 57,
+   "rain_days": 9.3
+  },
+  {
+   "m": 12,
+   "hi": 5.0,
+   "lo": -0.6,
+   "rain_mm": 50,
+   "rain_days": 8.6
+  }
+ ]
+}

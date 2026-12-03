@@ -233,6 +233,510 @@
  ],
  "items": [
   {
+   "id": "new-york-v9-008",
+   "c": "taxi",
+   "n": [
+    "블랙카 공항 픽업",
+    "Black car airport pickup"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "JFK·LGA",
+    "JFK / LGA"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90달러부터, 정찰제. 택시보다 20~30달러 비쌉니다.",
+    "Posted fare at JFK / LGA; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-005",
+   "c": "taxi",
+   "n": [
+    "지하철 30일권",
+    "30-day MetroCard"
+   ],
+   "s": [
+    "1일권",
+    "pass"
+   ],
+   "f": [
+    132,
+    132
+   ],
+   "tg": [
+    "1일권",
+    "pass"
+   ],
+   "tp": [
+    "역 발권기",
+    "station machines"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "132달러, 30일 무제한. OMNY 주간 한도 34달러와 비교하세요.",
+    "Posted fare at station machines; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 178.2,
+   "rip": 264.0,
+   "fixed": 1
+  },
+  {
+   "id": "new-york-v9-009",
+   "c": "taxi",
+   "n": [
+    "렌터카 1일 소형",
+    "Compact rental car, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    60,
+    120
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "공항·미드타운 렌터카",
+    "airport / Midtown desks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "보험료 하루 20달러 별도. 맨해튼 주차는 시간당 20달러입니다.",
+    "Posted fare at airport / Midtown desks; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-003",
+   "c": "taxi",
+   "n": [
+    "EWR → 미드타운 택시",
+    "EWR → Midtown taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    80,
+    100
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "뉴어크공항",
+    "EWR"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "NJ트랜짓+PATH로 16달러, 60분입니다.",
+    "Posted fare at EWR; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-001",
+   "c": "taxi",
+   "n": [
+    "JFK → 브루클린 택시",
+    "JFK → Brooklyn taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    60,
+    80
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "JFK 4터미널",
+    "JFK T4"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "에어트레인+지하철로 11.75달러, 70분입니다.",
+    "Posted fare at JFK T4; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-002",
+   "c": "taxi",
+   "n": [
+    "LGA → 미드타운 택시",
+    "LGA → Midtown taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "라과디아공항",
+    "LGA"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "버스+지하철로 8달러 안팎, 45분입니다.",
+    "Posted fare at LGA; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-007",
+   "c": "taxi",
+   "n": [
+    "우버 10km",
+    "Uber, 10 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    30,
+    45
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "맨해튼",
+    "Manhattan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10km 30달러부터. 서지 시간대는 2배가 됩니다.",
+    "Posted fare at Manhattan; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-226",
+   "c": "taxi",
+   "n": [
+    "메트로북스 주간권",
+    "MetroCard 7-day pass"
+   ],
+   "s": [
+    "1일권",
+    "pass"
+   ],
+   "f": [
+    34,
+    34
+   ],
+   "tg": [
+    "1일권",
+    "pass"
+   ],
+   "tp": [
+    "역 발권기",
+    "station machines"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "34달러, 7일 무제한. OMNY 주간 한도와 같습니다.",
+    "Posted fare at station machines; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 45.9,
+   "rip": 68.0,
+   "fixed": 1
+  },
+  {
+   "id": "new-york-v9-011",
+   "c": "taxi",
+   "n": [
+    "공항 셔틀밴",
+    "Shared airport shuttle"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "JFK·LGA",
+    "JFK / LGA"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1인 15달러부터, 2~3곳을 돌아갑니다. 택시보다 40분 더 걸립니다.",
+    "Posted fare at JFK / LGA; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-227",
+   "c": "taxi",
+   "n": [
+    "공항 리무진 버스",
+    "Airport express bus"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    19,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "JFK·LGA",
+    "JFK / LGA"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1인 19달러, 미드타운까지 60분. 택시보다 40달러 쌉니다.",
+    "Posted fare at JFK / LGA; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-225",
+   "c": "taxi",
+   "n": [
+    "LIRR 주말권",
+    "LIRR weekend pass"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "펜역",
+    "Penn Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "주말 10달러, 롱아일랜드 왕복. 평일은 20달러입니다.",
+    "Posted fare at Penn Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-004",
+   "c": "taxi",
+   "n": [
+    "LGA 버스+지하철",
+    "LGA bus and subway"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    5,
+    8
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "라과디아공항",
+    "LGA"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "Q70 버스는 무료, 지하철 환승 3달러입니다.",
+    "Posted fare at LGA; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-012",
+   "c": "taxi",
+   "n": [
+    "스태튼 아일랜드 페리",
+    "Staten Island Ferry"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    4,
+    5
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "화이트홀 터미널",
+    "Whitehall Terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30분 4달러, 자유의 여신상을 지나갑니다.",
+    "Posted fare at Whitehall Terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 6.75,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-010",
+   "c": "taxi",
+   "n": [
+    "휘발유 1L 환산",
+    "Petrol, 1 litre equivalent"
+   ],
+   "s": [
+    "1L",
+    "1 litre"
+   ],
+   "f": [
+    0.85,
+    0.95
+   ],
+   "tg": [
+    "1L",
+    "1 litre"
+   ],
+   "tp": [
+    "주유소",
+    "gas stations"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "갤런당 3.3~3.6달러, 1L로 환산하면 0.9달러 안팎입니다.",
+    "Posted fare at gas stations; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 1.28,
+   "rip": 1.9,
+   "fixed": 0
+  },
+  {
    "id": "nyc-jfk",
    "c": "taxi",
    "ic": "taxi",
@@ -784,6 +1288,618 @@
    "ph": []
   },
   {
+   "id": "new-york-v9-145",
+   "c": "fruit",
+   "n": [
+    "체리 500g",
+    "Cherries, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "그린마켓",
+    "greenmarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그린마켓 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "greenmarket price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-278",
+   "c": "fruit",
+   "n": [
+    "뉴욕 사과 5개",
+    "Apples, five"
+   ],
+   "s": [
+    "5개",
+    "five"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "5개",
+    "five"
+   ],
+   "tp": [
+    "그린마켓",
+    "greenmarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그린마켓 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "greenmarket price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-149",
+   "c": "fruit",
+   "n": [
+    "그린마켓 컷과일",
+    "Greenmarket cut fruit"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "유니언스퀘어 그린마켓",
+    "Union Square greenmarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "유니언스퀘어 그린마켓 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Union Square greenmarket price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 12.15,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-137",
+   "c": "fruit",
+   "n": [
+    "포도 1팩",
+    "Grapes, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    4,
+    8
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "그린마켓",
+    "greenmarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그린마켓 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "greenmarket price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-135",
+   "c": "fruit",
+   "n": [
+    "딸기 1팩",
+    "Strawberries, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "그린마켓",
+    "greenmarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그린마켓 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "greenmarket price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 9.45,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-143",
+   "c": "fruit",
+   "n": [
+    "복숭아 3개",
+    "Peaches, three"
+   ],
+   "s": [
+    "3개",
+    "three"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "3개",
+    "three"
+   ],
+   "tp": [
+    "그린마켓",
+    "greenmarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그린마켓 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "greenmarket price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 9.45,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-146",
+   "c": "fruit",
+   "n": [
+    "수박 1/4쪽",
+    "Watermelon, quarter"
+   ],
+   "s": [
+    "1/4쪽",
+    "quarter"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1/4쪽",
+    "quarter"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "supermarket price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 9.45,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-136",
+   "c": "fruit",
+   "n": [
+    "블루베리 1팩",
+    "Blueberries, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 시세. 제철이 아니면 2배까지 오릅니다.",
+    "supermarket price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-138",
+   "c": "fruit",
+   "n": [
+    "아보카도 2개",
+    "Avocados, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "supermarket price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-144",
+   "c": "fruit",
+   "n": [
+    "자두 500g",
+    "Plums, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "그린마켓",
+    "greenmarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그린마켓 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "greenmarket price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-147",
+   "c": "fruit",
+   "n": [
+    "멜론 1개",
+    "Melon, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 시세. 제철이 아니면 2배까지 오릅니다.",
+    "supermarket price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-148",
+   "c": "fruit",
+   "n": [
+    "방울토마토 1팩",
+    "Cherry tomatoes, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "그린마켓",
+    "greenmarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그린마켓 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "greenmarket price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-139",
+   "c": "fruit",
+   "n": [
+    "레몬 3개",
+    "Lemons, three"
+   ],
+   "s": [
+    "3개",
+    "three"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "3개",
+    "three"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "supermarket price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.75,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-142",
+   "c": "fruit",
+   "n": [
+    "키위 3개",
+    "Kiwis, three"
+   ],
+   "s": [
+    "3개",
+    "three"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "3개",
+    "three"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "supermarket price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.75,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-133",
+   "c": "fruit",
+   "n": [
+    "바나나 1송이",
+    "Bananas, one bunch"
+   ],
+   "s": [
+    "1송이",
+    "one bunch"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1송이",
+    "one bunch"
+   ],
+   "tp": [
+    "보데가·마트",
+    "bodega / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "보데가·마트 시세. 제철이 아니면 2배까지 오릅니다.",
+    "bodega / supermarket price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-140",
+   "c": "fruit",
+   "n": [
+    "라임 4개",
+    "Limes, four"
+   ],
+   "s": [
+    "4개",
+    "four"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "4개",
+    "four"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "supermarket price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-141",
+   "c": "fruit",
+   "n": [
+    "망고 1개",
+    "Mango, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "그린마켓",
+    "greenmarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그린마켓 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "greenmarket price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
    "id": "new-york-c005",
    "c": "fruit",
    "ic": "food",
@@ -819,6 +1935,2670 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "new-york-v9-083",
+   "c": "dining",
+   "n": [
+    "스시 오마카세",
+    "Sushi omakase"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    150,
+    350
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "그리니치빌리지",
+    "Greenwich Village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그리니치빌리지 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Greenwich Village tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-094",
+   "c": "dining",
+   "n": [
+    "테이스팅 메뉴",
+    "Tasting menu"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    150,
+    350
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미드타운",
+    "Midtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미드타운 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Midtown tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-113",
+   "c": "dining",
+   "n": [
+    "코리아타운 삼겹살",
+    "Koreatown pork belly"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "코리아타운",
+    "Koreatown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코리아타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Koreatown local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-082",
+   "c": "dining",
+   "n": [
+    "스시 세트",
+    "Sushi set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    30,
+    60
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "이스트빌리지",
+    "East Village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "이스트빌리지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "East Village local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-076",
+   "c": "dining",
+   "n": [
+    "딤섬 점심",
+    "Dim sum lunch"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "차이나타운·플러싱",
+    "Chinatown / Flushing"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "차이나타운·플러싱 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Chinatown / Flushing local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-077",
+   "c": "dining",
+   "n": [
+    "차이니즈 브런치",
+    "Chinese brunch"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "차이나타운",
+    "Chinatown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "차이나타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Chinatown local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-095",
+   "c": "dining",
+   "n": [
+    "브런치 세트",
+    "Brunch set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "브루클린·빌리지",
+    "Brooklyn / Village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브루클린·빌리지 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Brooklyn / Village price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-065",
+   "c": "dining",
+   "n": [
+    "브루클린 피자 한 판",
+    "Brooklyn pizza pie"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "브루클린",
+    "Brooklyn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브루클린 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Brooklyn local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-086",
+   "c": "dining",
+   "n": [
+    "랍스터 롤",
+    "Lobster roll"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "첼시 마켓",
+    "Chelsea Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "첼시 마켓 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Chelsea Market local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-090",
+   "c": "dining",
+   "n": [
+    "치킨 버켓",
+    "Fried chicken bucket"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "할렘·브루클린",
+    "Harlem / Brooklyn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "할렘·브루클린 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Harlem / Brooklyn posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-097",
+   "c": "dining",
+   "n": [
+    "칵테일 바 2잔",
+    "Cocktail bar, two drinks"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    30,
+    40
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "이스트빌리지",
+    "East Village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "이스트빌리지 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "East Village price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-108",
+   "c": "dining",
+   "n": [
+    "브루클린 브런치",
+    "Brooklyn brunch"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "브루클린 윌리엄스버그",
+    "Williamsburg"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브루클린 윌리엄스버그 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Williamsburg price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-087",
+   "c": "dining",
+   "n": [
+    "크랩 케이크",
+    "Crab cake"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "첼시 마켓",
+    "Chelsea Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "첼시 마켓 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Chelsea Market local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-111",
+   "c": "dining",
+   "n": [
+    "아스토리아 그리스",
+    "Astoria Greek plate"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "퀸스 아스토리아",
+    "Astoria"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "퀸스 아스토리아 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Astoria local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-112",
+   "c": "dining",
+   "n": [
+    "할렘 소울푸드",
+    "Harlem soul food"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "할렘",
+    "Harlem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "할렘 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Harlem local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-115",
+   "c": "dining",
+   "n": [
+    "미드타운 뷔페",
+    "Midtown buffet"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미드타운",
+    "Midtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미드타운 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Midtown dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-062",
+   "c": "dining",
+   "n": [
+    "록스 베이글",
+    "Lox bagel"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    20,
+    30
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "로어이스트사이드",
+    "Lower East Side"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로어이스트사이드 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Lower East Side price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-096",
+   "c": "dining",
+   "n": [
+    "바 오이스터 6개",
+    "Bar oysters, six"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    20,
+    30
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "그리니치빌리지",
+    "Greenwich Village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그리니치빌리지 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Greenwich Village price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-084",
+   "c": "dining",
+   "n": [
+    "오이스터 바 3개",
+    "Oyster bar, three"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "그랜드센트럴",
+    "Grand Central"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그랜드센트럴 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Grand Central price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-099",
+   "c": "dining",
+   "n": [
+    "와인바 1잔",
+    "Wine bar glass"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "웨스트빌리지",
+    "West Village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "웨스트빌리지 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "West Village price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-123",
+   "c": "dining",
+   "n": [
+    "그리스 치킨 플레이트",
+    "Greek chicken plate"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "퀸스 아스토리아",
+    "Astoria"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "퀸스 아스토리아 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Astoria local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-081",
+   "c": "dining",
+   "n": [
+    "우동 1그릇",
+    "Udon"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    15,
+    22
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미드타운",
+    "Midtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미드타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Midtown local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-114",
+   "c": "dining",
+   "n": [
+    "코리아타운 순두부",
+    "Koreatown sundubu"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    15,
+    22
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "코리아타운",
+    "Koreatown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코리아타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Koreatown local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-098",
+   "c": "dining",
+   "n": [
+    "브루어리 비행",
+    "Brewery flight"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "브루클린",
+    "Brooklyn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브루클린 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Brooklyn price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-116",
+   "c": "dining",
+   "n": [
+    "공항 푸드코트",
+    "Airport food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "JFK·LGA",
+    "JFK / LGA"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "JFK·LGA 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "JFK / LGA dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-118",
+   "c": "dining",
+   "n": [
+    "타임아웃 마켓",
+    "Time Out Market dish"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "브루클린 덤보",
+    "DUMBO, Brooklyn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브루클린 덤보 시세. 무게를 재기 전에 값을 정하세요.",
+    "DUMBO, Brooklyn price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-122",
+   "c": "dining",
+   "n": [
+    "퀸스 인도 커리",
+    "Queens Indian curry"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "퀸스 잭슨하이츠",
+    "Jackson Heights"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "퀸스 잭슨하이츠 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Jackson Heights local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-131",
+   "c": "dining",
+   "n": [
+    "브롱크스 푸에르토리코 플레이트",
+    "Bronx Puerto Rican plate"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "브롱크스",
+    "Bronx"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브롱크스 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Bronx local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-066",
+   "c": "dining",
+   "n": [
+    "로스 타코스 3개",
+    "Los Tacos, three"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    12,
+    18
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "첼시 마켓",
+    "Chelsea Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "첼시 마켓 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Chelsea Market; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-067",
+   "c": "dining",
+   "n": [
+    "부리토 1개",
+    "Burrito"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    12,
+    18
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "이스트빌리지",
+    "East Village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "이스트빌리지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "East Village local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-069",
+   "c": "dining",
+   "n": [
+    "마초볼 수프",
+    "Matzo ball soup"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    12,
+    18
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "로어이스트사이드",
+    "Lower East Side"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로어이스트사이드 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Lower East Side local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-078",
+   "c": "dining",
+   "n": [
+    "국수 한 그릇",
+    "Noodle soup bowl"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    12,
+    18
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "차이나타운",
+    "Chinatown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "차이나타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Chinatown local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-079",
+   "c": "dining",
+   "n": [
+    "베트남 쌀국수",
+    "Vietnamese pho"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    12,
+    18
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "이스트빌리지",
+    "East Village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "이스트빌리지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "East Village local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-088",
+   "c": "dining",
+   "n": [
+    "셰이크쉑 버거",
+    "Shake Shack burger"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    12,
+    18
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "매디슨 스퀘어 파크",
+    "Madison Square Park"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "매디슨 스퀘어 파크 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Madison Square Park posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-089",
+   "c": "dining",
+   "n": [
+    "파이브 가이즈 버거",
+    "Five Guys burger"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    12,
+    18
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미드타운",
+    "Midtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미드타운 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Midtown posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-117",
+   "c": "dining",
+   "n": [
+    "첼시 마켓 푸드",
+    "Chelsea Market food"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    10,
+    18
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "첼시 마켓",
+    "Chelsea Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "첼시 마켓 시세. 무게를 재기 전에 값을 정하세요.",
+    "Chelsea Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-234",
+   "c": "dining",
+   "n": [
+    "뉴욕 마카롱 6개",
+    "Macarons, six"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    12,
+    18
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "소호",
+    "SoHo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "소호 기준. 테이크아웃이 10~20% 쌉니다.",
+    "SoHo price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-080",
+   "c": "dining",
+   "n": [
+    "반미 1개",
+    "Banh mi"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    10,
+    16
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "차이나타운",
+    "Chinatown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "차이나타운 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Chinatown; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-085",
+   "c": "dining",
+   "n": [
+    "클램 차우더",
+    "Clam chowder"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    10,
+    16
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "첼시 마켓",
+    "Chelsea Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "첼시 마켓 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Chelsea Market local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-068",
+   "c": "dining",
+   "n": [
+    "타코 3개",
+    "Tacos, three"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    10,
+    15
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "퀸스 잭슨하이츠",
+    "Jackson Heights"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "퀸스 잭슨하이츠 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Jackson Heights; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 20.25,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-073",
+   "c": "dining",
+   "n": [
+    "프로즌 핫초코",
+    "Frozen hot chocolate"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    10,
+    15
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "어퍼이스트사이드",
+    "Upper East Side"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "어퍼이스트사이드 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Upper East Side price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 20.25,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-074",
+   "c": "dining",
+   "n": [
+    "주니어스 치즈케이크",
+    "Junior's cheesecake"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    10,
+    15
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "브루클린",
+    "Brooklyn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브루클린 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Brooklyn price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 20.25,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-092",
+   "c": "dining",
+   "n": [
+    "너츠 포 너츠",
+    "Nuts 4 Nuts bag"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미드타운",
+    "Midtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미드타운 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Midtown; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 20.25,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-109",
+   "c": "dining",
+   "n": [
+    "퀸스 플러싱 국수",
+    "Flushing noodle bowl"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    10,
+    15
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "퀸스 플러싱",
+    "Flushing"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "퀸스 플러싱 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Flushing local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 20.25,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-075",
+   "c": "dining",
+   "n": [
+    "브루클린 블랙아웃 케이크",
+    "Brooklyn blackout cake"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    10,
+    14
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "브루클린",
+    "Brooklyn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브루클린 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Brooklyn price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-093",
+   "c": "dining",
+   "n": [
+    "할랄 플래터 마트",
+    "Halal platter at a cart"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    10,
+    14
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미드타운",
+    "Midtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미드타운 시세. 무게를 재기 전에 값을 정하세요.",
+    "Midtown price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-110",
+   "c": "dining",
+   "n": [
+    "잭슨하이츠 타코",
+    "Jackson Heights tacos"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    9,
+    14
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "퀸스 잭슨하이츠",
+    "Jackson Heights"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "퀸스 잭슨하이츠 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Jackson Heights; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-105",
+   "c": "dining",
+   "n": [
+    "보데가 샌드위치",
+    "Bodega sandwich"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "브루클린 보데가",
+    "Brooklyn bodegas"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브루클린 보데가 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Brooklyn bodegas posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-107",
+   "c": "dining",
+   "n": [
+    "피자 2조각+음료",
+    "Two slices and a soda"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "브루클린",
+    "Brooklyn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브루클린 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Brooklyn; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-129",
+   "c": "dining",
+   "n": [
+    "코리아타운 김밥",
+    "Koreatown gimbap"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "코리아타운",
+    "Koreatown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코리아타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Koreatown local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-237",
+   "c": "dining",
+   "n": [
+    "뉴욕 피자 슬라이스 2조각",
+    "Two pizza slices"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    7,
+    11
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미드타운",
+    "Midtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미드타운 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Midtown; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 14.85,
+   "rip": 22.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-070",
+   "c": "dining",
+   "n": [
+    "바브카 1조각",
+    "Babka slice"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "로어이스트사이드",
+    "Lower East Side"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로어이스트사이드 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Lower East Side price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-104",
+   "c": "dining",
+   "n": [
+    "셰이크쉑 셰이크",
+    "Shake Shack shake"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    7,
+    10
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "셰이크쉑",
+    "Shake Shack"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "셰이크쉑 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Shake Shack posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-121",
+   "c": "dining",
+   "n": [
+    "윌리엄스버그 베이커리",
+    "Williamsburg bakery"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "브루클린 윌리엄스버그",
+    "Williamsburg"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브루클린 윌리엄스버그 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Williamsburg price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-128",
+   "c": "dining",
+   "n": [
+    "차이나타운 만두 6개 마트",
+    "Chinatown dumplings, six"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "차이나타운",
+    "Chinatown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "차이나타운 시세. 무게를 재기 전에 값을 정하세요.",
+    "Chinatown price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-236",
+   "c": "dining",
+   "n": [
+    "뉴욕 크로플",
+    "Croissant waffle"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "브루클린",
+    "Brooklyn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브루클린 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Brooklyn price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-238",
+   "c": "dining",
+   "n": [
+    "뉴욕 도넛 2개",
+    "Two donuts"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "브루클린",
+    "Brooklyn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브루클린 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Brooklyn price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-101",
+   "c": "dining",
+   "n": [
+    "블루보틀 커피",
+    "Blue Bottle coffee"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    6,
+    9
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "블루보틀",
+    "Blue Bottle"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "블루보틀 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Blue Bottle price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 12.15,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-120",
+   "c": "dining",
+   "n": [
+    "소호 카페 라떼",
+    "SoHo cafe latte"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    6,
+    9
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "소호",
+    "SoHo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "소호 기준. 테이크아웃이 10~20% 쌉니다.",
+    "SoHo price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 12.15,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-239",
+   "c": "dining",
+   "n": [
+    "뉴욕 푸딩 디저트",
+    "New York pudding dessert"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "웨스트빌리지",
+    "West Village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "웨스트빌리지 기준. 테이크아웃이 10~20% 쌉니다.",
+    "West Village price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 12.15,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-071",
+   "c": "dining",
+   "n": [
+    "할바 200g",
+    "Halva, 200 g"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    5,
+    8
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "로어이스트사이드",
+    "Lower East Side"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로어이스트사이드 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Lower East Side price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-091",
+   "c": "dining",
+   "n": [
+    "푸드카트 소시지",
+    "Street cart sausage"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    5,
+    8
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미드타운",
+    "Midtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미드타운 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Midtown; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-064",
+   "c": "dining",
+   "n": [
+    "프린스 스트리트 피자",
+    "Prince Street pizza"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    5,
+    7
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "소호",
+    "SoHo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "소호 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At SoHo; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.45,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-100",
+   "c": "dining",
+   "n": [
+    "스타벅스 뉴욕 아메리카노",
+    "Starbucks New York americano"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    5,
+    7
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "스타벅스",
+    "Starbucks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스타벅스 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Starbucks posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 9.45,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-130",
+   "c": "dining",
+   "n": [
+    "할렘 커피",
+    "Harlem coffee"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "할렘",
+    "Harlem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "할렘 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Harlem price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 9.45,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-235",
+   "c": "dining",
+   "n": [
+    "뉴욕 치즈 푸딩",
+    "Cheese pudding cup"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "이스트빌리지",
+    "East Village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "이스트빌리지 기준. 테이크아웃이 10~20% 쌉니다.",
+    "East Village price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 9.45,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-063",
+   "c": "dining",
+   "n": [
+    "조스 피자 조각",
+    "Joe's pizza slice"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "그리니치빌리지",
+    "Greenwich Village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그리니치빌리지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Greenwich Village; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-072",
+   "c": "dining",
+   "n": [
+    "에그크림",
+    "Egg cream"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "이스트빌리지",
+    "East Village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "이스트빌리지 기준. 테이크아웃이 10~20% 쌉니다.",
+    "East Village price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-124",
+   "c": "dining",
+   "n": [
+    "브루클린 타코",
+    "Brooklyn tacos"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "브루클린 부시윅",
+    "Bushwick"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브루클린 부시윅 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Bushwick; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-125",
+   "c": "dining",
+   "n": [
+    "첼시 피자 조각",
+    "Chelsea pizza slice"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "첼시",
+    "Chelsea"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "첼시 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Chelsea; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-126",
+   "c": "dining",
+   "n": [
+    "웨스트빌리지 쿠키",
+    "West Village cookie"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "웨스트빌리지",
+    "West Village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "웨스트빌리지 기준. 테이크아웃이 10~20% 쌉니다.",
+    "West Village price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-127",
+   "c": "dining",
+   "n": [
+    "리틀이탈리 카놀리 마트",
+    "Little Italy cannoli at a bakery"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "리틀이탈리",
+    "Little Italy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리틀이탈리 시세. 무게를 재기 전에 값을 정하세요.",
+    "Little Italy price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-102",
+   "c": "dining",
+   "n": [
+    "던킨 도넛",
+    "Dunkin donut"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "던킨",
+    "Dunkin"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "던킨 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Dunkin posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.75,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-103",
+   "c": "dining",
+   "n": [
+    "크리스피 크림 도넛",
+    "Krispy Kreme donut"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "크리스피 크림",
+    "Krispy Kreme"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "크리스피 크림 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Krispy Kreme posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.75,
+   "rip": 10.0,
+   "fixed": 0
   },
   {
    "id": "nyc-pizza",
@@ -2471,6 +6251,1266 @@
    "ph": []
   },
   {
+   "id": "new-york-v9-198",
+   "c": "gift",
+   "n": [
+    "모마 디자인 오브제",
+    "MoMA design object"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    20,
+    60
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "MoMA 디자인숍",
+    "MoMA Design Store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "MoMA 디자인숍 판매가. 공항 면세점은 1.3~2배입니다.",
+    "MoMA Design Store shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-217",
+   "c": "gift",
+   "n": [
+    "그래피티 아트 프린트",
+    "Graffiti art print"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    25,
+    60
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "브루클린 부시윅",
+    "Bushwick"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브루클린 부시윅 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Bushwick shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-216",
+   "c": "gift",
+   "n": [
+    "재즈 LP",
+    "Jazz LP record"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "빌리지 레코드숍",
+    "Village record shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빌리지 레코드숍 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Village record shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-207",
+   "c": "gift",
+   "n": [
+    "뉴욕 와인 1병 선물",
+    "New York wine gift"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "와인숍",
+    "wine shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "와인숍 가격. 선물 포장은 5~10% 추가됩니다.",
+    "wine shop price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-209",
+   "c": "gift",
+   "n": [
+    "뉴욕 야구 모자",
+    "NYC baseball cap"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "스포츠숍",
+    "sports shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스포츠숍 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "sports shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-222",
+   "c": "gift",
+   "n": [
+    "뉴욕 피자 도구 세트",
+    "NYC pizza tool set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "주방용품점",
+    "kitchen shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "주방용품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "kitchen shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-277",
+   "c": "gift",
+   "n": [
+    "뉴욕 LP 2",
+    "New York LP record"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "빌리지 레코드숍",
+    "Village record shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빌리지 레코드숍 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Village record shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-195",
+   "c": "gift",
+   "n": [
+    "뉴욕 지하철 표지판 미니어처",
+    "NYC subway sign miniature"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15,
+    35
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "타임스스퀘어 기념품점",
+    "Times Square shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타임스스퀘어 기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Times Square shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-215",
+   "c": "gift",
+   "n": [
+    "뉴욕 스노우볼",
+    "NYC snow globe"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15,
+    35
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "기념품점",
+    "souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "souvenir shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-269",
+   "c": "gift",
+   "n": [
+    "뉴욕 브루클린 티셔츠",
+    "Brooklyn T-shirt"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    18,
+    35
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "브루클린 상점",
+    "Brooklyn shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브루클린 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Brooklyn shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-276",
+   "c": "gift",
+   "n": [
+    "뉴욕 요리책",
+    "New York cookbook"
+   ],
+   "s": [
+    "1권",
+    "each"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1권",
+    "each"
+   ],
+   "tp": [
+    "서점",
+    "bookshops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "서점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "bookshops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-208",
+   "c": "gift",
+   "n": [
+    "뉴욕 티셔츠 마트",
+    "NYC T-shirt"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "타임스스퀘어 기념품점",
+    "Times Square shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타임스스퀘어 기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Times Square shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-214",
+   "c": "gift",
+   "n": [
+    "뉴욕 우산",
+    "NYC umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "기념품점",
+    "souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "souvenir shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-218",
+   "c": "gift",
+   "n": [
+    "뉴욕 미술관 토트백",
+    "Museum tote bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "미술관 숍",
+    "museum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미술관 숍 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "museum shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-271",
+   "c": "gift",
+   "n": [
+    "뉴욕 재즈 포스터",
+    "Jazz poster"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "할렘 상점",
+    "Harlem shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "할렘 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Harlem shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-194",
+   "c": "gift",
+   "n": [
+    "브루클린 브리지 포스터",
+    "Brooklyn Bridge poster"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    10,
+    25
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "브루클린",
+    "Brooklyn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브루클린 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Brooklyn shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-270",
+   "c": "gift",
+   "n": [
+    "뉴욕 지하철 지도 포스터",
+    "Subway map poster"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    12,
+    25
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "미술관숍",
+    "museum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미술관숍 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "museum shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-206",
+   "c": "gift",
+   "n": [
+    "브루클린 크래프트 맥주 4캔",
+    "Brooklyn craft beer, 4 cans"
+   ],
+   "s": [
+    "4캔",
+    "4 cans"
+   ],
+   "f": [
+    14,
+    22
+   ],
+   "tg": [
+    "4캔",
+    "4 cans"
+   ],
+   "tp": [
+    "브루클린 브루어리",
+    "Brooklyn brewery"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브루클린 브루어리 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Brooklyn brewery price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-220",
+   "c": "gift",
+   "n": [
+    "뉴욕 메이플 시럽 1병",
+    "New York maple syrup"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    12,
+    22
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "그린마켓",
+    "greenmarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그린마켓 판매가. 공항 면세점은 1.3~2배입니다.",
+    "greenmarket shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-273",
+   "c": "gift",
+   "n": [
+    "뉴욕 도넛 머그",
+    "Donut mug"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12,
+    22
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "기념품점",
+    "souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "souvenir shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-275",
+   "c": "gift",
+   "n": [
+    "뉴욕 소방차 미니어처",
+    "Fire truck model"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12,
+    22
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "기념품점",
+    "souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기념품점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "souvenir shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-196",
+   "c": "gift",
+   "n": [
+    "뉴욕 택시 장난감",
+    "NYC taxi toy"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "타임스스퀘어 기념품점",
+    "Times Square shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타임스스퀘어 기념품점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Times Square shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-197",
+   "c": "gift",
+   "n": [
+    "자유의 여신상 미니어처",
+    "Statue of Liberty figurine"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    20
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "배터리 파크 상점",
+    "Battery Park shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "배터리 파크 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Battery Park shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-199",
+   "c": "gift",
+   "n": [
+    "메트 뮤지엄 엽서 세트",
+    "Met postcard set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "메트 뮤지엄숍",
+    "Met Museum shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메트 뮤지엄숍 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Met Museum shop price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-203",
+   "c": "gift",
+   "n": [
+    "바브카 1개 선물",
+    "Babka to take home"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "로어이스트사이드",
+    "Lower East Side"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로어이스트사이드 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Lower East Side price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-213",
+   "c": "gift",
+   "n": [
+    "뉴욕 에코백 마트",
+    "NYC tote bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "기념품점",
+    "souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기념품점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "souvenir shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-221",
+   "c": "gift",
+   "n": [
+    "브루클린 초콜릿 바 3개",
+    "Brooklyn chocolate bars, 3"
+   ],
+   "s": [
+    "3개",
+    "3 pcs"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "3개",
+    "3 pcs"
+   ],
+   "tp": [
+    "브루클린 초콜릿숍",
+    "Brooklyn chocolate shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브루클린 초콜릿숍 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Brooklyn chocolate shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-274",
+   "c": "gift",
+   "n": [
+    "뉴욕 택시 미니어처",
+    "Taxi model"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "기념품점",
+    "souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기념품점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "souvenir shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-201",
+   "c": "gift",
+   "n": [
+    "뉴욕 초콜릿 200g 선물",
+    "NYC chocolate, 200 g"
+   ],
+   "s": [
+    "200g",
+    "200 g"
+   ],
+   "f": [
+    10,
+    18
+   ],
+   "tg": [
+    "200g",
+    "200 g"
+   ],
+   "tp": [
+    "초콜릿숍",
+    "chocolate shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "초콜릿숍 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "chocolate shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-219",
+   "c": "gift",
+   "n": [
+    "뉴욕 꿀 1병",
+    "New York honey jar"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    10,
+    18
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "그린마켓",
+    "greenmarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그린마켓 가격. 선물 포장은 5~10% 추가됩니다.",
+    "greenmarket price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-193",
+   "c": "gift",
+   "n": [
+    "아이 러브 NY 머그컵",
+    "I Love NY mug"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "타임스스퀘어 기념품점",
+    "Times Square souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타임스스퀘어 기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Times Square souvenir shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 20.25,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-205",
+   "c": "gift",
+   "n": [
+    "뉴욕 베이글 믹스",
+    "Bagel mix"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "베이글숍",
+    "bagel shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "베이글숍 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "bagel shop price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 20.25,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-272",
+   "c": "gift",
+   "n": [
+    "뉴욕 그래피티 엽서",
+    "Graffiti postcards"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "브루클린 상점",
+    "Brooklyn shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "브루클린 상점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Brooklyn shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 20.25,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-204",
+   "c": "gift",
+   "n": [
+    "뉴욕 델리 머스터드",
+    "NY deli mustard"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    6,
+    12
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "델리",
+    "delis"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "델리 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "delis price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-211",
+   "c": "gift",
+   "n": [
+    "뉴욕 엽서 10장 마트",
+    "NYC postcards, 10"
+   ],
+   "s": [
+    "10장",
+    "10 sheets"
+   ],
+   "f": [
+    6,
+    12
+   ],
+   "tg": [
+    "10장",
+    "10 sheets"
+   ],
+   "tp": [
+    "기념품점",
+    "souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "souvenir shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
    "id": "new-york-tshirt",
    "c": "gift",
    "ic": "gift",
@@ -2949,6 +7989,1806 @@
     "Museum shops and neighbourhood pharmacies are 30% under souvenir stores."
    ],
    "ph": []
+  },
+  {
+   "id": "new-york-v9-229",
+   "c": "ticket",
+   "n": [
+    "뉴욕 사진 촬영",
+    "New York photo shoot"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "브루클린·센트럴파크",
+    "Brooklyn / Central Park"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 200달러, 원본 40장. 일출 브루클린이 가장 좋습니다.",
+    "Posted gate price at Brooklyn / Central Park; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-033",
+   "c": "ticket",
+   "n": [
+    "닉스 농구",
+    "Knicks game seat"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    80,
+    300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "매디슨 스퀘어 가든",
+    "Madison Square Garden"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "80달러부터, 코트사이드 300달러 이상입니다.",
+    "Posted gate price at Madison Square Garden; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-034",
+   "c": "ticket",
+   "n": [
+    "레인저스 하키",
+    "Rangers game seat"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    90,
+    300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "매디슨 스퀘어 가든",
+    "Madison Square Garden"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90달러부터, 10~4월 시즌입니다.",
+    "Posted gate price at Madison Square Garden; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-035",
+   "c": "ticket",
+   "n": [
+    "MSG 콘서트",
+    "MSG concert seat"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    80,
+    300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "매디슨 스퀘어 가든",
+    "Madison Square Garden"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "80달러부터, 인기 공연은 300달러 이상입니다.",
+    "Posted gate price at Madison Square Garden; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-228",
+   "c": "ticket",
+   "n": [
+    "뉴욕 스파 90분",
+    "New York spa, 90 min"
+   ],
+   "s": [
+    "90분",
+    "90 min"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "90분",
+    "90 min"
+   ],
+   "tp": [
+    "첼시·미드타운",
+    "Chelsea / Midtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90분 150달러, 사우나 포함. 예약이 필요합니다.",
+    "Posted gate price at Chelsea / Midtown; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-032",
+   "c": "ticket",
+   "n": [
+    "메츠 경기",
+    "Mets game seat"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    150
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "시티필드",
+    "Citi Field"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "외야 30달러부터, 내야 150달러. 주말 경기가 비쌉니다.",
+    "Posted gate price at Citi Field; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-040",
+   "c": "ticket",
+   "n": [
+    "링컨센터 공연",
+    "Lincoln Center performance"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    150
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "링컨센터",
+    "Lincoln Center"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40달러부터, 오케스트라석 150달러. 당일 할인 부스가 있습니다.",
+    "Posted gate price at Lincoln Center; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-043",
+   "c": "ticket",
+   "n": [
+    "뉴욕 필하모닉",
+    "New York Philharmonic"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    150
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "링컨센터",
+    "Lincoln Center"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40달러부터, 연습 공개는 20달러입니다.",
+    "Posted gate price at Lincoln Center; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-056",
+   "c": "ticket",
+   "n": [
+    "사진 투어",
+    "Photo walk"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    80,
+    150
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "브루클린·첼시",
+    "Brooklyn / Chelsea"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 80달러, 보정본 20장. 일출 브루클린 브리지가 최고입니다.",
+    "Posted gate price at Brooklyn / Chelsea; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-057",
+   "c": "ticket",
+   "n": [
+    "쿠킹 클래스",
+    "Cooking class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "첼시·브루클린",
+    "Chelsea / Brooklyn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 90달러, 재료 포함. 2인부터 예약됩니다.",
+    "Posted gate price at Chelsea / Brooklyn; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-041",
+   "c": "ticket",
+   "n": [
+    "라디오시티 쇼",
+    "Radio City show"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    50,
+    120
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "록펠러센터",
+    "Rockefeller Center"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "50~120달러, 90분. 크리스마스 시즌은 2배입니다.",
+    "Posted gate price at Rockefeller Center; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-045",
+   "c": "ticket",
+   "n": [
+    "발마사지 60분",
+    "Foot massage, 60 min"
+   ],
+   "s": [
+    "60분",
+    "60 min"
+   ],
+   "f": [
+    70,
+    120
+   ],
+   "tg": [
+    "60분",
+    "60 min"
+   ],
+   "tp": [
+    "차이나타운·플러싱",
+    "Chinatown / Flushing"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "60분 70달러부터. 차이나타운이 가장 쌉니다.",
+    "Posted gate price at Chinatown / Flushing; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-028",
+   "c": "ticket",
+   "n": [
+    "센트럴파크 마차",
+    "Central Park carriage ride"
+   ],
+   "s": [
+    "1대",
+    "per carriage"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1대",
+    "per carriage"
+   ],
+   "tp": [
+    "센트럴파크 남쪽",
+    "south Central Park"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "20분 60달러, 45분 100달러. 요금은 타기 전에 정하세요.",
+    "Posted gate price at south Central Park; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-231",
+   "c": "ticket",
+   "n": [
+    "아트 클래스 2시간",
+    "Art class, 2 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "첼시·브루클린",
+    "Chelsea / Brooklyn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 60달러, 재료 포함. 2인부터 예약됩니다.",
+    "Posted gate price at Chelsea / Brooklyn; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-233",
+   "c": "ticket",
+   "n": [
+    "재즈 레슨 1시간",
+    "Jazz lesson, 1 hour"
+   ],
+   "s": [
+    "1시간",
+    "1 hour"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1시간",
+    "1 hour"
+   ],
+   "tp": [
+    "그리니치빌리지",
+    "Greenwich Village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 60달러, 1:1 기준. 악기는 지참해야 합니다.",
+    "Posted gate price at Greenwich Village; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-036",
+   "c": "ticket",
+   "n": [
+    "오프브로드웨이",
+    "Off-Broadway show"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    80
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "극장가",
+    "Theatre District"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40~80달러, 당일 티켓이 30% 쌉니다.",
+    "Posted gate price at Theatre District; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-042",
+   "c": "ticket",
+   "n": [
+    "아폴로 극장 쇼",
+    "Apollo Theater show"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    80
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "할렘",
+    "Harlem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40달러부터, 아마추어 나이트가 유명합니다.",
+    "Posted gate price at Harlem; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-054",
+   "c": "ticket",
+   "n": [
+    "자전거 투어",
+    "Bicycle tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "브루클린 브리지",
+    "Brooklyn Bridge"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 50달러, 자전거·헬멧 포함. 다리 위는 사진이 좋습니다.",
+    "Posted gate price at Brooklyn Bridge; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-038",
+   "c": "ticket",
+   "n": [
+    "블루노트 재즈",
+    "Blue Note jazz set"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "그리니치빌리지",
+    "Greenwich Village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40~70달러, 1드링크 미니멈. 예약이 필수입니다.",
+    "Posted gate price at Greenwich Village; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-046",
+   "c": "ticket",
+   "n": [
+    "네일 1회",
+    "Manicure"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "이스트빌리지·첼시",
+    "East Village / Chelsea"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40달러부터, 젤은 70달러입니다.",
+    "Posted gate price at East Village / Chelsea; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-047",
+   "c": "ticket",
+   "n": [
+    "이발",
+    "Haircut"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "이스트빌리지·브루클린",
+    "East Village / Brooklyn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40~70달러, 팁 20% 별도입니다.",
+    "Posted gate price at East Village / Brooklyn; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-048",
+   "c": "ticket",
+   "n": [
+    "사우나 1회",
+    "Sauna session"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "브루클린·이스트빌리지",
+    "Brooklyn / East Village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 40달러, 수건 대여 5달러입니다.",
+    "Posted gate price at Brooklyn / East Village; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-053",
+   "c": "ticket",
+   "n": [
+    "공항 라운지",
+    "Airport lounge"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    50,
+    70
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "JFK 4터미널",
+    "JFK T4"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "50~70달러, 3시간. 카드 무료 라운지를 먼저 확인하세요.",
+    "Posted gate price at JFK T4; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-059",
+   "c": "ticket",
+   "n": [
+    "짐 배송 호텔→공항",
+    "Luggage delivery hotel → airport"
+   ],
+   "s": [
+    "1개",
+    "per bag"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1개",
+    "per bag"
+   ],
+   "tp": [
+    "호텔 프런트",
+    "hotel front desk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1개 40달러부터, 전날 접수. 당일 도착은 오전 마감입니다.",
+    "Posted gate price at hotel front desk; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-058",
+   "c": "ticket",
+   "n": [
+    "브로드웨이 백스테이지",
+    "Broadway backstage tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "극장가",
+    "Theatre District"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90분 40달러, 공연 없는 시간만 가능합니다.",
+    "Posted gate price at Theatre District; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-014",
+   "c": "ticket",
+   "n": [
+    "원 월드 전망대",
+    "One World Observatory"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    45,
+    55
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "45~55달러, 102층. 일몰 시간대는 10달러 더 비쌉니다.",
+    "Posted gate price at Downtown; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 74.25,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-031",
+   "c": "ticket",
+   "n": [
+    "코니아일랜드 루나파크",
+    "Coney Island Luna Park"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "브루클린 코니아일랜드",
+    "Coney Island"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30~50달러, 놀이기구 4~6회. 6~9월만 운영합니다.",
+    "Posted gate price at Coney Island; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-039",
+   "c": "ticket",
+   "n": [
+    "빌리지 뱅가드",
+    "Village Vanguard jazz"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "그리니치빌리지",
+    "Greenwich Village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30달러, 1드링크 미니멈. 현금만 받는 날이 있습니다.",
+    "Posted gate price at Greenwich Village; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-055",
+   "c": "ticket",
+   "n": [
+    "도보 투어",
+    "Walking tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "그리니치빌리지",
+    "Greenwich Village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 30달러, 무료 투어는 팁제입니다.",
+    "Posted gate price at Greenwich Village; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-050",
+   "c": "ticket",
+   "n": [
+    "실내 클라이밍",
+    "Indoor climbing"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    45
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "브루클린·퀸스",
+    "Brooklyn / Queens"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 30달러, 슈즈 대여 6달러입니다.",
+    "Posted gate price at Brooklyn / Queens; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-027",
+   "c": "ticket",
+   "n": [
+    "센트럴파크 자전거 1시간",
+    "Central Park bike, 1 hour"
+   ],
+   "s": [
+    "1시간",
+    "1 hour"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1시간",
+    "1 hour"
+   ],
+   "tp": [
+    "콜럼버스 서클",
+    "Columbus Circle"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 20달러부터, 2시간권이 40달러입니다.",
+    "Posted gate price at Columbus Circle; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-037",
+   "c": "ticket",
+   "n": [
+    "코미디 셀러",
+    "Comedy Cellar show"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "그리니치빌리지",
+    "Greenwich Village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "커버 20달러, 2음료 미니멈 15달러. 22시 공연이 가장 좋습니다.",
+    "Posted gate price at Greenwich Village; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-049",
+   "c": "ticket",
+   "n": [
+    "요가 클래스 1회",
+    "Yoga class, drop-in"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    35
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "빌리지·브루클린",
+    "Village / Brooklyn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 25달러, 매트 대여 3달러. 첫 수업 무료인 곳도 있습니다.",
+    "Posted gate price at Village / Brooklyn; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-230",
+   "c": "ticket",
+   "n": [
+    "노래방 2시간",
+    "Karaoke room, 2 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "코리아타운",
+    "Koreatown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 20달러, 4인실 기준입니다.",
+    "Posted gate price at Koreatown; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-232",
+   "c": "ticket",
+   "n": [
+    " 타이치 클래스 1회",
+    "Tai chi class, drop-in"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "센트럴파크",
+    "Central Park"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 20달러, 야외 수업. 우천 시 취소됩니다.",
+    "Posted gate price at Central Park; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-016",
+   "c": "ticket",
+   "n": [
+    "프릭 컬렉션",
+    "Frick Collection"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    30
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "어퍼이스트사이드",
+    "Upper East Side"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30달러, 1시간 반. 일요일 오전이 한산합니다.",
+    "Posted gate price at Upper East Side; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 1
+  },
+  {
+   "id": "new-york-v9-018",
+   "c": "ticket",
+   "n": [
+    "테니먼트 박물관",
+    "Tenement Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    30
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "로어이스트사이드",
+    "Lower East Side"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30달러, 가이드 투어만 입장. 예약이 필수입니다.",
+    "Posted gate price at Lower East Side; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 1
+  },
+  {
+   "id": "new-york-v9-024",
+   "c": "ticket",
+   "n": [
+    "자유의 여신상 크라운",
+    "Statue of Liberty crown"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    30
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "배터리 파크",
+    "Battery Park"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "페리+크라운 25달러. 크라운은 3개월 전에 팔립니다.",
+    "Posted gate price at Battery Park; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-015",
+   "c": "ticket",
+   "n": [
+    "브루클린 박물관",
+    "Brooklyn Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "브루클린",
+    "Brooklyn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "25달러, 2시간. 첫째 주 토요일은 무료입니다.",
+    "Posted gate price at Brooklyn; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 1
+  },
+  {
+   "id": "new-york-v9-017",
+   "c": "ticket",
+   "n": [
+    "노이에 갤러리",
+    "Neue Galerie"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "어퍼이스트사이드",
+    "Upper East Side"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "25달러, 1시간. 클림트 작품이 있습니다.",
+    "Posted gate price at Upper East Side; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 1
+  },
+  {
+   "id": "new-york-v9-020",
+   "c": "ticket",
+   "n": [
+    "모건 도서관",
+    "Morgan Library"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "미드타운",
+    "Midtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "25달러, 1시간. 금요일 저녁은 무료인 날이 있습니다.",
+    "Posted gate price at Midtown; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 1
+  },
+  {
+   "id": "new-york-v9-025",
+   "c": "ticket",
+   "n": [
+    "엘리스 아일랜드",
+    "Ellis Island"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "배터리 파크",
+    "Battery Park"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "25달러, 페리 포함. 3시간이면 다 봅니다.",
+    "Posted gate price at Battery Park; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 1
+  },
+  {
+   "id": "new-york-v9-030",
+   "c": "ticket",
+   "n": [
+    "브롱크스 동물원",
+    "Bronx Zoo"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "브롱크스",
+    "Bronx"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "25달러, 하루. 수요일은 기부금 입장입니다.",
+    "Posted gate price at Bronx; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 1
+  },
+  {
+   "id": "new-york-v9-052",
+   "c": "ticket",
+   "n": [
+    "영화관 1회",
+    "Cinema ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    18,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "미드타운·브루클린",
+    "Midtown / Brooklyn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "18~25달러, 화요일 할인이 있습니다.",
+    "Posted gate price at Midtown / Brooklyn; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-029",
+   "c": "ticket",
+   "n": [
+    "센트럴파크 동물원",
+    "Central Park Zoo"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    20,
+    20
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "센트럴파크",
+    "Central Park"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "20달러, 1시간 반. 아이와 가기 좋습니다.",
+    "Posted gate price at Central Park; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 1
+  },
+  {
+   "id": "new-york-v9-051",
+   "c": "ticket",
+   "n": [
+    "볼링 1게임",
+    "Bowling, one game"
+   ],
+   "s": [
+    "1게임",
+    "one game"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1게임",
+    "one game"
+   ],
+   "tp": [
+    "브루클린·미드타운",
+    "Brooklyn / Midtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1게임 10달러, 신발 5달러입니다.",
+    "Posted gate price at Brooklyn / Midtown; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-021",
+   "c": "ticket",
+   "n": [
+    "스튜디오 뮤지엄",
+    "Studio Museum in Harlem"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    15
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "할렘",
+    "Harlem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "15달러, 1시간. 일요일은 무료입니다.",
+    "Posted gate price at Harlem; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 20.25,
+   "rip": 30.0,
+   "fixed": 1
+  },
+  {
+   "id": "new-york-v9-023",
+   "c": "ticket",
+   "n": [
+    "노구치 박물관",
+    "Noguchi Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    12,
+    12
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "퀸스 롱아일랜드시티",
+    "Long Island City"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "12달러, 1시간. 정원이 조용합니다.",
+    "Posted gate price at Long Island City; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 1
+  },
+  {
+   "id": "new-york-v9-019",
+   "c": "ticket",
+   "n": [
+    "트랜짓 박물관",
+    "Transit Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    10,
+    10
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "브루클린",
+    "Brooklyn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10달러, 1시간 반. 옛 지하철 차량이 전시됩니다.",
+    "Posted gate price at Brooklyn; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 1
+  },
+  {
+   "id": "new-york-v9-026",
+   "c": "ticket",
+   "n": [
+    "거버너스 아일랜드 페리",
+    "Governors Island ferry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    5,
+    5
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "배터리·브루클린",
+    "Battery / Brooklyn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5달러, 오전 11시 전은 무료입니다. 자전거 대여 20달러.",
+    "Posted gate price at Battery / Brooklyn; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 6.75,
+   "rip": 10.0,
+   "fixed": 1
   },
   {
    "id": "nyc-broadway",
@@ -3782,6 +10622,2310 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "new-york-v9-173",
+   "c": "mart",
+   "n": [
+    "버번 750ml",
+    "Bourbon, 750 ml"
+   ],
+   "s": [
+    "750ml",
+    "750 ml"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "tg": [
+    "750ml",
+    "750 ml"
+   ],
+   "tp": [
+    "리커스토어",
+    "liquor store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리커스토어 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "liquor store price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-187",
+   "c": "mart",
+   "n": [
+    "보조배터리",
+    "Power bank"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가",
+    "electronics shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "electronics shops shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-258",
+   "c": "mart",
+   "n": [
+    "뉴욕 커피 원두 1kg",
+    "Coffee beans, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    15,
+    28
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 37.8,
+   "rip": 56.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-172",
+   "c": "mart",
+   "n": [
+    "미국 와인 750ml",
+    "American wine, 750 ml"
+   ],
+   "s": [
+    "750ml",
+    "750 ml"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "750ml",
+    "750 ml"
+   ],
+   "tp": [
+    "마트·와인숍",
+    "supermarket / wine shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·와인숍 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket / wine shop shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-186",
+   "c": "mart",
+   "n": [
+    "접이식 우산",
+    "Folding umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점·드러그스토어",
+    "convenience store / drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·드러그스토어 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "convenience store / drugstore shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 20.25,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-189",
+   "c": "mart",
+   "n": [
+    "메트로 카드 지갑",
+    "Card holder"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "잡화점",
+    "household shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "잡화점 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "household shops price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 20.25,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-264",
+   "c": "mart",
+   "n": [
+    "뉴욕 휴지 12롤",
+    "Toilet paper, 12 rolls"
+   ],
+   "s": [
+    "12롤",
+    "12 rolls"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "12롤",
+    "12 rolls"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 20.25,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-267",
+   "c": "mart",
+   "n": [
+    "뉴욕 수건 2장",
+    "Towels, 2"
+   ],
+   "s": [
+    "2장",
+    "2 pcs"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "2장",
+    "2 pcs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 20.25,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-171",
+   "c": "mart",
+   "n": [
+    "캔맥주 6캔",
+    "Canned beer, 6"
+   ],
+   "s": [
+    "6캔",
+    "6 cans"
+   ],
+   "f": [
+    9,
+    14
+   ],
+   "tg": [
+    "6캔",
+    "6 cans"
+   ],
+   "tp": [
+    "마트·보데가",
+    "supermarket / bodega"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·보데가 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket / bodega price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-247",
+   "c": "mart",
+   "n": [
+    "뉴욕 소고기 500g",
+    "Beef pack, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    8,
+    14
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-265",
+   "c": "mart",
+   "n": [
+    "뉴욕 세제 2L",
+    "Laundry detergent, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    8,
+    14
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-248",
+   "c": "mart",
+   "n": [
+    "뉴욕 연어 300g",
+    "Salmon fillet, 300 g"
+   ],
+   "s": [
+    "300g",
+    "300 g"
+   ],
+   "f": [
+    8,
+    13
+   ],
+   "tg": [
+    "300g",
+    "300 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 17.55,
+   "rip": 26.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-188",
+   "c": "mart",
+   "n": [
+    "수건 1장",
+    "Towel"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    6,
+    12
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-262",
+   "c": "mart",
+   "n": [
+    "뉴욕 샴푸 1병",
+    "Shampoo bottle"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    6,
+    12
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "drugstore price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-268",
+   "c": "mart",
+   "n": [
+    "뉴욕 수면 안대",
+    "Sleep mask"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    6,
+    12
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "drugstore price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-182",
+   "c": "mart",
+   "n": [
+    "샴푸 1병",
+    "Shampoo"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "drugstore shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-245",
+   "c": "mart",
+   "n": [
+    "뉴욕 햄 300g",
+    "Deli ham, 300 g"
+   ],
+   "s": [
+    "300g",
+    "300 g"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "300g",
+    "300 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-246",
+   "c": "mart",
+   "n": [
+    "뉴욕 닭고기 1kg",
+    "Chicken, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-263",
+   "c": "mart",
+   "n": [
+    "뉴욕 치약 2개",
+    "Toothpaste, 2"
+   ],
+   "s": [
+    "2개",
+    "2 pcs"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "2개",
+    "2 pcs"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "drugstore shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-176",
+   "c": "mart",
+   "n": [
+    "꿀 1병",
+    "Honey, 1 jar"
+   ],
+   "s": [
+    "1병",
+    "per jar"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "1병",
+    "per jar"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 12.15,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-241",
+   "c": "mart",
+   "n": [
+    "뉴욕 계란 18알",
+    "Eggs, 18"
+   ],
+   "s": [
+    "18알",
+    "18 eggs"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "18알",
+    "18 eggs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 12.15,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-244",
+   "c": "mart",
+   "n": [
+    "뉴욕 치즈 400g",
+    "Cheddar block, 400 g"
+   ],
+   "s": [
+    "400g",
+    "400 g"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "400g",
+    "400 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 12.15,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-256",
+   "c": "mart",
+   "n": [
+    "뉴욕 피자 냉동",
+    "Frozen pizza box"
+   ],
+   "s": [
+    "1판",
+    "one"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "1판",
+    "one"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 12.15,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-162",
+   "c": "mart",
+   "n": [
+    "냉동 피자 1판",
+    "Frozen pizza"
+   ],
+   "s": [
+    "1판",
+    "one"
+   ],
+   "f": [
+    4,
+    8
+   ],
+   "tg": [
+    "1판",
+    "one"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-183",
+   "c": "mart",
+   "n": [
+    "비누 3개",
+    "Soap, 3 bars"
+   ],
+   "s": [
+    "3개",
+    "3 bars"
+   ],
+   "f": [
+    4,
+    8
+   ],
+   "tg": [
+    "3개",
+    "3 bars"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "drugstore price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-240",
+   "c": "mart",
+   "n": [
+    "뉴욕 요구르트 6입",
+    "Yoghurt, 6-pack"
+   ],
+   "s": [
+    "6입",
+    "6 packs"
+   ],
+   "f": [
+    4,
+    8
+   ],
+   "tg": [
+    "6입",
+    "6 packs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-255",
+   "c": "mart",
+   "n": [
+    "뉴욕 냉동 채소 2팩",
+    "Frozen vegetables, 2"
+   ],
+   "s": [
+    "2팩",
+    "2 packs"
+   ],
+   "f": [
+    5,
+    8
+   ],
+   "tg": [
+    "2팩",
+    "2 packs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-152",
+   "c": "mart",
+   "n": [
+    "그래놀라 바 6개",
+    "Granola bars, 6"
+   ],
+   "s": [
+    "6개",
+    "6 bars"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "6개",
+    "6 bars"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.45,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-160",
+   "c": "mart",
+   "n": [
+    "델리 햄 200g",
+    "Deli ham, 200 g"
+   ],
+   "s": [
+    "200g",
+    "200 g"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "200g",
+    "200 g"
+   ],
+   "tp": [
+    "델리·마트",
+    "deli / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "델리·마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "deli / supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.45,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-163",
+   "c": "mart",
+   "n": [
+    "냉동 만두 1팩",
+    "Frozen dumplings"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.45,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-167",
+   "c": "mart",
+   "n": [
+    "아이스크림 1통",
+    "Ice cream tub"
+   ],
+   "s": [
+    "1통",
+    "per tub"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1통",
+    "per tub"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.45,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-179",
+   "c": "mart",
+   "n": [
+    "샐러드 1팩",
+    "Prepared salad"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.45,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-180",
+   "c": "mart",
+   "n": [
+    "닭가슴살 1팩",
+    "Chicken breast"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.45,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-257",
+   "c": "mart",
+   "n": [
+    "뉴욕 라면 5입",
+    "Instant noodles, 5"
+   ],
+   "s": [
+    "5입",
+    "5 packs"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "5입",
+    "5 packs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.45,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-260",
+   "c": "mart",
+   "n": [
+    "뉴욕 잼 1병",
+    "Jam jar"
+   ],
+   "s": [
+    "1병",
+    "per jar"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1병",
+    "per jar"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.45,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-261",
+   "c": "mart",
+   "n": [
+    "뉴욕 땅콩버터 1병",
+    "Peanut butter jar"
+   ],
+   "s": [
+    "1병",
+    "per jar"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1병",
+    "per jar"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.45,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-151",
+   "c": "mart",
+   "n": [
+    "땅콩버터 1병",
+    "Peanut butter, 1 jar"
+   ],
+   "s": [
+    "1병",
+    "per jar"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "1병",
+    "per jar"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-153",
+   "c": "mart",
+   "n": [
+    "시리얼 1상자",
+    "Cereal box"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-175",
+   "c": "mart",
+   "n": [
+    "차 티백 20개",
+    "Tea bags, 20"
+   ],
+   "s": [
+    "20개",
+    "20 bags"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "20개",
+    "20 bags"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-177",
+   "c": "mart",
+   "n": [
+    "잼 1병",
+    "Jam, 1 jar"
+   ],
+   "s": [
+    "1병",
+    "per jar"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "1병",
+    "per jar"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-181",
+   "c": "mart",
+   "n": [
+    "치약 1개",
+    "Toothpaste"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "drugstore shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-192",
+   "c": "mart",
+   "n": [
+    "미국 약과자",
+    "American candy bag"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "drugstore shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-155",
+   "c": "mart",
+   "n": [
+    "요구르트 4입",
+    "Yoghurt, 4-pack"
+   ],
+   "s": [
+    "4입",
+    "4 packs"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "4입",
+    "4 packs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.75,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-156",
+   "c": "mart",
+   "n": [
+    "계란 12알 마트",
+    "Eggs, 12 at a supermarket"
+   ],
+   "s": [
+    "12알",
+    "12 eggs"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "12알",
+    "12 eggs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.75,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-161",
+   "c": "mart",
+   "n": [
+    "체다 치즈 200g",
+    "Cheddar, 200 g"
+   ],
+   "s": [
+    "200g",
+    "200 g"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "200g",
+    "200 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.75,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-191",
+   "c": "mart",
+   "n": [
+    "피자 도우 1팩",
+    "Pizza dough"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.75,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-242",
+   "c": "mart",
+   "n": [
+    "뉴욕 우유 2L",
+    "Milk, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.75,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-243",
+   "c": "mart",
+   "n": [
+    "뉴욕 빵 1봉",
+    "Bread loaf"
+   ],
+   "s": [
+    "1봉",
+    "one loaf"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1봉",
+    "one loaf"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.75,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-249",
+   "c": "mart",
+   "n": [
+    "뉴욕 감자 2kg",
+    "Potatoes, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.75,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-251",
+   "c": "mart",
+   "n": [
+    "뉴욕 토마토 1kg",
+    "Tomatoes, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.75,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-157",
+   "c": "mart",
+   "n": [
+    "식빵 1봉 마트",
+    "Bread loaf at a supermarket"
+   ],
+   "s": [
+    "1봉",
+    "one loaf"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "1봉",
+    "one loaf"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.08,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-159",
+   "c": "mart",
+   "n": [
+    "크림치즈 1통",
+    "Cream cheese tub"
+   ],
+   "s": [
+    "1통",
+    "per tub"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "1통",
+    "per tub"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.08,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-165",
+   "c": "mart",
+   "n": [
+    "과자 1봉 마트",
+    "Snack bag at a supermarket"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    2,
+    4.5
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.08,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-169",
+   "c": "mart",
+   "n": [
+    "생수 6병 팩",
+    "Water six-pack"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.08,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-253",
+   "c": "mart",
+   "n": [
+    "뉴욕 오렌지 1kg",
+    "Oranges, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.08,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-166",
+   "c": "mart",
+   "n": [
+    "초콜릿 1개 마트",
+    "Chocolate bar at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-178",
+   "c": "mart",
+   "n": [
+    "냉동 채소 1팩",
+    "Frozen vegetables"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-164",
+   "c": "mart",
+   "n": [
+    "컵라면 1개 마트",
+    "Cup noodles at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    1.8,
+    3.5
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트·편의점",
+    "supermarket / convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·편의점 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket / convenience store shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.73,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-170",
+   "c": "mart",
+   "n": [
+    "콜라 2L",
+    "Cola, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.73,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-190",
+   "c": "mart",
+   "n": [
+    "아이스커피 캔",
+    "Canned iced coffee"
+   ],
+   "s": [
+    "1캔",
+    "per can"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1캔",
+    "per can"
+   ],
+   "tp": [
+    "보데가",
+    "bodega"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "보데가 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "bodega shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.73,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-250",
+   "c": "mart",
+   "n": [
+    "뉴욕 양파 1kg",
+    "Onions, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.73,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-254",
+   "c": "mart",
+   "n": [
+    "뉴욕 요구르트 음료",
+    "Yoghurt drink"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.73,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-154",
+   "c": "mart",
+   "n": [
+    "우유 1L 마트",
+    "Milk, 1 L at a supermarket"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.38,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "new-york-v9-252",
+   "c": "mart",
+   "n": [
+    "뉴욕 바나나 1kg",
+    "Bananas, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.38,
+   "rip": 5.0,
+   "fixed": 0
   },
   {
    "id": "new-york-m26",

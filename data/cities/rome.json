@@ -239,6 +239,906 @@
  ],
  "items": [
   {
+   "id": "rome-v9-215",
+   "c": "taxi",
+   "n": [
+    "로마 → 치비타베키아 택시",
+    "Rome → Civitavecchia taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    130,
+    180
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "로마 시내",
+    "central Rome"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기차 5유로, 1시간. 크루즈 승객은 셔틀 80유로.",
+    "Posted fare at central Rome; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-008",
+   "c": "taxi",
+   "n": [
+    "로마 렌터카 1일",
+    "Rome rental car, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "로마 렌터카",
+    "Rome rental shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 40유로부터, ZTL 구역 진입 벌금에 주의하세요.",
+    "Posted fare at Rome rental shops; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-015",
+   "c": "taxi",
+   "n": [
+    "야간 택시 (피우미치노)",
+    "Night taxi from Fiumicino"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    60,
+    70
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "피우미치노 3터미널",
+    "Fiumicino T3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "심야 정액 60~70유로. 예약 택시가 호객보다 20% 쌉니다.",
+    "Posted fare at Fiumicino T3; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-001",
+   "c": "taxi",
+   "n": [
+    "피우미치노 → 바티칸 택시",
+    "Fiumicino → Vatican taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    55,
+    65
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "피우미치노 3터미널",
+    "Fiumicino T3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "정액 55유로. 레오나르도 익스프레스는 14유로, 32분입니다.",
+    "Posted fare at Fiumicino T3; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 87.8,
+   "rip": 130.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-214",
+   "c": "taxi",
+   "n": [
+    "피우미치노 → 테르미니 택시",
+    "Fiumicino → Termini taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    50,
+    55
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "피우미치노 3터미널",
+    "Fiumicino T3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "정액 50유로. 레오나르도 익스프레스는 14유로입니다.",
+    "Posted fare at Fiumicino T3; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 74.2,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-019",
+   "c": "taxi",
+   "n": [
+    "로마 투어리스트 패스",
+    "Roma tourist pass"
+   ],
+   "s": [
+    "1일권",
+    "pass"
+   ],
+   "f": [
+    52,
+    52
+   ],
+   "tg": [
+    "1일권",
+    "pass"
+   ],
+   "tp": [
+    "관광안내소",
+    "tourist offices"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "48시간 52유로, 콜로세움+교통 포함. 단독 입장보다 15% 쌉니다.",
+    "Posted fare at tourist offices; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 70.2,
+   "rip": 104.0,
+   "fixed": 1
+  },
+  {
+   "id": "rome-v9-010",
+   "c": "taxi",
+   "n": [
+    "로마 → 피렌체 기차",
+    "Rome → Florence train"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    20,
+    50
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "테르미니역",
+    "Termini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 30분, 20유로부터. 프레치아로사는 50유로대입니다.",
+    "Posted fare at Termini; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-012",
+   "c": "taxi",
+   "n": [
+    "로마 → 폼페이 버스",
+    "Rome → Pompeii bus"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "티부르티나역",
+    "Tiburtina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편도 30유로, 3시간. 투어는 90유로입니다.",
+    "Posted fare at Tiburtina; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-002",
+   "c": "taxi",
+   "n": [
+    "차암피노 → 바티칸 택시",
+    "Ciampino → Vatican taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    35,
+    45
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "차암피노",
+    "Ciampino"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "80분 시내버스 7유로. 택시는 짐 많을 때만.",
+    "Posted fare at Ciampino; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 60.8,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-011",
+   "c": "taxi",
+   "n": [
+    "로마 → 나폴리 기차",
+    "Rome → Naples train"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    40
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "테르미니역",
+    "Termini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 10분, 15유로부터. 프레치아로사는 40유로입니다.",
+    "Posted fare at Termini; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-216",
+   "c": "taxi",
+   "n": [
+    "로마 → 폼페이 기차",
+    "Rome → Pompeii train"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "테르미니역",
+    "Termini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "나폴리 환승 25유로, 3시간. 투어는 90유로입니다.",
+    "Posted fare at Termini; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-003",
+   "c": "taxi",
+   "n": [
+    "로마 시내 택시 10km",
+    "Rome taxi, 10 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    20,
+    30
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "로마 시내",
+    "central Rome"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10km 20~30유로. ATAC 100분권은 1.5유로입니다.",
+    "Posted fare at central Rome; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-017",
+   "c": "taxi",
+   "n": [
+    "로마 자전거 대여",
+    "Rome bike rental 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "보르게제·아피아",
+    "Borghese / Appia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 15유로, 아피아 가도 코스는 25유로입니다.",
+    "Posted fare at Borghese / Appia; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bike",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-005",
+   "c": "taxi",
+   "n": [
+    "주간권",
+    "Weekly transit ticket"
+   ],
+   "s": [
+    "1일권",
+    "pass"
+   ],
+   "f": [
+    24,
+    24
+   ],
+   "tg": [
+    "1일권",
+    "pass"
+   ],
+   "tp": [
+    "역 발권기",
+    "station machines"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "주간권 24유로. 공항은 포함되지 않습니다.",
+    "Posted fare at station machines; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 32.4,
+   "rip": 48.0,
+   "fixed": 1
+  },
+  {
+   "id": "rome-v9-217",
+   "c": "taxi",
+   "n": [
+    "로마 → 오르비에토 기차",
+    "Rome → Orvieto train"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    10,
+    15
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "테르미니역",
+    "Termini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 20분, 10유로. 두오모 입장은 5유로입니다.",
+    "Posted fare at Termini; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-220",
+   "c": "taxi",
+   "n": [
+    "로마 페리 (오스티아)",
+    "Rome ferry, Ostia"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "오스티아",
+    "Ostia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "해변 페리 8~12유로. 기차 2유로로 갈 수 있습니다.",
+    "Posted fare at Ostia; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-014",
+   "c": "taxi",
+   "n": [
+    "공항 셔틀 버스",
+    "Airport shuttle bus"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    7,
+    9
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "테르미니역",
+    "Termini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "7유로, 50분. 레오나르도 익스프레스는 14유로입니다.",
+    "Posted fare at Termini; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-020",
+   "c": "taxi",
+   "n": [
+    "로마 공항버스 (차암피노)",
+    "Ciampino airport bus"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    6,
+    7
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "차암피노",
+    "Ciampino"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "6~7유로, 40분. 테르미니까지 직행입니다.",
+    "Posted fare at Ciampino; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-013",
+   "c": "taxi",
+   "n": [
+    "로마 → 티볼리 버스",
+    "Rome → Tivoli bus"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "폰테 마몰로",
+    "Ponte Mammolo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3유로, 1시간. 빌라 데스테 입장은 13유로입니다.",
+    "Posted fare at Ponte Mammolo; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-009",
+   "c": "taxi",
+   "n": [
+    "주유 휘발유 1L",
+    "Petrol, 1 litre"
+   ],
+   "s": [
+    "1L",
+    "1 litre"
+   ],
+   "f": [
+    1.8,
+    2.0
+   ],
+   "tg": [
+    "1L",
+    "1 litre"
+   ],
+   "tp": [
+    "에니·Q8 주유소",
+    "Eni / Q8"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1L 1.8~2.0유로. 셀프 주유가 0.2유로 쌉니다.",
+    "Posted fare at Eni / Q8; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 2.7,
+   "rip": 4.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-018",
+   "c": "taxi",
+   "n": [
+    "로마 → 오스티아 기차",
+    "Rome → Ostia train"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    2,
+    2
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "피라미드역",
+    "Piramide"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2유로, 30분. 해변까지 도보 10분입니다.",
+    "Posted fare at Piramide; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 2.7,
+   "rip": 4.0,
+   "fixed": 1
+  },
+  {
+   "id": "rome-v9-006",
+   "c": "taxi",
+   "n": [
+    "로마 시내버스 1회",
+    "Rome bus, one ride"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1.5,
+    1.5
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "버스 차내",
+    "on the bus"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1.5유로, 100분 환승 포함. 차내 발권은 되지 않습니다.",
+    "Posted fare at on the bus; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 2.0,
+   "rip": 3.0,
+   "fixed": 1
+  },
+  {
+   "id": "rome-v9-007",
+   "c": "taxi",
+   "n": [
+    "로마 트램 1회",
+    "Rome tram, one ride"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1.5,
+    1.5
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "트램 차내",
+    "on the tram"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1.5유로, 100분권과 같습니다.",
+    "Posted fare at on the tram; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 2.0,
+   "rip": 3.0,
+   "fixed": 1
+  },
+  {
+   "id": "rome-v9-219",
+   "c": "taxi",
+   "n": [
+    "로마 야간 버스",
+    "Rome night bus"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1.5,
+    1.5
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "테르미니 야간 정류장",
+    "Termini night stops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1.5유로, 100분권과 같습니다. 00시 이후 배차 30분.",
+    "Posted fare at Termini night stops; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 2.0,
+   "rip": 3.0,
+   "fixed": 1
+  },
+  {
+   "id": "rome-v9-016",
+   "c": "taxi",
+   "n": [
+    "로마 전기 스쿠터",
+    "Rome e-scooter"
+   ],
+   "s": [
+    "minute",
+    "minute"
+   ],
+   "f": [
+    0.3,
+    0.5
+   ],
+   "tg": [
+    "minute",
+    "minute"
+   ],
+   "tp": [
+    "로마 시내",
+    "central Rome"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1분 0.3~0.5유로, 앱 결제. 좁은 골목 주행은 금지입니다.",
+    "Posted fare at central Rome; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bike",
+   "cau": 0.7,
+   "rip": 1.0,
+   "fixed": 0
+  },
+  {
    "id": "rom-fco",
    "c": "taxi",
    "ic": "taxi",
@@ -691,6 +1591,1014 @@
    "ph": []
   },
   {
+   "id": "rome-v9-132",
+   "c": "fruit",
+   "n": [
+    "로마 시장 딸기 500g",
+    "Rome market strawberries, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    5,
+    8
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "캄포 데 피오리 시장",
+    "Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "캄포 데 피오리 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Campo de' Fiori price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-134",
+   "c": "fruit",
+   "n": [
+    "로마 시장 체리 500g",
+    "Rome market cherries, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    5,
+    8
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "캄포 데 피오리 시장",
+    "Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "캄포 데 피오리 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Campo de' Fiori price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-123",
+   "c": "fruit",
+   "n": [
+    "로마 체리 500g",
+    "Rome cherries, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "테스타치오 시장",
+    "Testaccio market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Testaccio market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-124",
+   "c": "fruit",
+   "n": [
+    "로마 무화과 6개",
+    "Rome figs, six"
+   ],
+   "s": [
+    "6개",
+    "six"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "6개",
+    "six"
+   ],
+   "tp": [
+    "캄포 데 피오리 시장",
+    "Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "캄포 데 피오리 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Campo de' Fiori price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-131",
+   "c": "fruit",
+   "n": [
+    "로마 시장 컷과일",
+    "Rome market cut fruit"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "테스타치오 시장",
+    "Testaccio market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Testaccio market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-133",
+   "c": "fruit",
+   "n": [
+    "로마 시장 포도 1kg",
+    "Rome market grapes, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "테스타치오 시장",
+    "Testaccio market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Testaccio market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-120",
+   "c": "fruit",
+   "n": [
+    "로마 포도 1kg",
+    "Rome grapes, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "테스타치오 시장",
+    "Testaccio market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Testaccio market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-122",
+   "c": "fruit",
+   "n": [
+    "로마 딸기 1팩",
+    "Rome strawberries"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "캄포 데 피오리 시장",
+    "Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "캄포 데 피오리 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Campo de' Fiori price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-125",
+   "c": "fruit",
+   "n": [
+    "로마 수박 1/4쪽",
+    "Rome watermelon, quarter"
+   ],
+   "s": [
+    "1/4쪽",
+    "quarter"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1/4쪽",
+    "quarter"
+   ],
+   "tp": [
+    "테스타치오 시장",
+    "Testaccio market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Testaccio market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-126",
+   "c": "fruit",
+   "n": [
+    "로마 멜론 1통",
+    "Rome melon, whole"
+   ],
+   "s": [
+    "1통",
+    "whole"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1통",
+    "whole"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Coop / Conad price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-127",
+   "c": "fruit",
+   "n": [
+    "로마 파인애플 1개",
+    "Rome pineapple, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Coop / Conad price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-141",
+   "c": "fruit",
+   "n": [
+    "로마 시장 살구",
+    "Rome market apricots"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "테스타치오 시장",
+    "Testaccio market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Testaccio market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-241",
+   "c": "fruit",
+   "n": [
+    "로마 시장 망고",
+    "Market mango, Rome"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "테스타치오 시장",
+    "Testaccio market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Testaccio market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-242",
+   "c": "fruit",
+   "n": [
+    "로마 시장 파파야",
+    "Market papaya, Rome"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "캄포 데 피오리 시장",
+    "Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "캄포 데 피오리 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Campo de' Fiori price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-243",
+   "c": "fruit",
+   "n": [
+    "로마 시장 수박",
+    "Market watermelon, Rome"
+   ],
+   "s": [
+    "1/4쪽",
+    "quarter"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1/4쪽",
+    "quarter"
+   ],
+   "tp": [
+    "테스타치오 시장",
+    "Testaccio market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Testaccio market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-308",
+   "c": "fruit",
+   "n": [
+    "로마 석류 3개 마트",
+    "Pomegranates, three"
+   ],
+   "s": [
+    "3개",
+    "three"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "3개",
+    "three"
+   ],
+   "tp": [
+    "테스타치오 시장",
+    "Testaccio Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Testaccio Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-128",
+   "c": "fruit",
+   "n": [
+    "로마 아보카도 2개",
+    "Rome avocados, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Coop / Conad price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-129",
+   "c": "fruit",
+   "n": [
+    "로마 키위 3개",
+    "Rome kiwi, three"
+   ],
+   "s": [
+    "3개",
+    "three"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "3개",
+    "three"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Coop / Conad price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-135",
+   "c": "fruit",
+   "n": [
+    "로마 시장 오렌지 1kg",
+    "Rome market oranges, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "테스타치오 시장",
+    "Testaccio market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Testaccio market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-137",
+   "c": "fruit",
+   "n": [
+    "로마 젤라토 1스쿱",
+    "Rome gelato one scoop"
+   ],
+   "s": [
+    "1스쿱",
+    "per scoop"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1스쿱",
+    "per scoop"
+   ],
+   "tp": [
+    "로마 젤라테리아",
+    "Rome gelaterie"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로마 젤라테리아 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Rome gelaterie price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-140",
+   "c": "fruit",
+   "n": [
+    "로마 타라리",
+    "Rome taralli"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "로마 베이커리",
+    "Rome bakeries"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로마 베이커리 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Rome bakeries price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-310",
+   "c": "fruit",
+   "n": [
+    "로마 키위 4개 마트",
+    "Kiwis, four"
+   ],
+   "s": [
+    "4개",
+    "four"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "4개",
+    "four"
+   ],
+   "tp": [
+    "테스타치오 시장",
+    "Testaccio Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Testaccio Market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-309",
+   "c": "fruit",
+   "n": [
+    "로마 레몬 3개 마트",
+    "Lemons, three"
+   ],
+   "s": [
+    "3개",
+    "three"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "3개",
+    "three"
+   ],
+   "tp": [
+    "테스타치오 시장",
+    "Testaccio Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Testaccio Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-118",
+   "c": "fruit",
+   "n": [
+    "로마 오렌지 1kg",
+    "Rome oranges, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    2,
+    3
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "캄포 데 피오리 시장",
+    "Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "캄포 데 피오리 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Campo de' Fiori price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-119",
+   "c": "fruit",
+   "n": [
+    "로마 사과 1kg",
+    "Rome apples, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    2,
+    3
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Coop / Conad price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-130",
+   "c": "fruit",
+   "n": [
+    "로마 배 1kg",
+    "Rome pears, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    2,
+    3
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Coop / Conad price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-121",
+   "c": "fruit",
+   "n": [
+    "로마 바나나 1kg",
+    "Rome bananas, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Coop / Conad price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-244",
+   "c": "fruit",
+   "n": [
+    "로마 시장 바나나",
+    "Market bananas, Rome"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "테스타치오 시장",
+    "Testaccio market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Testaccio market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
    "id": "rome-c022",
    "c": "fruit",
    "ic": "food",
@@ -1061,6 +2969,2670 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "rome-v9-073",
+   "c": "dining",
+   "n": [
+    "미슐랭 점심",
+    "Michelin lunch Rome"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    60,
+    120
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "프라티·몬티",
+    "Prati / Monti"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "프라티·몬티 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Prati / Monti tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-071",
+   "c": "dining",
+   "n": [
+    "훠궈 로마",
+    "Hot pot Rome"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "에스퀼리노",
+    "Esquilino"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "에스퀼리노 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Esquilino local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-115",
+   "c": "dining",
+   "n": [
+    "나보나 저녁",
+    "Navona dinner"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "나보나 광장",
+    "Piazza Navona"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "나보나 광장 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Piazza Navona tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-072",
+   "c": "dining",
+   "n": [
+    "뷔페 로마",
+    "Buffet lunch Rome"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "테르미니",
+    "Termini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테르미니 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Termini local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 47.2,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-113",
+   "c": "dining",
+   "n": [
+    "스테이크 로마",
+    "Roman steak"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    20,
+    30
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "테스타치오",
+    "Testaccio"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Testaccio local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-117",
+   "c": "dining",
+   "n": [
+    "몬티 저녁",
+    "Monti dinner"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    20,
+    30
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "몬티",
+    "Monti"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Monti tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-051",
+   "c": "dining",
+   "n": [
+    "해산물 파스타",
+    "Seafood pasta"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    18,
+    25
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "테스타치오",
+    "Testaccio"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Testaccio local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-052",
+   "c": "dining",
+   "n": [
+    "조개 파스타",
+    "Clam pasta"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    18,
+    25
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "트라스테베레",
+    "Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "트라스테베레 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Trastevere local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-053",
+   "c": "dining",
+   "n": [
+    "문어 요리",
+    "Octopus"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "테스타치오",
+    "Testaccio"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Testaccio local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-070",
+   "c": "dining",
+   "n": [
+    "일본식 로마",
+    "Japanese restaurant Rome"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "몬티·프라티",
+    "Monti / Prati"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티·프라티 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Monti / Prati local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-111",
+   "c": "dining",
+   "n": [
+    "이탈리안 브런치",
+    "Italian brunch"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "몬티·트라스테베레",
+    "Monti / Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티·트라스테베레 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Monti / Trastevere price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-238",
+   "c": "dining",
+   "n": [
+    "로마 해산물 (로컬)",
+    "Local seafood, Rome"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "테스타치오",
+    "Testaccio"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Testaccio local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-285",
+   "c": "dining",
+   "n": [
+    "파야타",
+    "Pajata"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "테스타치오",
+    "Testaccio"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Testaccio local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-093",
+   "c": "dining",
+   "n": [
+    "봉골레 (로컬)",
+    "Local vongole"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    16,
+    22
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "트라스테베레",
+    "Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "트라스테베레 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Trastevere local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-286",
+   "c": "dining",
+   "n": [
+    "리가토니 콘 라 파야타",
+    "Rigatoni con la pajata"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    15,
+    22
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "테스타치오",
+    "Testaccio"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Testaccio local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-112",
+   "c": "dining",
+   "n": [
+    "해산물 안티파스토",
+    "Seafood antipasto"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "테스타치오",
+    "Testaccio"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Testaccio local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-114",
+   "c": "dining",
+   "n": [
+    "캄포 데 피오리 점심",
+    "Campo de' Fiori lunch"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    12,
+    18
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "캄포 데 피오리",
+    "Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "캄포 데 피오리 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Campo de' Fiori local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-303",
+   "c": "dining",
+   "n": [
+    "도리아 공원 피크닉 세트",
+    "Doria park picnic set"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    10,
+    18
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "도리아 공원",
+    "Doria park"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "도리아 공원 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Doria park; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-068",
+   "c": "dining",
+   "n": [
+    "베트남 음식",
+    "Vietnamese food"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    12,
+    16
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "에스퀼리노",
+    "Esquilino"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "에스퀼리노 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Esquilino local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-069",
+   "c": "dining",
+   "n": [
+    "중식 로마",
+    "Chinese restaurant Rome"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    12,
+    16
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "에스퀼리노",
+    "Esquilino"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "에스퀼리노 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Esquilino local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-083",
+   "c": "dining",
+   "n": [
+    "카르보나라 (로컬)",
+    "Local carbonara"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    12,
+    16
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "테스타치오",
+    "Testaccio"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Testaccio local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-090",
+   "c": "dining",
+   "n": [
+    "트리파 (로컬)",
+    "Local trippa"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    10,
+    15
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "테스타치오",
+    "Testaccio"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Testaccio local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-239",
+   "c": "dining",
+   "n": [
+    "로마 치킨 (로컬)",
+    "Local roast chicken"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    10,
+    15
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "몬티",
+    "Monti"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Monti local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-054",
+   "c": "dining",
+   "n": [
+    "포르케타",
+    "Porchetta sandwich"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "캄포 데 피오리",
+    "Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "캄포 데 피오리 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Campo de' Fiori; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-064",
+   "c": "dining",
+   "n": [
+    "맥도날드 로마",
+    "McDonald's Rome"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "맥도날드",
+    "McDonald's"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "맥도날드 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "McDonald's posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-065",
+   "c": "dining",
+   "n": [
+    "KFC 로마",
+    "KFC Rome"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "KFC",
+    "KFC"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "KFC 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "KFC posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-066",
+   "c": "dining",
+   "n": [
+    "버거킹 로마",
+    "Burger King Rome"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "버거킹",
+    "Burger King"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "버거킹 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Burger King posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-067",
+   "c": "dining",
+   "n": [
+    "타코 로마",
+    "Taco Rome"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "테르미니",
+    "Termini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테르미니 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Termini; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-237",
+   "c": "dining",
+   "n": [
+    "로마 샐러드 (로컬)",
+    "Local salad, Rome"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "몬티·프라티",
+    "Monti / Prati"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티·프라티 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Monti / Prati price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-062",
+   "c": "dining",
+   "n": [
+    "네그로니",
+    "Negroni"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    8,
+    10
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "트라스테베레",
+    "Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "트라스테베레 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Trastevere price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-076",
+   "c": "dining",
+   "n": [
+    "파니노 트라파니",
+    "Trapani panino"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    6,
+    9
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "나보나",
+    "Navona"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "나보나 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Navona; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-305",
+   "c": "dining",
+   "n": [
+    "테스타치오 마켓 스낵",
+    "Testaccio market snack"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "테스타치오 시장",
+    "Testaccio Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Testaccio Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-074",
+   "c": "dining",
+   "n": [
+    "부팔로 모짜렐라",
+    "Buffalo mozzarella"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    5,
+    8
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "캄포 데 피오리",
+    "Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "캄포 데 피오리 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Campo de' Fiori local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-096",
+   "c": "dining",
+   "n": [
+    "파니노 (로컬)",
+    "Local panino"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    5,
+    8
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "몬티",
+    "Monti"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Monti; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-055",
+   "c": "dining",
+   "n": [
+    "트라메치노",
+    "Tramezzino"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    5,
+    7
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "로마 바",
+    "Rome bars"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로마 바 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Rome bars price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-101",
+   "c": "dining",
+   "n": [
+    "와인 1잔 (로컬)",
+    "Local wine glass"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "트라스테베레",
+    "Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "트라스테베레 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Trastevere price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-103",
+   "c": "dining",
+   "n": [
+    "바 맥주 (로컬)",
+    "Local draft beer"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    5,
+    7
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "로마 바",
+    "Rome bars"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로마 바 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Rome bars price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-110",
+   "c": "dining",
+   "n": [
+    "로마식 아침",
+    "Roman breakfast"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "로마 바",
+    "Rome bars"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로마 바 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Rome bars price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-234",
+   "c": "dining",
+   "n": [
+    "로마 로컬 맥주 (바)",
+    "Local beer, Rome bar"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "트라스테베레",
+    "Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "트라스테베레 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Trastevere price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-288",
+   "c": "dining",
+   "n": [
+    "폰도 다 콜라치오네",
+    "Fondo da colazione"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "코르소",
+    "Via del Corso"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코르소 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Via del Corso price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-291",
+   "c": "dining",
+   "n": [
+    "브루티 마 부오니",
+    "Brutti ma buoni"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "테르미니 제과점",
+    "Termini sweet shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테르미니 제과점 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Termini sweet shops price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-056",
+   "c": "dining",
+   "n": [
+    "크로스타타",
+    "Crostata"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "로마 베이커리",
+    "Rome bakeries"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로마 베이커리 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Rome bakeries price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-063",
+   "c": "dining",
+   "n": [
+    "스타벅스 로마",
+    "Starbucks Rome"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "스타벅스",
+    "Starbucks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스타벅스 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Starbucks price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-235",
+   "c": "dining",
+   "n": [
+    "로마 디저트 (로컬)",
+    "Local dessert, Rome"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "로마 베이커리",
+    "Rome bakeries"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로마 베이커리 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Rome bakeries price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-287",
+   "c": "dining",
+   "n": [
+    "피자 비앙카",
+    "Pizza bianca"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "캄포 데 피오리",
+    "Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "캄포 데 피오리 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Campo de' Fiori; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-294",
+   "c": "dining",
+   "n": [
+    "칸놀로 시칠리아노",
+    "Cannolo siciliano"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "오스티엔세",
+    "Ostiense"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "오스티엔세 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Ostiense price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-299",
+   "c": "dining",
+   "n": [
+    "마체도니아",
+    "Macedonia fruit cup"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "테르미니",
+    "Termini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테르미니 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Termini price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-060",
+   "c": "dining",
+   "n": [
+    "카페 코레토",
+    "Caffè corretto"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "로마 바",
+    "Rome bars"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로마 바 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Rome bars price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-082",
+   "c": "dining",
+   "n": [
+    "피자 알 탈리오 (로컬)",
+    "Local pizza al taglio"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "캄포 데 피오리",
+    "Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "캄포 데 피오리 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Campo de' Fiori; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-108",
+   "c": "dining",
+   "n": [
+    "오렌지 주스 (로컬)",
+    "Local orange juice"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "로마 바",
+    "Rome bars"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로마 바 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Rome bars price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-240",
+   "c": "dining",
+   "n": [
+    "로마 피자 조각 (로컬)",
+    "Local pizza slice"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "트라스테베레",
+    "Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "트라스테베레 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Trastevere; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-290",
+   "c": "dining",
+   "n": [
+    "치암벨리네",
+    "Ciambelline al vino"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "몬티 베이커리",
+    "Monti bakeries"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티 베이커리 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Monti bakeries price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-298",
+   "c": "dining",
+   "n": [
+    "스프레무타",
+    "Spremuta orange"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "캄포 데 피오리",
+    "Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "캄포 데 피오리 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Campo de' Fiori; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-300",
+   "c": "dining",
+   "n": [
+    "프룰라토",
+    "Frullato"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "몬티",
+    "Monti"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Monti price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-301",
+   "c": "dining",
+   "n": [
+    "페로니 맥주",
+    "Peroni beer"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "몬티",
+    "Monti"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Monti price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-302",
+   "c": "dining",
+   "n": [
+    "모레티 맥주",
+    "Moretti beer"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "트라스테베레",
+    "Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "트라스테베레 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Trastevere price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-304",
+   "c": "dining",
+   "n": [
+    "트라스테베레 피자 알 탈리오 마트",
+    "Trastevere pizza al taglio"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "트라스테베레",
+    "Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "트라스테베레 시세. 무게를 재기 전에 값을 정하세요.",
+    "Trastevere price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-307",
+   "c": "dining",
+   "n": [
+    "지올리티 젤라토",
+    "Giolitti gelato"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "판테온 옆",
+    "by the Pantheon"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "판테온 옆 기준. 테이크아웃이 10~20% 쌉니다.",
+    "by the Pantheon price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-078",
+   "c": "dining",
+   "n": [
+    "젤라토 콘",
+    "Gelato cone"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "로마 시내",
+    "central Rome"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로마 시내 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At central Rome; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-081",
+   "c": "dining",
+   "n": [
+    "수플리 (로컬)",
+    "Local supplì"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "트라스테베레",
+    "Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "트라스테베레 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Trastevere; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-109",
+   "c": "dining",
+   "n": [
+    "젤라토 (로컬)",
+    "Local gelato"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "로마 젤라테리아",
+    "Rome gelaterie"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로마 젤라테리아 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Rome gelaterie; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-236",
+   "c": "dining",
+   "n": [
+    "로마 아이스크림 (로컬)",
+    "Local ice cream, Rome"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "로마 젤라테리아",
+    "Rome gelaterie"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로마 젤라테리아 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Rome gelaterie; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-289",
+   "c": "dining",
+   "n": [
+    "봄볼로네",
+    "Bombolone"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "테르미니",
+    "Termini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테르미니 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Termini; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-295",
+   "c": "dining",
+   "n": [
+    "그라니타",
+    "Granita"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "테스타치오",
+    "Testaccio"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테스타치오 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Testaccio; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-233",
+   "c": "dining",
+   "n": [
+    "로마 로컬 차",
+    "Local tea, Rome"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "로마 바",
+    "Rome bars"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로마 바 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Rome bars price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-296",
+   "c": "dining",
+   "n": [
+    "카페 셰이커라토",
+    "Caffe shakerato"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "테르미니",
+    "Termini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테르미니 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Termini price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-057",
+   "c": "dining",
+   "n": [
+    "코르네토",
+    "Cornetto"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    2,
+    3
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "로마 바",
+    "Rome bars"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로마 바 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Rome bars price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-058",
+   "c": "dining",
+   "n": [
+    "카페 룽고",
+    "Caffè lungo"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    2,
+    3
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "로마 바",
+    "Rome bars"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로마 바 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Rome bars price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-059",
+   "c": "dining",
+   "n": [
+    "카페 마키아토",
+    "Caffè macchiato"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    2,
+    3
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "로마 바",
+    "Rome bars"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로마 바 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Rome bars price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-075",
+   "c": "dining",
+   "n": [
+    "요구르트 로마",
+    "Yoghurt Rome"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    2,
+    3
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "로마 바",
+    "Rome bars"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로마 바 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Rome bars price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-104",
+   "c": "dining",
+   "n": [
+    "코페르토 (로컬)",
+    "Local coperto"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    2,
+    3
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "로마 식당",
+    "Rome restaurants"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1인 2~3유로, 테이블 차지입니다. 봉사료와 별개인지 메뉴에서 확인하세요.",
+    "A €2–3 per-head table charge; check whether service is charged separately on the menu."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-297",
+   "c": "dining",
+   "n": [
+    "카페 레체제",
+    "Caffe leccese"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    2,
+    3
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "테르미니",
+    "Termini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "테르미니 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Termini price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-306",
+   "c": "dining",
+   "n": [
+    "산텔로 카스텔로 커피",
+    "Sant'Eustachio coffee"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "판테온 옆",
+    "by the Pantheon"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "판테온 옆 기준. 테이크아웃이 10~20% 쌉니다.",
+    "by the Pantheon price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-232",
+   "c": "dining",
+   "n": [
+    "로마 로컬 커피",
+    "Local coffee, Rome"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    1.2,
+    2
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "로마 바",
+    "Rome bars"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로마 바 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Rome bars price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 2.7,
+   "rip": 4.0,
+   "fixed": 0
   },
   {
    "id": "rom-espresso",
@@ -2372,6 +6944,906 @@
    "ph": []
   },
   {
+   "id": "rome-v9-208",
+   "c": "gift",
+   "n": [
+    "로마 리넨 셔츠",
+    "Linen shirt"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    30,
+    60
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "몬티·트라스테베레",
+    "Monti / Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티·트라스테베레 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Monti / Trastevere shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-184",
+   "c": "gift",
+   "n": [
+    "로마 가죽 벨트",
+    "Leather belt"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    25,
+    50
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "캄포 데 피오리",
+    "Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "캄포 데 피오리 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Campo de' Fiori price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-185",
+   "c": "gift",
+   "n": [
+    "로마 가죽 필통",
+    "Leather pencil case"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "몬티",
+    "Monti"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Monti price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-186",
+   "c": "gift",
+   "n": [
+    "로마 가죽 노트",
+    "Leather notebook"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "몬티",
+    "Monti"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Monti price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-190",
+   "c": "gift",
+   "n": [
+    "로마 그라파",
+    "Grappa bottle"
+   ],
+   "s": [
+    "500ml",
+    "500 ml"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "500ml",
+    "500 ml"
+   ],
+   "tp": [
+    "코업·공항",
+    "Coop / airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·공항 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Coop / airport shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-192",
+   "c": "gift",
+   "n": [
+    "로마 올리브 오일 (선물)",
+    "Gift olive oil"
+   ],
+   "s": [
+    "500ml",
+    "500 ml"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "500ml",
+    "500 ml"
+   ],
+   "tp": [
+    "캄포 데 피오리",
+    "Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "캄포 데 피오리 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Campo de' Fiori price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-198",
+   "c": "gift",
+   "n": [
+    "로마 도자기 머그",
+    "Ceramic mug"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "몬티 공예점",
+    "Monti craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티 공예점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Monti craft shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-203",
+   "c": "gift",
+   "n": [
+    "로마 스쿠터 모형",
+    "Vespa model"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "기념품점",
+    "souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "souvenir shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-204",
+   "c": "gift",
+   "n": [
+    "로마 티셔츠",
+    "Rome T-shirt"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "몬티·트라스테베레",
+    "Monti / Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티·트라스테베레 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Monti / Trastevere shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-317",
+   "c": "gift",
+   "n": [
+    "로마 마졸리카 접시 마트",
+    "Majolica plate"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12,
+    30
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "몬티 공예점",
+    "Monti craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티 공예점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Monti craft shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-319",
+   "c": "gift",
+   "n": [
+    "로마 리넨 냅킨 4장",
+    "Linen napkins, 4"
+   ],
+   "s": [
+    "4장",
+    "4 pcs"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "4장",
+    "4 pcs"
+   ],
+   "tp": [
+    "몬티 상점",
+    "Monti shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티 상점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Monti shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-202",
+   "c": "gift",
+   "n": [
+    "로마 콜로세움 모형",
+    "Colosseum model"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    10,
+    25
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "콜로세움 숍",
+    "Colosseum shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "콜로세움 숍 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Colosseum shop price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-213",
+   "c": "gift",
+   "n": [
+    "로마 파스타 키트",
+    "Pasta kit"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    12,
+    22
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "캄포 데 피오리",
+    "Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "캄포 데 피오리 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Campo de' Fiori shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-189",
+   "c": "gift",
+   "n": [
+    "로마 리몬첼로",
+    "Limoncello bottle"
+   ],
+   "s": [
+    "500ml",
+    "500 ml"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "500ml",
+    "500 ml"
+   ],
+   "tp": [
+    "코업·공항",
+    "Coop / airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·공항 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Coop / airport shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-191",
+   "c": "gift",
+   "n": [
+    "로마 와인",
+    "Roman wine bottle"
+   ],
+   "s": [
+    "750ml",
+    "750 ml"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "750ml",
+    "750 ml"
+   ],
+   "tp": [
+    "코업·캄포 데 피오리",
+    "Coop / Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·캄포 데 피오리 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Coop / Campo de' Fiori shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-205",
+   "c": "gift",
+   "n": [
+    "로마 에코백",
+    "Rome tote bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "몬티",
+    "Monti"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Monti price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-196",
+   "c": "gift",
+   "n": [
+    "로마 커피 원두 (선물)",
+    "Gift coffee beans"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    10,
+    18
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "몬티 카페",
+    "Monti cafes"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티 카페 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Monti cafes price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-197",
+   "c": "gift",
+   "n": [
+    "로마 꿀",
+    "Italian honey"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "캄포 데 피오리",
+    "Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "캄포 데 피오리 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Campo de' Fiori shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-207",
+   "c": "gift",
+   "n": [
+    "로마 손수건",
+    "Rome handkerchief"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "몬티",
+    "Monti"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Monti shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-252",
+   "c": "gift",
+   "n": [
+    "로마 미니어처 세트",
+    "Rome miniature set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "몬티 기념품점",
+    "Monti shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티 기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Monti shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-254",
+   "c": "gift",
+   "n": [
+    "로마 문구 세트",
+    "Rome stationery set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    6,
+    12
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "몬티 문구점",
+    "Monti stationery"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티 문구점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Monti stationery shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-195",
+   "c": "gift",
+   "n": [
+    "로마 파스타 (선물)",
+    "Gift pasta"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "캄포 데 피오리",
+    "Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "캄포 데 피오리 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Campo de' Fiori price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-199",
+   "c": "gift",
+   "n": [
+    "로마 엽서",
+    "Rome postcards"
+   ],
+   "s": [
+    "5장",
+    "5 cards"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "5장",
+    "5 cards"
+   ],
+   "tp": [
+    "기념품점",
+    "souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "souvenir shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-200",
+   "c": "gift",
+   "n": [
+    "로마 자석",
+    "Rome magnet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "기념품점",
+    "souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "souvenir shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-255",
+   "c": "gift",
+   "n": [
+    "로마 휴대용 부채",
+    "Portable Rome fan"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "몬티",
+    "Monti"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "몬티 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Monti price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
    "id": "rom-leather",
    "c": "gift",
    "ic": "gift",
@@ -3213,6 +8685,2310 @@
    "ph": []
   },
   {
+   "id": "rome-v9-036",
+   "c": "ticket",
+   "n": [
+    "로마 사진 스냅",
+    "Rome photo shoot"
+   ],
+   "s": [
+    "1시간",
+    "1 hour"
+   ],
+   "f": [
+    120,
+    250
+   ],
+   "tg": [
+    "1시간",
+    "1 hour"
+   ],
+   "tp": [
+    "콜로세움·트라스테베레",
+    "Colosseum / Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 120유로, 원본 30장. 보정 10장은 60유로 추가.",
+    "Posted gate price at Colosseum / Trastevere; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-031",
+   "c": "ticket",
+   "n": [
+    "아말피 해안 투어",
+    "Amalfi Coast tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    130,
+    180
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "로마 픽업",
+    "Rome pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 130유로, 보트 별도. 4~10월 운행입니다.",
+    "Posted gate price at Rome pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-032",
+   "c": "ticket",
+   "n": [
+    "피렌체 당일 투어",
+    "Florence day tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    120,
+    160
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "로마 픽업",
+    "Rome pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 120유로, 기차+가이드. 개별 기차는 20유로입니다.",
+    "Posted gate price at Rome pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 216.0,
+   "rip": 320.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-040",
+   "c": "ticket",
+   "n": [
+    "오페라 공연",
+    "Rome opera ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    150
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "테르미니 오페라",
+    "Teatro dell'Opera"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40유로부터, 발코니 150유로. 여름은 카라칼라 욕장 야외무대.",
+    "Posted gate price at Teatro dell'Opera; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-045",
+   "c": "ticket",
+   "n": [
+    "스파 90분",
+    "Spa session, 90 min"
+   ],
+   "s": [
+    "90분",
+    "90 min"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "90분",
+    "90 min"
+   ],
+   "tp": [
+    "프라티·테르미니",
+    "Prati / Termini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90분 90유로. 5성급 호텔 스파는 200유로입니다.",
+    "Posted gate price at Prati / Termini; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-272",
+   "c": "ticket",
+   "n": [
+    "피아트 500 투어",
+    "Fiat 500 tour"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "코르소",
+    "Via del Corso"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 90유로, 기사 포함. 2인승입니다.",
+    "Posted gate price at Via del Corso; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-030",
+   "c": "ticket",
+   "n": [
+    "나폴리 당일 투어",
+    "Naples day tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    110,
+    140
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "로마 픽업",
+    "Rome pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 110유로, 점심 별도. 기차로도 1시간 10분입니다.",
+    "Posted gate price at Rome pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-273",
+   "c": "ticket",
+   "n": [
+    "베스파 투어",
+    "Vespa tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "트라스테베레",
+    "Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 80유로, 헬멧·기사 포함. 오후 코스가 덜 덥습니다.",
+    "Posted gate price at Trastevere; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 175.5,
+   "rip": 260.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-029",
+   "c": "ticket",
+   "n": [
+    "폼페이 당일 투어",
+    "Pompeii day tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    90,
+    120
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "로마 픽업",
+    "Rome pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 90유로, 입장 20유로 포함. 왕복 6시간입니다.",
+    "Posted gate price at Rome pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-042",
+   "c": "ticket",
+   "n": [
+    "축구 경기 관람",
+    "Football match ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    120
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "올림피코 경기장",
+    "Stadio Olimpico"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40유로부터, 로마 더비는 120유로. 공식 채널만 이용하세요.",
+    "Posted gate price at Stadio Olimpico; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-044",
+   "c": "ticket",
+   "n": [
+    "아로마 마사지 90분",
+    "Aroma massage, 90 min"
+   ],
+   "s": [
+    "90분",
+    "90 min"
+   ],
+   "f": [
+    70,
+    120
+   ],
+   "tg": [
+    "90분",
+    "90 min"
+   ],
+   "tp": [
+    "프라티·나보나",
+    "Prati / Navona"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90분 70유로부터. 호텔 스파는 150유로대입니다.",
+    "Posted gate price at Prati / Navona; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-027",
+   "c": "ticket",
+   "n": [
+    "티볼리 당일 투어",
+    "Tivoli day tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "로마 시내 픽업",
+    "Rome pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "반일 60유로, 입장 13유로 별도. 빌라 데스테 분수가 핵심입니다.",
+    "Posted gate price at Rome pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-033",
+   "c": "ticket",
+   "n": [
+    "로마 쿠킹 클래스",
+    "Rome cooking class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "캄포 데 피오리",
+    "Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 60유로, 시장 방문 포함. 2인부터 예약됩니다.",
+    "Posted gate price at Campo de' Fiori; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-274",
+   "c": "ticket",
+   "n": [
+    "마켓 투어",
+    "Market food tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "캄포 데 피오리",
+    "Campo de' Fiori"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 60유로, 시식 포함. 오전 10시 시작입니다.",
+    "Posted gate price at Campo de' Fiori; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-034",
+   "c": "ticket",
+   "n": [
+    "피자 클래스",
+    "Pizza-making class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "트라스테베레",
+    "Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 50유로, 재료 포함. 화덕 체험은 80유로입니다.",
+    "Posted gate price at Trastevere; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-041",
+   "c": "ticket",
+   "n": [
+    "로마 콘서트",
+    "Rome concert ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    80
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "성탄 대성당·아우구스테오",
+    "churches / Auditorium"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30유로부터, 교회 콘서트는 20유로. 드레스코드가 있습니다.",
+    "Posted gate price at churches / Auditorium; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-038",
+   "c": "ticket",
+   "n": [
+    "세그웨이 투어",
+    "Segway tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    55,
+    75
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "보르게제 정원",
+    "Villa Borghese"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 55유로, 헬멧 포함. 14세 이상입니다.",
+    "Posted gate price at Villa Borghese; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 101.2,
+   "rip": 150.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-269",
+   "c": "ticket",
+   "n": [
+    "글래디에이터 스쿨",
+    "Gladiator school"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    45,
+    70
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "아피아 가도",
+    "Via Appia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 45유로, 장비 대여 포함. 8세 이상입니다.",
+    "Posted gate price at Via Appia; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-039",
+   "c": "ticket",
+   "n": [
+    "전기 자전거 투어",
+    "E-bike tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    45,
+    65
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "아피아 가도",
+    "Appian Way"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 45유로, 자전거 포함. 아피아 가도 코스가 인기입니다.",
+    "Posted gate price at Appian Way; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 87.8,
+   "rip": 130.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-035",
+   "c": "ticket",
+   "n": [
+    "젤라토 클래스",
+    "Gelato-making class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "나보나 광장",
+    "Piazza Navona"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 40유로, 시식 포함. 어린이 동반 가능합니다.",
+    "Posted gate price at Piazza Navona; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-037",
+   "c": "ticket",
+   "n": [
+    "골프카트 투어",
+    "Golf-cart tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "로마 시내",
+    "central Rome"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 40유로, 6인승. 좁은 골목은 도보로 대체합니다.",
+    "Posted gate price at central Rome; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-221",
+   "c": "ticket",
+   "n": [
+    "로마 네일",
+    "Nail set, Rome"
+   ],
+   "s": [
+    "1회",
+    "per set"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1회",
+    "per set"
+   ],
+   "tp": [
+    "프라티·몬티",
+    "Prati / Monti"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "젤 30유로부터. 디자인 추가 10유로입니다.",
+    "Posted gate price at Prati / Monti; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-276",
+   "c": "ticket",
+   "n": [
+    "네일 1회 마트",
+    "Nail salon"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    45
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "테르미니",
+    "Termini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30유로부터, 젤은 45유로입니다.",
+    "Posted gate price at Termini; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 60.8,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-026",
+   "c": "ticket",
+   "n": [
+    "아피아 가도 자전거",
+    "Appian Way bike tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "아피아 가도",
+    "Appian Way"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 25유로, 자전거 포함. 일요일은 차량 통제로 한산합니다.",
+    "Posted gate price at Appian Way; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-046",
+   "c": "ticket",
+   "n": [
+    "로마 짐 배송",
+    "Rome luggage delivery"
+   ],
+   "s": [
+    "1개",
+    "per bag"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1개",
+    "per bag"
+   ],
+   "tp": [
+    "피우미치노·테르미니",
+    "Fiumicino / Termini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1개 25유로, 당일 도착. 호텔 수령 가능 여부를 확인하세요.",
+    "Posted gate price at Fiumicino / Termini; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-226",
+   "c": "ticket",
+   "n": [
+    "로마 사우나",
+    "Rome sauna"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "테르미니·프라티",
+    "Termini / Prati"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 20유로, 수건 포함. 24시간 영업하는 곳이 있습니다.",
+    "Posted gate price at Termini / Prati; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-271",
+   "c": "ticket",
+   "n": [
+    "비구 버스 1일",
+    "Big Bus one day"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    40
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "테르미니",
+    "Termini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30~40유로, 1일. 3개 노선을 갈아탈 수 있습니다.",
+    "Posted gate price at Termini; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-283",
+   "c": "ticket",
+   "n": [
+    "짐 배송 호텔→공항 마트",
+    "Luggage delivery hotel → airport"
+   ],
+   "s": [
+    "1개",
+    "per bag"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1개",
+    "per bag"
+   ],
+   "tp": [
+    "호텔 프런트",
+    "hotel front desk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1개 25유로부터, 전날 접수. 당일 도착은 오전 마감입니다.",
+    "Posted gate price at hotel front desk; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-022",
+   "c": "ticket",
+   "n": [
+    "콜로세움 아레나 투어",
+    "Colosseum arena floor tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    24,
+    35
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "콜로세움",
+    "Colosseum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아레나 바닥 포함 24유로, 가이드 투어 35유로. 매진이 잦습니다.",
+    "Posted gate price at Colosseum; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 47.2,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-277",
+   "c": "ticket",
+   "n": [
+    "사우나 2시간 마트",
+    "Sauna, 2 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "테르미니·산 조반니",
+    "Termini / San Giovanni"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 20유로, 수건 대여 3유로입니다.",
+    "Posted gate price at Termini / San Giovanni; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 47.2,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-222",
+   "c": "ticket",
+   "n": [
+    "로마 이발",
+    "Haircut, Rome"
+   ],
+   "s": [
+    "1회",
+    "per cut"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1회",
+    "per cut"
+   ],
+   "tp": [
+    "몬티·트라스테베레",
+    "Monti / Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "남성 컷 15유로부터. 예약이 필요한 곳이 많습니다.",
+    "Posted gate price at Monti / Trastevere; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-256",
+   "c": "ticket",
+   "n": [
+    "돔스 로마네",
+    "Domus Romane"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    20,
+    30
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "베네치아 광장",
+    "Piazza Venezia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "20~30유로, 1시간 15분 가이드. 유리 바닥 아래 로마 유적이 있습니다.",
+    "Posted gate price at Piazza Venezia; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-227",
+   "c": "ticket",
+   "n": [
+    "로마 클라이밍",
+    "Indoor climbing, Rome"
+   ],
+   "s": [
+    "1회",
+    "per session"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1회",
+    "per session"
+   ],
+   "tp": [
+    "오스티엔세·프라티",
+    "Ostiense / Prati"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 15유로, 장비 5유로 별도. 첫 방문 안내 20분.",
+    "Posted gate price at Ostiense / Prati; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-279",
+   "c": "ticket",
+   "n": [
+    "클라이밍 1회 마트",
+    "Indoor climbing"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "오스티엔세",
+    "Ostiense"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 15유로, 슈즈 3유로입니다.",
+    "Posted gate price at Ostiense; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-028",
+   "c": "ticket",
+   "n": [
+    "오스티아 안티카 입장",
+    "Ostia Antica entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    20,
+    20
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "오스티아 안티카",
+    "Ostia Antica"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "20유로, 3시간 코스. 기차 2유로로 30분입니다.",
+    "Posted gate price at Ostia Antica; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 1
+  },
+  {
+   "id": "rome-v9-048",
+   "c": "ticket",
+   "n": [
+    "로마 유심 10GB",
+    "Rome SIM, 10 GB"
+   ],
+   "s": [
+    "1개",
+    "per SIM"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1개",
+    "per SIM"
+   ],
+   "tp": [
+    "TIM·보다폰 매장",
+    "TIM / Vodafone shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10GB 10유로부터, 30일. eSIM은 8유로입니다.",
+    "Posted gate price at TIM / Vodafone shops; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-223",
+   "c": "ticket",
+   "n": [
+    "로마 헬스장 1일",
+    "Gym day pass, Rome"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "프라티·몬티",
+    "Prati / Monti"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 10유로, 수건 포함. 호텔 짐은 투숙객 무료입니다.",
+    "Posted gate price at Prati / Monti; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-224",
+   "c": "ticket",
+   "n": [
+    "로마 요가 1회",
+    "Yoga class, Rome"
+   ],
+   "s": [
+    "1회",
+    "per class"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "1회",
+    "per class"
+   ],
+   "tp": [
+    "몬티·트라스테베레",
+    "Monti / Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 12유로. 5회권은 50유로입니다.",
+    "Posted gate price at Monti / Trastevere; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-258",
+   "c": "ticket",
+   "n": [
+    "MAXXI 미술관",
+    "MAXXI museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    20
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "플라미니오",
+    "Flaminio"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "15~20유로, 2시간. 현대미술·건축 전시입니다.",
+    "Posted gate price at Flaminio; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-270",
+   "c": "ticket",
+   "n": [
+    "타임 엘리베이터",
+    "Time Elevator"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    20
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "코르소",
+    "Via del Corso"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "15~20유로, 45분. 로마 역사 영상 체험입니다.",
+    "Posted gate price at Via del Corso; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-278",
+   "c": "ticket",
+   "n": [
+    "요가 클래스 1회 마트",
+    "Yoga class, drop-in"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "몬티·트라스테베레",
+    "Monti / Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 12유로, 매트 대여 무료입니다.",
+    "Posted gate price at Monti / Trastevere; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-021",
+   "c": "ticket",
+   "n": [
+    "콜로세움+포로 로마노 세트",
+    "Colosseum + Forum combo"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    18,
+    18
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "콜로세움 매표소",
+    "Colosseum ticket office"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "24시간 유효 18유로. 온라인 예약 수수료 2유로 추가.",
+    "Posted gate price at Colosseum ticket office; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 1
+  },
+  {
+   "id": "rome-v9-267",
+   "c": "ticket",
+   "n": [
+    "스쿠데리에 델 퀴리날레",
+    "Scuderie del Quirinale"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    18
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "퀴리날레",
+    "Quirinale"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "15~18유로, 1시간 반. 특별전이 바뀝니다.",
+    "Posted gate price at Quirinale; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-025",
+   "c": "ticket",
+   "n": [
+    "카타콤 투어",
+    "Catacombs tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    10,
+    15
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "아피아 가도",
+    "Appian Way"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "입장+가이드 10유로. 30분 간격 출발입니다.",
+    "Posted gate price at Appian Way; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-049",
+   "c": "ticket",
+   "n": [
+    "로마 eSIM 10GB",
+    "Rome eSIM, 10 GB"
+   ],
+   "s": [
+    "1개",
+    "per eSIM"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1개",
+    "per eSIM"
+   ],
+   "tp": [
+    "온라인 구매",
+    "online purchase"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "도착 전 설치 8유로. 공항 유심보다 30% 쌉니다.",
+    "Posted gate price at online purchase; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-257",
+   "c": "ticket",
+   "n": [
+    "센트랄레 몬테마르티니",
+    "Centrale Montemartini"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    12,
+    15
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "오스티엔세",
+    "Ostiense"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "12~15유로, 1시간. 발전소 안에 조각품이 전시됩니다.",
+    "Posted gate price at Ostiense; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-259",
+   "c": "ticket",
+   "n": [
+    "빌라 줄리아",
+    "Villa Giulia"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    15
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "빌라 보르게제",
+    "Villa Borghese"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "15유로, 1시간 반. 에트루리아 유물이 대표작입니다.",
+    "Posted gate price at Villa Borghese; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 1
+  },
+  {
+   "id": "rome-v9-260",
+   "c": "ticket",
+   "n": [
+    "팔라초 마시모",
+    "Palazzo Massimo"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    15
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "테르미니",
+    "Termini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "15유로, 2시간. 로마 조각과 벽화가 좋습니다.",
+    "Posted gate price at Termini; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 1
+  },
+  {
+   "id": "rome-v9-261",
+   "c": "ticket",
+   "n": [
+    "팔라초 알템프스",
+    "Palazzo Altemps"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    15
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "나보나 광장",
+    "Piazza Navona"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "15유로, 1시간. 나보나 옆이라 들르기 쉽습니다.",
+    "Posted gate price at Piazza Navona; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 1
+  },
+  {
+   "id": "rome-v9-262",
+   "c": "ticket",
+   "n": [
+    "디오클레티아누스 목욕탕",
+    "Baths of Diocletian"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    15
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "테르미니",
+    "Termini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "15유로, 1시간 반. 규모가 압도적입니다.",
+    "Posted gate price at Termini; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 1
+  },
+  {
+   "id": "rome-v9-263",
+   "c": "ticket",
+   "n": [
+    "팔라초 바르베리니",
+    "Palazzo Barberini"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    15
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바르베리니",
+    "Barberini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "15유로, 1시간 반. 카라바조 작품이 있습니다.",
+    "Posted gate price at Barberini; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 1
+  },
+  {
+   "id": "rome-v9-264",
+   "c": "ticket",
+   "n": [
+    "빌라 파르네시나",
+    "Villa Farnesina"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    12,
+    15
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "트라스테베레",
+    "Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "12유로, 1시간. 라파엘로 프레스코가 남아 있습니다.",
+    "Posted gate price at Trastevere; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-268",
+   "c": "ticket",
+   "n": [
+    "파스타 박물관",
+    "Pasta Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    12,
+    15
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "에우르",
+    "EUR"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "12~15유로, 1시간. 아이와 가기 좋습니다.",
+    "Posted gate price at EUR; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-281",
+   "c": "ticket",
+   "n": [
+    "보드게임 카페 2시간",
+    "Board game cafe, 2 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "몬티",
+    "Monti"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 8유로, 음료 별도입니다.",
+    "Posted gate price at Monti; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-225",
+   "c": "ticket",
+   "n": [
+    "로마 영화관",
+    "Rome cinema"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "트라스테베레·몬티",
+    "Trastevere / Monti"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2D 8유로, 원어 상영은 표시를 확인하세요.",
+    "Posted gate price at Trastevere / Monti; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-265",
+   "c": "ticket",
+   "n": [
+    "아라 파치스",
+    "Ara Pacis"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    10,
+    12
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "플라미니오",
+    "Flaminio"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10~12유로, 1시간. 아우구스투스 제단입니다.",
+    "Posted gate price at Flaminio; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-266",
+   "c": "ticket",
+   "n": [
+    "카푸친 수도사 지하묘지",
+    "Capuchin Crypt"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    10,
+    12
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바르베리니",
+    "Barberini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10유로, 40분. 사진 촬영은 금지입니다.",
+    "Posted gate price at Barberini; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-280",
+   "c": "ticket",
+   "n": [
+    "영화관 1회 마트",
+    "Cinema ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "트라스테베레",
+    "Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "8~12유로, 영어 자막 여부를 확인하세요.",
+    "Posted gate price at Trastevere; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-047",
+   "c": "ticket",
+   "n": [
+    "로마 세탁 1kg",
+    "Laundry, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "로마 세탁소",
+    "Rome laundries"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1kg 6유로, 24시간. 셀프 코인세탁은 4유로입니다.",
+    "Posted gate price at Rome laundries; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-228",
+   "c": "ticket",
+   "n": [
+    "로마 보드게임 카페",
+    "Board game cafe, Rome"
+   ],
+   "s": [
+    "2시간",
+    "2 hours"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "2시간",
+    "2 hours"
+   ],
+   "tp": [
+    "몬티·트라스테베레",
+    "Monti / Trastevere"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 5유로, 음료 3유로 추가. 예약이 필요합니다.",
+    "Posted gate price at Monti / Trastevere; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-230",
+   "c": "ticket",
+   "n": [
+    "로마 드라이클리닝",
+    "Dry cleaning, Rome"
+   ],
+   "s": [
+    "1벌",
+    "per item"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "1벌",
+    "per item"
+   ],
+   "tp": [
+    "프라티·몬티",
+    "Prati / Monti"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "셔츠 1벌 5유로, 2일 소요. 급행은 50% 추가.",
+    "Posted gate price at Prati / Monti; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-284",
+   "c": "ticket",
+   "n": [
+    "세탁 1kg 마트",
+    "Laundry per kilo"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "몬티·테르미니",
+    "Monti / Termini"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1kg 6유로, 당일 저녁 완료. 급행은 12유로입니다.",
+    "Posted gate price at Monti / Termini; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-231",
+   "c": "ticket",
+   "n": [
+    "로마 와이파이 라우터",
+    "Rome Wi-Fi router"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    5,
+    8
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "피우미치노공항",
+    "Fiumicino"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 5유로, 5일 30유로. 유심과 비교하세요.",
+    "Posted gate price at Fiumicino; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-229",
+   "c": "ticket",
+   "n": [
+    "로마 사진 인화",
+    "Photo printing, Rome"
+   ],
+   "s": [
+    "1장",
+    "per print"
+   ],
+   "f": [
+    0.4,
+    1
+   ],
+   "tg": [
+    "1장",
+    "per print"
+   ],
+   "tp": [
+    "테르미니·몬티",
+    "Termini / Monti"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1장 0.4유로, 10분 소요. 여권사진은 8유로입니다.",
+    "Posted gate price at Termini / Monti; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1.4,
+   "rip": 2.0,
+   "fixed": 0
+  },
+  {
    "id": "rom-colosseum",
    "c": "ticket",
    "ic": "ticket",
@@ -3864,6 +11640,1842 @@
     "Book on the official site; walk-up queues run two hours."
    ],
    "ph": []
+  },
+  {
+   "id": "rome-v9-165",
+   "c": "mart",
+   "n": [
+    "로마 보조배터리",
+    "Power bank"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가",
+    "electronics shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "electronics shop shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-164",
+   "c": "mart",
+   "n": [
+    "로마 우산 1개",
+    "Umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "코업·약국",
+    "Coop / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·약국 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Coop / pharmacy price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-154",
+   "c": "mart",
+   "n": [
+    "로마 올리브 오일 1L",
+    "Olive oil, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Coop / Conad price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-155",
+   "c": "mart",
+   "n": [
+    "로마 커피 원두 500g",
+    "Coffee beans, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Coop / Conad shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-156",
+   "c": "mart",
+   "n": [
+    "로마 맥주 6캔",
+    "Beer, 6 cans"
+   ],
+   "s": [
+    "6캔",
+    "6 cans"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "6캔",
+    "6 cans"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Coop / Conad price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-162",
+   "c": "mart",
+   "n": [
+    "로마 세탁세제 1L",
+    "Laundry detergent, one litre"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Coop / Conad shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-171",
+   "c": "mart",
+   "n": [
+    "로마 냉동 만두",
+    "Frozen dumplings"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "에스퀼리노 마트",
+    "Esquilino grocers"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "에스퀼리노 마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Esquilino grocers shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-181",
+   "c": "mart",
+   "n": [
+    "로마 면도기",
+    "Razor"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "약국",
+    "pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "약국 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "pharmacy shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-247",
+   "c": "mart",
+   "n": [
+    "로마 마트 도시락",
+    "Supermarket bento, Rome"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "코업",
+    "Coop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Coop price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-314",
+   "c": "mart",
+   "n": [
+    "로마 구안찰레 100g",
+    "Guanciale, 100 g"
+   ],
+   "s": [
+    "100g",
+    "100 g"
+   ],
+   "f": [
+    3.5,
+    6
+   ],
+   "tg": [
+    "100g",
+    "100 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-316",
+   "c": "mart",
+   "n": [
+    "로마 발사믹 250ml 마트",
+    "Balsamic vinegar, 250 ml"
+   ],
+   "s": [
+    "250ml",
+    "250 ml"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "250ml",
+    "250 ml"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-147",
+   "c": "mart",
+   "n": [
+    "로마 인스턴트 커피",
+    "Instant coffee jar"
+   ],
+   "s": [
+    "1병",
+    "one jar"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1병",
+    "one jar"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Coop / Conad shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-157",
+   "c": "mart",
+   "n": [
+    "로마 사이다 6캔",
+    "Soda, 6 cans"
+   ],
+   "s": [
+    "6캔",
+    "6 cans"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "6캔",
+    "6 cans"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Coop / Conad shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-161",
+   "c": "mart",
+   "n": [
+    "로마 샴푸 1병",
+    "Shampoo"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "약국·코업",
+    "pharmacy / Coop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "약국·코업 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "pharmacy / Coop shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-173",
+   "c": "mart",
+   "n": [
+    "로마 차 1상자",
+    "Tea bags, box"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "코업",
+    "Coop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Coop shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-248",
+   "c": "mart",
+   "n": [
+    "로마 마트 샐러드",
+    "Supermarket salad, Rome"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "코업",
+    "Coop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Coop shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-312",
+   "c": "mart",
+   "n": [
+    "로마 그라나 파다노 100g",
+    "Grana Padano, 100 g"
+   ],
+   "s": [
+    "100g",
+    "100 g"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "100g",
+    "100 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-313",
+   "c": "mart",
+   "n": [
+    "로마 판체타 100g",
+    "Pancetta, 100 g"
+   ],
+   "s": [
+    "100g",
+    "100 g"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "100g",
+    "100 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-163",
+   "c": "mart",
+   "n": [
+    "로마 휴지 4롤",
+    "Toilet paper, 4 rolls"
+   ],
+   "s": [
+    "4롤",
+    "4 rolls"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "4롤",
+    "4 rolls"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Coop / Conad shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-167",
+   "c": "mart",
+   "n": [
+    "로마 코코넛 워터 병",
+    "Coconut water bottle"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "코업",
+    "Coop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Coop shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-168",
+   "c": "mart",
+   "n": [
+    "로마 아이스크림 1개",
+    "Ice cream, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "코업",
+    "Coop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Coop price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-175",
+   "c": "mart",
+   "n": [
+    "로마 땅콩 캔",
+    "Peanuts, can"
+   ],
+   "s": [
+    "1캔",
+    "one can"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "1캔",
+    "one can"
+   ],
+   "tp": [
+    "코업",
+    "Coop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Coop shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-182",
+   "c": "mart",
+   "n": [
+    "로마 칫솔",
+    "Toothbrush"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "약국",
+    "pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "약국 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "pharmacy price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-183",
+   "c": "mart",
+   "n": [
+    "로마 모짜렐라 250g",
+    "Mozzarella, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Coop / Conad shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-311",
+   "c": "mart",
+   "n": [
+    "로마 리코타 250g",
+    "Ricotta, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-315",
+   "c": "mart",
+   "n": [
+    "로마 토마토 소스 1병",
+    "Tomato sauce, 1 jar"
+   ],
+   "s": [
+    "1병",
+    "per jar"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1병",
+    "per jar"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-149",
+   "c": "mart",
+   "n": [
+    "로마 라면 5개",
+    "Instant noodles, 5"
+   ],
+   "s": [
+    "5개",
+    "5 packs"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "5개",
+    "5 packs"
+   ],
+   "tp": [
+    "에스퀼리노 마트",
+    "Esquilino grocers"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "에스퀼리노 마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Esquilino grocers price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-151",
+   "c": "mart",
+   "n": [
+    "로마 어묵 1팩",
+    "Surimi pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Coop / Conad price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-153",
+   "c": "mart",
+   "n": [
+    "로마 간장 1병",
+    "Soy sauce bottle"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "에스퀼리노 마트",
+    "Esquilino grocers"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "에스퀼리노 마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Esquilino grocers price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-159",
+   "c": "mart",
+   "n": [
+    "로마 과자 1봉",
+    "Local biscuits"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Coop / Conad shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-160",
+   "c": "mart",
+   "n": [
+    "로마 치약 1개",
+    "Toothpaste"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "약국·코업",
+    "pharmacy / Coop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "약국·코업 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "pharmacy / Coop shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-250",
+   "c": "mart",
+   "n": [
+    "로마 마트 쿠키",
+    "Supermarket cookies, Rome"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "코업",
+    "Coop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Coop shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-145",
+   "c": "mart",
+   "n": [
+    "로마 계란 6개",
+    "Eggs, 6"
+   ],
+   "s": [
+    "6개",
+    "6 eggs"
+   ],
+   "f": [
+    2,
+    3
+   ],
+   "tg": [
+    "6개",
+    "6 eggs"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Coop / Conad shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-150",
+   "c": "mart",
+   "n": [
+    "로마 쌀 1kg",
+    "Rice, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    2,
+    3
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Coop / Conad price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-152",
+   "c": "mart",
+   "n": [
+    "로마 두부 1팩",
+    "Tofu, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    2,
+    3
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "에스퀼리노 마트",
+    "Esquilino grocers"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "에스퀼리노 마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Esquilino grocers shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-166",
+   "c": "mart",
+   "n": [
+    "로마 밀크티 1병",
+    "Bottled milk tea"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    2,
+    3
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "코업",
+    "Coop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Coop shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-169",
+   "c": "mart",
+   "n": [
+    "로마 컵라면",
+    "Cup noodles"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    1.5,
+    3
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "코업",
+    "Coop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Coop price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-170",
+   "c": "mart",
+   "n": [
+    "로마 통조림 참치",
+    "Canned tuna"
+   ],
+   "s": [
+    "1캔",
+    "one can"
+   ],
+   "f": [
+    2,
+    3
+   ],
+   "tg": [
+    "1캔",
+    "one can"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Coop / Conad price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-144",
+   "c": "mart",
+   "n": [
+    "로마 요거트 4개",
+    "Yoghurt, 4 cups"
+   ],
+   "s": [
+    "4개",
+    "4 cups"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "4개",
+    "4 cups"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Coop / Conad shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-146",
+   "c": "mart",
+   "n": [
+    "로마 식빵 1봉",
+    "Sliced bread"
+   ],
+   "s": [
+    "1봉",
+    "one loaf"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1봉",
+    "one loaf"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Coop / Conad shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-148",
+   "c": "mart",
+   "n": [
+    "로마 연유 1캔",
+    "Condensed milk"
+   ],
+   "s": [
+    "1캔",
+    "one can"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1캔",
+    "one can"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Coop / Conad price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-174",
+   "c": "mart",
+   "n": [
+    "로마 파인애플 캔",
+    "Canned pineapple"
+   ],
+   "s": [
+    "1캔",
+    "one can"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1캔",
+    "one can"
+   ],
+   "tp": [
+    "코업",
+    "Coop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Coop shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-176",
+   "c": "mart",
+   "n": [
+    "로마 두유 1병",
+    "Soy milk bottle"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "코업",
+    "Coop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Coop shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-177",
+   "c": "mart",
+   "n": [
+    "로마 초콜릿 1개",
+    "Chocolate bar"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "코업",
+    "Coop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Coop shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-178",
+   "c": "mart",
+   "n": [
+    "로마 젤리 1봉",
+    "Jelly pack"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "코업",
+    "Coop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Coop shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-179",
+   "c": "mart",
+   "n": [
+    "로마 감자칩",
+    "Potato chips"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "코업",
+    "Coop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Coop price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-180",
+   "c": "mart",
+   "n": [
+    "로마 캔커피",
+    "Canned coffee"
+   ],
+   "s": [
+    "1캔",
+    "each"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1캔",
+    "each"
+   ],
+   "tp": [
+    "코업",
+    "Coop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Coop shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-251",
+   "c": "mart",
+   "n": [
+    "로마 마트 빵",
+    "Supermarket bread, Rome"
+   ],
+   "s": [
+    "1봉",
+    "one loaf"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1봉",
+    "one loaf"
+   ],
+   "tp": [
+    "코업",
+    "Coop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Coop price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-249",
+   "c": "mart",
+   "n": [
+    "로마 마트 요거트",
+    "Supermarket yoghurt, Rome"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    1,
+    2
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "코업",
+    "Coop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Coop shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 2.7,
+   "rip": 4.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-143",
+   "c": "mart",
+   "n": [
+    "로마 우유 1L",
+    "Milk carton, one litre"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    1.0,
+    1.5
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Coop / Conad price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 2.0,
+   "rip": 3.0,
+   "fixed": 0
+  },
+  {
+   "id": "rome-v9-142",
+   "c": "mart",
+   "n": [
+    "로마 생수 1.5L",
+    "Water, 1.5 L"
+   ],
+   "s": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "f": [
+    0.3,
+    0.6
+   ],
+   "tg": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "tp": [
+    "코업·콘",
+    "Coop / Conad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업·콘 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Coop / Conad price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 0.8,
+   "rip": 1.2,
+   "fixed": 0
   },
   {
    "id": "rome-m26",

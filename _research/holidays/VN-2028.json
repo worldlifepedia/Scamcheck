@@ -1,0 +1,42 @@
+[
+ {
+  "date": "2028-01-01",
+  "name": "New Year's Day",
+  "countryCode": "VN",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-04-30",
+  "name": "Reunification Day",
+  "countryCode": "VN",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-05-01",
+  "name": "Labour Day",
+  "countryCode": "VN",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-09-02",
+  "name": "National Day",
+  "countryCode": "VN",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ }
+]

@@ -232,6 +232,510 @@
  ],
  "items": [
   {
+   "id": "marrakech-v9-007",
+   "c": "taxi",
+   "n": [
+    "그랑택시 → 에사우이라",
+    "Grand taxi → Essaouira"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    500,
+    700
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "바브 도카라",
+    "Bab Doukkala"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 30분 500디르함. CTM 버스는 100디르함입니다.",
+    "Posted fare at Bab Doukkala; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 945.0,
+   "rip": 1400.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-011",
+   "c": "taxi",
+   "n": [
+    "렌터카 1일 소형",
+    "Compact rental car, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    300,
+    450
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "공항·게리즈 렌터카",
+    "airport / Gueliz desks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "보험료 하루 100디르함 별도. 메디나 안은 차가 못 들어갑니다.",
+    "Posted fare at airport / Gueliz desks; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-002",
+   "c": "taxi",
+   "n": [
+    "공항 → 아가파이 택시",
+    "Airport → Agafay taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    250,
+    350
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "메나라공항",
+    "RAK"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40분 250디르함. 사막 캠프 픽업은 무료인 상품이 많습니다.",
+    "Posted fare at RAK; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-006",
+   "c": "taxi",
+   "n": [
+    "그랑택시 → 우르리카",
+    "Grand taxi → Ourika"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    200,
+    300
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "바브 에르로브",
+    "Bab Laksour"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 200디르함, 6인승. 계곡 입구까지입니다.",
+    "Posted fare at Bab Laksour; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-008",
+   "c": "taxi",
+   "n": [
+    "CTM 아가디르 버스",
+    "CTM bus to Agadir"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    100,
+    150
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "CTM 터미널",
+    "CTM terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 100디르함. 에어컨 버스, 좌석 지정제입니다.",
+    "Posted fare at CTM terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-009",
+   "c": "taxi",
+   "n": [
+    "기차 카사블랑카",
+    "Train to Casablanca"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    100,
+    150
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "마라케시 역",
+    "Marrakech Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 100디르함, 1등석 150디르함.",
+    "Posted fare at Marrakech Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-013",
+   "c": "taxi",
+   "n": [
+    "자전거 대여 1일",
+    "Bicycle rental, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    80,
+    150
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "게리즈 대여점",
+    "Gueliz rental shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 80디르함, 자물쇠 포함. 메디나 골목은 자전거로 다니기 어렵습니다.",
+    "Posted fare at Gueliz rental shops; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bike",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-014",
+   "c": "taxi",
+   "n": [
+    "마차 30분 마트",
+    "Caliche ride, 30 min"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    100,
+    150
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "제마 엘 프나",
+    "Jemaa el-Fnaa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30분 100디르함, 4인승. 코스와 값을 타기 전에 정하세요.",
+    "Posted fare at Jemaa el-Fnaa; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-005",
+   "c": "taxi",
+   "n": [
+    "그랑택시 메디나 → 팔메레",
+    "Grand taxi Medina → Palmeraie"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    80,
+    120
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "바브 도카라",
+    "Bab Doukkala"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "20분 80디르함, 정찰 협의. 앱 택시는 60디르함입니다.",
+    "Posted fare at Bab Doukkala; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-001",
+   "c": "taxi",
+   "n": [
+    "공항 → 게리즈 택시",
+    "Airport → Gueliz taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    70,
+    100
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "메나라공항",
+    "RAK"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "20분 70디르함, 정찰제 택시입니다.",
+    "Posted fare at RAK; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-010",
+   "c": "taxi",
+   "n": [
+    "버스 카사블랑카",
+    "Bus to Casablanca"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    70,
+    100
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "CTM 터미널",
+    "CTM terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 30분 70디르함. 기차보다 40분 더 걸립니다.",
+    "Posted fare at CTM terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-004",
+   "c": "taxi",
+   "n": [
+    "메디나 → 신시가지 쁘띠택시",
+    "Medina → new town petit taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    25,
+    35
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "제마 엘 프나",
+    "Jemaa el-Fnaa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "15분 25디르함. 저녁에는 잡히지 않는 시간대가 있습니다.",
+    "Posted fare at Jemaa el-Fnaa; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-003",
+   "c": "taxi",
+   "n": [
+    "메디나 → 게리즈 쁘띠택시",
+    "Medina → Gueliz petit taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    20,
+    30
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "제마 엘 프나",
+    "Jemaa el-Fnaa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10분 20디르함, 3인까지 탑니다. 미터를 켜는지 확인하세요.",
+    "Posted fare at Jemaa el-Fnaa; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-012",
+   "c": "taxi",
+   "n": [
+    "휘발유 1L",
+    "Petrol, 1 litre"
+   ],
+   "s": [
+    "1L",
+    "1 litre"
+   ],
+   "f": [
+    15,
+    16
+   ],
+   "tg": [
+    "1L",
+    "1 litre"
+   ],
+   "tp": [
+    "아프리키아·셸 주유소",
+    "Afriquia / Shell"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1L 15디르함 안팎. 전국 거의 동일합니다.",
+    "Posted fare at Afriquia / Shell; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
    "id": "rak-airport",
    "c": "taxi",
    "ic": "taxi",
@@ -592,6 +1096,618 @@
    "ph": []
   },
   {
+   "id": "marrakech-v9-133",
+   "c": "fruit",
+   "n": [
+    "아르간 오일 250ml 마트",
+    "Argan oil, 250 ml"
+   ],
+   "s": [
+    "250ml",
+    "250 ml"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "250ml",
+    "250 ml"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Medina market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-269",
+   "c": "fruit",
+   "n": [
+    "마라케시 대추야자 2kg",
+    "Dates, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Medina market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-129",
+   "c": "fruit",
+   "n": [
+    "호두 500g 마트",
+    "Walnuts, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Medina market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-131",
+   "c": "fruit",
+   "n": [
+    "아몬드 페이스트 500g",
+    "Almond paste, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    80,
+    140
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Medina market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-128",
+   "c": "fruit",
+   "n": [
+    "알몬드 500g",
+    "Almonds, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    70,
+    120
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Medina market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-265",
+   "c": "fruit",
+   "n": [
+    "마라케시 사포테 1kg",
+    "Zapote, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Medina market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-132",
+   "c": "fruit",
+   "n": [
+    "오렌지 꽃물 100ml",
+    "Orange blossom water, 100 ml"
+   ],
+   "s": [
+    "100ml",
+    "100 ml"
+   ],
+   "f": [
+    30,
+    60
+   ],
+   "tg": [
+    "100ml",
+    "100 ml"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Medina market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-123",
+   "c": "fruit",
+   "n": [
+    "포도 1kg 마트",
+    "Grapes, 1 kg at a market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    30,
+    55
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Medina market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 74.25,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-125",
+   "c": "fruit",
+   "n": [
+    "자두 1kg 마트",
+    "Plums, 1 kg at a market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    30,
+    55
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Medina market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 74.25,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-127",
+   "c": "fruit",
+   "n": [
+    "수박 1통 마트",
+    "Watermelon, whole"
+   ],
+   "s": [
+    "1통",
+    "whole"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "tg": [
+    "1통",
+    "whole"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Medina market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-300",
+   "c": "fruit",
+   "n": [
+    "마라케시 레몬 2kg",
+    "Lemons, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Medina market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-266",
+   "c": "fruit",
+   "n": [
+    "마라케시 수박 1/2통",
+    "Watermelon, half"
+   ],
+   "s": [
+    "1/2통",
+    "half"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1/2통",
+    "half"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Medina market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-126",
+   "c": "fruit",
+   "n": [
+    "멜론 1개 마트",
+    "Melon, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Medina market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-267",
+   "c": "fruit",
+   "n": [
+    "마라케시 레몬 1kg 마트",
+    "Lemons, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Medina market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-268",
+   "c": "fruit",
+   "n": [
+    "마라케시 오렌지 주스 1L",
+    "Orange juice, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Medina market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-124",
+   "c": "fruit",
+   "n": [
+    "바나나 1kg 마트",
+    "Bananas, 1 kg at a market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Medina market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-293",
+   "c": "fruit",
+   "n": [
+    "마라케시 수박 컵",
+    "Watermelon cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "제마 엘 프나",
+    "Jemaa el-Fnaa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "제마 엘 프나 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Jemaa el-Fnaa price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
    "id": "marrakech-c045",
    "c": "fruit",
    "ic": "food",
@@ -779,6 +1895,2166 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "marrakech-v9-092",
+   "c": "dining",
+   "n": [
+    "호텔 뷔페",
+    "Hotel buffet"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "히베르나주",
+    "Hivernage"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "히베르나주 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Hivernage tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-093",
+   "c": "dining",
+   "n": [
+    "게리즈 프렌치",
+    "Gueliz French dinner"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "게리즈 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Gueliz tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-091",
+   "c": "dining",
+   "n": [
+    "리야드 저녁",
+    "Riad dinner"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    250,
+    450
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나 리야드",
+    "Medina riads"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 리야드 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Medina riads tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-099",
+   "c": "dining",
+   "n": [
+    "스시 세트",
+    "Sushi set"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "게리즈 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Gueliz tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-115",
+   "c": "dining",
+   "n": [
+    "아가파이 캠프 저녁",
+    "Agafay camp dinner"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "아가파이",
+    "Agafay"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아가파이 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Agafay tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-114",
+   "c": "dining",
+   "n": [
+    "타진 세트 2인",
+    "Tagine set for two"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    160,
+    280
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Medina tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 378.0,
+   "rip": 560.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-056",
+   "c": "dining",
+   "n": [
+    "메슈이 마트",
+    "Mechoui at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시세. 무게를 재기 전에 값을 정하세요.",
+    "Medina price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-097",
+   "c": "dining",
+   "n": [
+    "인도 커리 세트",
+    "Indian curry set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "게리즈 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Gueliz local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-213",
+   "c": "dining",
+   "n": [
+    "마라케시 메슈이 세트",
+    "Marrakech mechoui set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Medina local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-094",
+   "c": "dining",
+   "n": [
+    "이탈리안 파스타",
+    "Italian pasta"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "게리즈 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Gueliz tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-100",
+   "c": "dining",
+   "n": [
+    "브런치 세트",
+    "Brunch set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "게리즈 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Gueliz price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-089",
+   "c": "dining",
+   "n": [
+    "루프탑 타진",
+    "Rooftop tagine"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Medina tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-113",
+   "c": "dining",
+   "n": [
+    "양고기 타진",
+    "Lamb tagine"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    100,
+    170
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Medina local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 229.5,
+   "rip": 340.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-117",
+   "c": "dining",
+   "n": [
+    "에사우이라 생선",
+    "Essaouira fish plate"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    100,
+    160
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "에사우이라",
+    "Essaouira"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "에사우이라 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Essaouira local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 216.0,
+   "rip": 320.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-095",
+   "c": "dining",
+   "n": [
+    "피자 마트",
+    "Pizza at a shop"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    80,
+    150
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "게리즈 시세. 무게를 재기 전에 값을 정하세요.",
+    "Gueliz price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-098",
+   "c": "dining",
+   "n": [
+    "중국 볶음면",
+    "Chinese fried noodles"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "게리즈 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Gueliz local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-055",
+   "c": "dining",
+   "n": [
+    "탄지아 마트",
+    "Tanjia at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    80,
+    140
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시세. 무게를 재기 전에 값을 정하세요.",
+    "Medina price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-106",
+   "c": "dining",
+   "n": [
+    "리야드 아침 세트",
+    "Riad breakfast set"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    80,
+    140
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나 리야드",
+    "Medina riads"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 리야드 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Medina riads tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-116",
+   "c": "dining",
+   "n": [
+    "우르리카 강변 식당",
+    "Ourika riverside restaurant"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    80,
+    140
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "우르리카",
+    "Ourika"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "우르리카 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Ourika tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-110",
+   "c": "dining",
+   "n": [
+    "양 머리 요리",
+    "Sheep head dish"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Medina; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 175.5,
+   "rip": 260.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-112",
+   "c": "dining",
+   "n": [
+    "치킨 타진 레몬",
+    "Chicken tagine with lemon"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Medina local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 175.5,
+   "rip": 260.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-090",
+   "c": "dining",
+   "n": [
+    "광장 노점 저녁",
+    "Square stall dinner"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    60,
+    120
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "제마 엘 프나",
+    "Jemaa el-Fnaa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "제마 엘 프나 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Jemaa el-Fnaa tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-096",
+   "c": "dining",
+   "n": [
+    "버거 마트",
+    "Burger at a shop"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    70,
+    120
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "게리즈 시세. 무게를 재기 전에 값을 정하세요.",
+    "Gueliz price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-111",
+   "c": "dining",
+   "n": [
+    "메디나 생선 타진",
+    "Medina fish tagine"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    70,
+    120
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Medina local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-053",
+   "c": "dining",
+   "n": [
+    "타진 마트",
+    "Tagine at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    60,
+    110
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시세. 무게를 재기 전에 값을 정하세요.",
+    "Medina price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 148.5,
+   "rip": 220.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-103",
+   "c": "dining",
+   "n": [
+    "맥도날드 마라케시 세트",
+    "McDonald's Marrakech set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    70,
+    110
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "맥도날드",
+    "McDonald's"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "맥도날드 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "McDonald's posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 148.5,
+   "rip": 220.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-067",
+   "c": "dining",
+   "n": [
+    "오징어 튀김",
+    "Fried calamari"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Medina local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-104",
+   "c": "dining",
+   "n": [
+    "KFC 마라케시 세트",
+    "KFC Marrakech set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    65,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "KFC",
+    "KFC"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "KFC 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "KFC posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-107",
+   "c": "dining",
+   "n": [
+    "게리즈 아침 세트",
+    "Gueliz breakfast set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "게리즈 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Gueliz price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-212",
+   "c": "dining",
+   "n": [
+    "마라케시 케프타 꼬치",
+    "Marrakech kefta skewers"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "제마 엘 프나",
+    "Jemaa el-Fnaa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "제마 엘 프나 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Jemaa el-Fnaa; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-295",
+   "c": "dining",
+   "n": [
+    "마라케시 쿠스쿠스 마트",
+    "Couscous at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Medina market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-065",
+   "c": "dining",
+   "n": [
+    "메르게즈 소시지",
+    "Merguez sausage"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Medina; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-073",
+   "c": "dining",
+   "n": [
+    "셀루 마트",
+    "Sellou at a sweets shop"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    40,
+    80
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시세. 무게를 재기 전에 값을 정하세요.",
+    "Medina price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-074",
+   "c": "dining",
+   "n": [
+    "가젤 뿔 과자",
+    "Kaab el ghazal"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    40,
+    80
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시세. 무게를 재기 전에 값을 정하세요.",
+    "Medina price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-061",
+   "c": "dining",
+   "n": [
+    "타크투카 마트",
+    "Taktouka at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시세. 무게를 재기 전에 값을 정하세요.",
+    "Medina price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-062",
+   "c": "dining",
+   "n": [
+    "브리우아트 3개",
+    "Briouat, three"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Medina; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-066",
+   "c": "dining",
+   "n": [
+    "정어리 구이",
+    "Grilled sardines"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Medina; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-084",
+   "c": "dining",
+   "n": [
+    "스민 1병",
+    "Smen, one jar"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시세. 무게를 재기 전에 값을 정하세요.",
+    "Medina price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-101",
+   "c": "dining",
+   "n": [
+    "카페 디저트 마트",
+    "Cafe dessert"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "게리즈 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Gueliz price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-105",
+   "c": "dining",
+   "n": [
+    "메디나식 아침 세트",
+    "Medina breakfast set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Medina local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-215",
+   "c": "dining",
+   "n": [
+    "마라케시 아침 세트",
+    "Marrakech breakfast set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "게리즈 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Gueliz price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-075",
+   "c": "dining",
+   "n": [
+    "그리바 마트",
+    "Ghriba at a sweets shop"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    30,
+    60
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시세. 무게를 재기 전에 값을 정하세요.",
+    "Medina price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-102",
+   "c": "dining",
+   "n": [
+    "스타벅스 마라케시 라떼",
+    "Starbucks Marrakech latte"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "스타벅스",
+    "Starbucks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스타벅스 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Starbucks posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-273",
+   "c": "dining",
+   "n": [
+    "마라케시 시장 아침",
+    "Market breakfast plate"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    30,
+    60
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Medina market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-274",
+   "c": "dining",
+   "n": [
+    "마라케시 올리브 플레이트",
+    "Olive plate"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Medina market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-275",
+   "c": "dining",
+   "n": [
+    "마라케시 허브 차 세트",
+    "Herbal tea set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Medina price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-058",
+   "c": "dining",
+   "n": [
+    "하리라 마트",
+    "Harira at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시세. 무게를 재기 전에 값을 정하세요.",
+    "Medina price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-085",
+   "c": "dining",
+   "n": [
+    "올리브 마트",
+    "Olives at a stall"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시세. 무게를 재기 전에 값을 정하세요.",
+    "Medina price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-086",
+   "c": "dining",
+   "n": [
+    "보존 레몬",
+    "Preserved lemons"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시세. 무게를 재기 전에 값을 정하세요.",
+    "Medina price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-109",
+   "c": "dining",
+   "n": [
+    "광장 달팽이 수프",
+    "Snail soup at the square"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "제마 엘 프나",
+    "Jemaa el-Fnaa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "제마 엘 프나 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Jemaa el-Fnaa; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-078",
+   "c": "dining",
+   "n": [
+    "아보카도 스무디 마트",
+    "Avocado smoothie at a stall"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Medina; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-059",
+   "c": "dining",
+   "n": [
+    "비사라 마트",
+    "Bissara at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시세. 무게를 재기 전에 값을 정하세요.",
+    "Medina price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-082",
+   "c": "dining",
+   "n": [
+    "누스누스",
+    "Nous nous coffee"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "게리즈 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Gueliz price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-069",
+   "c": "dining",
+   "n": [
+    "바그리르 마트",
+    "Baghrir at a stall"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Medina; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-070",
+   "c": "dining",
+   "n": [
+    "하르샤 마트",
+    "Harcha at a stall"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Medina; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-071",
+   "c": "dining",
+   "n": [
+    "스펠라 마트",
+    "Sfaa at a stall"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Medina; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-080",
+   "c": "dining",
+   "n": [
+    "민트티 마트",
+    "Mint tea at a cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Medina price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-083",
+   "c": "dining",
+   "n": [
+    "라입 마트",
+    "Raib at a stall"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Medina; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-108",
+   "c": "dining",
+   "n": [
+    "광장 주스 스탠드",
+    "Square juice stand"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "제마 엘 프나",
+    "Jemaa el-Fnaa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "제마 엘 프나 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Jemaa el-Fnaa; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-068",
+   "c": "dining",
+   "n": [
+    "므스멘 마트",
+    "Msemen at a stall"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Medina; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
   },
   {
    "id": "rak-tagine",
@@ -1791,6 +5067,1590 @@
    "ph": []
   },
   {
+   "id": "marrakech-v9-250",
+   "c": "gift",
+   "n": [
+    "마라케시 은 팔찌",
+    "Marrakech silver bracelet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Medina souk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-261",
+   "c": "gift",
+   "n": [
+    "마라케시 은반지",
+    "Marrakech silver ring"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Medina souk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-185",
+   "c": "gift",
+   "n": [
+    "베르베르 목걸이",
+    "Berber necklace"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    350
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Medina souk price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-256",
+   "c": "gift",
+   "n": [
+    "마라케시 견과 1kg 마트",
+    "Marrakech nuts, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    150,
+    280
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Medina souk price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 378.0,
+   "rip": 560.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-177",
+   "c": "gift",
+   "n": [
+    "모로코 랜턴 소형",
+    "Small Moroccan lantern"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    100,
+    250
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Medina souk price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-179",
+   "c": "gift",
+   "n": [
+    "타진 요리 냄비",
+    "Tagine pot"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    100,
+    250
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Medina souk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-249",
+   "c": "gift",
+   "n": [
+    "마라케시 도자기 주전자",
+    "Marrakech ceramic pot"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    100,
+    250
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Medina souk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-260",
+   "c": "gift",
+   "n": [
+    "마라케시 도장",
+    "Marrakech seal"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    100,
+    250
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Medina souk price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-257",
+   "c": "gift",
+   "n": [
+    "마라케시 건과일 1kg 마트",
+    "Marrakech dried fruit, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    120,
+    220
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Medina souk price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 297.0,
+   "rip": 440.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-248",
+   "c": "gift",
+   "n": [
+    "마라케시 마블 접시",
+    "Marrakech marbled plate"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    80,
+    200
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Medina souk price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-176",
+   "c": "gift",
+   "n": [
+    "민트 차 유리잔 세트",
+    "Mint tea glass set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    80,
+    180
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Medina souk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-198",
+   "c": "gift",
+   "n": [
+    "모로코 직조 가방",
+    "Woven Moroccan bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    80,
+    180
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Medina souk price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-199",
+   "c": "gift",
+   "n": [
+    "가죽 지갑 마트",
+    "Leather wallet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    80,
+    180
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Medina souk price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-259",
+   "c": "gift",
+   "n": [
+    "마라케시 직조 가방 마트",
+    "Woven bag, Moroccan"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    80,
+    180
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Medina souk price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-263",
+   "c": "gift",
+   "n": [
+    "마라케시 나무 쟁반",
+    "Marrakech wooden tray"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    80,
+    180
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Medina souk price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-298",
+   "c": "gift",
+   "n": [
+    "마라케시 비치백",
+    "Marrakech beach bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    80,
+    180
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Medina souk price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 243.0,
+   "rip": 360.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-174",
+   "c": "gift",
+   "n": [
+    "가죽 바부시",
+    "Leather babouches"
+   ],
+   "s": [
+    "1켤레",
+    "a pair"
+   ],
+   "f": [
+    80,
+    150
+   ],
+   "tg": [
+    "1켤레",
+    "a pair"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Medina souk price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-192",
+   "c": "gift",
+   "n": [
+    "마라케시 티셔츠",
+    "Marrakech T-shirt"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    60,
+    150
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Medina souk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-201",
+   "c": "gift",
+   "n": [
+    "나무 조각 그릇",
+    "Carved wooden bowl"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60,
+    150
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Medina souk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-253",
+   "c": "gift",
+   "n": [
+    "마라케시 크리스탈 찻잔",
+    "Marrakech crystal tea glass"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60,
+    150
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Medina souk price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-258",
+   "c": "gift",
+   "n": [
+    "마라케시 목각 인형",
+    "Marrakech wooden doll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60,
+    150
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Medina souk price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-290",
+   "c": "gift",
+   "n": [
+    "마라케시 실크 스카프 2",
+    "Marrakech silk scarf"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    60,
+    150
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Medina souk price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-291",
+   "c": "gift",
+   "n": [
+    "마라케시 도자기 그릇",
+    "Marrakech ceramic bowl"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60,
+    150
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Medina souk price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-200",
+   "c": "gift",
+   "n": [
+    "가죽 벨트 마트",
+    "Leather belt"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60,
+    140
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Medina souk price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-262",
+   "c": "gift",
+   "n": [
+    "마라케시 비치 타월",
+    "Marrakech towel"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    60,
+    140
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Medina souk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-299",
+   "c": "gift",
+   "n": [
+    "마라케시 가죽 노트",
+    "Marrakech leather notebook"
+   ],
+   "s": [
+    "1권",
+    "each"
+   ],
+   "f": [
+    60,
+    140
+   ],
+   "tg": [
+    "1권",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Medina souk price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-203",
+   "c": "gift",
+   "n": [
+    "아몬드 과자 선물",
+    "Almond sweet gift box"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    60,
+    130
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Medina souk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 175.5,
+   "rip": 260.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-183",
+   "c": "gift",
+   "n": [
+    "향신료 선물 세트",
+    "Spice gift set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    50,
+    120
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Medina souk price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-189",
+   "c": "gift",
+   "n": [
+    "로컬 꿀 500g 마트",
+    "Local honey, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    60,
+    120
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Medina souk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-289",
+   "c": "gift",
+   "n": [
+    "마라케시 가죽 필통",
+    "Marrakech leather pencil case"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    50,
+    120
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Medina souk price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-255",
+   "c": "gift",
+   "n": [
+    "마라케시 커피 분말 선물",
+    "Marrakech coffee gift"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    50,
+    110
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Medina souk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 148.5,
+   "rip": 220.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-190",
+   "c": "gift",
+   "n": [
+    "로컬 차 250g 마트",
+    "Local tea, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    50,
+    100
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Medina souk price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-191",
+   "c": "gift",
+   "n": [
+    "모로코 초콜릿 선물",
+    "Moroccan chocolate gift"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    40,
+    90
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "게리즈 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Gueliz price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-195",
+   "c": "gift",
+   "n": [
+    "모로코 머그컵",
+    "Moroccan mug"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    40,
+    90
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Medina souk price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-196",
+   "c": "gift",
+   "n": [
+    "모로코 향초",
+    "Moroccan scented candle"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    40,
+    90
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Medina souk price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-202",
+   "c": "gift",
+   "n": [
+    "타진 미니어처",
+    "Miniature tagine"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    40,
+    90
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Medina souk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-254",
+   "c": "gift",
+   "n": [
+    "마라케시 향초 마트",
+    "Marrakech scented candle"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    40,
+    90
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "게리즈 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Gueliz price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-285",
+   "c": "gift",
+   "n": [
+    "마라케시 타월 마트",
+    "Marrakech hand towel"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    40,
+    90
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Medina souk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-197",
+   "c": "gift",
+   "n": [
+    "모로코 손수건",
+    "Moroccan handkerchief"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    30,
+    70
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Medina souk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-252",
+   "c": "gift",
+   "n": [
+    "마라케시 자수 손수건",
+    "Marrakech embroidered handkerchief"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    30,
+    70
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Medina souk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-264",
+   "c": "gift",
+   "n": [
+    "마라케시 엽서 세트",
+    "Marrakech postcard set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    20,
+    60
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Medina souk price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-188",
+   "c": "gift",
+   "n": [
+    "모로코 목욕 장갑",
+    "Kessa glove"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    20,
+    50
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Medina souk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-193",
+   "c": "gift",
+   "n": [
+    "마라케시 자석 3개",
+    "Marrakech magnets, 3"
+   ],
+   "s": [
+    "3개",
+    "3 pcs"
+   ],
+   "f": [
+    20,
+    50
+   ],
+   "tg": [
+    "3개",
+    "3 pcs"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Medina souk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-194",
+   "c": "gift",
+   "n": [
+    "마라케시 엽서 10장",
+    "Marrakech postcards, 10"
+   ],
+   "s": [
+    "10장",
+    "10 sheets"
+   ],
+   "f": [
+    10,
+    30
+   ],
+   "tg": [
+    "10장",
+    "10 sheets"
+   ],
+   "tp": [
+    "메디나 수크",
+    "Medina souk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 수크 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Medina souk price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
    "id": "rak-rug",
    "c": "gift",
    "ic": "gift",
@@ -2716,6 +7576,1698 @@
    "ph": []
   },
   {
+   "id": "marrakech-v9-031",
+   "c": "ticket",
+   "n": [
+    "메르주가 3일",
+    "Merzouga three-day tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "메디나 픽업",
+    "Medina pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3일 1,500디르함, 낙타·텐트 포함. 사하라 별이 가장 좋습니다.",
+    "Posted gate price at Medina pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 3375.0,
+   "rip": 5000.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-032",
+   "c": "ticket",
+   "n": [
+    "자고라 2일",
+    "Zagora two-day tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1200,
+    1800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "메디나 픽업",
+    "Medina pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2일 1,200디르함, 낙타 포함. 메르주가보다 3시간 가깝습니다.",
+    "Posted gate price at Medina pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2430.0,
+   "rip": 3600.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-205",
+   "c": "ticket",
+   "n": [
+    "마라케시 사진 촬영",
+    "Marrakech photo shoot"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    800,
+    1500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 800디르함, 원본 30장. 일출이 가장 좋습니다.",
+    "Posted gate price at Medina; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2025.0,
+   "rip": 3000.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-030",
+   "c": "ticket",
+   "n": [
+    "우아르자자트 1일",
+    "Ouarzazate day trip"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    900,
+    1400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "메디나 픽업",
+    "Medina pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 900디르함, 영화 스튜디오 입장 포함입니다.",
+    "Posted gate price at Medina pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1890.0,
+   "rip": 2800.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-029",
+   "c": "ticket",
+   "n": [
+    "아이트 벤 하두 1일",
+    "Ait Benhaddou day trip"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    800,
+    1200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "메디나 픽업",
+    "Medina pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 800디르함, 점심 포함. 3시간 30분 거리입니다.",
+    "Posted gate price at Medina pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1620.0,
+   "rip": 2400.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-025",
+   "c": "ticket",
+   "n": [
+    "아가파이 사막 캠프",
+    "Agafay desert camp"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    600,
+    1000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "아가파이",
+    "Agafay"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "저녁 포함 600디르함부터, 별보기 캠프는 1,000디르함입니다.",
+    "Posted gate price at Agafay; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1350.0,
+   "rip": 2000.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-037",
+   "c": "ticket",
+   "n": [
+    "사진 투어",
+    "Photo walk"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 500디르함, 보정본 20장. 아침 7시가 사람이 적습니다.",
+    "Posted gate price at Medina; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1215.0,
+   "rip": 1800.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-026",
+   "c": "ticket",
+   "n": [
+    "ATV 1시간",
+    "ATV ride, 1 hour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "팔메레·아가파이",
+    "Palmeraie / Agafay"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 500디르함, 헬멧 포함. 모래 구간은 속도를 줄이세요.",
+    "Posted gate price at Palmeraie / Agafay; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1080.0,
+   "rip": 1600.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-204",
+   "c": "ticket",
+   "n": [
+    "마라케시 스파 90분",
+    "Marrakech spa, 90 min"
+   ],
+   "s": [
+    "90분",
+    "90 min"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "90분",
+    "90 min"
+   ],
+   "tp": [
+    "게리즈·메디나",
+    "Gueliz / Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90분 500디르함, 하맘 포함. 예약이 필요합니다.",
+    "Posted gate price at Gueliz / Medina; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 1080.0,
+   "rip": 1600.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-033",
+   "c": "ticket",
+   "n": [
+    "우주드 폭포 투어",
+    "Ouzoud falls tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "메디나 픽업",
+    "Medina pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 400디르함, 보트 50디르함 별도. 원숭이가 많습니다.",
+    "Posted gate price at Medina pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 945.0,
+   "rip": 1400.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-210",
+   "c": "ticket",
+   "n": [
+    "마라케시 사막 카트",
+    "Marrakech desert quad"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "아가파이",
+    "Agafay"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 400디르함, 헬멧 포함. 2인승 ATV입니다.",
+    "Posted gate price at Agafay; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 945.0,
+   "rip": 1400.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-027",
+   "c": "ticket",
+   "n": [
+    "카트 20분",
+    "Dune buggy, 20 min"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "아가파이",
+    "Agafay"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "20분 300디르함, 2인승. 먼지가 많아 마스크를 챙기세요.",
+    "Posted gate price at Agafay; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-036",
+   "c": "ticket",
+   "n": [
+    "하맘 스파 패키지",
+    "Hammam spa package"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "메디나 리야드",
+    "Medina riads"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 300디르함, 스크럽·오일 포함. 예약이 필요합니다.",
+    "Posted gate price at Medina riads; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-038",
+   "c": "ticket",
+   "n": [
+    "자전거 투어",
+    "Bicycle tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 300디르함, 자전거 포함. 메디나 안은 도보로 바꿉니다.",
+    "Posted gate price at Gueliz; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-041",
+   "c": "ticket",
+   "n": [
+    "승마 1시간",
+    "Horse ride, 1 hour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "팔메레",
+    "Palmeraie"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 300디르함, 헬멧 포함. 말 관리 상태를 먼저 보세요.",
+    "Posted gate price at Palmeraie; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-272",
+   "c": "ticket",
+   "n": [
+    "마라케시 자전거 투어 마트",
+    "Marrakech bike tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 300디르함, 자전거 포함. 메디나 밖 코스입니다.",
+    "Posted gate price at Gueliz; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 675.0,
+   "rip": 1000.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-211",
+   "c": "ticket",
+   "n": [
+    "마라케시 낙타 1시간",
+    "Marrakech camel ride, 1 hour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    250,
+    450
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "팔메레·아가파이",
+    "Palmeraie / Agafay"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 250디르함, 헬멧 포함. 일몰 코스가 좋습니다.",
+    "Posted gate price at Palmeraie / Agafay; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 607.5,
+   "rip": 900.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-028",
+   "c": "ticket",
+   "n": [
+    "우르리카 폭포 투어",
+    "Ourika waterfall tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "우르리카",
+    "Ourika"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "반나절 250디르함, 가이드 포함. 계곡 입장료 20디르함은 별도입니다.",
+    "Posted gate price at Ourika; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-042",
+   "c": "ticket",
+   "n": [
+    "사하라 별보기",
+    "Sahara stargazing"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "아가파이",
+    "Agafay"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 200디르함, 망원경 포함. 달이 없는 주가 가장 좋습니다.",
+    "Posted gate price at Agafay; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-046",
+   "c": "ticket",
+   "n": [
+    "공항 라운지",
+    "Airport lounge"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "메나라공항",
+    "RAK"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "250~400디르함, 3시간. 카드 무료 라운지를 먼저 확인하세요.",
+    "Posted gate price at RAK; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-049",
+   "c": "ticket",
+   "n": [
+    "메디나 골목 투어",
+    "Medina alley tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 250디르함, 가이드 동행. 길을 잃지 않으려면 첫날이 좋습니다.",
+    "Posted gate price at Medina; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-050",
+   "c": "ticket",
+   "n": [
+    "아르간 오일 워크숍",
+    "Argan oil workshop"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "메디나·우르리카",
+    "Medina / Ourika"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 250디르함, 시음·시연 포함. 여성 협동조합이 많습니다.",
+    "Posted gate price at Medina / Ourika; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-294",
+   "c": "ticket",
+   "n": [
+    "마라케시 하맘 60분 마트",
+    "Marrakech hammam, 60 min"
+   ],
+   "s": [
+    "60분",
+    "60 min"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "60분",
+    "60 min"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "60분 250디르함, 비누·수건 포함. 예약이 필요합니다.",
+    "Posted gate price at Medina; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540.0,
+   "rip": 800.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-039",
+   "c": "ticket",
+   "n": [
+    "도보 투어",
+    "Walking tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "제마 엘 프나",
+    "Jemaa el-Fnaa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 200디르함, 무료 투어는 팁제입니다.",
+    "Posted gate price at Jemaa el-Fnaa; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-051",
+   "c": "ticket",
+   "n": [
+    "도자기 워크숍",
+    "Pottery workshop"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 200디르함, 재료 포함. 완성품은 일주일 뒤 찾습니다.",
+    "Posted gate price at Medina; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-207",
+   "c": "ticket",
+   "n": [
+    "마라케시 도예 교실",
+    "Marrakech pottery class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 200디르함, 재료 포함. 완성품은 일주일 뒤 찾습니다.",
+    "Posted gate price at Medina; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-270",
+   "c": "ticket",
+   "n": [
+    "마라케시 마사지 45분",
+    "Marrakech massage, 45 min"
+   ],
+   "s": [
+    "45분",
+    "45 min"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "45분",
+    "45 min"
+   ],
+   "tp": [
+    "게리즈·메디나",
+    "Gueliz / Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "45분 200디르함, 어깨·등 위주입니다.",
+    "Posted gate price at Gueliz / Medina; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 472.5,
+   "rip": 700.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-048",
+   "c": "ticket",
+   "n": [
+    "전통 음악 공연",
+    "Traditional music show"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "메디나 리야드",
+    "Medina riads"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 150디르함, 저녁 식사와 함께면 300디르함입니다.",
+    "Posted gate price at Medina riads; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-052",
+   "c": "ticket",
+   "n": [
+    "짐 배송 호텔→공항",
+    "Luggage delivery hotel → airport"
+   ],
+   "s": [
+    "1개",
+    "per bag"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1개",
+    "per bag"
+   ],
+   "tp": [
+    "리야드 프런트",
+    "riad front desk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1개 150디르함부터, 전날 접수. 메디나 골목 픽업은 별도입니다.",
+    "Posted gate price at riad front desk; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-208",
+   "c": "ticket",
+   "n": [
+    "마라케시 네일 1회",
+    "Marrakech nail salon"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    150,
+    280
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "150디르함부터, 젤은 280디르함입니다.",
+    "Posted gate price at Gueliz; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 378.0,
+   "rip": 560.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-021",
+   "c": "ticket",
+   "n": [
+    "마조렐+이브생로랑 콤보",
+    "Majorelle and YSL combo"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200,
+    250
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "200~250디르함, 두 곳을 한 번에. 온라인 예약이 빠릅니다.",
+    "Posted gate price at Gueliz; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-035",
+   "c": "ticket",
+   "n": [
+    "발마사지 45분",
+    "Foot massage, 45 min"
+   ],
+   "s": [
+    "45분",
+    "45 min"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "45분",
+    "45 min"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "45분 150디르함. 리야드 스파는 2배입니다.",
+    "Posted gate price at Medina; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-040",
+   "c": "ticket",
+   "n": [
+    "요가 클래스 1회",
+    "Yoga class, drop-in"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "게리즈·팔메레",
+    "Gueliz / Palmeraie"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 150디르함, 매트 대여 무료. 아침 수업이 인기입니다.",
+    "Posted gate price at Gueliz / Palmeraie; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-043",
+   "c": "ticket",
+   "n": [
+    "클럽 입장",
+    "Club entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "게리즈·히베르나주",
+    "Gueliz / Hivernage"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "입장 100디르함, 테이블 미니멈 300디르함 별도입니다.",
+    "Posted gate price at Gueliz / Hivernage; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-018",
+   "c": "ticket",
+   "n": [
+    "이브 생 로랑 박물관",
+    "Yves Saint Laurent Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    150
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100~150디르함, 1시간. 마조렐 정원과 도보 5분입니다.",
+    "Posted gate price at Gueliz; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-047",
+   "c": "ticket",
+   "n": [
+    "루프탑 선셋 세트",
+    "Rooftop sunset set"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    150
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "차와 과자 세트 100디르함. 일몰 30분 전에 자리를 잡으세요.",
+    "Posted gate price at Medina; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-045",
+   "c": "ticket",
+   "n": [
+    "볼링 1게임",
+    "Bowling, one game"
+   ],
+   "s": [
+    "1게임",
+    "one game"
+   ],
+   "f": [
+    80,
+    120
+   ],
+   "tg": [
+    "1게임",
+    "one game"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1게임 80디르함, 신발 20디르함입니다.",
+    "Posted gate price at Gueliz; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 162.0,
+   "rip": 240.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-016",
+   "c": "ticket",
+   "n": [
+    "바디 궁전",
+    "Badi Palace"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    70,
+    100
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "카스바",
+    "Kasbah"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "70~100디르함, 1시간. 황새 둥지가 성벽 위에 있습니다.",
+    "Posted gate price at Kasbah; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-017",
+   "c": "ticket",
+   "n": [
+    "사드 왕조 무덤",
+    "Saadian Tombs"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    70,
+    100
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "카스바",
+    "Kasbah"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "70~100디르함, 30분. 오전이 줄이 짧습니다.",
+    "Posted gate price at Kasbah; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-044",
+   "c": "ticket",
+   "n": [
+    "영화관 1회",
+    "Cinema ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "60~90디르함, 프랑스어 자막 상영이 많습니다.",
+    "Posted gate price at Gueliz; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-271",
+   "c": "ticket",
+   "n": [
+    "마라케시 영화관 마트",
+    "Marrakech cinema ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "60~90디르함, 프랑스어 자막이 많습니다.",
+    "Posted gate price at Gueliz; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-023",
+   "c": "ticket",
+   "n": [
+    "다르 엘 바샤",
+    "Dar El Bacha museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "50~80디르함, 커피 한 잔 포함. 11시 이전이 한산합니다.",
+    "Posted gate price at Medina; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-022",
+   "c": "ticket",
+   "n": [
+    "사진 박물관",
+    "Maison de la Photographie"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "메디나",
+    "Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40~60디르함, 1시간. 옥상에서 메디나 지붕이 보입니다.",
+    "Posted gate price at Medina; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-019",
+   "c": "ticket",
+   "n": [
+    "메나라 정원",
+    "Menara Gardens"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "메나라",
+    "Menara"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30~50디르함, 1시간. 연못과 올리브밭이 넓습니다.",
+    "Posted gate price at Menara; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-024",
+   "c": "ticket",
+   "n": [
+    "쿠투비아 탑",
+    "Koutoubia minaret visit"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "제마 엘 프나",
+    "Jemaa el-Fnaa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "정원은 무료, 내부는 비무슬림 입장 불가. 외관만 봅니다.",
+    "Posted gate price at Jemaa el-Fnaa; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-020",
+   "c": "ticket",
+   "n": [
+    "아그달 정원",
+    "Agdal Gardens"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "메디나 남쪽",
+    "south Medina"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "20~40디르함, 금요일은 휴무입니다.",
+    "Posted gate price at south Medina; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-209",
+   "c": "ticket",
+   "n": [
+    "마라케시 사진 인화",
+    "Marrakech photo print"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    10,
+    25
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "게리즈",
+    "Gueliz"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1장 10디르함, 10분. 4x6 기준입니다.",
+    "Posted gate price at Gueliz; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
    "id": "marrakech-c077",
    "c": "ticket",
    "ic": "ticket",
@@ -3401,6 +9953,2850 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "marrakech-v9-172",
+   "c": "mart",
+   "n": [
+    "보조배터리",
+    "Power bank"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가",
+    "electronics shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "electronics shops shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-244",
+   "c": "mart",
+   "n": [
+    "마라케시 보조배터리 마트",
+    "Power bank, compact"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가",
+    "electronics shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "electronics shops shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 405.0,
+   "rip": 600.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-229",
+   "c": "mart",
+   "n": [
+    "마라케시 생선 2kg",
+    "Fish, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-235",
+   "c": "mart",
+   "n": [
+    "마라케시 꿀 1kg 마트",
+    "Honey, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Medina market price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-284",
+   "c": "mart",
+   "n": [
+    "마라케시 아르간 오일 100ml 마트",
+    "Argan oil bottle, 100 ml"
+   ],
+   "s": [
+    "100ml",
+    "100 ml"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "100ml",
+    "100 ml"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Medina market shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-152",
+   "c": "mart",
+   "n": [
+    "양고기 1kg 마트",
+    "Lamb, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    100,
+    160
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 216.0,
+   "rip": 320.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-233",
+   "c": "mart",
+   "n": [
+    "마라케시 커피 500g 마트",
+    "Coffee, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    80,
+    140
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-228",
+   "c": "mart",
+   "n": [
+    "마라케시 닭고기 2kg",
+    "Chicken, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 175.5,
+   "rip": 260.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-154",
+   "c": "mart",
+   "n": [
+    "생선 1kg 마트",
+    "Fish, 1 kg at a market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    60,
+    110
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 148.5,
+   "rip": 220.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-232",
+   "c": "mart",
+   "n": [
+    "마라케시 올리브오일 1L 마트",
+    "Olive oil, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    60,
+    110
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 148.5,
+   "rip": 220.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-171",
+   "c": "mart",
+   "n": [
+    "접이식 우산",
+    "Folding umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    50,
+    100
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-236",
+   "c": "mart",
+   "n": [
+    "마라케시 과자 1상자 마트",
+    "Moroccan sweets box"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    50,
+    100
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Medina market shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-243",
+   "c": "mart",
+   "n": [
+    "마라케시 우산 1개 마트",
+    "Umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    50,
+    100
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-137",
+   "c": "mart",
+   "n": [
+    "사프란 2g",
+    "Saffron, 2 g"
+   ],
+   "s": [
+    "2g",
+    "2 g"
+   ],
+   "f": [
+    40,
+    80
+   ],
+   "tg": [
+    "2g",
+    "2 g"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Medina market price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-144",
+   "c": "mart",
+   "n": [
+    "커피 250g 마트",
+    "Coffee, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    45,
+    80
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-173",
+   "c": "mart",
+   "n": [
+    "수건 1장 마트",
+    "Towel at a supermarket"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    40,
+    80
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-242",
+   "c": "mart",
+   "n": [
+    "마라케시 수건 2장 마트",
+    "Towels, 2"
+   ],
+   "s": [
+    "2장",
+    "2 pcs"
+   ],
+   "f": [
+    40,
+    80
+   ],
+   "tg": [
+    "2장",
+    "2 pcs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-281",
+   "c": "mart",
+   "n": [
+    "마라케시 차 500g 마트",
+    "Moroccan tea, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    40,
+    80
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-241",
+   "c": "mart",
+   "n": [
+    "마라케시 세제 2L",
+    "Laundry detergent, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    40,
+    75
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 101.25,
+   "rip": 150.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-149",
+   "c": "mart",
+   "n": [
+    "치즈 400g 마트",
+    "Cheese, 400 g"
+   ],
+   "s": [
+    "400g",
+    "400 g"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "400g",
+    "400 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-170",
+   "c": "mart",
+   "n": [
+    "벌레 퇴치 스프레이",
+    "Insect repellent spray"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트·약국",
+    "supermarket / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·약국 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket / pharmacy shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-226",
+   "c": "mart",
+   "n": [
+    "마라케시 치즈 500g 마트",
+    "Moroccan cheese, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-240",
+   "c": "mart",
+   "n": [
+    "마라케시 휴지 12롤",
+    "Toilet paper, 12 rolls"
+   ],
+   "s": [
+    "12롤",
+    "12 rolls"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "12롤",
+    "12 rolls"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-276",
+   "c": "mart",
+   "n": [
+    "마라케시 사포테 1kg 마트",
+    "Zapote fruit, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Medina market price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-277",
+   "c": "mart",
+   "n": [
+    "마라케시 무화과 1kg 마트",
+    "Fresh figs, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Medina market price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-151",
+   "c": "mart",
+   "n": [
+    "닭고기 1kg 마트",
+    "Chicken, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40,
+    65
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 87.75,
+   "rip": 130.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-167",
+   "c": "mart",
+   "n": [
+    "샴푸 1병 마트",
+    "Shampoo at a supermarket"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    30,
+    55
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74.25,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-227",
+   "c": "mart",
+   "n": [
+    "마라케시 햄 300g",
+    "Turkey ham, 300 g"
+   ],
+   "s": [
+    "300g",
+    "300 g"
+   ],
+   "f": [
+    30,
+    55
+   ],
+   "tg": [
+    "300g",
+    "300 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74.25,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-238",
+   "c": "mart",
+   "n": [
+    "마라케시 치약 2개",
+    "Toothpaste, 2"
+   ],
+   "s": [
+    "2개",
+    "2 pcs"
+   ],
+   "f": [
+    30,
+    55
+   ],
+   "tg": [
+    "2개",
+    "2 pcs"
+   ],
+   "tp": [
+    "마트·약국",
+    "supermarket / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·약국 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket / pharmacy price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74.25,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-239",
+   "c": "mart",
+   "n": [
+    "마라케시 샴푸 1병 마트",
+    "Shampoo bottle"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    30,
+    55
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74.25,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-278",
+   "c": "mart",
+   "n": [
+    "마라케시 포도 1kg 마트",
+    "Grapes, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    30,
+    55
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Medina market price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74.25,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-279",
+   "c": "mart",
+   "n": [
+    "마라케시 생수 12병",
+    "Water, 12 bottles"
+   ],
+   "s": [
+    "12병",
+    "12 bottles"
+   ],
+   "f": [
+    30,
+    55
+   ],
+   "tg": [
+    "12병",
+    "12 bottles"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74.25,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-134",
+   "c": "mart",
+   "n": [
+    "라스 엘 하누트 1팩 마트",
+    "Ras el hanout pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    20,
+    50
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Medina market shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-297",
+   "c": "mart",
+   "n": [
+    "마라케시 감자 5kg",
+    "Potatoes, 5 kg"
+   ],
+   "s": [
+    "5kg",
+    "5 kg"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "5kg",
+    "5 kg"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Medina market price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-142",
+   "c": "mart",
+   "n": [
+    "차 250g 마트",
+    "Green tea, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-150",
+   "c": "mart",
+   "n": [
+    "버터 250g 마트",
+    "Butter, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-169",
+   "c": "mart",
+   "n": [
+    "세탁세제 1L 마트",
+    "Laundry detergent refill, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-245",
+   "c": "mart",
+   "n": [
+    "마라케시 수면 안대",
+    "Sleep mask"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    20,
+    45
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-282",
+   "c": "mart",
+   "n": [
+    "마라케시 버터 250g 마트",
+    "Butter block, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60.75,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-168",
+   "c": "mart",
+   "n": [
+    "휴지 6롤 마트",
+    "Toilet paper, 6 rolls"
+   ],
+   "s": [
+    "6롤",
+    "6 rolls"
+   ],
+   "f": [
+    22,
+    40
+   ],
+   "tg": [
+    "6롤",
+    "6 rolls"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-217",
+   "c": "mart",
+   "n": [
+    "마라케시 오렌지 3kg",
+    "Oranges, 3 kg"
+   ],
+   "s": [
+    "3kg",
+    "3 kg"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "3kg",
+    "3 kg"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Medina market price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-223",
+   "c": "mart",
+   "n": [
+    "마라케시 계란 18알",
+    "Eggs, 18"
+   ],
+   "s": [
+    "18알",
+    "18 eggs"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "18알",
+    "18 eggs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-231",
+   "c": "mart",
+   "n": [
+    "마라케시 쿠스쿠스 2kg",
+    "Couscous, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-230",
+   "c": "mart",
+   "n": [
+    "마라케시 감자 3kg 마트",
+    "Potatoes, 3 kg"
+   ],
+   "s": [
+    "3kg",
+    "3 kg"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "3kg",
+    "3 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47.25,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-135",
+   "c": "mart",
+   "n": [
+    "쿠민 100g",
+    "Cumin, 100 g"
+   ],
+   "s": [
+    "100g",
+    "100 g"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "100g",
+    "100 g"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Medina market shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-136",
+   "c": "mart",
+   "n": [
+    "파프리카 100g",
+    "Paprika, 100 g"
+   ],
+   "s": [
+    "100g",
+    "100 g"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "100g",
+    "100 g"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Medina market shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-138",
+   "c": "mart",
+   "n": [
+    "시나몬 100g",
+    "Cinnamon, 100 g"
+   ],
+   "s": [
+    "100g",
+    "100 g"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "100g",
+    "100 g"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Medina market shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-141",
+   "c": "mart",
+   "n": [
+    "설탕 2kg 마트",
+    "Sugar, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    18,
+    30
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-165",
+   "c": "mart",
+   "n": [
+    "치약 1개 마트",
+    "Toothpaste at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트·약국",
+    "supermarket / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·약국 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket / pharmacy shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-166",
+   "c": "mart",
+   "n": [
+    "비누 3개 마트",
+    "Soap, 3 bars"
+   ],
+   "s": [
+    "3개",
+    "3 bars"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "3개",
+    "3 bars"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-234",
+   "c": "mart",
+   "n": [
+    "마라케시 설탕 2kg 마트",
+    "Sugar bag, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    18,
+    30
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-283",
+   "c": "mart",
+   "n": [
+    "마라케시 올리브 비누 마트",
+    "Olive soap bar"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Medina market shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-147",
+   "c": "mart",
+   "n": [
+    "계란 12알 마트",
+    "Eggs, 12 at a supermarket"
+   ],
+   "s": [
+    "12알",
+    "12 eggs"
+   ],
+   "f": [
+    18,
+    28
+   ],
+   "tg": [
+    "12알",
+    "12 eggs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 37.8,
+   "rip": 56.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-246",
+   "c": "mart",
+   "n": [
+    "마라케시 생수 6병 마트",
+    "Water six-pack"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    16,
+    28
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 37.8,
+   "rip": 56.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-280",
+   "c": "mart",
+   "n": [
+    "마라케시 주스 1L",
+    "Juice, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    15,
+    28
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 37.8,
+   "rip": 56.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-140",
+   "c": "mart",
+   "n": [
+    "밀가루 2kg 마트",
+    "Flour, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-222",
+   "c": "mart",
+   "n": [
+    "마라케시 요구르트 6입",
+    "Yoghurt, 6-pack"
+   ],
+   "s": [
+    "6입",
+    "6 packs"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "6입",
+    "6 packs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-224",
+   "c": "mart",
+   "n": [
+    "마라케시 우유 2L",
+    "Milk, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 33.75,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-216",
+   "c": "mart",
+   "n": [
+    "마라케시 사과 1kg",
+    "Apples, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    14,
+    24
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 32.4,
+   "rip": 48.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-156",
+   "c": "mart",
+   "n": [
+    "감자 2kg 마트",
+    "Potatoes, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    13,
+    22
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-157",
+   "c": "mart",
+   "n": [
+    "양파 2kg 마트",
+    "Onions, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-163",
+   "c": "mart",
+   "n": [
+    "아이스크림 1개 마트",
+    "Ice cream at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-225",
+   "c": "mart",
+   "n": [
+    "마라케시 빵 5개",
+    "Moroccan bread, five"
+   ],
+   "s": [
+    "5개",
+    "5 pcs"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "5개",
+    "5 pcs"
+   ],
+   "tp": [
+    "빵집",
+    "bakery"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빵집 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "bakery shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-237",
+   "c": "mart",
+   "n": [
+    "마라케시 아이스크림 1개 마트",
+    "Ice cream pack"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-247",
+   "c": "mart",
+   "n": [
+    "마라케시 콜라 2L",
+    "Cola, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-146",
+   "c": "mart",
+   "n": [
+    "요구르트 4입 마트",
+    "Yoghurt, 4-pack"
+   ],
+   "s": [
+    "4입",
+    "4 packs"
+   ],
+   "f": [
+    10,
+    18
+   ],
+   "tg": [
+    "4입",
+    "4 packs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-148",
+   "c": "mart",
+   "n": [
+    "식빵 1봉 마트",
+    "Bread loaf at a supermarket"
+   ],
+   "s": [
+    "1봉",
+    "one loaf"
+   ],
+   "f": [
+    10,
+    18
+   ],
+   "tg": [
+    "1봉",
+    "one loaf"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-162",
+   "c": "mart",
+   "n": [
+    "과자 1봉 마트",
+    "Snack bag at a supermarket"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-218",
+   "c": "mart",
+   "n": [
+    "마라케시 바나나 1kg",
+    "Bananas, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    11,
+    18
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-160",
+   "c": "mart",
+   "n": [
+    "콜라 1.5L 마트",
+    "Cola, 1.5 L"
+   ],
+   "s": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "f": [
+    10,
+    16
+   ],
+   "tg": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-164",
+   "c": "mart",
+   "n": [
+    "컵라면 1개 마트",
+    "Cup noodles at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    16
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-155",
+   "c": "mart",
+   "n": [
+    "토마토 1kg 마트",
+    "Tomatoes, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    7,
+    13
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 17.55,
+   "rip": 26.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-145",
+   "c": "mart",
+   "n": [
+    "우유 1L 마트",
+    "Milk, 1 L at a supermarket"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-158",
+   "c": "mart",
+   "n": [
+    "당근 1kg 마트",
+    "Carrots, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    6,
+    11
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 14.85,
+   "rip": 22.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-219",
+   "c": "mart",
+   "n": [
+    "마라케시 당근 1kg 마트",
+    "Carrots, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    6,
+    11
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 14.85,
+   "rip": 22.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-220",
+   "c": "mart",
+   "n": [
+    "마라케시 오이 1kg",
+    "Cucumbers, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    6,
+    11
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Medina market price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 14.85,
+   "rip": 22.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-143",
+   "c": "mart",
+   "n": [
+    "민트 잎 100g",
+    "Mint leaves, 100 g"
+   ],
+   "s": [
+    "100g",
+    "100 g"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "100g",
+    "100 g"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Medina market shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-221",
+   "c": "mart",
+   "n": [
+    "마라케시 양배추 1통",
+    "Cabbage head"
+   ],
+   "s": [
+    "1통",
+    "each"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "1통",
+    "each"
+   ],
+   "tp": [
+    "메디나 시장",
+    "Medina market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메디나 시장 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Medina market price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "marrakech-v9-159",
+   "c": "mart",
+   "n": [
+    "생수 1.5L 마트",
+    "Water, 1.5 L"
+   ],
+   "s": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.45,
+   "rip": 14.0,
+   "fixed": 0
   },
   {
    "id": "marrakech-m28",

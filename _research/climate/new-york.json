@@ -1,0 +1,97 @@
+{
+ "slug": "new-york",
+ "name": [
+  "뉴욕",
+  "New York"
+ ],
+ "tz": "America/New_York",
+ "lat": 40.7128,
+ "lng": -74.006,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 4.4,
+   "lo": -3.6,
+   "rain_mm": 97,
+   "rain_days": 9.9
+  },
+  {
+   "m": 2,
+   "hi": 5.9,
+   "lo": -3.5,
+   "rain_mm": 98,
+   "rain_days": 9.6
+  },
+  {
+   "m": 3,
+   "hi": 9.7,
+   "lo": -0.0,
+   "rain_mm": 114,
+   "rain_days": 10.5
+  },
+  {
+   "m": 4,
+   "hi": 15.5,
+   "lo": 5.5,
+   "rain_mm": 109,
+   "rain_days": 12.2
+  },
+  {
+   "m": 5,
+   "hi": 21.1,
+   "lo": 11.4,
+   "rain_mm": 92,
+   "rain_days": 11.6
+  },
+  {
+   "m": 6,
+   "hi": 26.2,
+   "lo": 16.6,
+   "rain_mm": 101,
+   "rain_days": 10.8
+  },
+  {
+   "m": 7,
+   "hi": 29.5,
+   "lo": 20.6,
+   "rain_mm": 137,
+   "rain_days": 13.2
+  },
+  {
+   "m": 8,
+   "hi": 28.4,
+   "lo": 19.9,
+   "rain_mm": 113,
+   "rain_days": 12.4
+  },
+  {
+   "m": 9,
+   "hi": 24.8,
+   "lo": 16.3,
+   "rain_mm": 122,
+   "rain_days": 10.0
+  },
+  {
+   "m": 10,
+   "hi": 18.9,
+   "lo": 10.4,
+   "rain_mm": 123,
+   "rain_days": 9.0
+  },
+  {
+   "m": 11,
+   "hi": 12.3,
+   "lo": 3.7,
+   "rain_mm": 77,
+   "rain_days": 8.5
+  },
+  {
+   "m": 12,
+   "hi": 7.2,
+   "lo": -0.3,
+   "rain_mm": 113,
+   "rain_days": 10.5
+  }
+ ]
+}

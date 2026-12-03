@@ -1,0 +1,97 @@
+{
+ "slug": "ho-chi-minh",
+ "name": [
+  "호치민",
+  "Ho Chi Minh City"
+ ],
+ "tz": "Asia/Ho_Chi_Minh",
+ "lat": 10.8231,
+ "lng": 106.6297,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 32.1,
+   "lo": 22.8,
+   "rain_mm": 29,
+   "rain_days": 4.0
+  },
+  {
+   "m": 2,
+   "hi": 33.6,
+   "lo": 23.2,
+   "rain_mm": 15,
+   "rain_days": 3.0
+  },
+  {
+   "m": 3,
+   "hi": 34.8,
+   "lo": 24.6,
+   "rain_mm": 17,
+   "rain_days": 4.2
+  },
+  {
+   "m": 4,
+   "hi": 34.5,
+   "lo": 25.6,
+   "rain_mm": 85,
+   "rain_days": 10.7
+  },
+  {
+   "m": 5,
+   "hi": 33.2,
+   "lo": 25.9,
+   "rain_mm": 224,
+   "rain_days": 24.7
+  },
+  {
+   "m": 6,
+   "hi": 31.7,
+   "lo": 25.0,
+   "rain_mm": 254,
+   "rain_days": 26.8
+  },
+  {
+   "m": 7,
+   "hi": 30.8,
+   "lo": 24.7,
+   "rain_mm": 292,
+   "rain_days": 29.2
+  },
+  {
+   "m": 8,
+   "hi": 31.0,
+   "lo": 24.6,
+   "rain_mm": 294,
+   "rain_days": 29.3
+  },
+  {
+   "m": 9,
+   "hi": 30.7,
+   "lo": 24.3,
+   "rain_mm": 354,
+   "rain_days": 29.4
+  },
+  {
+   "m": 10,
+   "hi": 30.5,
+   "lo": 24.0,
+   "rain_mm": 308,
+   "rain_days": 27.5
+  },
+  {
+   "m": 11,
+   "hi": 30.9,
+   "lo": 23.7,
+   "rain_mm": 147,
+   "rain_days": 19.2
+  },
+  {
+   "m": 12,
+   "hi": 31.1,
+   "lo": 22.9,
+   "rain_mm": 63,
+   "rain_days": 10.4
+  }
+ ]
+}

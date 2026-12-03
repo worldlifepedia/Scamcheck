@@ -1,0 +1,82 @@
+[
+ {
+  "date": "2026-01-01",
+  "name": "New Year's Day",
+  "countryCode": "ID",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-04-03",
+  "name": "Good Friday",
+  "countryCode": "ID",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-04-05",
+  "name": "Easter Sunday",
+  "countryCode": "ID",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-05-01",
+  "name": "Labour Day",
+  "countryCode": "ID",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-05-14",
+  "name": "Ascension Day",
+  "countryCode": "ID",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-06-01",
+  "name": "Pancasila Day",
+  "countryCode": "ID",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-08-17",
+  "name": "Independence Day",
+  "countryCode": "ID",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "name": "Christmas Day",
+  "countryCode": "ID",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ }
+]

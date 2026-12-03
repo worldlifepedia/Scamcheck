@@ -232,6 +232,942 @@
  ],
  "items": [
   {
+   "id": "taipei-v9-018",
+   "c": "taxi",
+   "n": [
+    "타이베이 렌터카 1일",
+    "Taipei rental car, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    2000,
+    3000
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "타이베이 렌터카",
+    "Taipei rental shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 2,000대만달러. 국제면허와 주차비를 확인하세요.",
+    "Posted fare at Taipei rental shops; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 4050,
+   "rip": 6000,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-221",
+   "c": "taxi",
+   "n": [
+    "타이베이 → 예스진지 투어",
+    "Taipei → Yehliu-Jiufen-Shifen tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1500,
+    2000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "타이베이 시내 픽업",
+    "Taipei pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 1,500대만달러, 3곳 포함. 비 오는 날은 지우펀만 갑니다.",
+    "Posted fare at Taipei pickup; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 2700,
+   "rip": 4000,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-023",
+   "c": "taxi",
+   "n": [
+    "타이베이-지우펀 택시",
+    "Taipei → Jiufen taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    1200,
+    1600
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "타이베이 시내",
+    "Taipei centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "버스 128대만달러로 1시간 20분. 4인 이상이면 택시가 편합니다.",
+    "Posted fare at Taipei centre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 2160,
+   "rip": 3200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-002",
+   "c": "taxi",
+   "n": [
+    "타오위안 공항 → 타이베이101 택시",
+    "Taoyuan Airport → Taipei 101 taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    1200,
+    1500
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "타오위안공항 1터미널",
+    "Taoyuan T1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "공항 MRT+시내 환승이 170대만달러입니다.",
+    "Posted fare at Taoyuan T1; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-001",
+   "c": "taxi",
+   "n": [
+    "타오위안 공항 → 시먼딩 택시",
+    "Taoyuan Airport → Ximending taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    1100,
+    1400
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "타오위안공항 1터미널",
+    "Taoyuan T1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "공항 MRT 150대만달러, 40분이면 시먼딩까지 갑니다.",
+    "Posted fare at Taoyuan T1; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 1890,
+   "rip": 2800,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-024",
+   "c": "taxi",
+   "n": [
+    "타이베이-예류 택시",
+    "Taipei → Yehliu taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    900,
+    1200
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "타이베이 시내",
+    "Taipei centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "버스 60대만달러, 1시간 30분입니다.",
+    "Posted fare at Taipei centre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-019",
+   "c": "taxi",
+   "n": [
+    "타이베이 스쿠터 렌탈",
+    "Taipei scooter rental"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    600,
+    900
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "타이베이 렌터카",
+    "Taipei rental shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 600대만달러. 국제면허와 헬멧 2개 포함 여부를 확인하세요.",
+    "Posted fare at Taipei rental shops; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bike",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-222",
+   "c": "taxi",
+   "n": [
+    "타이베이 → 우라이 택시",
+    "Taipei → Wulai taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    700,
+    900
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "타이베이 시내",
+    "Taipei centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "버스 50대만달러, 1시간. 온천街까지 도보 5분입니다.",
+    "Posted fare at Taipei centre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-017",
+   "c": "taxi",
+   "n": [
+    "타이베이-화롄 기차",
+    "Taipei → Hualien train"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    440,
+    800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "타이베이역",
+    "Taipei Main Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "자강호 440대만달러, 2시간. 푸유호는 3시간입니다.",
+    "Posted fare at Taipei Main Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-016",
+   "c": "taxi",
+   "n": [
+    "타이베이-타이중 고속철",
+    "Taipei → Taichung HSR"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    700,
+    700
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "타이베이역 고속철",
+    "Taipei HSR"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "표준석 700대만달러, 50분. 조기 예매는 35% 할인됩니다.",
+    "Posted fare at Taipei HSR; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 1
+  },
+  {
+   "id": "taipei-v9-006",
+   "c": "taxi",
+   "n": [
+    "타이베이 시내 택시 10km",
+    "Taipei city taxi, 10 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    350,
+    450
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "타이베이 시내",
+    "Taipei centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10km 350대만달러. MRT 25~40대만달러 구간입니다.",
+    "Posted fare at Taipei centre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-003",
+   "c": "taxi",
+   "n": [
+    "쑹산 공항 → 시먼딩 택시",
+    "Songshan Airport → Ximending taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    200,
+    300
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "쑹산공항",
+    "Songshan Airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "MRT 25대만달러, 15분. 짐이 적으면 MRT가 낫습니다.",
+    "Posted fare at Songshan Airport; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-005",
+   "c": "taxi",
+   "n": [
+    "시먼딩 → 타이베이101 택시",
+    "Ximending → Taipei 101 taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    200,
+    300
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "시먼딩",
+    "Ximending"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "MRT 25대만달러, 20분. 택시는 정체 시간대 2배입니다.",
+    "Posted fare at Ximending; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-223",
+   "c": "taxi",
+   "n": [
+    "타이베이 공항 MRT 왕복",
+    "Airport MRT return"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "타오위안공항",
+    "Taoyuan Airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "왕복 300대만달러, 35분. 편도 150입니다.",
+    "Posted fare at Taoyuan Airport; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 1
+  },
+  {
+   "id": "taipei-v9-004",
+   "c": "taxi",
+   "n": [
+    "쑹산 공항 → 타이베이역 택시",
+    "Songshan Airport → Taipei Main taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "쑹산공항",
+    "Songshan Airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "MRT 25대만달러, 10분입니다.",
+    "Posted fare at Songshan Airport; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-022",
+   "c": "taxi",
+   "n": [
+    "타이베이 야시장 택시",
+    "Night-market taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "스린·닝샤",
+    "Shilin / Ningxia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "야시장 귀가 시간대는 30% 할증이 붙습니다. MRT 막차를 확인하세요.",
+    "Posted fare at Shilin / Ningxia; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-007",
+   "c": "taxi",
+   "n": [
+    "타이베이 MRT 24시간권",
+    "Taipei MRT 24-hour pass"
+   ],
+   "s": [
+    "1일권",
+    "pass"
+   ],
+   "f": [
+    150,
+    150
+   ],
+   "tg": [
+    "1일권",
+    "pass"
+   ],
+   "tp": [
+    "MRT 역 안내소",
+    "MRT station desks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "24시간 150대만달러. 3회 이상이면 본전입니다.",
+    "Posted fare at MRT station desks; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 1
+  },
+  {
+   "id": "taipei-v9-013",
+   "c": "taxi",
+   "n": [
+    "지우펀 직행 버스",
+    "Jiufen direct bus"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    128,
+    145
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "타이베이역 동쪽",
+    "Taipei Main east exit"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1062번 버스 128대만달러, 1시간 20분. 기차보다 편합니다.",
+    "Posted fare at Taipei Main east exit; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 196,
+   "rip": 290,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-011",
+   "c": "taxi",
+   "n": [
+    "공항 리무진 1819",
+    "Airport shuttle 1819"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    140,
+    140
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "타오위안공항 버스승강장",
+    "Taoyuan bus stop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타이베이역까지 140대만달러, 55분. MRT보다 10대만달러 쌉니다.",
+    "Posted fare at Taoyuan bus stop; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 189,
+   "rip": 280,
+   "fixed": 1
+  },
+  {
+   "id": "taipei-v9-224",
+   "c": "taxi",
+   "n": [
+    "타이베이 공유 자전거",
+    "YouBike day pass"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    50,
+    100
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "유바이크 대여소",
+    "YouBike docks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 50대만달러. 30분마다 추가 요금이 붙습니다.",
+    "Posted fare at YouBike docks; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bike",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-012",
+   "c": "taxi",
+   "n": [
+    "지우펀 기차 (루이팡)",
+    "Jiufen train via Ruifang"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    80,
+    80
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "타이베이역",
+    "Taipei Main Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타이베이-루이팡 80대만달러, 환승 후 버스 15대만달러입니다.",
+    "Posted fare at Taipei Main Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 1
+  },
+  {
+   "id": "taipei-v9-015",
+   "c": "taxi",
+   "n": [
+    "우라이 버스",
+    "Wulai bus"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    50,
+    50
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "신뎬 MRT",
+    "Xindian MRT"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "신뎬-우라이 50대만달러, 40분. 온천街까지 도보 5분입니다.",
+    "Posted fare at Xindian MRT; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 68,
+   "rip": 100,
+   "fixed": 1
+  },
+  {
+   "id": "taipei-v9-220",
+   "c": "taxi",
+   "n": [
+    "타이베이 → 단수이 MRT",
+    "Taipei → Tamsui MRT"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    50,
+    50
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "타이베이역",
+    "Taipei Main"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40분, 50대만달러. 일몰 시간대가 가장 붐빕니다.",
+    "Posted fare at Taipei Main; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 68,
+   "rip": 100,
+   "fixed": 1
+  },
+  {
+   "id": "taipei-v9-020",
+   "c": "taxi",
+   "n": [
+    "주유 휘발유 1L",
+    "Petrol 95, 1 litre"
+   ],
+   "s": [
+    "1L",
+    "1 litre"
+   ],
+   "f": [
+    30,
+    35
+   ],
+   "tg": [
+    "1L",
+    "1 litre"
+   ],
+   "tp": [
+    "CPC 주유소",
+    "CPC stations"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1L 30~35대만달러. 렌터카 반납 시 가득 주유가 일반적입니다.",
+    "Posted fare at CPC stations; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 47,
+   "rip": 70,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-021",
+   "c": "taxi",
+   "n": [
+    "타이베이 유바이크 1회",
+    "YouBike, one ride"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "유바이크 대여소",
+    "YouBike docks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30분 10대만달러. 이지카드 등록이 필요합니다.",
+    "Posted fare at YouBike docks; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bike",
+   "cau": 27,
+   "rip": 40,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-010",
+   "c": "taxi",
+   "n": [
+    "타이베이 시내버스 1회",
+    "Taipei city bus, one ride"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    15
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "버스 차내",
+    "on the bus"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "15대만달러 정찰. 이지카드 승차가 현금보다 편합니다.",
+    "Posted fare at on the bus; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 20,
+   "rip": 30,
+   "fixed": 1
+  },
+  {
    "id": "tpe-airport",
    "c": "taxi",
    "ic": "taxi",
@@ -804,6 +1740,978 @@
    "ph": []
   },
   {
+   "id": "taipei-v9-132",
+   "c": "fruit",
+   "n": [
+    "타이베이 체리 200g",
+    "Cherries, 200 g"
+   ],
+   "s": [
+    "200g",
+    "200 g"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "200g",
+    "200 g"
+   ],
+   "tp": [
+    "빈장 과일시장",
+    "Binjiang fruit market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈장 과일시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Binjiang fruit market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-143",
+   "c": "fruit",
+   "n": [
+    "타이베이 시장 딸기",
+    "Market strawberries"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "빈장 과일시장",
+    "Binjiang fruit market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈장 과일시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Binjiang fruit market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-125",
+   "c": "fruit",
+   "n": [
+    "타이베이 망고스틴 1kg",
+    "Mangosteen, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "빈장 과일시장",
+    "Binjiang fruit market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈장 과일시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Binjiang fruit market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-131",
+   "c": "fruit",
+   "n": [
+    "타이베이 포도 1kg",
+    "Grapes, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "빈장 과일시장",
+    "Binjiang fruit market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈장 과일시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Binjiang fruit market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-148",
+   "c": "fruit",
+   "n": [
+    "타이베이 건망고",
+    "Taipei dried mango"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "디화제",
+    "Dihua Street"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "디화제 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Dihua Street price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-126",
+   "c": "fruit",
+   "n": [
+    "타이베이 리치 1kg",
+    "Lychee, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "빈장 과일시장",
+    "Binjiang fruit market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈장 과일시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Binjiang fruit market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-133",
+   "c": "fruit",
+   "n": [
+    "타이베이 블루베리 1팩",
+    "Blueberries, one punnet"
+   ],
+   "s": [
+    "1팩",
+    "one punnet"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "1팩",
+    "one punnet"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 시세. 제철이 아니면 2배까지 오릅니다.",
+    "PX Mart price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-124",
+   "c": "fruit",
+   "n": [
+    "타이베이 람부탄 1kg",
+    "Rambutan, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    120,
+    180
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "빈장 과일시장",
+    "Binjiang fruit market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈장 과일시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Binjiang fruit market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-130",
+   "c": "fruit",
+   "n": [
+    "타이베이 사과 1kg",
+    "Apples, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    120,
+    180
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 시세. 제철이 아니면 2배까지 오릅니다.",
+    "PX Mart price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-129",
+   "c": "fruit",
+   "n": [
+    "타이베이 키위 1팩",
+    "Kiwi, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    100,
+    150
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "PX Mart price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-145",
+   "c": "fruit",
+   "n": [
+    "타이베이 시장 포멜로",
+    "Market pomelo"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "난먼 시장",
+    "Nanmen Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "난먼 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Nanmen Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 176,
+   "rip": 260,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-140",
+   "c": "fruit",
+   "n": [
+    "타이베이 시장 망고 컷",
+    "Market mango cut"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    80,
+    120
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "난먼 시장",
+    "Nanmen Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "난먼 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Nanmen Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-146",
+   "c": "fruit",
+   "n": [
+    "타이베이 시장 구아바",
+    "Market guava"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    80,
+    120
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "스린 시장",
+    "Shilin market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스린 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Shilin market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-127",
+   "c": "fruit",
+   "n": [
+    "타이베이 용과 1개",
+    "Dragon fruit, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "스린 시장",
+    "Shilin market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스린 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Shilin market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-136",
+   "c": "fruit",
+   "n": [
+    "타이베이 복숭아 1개",
+    "Peach, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "빈장 과일시장",
+    "Binjiang fruit market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈장 과일시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Binjiang fruit market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-138",
+   "c": "fruit",
+   "n": [
+    "타이베이 감 2개",
+    "Persimmons, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "빈장 과일시장",
+    "Binjiang fruit market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈장 과일시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Binjiang fruit market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-139",
+   "c": "fruit",
+   "n": [
+    "타이베이 전통시장 컷과일",
+    "Traditional-market cut fruit"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "난먼 시장",
+    "Nanmen Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "난먼 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Nanmen Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-147",
+   "c": "fruit",
+   "n": [
+    "타이베이 시장 파파야",
+    "Market papaya"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "빈장 과일시장",
+    "Binjiang fruit market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈장 과일시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Binjiang fruit market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-247",
+   "c": "fruit",
+   "n": [
+    "타이베이 시장 석가",
+    "Market sugar apple"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "빈장 과일시장",
+    "Binjiang fruit market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈장 과일시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Binjiang fruit market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-248",
+   "c": "fruit",
+   "n": [
+    "타이베이 시장 바러",
+    "Market wax apple"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "빈장 과일시장",
+    "Binjiang fruit market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈장 과일시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Binjiang fruit market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-134",
+   "c": "fruit",
+   "n": [
+    "타이베이 자몽 1개",
+    "Grapefruit, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 시세. 제철이 아니면 2배까지 오릅니다.",
+    "PX Mart price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-135",
+   "c": "fruit",
+   "n": [
+    "타이베이 레몬 2개",
+    "Lemons, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "PX Mart price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-137",
+   "c": "fruit",
+   "n": [
+    "타이베이 배 1개",
+    "Asian pear, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "PX Mart price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-141",
+   "c": "fruit",
+   "n": [
+    "타이베이 시장 수박 컵",
+    "Market watermelon cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "스린 시장",
+    "Shilin market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스린 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Shilin market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-142",
+   "c": "fruit",
+   "n": [
+    "타이베이 시장 파인애플 컷",
+    "Market pineapple cut"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "스린 시장",
+    "Shilin market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스린 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Shilin market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-249",
+   "c": "fruit",
+   "n": [
+    "타이베이 시장 렌우",
+    "Market bell fruit"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "빈장 과일시장",
+    "Binjiang fruit market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈장 과일시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Binjiang fruit market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-128",
+   "c": "fruit",
+   "n": [
+    "타이베이 아보카도 1개",
+    "Avocado, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "PX Mart price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
    "id": "taipei-mango",
    "c": "fruit",
    "ic": "fruit",
@@ -1345,6 +3253,2742 @@
     "Fruit: Nanmen and Dongmen markets are 20% under night markets."
    ],
    "v4": 1
+  },
+  {
+   "id": "taipei-v9-060",
+   "c": "dining",
+   "n": [
+    "훠궈 무한리필",
+    "All-you-can-eat hot pot"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    600,
+    900
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "시먼딩·중산",
+    "Ximending / Zhongshan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "600대만달러부터, 2시간 제한. 음료·아이스크림 포함인지 확인하세요.",
+    "From NT$600 with a two-hour limit; check whether drinks and ice cream are included."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-091",
+   "c": "dining",
+   "n": [
+    "타이베이 스시",
+    "Taipei sushi"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    300,
+    800
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "중산·다안",
+    "Zhongshan / Da'an"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "중산·다안 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Zhongshan / Da'an local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-118",
+   "c": "dining",
+   "n": [
+    "타이베이 호텔 조식",
+    "Hotel breakfast buffet"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "신이·중산 호텔",
+    "Xinyi / Zhongshan hotels"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "신이·중산 호텔 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Xinyi / Zhongshan hotels tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-071",
+   "c": "dining",
+   "n": [
+    "타이베이 루프탑 바",
+    "Taipei rooftop bar"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    350,
+    700
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "신이",
+    "Xinyi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "신이 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Xinyi price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-090",
+   "c": "dining",
+   "n": [
+    "타이베이 샤브샤브",
+    "Taipei shabu-shabu"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "신이·다안",
+    "Xinyi / Da'an"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "신이·다안 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Xinyi / Da'an local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-120",
+   "c": "dining",
+   "n": [
+    "타이베이 오리구이",
+    "Roast duck"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "중산·다안",
+    "Zhongshan / Da'an"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "중산·다안 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Zhongshan / Da'an local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-070",
+   "c": "dining",
+   "n": [
+    "타이베이 위스키 바",
+    "Taipei whisky bar"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "다안·신이",
+    "Da'an / Xinyi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다안·신이 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Da'an / Xinyi price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-089",
+   "c": "dining",
+   "n": [
+    "타이베이 마라 훠궈",
+    "Spicy malatang hot pot"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    350,
+    600
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "시먼딩·중산",
+    "Ximending / Zhongshan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시먼딩·중산 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Ximending / Zhongshan local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-098",
+   "c": "dining",
+   "n": [
+    "마라 샤오롱샤",
+    "Spicy crayfish"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    350,
+    600
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "스린·시먼딩",
+    "Shilin / Ximending"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스린·시먼딩 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Shilin / Ximending local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-117",
+   "c": "dining",
+   "n": [
+    "타이베이 칵테일 바",
+    "Taipei cocktail bar"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    350,
+    600
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "다안·신이",
+    "Da'an / Xinyi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다안·신이 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Da'an / Xinyi price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-057",
+   "c": "dining",
+   "n": [
+    "딘타이펑 탕바오",
+    "Din Tai Fung soup dumplings"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    350,
+    500
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "신이·융캉",
+    "Xinyi / Yongkang"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "샤오롱바오 10개 350대만달러. 101점은 20분 대기가 기본입니다.",
+    "Ten xiaolongbao are NT$350; the 101 branch runs a 20-minute wait."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-067",
+   "c": "dining",
+   "n": [
+    "타이베이 브런치",
+    "Taipei brunch"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "다안·신이",
+    "Da'an / Xinyi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다안·신이 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Da'an / Xinyi price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-116",
+   "c": "dining",
+   "n": [
+    "타이베이 사케바",
+    "Taipei sake bar"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    250,
+    500
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "중산·다안",
+    "Zhongshan / Da'an"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "중산·다안 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Zhongshan / Da'an price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-110",
+   "c": "dining",
+   "n": [
+    "타이베이 저녁 정식",
+    "Taipei dinner set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "중산·다안",
+    "Zhongshan / Da'an"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "중산·다안 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Zhongshan / Da'an local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-123",
+   "c": "dining",
+   "n": [
+    "타이베이 찻집 세트",
+    "Tea house set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "마오콩",
+    "Maokong"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마오콩 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Maokong price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-096",
+   "c": "dining",
+   "n": [
+    "타이베이 돈카츠",
+    "Taipei tonkatsu"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    250,
+    380
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "신이·다안",
+    "Xinyi / Da'an"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "신이·다안 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Xinyi / Da'an local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 513,
+   "rip": 760,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-094",
+   "c": "dining",
+   "n": [
+    "타이베이 라멘",
+    "Taipei ramen"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    200,
+    300
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "중산·시먼딩",
+    "Zhongshan / Ximending"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "중산·시먼딩 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Zhongshan / Ximending local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-054",
+   "c": "dining",
+   "n": [
+    "홍샤오 우육면",
+    "Braised beef noodle soup"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    180,
+    280
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "융캉·시먼딩",
+    "Yongkang / Ximending"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "융캉·시먼딩 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Yongkang / Ximending local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 378,
+   "rip": 560,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-086",
+   "c": "dining",
+   "n": [
+    "무인양품 카페",
+    "MUJI cafe Taipei"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    180,
+    280
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "무인양품 신이",
+    "MUJI Xinyi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "무인양품 신이 기준. 테이크아웃이 10~20% 쌉니다.",
+    "MUJI Xinyi price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 378,
+   "rip": 560,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-099",
+   "c": "dining",
+   "n": [
+    "타이베이 오믈렛라이스",
+    "Taipei omurice"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    180,
+    280
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "시먼딩·중산",
+    "Ximending / Zhongshan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시먼딩·중산 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Ximending / Zhongshan local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 378,
+   "rip": 560,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-058",
+   "c": "dining",
+   "n": [
+    "샤오롱바오 (로컬)",
+    "Local xiaolongbao"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "융캉·난먼",
+    "Yongkang / Nanmen"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "융캉·난먼 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Yongkang / Nanmen local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-061",
+   "c": "dining",
+   "n": [
+    "마라탕 (로컬)",
+    "Local malatang"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "타이베이역·스린",
+    "Taipei Main / Shilin"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타이베이역·스린 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Taipei Main / Shilin local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-068",
+   "c": "dining",
+   "n": [
+    "타이베이 스페셜티 커피",
+    "Taipei specialty coffee"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "중산·다안",
+    "Zhongshan / Da'an"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "중산·다안 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Zhongshan / Da'an price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-069",
+   "c": "dining",
+   "n": [
+    "타이베이 정글 맥주",
+    "Taiwan craft beer"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "화산1914·시먼딩",
+    "Huashan / Ximending"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "화산1914·시먼딩 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Huashan / Ximending price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-079",
+   "c": "dining",
+   "n": [
+    "타이베이 모스버거 세트",
+    "MOS Burger Taipei set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    180,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "모스버거",
+    "MOS Burger"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "모스버거 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "MOS Burger posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-087",
+   "c": "dining",
+   "n": [
+    "타이베이 푸드코트",
+    "Taipei food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "신이·타이베이역",
+    "Xinyi / Taipei Main"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "신이·타이베이역 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Xinyi / Taipei Main dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-095",
+   "c": "dining",
+   "n": [
+    "타이베이 카레",
+    "Taipei curry"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "타이베이역·공관",
+    "Taipei Main / Gongguan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타이베이역·공관 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Taipei Main / Gongguan local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-109",
+   "c": "dining",
+   "n": [
+    "타이베이 샤오츠",
+    "Taipei xiaochi set"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "닝샤 야시장",
+    "Ningxia Night Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "닝샤 야시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Ningxia Night Market; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-121",
+   "c": "dining",
+   "n": [
+    "타이베이 우육면 (로컬)",
+    "Local beef noodle shop"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    160,
+    240
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "중정·다안",
+    "Zhongzheng / Da'an"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "중정·다안 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Zhongzheng / Da'an local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 324,
+   "rip": 480,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-055",
+   "c": "dining",
+   "n": [
+    "청유 우육면",
+    "Clear-broth beef noodles"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    220
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "타이베이역·중정",
+    "Taipei Main / Zhongzheng"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타이베이역·중정 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Taipei Main / Zhongzheng local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 297,
+   "rip": 440,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-077",
+   "c": "dining",
+   "n": [
+    "타이베이 맥도날드 세트",
+    "McDonald's Taipei set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    150,
+    220
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "맥도날드",
+    "McDonald's"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "맥도날드 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "McDonald's posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 297,
+   "rip": 440,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-078",
+   "c": "dining",
+   "n": [
+    "타이베이 KFC 세트",
+    "KFC Taipei set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    150,
+    220
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "KFC",
+    "KFC"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "KFC 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "KFC posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 297,
+   "rip": 440,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-080",
+   "c": "dining",
+   "n": [
+    "타이베이 스타벅스",
+    "Starbucks Taipei"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    150,
+    220
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "스타벅스",
+    "Starbucks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스타벅스 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Starbucks price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 297,
+   "rip": 440,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-093",
+   "c": "dining",
+   "n": [
+    "타이베이 우동",
+    "Taipei udon"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    220
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "타이베이역",
+    "Taipei Main"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타이베이역 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Taipei Main local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 297,
+   "rip": 440,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-062",
+   "c": "dining",
+   "n": [
+    "야시장 오징어구이",
+    "Night-market grilled squid"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "스린 야시장",
+    "Shilin Night Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스린 야시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Shilin Night Market; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-059",
+   "c": "dining",
+   "n": [
+    "수제 만두",
+    "Handmade dumplings"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "난먼 시장",
+    "Nanmen Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "난먼 시장 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Nanmen Market local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-072",
+   "c": "dining",
+   "n": [
+    "타이베이 야시장 맥주",
+    "Night-market beer"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "스린 야시장",
+    "Shilin Night Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스린 야시장 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Shilin Night Market price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-097",
+   "c": "dining",
+   "n": [
+    "탄탄면",
+    "Dan dan noodles"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    120,
+    180
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "중산·다안",
+    "Zhongshan / Da'an"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "중산·다안 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Zhongshan / Da'an local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-111",
+   "c": "dining",
+   "n": [
+    "타이베이 우육탕",
+    "Beef soup"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    120,
+    180
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "완화·다퉁",
+    "Wanhua / Datong"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "완화·다퉁 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Wanhua / Datong local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-115",
+   "c": "dining",
+   "n": [
+    "타이베이 타이완 맥주",
+    "Taiwan Beer draft"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "열차식당·펍",
+    "railway diner / pubs"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "열차식당·펍 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "railway diner / pubs price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-056",
+   "c": "dining",
+   "n": [
+    "타이베이 국수",
+    "Taipei noodle soup"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    100,
+    160
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다퉁·중산",
+    "Datong / Zhongshan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다퉁·중산 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Datong / Zhongshan local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 216,
+   "rip": 320,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-104",
+   "c": "dining",
+   "n": [
+    "타이베이 재첩국",
+    "Taipei clam soup"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    100,
+    160
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "완화·다퉁",
+    "Wanhua / Datong"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "완화·다퉁 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Wanhua / Datong local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 216,
+   "rip": 320,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-106",
+   "c": "dining",
+   "n": [
+    "타이베이 과일 산도",
+    "Taipei fruit sando"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    100,
+    160
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "중산·다안",
+    "Zhongshan / Da'an"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "중산·다안 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Zhongshan / Da'an price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 216,
+   "rip": 320,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-112",
+   "c": "dining",
+   "n": [
+    "타이베이 팔보빙",
+    "Baobing"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "스린 야시장",
+    "Shilin Night Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스린 야시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Shilin Night Market; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-241",
+   "c": "dining",
+   "n": [
+    "타이베이 맥주 (로컬)",
+    "Local beer, Taipei"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    80,
+    150
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "화산·시먼딩",
+    "Huashan / Ximending"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "화산·시먼딩 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Huashan / Ximending price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-103",
+   "c": "dining",
+   "n": [
+    "타이베이 어완탕",
+    "Taipei fishball soup"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    90,
+    140
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다퉁·중산",
+    "Datong / Zhongshan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다퉁·중산 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Datong / Zhongshan local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189,
+   "rip": 280,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-122",
+   "c": "dining",
+   "n": [
+    "타이베이 타이완식 만두",
+    "Taiwanese potstickers"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    90,
+    140
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다퉁·완화",
+    "Datong / Wanhua"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다퉁·완화 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Datong / Wanhua; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189,
+   "rip": 280,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-081",
+   "c": "dining",
+   "n": [
+    "루이사 커피",
+    "Louisa Coffee"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    90,
+    130
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "루이사 커피",
+    "Louisa Coffee"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "루이사 커피 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Louisa Coffee price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 176,
+   "rip": 260,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-082",
+   "c": "dining",
+   "n": [
+    "카마 커피",
+    "Cama Cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    90,
+    130
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "카마 커피",
+    "Cama Cafe"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카마 커피 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Cama Cafe price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 176,
+   "rip": 260,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-102",
+   "c": "dining",
+   "n": [
+    "타이베이 미엔셴",
+    "Taipei misua"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다퉁",
+    "Datong"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다퉁 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Datong; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 176,
+   "rip": 260,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-107",
+   "c": "dining",
+   "n": [
+    "타이베이 시럽 빙수",
+    "Syrup shaved ice"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "완화·다퉁",
+    "Wanhua / Datong"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "완화·다퉁 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Wanhua / Datong; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 176,
+   "rip": 260,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-114",
+   "c": "dining",
+   "n": [
+    "타이베이 오아찌엔",
+    "Oyster omelette, local"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "닝샤 야시장",
+    "Ningxia Night Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "닝샤 야시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Ningxia Night Market; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 176,
+   "rip": 260,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-239",
+   "c": "dining",
+   "n": [
+    "타이베이 팥빙수",
+    "Red bean shaved ice"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    80,
+    120
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "스린 야시장",
+    "Shilin Night Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스린 야시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Shilin Night Market; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-065",
+   "c": "dining",
+   "n": [
+    "야시장 완탕탕",
+    "Wonton soup at the night market"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    70,
+    110
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "라오허허 야시장",
+    "Raohe Night Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "라오허허 야시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Raohe Night Market; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 148,
+   "rip": 220,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-073",
+   "c": "dining",
+   "n": [
+    "타이베이 편의점 도시락",
+    "Convenience-store bento"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    70,
+    110
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "세븐일레븐·패밀리마트",
+    "7-Eleven / FamilyMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·패밀리마트 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "7-Eleven / FamilyMart posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 148,
+   "rip": 220,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-083",
+   "c": "dining",
+   "n": [
+    "85도C 카페",
+    "85C Bakery Cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    70,
+    110
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "85도C",
+    "85C Bakery"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "85도C 기준. 테이크아웃이 10~20% 쌉니다.",
+    "85C Bakery price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 148,
+   "rip": 220,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-242",
+   "c": "dining",
+   "n": [
+    "타이베이 밤 시장 오징어 스프",
+    "Night-market squid soup"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    70,
+    110
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "스린 야시장",
+    "Shilin Night Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스린 야시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Shilin Night Market; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 148,
+   "rip": 220,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-063",
+   "c": "dining",
+   "n": [
+    "야시장 닭꼬치",
+    "Night-market chicken skewer"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "닝샤 야시장",
+    "Ningxia Night Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "닝샤 야시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Ningxia Night Market; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-064",
+   "c": "dining",
+   "n": [
+    "야시장 타이완 소시지",
+    "Taiwanese sausage"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "스린 야시장",
+    "Shilin Night Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스린 야시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Shilin Night Market; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-066",
+   "c": "dining",
+   "n": [
+    "뚜야오찌엔",
+    "Tuyau jian"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "라오허허 야시장",
+    "Raohe Night Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "라오허허 야시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Raohe Night Market; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-074",
+   "c": "dining",
+   "n": [
+    "타이베이 편의점 오뎅",
+    "Convenience-store oden"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "세븐일레븐·패밀리마트",
+    "7-Eleven / FamilyMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·패밀리마트 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "7-Eleven / FamilyMart posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-084",
+   "c": "dining",
+   "n": [
+    "코코 버블티",
+    "CoCo bubble tea"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    70,
+    100
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "코코",
+    "CoCo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코코 기준. 테이크아웃이 10~20% 쌉니다.",
+    "CoCo price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-105",
+   "c": "dining",
+   "n": [
+    "타이베이 딸기 찹쌀떡",
+    "Strawberry mochi"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "시먼딩·스린",
+    "Ximending / Shilin"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시먼딩·스린 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Ximending / Shilin; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-113",
+   "c": "dining",
+   "n": [
+    "타이베이 계란찜",
+    "Taiwanese steamed egg"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "야시장",
+    "night markets"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "야시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At night markets; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-240",
+   "c": "dining",
+   "n": [
+    "타이베이 커피 (로컬)",
+    "Local coffee, Taipei"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "중산·다안",
+    "Zhongshan / Da'an"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "중산·다안 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Zhongshan / Da'an price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-237",
+   "c": "dining",
+   "n": [
+    "타이베이 우유차",
+    "Taipei milk tea"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "중산·시먼딩",
+    "Zhongshan / Ximending"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "중산·시먼딩 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Zhongshan / Ximending price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-092",
+   "c": "dining",
+   "n": [
+    "타이베이 회전초밥",
+    "Taipei conveyor sushi"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    40,
+    80
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "스시 익스프레스",
+    "Sushi Express"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스시 익스프레스 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Sushi Express posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-119",
+   "c": "dining",
+   "n": [
+    "타이베이 야시장 순두부",
+    "Night-market tofu pudding"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "라오허허",
+    "Raohe"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "라오허허 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Raohe; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-236",
+   "c": "dining",
+   "n": [
+    "타이베이 아침 콩국 + 유탸오",
+    "Soy milk and youtiao"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "화산·푸항",
+    "Huashan / Fu Hang"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "화산·푸항 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Huashan / Fu Hang; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-238",
+   "c": "dining",
+   "n": [
+    "타이베이 레몬녹차",
+    "Lemon green tea"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    55,
+    80
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "야시장·카페",
+    "night markets / cafes"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "야시장·카페 기준. 테이크아웃이 10~20% 쌉니다.",
+    "night markets / cafes price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-085",
+   "c": "dining",
+   "n": [
+    "타이베이 청심 오차",
+    "Taipei qingxin oolong"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    45,
+    70
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "찻집·편의점",
+    "tea shops / convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "찻집·편의점 기준. 테이크아웃이 10~20% 쌉니다.",
+    "tea shops / convenience store price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-108",
+   "c": "dining",
+   "n": [
+    "타이베이 콩국",
+    "Doujiang soy milk"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "화산·융캉",
+    "Huashan / Yongkang"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "화산·융캉 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Huashan / Yongkang; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-075",
+   "c": "dining",
+   "n": [
+    "타이베이 편의점 컵라면",
+    "Convenience-store cup noodles"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "세븐일레븐·패밀리마트",
+    "7-Eleven / FamilyMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·패밀리마트 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "7-Eleven / FamilyMart posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81,
+   "rip": 120,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-076",
+   "c": "dining",
+   "n": [
+    "타이베이 편의점 아이스크림",
+    "Convenience-store ice cream"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    30,
+    60
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "세븐일레븐·패밀리마트",
+    "7-Eleven / FamilyMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·패밀리마트 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "7-Eleven / FamilyMart posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 81,
+   "rip": 120,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-088",
+   "c": "dining",
+   "n": [
+    "타이베이 삼각김밥",
+    "Taipei onigiri"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    45,
+    60
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "세븐일레븐",
+    "7-Eleven"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "7-Eleven posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81,
+   "rip": 120,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-243",
+   "c": "dining",
+   "n": [
+    "타이베이 찐빵",
+    "Steamed bun"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "중산·다퉁",
+    "Zhongshan / Datong"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "중산·다퉁 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Zhongshan / Datong; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54,
+   "rip": 80,
+   "fixed": 0
   },
   {
    "id": "tpe-beefnoodle",
@@ -2781,6 +7425,1122 @@
    "ph": []
   },
   {
+   "id": "taipei-v9-192",
+   "c": "gift",
+   "n": [
+    "타이완 차 세트",
+    "Taiwan tea set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    800,
+    2000
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "디화제·고산 찻집",
+    "Dihua St / alpine tea shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "디화제·고산 찻집 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dihua St / alpine tea shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 2700,
+   "rip": 4000,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-191",
+   "c": "gift",
+   "n": [
+    "고궁 박물관 복제품",
+    "Palace Museum replica"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    500,
+    1500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "고궁 박물관 숍",
+    "Palace Museum shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "고궁 박물관 숍 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Palace Museum shop price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-205",
+   "c": "gift",
+   "n": [
+    "타이베이 목각",
+    "Taipei wood carving"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    500,
+    1200
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "산샤·완화",
+    "Sanxia / Wanhua"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산샤·완화 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Sanxia / Wanhua price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-258",
+   "c": "gift",
+   "n": [
+    "타이베이 차 선물세트",
+    "Tea gift set, Taipei"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    600,
+    1200
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "디화제",
+    "Dihua Street"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "디화제 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dihua Street shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-194",
+   "c": "gift",
+   "n": [
+    "동방미인차 150g",
+    "Oriental beauty tea, 150 g"
+   ],
+   "s": [
+    "150g",
+    "150 g"
+   ],
+   "f": [
+    600,
+    1000
+   ],
+   "tg": [
+    "150g",
+    "150 g"
+   ],
+   "tp": [
+    "디화제",
+    "Dihua Street"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "디화제 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Dihua Street price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1350,
+   "rip": 2000,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-204",
+   "c": "gift",
+   "n": [
+    "타이베이 도자기",
+    "Taipei ceramics"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    400,
+    900
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "잉거 도자기거리",
+    "Yingge ceramics"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "잉거 도자기거리 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Yingge ceramics shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-193",
+   "c": "gift",
+   "n": [
+    "우롱차 150g",
+    "Oolong tea, 150 g"
+   ],
+   "s": [
+    "150g",
+    "150 g"
+   ],
+   "f": [
+    400,
+    800
+   ],
+   "tg": [
+    "150g",
+    "150 g"
+   ],
+   "tp": [
+    "디화제",
+    "Dihua Street"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "디화제 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Dihua Street price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-206",
+   "c": "gift",
+   "n": [
+    "타이베이 서예 붓",
+    "Calligraphy brush"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    800
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "디화제 문구점",
+    "Dihua St stationery"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "디화제 문구점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Dihua St stationery price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-208",
+   "c": "gift",
+   "n": [
+    "타이베이 과자 세트",
+    "Taipei snack set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    400,
+    800
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "디화제·역 키오스크",
+    "Dihua St / station kiosk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "디화제·역 키오스크 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dihua St / station kiosk shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-218",
+   "c": "gift",
+   "n": [
+    "타이베이 101 조명",
+    "Taipei 101 lamp"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    400,
+    800
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "101 기념품점",
+    "101 souvenir shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "101 기념품점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "101 souvenir shop price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-199",
+   "c": "gift",
+   "n": [
+    "타이베이 한자 티셔츠",
+    "Chinese-character T-shirt"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "시먼딩",
+    "Ximending"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시먼딩 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Ximending shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-196",
+   "c": "gift",
+   "n": [
+    "민예품 인형",
+    "Folk doll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "고궁 박물관 숍",
+    "Palace Museum shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "고궁 박물관 숍 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Palace Museum shop price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-200",
+   "c": "gift",
+   "n": [
+    "타이베이 한자 에코백",
+    "Chinese-character tote"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "시먼딩",
+    "Ximending"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시먼딩 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Ximending price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-212",
+   "c": "gift",
+   "n": [
+    "타이베이 꿀",
+    "Taiwan honey"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "농회·디화제",
+    "farmers' market / Dihua"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "농회·디화제 판매가. 공항 면세점은 1.3~2배입니다.",
+    "farmers' market / Dihua shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-217",
+   "c": "gift",
+   "n": [
+    "타이베이 마스코트 인형",
+    "Taipei mascot plush"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "시먼딩 기념품점",
+    "Ximending shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시먼딩 기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Ximending shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-260",
+   "c": "gift",
+   "n": [
+    "타이베이 미니어처 세트",
+    "Taipei miniature set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "시먼딩 기념품점",
+    "Ximending shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시먼딩 기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Ximending shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-207",
+   "c": "gift",
+   "n": [
+    "타이베이 차잔",
+    "Tea cup"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    250,
+    500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "디화제",
+    "Dihua Street"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "디화제 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dihua Street shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-209",
+   "c": "gift",
+   "n": [
+    "타이베이 파인애플케이크",
+    "Pineapple cake box"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "치아더·이지팡",
+    "Chia Te / EasyPang"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "치아더·이지팡 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Chia Te / EasyPang shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-195",
+   "c": "gift",
+   "n": [
+    "타이베이 머그컵",
+    "Taipei mug"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    250,
+    450
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "시먼딩 기념품점",
+    "Ximending shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시먼딩 기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Ximending shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-215",
+   "c": "gift",
+   "n": [
+    "타이베이 우육면 키트",
+    "Beef-noodle kit"
+   ],
+   "s": [
+    "1팩",
+    "one kit"
+   ],
+   "f": [
+    250,
+    450
+   ],
+   "tg": [
+    "1팩",
+    "one kit"
+   ],
+   "tp": [
+    "PX마트·디화제",
+    "PX Mart / Dihua St"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트·디화제 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "PX Mart / Dihua St price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-190",
+   "c": "gift",
+   "n": [
+    "타이베이 101 미니어처",
+    "Taipei 101 miniature"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "101 기념품점",
+    "101 souvenir shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "101 기념품점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "101 souvenir shop price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-197",
+   "c": "gift",
+   "n": [
+    "타이완 부채",
+    "Taiwanese fan"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "디화제",
+    "Dihua Street"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "디화제 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dihua Street shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-203",
+   "c": "gift",
+   "n": [
+    "타이베이 손수건",
+    "Taipei handkerchief"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "디화제",
+    "Dihua Street"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "디화제 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dihua Street shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-210",
+   "c": "gift",
+   "n": [
+    "타이베이 타로 케이크",
+    "Taro cake"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "디화제",
+    "Dihua Street"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "디화제 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dihua Street shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-216",
+   "c": "gift",
+   "n": [
+    "버블티 파우더",
+    "Bubble tea powder"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "디화제·푸드홀",
+    "Dihua St / food halls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "디화제·푸드홀 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dihua St / food halls shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-262",
+   "c": "gift",
+   "n": [
+    "타이베이 문구 세트",
+    "Taipei stationery set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "디화제 문구점",
+    "Dihua St stationery"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "디화제 문구점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dihua St stationery shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-214",
+   "c": "gift",
+   "n": [
+    "타이베이 소시지",
+    "Taiwanese sausage pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "디화제",
+    "Dihua Street"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "디화제 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dihua Street shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-202",
+   "c": "gift",
+   "n": [
+    "지우펀 등불",
+    "Jiufen lantern"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "지우펀",
+    "Jiufen"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "지우펀 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Jiufen price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-213",
+   "c": "gift",
+   "n": [
+    "타이베이 건두부",
+    "Dried bean curd"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "디화제",
+    "Dihua Street"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "디화제 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dihua Street shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-201",
+   "c": "gift",
+   "n": [
+    "뉴타이베이 자석",
+    "New Taipei magnet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "지우펀 기념품점",
+    "Jiufen shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "지우펀 기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Jiufen shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-259",
+   "c": "gift",
+   "n": [
+    "타이베이 마스코트 키링",
+    "Taipei mascot keyring"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "시먼딩",
+    "Ximending"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시먼딩 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Ximending price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
    "id": "tpe-pineapple",
    "c": "gift",
    "ic": "gift",
@@ -3709,6 +9469,1158 @@
    ]
   },
   {
+   "id": "taipei-v9-042",
+   "c": "ticket",
+   "n": [
+    "타이베이 사진 스냅",
+    "Taipei photo shoot"
+   ],
+   "s": [
+    "1시간",
+    "1 hour"
+   ],
+   "f": [
+    3000,
+    6000
+   ],
+   "tg": [
+    "1시간",
+    "1 hour"
+   ],
+   "tp": [
+    "시먼딩·중정",
+    "Ximending / CKS"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 3,000대만달러, 원본 20장. 보정 10장 추가는 1,000.",
+    "Posted gate price at Ximending / CKS; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 8100,
+   "rip": 12000,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-035",
+   "c": "ticket",
+   "n": [
+    "아로마 마사지 90분",
+    "Aroma massage, 90 min"
+   ],
+   "s": [
+    "90분",
+    "90 min"
+   ],
+   "f": [
+    1800,
+    2800
+   ],
+   "tg": [
+    "90분",
+    "90 min"
+   ],
+   "tp": [
+    "다안·신이",
+    "Da'an / Xinyi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90분 1,800대만달러. 오일·샤워 포함 여부를 확인하세요.",
+    "Posted gate price at Da'an / Xinyi; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 3780,
+   "rip": 5600,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-039",
+   "c": "ticket",
+   "n": [
+    "타이베이 요리 클래스",
+    "Taipei cooking class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다안·중정",
+    "Da'an / Zhongzheng"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 1,500대만달러, 시장 장보기 포함. 2인부터 예약.",
+    "Posted gate price at Da'an / Zhongzheng; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 3375,
+   "rip": 5000,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-032",
+   "c": "ticket",
+   "n": [
+    "예류+지우펀 투어",
+    "Yehliu + Jiufen tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1200,
+    1800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "타이베이 시내 픽업",
+    "Taipei pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 1,200대만달러, 예류 입장 80대만달러 별도.",
+    "Posted gate price at Taipei pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2430,
+   "rip": 3600,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-043",
+   "c": "ticket",
+   "n": [
+    "타이베이 공항 라운지",
+    "Taoyuan airport lounge"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1000,
+    1500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "타오위안공항 1터미널",
+    "Taoyuan T1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 1,000대만달러. 신용카드 무료 라운지를 먼저 확인하세요.",
+    "Posted gate price at Taoyuan T1; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-031",
+   "c": "ticket",
+   "n": [
+    "지우펀+스펀 투어",
+    "Jiufen + Shifen tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    800,
+    1200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "타이베이 시내 픽업",
+    "Taipei pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "반일 800대만달러, 천등 200대만달러 별도. 4인부터 개인차.",
+    "Posted gate price at Taipei pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-048",
+   "c": "ticket",
+   "n": [
+    "타이베이 야구 관람",
+    "Taipei baseball seat"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    350,
+    1200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "타이베이 돔",
+    "Taipei Dome"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "외야 350대만달러부터. 인기 경기는 온라인만 남습니다.",
+    "Posted gate price at Taipei Dome; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-051",
+   "c": "ticket",
+   "n": [
+    "타이베이 네일",
+    "Nail set, Taipei"
+   ],
+   "s": [
+    "1회",
+    "per set"
+   ],
+   "f": [
+    600,
+    1200
+   ],
+   "tg": [
+    "1회",
+    "per set"
+   ],
+   "tp": [
+    "중산·다안",
+    "Zhongshan / Da'an"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "젤 600대만달러부터. 디자인 추가는 200대만달러입니다.",
+    "Posted gate price at Zhongshan / Da'an; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-038",
+   "c": "ticket",
+   "n": [
+    "우라이 온천 개인탕",
+    "Wulai private hot spring"
+   ],
+   "s": [
+    "1시간",
+    "1 hour"
+   ],
+   "f": [
+    600,
+    900
+   ],
+   "tg": [
+    "1시간",
+    "1 hour"
+   ],
+   "tp": [
+    "우라이",
+    "Wulai"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 600대만달러부터, 창문 있는 방은 900. 주말 30% 할증.",
+    "Posted gate price at Wulai; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-040",
+   "c": "ticket",
+   "n": [
+    "버블티 만들기 체험",
+    "Bubble tea workshop"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    600,
+    900
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "시먼딩·중산",
+    "Ximending / Zhongshan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 600대만달러, 재료 포함. 10인 이상 단체만 받는 곳도 있습니다.",
+    "Posted gate price at Ximending / Zhongshan; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-235",
+   "c": "ticket",
+   "n": [
+    "타이베이 사우나",
+    "Taipei sauna"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "시먼딩",
+    "Ximending"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 400대만달러, 수건·목욕용품 포함. 24시간 영업.",
+    "Posted gate price at Ximending; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-027",
+   "c": "ticket",
+   "n": [
+    "타이베이 101 91층 야외",
+    "Taipei 101 91F outdoor deck"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    600,
+    600
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "타이베이101",
+    "Taipei 101"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "89층 600대만달러에 91층 야외는 101층 구매자만 가능합니다. 온라인 550.",
+    "Posted gate price at Taipei 101; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 1
+  },
+  {
+   "id": "taipei-v9-050",
+   "c": "ticket",
+   "n": [
+    "타이베이 노래방",
+    "Taipei KTV room"
+   ],
+   "s": [
+    "1시간",
+    "1 hour"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1시간",
+    "1 hour"
+   ],
+   "tp": [
+    "시먼딩·중산",
+    "Ximending / Zhongshan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 300대만달러, 음료 별도. 3시간 패키지가 30% 쌉니다.",
+    "Posted gate price at Ximending / Zhongshan; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-228",
+   "c": "ticket",
+   "n": [
+    "타이베이 이발",
+    "Haircut, Taipei"
+   ],
+   "s": [
+    "1회",
+    "per cut"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1회",
+    "per cut"
+   ],
+   "tp": [
+    "시먼딩·중산",
+    "Ximending / Zhongshan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "남성 컷 300대만달러, 샴푸 포함. 예약제가 많습니다.",
+    "Posted gate price at Ximending / Zhongshan; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-044",
+   "c": "ticket",
+   "n": [
+    "공항 짐 배송",
+    "Airport luggage delivery"
+   ],
+   "s": [
+    "1개",
+    "per bag"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1개",
+    "per bag"
+   ],
+   "tp": [
+    "타오위안공항",
+    "Taoyuan Airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1개 300대만달러, 당일 오후 도착. 호텔 수령 가능 여부를 확인하세요.",
+    "Posted gate price at Taoyuan Airport; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-047",
+   "c": "ticket",
+   "n": [
+    "타이베이 루프탑 전망대",
+    "Taipei rooftop observatory"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "신이",
+    "Xinyi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "300대만달러, 음료 포함. 일몰 1시간 전이 가장 붐빕니다.",
+    "Posted gate price at Xinyi; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-230",
+   "c": "ticket",
+   "n": [
+    "타이베이 요가 1회",
+    "Yoga class, Taipei"
+   ],
+   "s": [
+    "1회",
+    "per class"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1회",
+    "per class"
+   ],
+   "tp": [
+    "다안·신이",
+    "Da'an / Xinyi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 300대만달러. 5회권은 1,200입니다.",
+    "Posted gate price at Da'an / Xinyi; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-234",
+   "c": "ticket",
+   "n": [
+    "타이베이 클라이밍",
+    "Indoor climbing"
+   ],
+   "s": [
+    "1회",
+    "per session"
+   ],
+   "f": [
+    300,
+    450
+   ],
+   "tg": [
+    "1회",
+    "per session"
+   ],
+   "tp": [
+    "중산·신이",
+    "Zhongshan / Xinyi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 300대만달러, 장비 대여 100. 첫 방문 안내 20분.",
+    "Posted gate price at Zhongshan / Xinyi; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-233",
+   "c": "ticket",
+   "n": [
+    "타이베이 보드게임 카페",
+    "Board game cafe"
+   ],
+   "s": [
+    "2시간",
+    "2 hours"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "2시간",
+    "2 hours"
+   ],
+   "tp": [
+    "다안·중산",
+    "Da'an / Zhongshan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 250대만달러, 음료 포함. 예약이 필요합니다.",
+    "Posted gate price at Da'an / Zhongshan; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-049",
+   "c": "ticket",
+   "n": [
+    "타이베이 영화관",
+    "Taipei cinema ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    380
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "시먼딩·신이",
+    "Ximending / Xinyi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2D 300대만달러, 아이맥스 380. 영어 자막은 대도시관만.",
+    "Posted gate price at Ximending / Xinyi; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 513,
+   "rip": 760,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-229",
+   "c": "ticket",
+   "n": [
+    "타이베이 헬스장 1일",
+    "Gym day pass"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "신이·다안",
+    "Xinyi / Da'an"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 200대만달러, 수건 포함. 호텔 짐은 투숙객 무료입니다.",
+    "Posted gate price at Xinyi / Da'an; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-030",
+   "c": "ticket",
+   "n": [
+    "타이베이 동물원+마오콩 세트",
+    "Zoo + Maokong combo"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    320,
+    320
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "타이베이 동물원",
+    "Taipei Zoo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "동물원 100대만달러+케이블카 120대만달러. 수정탕 100대만달러 추가.",
+    "Posted gate price at Taipei Zoo; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 432,
+   "rip": 640,
+   "fixed": 1
+  },
+  {
+   "id": "taipei-v9-041",
+   "c": "ticket",
+   "n": [
+    "타이베이 자전거 대여",
+    "Taipei bike rental"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "단수이·강변",
+    "Tamsui / riverside"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 100~200대만달러. 유바이크는 30분 10대만달러입니다.",
+    "Posted gate price at Tamsui / riverside; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-226",
+   "c": "ticket",
+   "n": [
+    "타이베이 목욕탕",
+    "Taipei public bath"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "베이터우",
+    "Beitou"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "대중탕 100대만달러. 수건은 50대만달러 별도입니다.",
+    "Posted gate price at Beitou; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-045",
+   "c": "ticket",
+   "n": [
+    "타이베이 와이파이 라우터",
+    "Taipei Wi-Fi router"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    100,
+    150
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "타오위안공항",
+    "Taoyuan Airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 100대만달러, 5일 450. 유심 5일 300대만달러와 비교하세요.",
+    "Posted gate price at Taoyuan Airport; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-037",
+   "c": "ticket",
+   "n": [
+    "베이터우 대중탕",
+    "Beitou public hot spring"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    100
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "베이터우",
+    "Beitou"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "대중탕 40~100대만달러, 수건 대여 50. 개인탕은 600대만달러부터.",
+    "Posted gate price at Beitou; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-046",
+   "c": "ticket",
+   "n": [
+    "타이베이 짐 보관",
+    "Taipei luggage storage"
+   ],
+   "s": [
+    "1개",
+    "per bag"
+   ],
+   "f": [
+    50,
+    100
+   ],
+   "tg": [
+    "1개",
+    "per bag"
+   ],
+   "tp": [
+    "타이베이역·시먼딩",
+    "Taipei Main / Ximending"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1개 1일 50대만달러. 역 코인락커는 3시간 30대만달러입니다.",
+    "Posted gate price at Taipei Main / Ximending; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-052",
+   "c": "ticket",
+   "n": [
+    "타이베이 세탁 1kg",
+    "Laundry, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "시내 세탁소",
+    "Taipei laundries"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1kg 60대만달러, 당일 완료. 드라이클리닝은 별도입니다.",
+    "Posted gate price at Taipei laundries; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-053",
+   "c": "ticket",
+   "n": [
+    "타이베이 온천 타월 세트",
+    "Hot-spring towel set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    50,
+    100
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "베이터우",
+    "Beitou"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "수건+비누 50대만달러. 대중탕 입구에서 팝니다.",
+    "Posted gate price at Beitou; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-025",
+   "c": "ticket",
+   "n": [
+    "타이베이 시립미술관",
+    "Taipei Fine Arts Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    30
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "위안산",
+    "Yuanshan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30대만달러, 월요일 휴관. 특별전은 200~300대만달러 별도.",
+    "Posted gate price at Yuanshan; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 40,
+   "rip": 60,
+   "fixed": 1
+  },
+  {
+   "id": "taipei-v9-026",
+   "c": "ticket",
+   "n": [
+    "국립타이완박물관",
+    "National Taiwan Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    30
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "228기념공원",
+    "228 Peace Park"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30대만달러. 본관+토지은행 전시관 통합권입니다.",
+    "Posted gate price at 228 Peace Park; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 40,
+   "rip": 60,
+   "fixed": 1
+  },
+  {
+   "id": "taipei-v9-029",
+   "c": "ticket",
+   "n": [
+    "타이베이 어린이 놀이공원",
+    "Taipei Children's Amusement Park"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    30
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "스린",
+    "Shilin"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "입장 30대만달러, 놀이기구 1회 30대만달러. 1일권 200입니다.",
+    "Posted gate price at Shilin; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 40,
+   "rip": 60,
+   "fixed": 1
+  },
+  {
    "id": "taipei-c068",
    "c": "ticket",
    "ic": "ticket",
@@ -4215,6 +11127,1590 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "taipei-v9-172",
+   "c": "mart",
+   "n": [
+    "타이베이 보조배터리",
+    "Power bank"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가·편의점",
+    "electronics shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가·편의점 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "electronics shop shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-162",
+   "c": "mart",
+   "n": [
+    "타이베이 커피 원두 500g",
+    "Coffee beans, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "카페·PX마트",
+    "cafes / PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카페·PX마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "cafes / PX Mart shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-163",
+   "c": "mart",
+   "n": [
+    "타이베이 맥주 6캔",
+    "Beer, 6 cans"
+   ],
+   "s": [
+    "6캔",
+    "6 cans"
+   ],
+   "f": [
+    200,
+    300
+   ],
+   "tg": [
+    "6캔",
+    "6 cans"
+   ],
+   "tp": [
+    "PX마트·7-Eleven",
+    "PX Mart / 7-Eleven"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트·7-Eleven 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "PX Mart / 7-Eleven price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-168",
+   "c": "mart",
+   "n": [
+    "타이베이 샴푸 1병",
+    "Shampoo"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "편의점·마트",
+    "convenience store / mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "convenience store / mart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-171",
+   "c": "mart",
+   "n": [
+    "타이베이 우산 1개",
+    "Umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점·야시장",
+    "convenience store / market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·야시장 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "convenience store / market price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-180",
+   "c": "mart",
+   "n": [
+    "타이베이 차 1상자",
+    "Tea bags, box"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "PX마트·디화제",
+    "PX Mart / Dihua St"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트·디화제 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "PX Mart / Dihua St shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-154",
+   "c": "mart",
+   "n": [
+    "타이베이 인스턴트 커피",
+    "Instant coffee box"
+   ],
+   "s": [
+    "1박스",
+    "per box"
+   ],
+   "f": [
+    120,
+    180
+   ],
+   "tg": [
+    "1박스",
+    "per box"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "PX Mart shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-157",
+   "c": "mart",
+   "n": [
+    "타이베이 쌀 2kg",
+    "Rice bag, two-kilo"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    120,
+    180
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "PX Mart shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-164",
+   "c": "mart",
+   "n": [
+    "타이베이 사이다 6캔",
+    "Soda, 6 cans"
+   ],
+   "s": [
+    "6캔",
+    "6 cans"
+   ],
+   "f": [
+    120,
+    180
+   ],
+   "tg": [
+    "6캔",
+    "6 cans"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "PX Mart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-169",
+   "c": "mart",
+   "n": [
+    "타이베이 세탁세제 1L",
+    "Laundry detergent, one litre"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    100,
+    160
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "PX Mart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 216,
+   "rip": 320,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-156",
+   "c": "mart",
+   "n": [
+    "타이베이 라면 5개",
+    "Instant noodles, 5"
+   ],
+   "s": [
+    "5개",
+    "5 packs"
+   ],
+   "f": [
+    90,
+    130
+   ],
+   "tg": [
+    "5개",
+    "5 packs"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "PX Mart price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 176,
+   "rip": 260,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-178",
+   "c": "mart",
+   "n": [
+    "타이베이 냉동 만두",
+    "Frozen dumplings"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "PX Mart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 176,
+   "rip": 260,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-170",
+   "c": "mart",
+   "n": [
+    "타이베이 휴지 4롤",
+    "Toilet paper, 4 rolls"
+   ],
+   "s": [
+    "4롤",
+    "4 rolls"
+   ],
+   "f": [
+    80,
+    120
+   ],
+   "tg": [
+    "4롤",
+    "4 rolls"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "PX Mart shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-188",
+   "c": "mart",
+   "n": [
+    "타이베이 면도기",
+    "Razor"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60,
+    120
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점·약국",
+    "convenience store / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·약국 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "convenience store / pharmacy shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-253",
+   "c": "mart",
+   "n": [
+    "타이베이 도시락 (마트)",
+    "Supermarket bento"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    80,
+    120
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "PX Mart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-150",
+   "c": "mart",
+   "n": [
+    "타이베이 우유 1L",
+    "Milk carton, one litre"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    80,
+    110
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "PX Mart price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 148,
+   "rip": 220,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-182",
+   "c": "mart",
+   "n": [
+    "타이베이 땅콩 캔",
+    "Peanuts, can"
+   ],
+   "s": [
+    "1캔",
+    "one can"
+   ],
+   "f": [
+    70,
+    110
+   ],
+   "tg": [
+    "1캔",
+    "one can"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "PX Mart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 148,
+   "rip": 220,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-158",
+   "c": "mart",
+   "n": [
+    "타이베이 어묵 1팩",
+    "Fish cake pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "PX Mart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-160",
+   "c": "mart",
+   "n": [
+    "타이베이 간장 1병",
+    "Soy sauce bottle"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "PX Mart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-167",
+   "c": "mart",
+   "n": [
+    "타이베이 치약 1개",
+    "Toothpaste"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점·약국",
+    "convenience store / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·약국 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "convenience store / pharmacy shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-189",
+   "c": "mart",
+   "n": [
+    "타이베이 칫솔",
+    "Toothbrush"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    50,
+    100
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점·약국",
+    "convenience store / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·약국 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "convenience store / pharmacy price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-151",
+   "c": "mart",
+   "n": [
+    "타이베이 요거트 4개",
+    "Yoghurt, 4 cups"
+   ],
+   "s": [
+    "4개",
+    "4 cups"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "4개",
+    "4 cups"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "PX Mart shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-152",
+   "c": "mart",
+   "n": [
+    "타이베이 계란 10개",
+    "Eggs, 10"
+   ],
+   "s": [
+    "10개",
+    "10 eggs"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "10개",
+    "10 eggs"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "PX Mart price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-166",
+   "c": "mart",
+   "n": [
+    "타이베이 과자 1봉",
+    "Local snacks"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "PX Mart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-177",
+   "c": "mart",
+   "n": [
+    "타이베이 통조림 참치",
+    "Canned tuna"
+   ],
+   "s": [
+    "1캔",
+    "one can"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1캔",
+    "one can"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "PX Mart price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-186",
+   "c": "mart",
+   "n": [
+    "타이베이 감자칩",
+    "Potato chips"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "7-Eleven",
+    "7-Eleven"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "7-Eleven 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "7-Eleven price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-153",
+   "c": "mart",
+   "n": [
+    "타이베이 식빵 1봉",
+    "Sliced bread"
+   ],
+   "s": [
+    "1봉",
+    "one loaf"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1봉",
+    "one loaf"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "PX Mart shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-155",
+   "c": "mart",
+   "n": [
+    "타이베이 연유 1캔",
+    "Condensed milk"
+   ],
+   "s": [
+    "1캔",
+    "one can"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1캔",
+    "one can"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "PX Mart price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-161",
+   "c": "mart",
+   "n": [
+    "타이베이 칠리소스 1병",
+    "Chilli sauce bottle"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "PX Mart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-181",
+   "c": "mart",
+   "n": [
+    "타이베이 파인애플 캔",
+    "Canned pineapple"
+   ],
+   "s": [
+    "1캔",
+    "one can"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1캔",
+    "one can"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "PX Mart shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-174",
+   "c": "mart",
+   "n": [
+    "타이베이 코코넛 워터",
+    "Coconut water bottle"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    45,
+    70
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "7-Eleven",
+    "7-Eleven"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "7-Eleven 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "7-Eleven price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-184",
+   "c": "mart",
+   "n": [
+    "타이베이 초콜릿 1개",
+    "Chocolate bar"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "7-Eleven",
+    "7-Eleven"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "7-Eleven 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "7-Eleven shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-185",
+   "c": "mart",
+   "n": [
+    "타이베이 젤리 1봉",
+    "Jelly pack"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "7-Eleven",
+    "7-Eleven"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "7-Eleven 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "7-Eleven shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-256",
+   "c": "mart",
+   "n": [
+    "타이베이 라면 (마트)",
+    "Supermarket instant noodles"
+   ],
+   "s": [
+    "1봉",
+    "one pack"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1봉",
+    "one pack"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "PX Mart price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-175",
+   "c": "mart",
+   "n": [
+    "타이베이 아이스크림",
+    "Ice cream, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    30,
+    60
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "7-Eleven",
+    "7-Eleven"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "7-Eleven 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "7-Eleven shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81,
+   "rip": 120,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-176",
+   "c": "mart",
+   "n": [
+    "타이베이 컵라면",
+    "Cup noodles"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "7-Eleven",
+    "7-Eleven"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "7-Eleven 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "7-Eleven price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81,
+   "rip": 120,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-257",
+   "c": "mart",
+   "n": [
+    "타이베이 과일주스",
+    "Bottled fruit juice"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    35,
+    60
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "7-Eleven",
+    "7-Eleven"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "7-Eleven 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "7-Eleven shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81,
+   "rip": 120,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-173",
+   "c": "mart",
+   "n": [
+    "타이베이 밀크티 1병",
+    "Bottled milk tea"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    35,
+    55
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "7-Eleven",
+    "7-Eleven"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "7-Eleven 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "7-Eleven shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74,
+   "rip": 110,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-187",
+   "c": "mart",
+   "n": [
+    "타이베이 캔커피",
+    "Canned coffee"
+   ],
+   "s": [
+    "1캔",
+    "each"
+   ],
+   "f": [
+    35,
+    55
+   ],
+   "tg": [
+    "1캔",
+    "each"
+   ],
+   "tp": [
+    "7-Eleven",
+    "7-Eleven"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "7-Eleven 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "7-Eleven shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74,
+   "rip": 110,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-255",
+   "c": "mart",
+   "n": [
+    "타이베이 맥주 (마트)",
+    "Supermarket beer"
+   ],
+   "s": [
+    "1캔",
+    "one can"
+   ],
+   "f": [
+    35,
+    55
+   ],
+   "tg": [
+    "1캔",
+    "one can"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "PX Mart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74,
+   "rip": 110,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-159",
+   "c": "mart",
+   "n": [
+    "타이베이 두부 1팩",
+    "Tofu, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "PX Mart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54,
+   "rip": 80,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-183",
+   "c": "mart",
+   "n": [
+    "타이베이 두유 1병",
+    "Soy milk bottle"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "7-Eleven",
+    "7-Eleven"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "7-Eleven 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "7-Eleven shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54,
+   "rip": 80,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-254",
+   "c": "mart",
+   "n": [
+    "타이베이 두유 (마트)",
+    "Supermarket soy milk"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "PX마트",
+    "PX Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "PX Mart price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54,
+   "rip": 80,
+   "fixed": 0
+  },
+  {
+   "id": "taipei-v9-149",
+   "c": "mart",
+   "n": [
+    "타이베이 생수 1.5L",
+    "Water, 1.5 L"
+   ],
+   "s": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "f": [
+    25,
+    35
+   ],
+   "tg": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "tp": [
+    "PX마트·7-Eleven",
+    "PX Mart / 7-Eleven"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "PX마트·7-Eleven 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "PX Mart / 7-Eleven price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47,
+   "rip": 70,
+   "fixed": 0
   },
   {
    "id": "taipei-m26",

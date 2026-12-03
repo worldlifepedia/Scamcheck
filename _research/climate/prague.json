@@ -1,0 +1,97 @@
+{
+ "slug": "prague",
+ "name": [
+  "프라하",
+  "Prague"
+ ],
+ "tz": "Europe/Prague",
+ "lat": 50.0755,
+ "lng": 14.4378,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 3.8,
+   "lo": -1.9,
+   "rain_mm": 40,
+   "rain_days": 11.5
+  },
+  {
+   "m": 2,
+   "hi": 6.6,
+   "lo": -1.0,
+   "rain_mm": 44,
+   "rain_days": 10.0
+  },
+  {
+   "m": 3,
+   "hi": 10.2,
+   "lo": 0.8,
+   "rain_mm": 36,
+   "rain_days": 10.1
+  },
+  {
+   "m": 4,
+   "hi": 14.8,
+   "lo": 4.1,
+   "rain_mm": 40,
+   "rain_days": 9.4
+  },
+  {
+   "m": 5,
+   "hi": 19.5,
+   "lo": 9.0,
+   "rain_mm": 65,
+   "rain_days": 11.7
+  },
+  {
+   "m": 6,
+   "hi": 24.6,
+   "lo": 14.0,
+   "rain_mm": 76,
+   "rain_days": 11.5
+  },
+  {
+   "m": 7,
+   "hi": 26.1,
+   "lo": 15.5,
+   "rain_mm": 60,
+   "rain_days": 11.1
+  },
+  {
+   "m": 8,
+   "hi": 26.0,
+   "lo": 15.5,
+   "rain_mm": 79,
+   "rain_days": 10.5
+  },
+  {
+   "m": 9,
+   "hi": 21.0,
+   "lo": 11.3,
+   "rain_mm": 57,
+   "rain_days": 8.3
+  },
+  {
+   "m": 10,
+   "hi": 15.3,
+   "lo": 7.0,
+   "rain_mm": 52,
+   "rain_days": 10.6
+  },
+  {
+   "m": 11,
+   "hi": 8.4,
+   "lo": 2.2,
+   "rain_mm": 45,
+   "rain_days": 9.7
+  },
+  {
+   "m": 12,
+   "hi": 5.3,
+   "lo": -0.1,
+   "rain_mm": 45,
+   "rain_days": 10.4
+  }
+ ]
+}

@@ -240,6 +240,474 @@
  ],
  "items": [
   {
+   "id": "barcelona-v9-007",
+   "c": "taxi",
+   "n": [
+    "마드리드 기차",
+    "Train to Madrid"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    30,
+    70
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "산츠역",
+    "Sants Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 30분 30유로부터. 3주 전에 사면 가장 쌉니다.",
+    "Posted fare at Sants Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-012",
+   "c": "taxi",
+   "n": [
+    "카셰어링 1일",
+    "Car share, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "시내 주차장",
+    "city garages"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 30유로, 연료·보험 포함. 주차는 구역마다 다릅니다.",
+    "Posted fare at city garages; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-011",
+   "c": "taxi",
+   "n": [
+    "우버 15km",
+    "Uber, 15 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    20,
+    28
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "시내",
+    "city centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "15km 20유로부터. 카보이 30초 대기료가 붙습니다.",
+    "Posted fare at city centre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 37.8,
+   "rip": 56.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-008",
+   "c": "taxi",
+   "n": [
+    "몬세라트 기차",
+    "Train to Montserrat"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    22,
+    25
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "스페인 광장역",
+    "Placa Espanya"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기차+케이블 22유로, 1시간 20분. 2시간 간격입니다.",
+    "Posted fare at Placa Espanya; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-238",
+   "c": "taxi",
+   "n": [
+    "지로나 공항 버스",
+    "Airport bus to Girona"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    20,
+    25
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "엘 프랫 2터미널",
+    "BCN T2"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "지로나 공항행 버스 20유로, 1시간 30분. 2시간 간격입니다.",
+    "Posted fare at BCN T2; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-004",
+   "c": "taxi",
+   "n": [
+    "지로나 기차",
+    "Train to Girona"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    11,
+    20
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "산츠역",
+    "Sants Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 10분 11유로. 아베자 열차는 20유로입니다.",
+    "Posted fare at Sants Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-005",
+   "c": "taxi",
+   "n": [
+    "피게레스 기차",
+    "Train to Figueres"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "산츠역",
+    "Sants Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 40분 12유로. 달리 미술관은 역에서 도보 15분입니다.",
+    "Posted fare at Sants Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-001",
+   "c": "taxi",
+   "n": [
+    "바르셀로네타 → 시내 택시",
+    "Barceloneta → centre taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "바르셀로네타",
+    "Barceloneta"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10분 8유로. 바닷가에서 라발까지 걸어도 25분입니다.",
+    "Posted fare at Barceloneta; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-006",
+   "c": "taxi",
+   "n": [
+    "타라고나 기차",
+    "Train to Tarragona"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "산츠역",
+    "Sants Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 8유로. 로마 유적이 역 근처에 있습니다.",
+    "Posted fare at Sants Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-003",
+   "c": "taxi",
+   "n": [
+    "시체스 기차",
+    "Train to Sitges"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    4.6,
+    4.6
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "파세이그 데 그라시아역",
+    "Passeig de Gracia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40분 4.6유로, 20분 간격. 해변까지 도보 10분입니다.",
+    "Posted fare at Passeig de Gracia; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 6.2,
+   "rip": 9.2,
+   "fixed": 1
+  },
+  {
+   "id": "barcelona-v9-010",
+   "c": "taxi",
+   "n": [
+    "공항 R2 기차",
+    "Airport R2 train"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    4.6,
+    4.6
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "파세이그 데 그라시아역",
+    "Passeig de Gracia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "4.6유로, 25분, 30분 간격. 공항 요금이 따로 없습니다.",
+    "Posted fare at Passeig de Gracia; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 6.2,
+   "rip": 9.2,
+   "fixed": 1
+  },
+  {
+   "id": "barcelona-v9-009",
+   "c": "taxi",
+   "n": [
+    "카스테우데펠스 버스",
+    "Bus to Castelldefels"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    3,
+    4
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "스페인 광장",
+    "Placa Espanya"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40분 3유로, 해변까지 직행입니다.",
+    "Posted fare at Placa Espanya; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-002",
+   "c": "taxi",
+   "n": [
+    "포블레 세크 버스",
+    "Poble Sec bus"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    2.5,
+    2.5
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "포블레 세크",
+    "Poble Sec"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2.5유로, 15분. 1존 단일 요금입니다.",
+    "Posted fare at Poble Sec; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 1
+  },
+  {
    "id": "bcn-airport",
    "c": "taxi",
    "ic": "taxi",
@@ -693,6 +1161,618 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "barcelona-v9-099",
+   "c": "fruit",
+   "n": [
+    "견과 500g 마트",
+    "Mixed nuts, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    8,
+    14
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Sant Antoni Market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-204",
+   "c": "fruit",
+   "n": [
+    "시장 과일 바구니",
+    "Market fruit basket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Sant Antoni Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-096",
+   "c": "fruit",
+   "n": [
+    "대추야자 500g 마트",
+    "Dates, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "보케리아 시장 주변",
+    "around the market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "보케리아 시장 주변 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "around the market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-087",
+   "c": "fruit",
+   "n": [
+    "체리 500g 마트",
+    "Cherries, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Sant Antoni Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-089",
+   "c": "fruit",
+   "n": [
+    "무화과 500g 마트",
+    "Figs, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Sant Antoni Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-090",
+   "c": "fruit",
+   "n": [
+    "살구 1kg 마트",
+    "Apricots, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Sant Antoni Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-088",
+   "c": "fruit",
+   "n": [
+    "자두 1kg 마트",
+    "Plums, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Sant Antoni Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-095",
+   "c": "fruit",
+   "n": [
+    "아보카도 2개 마트",
+    "Avocados, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "supermarket price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-100",
+   "c": "fruit",
+   "n": [
+    "시장 컷과일 컵 마트",
+    "Market cut fruit cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Sant Antoni Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-199",
+   "c": "fruit",
+   "n": [
+    "수박 컵 마트",
+    "Watermelon cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Sant Antoni Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-201",
+   "c": "fruit",
+   "n": [
+    "망고 1개 마트",
+    "Mango"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Sant Antoni Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-202",
+   "c": "fruit",
+   "n": [
+    "파파야 1개 마트",
+    "Papaya"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Sant Antoni Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-091",
+   "c": "fruit",
+   "n": [
+    "키위 3개 마트",
+    "Kiwis, three"
+   ],
+   "s": [
+    "3개",
+    "three"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "3개",
+    "three"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 시세. 제철이 아니면 2배까지 오릅니다.",
+    "supermarket price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-093",
+   "c": "fruit",
+   "n": [
+    "수박 1/4쪽 마트",
+    "Watermelon, quarter"
+   ],
+   "s": [
+    "1/4쪽",
+    "quarter"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1/4쪽",
+    "quarter"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Sant Antoni Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-094",
+   "c": "fruit",
+   "n": [
+    "파인애플 1개 마트",
+    "Pineapple"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Sant Antoni Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-195",
+   "c": "fruit",
+   "n": [
+    "포도 500g 마트",
+    "Grapes, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Sant Antoni Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-092",
+   "c": "fruit",
+   "n": [
+    "레몬 1kg 마트",
+    "Lemons, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    2,
+    3
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "supermarket price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
   },
   {
    "id": "barcelona-c069",
@@ -1445,6 +2525,2022 @@
     "Fruit: Mercadona is half of La Boqueria."
    ],
    "ph": []
+  },
+  {
+   "id": "barcelona-v9-076",
+   "c": "dining",
+   "n": [
+    "호텔 뷔페 마트",
+    "Hotel breakfast buffet"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "에이샴플레 호텔",
+    "Eixample hotels"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "에이샴플레 호텔 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Eixample hotels tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 60.8,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-191",
+   "c": "dining",
+   "n": [
+    "타파스 플래터 2인",
+    "Tapas platter for two"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    18,
+    28
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "엘 보른",
+    "El Born"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "El Born local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 37.8,
+   "rip": 56.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-057",
+   "c": "dining",
+   "n": [
+    "파에야 마리네라",
+    "Paella marinera"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    16,
+    24
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바르셀로네타",
+    "Barceloneta"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바르셀로네타 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Barceloneta local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 32.4,
+   "rip": 48.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-060",
+   "c": "dining",
+   "n": [
+    "피데와 마리스코",
+    "Fideua de marisco"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    15,
+    22
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바르셀로네타",
+    "Barceloneta"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바르셀로네타 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Barceloneta local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-050",
+   "c": "dining",
+   "n": [
+    "아로스 칼도소 마트",
+    "Arros caldos at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    14,
+    20
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바르셀로네타",
+    "Barceloneta"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바르셀로네타 시세. 무게를 재기 전에 값을 정하세요.",
+    "Barceloneta price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-058",
+   "c": "dining",
+   "n": [
+    "아로스 콘 코네호",
+    "Arros con conill"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    14,
+    20
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "그라시아",
+    "Gracia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Gracia local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-049",
+   "c": "dining",
+   "n": [
+    "수케타 마트",
+    "Suquet at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    12,
+    18
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바르셀로네타",
+    "Barceloneta"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바르셀로네타 시세. 무게를 재기 전에 값을 정하세요.",
+    "Barceloneta price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-059",
+   "c": "dining",
+   "n": [
+    "아로스 데 몬타냐",
+    "Arros de muntanya"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    12,
+    18
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "그라시아",
+    "Gracia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Gracia local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-063",
+   "c": "dining",
+   "n": [
+    "타파스 3종 세트",
+    "Three-tapa set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    12,
+    18
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "엘 보른",
+    "El Born"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "El Born local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-181",
+   "c": "dining",
+   "n": [
+    "사르수에라",
+    "Zarzuela stew"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    12,
+    18
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바르셀로네타",
+    "Barceloneta"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바르셀로네타 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Barceloneta local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-066",
+   "c": "dining",
+   "n": [
+    "하몽 플레이트",
+    "Jamon plate"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    10,
+    16
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "엘 보른",
+    "El Born"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "El Born local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-180",
+   "c": "dining",
+   "n": [
+    "로메스코",
+    "Romesco sauce plate"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    10,
+    16
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "그라시아",
+    "Gracia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Gracia local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-078",
+   "c": "dining",
+   "n": [
+    "공항 푸드코트 마트",
+    "Airport food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "엘 프랫 1터미널",
+    "BCN T1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 프랫 1터미널 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "BCN T1 dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-082",
+   "c": "dining",
+   "n": [
+    "버거 세트 마트",
+    "Burger set at a shop"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    9,
+    15
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "에이샴플레",
+    "Eixample"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "에이샴플레 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Eixample posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-051",
+   "c": "dining",
+   "n": [
+    "카르고 초",
+    "Caragols a la llauna"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    9,
+    14
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "그라시아",
+    "Gracia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Gracia local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-065",
+   "c": "dining",
+   "n": [
+    "카탈란 치즈 플레이트",
+    "Catalan cheese plate"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    9,
+    14
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "엘 보른",
+    "El Born"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "El Born local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-184",
+   "c": "dining",
+   "n": [
+    "브랜다다 데 바칼라오",
+    "Brandada de bacalao"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    9,
+    14
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "엘 보른",
+    "El Born"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "El Born local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-048",
+   "c": "dining",
+   "n": [
+    "에스케샤다 마트",
+    "Escalivada at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Sant Antoni Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-077",
+   "c": "dining",
+   "n": [
+    "몰 푸드코트 마트",
+    "Mall food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    7,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "라 마키니스타",
+    "La Maquinista"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "라 마키니스타 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "La Maquinista dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-080",
+   "c": "dining",
+   "n": [
+    "맥도날드 바르셀로나 세트",
+    "McDonald's Barcelona set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "맥도날드",
+    "McDonald's"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "맥도날드 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "McDonald's posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-179",
+   "c": "dining",
+   "n": [
+    "칼소츠",
+    "Calcots grilled"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "발스",
+    "Valls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "발스 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Valls local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-185",
+   "c": "dining",
+   "n": [
+    "몬게테스",
+    "Mongetes amb botifarra"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "그라시아",
+    "Gracia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Gracia local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-190",
+   "c": "dining",
+   "n": [
+    "몬타디토 플레이트",
+    "Montadito plate"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Sant Antoni Market local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-081",
+   "c": "dining",
+   "n": [
+    "KFC 바르셀로나 세트",
+    "KFC Barcelona set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    7,
+    11
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "KFC",
+    "KFC"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "KFC 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "KFC posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 14.9,
+   "rip": 22.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-071",
+   "c": "dining",
+   "n": [
+    "파암 토마케트 세트",
+    "Pa amb tomaquet set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "그라시아",
+    "Gracia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Gracia price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-192",
+   "c": "dining",
+   "n": [
+    "카탈란 디저트 세트",
+    "Catalan dessert set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "에이샴플레",
+    "Eixample"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "에이샴플레 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Eixample price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-052",
+   "c": "dining",
+   "n": [
+    "부티파라",
+    "Butifarra sausage"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    6,
+    9
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "그라시아",
+    "Gracia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Gracia local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-055",
+   "c": "dining",
+   "n": [
+    "카탈란 소시지 마트",
+    "Catalan sausage plate"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    6,
+    9
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Sant Antoni Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-056",
+   "c": "dining",
+   "n": [
+    "아몬다 에스피",
+    "Amanida espedregada"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    6,
+    9
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바르셀로네타",
+    "Barceloneta"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바르셀로네타 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Barceloneta local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-064",
+   "c": "dining",
+   "n": [
+    "비키니 마트",
+    "Bikini at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    6,
+    9
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Sant Antoni Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-070",
+   "c": "dining",
+   "n": [
+    "카탈란 아침 세트",
+    "Catalan breakfast set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "에이샴플레",
+    "Eixample"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "에이샴플레 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Eixample price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-075",
+   "c": "dining",
+   "n": [
+    "바르셀로나 바 스낵",
+    "Bar snack plate"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "엘 보른",
+    "El Born"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "El Born price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-084",
+   "c": "dining",
+   "n": [
+    "케밥 세트 마트",
+    "Kebab set at a shop"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    6,
+    9
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "엘 라발",
+    "El Raval"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 라발 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "El Raval posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-086",
+   "c": "dining",
+   "n": [
+    "시장 아침 세트",
+    "Market breakfast set"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Sant Antoni Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-186",
+   "c": "dining",
+   "n": [
+    "카탈란 오믈렛",
+    "Catalan omelette"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "에이샴플레",
+    "Eixample"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "에이샴플레 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Eixample price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-242",
+   "c": "dining",
+   "n": [
+    "카탈란 시금치",
+    "Catalan spinach dish"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    6,
+    9
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "엘 보른",
+    "El Born"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "El Born local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-241",
+   "c": "dining",
+   "n": [
+    "카탈란 마늘 수프",
+    "Catalan garlic soup"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    5,
+    8
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "그라시아",
+    "Gracia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Gracia local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-194",
+   "c": "dining",
+   "n": [
+    "카탈란 치즈 샌드위치",
+    "Catalan cheese sandwich"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "엘 보른",
+    "El Born"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 기준. 테이크아웃이 10~20% 쌉니다.",
+    "El Born price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-047",
+   "c": "dining",
+   "n": [
+    "몬타디토 마트",
+    "Montadito at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Sant Antoni Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-054",
+   "c": "dining",
+   "n": [
+    "콕 마토",
+    "Coc de recapte"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "발스 카페",
+    "bar counter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "발스 카페 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At bar counter; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-067",
+   "c": "dining",
+   "n": [
+    "올리브 마리네",
+    "Marinated olives"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "보케리아 시장 입구",
+    "by the market entrance"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "보케리아 시장 입구 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At by the market entrance; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-073",
+   "c": "dining",
+   "n": [
+    "추러스 마트",
+    "Churros at a cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "고딕지구",
+    "Gothic Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "고딕지구 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Gothic Quarter price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-074",
+   "c": "dining",
+   "n": [
+    "젤라토 2스쿱 마트",
+    "Gelato, two scoops"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "바르셀로네타",
+    "Barceloneta"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바르셀로네타 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Barceloneta price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-183",
+   "c": "dining",
+   "n": [
+    "코카 데 소브라사다",
+    "Coca de sobrassada"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "그라시아 베이커리",
+    "Gracia bakeries"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 베이커리 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Gracia bakeries; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-187",
+   "c": "dining",
+   "n": [
+    "하몽 크로켓 3개",
+    "Ham croquetas, 3"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "엘 보른",
+    "El Born"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At El Born; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-188",
+   "c": "dining",
+   "n": [
+    "바칼라오 크로켓 3개",
+    "Bacalao croquetas, 3"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바르셀로네타",
+    "Barceloneta"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바르셀로네타 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Barceloneta; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-189",
+   "c": "dining",
+   "n": [
+    "치즈 크로켓 3개",
+    "Cheese croquetas, 3"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "그라시아",
+    "Gracia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Gracia; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-061",
+   "c": "dining",
+   "n": [
+    "수이소 마트",
+    "Xuixo at a bakery"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "에이샴플레 제과점",
+    "Eixample bakeries"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "에이샴플레 제과점 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Eixample bakeries price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-062",
+   "c": "dining",
+   "n": [
+    "오르차타 데 초콜라테",
+    "Horchata with chocolate"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "엘 보른",
+    "El Born"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 기준. 테이크아웃이 10~20% 쌉니다.",
+    "El Born price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-069",
+   "c": "dining",
+   "n": [
+    "카바 1잔 마트",
+    "Cava glass"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "엘 보른",
+    "El Born"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "El Born price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-079",
+   "c": "dining",
+   "n": [
+    "스타벅스 바르셀로나 라떼",
+    "Starbucks Barcelona latte"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "스타벅스",
+    "Starbucks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스타벅스 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Starbucks posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-083",
+   "c": "dining",
+   "n": [
+    "피자 조각 마트",
+    "Pizza slice at a shop"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "포블레 누",
+    "Poblenou"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "포블레 누 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Poblenou posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-085",
+   "c": "dining",
+   "n": [
+    "길거리 초리소",
+    "Street chorizo skewer"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바르셀로네타",
+    "Barceloneta"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바르셀로네타 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Barceloneta; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-182",
+   "c": "dining",
+   "n": [
+    "아이올리 마트",
+    "Aioli at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Sant Antoni Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-193",
+   "c": "dining",
+   "n": [
+    "카탈란 소시지 꼬치",
+    "Catalan sausage skewer"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "그라시아",
+    "Gracia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Gracia; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-053",
+   "c": "dining",
+   "n": [
+    "엠파나다 마트",
+    "Empanada at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Sant Antoni Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
   },
   {
    "id": "bcn-paella",
@@ -2911,6 +6007,1518 @@
    "ph": []
   },
   {
+   "id": "barcelona-v9-152",
+   "c": "gift",
+   "n": [
+    "카탈란 은반지",
+    "Catalan silver ring"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    20,
+    50
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "그라시아 상점",
+    "Gracia shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Gracia shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-161",
+   "c": "gift",
+   "n": [
+    "카탈란 리넨 셔츠",
+    "Catalan linen shirt"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    25,
+    50
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "그라시아 상점",
+    "Gracia shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Gracia shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-163",
+   "c": "gift",
+   "n": [
+    "카탈란 가죽 지갑",
+    "Catalan leather wallet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    18,
+    40
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "El Born shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-162",
+   "c": "gift",
+   "n": [
+    "카탈란 가죽 벨트",
+    "Catalan leather belt"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15,
+    35
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "El Born shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 47.2,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-227",
+   "c": "gift",
+   "n": [
+    "카탈란 자수 쿠션",
+    "Catalan embroidered cushion"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15,
+    32
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "그라시아 상점",
+    "Gracia shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Gracia shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 43.2,
+   "rip": 64.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-233",
+   "c": "gift",
+   "n": [
+    "바르셀로나 요리책",
+    "Barcelona cookbook"
+   ],
+   "s": [
+    "1권",
+    "each"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1권",
+    "each"
+   ],
+   "tp": [
+    "서점",
+    "bookshops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "서점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "bookshops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-154",
+   "c": "gift",
+   "n": [
+    "카탈란 실크 스카프",
+    "Catalan silk scarf"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    12,
+    28
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "El Born shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 37.8,
+   "rip": 56.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-165",
+   "c": "gift",
+   "n": [
+    "카탈란 도자기 접시",
+    "Catalan ceramic plate"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12,
+    28
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "그라시아 상점",
+    "Gracia shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Gracia shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 37.8,
+   "rip": 56.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-160",
+   "c": "gift",
+   "n": [
+    "바르셀로나 티셔츠",
+    "Barcelona T-shirt, plain"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    12,
+    25
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "El Born shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-230",
+   "c": "gift",
+   "n": [
+    "카탈란 마졸리카 타일",
+    "Catalan majolica tile"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    10,
+    25
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "그라시아 상점",
+    "Gracia shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Gracia shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-140",
+   "c": "gift",
+   "n": [
+    "카탈란 직조 가방",
+    "Woven Catalan bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    10,
+    22
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "그라시아 상점",
+    "Gracia shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 상점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Gracia shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-141",
+   "c": "gift",
+   "n": [
+    "카탈란 나무 쟁반",
+    "Catalan wooden tray"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    10,
+    22
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "그라시아 상점",
+    "Gracia shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Gracia shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-153",
+   "c": "gift",
+   "n": [
+    "카탈란 가죽 필통",
+    "Catalan leather pencil case"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    10,
+    22
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "El Born shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-228",
+   "c": "gift",
+   "n": [
+    "카탈란 리넨 타월",
+    "Catalan linen towel"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    10,
+    22
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "El Born shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-151",
+   "c": "gift",
+   "n": [
+    "카탈란 도장",
+    "Catalan seal"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    20
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "그라시아 상점",
+    "Gracia shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Gracia shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-164",
+   "c": "gift",
+   "n": [
+    "카탈란 스페인 부채",
+    "Spanish folding fan"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    20
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "El Born shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-137",
+   "c": "gift",
+   "n": [
+    "카탈란 도자기 컵",
+    "Catalan ceramic cup"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "그라시아 상점",
+    "Gracia shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Gracia shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-138",
+   "c": "gift",
+   "n": [
+    "카탈란 목각 인형",
+    "Catalan wooden doll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "그라시아 상점",
+    "Gracia shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Gracia shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-142",
+   "c": "gift",
+   "n": [
+    "카탈란 향초",
+    "Catalan scented candle"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "El Born shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-166",
+   "c": "gift",
+   "n": [
+    "카탈란 아로마 오일",
+    "Catalan aroma oil"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "El Born shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-229",
+   "c": "gift",
+   "n": [
+    "카탈란 크리스탈 잔",
+    "Catalan crystal glass"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "El Born shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-144",
+   "c": "gift",
+   "n": [
+    "카탈란 꿀 500g",
+    "Catalan honey, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    8,
+    16
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "그라시아 상점",
+    "Gracia shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Gracia shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-149",
+   "c": "gift",
+   "n": [
+    "카탈란 커피 선물",
+    "Catalan coffee gift"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    8,
+    16
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "El Born shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-155",
+   "c": "gift",
+   "n": [
+    "카탈란 타월",
+    "Catalan towel"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    8,
+    16
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "그라시아 상점",
+    "Gracia shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Gracia shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-158",
+   "c": "gift",
+   "n": [
+    "바르셀로나 에코백",
+    "Barcelona tote, plain"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    16
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "El Born shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-249",
+   "c": "gift",
+   "n": [
+    "카탈란 리넨 냅킨",
+    "Catalan linen napkin"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    8,
+    16
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "El Born shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-147",
+   "c": "gift",
+   "n": [
+    "카탈란 견과 500g",
+    "Catalan nuts, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Sant Antoni Market shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-150",
+   "c": "gift",
+   "n": [
+    "카탈란 초콜릿 선물",
+    "Catalan chocolate gift"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    7,
+    15
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "El Born shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-139",
+   "c": "gift",
+   "n": [
+    "카탈란 자수 손수건",
+    "Catalan embroidered handkerchief"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    6,
+    14
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "El Born shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-143",
+   "c": "gift",
+   "n": [
+    "카탈란 비누 세트",
+    "Catalan soap set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    6,
+    14
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "El Born shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-157",
+   "c": "gift",
+   "n": [
+    "카탈란 머그컵",
+    "Catalan mug"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    6,
+    14
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "그라시아 상점",
+    "Gracia shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라시아 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Gracia shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-231",
+   "c": "gift",
+   "n": [
+    "바르셀로나 손수건",
+    "Barcelona handkerchief"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    6,
+    14
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "El Born shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-148",
+   "c": "gift",
+   "n": [
+    "카탈란 건과일 500g",
+    "Catalan dried fruit, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    6,
+    12
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Sant Antoni Market shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-159",
+   "c": "gift",
+   "n": [
+    "바르셀로나 자석 3개",
+    "Barcelona magnets, 3"
+   ],
+   "s": [
+    "3개",
+    "3 pcs"
+   ],
+   "f": [
+    5,
+    12
+   ],
+   "tg": [
+    "3개",
+    "3 pcs"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "El Born shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-145",
+   "c": "gift",
+   "n": [
+    "카탈란 마르멜로",
+    "Catalan membrillo"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "El Born shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-146",
+   "c": "gift",
+   "n": [
+    "카탈란 올리브 500g",
+    "Catalan olives, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Sant Antoni Market shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-226",
+   "c": "gift",
+   "n": [
+    "카탈란 목각 컵받침",
+    "Catalan wooden coaster"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "El Born shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-234",
+   "c": "gift",
+   "n": [
+    "카탈란 아로마 솔트",
+    "Catalan aroma salt"
+   ],
+   "s": [
+    "1병",
+    "per jar"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "1병",
+    "per jar"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Sant Antoni Market shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-235",
+   "c": "gift",
+   "n": [
+    "카탈란 사프란 1g",
+    "Catalan saffron, 1 g"
+   ],
+   "s": [
+    "1g",
+    "1 g"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "1g",
+    "1 g"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Sant Antoni Market shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-236",
+   "c": "gift",
+   "n": [
+    "카탈란 피키요 페퍼",
+    "Catalan piquillo peppers"
+   ],
+   "s": [
+    "1병",
+    "per jar"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "1병",
+    "per jar"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "El Born shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-156",
+   "c": "gift",
+   "n": [
+    "카탈란 엽서 10장",
+    "Catalan postcards, 10"
+   ],
+   "s": [
+    "10장",
+    "10 sheets"
+   ],
+   "f": [
+    3,
+    8
+   ],
+   "tg": [
+    "10장",
+    "10 sheets"
+   ],
+   "tp": [
+    "엘 보른 상점",
+    "El Born shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "엘 보른 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "El Born shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-232",
+   "c": "gift",
+   "n": [
+    "바르셀로나 북마크",
+    "Barcelona bookmark"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    3,
+    8
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "서점",
+    "bookshops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "서점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "bookshops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
    "id": "barcelona-c029",
    "c": "gift",
    "ic": "gift",
@@ -3714,6 +8322,1662 @@
    ],
    "std": 1,
    "ph": []
+  },
+  {
+   "id": "barcelona-v9-037",
+   "c": "ticket",
+   "n": [
+    "파에야 클래스",
+    "Paella cooking class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "보르네",
+    "El Born"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 60유로, 시장 장보기 포함. 4인부터입니다.",
+    "Posted gate price at El Born; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-039",
+   "c": "ticket",
+   "n": [
+    "요트 2시간",
+    "Yacht, 2 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "포르트 벨",
+    "Port Vell"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 60유로, 8인승. 음료 반입은 무료입니다.",
+    "Posted gate price at Port Vell; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-046",
+   "c": "ticket",
+   "n": [
+    "사진 투어",
+    "Photo walk"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "엘 보른",
+    "El Born"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 60유로, 보정본 20장. 일출 코스가 좋습니다.",
+    "Posted gate price at El Born; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-168",
+   "c": "ticket",
+   "n": [
+    "카탈란 요리 클래스",
+    "Catalan cooking class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    55,
+    80
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "그라시아",
+    "Gracia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 55유로, 4접시. 시장 장보기 포함은 80유로입니다.",
+    "Posted gate price at Gracia; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-025",
+   "c": "ticket",
+   "n": [
+    "몬주익 스파 60분",
+    "Montjuic spa, 60 min"
+   ],
+   "s": [
+    "60분",
+    "60 min"
+   ],
+   "f": [
+    50,
+    70
+   ],
+   "tg": [
+    "60분",
+    "60 min"
+   ],
+   "tp": [
+    "몬주익 호텔",
+    "Montjuic hotels"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "60분 50유로, 사우나 포함. 예약이 필요합니다.",
+    "Posted gate price at Montjuic hotels; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-038",
+   "c": "ticket",
+   "n": [
+    "타파스 클래스",
+    "Tapas cooking class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    50,
+    70
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "산츠",
+    "Sants"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 반 50유로, 5접시. 영어 진행입니다.",
+    "Posted gate price at Sants; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-041",
+   "c": "ticket",
+   "n": [
+    "서핑 레슨",
+    "Surf lesson"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바르셀로네타",
+    "Barceloneta"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 40유로, 보드·슈트 포함. 5~10월이 좋습니다.",
+    "Posted gate price at Barceloneta; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-169",
+   "c": "ticket",
+   "n": [
+    "간식 투어",
+    "Snack food tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    35,
+    55
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "엘 보른",
+    "El Born"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 35유로, 5곳. 오전 투어가 덜 붐빕니다.",
+    "Posted gate price at El Born; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 74.2,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-040",
+   "c": "ticket",
+   "n": [
+    "카약 2시간",
+    "Kayak, 2 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    35,
+    50
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바르셀로네타",
+    "Barceloneta"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 35유로, 구명조끼 포함. 오전이 잔잔합니다.",
+    "Posted gate price at Barceloneta; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-035",
+   "c": "ticket",
+   "n": [
+    "플라멩코 클래스",
+    "Flamenco class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    45
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "고딕지구",
+    "Gothic Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 30유로, 의상 대여 포함. 초보 반도 있습니다.",
+    "Posted gate price at Gothic Quarter; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 60.8,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-027",
+   "c": "ticket",
+   "n": [
+    "네일 1회",
+    "Manicure"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "에이샴플레",
+    "Eixample"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "25유로부터, 젤은 40유로입니다.",
+    "Posted gate price at Eixample; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-042",
+   "c": "ticket",
+   "n": [
+    "공항 라운지",
+    "Airport lounge"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    40
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "엘 프랫 1터미널",
+    "BCN T1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30~40유로, 3시간. 카드 무료 라운지를 먼저 확인하세요.",
+    "Posted gate price at BCN T1; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-172",
+   "c": "ticket",
+   "n": [
+    "몬주익 야경 투어",
+    "Montjuic night tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "몬주익",
+    "Montjuic"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 25유로, 차량 포함. 분수쇼 시간에 맞춥니다.",
+    "Posted gate price at Montjuic; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-173",
+   "c": "ticket",
+   "n": [
+    "스케치 클래스",
+    "Sketch class outdoors"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "엘 보른",
+    "El Born"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 25유로, 재료 포함. 초보도 참여합니다.",
+    "Posted gate price at El Born; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-026",
+   "c": "ticket",
+   "n": [
+    "발마사지 30분",
+    "Foot massage, 30 min"
+   ],
+   "s": [
+    "30분",
+    "30 min"
+   ],
+   "f": [
+    25,
+    35
+   ],
+   "tg": [
+    "30분",
+    "30 min"
+   ],
+   "tp": [
+    "고딕지구",
+    "Gothic Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30분 25유로, 관광지 상점은 40유로입니다.",
+    "Posted gate price at Gothic Quarter; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 47.2,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-036",
+   "c": "ticket",
+   "n": [
+    "사르다나 클래스",
+    "Sardana dance class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    35
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "그라시아",
+    "Gracia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 25유로, 음악 포함. 단체로 배우는 춤입니다.",
+    "Posted gate price at Gracia; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 47.2,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-044",
+   "c": "ticket",
+   "n": [
+    "자전거 투어",
+    "Bike tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    35
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "고딕지구",
+    "Gothic Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 25유로, 자전거·헬멧 포함. 해변 코스는 평탄합니다.",
+    "Posted gate price at Gothic Quarter; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 47.2,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-167",
+   "c": "ticket",
+   "n": [
+    "칼소츠 체험",
+    "Calcots tasting"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "발스",
+    "Valls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "계절 메뉴 20유로, 2월에서 4월만. 앞치마를 주지 않습니다.",
+    "Posted gate price at Valls; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 47.2,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-043",
+   "c": "ticket",
+   "n": [
+    "짐 배송 호텔→공항",
+    "Luggage delivery hotel → airport"
+   ],
+   "s": [
+    "1개",
+    "per bag"
+   ],
+   "f": [
+    20,
+    30
+   ],
+   "tg": [
+    "1개",
+    "per bag"
+   ],
+   "tp": [
+    "호텔 프런트",
+    "hotel front desk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1개 20유로부터, 전날 접수. 당일 도착은 오전 마감입니다.",
+    "Posted gate price at hotel front desk; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-171",
+   "c": "ticket",
+   "n": [
+    "고딕지구 야간 도보",
+    "Gothic Quarter night walk"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    20,
+    30
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "고딕지구",
+    "Gothic Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 20유로, 20인 이하. 21시 출발입니다.",
+    "Posted gate price at Gothic Quarter; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-029",
+   "c": "ticket",
+   "n": [
+    "사우나 2시간",
+    "Sauna, 2 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    18,
+    28
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "에이샴플레",
+    "Eixample"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 18유로, 수건 대여 3유로입니다.",
+    "Posted gate price at Eixample; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 37.8,
+   "rip": 56.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-028",
+   "c": "ticket",
+   "n": [
+    "이발 마트",
+    "Haircut"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "그라시아",
+    "Gracia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "15~25유로, 40분. 예약 없이 들어갑니다.",
+    "Posted gate price at Gracia; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-033",
+   "c": "ticket",
+   "n": [
+    "클럽 입장 마트",
+    "Club entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "포블레 누",
+    "Poblenou"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "입장 15유로, 2시 이후가 가장 붐빕니다.",
+    "Posted gate price at Poblenou; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-034",
+   "c": "ticket",
+   "n": [
+    "재즈 클럽 커버 마트",
+    "Jazz club cover"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "엘 라발",
+    "El Raval"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "커버 15유로, 음료 별도. 22시 공연이 좋습니다.",
+    "Posted gate price at El Raval; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-045",
+   "c": "ticket",
+   "n": [
+    "도보 투어 마트",
+    "Walking tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "고딕지구",
+    "Gothic Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 15유로, 무료 투어는 팁제입니다.",
+    "Posted gate price at Gothic Quarter; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-175",
+   "c": "ticket",
+   "n": [
+    "노래방 2시간 마트",
+    "Karaoke room, 2 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "그라시아",
+    "Gracia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 15유로, 4인실 기준입니다.",
+    "Posted gate price at Gracia; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-178",
+   "c": "ticket",
+   "n": [
+    "자전거 수리",
+    "Bike repair"
+   ],
+   "s": [
+    "1회",
+    "per repair"
+   ],
+   "f": [
+    12,
+    25
+   ],
+   "tg": [
+    "1회",
+    "per repair"
+   ],
+   "tp": [
+    "그라시아",
+    "Gracia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "펑크 수리 12유로, 20분. 대여점에서 해 줍니다.",
+    "Posted gate price at Gracia; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-021",
+   "c": "ticket",
+   "n": [
+    "가우디 체험관",
+    "Gaudi Experiencia"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    21,
+    21
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "에이샴플레",
+    "Eixample"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "21유로, 1시간. 4D 영상 포함입니다.",
+    "Posted gate price at Eixample; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 28.4,
+   "rip": 42.0,
+   "fixed": 1
+  },
+  {
+   "id": "barcelona-v9-176",
+   "c": "ticket",
+   "n": [
+    "테니스 1시간",
+    "Tennis court, 1 hour"
+   ],
+   "s": [
+    "1시간",
+    "1 hour"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "1시간",
+    "1 hour"
+   ],
+   "tp": [
+    "몬주익",
+    "Montjuic"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 12유로, 라켓 대여 5유로입니다.",
+    "Posted gate price at Montjuic; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-030",
+   "c": "ticket",
+   "n": [
+    "요가 클래스 1회",
+    "Yoga class, drop-in"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    12,
+    18
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "그라시아",
+    "Gracia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 12유로, 매트 대여 무료입니다.",
+    "Posted gate price at Gracia; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-031",
+   "c": "ticket",
+   "n": [
+    "클라이밍 1회 마트",
+    "Indoor climbing"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    12,
+    18
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "포블레 누",
+    "Poblenou"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 12유로, 슈즈 3유로입니다.",
+    "Posted gate price at Poblenou; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-016",
+   "c": "ticket",
+   "n": [
+    "미로 미술관",
+    "Joan Miro Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    13,
+    13
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "몬주익",
+    "Montjuic"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "13유로, 1시간 반. 케이블카역에서 도보 5분입니다.",
+    "Posted gate price at Montjuic; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 17.6,
+   "rip": 26.0,
+   "fixed": 1
+  },
+  {
+   "id": "barcelona-v9-015",
+   "c": "ticket",
+   "n": [
+    "카탈루냐 미술관",
+    "MNAC collection"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    12,
+    12
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "몬주익",
+    "Montjuic"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "12유로, 2시간. 토요일 오후 3시 이후 무료입니다.",
+    "Posted gate price at Montjuic; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 1
+  },
+  {
+   "id": "barcelona-v9-032",
+   "c": "ticket",
+   "n": [
+    "영화관 1회 마트",
+    "Cinema ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    9,
+    12
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "에이샴플레",
+    "Eixample"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "9~12유로, 영어 자막 상영관을 확인하세요.",
+    "Posted gate price at Eixample; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-174",
+   "c": "ticket",
+   "n": [
+    "바르셀로나 볼링",
+    "Barcelona bowling"
+   ],
+   "s": [
+    "1게임",
+    "one game"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1게임",
+    "one game"
+   ],
+   "tp": [
+    "디아고날 마르",
+    "Diagonal Mar"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1게임 8유로, 신발 2유로입니다.",
+    "Posted gate price at Diagonal Mar; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-177",
+   "c": "ticket",
+   "n": [
+    "수영장 1일",
+    "Public pool day pass"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "몬주익",
+    "Montjuic"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 8유로, 수건은 지참해야 합니다.",
+    "Posted gate price at Montjuic; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-240",
+   "c": "ticket",
+   "n": [
+    "부엘라 시네마",
+    "Bulevar cinema"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    9,
+    12
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "그라시아",
+    "Gracia"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "9~12유로, 원어 상영이 많습니다.",
+    "Posted gate price at Gracia; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-017",
+   "c": "ticket",
+   "n": [
+    "해양 박물관",
+    "Maritime Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    10,
+    10
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "드라세아나",
+    "Drassanes"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10유로, 1시간 반. 일요일 오후 3시 이후 무료입니다.",
+    "Posted gate price at Drassanes; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 1
+  },
+  {
+   "id": "barcelona-v9-023",
+   "c": "ticket",
+   "n": [
+    "티비다보 성당",
+    "Tibidabo church"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    9,
+    9
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "티비다보",
+    "Tibidabo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "9유로, 30분. 유리 엘리베이터로 올라갑니다.",
+    "Posted gate price at Tibidabo; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 1
+  },
+  {
+   "id": "barcelona-v9-019",
+   "c": "ticket",
+   "n": [
+    "코스모카이샤",
+    "CosmoCaixa science museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    6,
+    8
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "티비다보",
+    "Tibidabo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "6~8유로, 2시간. 아이와 가기 좋습니다.",
+    "Posted gate price at Tibidabo; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-022",
+   "c": "ticket",
+   "n": [
+    "바르셀로나 파빌리온",
+    "Barcelona Pavilion"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    8,
+    8
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "몬주익",
+    "Montjuic"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "8유로, 40분. 건축 애호가에게 좋습니다.",
+    "Posted gate price at Montjuic; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 1
+  },
+  {
+   "id": "barcelona-v9-239",
+   "c": "ticket",
+   "n": [
+    "카사 세예르",
+    "Casa Sayrach entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    5,
+    8
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "에이샴플레",
+    "Eixample"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5~8유로, 40분. 가이드 투어만 입장합니다.",
+    "Posted gate price at Eixample; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-018",
+   "c": "ticket",
+   "n": [
+    "음악 박물관",
+    "Music Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    7,
+    7
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "엘 보른",
+    "El Born"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "7유로, 1시간. 악기 전시가 좋습니다.",
+    "Posted gate price at El Born; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 1
+  },
+  {
+   "id": "barcelona-v9-020",
+   "c": "ticket",
+   "n": [
+    "블라네스 미술관",
+    "Fundacio Vila Casas"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    6,
+    6
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "엘 보른",
+    "El Born"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "6유로, 1시간. 작은 규모라 한산합니다.",
+    "Posted gate price at El Born; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 1
+  },
+  {
+   "id": "barcelona-v9-014",
+   "c": "ticket",
+   "n": [
+    "몬주익 성",
+    "Montjuic Castle"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    5,
+    5
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "몬주익",
+    "Montjuic"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5유로, 1시간. 일요일 오후 3시 이후 무료입니다.",
+    "Posted gate price at Montjuic; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 1
+  },
+  {
+   "id": "barcelona-v9-024",
+   "c": "ticket",
+   "n": [
+    "페드랄베스 궁전",
+    "Pedralbes Monastery"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    5,
+    5
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "페드랄베스",
+    "Pedralbes"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5유로, 1시간. 수도원 정원이 조용합니다.",
+    "Posted gate price at Pedralbes; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 1
   },
   {
    "id": "bcn-sagrada",
@@ -4587,6 +10851,1914 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "barcelona-v9-133",
+   "c": "mart",
+   "n": [
+    "보조배터리 마트",
+    "Power bank"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12,
+    25
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가",
+    "electronics shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "electronics shops shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-105",
+   "c": "mart",
+   "n": [
+    "하몽 500g 마트",
+    "Jamon, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    12,
+    22
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-104",
+   "c": "mart",
+   "n": [
+    "치즈 1kg 마트",
+    "Cheese, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    9,
+    16
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-132",
+   "c": "mart",
+   "n": [
+    "우산 1개 마트",
+    "Umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    7,
+    14
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-108",
+   "c": "mart",
+   "n": [
+    "생선 1kg 마트",
+    "Fish, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    7,
+    13
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Sant Antoni Market shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 17.6,
+   "rip": 26.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-131",
+   "c": "mart",
+   "n": [
+    "수건 2장 마트",
+    "Towels, 2"
+   ],
+   "s": [
+    "2장",
+    "2 pcs"
+   ],
+   "f": [
+    6,
+    12
+   ],
+   "tg": [
+    "2장",
+    "2 pcs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-124",
+   "c": "mart",
+   "n": [
+    "올리브오일 1L 마트",
+    "Olive oil, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    6,
+    11
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 14.9,
+   "rip": 22.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-107",
+   "c": "mart",
+   "n": [
+    "돼지고기 1kg 마트",
+    "Pork, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-106",
+   "c": "mart",
+   "n": [
+    "닭고기 1kg 마트",
+    "Chicken, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    6,
+    9
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-210",
+   "c": "mart",
+   "n": [
+    "새우 500g 마트",
+    "Prawns, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Sant Antoni Market shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-134",
+   "c": "mart",
+   "n": [
+    "수면 안대 마트",
+    "Sleep mask"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    4,
+    8
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "drugstore shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-209",
+   "c": "mart",
+   "n": [
+    "연어 300g 마트",
+    "Salmon fillet pack, 300 g"
+   ],
+   "s": [
+    "300g",
+    "300 g"
+   ],
+   "f": [
+    4.5,
+    7
+   ],
+   "tg": [
+    "300g",
+    "300 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-212",
+   "c": "mart",
+   "n": [
+    "오징어 500g 마트",
+    "Squid, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Sant Antoni Market price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-221",
+   "c": "mart",
+   "n": [
+    "와인 1병 마트",
+    "Wine bottle"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    3,
+    7
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-130",
+   "c": "mart",
+   "n": [
+    "세제 2L 마트",
+    "Laundry detergent, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    3.5,
+    6.5
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.8,
+   "rip": 13.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-127",
+   "c": "mart",
+   "n": [
+    "샴푸 1병 마트",
+    "Shampoo bottle"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "drugstore shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-211",
+   "c": "mart",
+   "n": [
+    "홍합 1kg 마트",
+    "Mussels, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "산 안토니 시장",
+    "Sant Antoni Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산 안토니 시장 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Sant Antoni Market price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-220",
+   "c": "mart",
+   "n": [
+    "맥주 6캔 마트",
+    "Beer, 6 cans"
+   ],
+   "s": [
+    "6캔",
+    "6 cans"
+   ],
+   "f": [
+    3.5,
+    6
+   ],
+   "tg": [
+    "6캔",
+    "6 cans"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-103",
+   "c": "mart",
+   "n": [
+    "계란 18알 마트",
+    "Eggs, 18"
+   ],
+   "s": [
+    "18알",
+    "18 eggs"
+   ],
+   "f": [
+    3.5,
+    5.5
+   ],
+   "tg": [
+    "18알",
+    "18 eggs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 7.4,
+   "rip": 11.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-129",
+   "c": "mart",
+   "n": [
+    "휴지 12롤 마트",
+    "Toilet paper pack, 12 rolls"
+   ],
+   "s": [
+    "12롤",
+    "12 rolls"
+   ],
+   "f": [
+    3,
+    5.5
+   ],
+   "tg": [
+    "12롤",
+    "12 rolls"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 7.4,
+   "rip": 11.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-224",
+   "c": "mart",
+   "n": [
+    "주방 수건 마트",
+    "Kitchen towel"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    2.5,
+    5
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-116",
+   "c": "mart",
+   "n": [
+    "커피 250g 마트",
+    "Coffee, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.1,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-119",
+   "c": "mart",
+   "n": [
+    "아이스크림 1통 마트",
+    "Ice cream tub"
+   ],
+   "s": [
+    "1통",
+    "per tub"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "1통",
+    "per tub"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.1,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-126",
+   "c": "mart",
+   "n": [
+    "치약 1개 마트",
+    "Toothpaste"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "drugstore shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.1,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-128",
+   "c": "mart",
+   "n": [
+    "비누 3개 마트",
+    "Soap, 3 bars"
+   ],
+   "s": [
+    "3개",
+    "3 bars"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "3개",
+    "3 bars"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "drugstore price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.1,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-208",
+   "c": "mart",
+   "n": [
+    "닭가슴살 500g 마트",
+    "Chicken breast pack, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    3,
+    4.5
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.1,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-219",
+   "c": "mart",
+   "n": [
+    "쥬스 6팩 마트",
+    "Juice, 6 packs"
+   ],
+   "s": [
+    "6팩",
+    "6 packs"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "6팩",
+    "6 packs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-244",
+   "c": "mart",
+   "n": [
+    "샐러드 팩 마트",
+    "Salad pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-217",
+   "c": "mart",
+   "n": [
+    "통조림 참치 마트",
+    "Tuna tins, two"
+   ],
+   "s": [
+    "2개",
+    "2 tins"
+   ],
+   "f": [
+    2,
+    3.6
+   ],
+   "tg": [
+    "2개",
+    "2 tins"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.9,
+   "rip": 7.2,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-102",
+   "c": "mart",
+   "n": [
+    "요구르트 6입 마트",
+    "Yoghurt, 6-pack"
+   ],
+   "s": [
+    "6입",
+    "6 packs"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "6입",
+    "6 packs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-117",
+   "c": "mart",
+   "n": [
+    "차 20봉 마트",
+    "Tea, 20 bags"
+   ],
+   "s": [
+    "20봉",
+    "20 bags"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "20봉",
+    "20 bags"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-213",
+   "c": "mart",
+   "n": [
+    "버터 250g 마트",
+    "Butter, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    2.2,
+    3.5
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-247",
+   "c": "mart",
+   "n": [
+    "핫소스 마트",
+    "Hot sauce bottle"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-110",
+   "c": "mart",
+   "n": [
+    "양파 2kg 마트",
+    "Onions, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    2,
+    3.4
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.6,
+   "rip": 6.8,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-109",
+   "c": "mart",
+   "n": [
+    "감자 2kg 마트",
+    "Potatoes, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    1.8,
+    3
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-120",
+   "c": "mart",
+   "n": [
+    "초콜릿 1팩 마트",
+    "Chocolate pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    1.5,
+    3
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-245",
+   "c": "mart",
+   "n": [
+    "냉동 채소 마트",
+    "Frozen vegetables"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    1.8,
+    3
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-112",
+   "c": "mart",
+   "n": [
+    "상추 2개 마트",
+    "Lettuce, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    1.6,
+    2.8
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.8,
+   "rip": 5.6,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-218",
+   "c": "mart",
+   "n": [
+    "올리브 캔 마트",
+    "Olives tin"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    1.5,
+    2.8
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.8,
+   "rip": 5.6,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-246",
+   "c": "mart",
+   "n": [
+    "스프 캔 마트",
+    "Soup tin"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    1.5,
+    2.8
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.8,
+   "rip": 5.6,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-113",
+   "c": "mart",
+   "n": [
+    "생수 6병 마트",
+    "Water pack, 6 bottles"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    1.4,
+    2.6
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.5,
+   "rip": 5.2,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-115",
+   "c": "mart",
+   "n": [
+    "오렌지 주스 1L 마트",
+    "Orange juice, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    1.5,
+    2.6
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.5,
+   "rip": 5.2,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-243",
+   "c": "mart",
+   "n": [
+    "요구르트 음료 마트",
+    "Yoghurt drink"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-114",
+   "c": "mart",
+   "n": [
+    "콜라 1.5L 마트",
+    "Cola bottle, 1.5 L"
+   ],
+   "s": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "f": [
+    1.4,
+    2.4
+   ],
+   "tg": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.2,
+   "rip": 4.8,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-118",
+   "c": "mart",
+   "n": [
+    "과자 1봉 마트",
+    "Biscuits, one pack"
+   ],
+   "s": [
+    "1봉",
+    "one pack"
+   ],
+   "f": [
+    1.2,
+    2.4
+   ],
+   "tg": [
+    "1봉",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.2,
+   "rip": 4.8,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-215",
+   "c": "mart",
+   "n": [
+    "감자칩 1봉 마트",
+    "Crisps, one bag"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    1.2,
+    2.4
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.2,
+   "rip": 4.8,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-101",
+   "c": "mart",
+   "n": [
+    "우유 1.5L 마트",
+    "Milk, 1.5 L"
+   ],
+   "s": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "f": [
+    1.2,
+    2
+   ],
+   "tg": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 2.7,
+   "rip": 4.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-122",
+   "c": "mart",
+   "n": [
+    "파스타 1kg 마트",
+    "Pasta, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    1.2,
+    2
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 2.7,
+   "rip": 4.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-123",
+   "c": "mart",
+   "n": [
+    "쌀 1kg 마트",
+    "Rice, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    1.2,
+    2
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 2.7,
+   "rip": 4.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-125",
+   "c": "mart",
+   "n": [
+    "식초 1L 마트",
+    "Vinegar, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    1,
+    2
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 2.7,
+   "rip": 4.0,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-121",
+   "c": "mart",
+   "n": [
+    "식빵 1봉 마트",
+    "Sliced bread"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    1,
+    1.8
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 2.4,
+   "rip": 3.6,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-206",
+   "c": "mart",
+   "n": [
+    "빵 1개 마트",
+    "Bread loaf"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    1,
+    1.8
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "베이커리",
+    "bakery"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "베이커리 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "bakery shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 2.4,
+   "rip": 3.6,
+   "fixed": 0
+  },
+  {
+   "id": "barcelona-v9-216",
+   "c": "mart",
+   "n": [
+    "컵라면 마트",
+    "Noodle cup, instant"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    0.9,
+    1.8
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 2.4,
+   "rip": 3.6,
+   "fixed": 0
   },
   {
    "id": "barcelona-m02",

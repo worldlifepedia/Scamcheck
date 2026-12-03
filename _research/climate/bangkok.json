@@ -1,0 +1,97 @@
+{
+ "slug": "bangkok",
+ "name": [
+  "방콕",
+  "Bangkok"
+ ],
+ "tz": "Asia/Bangkok",
+ "lat": 13.7563,
+ "lng": 100.5018,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 31.2,
+   "lo": 22.2,
+   "rain_mm": 24,
+   "rain_days": 4.1
+  },
+  {
+   "m": 2,
+   "hi": 32.2,
+   "lo": 23.4,
+   "rain_mm": 32,
+   "rain_days": 5.3
+  },
+  {
+   "m": 3,
+   "hi": 33.4,
+   "lo": 25.8,
+   "rain_mm": 44,
+   "rain_days": 7.9
+  },
+  {
+   "m": 4,
+   "hi": 34.3,
+   "lo": 26.8,
+   "rain_mm": 85,
+   "rain_days": 11.1
+  },
+  {
+   "m": 5,
+   "hi": 33.7,
+   "lo": 26.7,
+   "rain_mm": 155,
+   "rain_days": 19.7
+  },
+  {
+   "m": 6,
+   "hi": 32.7,
+   "lo": 26.1,
+   "rain_mm": 147,
+   "rain_days": 22.9
+  },
+  {
+   "m": 7,
+   "hi": 31.7,
+   "lo": 25.6,
+   "rain_mm": 192,
+   "rain_days": 24.7
+  },
+  {
+   "m": 8,
+   "hi": 31.6,
+   "lo": 25.5,
+   "rain_mm": 183,
+   "rain_days": 26.0
+  },
+  {
+   "m": 9,
+   "hi": 31.1,
+   "lo": 25.0,
+   "rain_mm": 297,
+   "rain_days": 26.3
+  },
+  {
+   "m": 10,
+   "hi": 30.8,
+   "lo": 24.4,
+   "rain_mm": 236,
+   "rain_days": 22.2
+  },
+  {
+   "m": 11,
+   "hi": 31.3,
+   "lo": 23.8,
+   "rain_mm": 73,
+   "rain_days": 10.9
+  },
+  {
+   "m": 12,
+   "hi": 31.0,
+   "lo": 22.4,
+   "rain_mm": 19,
+   "rain_days": 4.2
+  }
+ ]
+}

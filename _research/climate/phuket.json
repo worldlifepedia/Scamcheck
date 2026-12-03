@@ -1,0 +1,97 @@
+{
+ "slug": "phuket",
+ "name": [
+  "푸켓",
+  "Phuket"
+ ],
+ "tz": "Asia/Bangkok",
+ "lat": 7.8804,
+ "lng": 98.3923,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 29.7,
+   "lo": 24.6,
+   "rain_mm": 74,
+   "rain_days": 10.0
+  },
+  {
+   "m": 2,
+   "hi": 31.2,
+   "lo": 24.9,
+   "rain_mm": 32,
+   "rain_days": 6.4
+  },
+  {
+   "m": 3,
+   "hi": 32.1,
+   "lo": 25.6,
+   "rain_mm": 50,
+   "rain_days": 8.9
+  },
+  {
+   "m": 4,
+   "hi": 31.6,
+   "lo": 25.9,
+   "rain_mm": 106,
+   "rain_days": 17.9
+  },
+  {
+   "m": 5,
+   "hi": 30.4,
+   "lo": 25.9,
+   "rain_mm": 210,
+   "rain_days": 26.2
+  },
+  {
+   "m": 6,
+   "hi": 29.7,
+   "lo": 25.6,
+   "rain_mm": 197,
+   "rain_days": 21.5
+  },
+  {
+   "m": 7,
+   "hi": 29.4,
+   "lo": 25.5,
+   "rain_mm": 192,
+   "rain_days": 22.2
+  },
+  {
+   "m": 8,
+   "hi": 29.2,
+   "lo": 25.3,
+   "rain_mm": 211,
+   "rain_days": 23.5
+  },
+  {
+   "m": 9,
+   "hi": 28.9,
+   "lo": 24.8,
+   "rain_mm": 256,
+   "rain_days": 24.5
+  },
+  {
+   "m": 10,
+   "hi": 28.9,
+   "lo": 24.5,
+   "rain_mm": 264,
+   "rain_days": 27.8
+  },
+  {
+   "m": 11,
+   "hi": 28.8,
+   "lo": 24.6,
+   "rain_mm": 240,
+   "rain_days": 26.3
+  },
+  {
+   "m": 12,
+   "hi": 29.0,
+   "lo": 24.6,
+   "rain_mm": 134,
+   "rain_days": 16.6
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "slug": "singapore",
+ "name": [
+  "싱가포르",
+  "Singapore"
+ ],
+ "tz": "Asia/Singapore",
+ "lat": 1.3521,
+ "lng": 103.8198,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 28.9,
+   "lo": 23.7,
+   "rain_mm": 266,
+   "rain_days": 24.6
+  },
+  {
+   "m": 2,
+   "hi": 29.6,
+   "lo": 23.7,
+   "rain_mm": 132,
+   "rain_days": 18.6
+  },
+  {
+   "m": 3,
+   "hi": 30.4,
+   "lo": 24.2,
+   "rain_mm": 204,
+   "rain_days": 24.9
+  },
+  {
+   "m": 4,
+   "hi": 30.1,
+   "lo": 24.6,
+   "rain_mm": 295,
+   "rain_days": 27.1
+  },
+  {
+   "m": 5,
+   "hi": 29.9,
+   "lo": 25.2,
+   "rain_mm": 307,
+   "rain_days": 28.5
+  },
+  {
+   "m": 6,
+   "hi": 29.3,
+   "lo": 25.1,
+   "rain_mm": 297,
+   "rain_days": 25.8
+  },
+  {
+   "m": 7,
+   "hi": 29.3,
+   "lo": 25.1,
+   "rain_mm": 196,
+   "rain_days": 23.0
+  },
+  {
+   "m": 8,
+   "hi": 29.2,
+   "lo": 24.9,
+   "rain_mm": 226,
+   "rain_days": 25.9
+  },
+  {
+   "m": 9,
+   "hi": 29.5,
+   "lo": 24.7,
+   "rain_mm": 214,
+   "rain_days": 23.6
+  },
+  {
+   "m": 10,
+   "hi": 29.6,
+   "lo": 24.3,
+   "rain_mm": 296,
+   "rain_days": 26.7
+  },
+  {
+   "m": 11,
+   "hi": 29.2,
+   "lo": 24.0,
+   "rain_mm": 387,
+   "rain_days": 28.4
+  },
+  {
+   "m": 12,
+   "hi": 29.2,
+   "lo": 23.9,
+   "rain_mm": 309,
+   "rain_days": 28.4
+  }
+ ]
+}

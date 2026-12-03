@@ -262,6 +262,690 @@
  ],
  "items": [
   {
+   "id": "amsterdam-v9-007",
+   "c": "taxi",
+   "n": [
+    "렌터카 1일 소형",
+    "Compact rental car, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    45,
+    80
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "공항·시내 렌터카",
+    "airport / city desks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "보험료 하루 15유로 별도. 시내 주차는 하루 30유로부터입니다.",
+    "Posted fare at airport / city desks; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-012",
+   "c": "taxi",
+   "n": [
+    "보트 렌탈 1시간",
+    "Boat rental, 1 hour"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "운하 대여점",
+    "canal rental shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 40유로, 6인승. 운전은 한 사람이 맡습니다.",
+    "Posted fare at canal rental shops; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-002",
+   "c": "taxi",
+   "n": [
+    "스키폴 → 요르단 택시",
+    "Schiphol → Jordaan taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    50,
+    65
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "스키폴공항",
+    "Schiphol"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기차+트램 조합이 9유로 안팎, 40분입니다.",
+    "Posted fare at Schiphol; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 87.8,
+   "rip": 130.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-001",
+   "c": "taxi",
+   "n": [
+    "스키폴 → 담 광장 택시",
+    "Schiphol → Dam Square taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    45,
+    55
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "스키폴공항",
+    "Schiphol"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기차로 센트랄까지 17분, 6.50유로입니다.",
+    "Posted fare at Schiphol; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 74.2,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-003",
+   "c": "taxi",
+   "n": [
+    "스키폴 → 라이크스뮤지엄 택시",
+    "Schiphol → Rijksmuseum taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    40,
+    55
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "스키폴공항",
+    "Schiphol"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기차로 센트랄, 트램 2·5번 환승이 8유로입니다.",
+    "Posted fare at Schiphol; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 74.2,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-201",
+   "c": "taxi",
+   "n": [
+    "암스테르담 → 스키폴 택시",
+    "Amsterdam → Schiphol taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    40,
+    55
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "시내 호텔",
+    "city hotels"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "25분 40유로. 기차는 6.5유로, 17분입니다.",
+    "Posted fare at city hotels; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 74.2,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-010",
+   "c": "taxi",
+   "n": [
+    "자전거 3일 대여",
+    "Bicycle rental, 3 days"
+   ],
+   "s": [
+    "1일권",
+    "pass"
+   ],
+   "f": [
+    30,
+    45
+   ],
+   "tg": [
+    "1일권",
+    "pass"
+   ],
+   "tp": [
+    "시내 대여점",
+    "city rental shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3일 30유로부터, 자물쇠 2개 포함. 도난이 많아 이중 잠금이 필수입니다.",
+    "Posted fare at city rental shops; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bike",
+   "cau": 60.8,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-011",
+   "c": "taxi",
+   "n": [
+    "전기 자전거 1일",
+    "E-bike rental, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "시내 대여점",
+    "city rental shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 25유로, 헬멧 포함. 배터리 잔량을 확인하세요.",
+    "Posted fare at city rental shops; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bike",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-005",
+   "c": "taxi",
+   "n": [
+    "우버 8km",
+    "Uber, 8 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    20,
+    30
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "시내",
+    "city centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "8km 20유로부터. 운하 구간은 일방통행이 많아 우회합니다.",
+    "Posted fare at city centre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-006",
+   "c": "taxi",
+   "n": [
+    "볼트 8km",
+    "Bolt, 8 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    18,
+    28
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "시내",
+    "city centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "18유로부터, 우버보다 10% 쌉니다.",
+    "Posted fare at city centre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 37.8,
+   "rip": 56.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-013",
+   "c": "taxi",
+   "n": [
+    "기차 로테르담",
+    "Train to Rotterdam"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    16,
+    18
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "센트랄역",
+    "Central Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40분 17유로, 10분 간격입니다.",
+    "Posted fare at Central Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-199",
+   "c": "taxi",
+   "n": [
+    "암스테르담 → 로테르담 기차",
+    "Amsterdam → Rotterdam train"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    16,
+    18
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "센트랄역",
+    "Central Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40분 17유로, 10분 간격입니다.",
+    "Posted fare at Central Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-198",
+   "c": "taxi",
+   "n": [
+    "암스테르담 → 헤이그 기차",
+    "Amsterdam → The Hague train"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    13,
+    15
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "센트랄역",
+    "Central Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "55분 13유로. 스키폴 경유가 빠릅니다.",
+    "Posted fare at Central Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-197",
+   "c": "taxi",
+   "n": [
+    "암스테르담 → 위트레흐트 기차",
+    "Amsterdam → Utrecht train"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    9,
+    10
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "센트랄역",
+    "Central Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30분 9유로, 10분 간격입니다.",
+    "Posted fare at Central Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-009",
+   "c": "taxi",
+   "n": [
+    "시내 주차 1시간",
+    "City parking, 1 hour"
+   ],
+   "s": [
+    "hour",
+    "hour"
+   ],
+   "f": [
+    5,
+    8
+   ],
+   "tg": [
+    "hour",
+    "hour"
+   ],
+   "tp": [
+    "시내 주차장",
+    "city garages"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 5~8유로, 하루 최대 40유로인 곳도 있습니다.",
+    "Posted fare at city garages; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-200",
+   "c": "taxi",
+   "n": [
+    "암스테르담 → 잔세 스한스 기차",
+    "Amsterdam → Zaanse Schans train"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    5,
+    7
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "센트랄역",
+    "Central Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40분 5유로, 잔담에서 도보 15분입니다.",
+    "Posted fare at Central Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-004",
+   "c": "taxi",
+   "n": [
+    "스키폴 익스프레스",
+    "Schiphol Express train"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    6.5,
+    6.5
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "스키폴공항역",
+    "Schiphol station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "6.50유로, 17분, 10분 간격. 1등석은 11유로입니다.",
+    "Posted fare at Schiphol station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 8.8,
+   "rip": 13.0,
+   "fixed": 1
+  },
+  {
+   "id": "amsterdam-v9-008",
+   "c": "taxi",
+   "n": [
+    "휘발유 1L",
+    "Petrol, 1 litre"
+   ],
+   "s": [
+    "1L",
+    "1 litre"
+   ],
+   "f": [
+    1.9,
+    2.1
+   ],
+   "tg": [
+    "1L",
+    "1 litre"
+   ],
+   "tp": [
+    "셸·BP 주유소",
+    "Shell / BP"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1L 2유로 안팎, 유럽에서 비싼 편입니다.",
+    "Posted fare at Shell / BP; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 2.8,
+   "rip": 4.2,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-202",
+   "c": "taxi",
+   "n": [
+    "센트랄 뒤 페리",
+    "Ferry behind Central Station"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1,
+    2
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "센트랄 뒤편",
+    "behind Central Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "무료, 15분 간격. 자전거도 함께 탑니다.",
+    "Posted fare at behind Central Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 2.7,
+   "rip": 4.0,
+   "fixed": 0
+  },
+  {
    "id": "ams-schiphol",
    "c": "taxi",
    "ic": "taxi",
@@ -654,6 +1338,690 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "amsterdam-v9-121",
+   "c": "fruit",
+   "n": [
+    "딸기 500g 마트",
+    "Strawberries, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    5,
+    8
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Albert Cuyp Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-119",
+   "c": "fruit",
+   "n": [
+    "수박 1/4쪽 마트",
+    "Watermelon, quarter"
+   ],
+   "s": [
+    "1/4쪽",
+    "quarter"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1/4쪽",
+    "quarter"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 시세. 제철이 아니면 2배까지 오릅니다.",
+    "supermarket price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-125",
+   "c": "fruit",
+   "n": [
+    "올리브 250g 마트",
+    "Olives, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Albert Cuyp Market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-126",
+   "c": "fruit",
+   "n": [
+    "시장 컷과일 컵",
+    "Market fruit cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Albert Cuyp Market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-265",
+   "c": "fruit",
+   "n": [
+    "암스테르담 체리 500g",
+    "Cherries, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Albert Cuyp Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-112",
+   "c": "fruit",
+   "n": [
+    "사과 3개 마트",
+    "Apples, three"
+   ],
+   "s": [
+    "3개",
+    "three"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "3개",
+    "three"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Albert Cuyp Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-113",
+   "c": "fruit",
+   "n": [
+    "오렌지 4개 마트",
+    "Oranges, four"
+   ],
+   "s": [
+    "4개",
+    "four"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "4개",
+    "four"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Albert Cuyp Market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-115",
+   "c": "fruit",
+   "n": [
+    "포도 500g 마트",
+    "Grapes, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Albert Cuyp Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-116",
+   "c": "fruit",
+   "n": [
+    "키위 4개",
+    "Kiwis, four"
+   ],
+   "s": [
+    "4개",
+    "four"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "4개",
+    "four"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 시세. 제철이 아니면 2배까지 오릅니다.",
+    "supermarket price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-118",
+   "c": "fruit",
+   "n": [
+    "아보카도 2개 마트",
+    "Avocados, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "supermarket price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-122",
+   "c": "fruit",
+   "n": [
+    "버섯 250g 마트",
+    "Mushrooms, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Albert Cuyp Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-263",
+   "c": "fruit",
+   "n": [
+    "암스테르담 복숭아 3개",
+    "Peaches, three"
+   ],
+   "s": [
+    "3개",
+    "three"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "3개",
+    "three"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Albert Cuyp Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-289",
+   "c": "fruit",
+   "n": [
+    "암스테르담 수박 컵",
+    "Watermelon cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Albert Cuyp Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-123",
+   "c": "fruit",
+   "n": [
+    "토마토 500g 마트",
+    "Tomatoes, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Albert Cuyp Market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.1,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-264",
+   "c": "fruit",
+   "n": [
+    "암스테르담 자두 500g",
+    "Plums, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Albert Cuyp Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-296",
+   "c": "fruit",
+   "n": [
+    "암스테르담 레몬 1kg 마트",
+    "Lemons, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Albert Heijn price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-114",
+   "c": "fruit",
+   "n": [
+    "바나나 1송이 마트",
+    "Bananas, one bunch"
+   ],
+   "s": [
+    "1송이",
+    "one bunch"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1송이",
+    "one bunch"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "supermarket price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-117",
+   "c": "fruit",
+   "n": [
+    "레몬 3개 마트",
+    "Lemons, three"
+   ],
+   "s": [
+    "3개",
+    "three"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "3개",
+    "three"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 시세. 제철이 아니면 2배까지 오릅니다.",
+    "supermarket price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-262",
+   "c": "fruit",
+   "n": [
+    "암스테르담 배 2개",
+    "Dutch pears, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Albert Cuyp Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
   },
   {
    "id": "ams-cheese",
@@ -1285,6 +2653,1986 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "amsterdam-v9-096",
+   "c": "dining",
+   "n": [
+    "호텔 애프터눈 티",
+    "Hotel afternoon tea"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    35,
+    60
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "뮤지엄플레인",
+    "Museumplein"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "뮤지엄플레인 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Museumplein tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-098",
+   "c": "dining",
+   "n": [
+    "운하 뷰 레스토랑",
+    "Canal-view restaurant"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    35,
+    60
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Centrum tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-097",
+   "c": "dining",
+   "n": [
+    "호텔 뷔페",
+    "Hotel buffet"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    30,
+    55
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Centrum tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 74.2,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-110",
+   "c": "dining",
+   "n": [
+    "덴 하그 레스토랑",
+    "The Hague restaurant"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "덴 하그",
+    "The Hague"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "덴 하그 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "The Hague tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-082",
+   "c": "dining",
+   "n": [
+    "인도네시아 식당 1인",
+    "Indonesian restaurant, per person"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Centrum local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 47.2,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-088",
+   "c": "dining",
+   "n": [
+    "스시 세트 마트",
+    "Sushi set at a shop"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 시세. 무게를 재기 전에 값을 정하세요.",
+    "Centrum price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 47.2,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-083",
+   "c": "dining",
+   "n": [
+    "수리남 식당 1인",
+    "Surinamese restaurant, per person"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "베스트",
+    "West"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "베스트 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "West local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-085",
+   "c": "dining",
+   "n": [
+    "모로코식 타진",
+    "Moroccan tagine"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "베스트",
+    "West"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "베스트 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "West local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-089",
+   "c": "dining",
+   "n": [
+    "이탈리안 파스타 마트",
+    "Italian pasta at a cafe"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    16,
+    25
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 시세. 무게를 재기 전에 값을 정하세요.",
+    "Centrum price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-100",
+   "c": "dining",
+   "n": [
+    "더 파이프 브런치",
+    "De Pijp brunch"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "더 파이프",
+    "De Pijp"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "더 파이프 기준. 테이크아웃이 10~20% 쌉니다.",
+    "De Pijp price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-101",
+   "c": "dining",
+   "n": [
+    "노르트 브런치",
+    "Noord brunch"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "노르트",
+    "Noord"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "노르트 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Noord price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-087",
+   "c": "dining",
+   "n": [
+    "일본 라멘 마트",
+    "Japanese ramen at a shop"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    15,
+    22
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 시세. 무게를 재기 전에 값을 정하세요.",
+    "Centrum price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-084",
+   "c": "dining",
+   "n": [
+    "터키식 아침",
+    "Turkish breakfast"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "베스트",
+    "West"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "베스트 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "West local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-086",
+   "c": "dining",
+   "n": [
+    "베트남 쌀국수 마트",
+    "Vietnamese pho at a cafe"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    14,
+    20
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 시세. 무게를 재기 전에 값을 정하세요.",
+    "Centrum price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-099",
+   "c": "dining",
+   "n": [
+    "요르단 카페 세트",
+    "Jordaan cafe set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "요르단",
+    "Jordaan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "요르단 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Jordaan price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-109",
+   "c": "dining",
+   "n": [
+    "스키폴 공항 푸드코트",
+    "Schiphol food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    10,
+    18
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "스키폴공항",
+    "Schiphol"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스키폴공항 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Schiphol dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-213",
+   "c": "dining",
+   "n": [
+    "암스테르담 수리남 로티",
+    "Surinamese roti"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    12,
+    18
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "베스트",
+    "West"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "베스트 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "West local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-209",
+   "c": "dining",
+   "n": [
+    "암스테르담 브루어리 스낵",
+    "Brewery snack plate"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    10,
+    16
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "더 파이프·노르트",
+    "De Pijp / Noord"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "더 파이프·노르트 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "De Pijp / Noord price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-093",
+   "c": "dining",
+   "n": [
+    "맥도날드 암스테르담 세트",
+    "McDonald's Amsterdam set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    10,
+    15
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "맥도날드",
+    "McDonald's"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "맥도날드 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "McDonald's posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-094",
+   "c": "dining",
+   "n": [
+    "KFC 암스테르담 세트",
+    "KFC Amsterdam set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    10,
+    14
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "KFC",
+    "KFC"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "KFC 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "KFC posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-102",
+   "c": "dining",
+   "n": [
+    "NDSM 푸드트럭",
+    "NDSM food truck"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    8,
+    14
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "NDSM",
+    "NDSM"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "NDSM 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At NDSM; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-103",
+   "c": "dining",
+   "n": [
+    "푸드할렌 스낵",
+    "Foodhallen snack"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    8,
+    14
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "푸드할렌",
+    "Foodhallen"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "푸드할렌 시세. 무게를 재기 전에 값을 정하세요.",
+    "Foodhallen price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-111",
+   "c": "dining",
+   "n": [
+    "로테르담 마켓 스낵",
+    "Rotterdam market snack"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    8,
+    14
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "로테르담",
+    "Rotterdam"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로테르담 시세. 무게를 재기 전에 값을 정하세요.",
+    "Rotterdam price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-052",
+   "c": "dining",
+   "n": [
+    "비터발렌 마트",
+    "Bitterballen at a stall"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "더 파이프",
+    "De Pijp"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "더 파이프 시세. 무게를 재기 전에 값을 정하세요.",
+    "De Pijp price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-057",
+   "c": "dining",
+   "n": [
+    "키벨링 마트",
+    "Kibbeling at a stall"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    7,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Albert Cuyp Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-051",
+   "c": "dining",
+   "n": [
+    "브라운 카페 스낵",
+    "Brown cafe snack"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "요르단",
+    "Jordaan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "요르단 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Jordaan price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-104",
+   "c": "dining",
+   "n": [
+    "텐 카테 마켓 스낵",
+    "Ten Kate market snack"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "텐 카테 마켓",
+    "Ten Kate Markt"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "텐 카테 마켓 시세. 무게를 재기 전에 값을 정하세요.",
+    "Ten Kate Markt price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-105",
+   "c": "dining",
+   "n": [
+    "다퍼 마켓 스트리트 푸드",
+    "Dappermarkt street food"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다퍼 마켓",
+    "Dappermarkt"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다퍼 마켓 시세. 무게를 재기 전에 값을 정하세요.",
+    "Dappermarkt price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-210",
+   "c": "dining",
+   "n": [
+    "암스테르담 치즈 샌드위치",
+    "Cheese sandwich"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Centrum price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-211",
+   "c": "dining",
+   "n": [
+    "암스테르담 하링 샌드위치",
+    "Haring sandwich"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Albert Cuyp Market; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-270",
+   "c": "dining",
+   "n": [
+    "암스테르담 시장 아침",
+    "Market breakfast plate"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Albert Cuyp Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-061",
+   "c": "dining",
+   "n": [
+    "애플파이 마트",
+    "Apple pie at a cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    6,
+    9
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "더 파이프",
+    "De Pijp"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "더 파이프 기준. 테이크아웃이 10~20% 쌉니다.",
+    "De Pijp price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-068",
+   "c": "dining",
+   "n": [
+    "카스 수프",
+    "Cheese soup"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    6,
+    9
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Centrum price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-071",
+   "c": "dining",
+   "n": [
+    "예네버 마트",
+    "Jenever at a bar"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Centrum price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-107",
+   "c": "dining",
+   "n": [
+    "워털루플레인 스낵",
+    "Waterlooplein snack"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "워털루플레인",
+    "Waterlooplein"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "워털루플레인 시세. 무게를 재기 전에 값을 정하세요.",
+    "Waterlooplein price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-271",
+   "c": "dining",
+   "n": [
+    "암스테르담 올리브 플레이트",
+    "Olive plate"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Albert Cuyp Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-298",
+   "c": "dining",
+   "n": [
+    "암스테르담 푸프예스",
+    "Dutch poffertjes"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Albert Cuyp Market; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-066",
+   "c": "dining",
+   "n": [
+    "루크보르스트 샌드위치",
+    "Rookworst sandwich"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    5,
+    8
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Albert Cuyp Market; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-106",
+   "c": "dining",
+   "n": [
+    "블루멘마켓 스낵",
+    "Bloemenmarkt snack"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    4,
+    8
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "블루멘마켓",
+    "Bloemenmarkt"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "블루멘마켓 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Bloemenmarkt; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-108",
+   "c": "dining",
+   "n": [
+    "센트랄역 스낵",
+    "Central Station snack"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    5,
+    8
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "센트랄역",
+    "Central Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트랄역 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Central Station dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-053",
+   "c": "dining",
+   "n": [
+    "크로켓 마트",
+    "Kroket at a stall"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 시세. 무게를 재기 전에 값을 정하세요.",
+    "Centrum price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-090",
+   "c": "dining",
+   "n": [
+    "피자 마트",
+    "Pizza slice at a shop"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 시세. 무게를 재기 전에 값을 정하세요.",
+    "Centrum price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-212",
+   "c": "dining",
+   "n": [
+    "암스테르담 스트룹와플 아이스",
+    "Stroopwafel ice cream"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Centrum price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-272",
+   "c": "dining",
+   "n": [
+    "암스테르담 치즈 크로켓",
+    "Cheese croquette"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Centrum; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-056",
+   "c": "dining",
+   "n": [
+    "하링 마트",
+    "Haring at a stall"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Albert Cuyp Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-092",
+   "c": "dining",
+   "n": [
+    "스타벅스 암스테르담 라떼",
+    "Starbucks Amsterdam latte"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "스타벅스",
+    "Starbucks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스타벅스 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Starbucks posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-095",
+   "c": "dining",
+   "n": [
+    "네덜란드 제과 타르트",
+    "Gebak tart"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Centrum price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-055",
+   "c": "dining",
+   "n": [
+    "카수플레",
+    "Kaassouffle"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Centrum; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-062",
+   "c": "dining",
+   "n": [
+    "톰푸스 마트",
+    "Tompouce at a bakery"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Centrum price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-065",
+   "c": "dining",
+   "n": [
+    "핀다카스 샌드위치",
+    "Peanut butter sandwich"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Centrum price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-067",
+   "c": "dining",
+   "n": [
+    "사우시전브루드제",
+    "Saucijzenbroodje"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Centrum; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-078",
+   "c": "dining",
+   "n": [
+    "퀴스타펠",
+    "Limburgse vlaai"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Centrum price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-076",
+   "c": "dining",
+   "n": [
+    "쵸코멜",
+    "Chocomel"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Centrum price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-291",
+   "c": "dining",
+   "n": [
+    "암스테르담 시장 쿠키",
+    "Market cookie"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Albert Cuyp Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-077",
+   "c": "dining",
+   "n": [
+    "플라 푸딩",
+    "Vla"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "마트·카페",
+    "supermarket / cafe"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·카페 기준. 테이크아웃이 10~20% 쌉니다.",
+    "supermarket / cafe price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
   },
   {
    "id": "ams-stroop",
@@ -2293,6 +5641,1482 @@
    ]
   },
   {
+   "id": "amsterdam-v9-246",
+   "c": "gift",
+   "n": [
+    "암스테르담 은 팔찌",
+    "Amsterdam silver bracelet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    30,
+    70
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Centrum shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-258",
+   "c": "gift",
+   "n": [
+    "암스테르담 은반지",
+    "Amsterdam silver ring"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    25,
+    60
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Centrum shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-247",
+   "c": "gift",
+   "n": [
+    "암스테르담 가죽 지갑",
+    "Amsterdam leather wallet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    20,
+    45
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Centrum shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 60.8,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-245",
+   "c": "gift",
+   "n": [
+    "암스테르담 도자기 주전자",
+    "Amsterdam ceramic pot"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    18,
+    40
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Centrum shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-248",
+   "c": "gift",
+   "n": [
+    "암스테르담 가죽 벨트",
+    "Amsterdam leather belt"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15,
+    35
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Centrum shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 47.2,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-286",
+   "c": "gift",
+   "n": [
+    "암스테르담 실크 스카프 2",
+    "Amsterdam silk scarf"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    15,
+    35
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Centrum shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 47.2,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-182",
+   "c": "gift",
+   "n": [
+    "암스테르담 티셔츠",
+    "Amsterdam T-shirt"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "센트룸 기념품점",
+    "Centrum souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Centrum souvenir shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-188",
+   "c": "gift",
+   "n": [
+    "네덜란드 도자기 접시",
+    "Dutch ceramic plate"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12,
+    30
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Centrum shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-244",
+   "c": "gift",
+   "n": [
+    "암스테르담 마블 접시",
+    "Amsterdam marbled plate"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12,
+    30
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Centrum shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-251",
+   "c": "gift",
+   "n": [
+    "암스테르담 나무 상자",
+    "Amsterdam wooden box"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12,
+    28
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Centrum shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 37.8,
+   "rip": 56.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-285",
+   "c": "gift",
+   "n": [
+    "암스테르담 가죽 필통",
+    "Amsterdam leather pencil case"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12,
+    28
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Centrum shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 37.8,
+   "rip": 56.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-172",
+   "c": "gift",
+   "n": [
+    "판 고흐 포스터",
+    "Van Gogh poster"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    10,
+    25
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "반고흐 미술관숍",
+    "Van Gogh Museum shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "반고흐 미술관숍 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Van Gogh Museum shop shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-189",
+   "c": "gift",
+   "n": [
+    "네덜란드 직조 가방",
+    "Woven Dutch bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12,
+    25
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Albert Cuyp Market price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-196",
+   "c": "gift",
+   "n": [
+    "암스테르담 우산",
+    "Amsterdam umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12,
+    25
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Centrum shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-250",
+   "c": "gift",
+   "n": [
+    "암스테르담 크리스탈 찻잔",
+    "Amsterdam crystal tea glass"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    10,
+    25
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Centrum shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-256",
+   "c": "gift",
+   "n": [
+    "암스테르담 직조 가방",
+    "Woven bag, Dutch"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12,
+    25
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Albert Cuyp Market price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-287",
+   "c": "gift",
+   "n": [
+    "암스테르담 도자기 그릇",
+    "Dutch ceramic bowl"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    10,
+    25
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Centrum shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-260",
+   "c": "gift",
+   "n": [
+    "암스테르담 나무 쟁반",
+    "Dutch wooden tray"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    10,
+    22
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Centrum shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-294",
+   "c": "gift",
+   "n": [
+    "암스테르담 비치백",
+    "Amsterdam beach bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    10,
+    22
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Centrum shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-257",
+   "c": "gift",
+   "n": [
+    "암스테르담 도장",
+    "Amsterdam seal"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    20
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Centrum shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-177",
+   "c": "gift",
+   "n": [
+    "네덜란드 차 선물",
+    "Dutch tea gift"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Centrum shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-185",
+   "c": "gift",
+   "n": [
+    "암스테르담 에코백",
+    "Amsterdam tote bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 기념품점",
+    "Centrum souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Centrum souvenir shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-190",
+   "c": "gift",
+   "n": [
+    "네덜란드 향초",
+    "Dutch scented candle"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Centrum shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-191",
+   "c": "gift",
+   "n": [
+    "네덜란드 목각 인형",
+    "Dutch wooden doll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Centrum shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-252",
+   "c": "gift",
+   "n": [
+    "암스테르담 커피 분말 선물",
+    "Amsterdam coffee gift"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Centrum shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-259",
+   "c": "gift",
+   "n": [
+    "암스테르담 타월",
+    "Amsterdam towel"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Centrum shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-299",
+   "c": "gift",
+   "n": [
+    "암스테르담 미피 미니",
+    "Miffy figurine, small"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Centrum shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-178",
+   "c": "gift",
+   "n": [
+    "네덜란드 꿀 1병",
+    "Dutch honey jar"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    8,
+    16
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Albert Cuyp Market price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-194",
+   "c": "gift",
+   "n": [
+    "네덜란드 비스킷 상자",
+    "Dutch biscuit tin"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    8,
+    16
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Centrum shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-253",
+   "c": "gift",
+   "n": [
+    "암스테르담 견과 500g",
+    "Dutch nuts, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    8,
+    16
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Albert Cuyp Market shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-173",
+   "c": "gift",
+   "n": [
+    "판 고흐 엽서 세트",
+    "Van Gogh postcards"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "반고흐 미술관숍",
+    "Van Gogh Museum shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "반고흐 미술관숍 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Van Gogh Museum shop price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-180",
+   "c": "gift",
+   "n": [
+    "제네버 미니어처",
+    "Jenever miniature"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "리커스토어",
+    "liquor store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리커스토어 판매가. 공항 면세점은 1.3~2배입니다.",
+    "liquor store shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-186",
+   "c": "gift",
+   "n": [
+    "암스테르담 머그컵",
+    "Amsterdam mug"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 기념품점",
+    "Centrum souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Centrum souvenir shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-192",
+   "c": "gift",
+   "n": [
+    "네덜란드 자전거 장식",
+    "Dutch bike ornament"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    6,
+    14
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Centrum shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-254",
+   "c": "gift",
+   "n": [
+    "암스테르담 건과일 500g",
+    "Dutch dried fruit, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    7,
+    14
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Albert Cuyp Market shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-255",
+   "c": "gift",
+   "n": [
+    "암스테르담 목각 인형",
+    "Dutch wooden doll, small"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    6,
+    14
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Centrum shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-187",
+   "c": "gift",
+   "n": [
+    "암스테르담 손수건",
+    "Amsterdam handkerchief"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    5,
+    12
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "센트룸 기념품점",
+    "Centrum souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Centrum souvenir shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-193",
+   "c": "gift",
+   "n": [
+    "네덜란드 허브 차",
+    "Dutch herbal tea"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    6,
+    12
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Centrum shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-184",
+   "c": "gift",
+   "n": [
+    "암스테르담 엽서 10장",
+    "Amsterdam postcards, 10"
+   ],
+   "s": [
+    "10장",
+    "10 sheets"
+   ],
+   "f": [
+    4,
+    9
+   ],
+   "tg": [
+    "10장",
+    "10 sheets"
+   ],
+   "tp": [
+    "센트룸 기념품점",
+    "Centrum souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 기념품점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Centrum souvenir shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-183",
+   "c": "gift",
+   "n": [
+    "암스테르담 자석 3개",
+    "Amsterdam magnets, 3"
+   ],
+   "s": [
+    "3개",
+    "3 pcs"
+   ],
+   "f": [
+    4,
+    8
+   ],
+   "tg": [
+    "3개",
+    "3 pcs"
+   ],
+   "tp": [
+    "센트룸 기념품점",
+    "Centrum souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Centrum souvenir shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-261",
+   "c": "gift",
+   "n": [
+    "암스테르담 엽서 세트",
+    "Amsterdam postcard set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    3,
+    8
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "센트룸 상점",
+    "Centrum shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "센트룸 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Centrum shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
    "id": "amsterdam-tshirt",
    "c": "gift",
    "ic": "gift",
@@ -3130,6 +7954,1554 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "amsterdam-v9-208",
+   "c": "ticket",
+   "n": [
+    "암스테르담 보트 프라이빗 2시간",
+    "Private boat, 2 hours"
+   ],
+   "s": [
+    "1대",
+    "per boat"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1대",
+    "per boat"
+   ],
+   "tp": [
+    "운하",
+    "canals"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 150유로, 8인승. 음료 반입은 무료입니다.",
+    "Posted gate price at canals; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 337.5,
+   "rip": 500.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-034",
+   "c": "ticket",
+   "n": [
+    "프라이빗 보트 투어",
+    "Private boat tour"
+   ],
+   "s": [
+    "1대",
+    "per boat"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1대",
+    "per boat"
+   ],
+   "tp": [
+    "운하",
+    "canals"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 100유로부터, 8인승. 음료 반입은 무료입니다.",
+    "Posted gate price at canals; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 270.0,
+   "rip": 400.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-203",
+   "c": "ticket",
+   "n": [
+    "암스테르담 사진 촬영",
+    "Amsterdam photo shoot"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "운하·요르단",
+    "canals / Jordaan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 90유로, 원본 30장. 일출이 한산합니다.",
+    "Posted gate price at canals / Jordaan; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-042",
+   "c": "ticket",
+   "n": [
+    "기튼호른 투어",
+    "Giethoorn tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    90,
+    140
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "스테인베이크",
+    "Steenwijk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 90유로, 보트 포함. 기차로 2시간 걸립니다.",
+    "Posted gate price at Steenwijk; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 189.0,
+   "rip": 280.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-204",
+   "c": "ticket",
+   "n": [
+    "암스테르담 스파 90분",
+    "Amsterdam spa, 90 min"
+   ],
+   "s": [
+    "90분",
+    "90 min"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "90분",
+    "90 min"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90분 80유로, 사우나 포함. 예약이 필요합니다.",
+    "Posted gate price at Centrum; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 175.5,
+   "rip": 260.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-033",
+   "c": "ticket",
+   "n": [
+    "사진 투어",
+    "Photo walk"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "요르단·운하",
+    "Jordaan / canals"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 60유로, 보정본 20장. 일출 시간대가 한산합니다.",
+    "Posted gate price at Jordaan / canals; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 135.0,
+   "rip": 200.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-032",
+   "c": "ticket",
+   "n": [
+    "네덜란드 요리 클래스",
+    "Dutch cooking class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "센트룸·더 파이프",
+    "Centrum / De Pijp"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 60유로, 3접시. 시장 장보기 포함은 90유로입니다.",
+    "Posted gate price at Centrum / De Pijp; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-043",
+   "c": "ticket",
+   "n": [
+    "킨더다이크 투어",
+    "Kinderdijk tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "킨더다이크",
+    "Kinderdijk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "반나절 60유로, 풍차 내부 입장 별도. 자전거 코스가 좋습니다.",
+    "Posted gate price at Kinderdijk; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-035",
+   "c": "ticket",
+   "n": [
+    "낚시 투어 3시간",
+    "Fishing trip, 3 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "IJ 강",
+    "IJ river"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 40유로, 장비 포함. 도심에서 출항합니다.",
+    "Posted gate price at IJ river; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-206",
+   "c": "ticket",
+   "n": [
+    "암스테르담 도자기 교실",
+    "Amsterdam ceramics class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    45,
+    70
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "노르트",
+    "Noord"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 45유로, 재료 포함. 완성품은 일주일 뒤 찾습니다.",
+    "Posted gate price at Noord; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-031",
+   "c": "ticket",
+   "n": [
+    "콘서트홀 공연",
+    "Concertgebouw concert"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    60
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "뮤지엄플레인",
+    "Museumplein"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "25유로부터, 점심 연주회는 15유로입니다.",
+    "Posted gate price at Museumplein; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-036",
+   "c": "ticket",
+   "n": [
+    "카약 투어 2시간",
+    "Kayak tour, 2 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "노르트·아우스트",
+    "Noord / Oost"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 40유로, 구명조끼 포함. 운하 보트를 피해 갑니다.",
+    "Posted gate price at Noord / Oost; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-037",
+   "c": "ticket",
+   "n": [
+    "공항 라운지",
+    "Airport lounge"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "스키폴 1터미널",
+    "Schiphol T1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40~60유로, 3시간. 카드 무료 라운지를 먼저 확인하세요.",
+    "Posted gate price at Schiphol T1; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-041",
+   "c": "ticket",
+   "n": [
+    "마르켄·볼렌담 투어",
+    "Marken and Volendam tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "볼렌담",
+    "Volendam"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "반나절 40유로, 페리 포함. 청어 샌드위치가 유명합니다.",
+    "Posted gate price at Volendam; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-046",
+   "c": "ticket",
+   "n": [
+    "헤이네켄 브루어리 클래스",
+    "Brewery workshop"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "더 파이프",
+    "De Pijp"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 40유로, 시음 포함. 18세 이상만 가능합니다.",
+    "Posted gate price at De Pijp; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-267",
+   "c": "ticket",
+   "n": [
+    "암스테르담 마사지 45분",
+    "Amsterdam massage, 45 min"
+   ],
+   "s": [
+    "45분",
+    "45 min"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "45분",
+    "45 min"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "45분 40유로, 어깨·등 위주입니다.",
+    "Posted gate price at Centrum; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-023",
+   "c": "ticket",
+   "n": [
+    "네일 1회",
+    "Manicure"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "더 파이프·요르단",
+    "De Pijp / Jordaan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30유로부터, 젤은 50유로입니다.",
+    "Posted gate price at De Pijp / Jordaan; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-039",
+   "c": "ticket",
+   "n": [
+    "튤립 농장 투어",
+    "Tulip farm tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "리스",
+    "Lisse"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "반나절 30유로, 3~5월만 운영. 입장료가 포함인지 확인하세요.",
+    "Posted gate price at Lisse; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-040",
+   "c": "ticket",
+   "n": [
+    "잔세 스한스 투어",
+    "Zaanse Schans tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "잔담",
+    "Zaandam"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "반나절 30유로, 풍차 입장 별도. 기차로 40분입니다.",
+    "Posted gate price at Zaandam; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-205",
+   "c": "ticket",
+   "n": [
+    "암스테르담 네일 1회",
+    "Amsterdam nail salon"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "더 파이프",
+    "De Pijp"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30유로부터, 젤은 50유로입니다.",
+    "Posted gate price at De Pijp; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-021",
+   "c": "ticket",
+   "n": [
+    "발마사지 45분",
+    "Foot massage, 45 min"
+   ],
+   "s": [
+    "45분",
+    "45 min"
+   ],
+   "f": [
+    30,
+    45
+   ],
+   "tg": [
+    "45분",
+    "45 min"
+   ],
+   "tp": [
+    "센트룸·더 파이프",
+    "Centrum / De Pijp"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "45분 30유로부터. 관광지 상점은 60유로입니다.",
+    "Posted gate price at Centrum / De Pijp; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 60.8,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-022",
+   "c": "ticket",
+   "n": [
+    "사우나 2시간",
+    "Sauna, 2 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "센트룸·노르트",
+    "Centrum / Noord"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 25유로, 수건 대여 5유로. 네덜란드 사우나는 혼성인 곳이 많습니다.",
+    "Posted gate price at Centrum / Noord; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-024",
+   "c": "ticket",
+   "n": [
+    "이발",
+    "Haircut"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "25~40유로, 40분. 예약 없이 들어갑니다.",
+    "Posted gate price at Centrum; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-044",
+   "c": "ticket",
+   "n": [
+    "위트레흐트 1일",
+    "Utrecht day trip"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "센트랄역",
+    "Central Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기차 왕복 18유로, 운하 보트 15유로. 30분 거리입니다.",
+    "Posted gate price at Central Station; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-290",
+   "c": "ticket",
+   "n": [
+    "암스테르담 사우나 2시간 마트",
+    "Amsterdam sauna, 2 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 25유로, 수건 대여 3유로입니다.",
+    "Posted gate price at Centrum; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-038",
+   "c": "ticket",
+   "n": [
+    "짐 배송 호텔→공항",
+    "Luggage delivery hotel → airport"
+   ],
+   "s": [
+    "1개",
+    "per bag"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1개",
+    "per bag"
+   ],
+   "tp": [
+    "호텔 프런트",
+    "hotel front desk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1개 20유로부터, 전날 접수. 당일 도착은 오전 마감입니다.",
+    "Posted gate price at hotel front desk; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 47.2,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-297",
+   "c": "ticket",
+   "n": [
+    "암스테르담 자전거 수리",
+    "Amsterdam bike repair"
+   ],
+   "s": [
+    "1회",
+    "per repair"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1회",
+    "per repair"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "펑크 수리 15유로, 20분. 자전거 대여점에서 해 줍니다.",
+    "Posted gate price at Centrum; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-014",
+   "c": "ticket",
+   "n": [
+    "스테델릭 미술관",
+    "Stedelijk Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    22,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "뮤지엄플레인",
+    "Museumplein"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "22~25유로, 2시간. 현대미술이라 호불호가 갈립니다.",
+    "Posted gate price at Museumplein; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-015",
+   "c": "ticket",
+   "n": [
+    "모코 미술관",
+    "Moco Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    20,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "뮤지엄플레인",
+    "Museumplein"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "20~25유로, 1시간 반. 뱅크시와 쿠사마 작품이 있습니다.",
+    "Posted gate price at Museumplein; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-025",
+   "c": "ticket",
+   "n": [
+    "요가 클래스 1회",
+    "Yoga class, drop-in"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "더 파이프·노르트",
+    "De Pijp / Noord"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 15유로, 매트 대여 무료. 첫 수업 10유로인 곳도 있습니다.",
+    "Posted gate price at De Pijp / Noord; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-026",
+   "c": "ticket",
+   "n": [
+    "실내 클라이밍",
+    "Indoor climbing"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "노르트·베스트",
+    "Noord / West"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 15유로, 슈즈 4유로입니다.",
+    "Posted gate price at Noord / West; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-030",
+   "c": "ticket",
+   "n": [
+    "재즈 클럽 커버",
+    "Jazz club cover"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "커버 15유로, 음료 별도. 21시 공연이 좋습니다.",
+    "Posted gate price at Centrum; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-016",
+   "c": "ticket",
+   "n": [
+    "A담 룩아웃",
+    "A'DAM Lookout"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    16,
+    22
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "노르트",
+    "Noord"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "16~22유로, 20층 전망. 그네는 6유로 추가입니다.",
+    "Posted gate price at Noord; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-029",
+   "c": "ticket",
+   "n": [
+    "클럽 입장",
+    "Club entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "라이드셰플라인·렘브란트플레인",
+    "Leidseplein / Rembrandtplein"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "입장 10~20유로, 2시 이후가 가장 붐빕니다.",
+    "Posted gate price at Leidseplein / Rembrandtplein; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-269",
+   "c": "ticket",
+   "n": [
+    "암스테르담 클럽 마트",
+    "Amsterdam club entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "라이드셰플라인",
+    "Leidseplein"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "입장 12~20유로, 2시 이후가 가장 붐빕니다.",
+    "Posted gate price at Leidseplein; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-020",
+   "c": "ticket",
+   "n": [
+    "아우더 케르크",
+    "Oude Kerk exhibition"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    12,
+    16
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "붉은등가",
+    "Red Light District"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "12~16유로, 1시간. 전시 내용은 바뀝니다.",
+    "Posted gate price at Red Light District; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-017",
+   "c": "ticket",
+   "n": [
+    "아이 필름 뮤지엄",
+    "Eye Filmmuseum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    12,
+    15
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "노르트",
+    "Noord"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "12~15유로, 상설전만이면 12유로. 무료 페리로 갑니다.",
+    "Posted gate price at Noord; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-018",
+   "c": "ticket",
+   "n": [
+    "왕궁 입장",
+    "Royal Palace entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    12,
+    15
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "담 광장",
+    "Dam Square"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "12~15유로, 1시간. 행사 때는 닫습니다.",
+    "Posted gate price at Dam Square; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-028",
+   "c": "ticket",
+   "n": [
+    "볼링 1게임",
+    "Bowling, one game"
+   ],
+   "s": [
+    "1게임",
+    "one game"
+   ],
+   "f": [
+    10,
+    15
+   ],
+   "tg": [
+    "1게임",
+    "one game"
+   ],
+   "tp": [
+    "베스트·오스트",
+    "West / Oost"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1게임 10유로, 신발 3유로입니다.",
+    "Posted gate price at West / Oost; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-027",
+   "c": "ticket",
+   "n": [
+    "영화관 1회",
+    "Cinema ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    12,
+    14
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "라이드셰플라인",
+    "Leidseplein"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "12~14유로, 영어 자막 상영이 많습니다.",
+    "Posted gate price at Leidseplein; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-268",
+   "c": "ticket",
+   "n": [
+    "암스테르담 영화관 마트",
+    "Amsterdam cinema ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    12,
+    14
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "라이드셰플라인",
+    "Leidseplein"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "12~14유로, 영어 자막 상영이 많습니다.",
+    "Posted gate price at Leidseplein; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-019",
+   "c": "ticket",
+   "n": [
+    "베스테르케르크 전망",
+    "Westerkerk tower climb"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    10,
+    12
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "요르단",
+    "Jordaan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10유로, 30분 가이드. 계단 186개입니다.",
+    "Posted gate price at Jordaan; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-207",
+   "c": "ticket",
+   "n": [
+    "암스테르담 사진 인화",
+    "Amsterdam photo print"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    1,
+    3
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "센트룸",
+    "Centrum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1장 1유로, 10분. 4x6 기준입니다.",
+    "Posted gate price at Centrum; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
   },
   {
    "id": "amsterdam-c014",
@@ -4000,6 +10372,2454 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "amsterdam-v9-160",
+   "c": "mart",
+   "n": [
+    "보조배터리",
+    "Power bank"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가",
+    "electronics shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "electronics shops shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-241",
+   "c": "mart",
+   "n": [
+    "암스테르담 보조배터리",
+    "Power bank, compact"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가",
+    "electronics shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "electronics shops shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-224",
+   "c": "mart",
+   "n": [
+    "암스테르담 치즈 1kg",
+    "Dutch cheese, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    12,
+    22
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Albert Heijn price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-158",
+   "c": "mart",
+   "n": [
+    "자전거 자물쇠",
+    "Bike lock"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "자전거숍·사용가",
+    "bike shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "자전거숍·사용가 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "bike shops shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-136",
+   "c": "mart",
+   "n": [
+    "커피 원두 500g",
+    "Coffee beans, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    8,
+    14
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Albert Heijn / Jumbo shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-226",
+   "c": "mart",
+   "n": [
+    "암스테르담 닭고기 1kg",
+    "Chicken, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Albert Heijn shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-230",
+   "c": "mart",
+   "n": [
+    "암스테르담 커피 500g",
+    "Coffee, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    7,
+    12
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Albert Heijn shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-239",
+   "c": "mart",
+   "n": [
+    "암스테르담 수건 2장",
+    "Towels, 2"
+   ],
+   "s": [
+    "2장",
+    "2 pcs"
+   ],
+   "f": [
+    6,
+    12
+   ],
+   "tg": [
+    "2장",
+    "2 pcs"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Albert Heijn price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-143",
+   "c": "mart",
+   "n": [
+    "네덜란드 맥주 6캔",
+    "Dutch beer, 6 cans"
+   ],
+   "s": [
+    "6캔",
+    "6 cans"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "6캔",
+    "6 cans"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Albert Heijn / Jumbo price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-145",
+   "c": "mart",
+   "n": [
+    "네덜란드 와인 750ml",
+    "Dutch wine, 750 ml"
+   ],
+   "s": [
+    "750ml",
+    "750 ml"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "750ml",
+    "750 ml"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Albert Heijn / Jumbo price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-159",
+   "c": "mart",
+   "n": [
+    "우비 1개 마트",
+    "Rain poncho"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "사용가·관광상점",
+    "drugstore / tourist shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "사용가·관광상점 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "drugstore / tourist shops price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-161",
+   "c": "mart",
+   "n": [
+    "수건 1장 마트",
+    "Towel at a supermarket"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn / Jumbo shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-227",
+   "c": "mart",
+   "n": [
+    "암스테르담 생선 500g",
+    "Fish, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Albert Heijn price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-238",
+   "c": "mart",
+   "n": [
+    "암스테르담 세제 2L",
+    "Laundry detergent, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-237",
+   "c": "mart",
+   "n": [
+    "암스테르담 휴지 12롤",
+    "Toilet paper, 12 rolls"
+   ],
+   "s": [
+    "12롤",
+    "12 rolls"
+   ],
+   "f": [
+    4.5,
+    8
+   ],
+   "tg": [
+    "12롤",
+    "12 rolls"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Albert Heijn price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-138",
+   "c": "mart",
+   "n": [
+    "꿀 1병 마트",
+    "Honey, 1 jar"
+   ],
+   "s": [
+    "1병",
+    "per jar"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1병",
+    "per jar"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn / Jumbo shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-232",
+   "c": "mart",
+   "n": [
+    "암스테르담 꿀 500g",
+    "Honey, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Albert Heijn shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-157",
+   "c": "mart",
+   "n": [
+    "세탁세제 1L 마트",
+    "Laundry detergent refill, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    3.5,
+    6.5
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn / Jumbo shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.8,
+   "rip": 13.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-155",
+   "c": "mart",
+   "n": [
+    "샴푸 1병 마트",
+    "Shampoo at a supermarket"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    3.5,
+    6
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "Etos·사용가",
+    "Etos / Kruidvat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "Etos·사용가 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Etos / Kruidvat shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-221",
+   "c": "mart",
+   "n": [
+    "암스테르담 계란 18알",
+    "Eggs, 18"
+   ],
+   "s": [
+    "18알",
+    "18 eggs"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "18알",
+    "18 eggs"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Albert Heijn price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-236",
+   "c": "mart",
+   "n": [
+    "암스테르담 샴푸 1병",
+    "Shampoo bottle"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    3.5,
+    6
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "에토스",
+    "Etos"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "에토스 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Etos shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-156",
+   "c": "mart",
+   "n": [
+    "휴지 6롤 마트",
+    "Toilet paper, 6 rolls"
+   ],
+   "s": [
+    "6롤",
+    "6 rolls"
+   ],
+   "f": [
+    3,
+    5.5
+   ],
+   "tg": [
+    "6롤",
+    "6 rolls"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn / Jumbo shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 7.4,
+   "rip": 11.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-128",
+   "c": "mart",
+   "n": [
+    "핀다카스 1통",
+    "Peanut butter tub"
+   ],
+   "s": [
+    "1통",
+    "per tub"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1통",
+    "per tub"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn / Jumbo shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-133",
+   "c": "mart",
+   "n": [
+    "계란 12알 마트",
+    "Eggs, 12 at a supermarket"
+   ],
+   "s": [
+    "12알",
+    "12 eggs"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "12알",
+    "12 eggs"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Albert Heijn / Jumbo price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-149",
+   "c": "mart",
+   "n": [
+    "냉동 크로켓 10개",
+    "Frozen kroketten, 10"
+   ],
+   "s": [
+    "10개",
+    "10 pcs"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "10개",
+    "10 pcs"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn / Jumbo shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-150",
+   "c": "mart",
+   "n": [
+    "냉동 스탐포트 1팩",
+    "Frozen stamppot"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Albert Heijn / Jumbo shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-214",
+   "c": "mart",
+   "n": [
+    "암스테르담 사과 3개",
+    "Three apples"
+   ],
+   "s": [
+    "3개",
+    "three"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "3개",
+    "three"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Albert Heijn price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-225",
+   "c": "mart",
+   "n": [
+    "암스테르담 햄 300g",
+    "Ham, 300 g"
+   ],
+   "s": [
+    "300g",
+    "300 g"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "300g",
+    "300 g"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-234",
+   "c": "mart",
+   "n": [
+    "암스테르담 아이스크림 1통",
+    "Ice cream tub"
+   ],
+   "s": [
+    "1통",
+    "per tub"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1통",
+    "per tub"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-274",
+   "c": "mart",
+   "n": [
+    "암스테르담 무화과 4개",
+    "Figs, four"
+   ],
+   "s": [
+    "4개",
+    "four"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "4개",
+    "four"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Albert Cuyp Market shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-279",
+   "c": "mart",
+   "n": [
+    "암스테르담 올리브 250g 마트",
+    "Olives jar, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "알버트 카위프 시장",
+    "Albert Cuyp Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 카위프 시장 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Cuyp Market shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-280",
+   "c": "mart",
+   "n": [
+    "암스테르담 아보카도 2개 마트",
+    "Avocados pack, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-137",
+   "c": "mart",
+   "n": [
+    "차 티백 20개",
+    "Tea bags, 20"
+   ],
+   "s": [
+    "20개",
+    "20 bags"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "20개",
+    "20 bags"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Albert Heijn / Jumbo price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.1,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-139",
+   "c": "mart",
+   "n": [
+    "잼 1병 마트",
+    "Jam, 1 jar"
+   ],
+   "s": [
+    "1병",
+    "per jar"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "1병",
+    "per jar"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn / Jumbo shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.1,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-153",
+   "c": "mart",
+   "n": [
+    "치약 1개 마트",
+    "Toothpaste at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "Etos·사용가",
+    "Etos / Kruidvat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "Etos·사용가 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Etos / Kruidvat shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.1,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-154",
+   "c": "mart",
+   "n": [
+    "비누 3개 마트",
+    "Soap, 3 bars"
+   ],
+   "s": [
+    "3개",
+    "3 bars"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "3개",
+    "3 bars"
+   ],
+   "tp": [
+    "Etos·사용가",
+    "Etos / Kruidvat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "Etos·사용가 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Etos / Kruidvat price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.1,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-163",
+   "c": "mart",
+   "n": [
+    "네덜란드 소시지 1팩",
+    "Dutch sausage pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn / Jumbo shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.1,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-235",
+   "c": "mart",
+   "n": [
+    "암스테르담 치약 1개",
+    "Toothpaste"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "에토스",
+    "Etos"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "에토스 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Etos shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.1,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-277",
+   "c": "mart",
+   "n": [
+    "암스테르담 차 20봉 마트",
+    "Tea, 20 bags"
+   ],
+   "s": [
+    "20봉",
+    "20 bags"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "20봉",
+    "20 bags"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Albert Heijn price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.1,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-127",
+   "c": "mart",
+   "n": [
+    "네덜란드 하겔슬라흐 1통",
+    "Hagelslag tub"
+   ],
+   "s": [
+    "1통",
+    "per tub"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "1통",
+    "per tub"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn / Jumbo shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-215",
+   "c": "mart",
+   "n": [
+    "암스테르담 오렌지 1kg",
+    "Oranges, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Albert Heijn price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-220",
+   "c": "mart",
+   "n": [
+    "암스테르담 요구르트 6입",
+    "Yoghurt, 6-pack"
+   ],
+   "s": [
+    "6입",
+    "6 packs"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "6입",
+    "6 packs"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Albert Heijn price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-222",
+   "c": "mart",
+   "n": [
+    "암스테르담 우유 2L",
+    "Milk, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-228",
+   "c": "mart",
+   "n": [
+    "암스테르담 감자 2kg",
+    "Potatoes, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Albert Heijn shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-231",
+   "c": "mart",
+   "n": [
+    "암스테르담 잼 1병",
+    "Jam jar"
+   ],
+   "s": [
+    "1병",
+    "per jar"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "1병",
+    "per jar"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-162",
+   "c": "mart",
+   "n": [
+    "생수 6병 팩",
+    "Water six-pack"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    2,
+    3.6
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Albert Heijn / Jumbo price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.9,
+   "rip": 7.2,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-242",
+   "c": "mart",
+   "n": [
+    "암스테르담 생수 6병",
+    "Water pack, 6 bottles"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    2,
+    3.6
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Albert Heijn shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.9,
+   "rip": 7.2,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-140",
+   "c": "mart",
+   "n": [
+    "초콜릿 스프링클 1통",
+    "Chocolate sprinkles tub"
+   ],
+   "s": [
+    "1통",
+    "per tub"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1통",
+    "per tub"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn / Jumbo shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-147",
+   "c": "mart",
+   "n": [
+    "콜라 1.5L 마트",
+    "Cola, 1.5 L"
+   ],
+   "s": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Albert Heijn / Jumbo shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-216",
+   "c": "mart",
+   "n": [
+    "암스테르담 바나나 1kg",
+    "Bananas, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Albert Heijn price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-217",
+   "c": "mart",
+   "n": [
+    "암스테르담 오이 2개",
+    "Cucumbers, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-223",
+   "c": "mart",
+   "n": [
+    "암스테르담 빵 1개",
+    "Dutch bread loaf"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-229",
+   "c": "mart",
+   "n": [
+    "암스테르담 토마토 500g",
+    "Tomatoes, half kilo"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Albert Heijn shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-243",
+   "c": "mart",
+   "n": [
+    "암스테르담 콜라 1.5L",
+    "Cola bottle, 1.5 L"
+   ],
+   "s": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Albert Heijn shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-276",
+   "c": "mart",
+   "n": [
+    "암스테르담 주스 1L",
+    "Juice, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Albert Heijn price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-278",
+   "c": "mart",
+   "n": [
+    "암스테르담 버터 250g 마트",
+    "Butter, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    2.2,
+    3.5
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-151",
+   "c": "mart",
+   "n": [
+    "과자 1봉 마트",
+    "Snack bag at a supermarket"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    1.5,
+    3.2
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn / Jumbo shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.3,
+   "rip": 6.4,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-148",
+   "c": "mart",
+   "n": [
+    "컵라면 1개 마트",
+    "Cup noodles at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    1.5,
+    3
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn / Jumbo shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-152",
+   "c": "mart",
+   "n": [
+    "아이스크림 1개 마트",
+    "Ice cream at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    1.5,
+    3
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Albert Heijn / Jumbo price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-233",
+   "c": "mart",
+   "n": [
+    "암스테르담 과자 1봉",
+    "Snack bag"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    1.5,
+    3
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-134",
+   "c": "mart",
+   "n": [
+    "식빵 1봉 마트",
+    "Bread loaf at a supermarket"
+   ],
+   "s": [
+    "1봉",
+    "one loaf"
+   ],
+   "f": [
+    1.4,
+    2.6
+   ],
+   "tg": [
+    "1봉",
+    "one loaf"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Albert Heijn / Jumbo shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.5,
+   "rip": 5.2,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-164",
+   "c": "mart",
+   "n": [
+    "감자 1kg 마트",
+    "Potatoes, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    1.4,
+    2.5
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Albert Heijn / Jumbo price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-218",
+   "c": "mart",
+   "n": [
+    "암스테르담 당근 1kg",
+    "Carrots, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Albert Heijn shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-219",
+   "c": "mart",
+   "n": [
+    "암스테르담 양배추 1통",
+    "Cabbage head"
+   ],
+   "s": [
+    "1통",
+    "each"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1통",
+    "each"
+   ],
+   "tp": [
+    "알버트 하인",
+    "Albert Heijn"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Albert Heijn price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-165",
+   "c": "mart",
+   "n": [
+    "양파 1kg 마트",
+    "Onions, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    1.2,
+    2.2
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Albert Heijn / Jumbo shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.0,
+   "rip": 4.4,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-131",
+   "c": "mart",
+   "n": [
+    "우유 1L 마트",
+    "Milk, 1 L at a supermarket"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    1.2,
+    1.9
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Albert Heijn / Jumbo price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 2.6,
+   "rip": 3.8,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-135",
+   "c": "mart",
+   "n": [
+    "네덜란드 빵 1개",
+    "Dutch roll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    0.8,
+    1.5
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Albert Heijn / Jumbo shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 2.0,
+   "rip": 3.0,
+   "fixed": 0
+  },
+  {
+   "id": "amsterdam-v9-146",
+   "c": "mart",
+   "n": [
+    "생수 1.5L 마트",
+    "Water, 1.5 L"
+   ],
+   "s": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "f": [
+    0.6,
+    1.2
+   ],
+   "tg": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "tp": [
+    "알버트 하인·Jumbo",
+    "Albert Heijn / Jumbo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알버트 하인·Jumbo 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Albert Heijn / Jumbo price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 1.6,
+   "rip": 2.4,
+   "fixed": 0
   },
   {
    "id": "amsterdam-m26",

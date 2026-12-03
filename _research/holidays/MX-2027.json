@@ -1,0 +1,96 @@
+[
+ {
+  "date": "2027-01-01",
+  "name": "New Year's Day",
+  "countryCode": "MX",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-02-01",
+  "name": "Constitution Day",
+  "countryCode": "MX",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-03-15",
+  "name": "Benito Juárez's birthday",
+  "countryCode": "MX",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-03-25",
+  "name": "Maundy Thursday",
+  "countryCode": "MX",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Bank",
+   "School",
+   "Authorities"
+  ]
+ },
+ {
+  "date": "2027-03-26",
+  "name": "Good Friday",
+  "countryCode": "MX",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Bank",
+   "School",
+   "Authorities"
+  ]
+ },
+ {
+  "date": "2027-05-01",
+  "name": "Labour Day",
+  "countryCode": "MX",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-09-16",
+  "name": "Independence Day",
+  "countryCode": "MX",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-11-15",
+  "name": "Revolution Day",
+  "countryCode": "MX",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-12-25",
+  "name": "Christmas Day",
+  "countryCode": "MX",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ }
+]

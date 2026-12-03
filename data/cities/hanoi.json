@@ -234,6 +234,582 @@
  ],
  "items": [
   {
+   "id": "hanoi-v9-015",
+   "c": "taxi",
+   "n": [
+    "렌터카 1일 소형",
+    "Compact rental car, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    1200000,
+    1800000
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "공항·시내 렌터카",
+    "airport / city desks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기사 포함 1,200,000동부터. 자차 대여는 국제면허가 필요합니다.",
+    "Posted fare at airport / city desks; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 2430000,
+   "rip": 3600000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-013",
+   "c": "taxi",
+   "n": [
+    "하노이 → 후에 기차",
+    "Hanoi → Hue train"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    600000,
+    900000
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "하노이역",
+    "Hanoi Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "13시간 600,000동, 침대칸. 2주 전에 팔리는 편이 많습니다.",
+    "Posted fare at Hanoi Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 1215000,
+   "rip": 1800000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-011",
+   "c": "taxi",
+   "n": [
+    "하노이 → 사파 슬리핑버스",
+    "Hanoi → Sapa sleeper bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    350000,
+    500000
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "미딘 버스터미널",
+    "My Dinh terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "6시간 350,000동. 밤차는 22시, 아침차는 7시에 출발합니다.",
+    "Posted fare at My Dinh terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 675000,
+   "rip": 1000000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-002",
+   "c": "taxi",
+   "n": [
+    "노이바이 → 서호 택시",
+    "Noi Bai → West Lake taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    350000,
+    450000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "노이바이공항",
+    "Noi Bai Airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "서호까지 40분. 그랩 견적은 330,000동 안팎입니다.",
+    "Posted fare at Noi Bai Airport; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 607500,
+   "rip": 900000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-001",
+   "c": "taxi",
+   "n": [
+    "노이바이 → 롱비엔 택시",
+    "Noi Bai → Long Bien taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    300000,
+    400000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "노이바이공항",
+    "Noi Bai Airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "86번 버스가 호안끼엠까지 45,000동, 55분입니다.",
+    "Posted fare at Noi Bai Airport; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-014",
+   "c": "taxi",
+   "n": [
+    "하노이 → 하롱 미니밴",
+    "Hanoi → Ha Long minivan"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    250000,
+    350000
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "구시가지 픽업",
+    "Old Quarter pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 250,000동, 호텔 픽업 포함. 크루즈 승선 30분 전 도착입니다.",
+    "Posted fare at Old Quarter pickup; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-010",
+   "c": "taxi",
+   "n": [
+    "하노이 → 하이퐁 버스",
+    "Hanoi → Hai Phong bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    100000,
+    150000
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "지압 버스터미널",
+    "Giap Bat terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 100,000동. 고속도로 버스가 30분 빠릅니다.",
+    "Posted fare at Giap Bat terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-012",
+   "c": "taxi",
+   "n": [
+    "하노이 → 닌빈 버스",
+    "Hanoi → Ninh Binh bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    100000,
+    150000
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "지압 버스터미널",
+    "Giap Bat terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 100,000동. 기차는 120,000동, 2시간 20분입니다.",
+    "Posted fare at Giap Bat terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-006",
+   "c": "taxi",
+   "n": [
+    "그랩카 8km",
+    "Grab car, 8 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    90000,
+    130000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "8km 90,000동부터. 출퇴근 시간에는 20분 더 걸립니다.",
+    "Posted fare at Old Quarter; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 175500,
+   "rip": 260000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-004",
+   "c": "taxi",
+   "n": [
+    "시내 → 바딘 택시",
+    "Old Quarter → Ba Dinh taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3km 40,000동, 15분. 그랩바이크는 20,000동입니다.",
+    "Posted fare at Hoan Kiem; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-005",
+   "c": "taxi",
+   "n": [
+    "시내 → 하노이역 택시",
+    "Old Quarter → Hanoi Station taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2.5km 40,000동. 기차 시간 30분 전에 출발하세요.",
+    "Posted fare at Hoan Kiem; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-007",
+   "c": "taxi",
+   "n": [
+    "쎄옴 2km",
+    "Xe om, 2 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2km 15,000~25,000동, 헬멧 필수입니다.",
+    "Posted fare at Old Quarter; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-016",
+   "c": "taxi",
+   "n": [
+    "휘발유 1L",
+    "Petrol, 1 litre"
+   ],
+   "s": [
+    "1L",
+    "1 litre"
+   ],
+   "f": [
+    21000,
+    23000
+   ],
+   "tg": [
+    "1L",
+    "1 litre"
+   ],
+   "tp": [
+    "페트로베트남 주유소",
+    "Petrolimex"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1L 21,000~23,000동. 오토바이 가득 주유에 80,000동입니다.",
+    "Posted fare at Petrolimex; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 31050,
+   "rip": 46000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-009",
+   "c": "taxi",
+   "n": [
+    "하노이 지하철 2A호선",
+    "Hanoi metro line 2A"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    8000,
+    15000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "하노이역",
+    "Hanoi Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "8,000~15,000동, 15분 간격. 2026년 기준 2A·3호선만 운행합니다.",
+    "Posted fare at Hanoi Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 20250,
+   "rip": 30000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-003",
+   "c": "taxi",
+   "n": [
+    "노이바이 17번 버스",
+    "Noi Bai bus 17"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    9000,
+    9000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "노이바이공항",
+    "Noi Bai Airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "9,000동, 롱비엔까지 1시간. 시내까지 한 번 더 갈아타야 합니다.",
+    "Posted fare at Noi Bai Airport; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 12150,
+   "rip": 18000,
+   "fixed": 1
+  },
+  {
+   "id": "hanoi-v9-220",
+   "c": "taxi",
+   "n": [
+    "하노이 → 하이즈엉 버스",
+    "Hanoi → Hai Duong bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    70,
+    100
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "지압 버스터미널",
+    "Giap Bat terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 30분 70,000동. 기차도 같은 시간입니다.",
+    "Posted fare at Giap Bat terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
    "id": "han-airport",
    "c": "taxi",
    "ic": "taxi",
@@ -797,6 +1373,438 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "hanoi-v9-139",
+   "c": "fruit",
+   "n": [
+    "청포도 1kg",
+    "Green grapes, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    60000,
+    110000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "동쑤언 시장",
+    "Dong Xuan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "동쑤언 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Dong Xuan Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 148500,
+   "rip": 220000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-131",
+   "c": "fruit",
+   "n": [
+    "살락 1kg",
+    "Salak, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "동쑤언 시장",
+    "Dong Xuan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "동쑤언 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Dong Xuan Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-142",
+   "c": "fruit",
+   "n": [
+    "포도 500g",
+    "Grapes, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "동쑤언 시장",
+    "Dong Xuan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "동쑤언 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Dong Xuan Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-134",
+   "c": "fruit",
+   "n": [
+    "타마린드 1kg",
+    "Tamarind, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    30000,
+    60000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "동쑤언 시장",
+    "Dong Xuan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "동쑤언 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Dong Xuan Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-130",
+   "c": "fruit",
+   "n": [
+    "사포체 1kg",
+    "Sapoche, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    25000,
+    45000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "동쑤언 시장",
+    "Dong Xuan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "동쑤언 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Dong Xuan Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 60750,
+   "rip": 90000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-132",
+   "c": "fruit",
+   "n": [
+    "망고스틴 5개",
+    "Mangosteen, five"
+   ],
+   "s": [
+    "5개",
+    "five"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "5개",
+    "five"
+   ],
+   "tp": [
+    "동쑤언 시장",
+    "Dong Xuan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "동쑤언 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Dong Xuan Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-133",
+   "c": "fruit",
+   "n": [
+    "구아바 1kg",
+    "Guava, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "구시가지 시장",
+    "Old Quarter market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Old Quarter market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-136",
+   "c": "fruit",
+   "n": [
+    "망고 컷 1팩",
+    "Cut mango pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "동쑤언 시장",
+    "Dong Xuan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "동쑤언 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Dong Xuan Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-135",
+   "c": "fruit",
+   "n": [
+    "수박 컵",
+    "Watermelon cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "구시가지 노점",
+    "Old Quarter stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 노점 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Old Quarter stalls price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-137",
+   "c": "fruit",
+   "n": [
+    "옥수수 2개",
+    "Sweet corn, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "구시가지 노점",
+    "Old Quarter stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 노점 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Old Quarter stalls price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-138",
+   "c": "fruit",
+   "n": [
+    "삶은 땅콩",
+    "Boiled peanuts"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "구시가지 노점",
+    "Old Quarter stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 노점 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Old Quarter stalls price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-143",
+   "c": "fruit",
+   "n": [
+    "코코넛 1개 노점",
+    "Coconut at a street stall"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12000,
+    20000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 노점",
+    "Old Quarter stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 노점 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Old Quarter stalls price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 27000,
+   "rip": 40000,
+   "fixed": 0
   },
   {
    "id": "hanoi-c032",
@@ -1380,6 +2388,2742 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "hanoi-v9-094",
+   "c": "dining",
+   "n": [
+    "오페라하우스 프렌치",
+    "French dinner near the opera"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    800000,
+    1500000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Hoan Kiem tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 2025000,
+   "rip": 3000000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-096",
+   "c": "dining",
+   "n": [
+    "호텔 뷔페",
+    "Hotel buffet"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    500000,
+    900000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠 호텔",
+    "Hoan Kiem hotels"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 호텔 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Hoan Kiem hotels tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1215000,
+   "rip": 1800000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-077",
+   "c": "dining",
+   "n": [
+    "닭 허브찜 2인",
+    "Herbal steamed chicken for two"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    300000,
+    450000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "타이엔",
+    "Tay Ho"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타이엔 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Tay Ho local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 607500,
+   "rip": 900000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-101",
+   "c": "dining",
+   "n": [
+    "일식 스시 세트",
+    "Japanese sushi set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    250000,
+    450000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Hoan Kiem local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 607500,
+   "rip": 900000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-102",
+   "c": "dining",
+   "n": [
+    "한국식 삼겹살 1인",
+    "Korean pork belly, per person"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    300000,
+    450000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "타이엔",
+    "Tay Ho"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타이엔 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Tay Ho local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 607500,
+   "rip": 900000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-128",
+   "c": "dining",
+   "n": [
+    "소고기 스테이크",
+    "Beef steak"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    250000,
+    450000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "타이엔",
+    "Tay Ho"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타이엔 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Tay Ho tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 607500,
+   "rip": 900000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-078",
+   "c": "dining",
+   "n": [
+    "오리구이 반마리",
+    "Roast duck, half"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    250000,
+    400000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Hoan Kiem local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-095",
+   "c": "dining",
+   "n": [
+    "서호 레스토랑 1인",
+    "West Lake restaurant, per person"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    200000,
+    350000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "서호",
+    "West Lake"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "서호 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "West Lake tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-097",
+   "c": "dining",
+   "n": [
+    "브런치 세트",
+    "Brunch set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    200000,
+    350000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "타이엔",
+    "Tay Ho"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타이엔 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Tay Ho price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-098",
+   "c": "dining",
+   "n": [
+    "이탈리안 피자",
+    "Italian pizza"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    200000,
+    300000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Hoan Kiem tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-093",
+   "c": "dining",
+   "n": [
+    "루프탑 칵테일",
+    "Rooftop cocktail"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    150000,
+    250000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Hoan Kiem price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-100",
+   "c": "dining",
+   "n": [
+    "인도 커리 세트",
+    "Indian curry set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150000,
+    250000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Quarter local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-099",
+   "c": "dining",
+   "n": [
+    "버거 세트",
+    "Burger set"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    120000,
+    200000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Hoan Kiem tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 270000,
+   "rip": 400000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-121",
+   "c": "dining",
+   "n": [
+    "구시가지 맥주거리 칵테일",
+    "Beer street cocktail"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    120000,
+    200000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Old Quarter price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 270000,
+   "rip": 400000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-107",
+   "c": "dining",
+   "n": [
+    "맥도날드 하노이 세트",
+    "McDonald's Hanoi set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    100000,
+    150000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "맥도날드",
+    "McDonald's"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "맥도날드 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "McDonald's posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-126",
+   "c": "dining",
+   "n": [
+    "오징어 볶음",
+    "Stir-fried squid"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    90000,
+    150000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Hoan Kiem local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-105",
+   "c": "dining",
+   "n": [
+    "KFC 세트",
+    "KFC set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    90000,
+    140000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "KFC",
+    "KFC"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "KFC 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "KFC posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189000,
+   "rip": 280000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-116",
+   "c": "dining",
+   "n": [
+    "공항 푸드코트",
+    "Airport food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    70000,
+    130000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "노이바이공항",
+    "Noi Bai Airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "노이바이공항 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Noi Bai Airport dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 175500,
+   "rip": 260000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-104",
+   "c": "dining",
+   "n": [
+    "스타벅스 하노이 라떼",
+    "Starbucks Hanoi latte"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    80000,
+    120000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "스타벅스",
+    "Starbucks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스타벅스 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Starbucks posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-106",
+   "c": "dining",
+   "n": [
+    "로테리아 세트",
+    "Lotteria set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    80000,
+    120000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "로테리아",
+    "Lotteria"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로테리아 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Lotteria posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-112",
+   "c": "dining",
+   "n": [
+    "동쑤언 시장 해산물 구이",
+    "Dong Xuan market grilled seafood"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    70000,
+    120000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "동쑤언 시장",
+    "Dong Xuan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "동쑤언 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Dong Xuan Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-114",
+   "c": "dining",
+   "n": [
+    "타이엔 푸드코트",
+    "Tay Ho food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    70000,
+    120000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "로떼 몰",
+    "Lotte Mall"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로떼 몰 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Lotte Mall dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-115",
+   "c": "dining",
+   "n": [
+    "빈컴 푸드코트",
+    "Vincom food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    70000,
+    120000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "빈컴 센터",
+    "Vincom Center"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈컴 센터 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Vincom Center dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-125",
+   "c": "dining",
+   "n": [
+    "해산물 볶음면",
+    "Seafood fried noodles"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    70000,
+    110000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "서호",
+    "West Lake"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "서호 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "West Lake local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 148500,
+   "rip": 220000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-118",
+   "c": "dining",
+   "n": [
+    "호안끼엠 카페 세트",
+    "Hoan Kiem cafe set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    60000,
+    100000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Hoan Kiem price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135000,
+   "rip": 200000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-091",
+   "c": "dining",
+   "n": [
+    "하노이 크래프트 맥주",
+    "Hanoi craft beer"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    60000,
+    90000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "타이엔",
+    "Tay Ho"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타이엔 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Tay Ho price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 121500,
+   "rip": 180000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-117",
+   "c": "dining",
+   "n": [
+    "성 요셉 성당 카페",
+    "St Joseph cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    50000,
+    90000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Hoan Kiem price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121500,
+   "rip": 180000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-124",
+   "c": "dining",
+   "n": [
+    "소고기 볶음밥",
+    "Beef fried rice"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    55000,
+    85000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Quarter local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 114750,
+   "rip": 170000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-059",
+   "c": "dining",
+   "n": [
+    "분탕",
+    "Bun thang"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Hoan Kiem local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-062",
+   "c": "dining",
+   "n": [
+    "미엔보",
+    "Mien bo"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Hoan Kiem local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-075",
+   "c": "dining",
+   "n": [
+    "짜오똠",
+    "Chao tom"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Hoan Kiem local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-056",
+   "c": "dining",
+   "n": [
+    "퍼 짠",
+    "Pho chien"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Hoan Kiem local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-057",
+   "c": "dining",
+   "n": [
+    "퍼 꾸온",
+    "Pho cuon plate"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "타이엔",
+    "Tay Ho"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타이엔 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Tay Ho local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-058",
+   "c": "dining",
+   "n": [
+    "분보 후에 하노이식",
+    "Bun bo Hue, Hanoi style"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Quarter local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-061",
+   "c": "dining",
+   "n": [
+    "분꾸아 하노이",
+    "Bun cua, Hanoi style"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Quarter local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-063",
+   "c": "dining",
+   "n": [
+    "미엔가",
+    "Mien ga"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Quarter local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-103",
+   "c": "dining",
+   "n": [
+    "하이랜드 커피",
+    "Highlands Coffee"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "하이랜드",
+    "Highlands Coffee"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "하이랜드 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Highlands Coffee posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-072",
+   "c": "dining",
+   "n": [
+    "반미 차오",
+    "Banh mi chao"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    45000,
+    65000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Quarter local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 87750,
+   "rip": 130000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-123",
+   "c": "dining",
+   "n": [
+    "닭 샐러드",
+    "Chicken salad"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    45000,
+    65000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Hoan Kiem local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 87750,
+   "rip": 130000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-060",
+   "c": "dining",
+   "n": [
+    "분옥",
+    "Bun oc, snail noodles"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바딘",
+    "Ba Dinh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바딘 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Ba Dinh local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-064",
+   "c": "dining",
+   "n": [
+    "반똠",
+    "Banh tom, shrimp cake"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "서호",
+    "West Lake"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "서호 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "West Lake local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-122",
+   "c": "dining",
+   "n": [
+    "연근 샐러드",
+    "Lotus root salad"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Hoan Kiem local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-071",
+   "c": "dining",
+   "n": [
+    "반미 오뚜이",
+    "Banh mi op la"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    35000,
+    50000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Quarter; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 67500,
+   "rip": 100000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-073",
+   "c": "dining",
+   "n": [
+    "꼼",
+    "Com, green rice"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "빈민 거리",
+    "Hang Ma"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈민 거리 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Hang Ma; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 67500,
+   "rip": 100000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-076",
+   "c": "dining",
+   "n": [
+    "짜오보비엔",
+    "Chao bo vien"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Quarter; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 67500,
+   "rip": 100000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-083",
+   "c": "dining",
+   "n": [
+    "코코넛 아이스크림",
+    "Coconut ice cream"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Hoan Kiem; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 67500,
+   "rip": 100000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-090",
+   "c": "dining",
+   "n": [
+    "타이엔 맥주",
+    "Tay Ho beer"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "타이엔 호수",
+    "Tay Ho lakeside"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타이엔 호수 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Tay Ho lakeside price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 67500,
+   "rip": 100000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-070",
+   "c": "dining",
+   "n": [
+    "반커이",
+    "Banh khuc"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    30000,
+    45000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Quarter; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 60750,
+   "rip": 90000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-084",
+   "c": "dining",
+   "n": [
+    "아보카도 스무디",
+    "Avocado smoothie"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    30000,
+    45000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Old Quarter price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 60750,
+   "rip": 90000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-085",
+   "c": "dining",
+   "n": [
+    "사포체 스무디",
+    "Sapoche smoothie"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    30000,
+    45000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Old Quarter price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 60750,
+   "rip": 90000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-108",
+   "c": "dining",
+   "n": [
+    "동쑤언 시장 국수",
+    "Dong Xuan market noodles"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    30000,
+    45000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "동쑤언 시장",
+    "Dong Xuan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "동쑤언 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Dong Xuan Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 60750,
+   "rip": 90000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-068",
+   "c": "dining",
+   "n": [
+    "반우옷",
+    "Banh uot"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Quarter; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-069",
+   "c": "dining",
+   "n": [
+    "반베오 하노이",
+    "Banh beo, Hanoi style"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Quarter; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-089",
+   "c": "dining",
+   "n": [
+    "쌍화차",
+    "Herbal tonic tea"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Old Quarter price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-111",
+   "c": "dining",
+   "n": [
+    "롱비엔 시장 채소 반찬",
+    "Long Bien market side dish"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "롱비엔 시장",
+    "Long Bien Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "롱비엔 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Long Bien Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-129",
+   "c": "dining",
+   "n": [
+    "반미 트엉",
+    "Banh mi trung"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Quarter; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-065",
+   "c": "dining",
+   "n": [
+    "반조",
+    "Banh gio"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Quarter; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-079",
+   "c": "dining",
+   "n": [
+    "숯불 돼지꼬치",
+    "Grilled pork skewers"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Quarter; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-081",
+   "c": "dining",
+   "n": [
+    "껨 짜늉",
+    "Kem Trang Tien ice cream"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Hoan Kiem; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-086",
+   "c": "dining",
+   "n": [
+    "수박 주스",
+    "Watermelon juice"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Quarter; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-113",
+   "c": "dining",
+   "n": [
+    "호안끼엠 야시장 꼬치",
+    "Hoan Kiem night market skewers"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠 야시장",
+    "Hoan Kiem night market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 야시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Hoan Kiem night market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-120",
+   "c": "dining",
+   "n": [
+    "구시가지 길거리 반미",
+    "Old Quarter street banh mi"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Quarter; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-087",
+   "c": "dining",
+   "n": [
+    "금귤 차",
+    "Kumquat tea"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    20000,
+    30000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Old Quarter price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-109",
+   "c": "dining",
+   "n": [
+    "동쑤언 시장 반미",
+    "Dong Xuan market banh mi"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    20000,
+    30000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "동쑤언 시장",
+    "Dong Xuan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "동쑤언 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Dong Xuan Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-110",
+   "c": "dining",
+   "n": [
+    "항다 시장 반미",
+    "Hang Da market banh mi"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    20000,
+    30000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "항다 시장",
+    "Hang Da Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "항다 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Hang Da Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-066",
+   "c": "dining",
+   "n": [
+    "반바오",
+    "Banh bao"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Quarter; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-067",
+   "c": "dining",
+   "n": [
+    "반쭈이",
+    "Banh troi"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Quarter; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-074",
+   "c": "dining",
+   "n": [
+    "쏘이 싯",
+    "Xoi gac"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Quarter; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-080",
+   "c": "dining",
+   "n": [
+    "쩨 쿠온",
+    "Che cuon"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Quarter; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-082",
+   "c": "dining",
+   "n": [
+    "쩨 보",
+    "Che bo"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Quarter; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-092",
+   "c": "dining",
+   "n": [
+    "바 호이 1잔",
+    "Bia hoi glass"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    10000,
+    20000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Old Quarter price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27000,
+   "rip": 40000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-227",
+   "c": "dining",
+   "n": [
+    "미엔 응아오",
+    "Mien ngao"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    60,
+    90
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Quarter local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-228",
+   "c": "dining",
+   "n": [
+    "분 맘 하노이",
+    "Bun mam, Hanoi style"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Old Quarter local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-226",
+   "c": "dining",
+   "n": [
+    "껌땀 하노이",
+    "Com tam, Hanoi style"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    45,
+    70
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Hoan Kiem local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-229",
+   "c": "dining",
+   "n": [
+    "반바오 찌엔",
+    "Banh bao chien"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Quarter; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 47,
+   "rip": 70,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-230",
+   "c": "dining",
+   "n": [
+    "쏘이 라",
+    "Xoi la"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Old Quarter; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 47,
+   "rip": 70,
+   "fixed": 0
   },
   {
    "id": "han-buncha",
@@ -3366,6 +7110,1374 @@
    "ph": []
   },
   {
+   "id": "hanoi-v9-193",
+   "c": "gift",
+   "n": [
+    "하노이 커피 원두 1kg",
+    "Hanoi coffee beans, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    500000,
+    900000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "호안끼엠 로스터리",
+    "Hoan Kiem roasteries"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 로스터리 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Hoan Kiem roasteries price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1215000,
+   "rip": 1800000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-205",
+   "c": "gift",
+   "n": [
+    "옻칠 그림",
+    "Lacquer painting"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300000,
+    800000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 공예점",
+    "Old Quarter craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 공예점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Old Quarter craft shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1080000,
+   "rip": 1600000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-197",
+   "c": "gift",
+   "n": [
+    "가죽 지갑",
+    "Leather wallet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300000,
+    700000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 가죽점",
+    "Old Quarter leather shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 가죽점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Old Quarter leather shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945000,
+   "rip": 1400000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-210",
+   "c": "gift",
+   "n": [
+    "진주 귀걸이",
+    "Pearl earrings"
+   ],
+   "s": [
+    "1쌍",
+    "a pair"
+   ],
+   "f": [
+    250000,
+    600000
+   ],
+   "tg": [
+    "1쌍",
+    "a pair"
+   ],
+   "tp": [
+    "하노이 진주점",
+    "Hanoi pearl shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "하노이 진주점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Hanoi pearl shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 810000,
+   "rip": 1200000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-188",
+   "c": "gift",
+   "n": [
+    "반푹 실크 넥타이",
+    "Van Phuc silk tie"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200000,
+    450000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "반푹 마을",
+    "Van Phuc village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "반푹 마을 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Van Phuc village price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 607500,
+   "rip": 900000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-211",
+   "c": "gift",
+   "n": [
+    "실크 쿠션",
+    "Silk cushion cover"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200000,
+    450000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "반푹 마을",
+    "Van Phuc village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "반푹 마을 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Van Phuc village shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 607500,
+   "rip": 900000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-212",
+   "c": "gift",
+   "n": [
+    "녹차 선물세트",
+    "Green tea gift set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    200000,
+    450000
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "타이엔 찻집",
+    "Tay Ho tea shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타이엔 찻집 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Tay Ho tea shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 607500,
+   "rip": 900000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-187",
+   "c": "gift",
+   "n": [
+    "바뜨랑 도자기 그릇",
+    "Bat Trang ceramic bowl"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150000,
+    400000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바뜨랑 마을·구시가지",
+    "Bat Trang / Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바뜨랑 마을·구시가지 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Bat Trang / Old Quarter shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-194",
+   "c": "gift",
+   "n": [
+    "베트남 전통 인형",
+    "Vietnamese traditional doll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150000,
+    400000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 기념품점",
+    "Old Quarter souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기념품점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Old Quarter souvenir shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-201",
+   "c": "gift",
+   "n": [
+    "커피컵 세트",
+    "Coffee cup set, 2"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    200000,
+    400000
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "구시가지 카페용품점",
+    "Old Quarter coffee shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 카페용품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Old Quarter coffee shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-218",
+   "c": "gift",
+   "n": [
+    "베트남 전통 악기",
+    "Traditional instrument"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200000,
+    400000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 공예점",
+    "Old Quarter craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 공예점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Old Quarter craft shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-195",
+   "c": "gift",
+   "n": [
+    "목각 코끼리",
+    "Carved wooden elephant"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150000,
+    350000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 공예점",
+    "Old Quarter craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 공예점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Old Quarter craft shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-215",
+   "c": "gift",
+   "n": [
+    "칠기 쟁반 소형",
+    "Small lacquer tray"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150000,
+    350000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 공예점",
+    "Old Quarter craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 공예점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Old Quarter craft shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-204",
+   "c": "gift",
+   "n": [
+    "등불 1개",
+    "Decorative lantern"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150000,
+    300000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Quarter shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Old Quarter shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-207",
+   "c": "gift",
+   "n": [
+    "차 세트",
+    "Vietnamese tea set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    150000,
+    300000
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "구시가지 찻집",
+    "Old Quarter tea shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 찻집 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Old Quarter tea shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-199",
+   "c": "gift",
+   "n": [
+    "하노이 티셔츠",
+    "Hanoi T-shirt"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    120000,
+    250000
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Old Quarter shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-206",
+   "c": "gift",
+   "n": [
+    "나무 그릇",
+    "Wooden bowl"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    100000,
+    250000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "시장 상점",
+    "market shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "market shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-217",
+   "c": "gift",
+   "n": [
+    "라탄 트레이",
+    "Rattan tray"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    120000,
+    250000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "시장 상점",
+    "market shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "market shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-190",
+   "c": "gift",
+   "n": [
+    "꼼 선물팩",
+    "Green rice gift pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    100000,
+    220000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "빈민 거리",
+    "Hang Ma"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈민 거리 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Hang Ma price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 297000,
+   "rip": 440000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-198",
+   "c": "gift",
+   "n": [
+    "모자 1개",
+    "Sun hat"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    100000,
+    200000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "시장 상점",
+    "market shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "market shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 270000,
+   "rip": 400000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-208",
+   "c": "gift",
+   "n": [
+    "초콜릿 1상자",
+    "Vietnamese chocolate box"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    100000,
+    200000
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "편의점·공항",
+    "stores / airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·공항 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "stores / airport price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 270000,
+   "rip": 400000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-192",
+   "c": "gift",
+   "n": [
+    "반꼼",
+    "Banh com"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    80000,
+    160000
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "구시가지 제과점",
+    "Old Quarter sweet shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 제과점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Old Quarter sweet shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 216000,
+   "rip": 320000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-202",
+   "c": "gift",
+   "n": [
+    "수제 비누 3개",
+    "Handmade soap, 3"
+   ],
+   "s": [
+    "3개",
+    "3 bars"
+   ],
+   "f": [
+    80000,
+    150000
+   ],
+   "tg": [
+    "3개",
+    "3 bars"
+   ],
+   "tp": [
+    "구시가지 공예점",
+    "Old Quarter craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 공예점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Old Quarter craft shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-209",
+   "c": "gift",
+   "n": [
+    "논라 미니어처",
+    "Miniature non la hat"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    80000,
+    150000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 기념품점",
+    "Old Quarter souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Old Quarter souvenir shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-213",
+   "c": "gift",
+   "n": [
+    "연꽃 씨앗 1팩",
+    "Lotus seeds"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    80000,
+    150000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "동쑤언 시장",
+    "Dong Xuan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "동쑤언 시장 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Dong Xuan Market shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-191",
+   "c": "gift",
+   "n": [
+    "쩨람",
+    "Che lam cake"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    60000,
+    120000
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "구시가지 제과점",
+    "Old Quarter sweet shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 제과점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Old Quarter sweet shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-196",
+   "c": "gift",
+   "n": [
+    "자수 손수건",
+    "Embroidered handkerchief"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    60000,
+    120000
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Quarter shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Old Quarter shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-203",
+   "c": "gift",
+   "n": [
+    "나무 도장",
+    "Wooden seal"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60000,
+    120000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Quarter shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Old Quarter shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-216",
+   "c": "gift",
+   "n": [
+    "대나무 컵 2개",
+    "Bamboo cups, 2"
+   ],
+   "s": [
+    "2개",
+    "2 pcs"
+   ],
+   "f": [
+    60000,
+    120000
+   ],
+   "tg": [
+    "2개",
+    "2 pcs"
+   ],
+   "tp": [
+    "시장 상점",
+    "market shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "market shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-200",
+   "c": "gift",
+   "n": [
+    "열쇠고리 3개",
+    "Keychains, 3"
+   ],
+   "s": [
+    "3개",
+    "3 pcs"
+   ],
+   "f": [
+    30000,
+    60000
+   ],
+   "tg": [
+    "3개",
+    "3 pcs"
+   ],
+   "tp": [
+    "시장 상점",
+    "market shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "market shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-214",
+   "c": "gift",
+   "n": [
+    "베트남 빈티지 엽서",
+    "Vintage postcards, 5"
+   ],
+   "s": [
+    "5장",
+    "5 sheets"
+   ],
+   "f": [
+    25000,
+    60000
+   ],
+   "tg": [
+    "5장",
+    "5 sheets"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Quarter shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Old Quarter shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-240",
+   "c": "gift",
+   "n": [
+    "하노이 진주 목걸이",
+    "Hanoi pearl necklace"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    400,
+    900
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "호안끼엠 진주점",
+    "Hoan Kiem pearl shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호안끼엠 진주점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Hoan Kiem pearl shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-241",
+   "c": "gift",
+   "n": [
+    "하노이 실크 넥타이",
+    "Hanoi silk tie"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    450
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "반푹 마을",
+    "Van Phuc village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "반푹 마을 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Van Phuc village price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-245",
+   "c": "gift",
+   "n": [
+    "등불 2개 세트",
+    "Lanterns, 2"
+   ],
+   "s": [
+    "2개",
+    "2 pcs"
+   ],
+   "f": [
+    250,
+    450
+   ],
+   "tg": [
+    "2개",
+    "2 pcs"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Quarter shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Old Quarter shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-246",
+   "c": "gift",
+   "n": [
+    "하노이 목각 상자",
+    "Carved wooden box"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    350
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 공예점",
+    "Old Quarter craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 공예점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Old Quarter craft shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-242",
+   "c": "gift",
+   "n": [
+    "하노이 비치 타월",
+    "Beach towel"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Quarter shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Old Quarter shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-243",
+   "c": "gift",
+   "n": [
+    "하노이 도자기 다관",
+    "Ceramic teapot"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "구시가지 찻집",
+    "Old Quarter tea shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 찻집 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Old Quarter tea shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-244",
+   "c": "gift",
+   "n": [
+    "하노이 향수 오일 10ml",
+    "Perfume oil, 10 ml"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    100,
+    250
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "구시가지 상점",
+    "Old Quarter shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "구시가지 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Old Quarter shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
    "id": "hanoi-c044",
    "c": "gift",
    "ic": "gift",
@@ -4400,6 +9512,1446 @@
    "ph": []
   },
   {
+   "id": "hanoi-v9-031",
+   "c": "ticket",
+   "n": [
+    "사파 2박 3일",
+    "Sapa three-day tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    2500000,
+    4000000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지 픽업",
+    "Old Quarter pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2박 2,500,000동부터, 기차 포함. 트레킹 가이드 팁은 별도입니다.",
+    "Posted gate price at Old Quarter pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 5400000,
+   "rip": 8000000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-030",
+   "c": "ticket",
+   "n": [
+    "깟바 1박 2일",
+    "Cat Ba two-day tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1500000,
+    2200000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지 픽업",
+    "Old Quarter pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1박 1,500,000동부터, 숙소·식사 포함. 여름 성수기는 500,000동 오릅니다.",
+    "Posted gate price at Old Quarter pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2970000,
+   "rip": 4400000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-032",
+   "c": "ticket",
+   "n": [
+    "마이쩌우 1일",
+    "Mai Chau day trip"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1200000,
+    1800000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지 픽업",
+    "Old Quarter pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 1,200,000동, 자전거·점심 포함. 시내에서 3시간입니다.",
+    "Posted gate price at Old Quarter pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2430000,
+   "rip": 3600000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-023",
+   "c": "ticket",
+   "n": [
+    "오페라하우스 공연",
+    "Hanoi Opera House show"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500000,
+    1200000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "500,000동부터, 발코니석 1,200,000동. 공연은 20시에 시작합니다.",
+    "Posted gate price at Hoan Kiem; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1620000,
+   "rip": 2400000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-043",
+   "c": "ticket",
+   "n": [
+    "아오자이 사진 촬영",
+    "Ao dai photo shoot"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    700000,
+    1200000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠 호수",
+    "Hoan Kiem Lake"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 700,000동부터, 의상 포함. 이른 아침이 사람이 적습니다.",
+    "Posted gate price at Hoan Kiem Lake; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1620000,
+   "rip": 2400000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-029",
+   "c": "ticket",
+   "n": [
+    "향 사원 1일 투어",
+    "Perfume Pagoda day tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    700000,
+    1000000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "미딘 픽업",
+    "My Dinh pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 700,000동, 보트·점심 포함. 2~4월 축제 기간은 2배입니다.",
+    "Posted gate price at My Dinh pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1350000,
+   "rip": 2000000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-040",
+   "c": "ticket",
+   "n": [
+    "사진 투어",
+    "Photo walk"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500000,
+    800000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 500,000동, 보정본 20장. 골목 촬영은 허락을 받아야 합니다.",
+    "Posted gate price at Old Quarter; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1080000,
+   "rip": 1600000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-041",
+   "c": "ticket",
+   "n": [
+    "오토바이 투어",
+    "Motorbike city tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500000,
+    800000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지 픽업",
+    "Old Quarter pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "4시간 500,000동, 기사·헬멧 포함. 음식값은 별도입니다.",
+    "Posted gate price at Old Quarter pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1080000,
+   "rip": 1600000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-026",
+   "c": "ticket",
+   "n": [
+    "바뜨랑 도자기 워크숍",
+    "Bat Trang pottery workshop"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    400000,
+    700000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바뜨랑 마을",
+    "Bat Trang village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 400,000동, 소성비 포함. 완성품은 일주일 뒤 택배입니다.",
+    "Posted gate price at Bat Trang village; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 945000,
+   "rip": 1400000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-035",
+   "c": "ticket",
+   "n": [
+    "타이 마사지 90분",
+    "Thai massage, 90 min"
+   ],
+   "s": [
+    "90분",
+    "90 min"
+   ],
+   "f": [
+    400000,
+    600000
+   ],
+   "tg": [
+    "90분",
+    "90 min"
+   ],
+   "tp": [
+    "호안끼엠·바딘",
+    "Hoan Kiem / Ba Dinh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90분 400,000동부터, 오일 포함. 예약이 필요한 곳이 많습니다.",
+    "Posted gate price at Hoan Kiem / Ba Dinh; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 810000,
+   "rip": 1200000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-039",
+   "c": "ticket",
+   "n": [
+    "커피 로스팅 워크숍",
+    "Coffee roasting workshop"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    400000,
+    600000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 400,000동, 원두 250g 포함. 영어 진행은 600,000동입니다.",
+    "Posted gate price at Hoan Kiem; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 810000,
+   "rip": 1200000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-055",
+   "c": "ticket",
+   "n": [
+    "공항 라운지",
+    "Airport lounge"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    400000,
+    600000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "노이바이 국제선",
+    "Noi Bai international"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "400,000~600,000동, 3시간. 카드 무료 라운지를 먼저 확인하세요.",
+    "Posted gate price at Noi Bai international; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 810000,
+   "rip": 1200000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-028",
+   "c": "ticket",
+   "n": [
+    "동호 그림 워크숍",
+    "Dong Ho painting workshop"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300000,
+    500000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "동호 마을",
+    "Dong Ho village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 300,000동, 인쇄 체험 포함. 주말은 예약이 필요합니다.",
+    "Posted gate price at Dong Ho village; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 675000,
+   "rip": 1000000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-038",
+   "c": "ticket",
+   "n": [
+    "사우나·스팀 1회",
+    "Sauna and steam session"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    250000,
+    400000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바딘·서호",
+    "Ba Dinh / West Lake"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 250,000동, 수건 포함. 남녀 시간대가 나뉘는 곳이 있습니다.",
+    "Posted gate price at Ba Dinh / West Lake; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-042",
+   "c": "ticket",
+   "n": [
+    "아오자이 대여 2시간",
+    "Ao dai rental, 2 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    250000,
+    400000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 250,000동부터, 헤어 별도. 세탁비 50,000동이 붙습니다.",
+    "Posted gate price at Hoan Kiem; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-027",
+   "c": "ticket",
+   "n": [
+    "반푹 실크 투어",
+    "Van Phuc silk village tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200000,
+    350000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "반푹 마을",
+    "Van Phuc village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 200,000동, 직조 체험 포함. 시내에서 40분입니다.",
+    "Posted gate price at Van Phuc village; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-036",
+   "c": "ticket",
+   "n": [
+    "네일 1회",
+    "Manicure"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200000,
+    300000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "200,000동부터, 젤은 300,000동입니다.",
+    "Posted gate price at Old Quarter; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-048",
+   "c": "ticket",
+   "n": [
+    "인형극 백스테이지 투어",
+    "Water puppet backstage tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200000,
+    300000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠 극장",
+    "Hoan Kiem theatre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 200,000동, 인형 조작 시연 포함. 공연 티켓과 별도입니다.",
+    "Posted gate price at Hoan Kiem theatre; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-050",
+   "c": "ticket",
+   "n": [
+    "복싱 클래스 1회",
+    "Boxing class, drop-in"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200000,
+    300000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바딘",
+    "Ba Dinh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 200,000동, 글러브 포함. 5회권이 800,000동입니다.",
+    "Posted gate price at Ba Dinh; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-047",
+   "c": "ticket",
+   "n": [
+    "재즈바 커버",
+    "Jazz bar cover"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    150000,
+    250000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "커버 150,000동, 음료 별도. 21시 이후 자리가 없습니다.",
+    "Posted gate price at Hoan Kiem; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-049",
+   "c": "ticket",
+   "n": [
+    "요가 클래스 1회",
+    "Yoga class, drop-in"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    150000,
+    250000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "타이엔",
+    "Tay Ho"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 150,000동, 매트 대여 무료. 아침 6시 수업이 많습니다.",
+    "Posted gate price at Tay Ho; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-046",
+   "c": "ticket",
+   "n": [
+    "클럽 입장",
+    "Club entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100000,
+    200000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지·타이엔",
+    "Old Quarter / Tay Ho"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "입장 100,000동, 테이블 미니멈 500,000동 별도입니다.",
+    "Posted gate price at Old Quarter / Tay Ho; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 270000,
+   "rip": 400000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-037",
+   "c": "ticket",
+   "n": [
+    "이발·면도",
+    "Haircut and shave"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100000,
+    180000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "구시가지",
+    "Old Quarter"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100,000~180,000동, 40분. 예약 없이 들어갑니다.",
+    "Posted gate price at Old Quarter; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 243000,
+   "rip": 360000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-025",
+   "c": "ticket",
+   "n": [
+    "자전거 서호 한 바퀴",
+    "West Lake bicycle loop"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    100000,
+    150000
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "서호",
+    "West Lake"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 100,000동, 헬멧 포함. 한 바퀴 15km입니다.",
+    "Posted gate price at West Lake; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-044",
+   "c": "ticket",
+   "n": [
+    "영화관 1회",
+    "Cinema ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    80000,
+    120000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "시내 쇼핑몰",
+    "city malls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2D 80,000동, 3D 120,000동. 평일 낮이 30% 쌉니다.",
+    "Posted gate price at city malls; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-045",
+   "c": "ticket",
+   "n": [
+    "볼링 1게임",
+    "Bowling, one game"
+   ],
+   "s": [
+    "1게임",
+    "one game"
+   ],
+   "f": [
+    60000,
+    100000
+   ],
+   "tg": [
+    "1게임",
+    "one game"
+   ],
+   "tp": [
+    "시내 쇼핑몰",
+    "city malls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1게임 60,000동, 신발 20,000동입니다.",
+    "Posted gate price at city malls; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 135000,
+   "rip": 200000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-054",
+   "c": "ticket",
+   "n": [
+    "짐 보관 1일",
+    "Luggage storage, 1 day"
+   ],
+   "s": [
+    "1개",
+    "per bag"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "tg": [
+    "1개",
+    "per bag"
+   ],
+   "tp": [
+    "구시가지 여행사",
+    "Old Quarter travel desks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1개 40,000동, 24시간. 호텔 프런트는 보통 무료입니다.",
+    "Posted gate price at Old Quarter travel desks; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-020",
+   "c": "ticket",
+   "n": [
+    "베트남 역사 박물관",
+    "Museum of History"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40000,
+    40000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40,000동, 오페라하우스 옆입니다.",
+    "Posted gate price at Hoan Kiem; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 1
+  },
+  {
+   "id": "hanoi-v9-021",
+   "c": "ticket",
+   "n": [
+    "혁명 박물관",
+    "Museum of the Revolution"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40000,
+    40000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40,000동, 1시간. 사진 촬영은 무료입니다.",
+    "Posted gate price at Hoan Kiem; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 1
+  },
+  {
+   "id": "hanoi-v9-017",
+   "c": "ticket",
+   "n": [
+    "탕롱 황성",
+    "Thang Long Imperial Citadel"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30000,
+    30000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바딘",
+    "Ba Dinh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30,000동, 2시간. 유네스코 등재 구역이 넓어 그늘이 적습니다.",
+    "Posted gate price at Ba Dinh; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 1
+  },
+  {
+   "id": "hanoi-v9-018",
+   "c": "ticket",
+   "n": [
+    "베트남 여성 박물관",
+    "Vietnamese Women's Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30000,
+    30000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30,000동, 영어 안내가 잘 되어 있습니다.",
+    "Posted gate price at Hoan Kiem; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 1
+  },
+  {
+   "id": "hanoi-v9-019",
+   "c": "ticket",
+   "n": [
+    "베트남 미술관",
+    "Fine Arts Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30000,
+    30000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바딘",
+    "Ba Dinh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30,000동, 1시간 반. 2층 민화 전시가 좋습니다.",
+    "Posted gate price at Ba Dinh; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 1
+  },
+  {
+   "id": "hanoi-v9-022",
+   "c": "ticket",
+   "n": [
+    "응옥선 사원",
+    "Ngoc Son Temple"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30000,
+    30000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠 호수",
+    "Hoan Kiem Lake"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30,000동, 붉은 다리를 건너 들어갑니다.",
+    "Posted gate price at Hoan Kiem Lake; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 1
+  },
+  {
+   "id": "hanoi-v9-051",
+   "c": "ticket",
+   "n": [
+    "쩐꾸옥 사원",
+    "Tran Quoc Pagoda"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    10000,
+    20000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "서호",
+    "West Lake"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "입장 무료, 향 10,000동. 복장 규정이 있습니다.",
+    "Posted gate price at West Lake; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 27000,
+   "rip": 40000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-052",
+   "c": "ticket",
+   "n": [
+    "성 요셉 성당 방문",
+    "St Joseph's Cathedral visit"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    10000,
+    20000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠",
+    "Hoan Kiem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "입장 무료, 관광객 기부 10,000동. 미사 시간에는 관람이 제한됩니다.",
+    "Posted gate price at Hoan Kiem; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 27000,
+   "rip": 40000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-053",
+   "c": "ticket",
+   "n": [
+    "꽌타인 사원",
+    "Quan Thanh temple"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    10000,
+    20000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바딘",
+    "Ba Dinh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10,000~20,000동, 30분. 서호 북쪽 끝에 있습니다.",
+    "Posted gate price at Ba Dinh; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 27000,
+   "rip": 40000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-223",
+   "c": "ticket",
+   "n": [
+    "하노이 사진 촬영 1시간",
+    "Hanoi photo shoot, 1 hour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    700,
+    1200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호안끼엠 호수",
+    "Hoan Kiem Lake"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 700,000동, 원본 30장. 이른 아침이 한산합니다.",
+    "Posted gate price at Hoan Kiem Lake; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-222",
+   "c": "ticket",
+   "n": [
+    "하노이 스파 90분",
+    "Hanoi spa, 90 min"
+   ],
+   "s": [
+    "90분",
+    "90 min"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "90분",
+    "90 min"
+   ],
+   "tp": [
+    "호안끼엠·타이엔",
+    "Hoan Kiem / Tay Ho"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90분 500,000동, 오일·사우나 포함. 예약이 필요합니다.",
+    "Posted gate price at Hoan Kiem / Tay Ho; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-225",
+   "c": "ticket",
+   "n": [
+    "하노이 자전거 반나절",
+    "Hanoi half-day bike tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    400,
+    600
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "타이엔",
+    "Tay Ho"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "반나절 400,000동, 자전거 포함. 서호 한 바퀴가 15km입니다.",
+    "Posted gate price at Tay Ho; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-221",
+   "c": "ticket",
+   "n": [
+    "하노이 워터파크 1일",
+    "Hanoi water park day pass"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "타이엔",
+    "Tay Ho"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "250,000동, 슬라이드 포함. 5~9월만 운영합니다.",
+    "Posted gate price at Tay Ho; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
    "id": "hanoi-c070",
    "c": "ticket",
    "ic": "boat",
@@ -4940,6 +11492,1662 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "hanoi-v9-155",
+   "c": "mart",
+   "n": [
+    "위스키 700ml",
+    "Whisky, 700 ml"
+   ],
+   "s": [
+    "700ml",
+    "700 ml"
+   ],
+   "f": [
+    700000,
+    1200000
+   ],
+   "tg": [
+    "700ml",
+    "700 ml"
+   ],
+   "tp": [
+    "빅C·면세점",
+    "Big C / duty-free"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빅C·면세점 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Big C / duty-free shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 1620000,
+   "rip": 2400000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-156",
+   "c": "mart",
+   "n": [
+    "럼 700ml",
+    "Rum, 700 ml"
+   ],
+   "s": [
+    "700ml",
+    "700 ml"
+   ],
+   "f": [
+    300000,
+    500000
+   ],
+   "tg": [
+    "700ml",
+    "700 ml"
+   ],
+   "tp": [
+    "빅C",
+    "Big C"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빅C 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Big C shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 675000,
+   "rip": 1000000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-162",
+   "c": "mart",
+   "n": [
+    "보조배터리 1개",
+    "Power bank"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200000,
+    400000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가",
+    "electronics arcade"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "electronics arcade price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-154",
+   "c": "mart",
+   "n": [
+    "트럭 맥주 6병",
+    "Truc Bach beer, 6 bottles"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    170000,
+    230000
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "빈마트·빅C",
+    "VinMart / Big C"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트·빅C 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "VinMart / Big C price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 310500,
+   "rip": 460000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-153",
+   "c": "mart",
+   "n": [
+    "하노이 맥주 6병",
+    "Hanoi beer, 6 bottles"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    160000,
+    220000
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "빈마트·빅C",
+    "VinMart / Big C"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트·빅C 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "VinMart / Big C shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 297000,
+   "rip": 440000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-163",
+   "c": "mart",
+   "n": [
+    "슬리퍼 1켤레",
+    "Flip-flops"
+   ],
+   "s": [
+    "1켤레",
+    "a pair"
+   ],
+   "f": [
+    80000,
+    150000
+   ],
+   "tg": [
+    "1켤레",
+    "a pair"
+   ],
+   "tp": [
+    "마트·시장",
+    "supermarket / market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·시장 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket / market price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-164",
+   "c": "mart",
+   "n": [
+    "벌레 퇴치 스프레이",
+    "Insect repellent spray"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    80000,
+    150000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "약국·빈마트",
+    "pharmacy / VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "약국·빈마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "pharmacy / VinMart shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-159",
+   "c": "mart",
+   "n": [
+    "샴푸 500ml",
+    "Shampoo, 500 ml"
+   ],
+   "s": [
+    "500ml",
+    "500 ml"
+   ],
+   "f": [
+    60000,
+    120000
+   ],
+   "tg": [
+    "500ml",
+    "500 ml"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "VinMart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-161",
+   "c": "mart",
+   "n": [
+    "방수팩 1개",
+    "Waterproof phone pouch"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60000,
+    120000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점·마트",
+    "convenience store / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "convenience store / supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-149",
+   "c": "mart",
+   "n": [
+    "커피 분말 1팩",
+    "Ground coffee, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    60000,
+    100000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "VinMart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135000,
+   "rip": 200000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-181",
+   "c": "mart",
+   "n": [
+    "커피 믹스 20개",
+    "Instant coffee mix, 20"
+   ],
+   "s": [
+    "20개",
+    "20 sticks"
+   ],
+   "f": [
+    60000,
+    100000
+   ],
+   "tg": [
+    "20개",
+    "20 sticks"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "VinMart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135000,
+   "rip": 200000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-183",
+   "c": "mart",
+   "n": [
+    "수건 1장",
+    "Towel"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    50000,
+    100000
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "VinMart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135000,
+   "rip": 200000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-160",
+   "c": "mart",
+   "n": [
+    "우비 1개",
+    "Rain poncho"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    50000,
+    90000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점",
+    "convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "convenience store price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 121500,
+   "rip": 180000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-177",
+   "c": "mart",
+   "n": [
+    "견과류 200g",
+    "Mixed nuts, 200 g"
+   ],
+   "s": [
+    "200g",
+    "200 g"
+   ],
+   "f": [
+    50000,
+    90000
+   ],
+   "tg": [
+    "200g",
+    "200 g"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "VinMart price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 121500,
+   "rip": 180000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-172",
+   "c": "mart",
+   "n": [
+    "스팸 1캔",
+    "Spam, one can"
+   ],
+   "s": [
+    "1캔",
+    "per can"
+   ],
+   "f": [
+    55000,
+    85000
+   ],
+   "tg": [
+    "1캔",
+    "per can"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "VinMart price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 114750,
+   "rip": 170000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-174",
+   "c": "mart",
+   "n": [
+    "냉동 만두 1팩",
+    "Frozen dumplings"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    45000,
+    80000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "VinMart shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-182",
+   "c": "mart",
+   "n": [
+    "면도기 1개",
+    "Razor"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    40000,
+    80000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점·약국",
+    "convenience store / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·약국 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "convenience store / pharmacy price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-145",
+   "c": "mart",
+   "n": [
+    "분보후에 컵라면 5입",
+    "Bun bo Hue cup noodles, 5"
+   ],
+   "s": [
+    "5입",
+    "5 packs"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "tg": [
+    "5입",
+    "5 packs"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "VinMart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-147",
+   "c": "mart",
+   "n": [
+    "피시소스 500ml",
+    "Fish sauce, 500 ml"
+   ],
+   "s": [
+    "500ml",
+    "500 ml"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "tg": [
+    "500ml",
+    "500 ml"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "VinMart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-173",
+   "c": "mart",
+   "n": [
+    "참치캔 3개",
+    "Tuna cans, 3"
+   ],
+   "s": [
+    "3개",
+    "3 cans"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "3개",
+    "3 cans"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "VinMart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-175",
+   "c": "mart",
+   "n": [
+    "닭가슴살 1팩",
+    "Chicken breast, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "VinMart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-176",
+   "c": "mart",
+   "n": [
+    "샐러드 1팩",
+    "Prepared salad"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    40000,
+    65000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "빈마트·편의점",
+    "VinMart / convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트·편의점 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "VinMart / convenience store shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 87750,
+   "rip": 130000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-144",
+   "c": "mart",
+   "n": [
+    "인스턴트 쌀국수 5입",
+    "Instant pho, 5 packs"
+   ],
+   "s": [
+    "5입",
+    "5 packs"
+   ],
+   "f": [
+    35000,
+    60000
+   ],
+   "tg": [
+    "5입",
+    "5 packs"
+   ],
+   "tp": [
+    "빈마트·코업마트",
+    "VinMart / Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트·코업마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "VinMart / Co.opmart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-158",
+   "c": "mart",
+   "n": [
+    "비누 3개",
+    "Soap, 3 bars"
+   ],
+   "s": [
+    "3개",
+    "3 bars"
+   ],
+   "f": [
+    30000,
+    60000
+   ],
+   "tg": [
+    "3개",
+    "3 bars"
+   ],
+   "tp": [
+    "편의점·약국",
+    "convenience store / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·약국 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "convenience store / pharmacy price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-171",
+   "c": "mart",
+   "n": [
+    "소시지 1팩",
+    "Sausages, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    30000,
+    55000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "VinMart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74250,
+   "rip": 110000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-179",
+   "c": "mart",
+   "n": [
+    "어묵 1팩",
+    "Fish cake, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    30000,
+    55000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "VinMart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74250,
+   "rip": 110000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-157",
+   "c": "mart",
+   "n": [
+    "치약 1개",
+    "Toothpaste"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    25000,
+    45000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점·약국",
+    "convenience store / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·약국 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "convenience store / pharmacy shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60750,
+   "rip": 90000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-178",
+   "c": "mart",
+   "n": [
+    "김 1팩",
+    "Roasted seaweed pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    25000,
+    45000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "VinMart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60750,
+   "rip": 90000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-148",
+   "c": "mart",
+   "n": [
+    "연유 1캔",
+    "Condensed milk, one can"
+   ],
+   "s": [
+    "1캔",
+    "per can"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1캔",
+    "per can"
+   ],
+   "tp": [
+    "빈마트·편의점",
+    "VinMart / convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트·편의점 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "VinMart / convenience store price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-165",
+   "c": "mart",
+   "n": [
+    "요구르트 4입",
+    "Yoghurt, 4-pack"
+   ],
+   "s": [
+    "4입",
+    "4 packs"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "4입",
+    "4 packs"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "VinMart price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-166",
+   "c": "mart",
+   "n": [
+    "아이스크림 1개",
+    "Ice cream, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    20000,
+    40000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점",
+    "convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "convenience store price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-150",
+   "c": "mart",
+   "n": [
+    "코코넛 밀크 1캔",
+    "Coconut milk, one can"
+   ],
+   "s": [
+    "1캔",
+    "per can"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1캔",
+    "per can"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "VinMart shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-167",
+   "c": "mart",
+   "n": [
+    "과자 1봉",
+    "Snack bag"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    15000,
+    30000
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "편의점",
+    "convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "convenience store shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-152",
+   "c": "mart",
+   "n": [
+    "콜라 1.5L",
+    "Cola, 1.5 L"
+   ],
+   "s": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "tp": [
+    "편의점·마트",
+    "convenience store / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "convenience store / supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-169",
+   "c": "mart",
+   "n": [
+    "즉석죽 1컵",
+    "Instant congee cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "편의점",
+    "convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "convenience store price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-180",
+   "c": "mart",
+   "n": [
+    "즉석 쌀밥 1팩",
+    "Instant rice pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "빈마트·편의점",
+    "VinMart / convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트·편의점 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "VinMart / convenience store price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-170",
+   "c": "mart",
+   "n": [
+    "두유 1팩",
+    "Soy milk"
+   ],
+   "s": [
+    "1팩",
+    "per pack"
+   ],
+   "f": [
+    12000,
+    20000
+   ],
+   "tg": [
+    "1팩",
+    "per pack"
+   ],
+   "tp": [
+    "편의점·마트",
+    "convenience store / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "convenience store / supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 27000,
+   "rip": 40000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-168",
+   "c": "mart",
+   "n": [
+    "컵라면 1개",
+    "Cup noodles"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    10000,
+    18000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점",
+    "convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "convenience store shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 24300,
+   "rip": 36000,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-236",
+   "c": "mart",
+   "n": [
+    "계란 트레이 30알",
+    "Egg tray, 30"
+   ],
+   "s": [
+    "30알",
+    "30 eggs"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "30알",
+    "30 eggs"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "VinMart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 176,
+   "rip": 260,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-233",
+   "c": "mart",
+   "n": [
+    "하노이 커피 3in1 20봉",
+    "3-in-1 coffee, 20 sachets"
+   ],
+   "s": [
+    "20봉",
+    "20 sachets"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "20봉",
+    "20 sachets"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "VinMart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-231",
+   "c": "mart",
+   "n": [
+    "하노이 라면 5입",
+    "Hanoi instant noodles, 5"
+   ],
+   "s": [
+    "5입",
+    "5 packs"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "5입",
+    "5 packs"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "VinMart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 68,
+   "rip": 100,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-234",
+   "c": "mart",
+   "n": [
+    "하노이 생수 6병",
+    "Water six-pack"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "VinMart shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 68,
+   "rip": 100,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-235",
+   "c": "mart",
+   "n": [
+    "하노이 요구르트 6입",
+    "Yoghurt, 6-pack"
+   ],
+   "s": [
+    "6입",
+    "6 packs"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "6입",
+    "6 packs"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "VinMart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 68,
+   "rip": 100,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-232",
+   "c": "mart",
+   "n": [
+    "하노이 고추소스 1병",
+    "Chili sauce, 1 bottle"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "빈마트",
+    "VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "VinMart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54,
+   "rip": 80,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-237",
+   "c": "mart",
+   "n": [
+    "라임 500g",
+    "Limes, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "동쑤언 시장",
+    "Dong Xuan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "동쑤언 시장 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Dong Xuan Market shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47,
+   "rip": 70,
+   "fixed": 0
+  },
+  {
+   "id": "hanoi-v9-238",
+   "c": "mart",
+   "n": [
+    "고추 200g",
+    "Chillies, 200 g"
+   ],
+   "s": [
+    "200g",
+    "200 g"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "200g",
+    "200 g"
+   ],
+   "tp": [
+    "동쑤언 시장",
+    "Dong Xuan Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "동쑤언 시장 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Dong Xuan Market price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40,
+   "rip": 60,
+   "fixed": 0
   },
   {
    "id": "hanoi-m26",

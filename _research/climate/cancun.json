@@ -1,0 +1,97 @@
+{
+ "slug": "cancun",
+ "name": [
+  "칸쿤",
+  "Cancún"
+ ],
+ "tz": "America/Cancun",
+ "lat": 21.1619,
+ "lng": -86.8515,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 26.1,
+   "lo": 21.6,
+   "rain_mm": 73,
+   "rain_days": 13.1
+  },
+  {
+   "m": 2,
+   "hi": 26.7,
+   "lo": 22.3,
+   "rain_mm": 49,
+   "rain_days": 10.3
+  },
+  {
+   "m": 3,
+   "hi": 27.9,
+   "lo": 23.3,
+   "rain_mm": 36,
+   "rain_days": 9.1
+  },
+  {
+   "m": 4,
+   "hi": 29.3,
+   "lo": 24.2,
+   "rain_mm": 39,
+   "rain_days": 7.3
+  },
+  {
+   "m": 5,
+   "hi": 30.1,
+   "lo": 25.1,
+   "rain_mm": 81,
+   "rain_days": 13.8
+  },
+  {
+   "m": 6,
+   "hi": 29.9,
+   "lo": 25.4,
+   "rain_mm": 200,
+   "rain_days": 18.3
+  },
+  {
+   "m": 7,
+   "hi": 30.9,
+   "lo": 25.9,
+   "rain_mm": 85,
+   "rain_days": 15.2
+  },
+  {
+   "m": 8,
+   "hi": 31.0,
+   "lo": 25.9,
+   "rain_mm": 128,
+   "rain_days": 19.6
+  },
+  {
+   "m": 9,
+   "hi": 30.4,
+   "lo": 25.4,
+   "rain_mm": 185,
+   "rain_days": 22.4
+  },
+  {
+   "m": 10,
+   "hi": 29.3,
+   "lo": 24.5,
+   "rain_mm": 177,
+   "rain_days": 21.5
+  },
+  {
+   "m": 11,
+   "hi": 27.9,
+   "lo": 23.3,
+   "rain_mm": 113,
+   "rain_days": 15.3
+  },
+  {
+   "m": 12,
+   "hi": 26.9,
+   "lo": 22.5,
+   "rain_mm": 82,
+   "rain_days": 14.2
+  }
+ ]
+}

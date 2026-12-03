@@ -1,6 +1,18 @@
 # ScamCheck v7.5 — build notes (internal)
 
+## v9 layer (2026-12-03)
+- `data/v9.json` — derived, never hand-edited: `cities[slug] = {cur, sym, hero:[ko,en], bench{meal_local,meal_good,coffee,water,transit,taxi5,attraction}, budgets{budget,mid,luxury:{items[],total}}, example}` and `countries[countrySlug] = {city, bench, budgets, cur}` (the home side of the comparison). Regenerate with `python3 build_v9.py` after `build.py`; the 10,758 item packs are read-only input.
+- Routes: `#/` home · `#/c/{slug}` hub · `#/c/{slug}/prices|tips|spots` · `#/map` · `#/tools` · `#/trip`. Legacy `#/{lang}/{slug}` opens the hub.
+- Screen contract: hub ≤ 7 elements (hero name+line, one KPI, 3 entry cards, checklist line, community line); prices split into `하루 예산` and `품목 시세` tabs; scam lines live only in tips > 필수 정보; DCC/tax only in tips > 결제·할인 and the card sheet.
+
+## v9.3 data (2026-12-03)
+- `data/coupons.json` — hand-curated, built by `_build/v9_coupons.py`. `items[] = {id, countries[], cities[], kind: discount|taxfree|refund|notice, brand, brandEn, title[ko,en], save[ko,en], url, urlLabel[ko,en], cond[[ko,en]...], show{loc,rom,ko,en}, note[ko,en]}`. Only store- or authority-official `https://` links; no barcode or QR is generated — `show` is a phrase card for the clerk. Every card carries the build date (2026-12-03) and is filtered by `countrySlug`, city-specific first.
+- `data/spots.json` — built by `_build/v9_spots.py`, v10.5 copy added by `_build/v10_5_data.py`. `cities[slug] = {center:[lat,lng], zoom, areas[{id,n[ko,en], orig:[latin,local]}], spots[{id, n[ko,en], orig:[latin,local], why[ko,en], a:areaId, k: food|market|shop|sight|night|area, lat, lng, fee, price:[lo,hi]|null, note[ko,en]}]}`. Coordinates are the place itself (4 decimals ≈ 10 m), `fee`/`price` in local currency. `orig` is the name as written locally (local script empty when the local language uses Latin letters), `why` is the one-sentence "known for" line shown in the list, preview and sheet; `note` stays the practical tip. 10 cities carry pins (136 spots) and 65 areas; the other 18 fall back to `tips.stay` areas plus top ticket prices.
+- Map: Leaflet 1.9.4 via unpkg, OSM tiles `tile.openstreetmap.org`, `vendor/leaflet/` as the offline fallback. City spot map = `#/c/{slug}/spots`; `#/map` = Leaflet world view with 28 city pins (the older SVG world map stays in the DOM as the no-Leaflet fallback).
+- Home card: `bigmac` comes from the pack, the won figure and `pct` are recomputed in `build_v9.py` with the app's FX table; the badge compares against the home country's `base.bigmac` (서울 5,700원).
+
 ## Structure
+- `data/safety_zones.json` — hand-curated caution zones for the 10 pinned cities. `cities[slug] = [{id, n[ko,en], tag[ko,en] (short map label), t: pick|scam|night, lat, lng, r (radius in metres), s[ko,en] (one-line gist), why[ko,en], how[ko,en]}]`. 3 zones per city (30 total); the field is drawn as a dashed `#DC2626` circle and is not a crime map — the sheet says so.
 - `data/cities/{slug}.json` — the single source per city: items, scams (`gear`), tips (incl. `tips.entry`), guide, six phrases (`loc/rom/kr/ko/en`), emergency numbers (`emg`).
 - `data/meta.json` — home countries, products, DCC, **ordering show cards per country (`order`)** and the consular hotline (`consular`).
 - `data/citylist.json` — light list for home/map/preview: id, slug, names, cur/sym, lat/lng, accent, count, top3.

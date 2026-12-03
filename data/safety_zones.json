@@ -1,0 +1,566 @@
+{
+  "updated": "2026-12-03",
+  "note": "Traveler-reported caution zones, drawn as approximate circles. Not a crime map; areas change by hour and season.",
+  "cities": {
+    "bangkok": [
+      {
+        "id": "bkk-palace",
+        "n": ["왕궁·사남루앙 입구", "Grand Palace & Sanam Luang"],
+        "tag": ["왕궁 입구", "Palace gate"],
+        "t": "scam",
+        "lat": 13.7515,
+        "lng": 100.4925,
+        "r": 320,
+        "s": ["'오늘 휴무'라며 툭툭으로 유인", "'Closed today' tuk-tuk trick"],
+        "why": [
+          "왕궁 정문 근처에서 '오늘은 왕궁이 휴무라 여기서는 못 들어간다'고 말을 걸어 툭툭 투어·보석상·재단사로 데려가는 수법이 상습적입니다. 실제로는 문을 열고 있습니다.",
+          "People near the gate say the palace is closed today and offer a tuk-tuk to a 'special' gem shop or tailor. The palace is open."
+        ],
+        "how": [
+          "표는 왕궁 정문 안쪽 매표소에서만 삽니다. 먼저 말을 거는 사람은 무시하고 'No, thank you' 하고 걸어 들어가세요. 툭툭이 데려가는 보석상·재단사는 값이 싸 보여도 거절하는 게 안전합니다.",
+          "Buy tickets only at the palace ticket office inside the gate. Walk past anyone who speaks first, and refuse any gem shop or tailor a driver suggests."
+        ]
+      },
+      {
+        "id": "bkk-khaosan",
+        "n": ["카오산로드", "Khao San Road"],
+        "tag": ["카오산", "Khao San"],
+        "t": "night",
+        "lat": 13.759,
+        "lng": 100.497,
+        "r": 260,
+        "s": ["심야 인파 소매치기·택시 미터 거부", "Late-night pickpockets, meter refused"],
+        "why": [
+          "새벽까지 인파가 빽빽해 폰·지갑 소매치기와 가방 날치기가 늘어납니다. 새벽에 잡는 택시는 미터기를 켜지 않고 300~500밧을 부르는 일이 흔합니다.",
+          "The crowd stays dense past midnight, so phones and wallets go missing. Taxis after midnight often refuse the meter and ask ฿300–500."
+        ],
+        "how": [
+          "가방은 몸 앞으로 메고 폰은 손에 들고 다니지 마세요. 택시는 'Meter, please'라고 말하고 안 켜면 내리면 됩니다. 새벽에는 앱 호출 차량이 안전합니다.",
+          "Wear the bag in front and keep the phone pocketed. Say 'meter, please' and get out if refused; use a ride-hailing app late at night."
+        ]
+      },
+      {
+        "id": "bkk-patpong",
+        "n": ["팟퐁·실롬", "Patpong & Silom"],
+        "tag": ["팟퐁", "Patpong"],
+        "t": "scam",
+        "lat": 13.7287,
+        "lng": 100.5323,
+        "r": 300,
+        "s": ["'쇼 100밧' 유인 후 수천 밧 청구", "'100 baht show' ends in a huge bill"],
+        "why": [
+          "1층에서 '쇼 100밧'이라며 2층으로 올리면 음료·입장료·서비스료를 붙여 수천 밧을 청구하는 가게가 있습니다. 야시장에서도 값을 정한 뒤 추가 요금을 붙이는 경우가 있습니다.",
+          "A '100 baht show' invitation upstairs can end with thousands of baht in drinks and charges. Night-market stalls sometimes add fees after you agree a price."
+        ],
+        "how": [
+          "길에서 건네는 메뉴·전단은 받지 말고, 들어가기 전에 총액을 확인하세요. 시장에서는 합의한 값을 폰 메모로 보여주고 계산서를 받으세요.",
+          "Don't take flyers or follow touts upstairs; agree the total before sitting. At stalls, show the agreed price in your notes app and ask for the bill."
+        ]
+      }
+    ],
+    "da-nang": [
+      {
+        "id": "dn-hanmarket",
+        "n": ["한시장 앞", "Han Market"],
+        "tag": ["한시장", "Han Market"],
+        "t": "scam",
+        "lat": 16.0678,
+        "lng": 108.2226,
+        "r": 200,
+        "s": ["관광객 값 2~3배·무허가 환전", "2–3× tourist prices, unlicensed exchange"],
+        "why": [
+          "시장 안팎에서 관광객에게 부르는 값이 현지인 가격의 2~3배입니다. 밖에서 '오늘 환율 좋다'며 따라오는 무허가 환전은 돈을 세다 손을 바꿔치기합니다.",
+          "Prices quoted to visitors run 2–3× local. Unlicensed changers outside count your notes and swap them."
+        ],
+        "how": [
+          "값은 'bao nhiêu?'로 묻고 평소 시세의 절반부터 불러 보세요. 환전은 은행이나 환율이 적힌 금은방에서만 하고, 받은 돈은 그 자리에서 직접 두 번 세세요.",
+          "Ask 'bao nhiêu?' and open at half. Change money only at a bank or a jeweller with a posted rate, and count the notes yourself twice before leaving."
+        ]
+      },
+      {
+        "id": "dn-myKhe",
+        "n": ["미케비치 산책로", "My Khe Beach promenade"],
+        "tag": ["미케비치", "My Khe"],
+        "t": "night",
+        "lat": 16.0544,
+        "lng": 108.247,
+        "r": 300,
+        "s": ["밤 오토바이 가방 날치기", "Motorbike bag snatches at night"],
+        "why": [
+          "밤 산책로에서 오토바이 두 명이 지나가며 가방·폰을 낚아채는 날치기가 있습니다. 해변 쪽은 가로등이 적어 어둡습니다.",
+          "Two-up motorbikes snatch bags and phones along the promenade at night, and the beach side is poorly lit."
+        ],
+        "how": [
+          "밤에는 해변 반대편 보도로 걷고 가방은 몸 앞쪽으로 크로스해서 메세요. 폰은 통화할 때만 꺼내고, 귀중품은 방에 두는 게 좋습니다.",
+          "After dark walk on the inland side, wear the bag across your front, and only take the phone out to answer."
+        ]
+      },
+      {
+        "id": "dn-dragon",
+        "n": ["용다리·바딘 강변", "Dragon Bridge & Bach Dang"],
+        "tag": ["용다리", "Dragon Bridge"],
+        "t": "pick",
+        "lat": 16.0614,
+        "lng": 108.2274,
+        "r": 280,
+        "s": ["주말 불꽃쇼 인파 소매치기", "Weekend fire-show crush"],
+        "why": [
+          "주말 밤 불꽃쇼 시간에는 다리 위로 인파가 몰려 소매치기와 밀치기가 생깁니다. 강변 카페는 테라스 자리 값을 두 배로 부르기도 합니다.",
+          "Weekend fire shows pack the bridge; pickpockets work the crush and riverside cafés double terrace prices."
+        ],
+        "how": [
+          "가방은 앞으로, 귀중품은 몸 안쪽 주머니에 넣으세요. 쇼는 다리 아래 강변에서 보면 덜 붐비고, 카페는 앉기 전에 값을 확인하세요.",
+          "Bag in front, valuables in an inner pocket. Watch from the riverbank below the bridge, and check café prices before sitting."
+        ]
+      }
+    ],
+    "tokyo": [
+      {
+        "id": "tky-kabukicho",
+        "n": ["가부키초", "Kabukicho"],
+        "tag": ["가부키초", "Kabukicho"],
+        "t": "night",
+        "lat": 35.695,
+        "lng": 139.703,
+        "r": 320,
+        "s": ["심야 호객·술값 바가지", "Late-night touts, inflated bar bills"],
+        "why": [
+          "길에서 '술 한잔', '마사지'라며 호객을 따라가면 1시간에 수만 엔을 청구하는 가게가 있습니다. 심야에는 취객을 노린 소매치기도 있습니다.",
+          "'One drink' or 'massage' touts can lead to bills of tens of thousands of yen, and late at night pickpockets target drinkers."
+        ],
+        "how": [
+          "길 호객은 무시하고 들어갈 가게는 미리 정해 가세요. 메뉴에 총액과 서비스료가 없으면 들어가지 말고, 계산 전에 금액을 확인하세요.",
+          "Ignore street touts and pick your venue in advance. Skip places with no prices or service charge on the menu, and confirm the total before paying."
+        ]
+      },
+      {
+        "id": "tky-roppongi",
+        "n": ["롯폰기", "Roppongi"],
+        "tag": ["롯폰기", "Roppongi"],
+        "t": "scam",
+        "lat": 35.664,
+        "lng": 139.7315,
+        "r": 260,
+        "s": ["테이블·보틀 명목 고액 청구", "'Table charge' bar bills"],
+        "why": [
+          "외국인 손님이 많은 바·클럽에서 '테이블 차지', '보틀' 명목으로 수십만 엔을 청구했다는 신고가 반복됩니다.",
+          "Bars and clubs that court foreign customers have repeatedly billed hundreds of thousands of yen in 'table' or 'bottle' charges."
+        ],
+        "how": [
+          "호객꾼이 서 있는 가게는 들어가지 마세요. 가능하면 현금으로 결제하고, 계산서에 없는 항목은 그 자리에서 거절하세요.",
+          "Avoid venues with street touts. Pay cash where you can, and refuse any charge that is not on the bill."
+        ]
+      },
+      {
+        "id": "tky-ueno",
+        "n": ["우에노 아메요코", "Ueno Ameyoko"],
+        "tag": ["우에노", "Ueno"],
+        "t": "pick",
+        "lat": 35.7085,
+        "lng": 139.7746,
+        "r": 280,
+        "s": ["좁은 시장 골목 소매치기", "Pickpockets in the market lanes"],
+        "why": [
+          "좁은 시장 골목에서 인파를 이용한 소매치기와 가방 지퍼 열기가 있습니다. 노점은 관광객에게 값을 다르게 부르기도 합니다.",
+          "Crowded market lanes see pickpockets and opened zips, and stalls quote visitors higher."
+        ],
+        "how": [
+          "가방은 앞으로 메고 지퍼는 몸 쪽으로 두세요. 값이 적힌 곳에서 사고, 봉지에 담아 주는 과일은 무게를 확인하세요.",
+          "Bag in front with the zip inward. Buy where prices are posted, and check the weight of bagged fruit."
+        ]
+      }
+    ],
+    "osaka": [
+      {
+        "id": "osa-dotonbori",
+        "n": ["도톤보리", "Dotonbori"],
+        "tag": ["도톤보리", "Dotonbori"],
+        "t": "night",
+        "lat": 34.6687,
+        "lng": 135.5013,
+        "r": 260,
+        "s": ["심야 호객·외국어 메뉴 바가지", "Late touts, higher foreign menus"],
+        "why": [
+          "심야에 이자카야·라멘 호객이 늘고, 일부 식당은 외국어 메뉴에 더 높은 값을 붙입니다. 인파 속 소매치기도 있습니다.",
+          "Late-night izakaya and ramen touts appear, some restaurants charge more on foreign-language menus, and crowds bring pickpockets."
+        ],
+        "how": [
+          "호객이 서 있는 가게는 피하고 입구에 값이 적힌 곳으로 들어가세요. 가방은 앞으로 메고 폰은 주머니에 넣으세요.",
+          "Skip places with touts and choose one with posted prices. Wear the bag in front and keep the phone in your pocket."
+        ]
+      },
+      {
+        "id": "osa-shinsekai",
+        "n": ["신세카이·츠텐카쿠", "Shinsekai & Tsutenkaku"],
+        "tag": ["신세카이", "Shinsekai"],
+        "t": "scam",
+        "lat": 34.6524,
+        "lng": 135.5063,
+        "r": 240,
+        "s": ["쿠시카츠 추가 요금·이중 청구", "Double charges at kushikatsu shops"],
+        "why": [
+          "쿠시카츠 집에서 1인당 자릿세(오토오시)를 두 번 청구하거나, 관광객에게만 높은 값을 받는 사례가 있습니다.",
+          "Some kushikatsu shops double-charge the per-person otoshi or quote tourists higher prices."
+        ],
+        "how": [
+          "앉기 전에 1인당 요금이 있는지 묻고, 계산서 항목을 확인하세요. 값이 적힌 메뉴가 없는 가게는 들어가지 않는 게 좋습니다.",
+          "Ask about the per-person otoshi before sitting and check the itemised bill. Skip shops with no priced menu."
+        ]
+      },
+      {
+        "id": "osa-shinimamiya",
+        "n": ["신이마미야·니시나리", "Shin-Imamiya"],
+        "tag": ["신이마미야", "Shin-Imamiya"],
+        "t": "night",
+        "lat": 34.65,
+        "lng": 135.5,
+        "r": 300,
+        "s": ["심야 노숙·취객 많은 구역", "Rough sleepers and drinkers late at night"],
+        "why": [
+          "역 주변은 심야에 노숙인과 취객이 많고, 도톤보리에서 걸어오는 길은 가로등이 적습니다. 늦은 시간 혼자 걷기엔 좋지 않습니다.",
+          "Around the station late at night there are many rough sleepers and drinkers, and the walk from Dotonbori is dim."
+        ],
+        "how": [
+          "심야에는 도톤보리에서 택시를 타고, 역 주변에서는 큰길 쪽으로만 다니세요.",
+          "Take a taxi from Dotonbori late at night and stick to the main road near the station."
+        ]
+      }
+    ],
+    "taipei": [
+      {
+        "id": "tpe-shilin",
+        "n": ["스린 야시장", "Shilin Night Market"],
+        "tag": ["스린", "Shilin"],
+        "t": "scam",
+        "lat": 25.088,
+        "lng": 121.524,
+        "r": 300,
+        "s": ["컷과일 저울·값 바가지", "Cut-fruit scale and price trick"],
+        "why": [
+          "컷과일 노점이 100g 단위로 부르면서 저울을 속여 한 봉지에 500~1,000 대만달러를 청구하는 사례가 있습니다. 값이 적히지 않은 노점이 특히 위험합니다.",
+          "Cut-fruit stalls sell by 100g on rigged scales, charging NT$500–1,000 a bag. Stalls without posted prices are the risk."
+        ],
+        "how": [
+          "값이 적힌 노점에서만 사고, 봉지에 담기 전에 총액을 물으세요. 100g 가격이면 무게를 직접 확인하세요.",
+          "Buy only where prices are posted, ask the total before bagging, and watch the scale."
+        ]
+      },
+      {
+        "id": "tpe-mainstation",
+        "n": ["타이베이역·지하상가", "Taipei Main Station"],
+        "tag": ["타이베이역", "Main Station"],
+        "t": "pick",
+        "lat": 25.0478,
+        "lng": 121.517,
+        "r": 320,
+        "s": ["환승 인파 소매치기·호객 택시", "Crowd pickpockets, tout taxis"],
+        "why": [
+          "지하 상가와 버스 정류장은 환승 인파가 많아 소매치기와 가방 지퍼 열기가 있습니다. 심야에는 역 앞 호객 택시가 값을 부릅니다.",
+          "The underground mall and bus stops are crowded with pickpockets, and late-night taxis outside quote flat high fares."
+        ],
+        "how": [
+          "지하 상가에서는 가방을 앞으로 메세요. 택시는 미터기를 켜는지 확인하고, 역 앞 호객은 무시하고 정식 승강장으로 가세요.",
+          "Wear the bag in front in the underground mall. Check the meter, and use the official taxi rank instead of street touts."
+        ]
+      },
+      {
+        "id": "tpe-ximending",
+        "n": ["시먼딩", "Ximending"],
+        "tag": ["시먼딩", "Ximending"],
+        "t": "night",
+        "lat": 25.042,
+        "lng": 121.506,
+        "r": 260,
+        "s": ["주말 밤 인파 소매치기", "Weekend-night crowd theft"],
+        "why": [
+          "주말 밤 인파 속에서 폰·지갑 소매치기가 있고, 사진을 찍어주겠다는 사람이 값을 부르는 경우가 있습니다.",
+          "Weekend-night crowds bring phone and wallet theft, and people offering to take your photo ask for inflated tips."
+        ],
+        "how": [
+          "폰은 가방 안쪽에 넣고 가방은 앞으로 메세요. 사진을 찍어주겠다는 사람에게는 값을 먼저 묻고 정하세요.",
+          "Phone in an inner pocket, bag in front, and agree a price before anyone takes your photo."
+        ]
+      }
+    ],
+    "paris": [
+      {
+        "id": "par-sacrecoeur",
+        "n": ["사크레쾨르 계단", "Sacré-Cœur steps"],
+        "tag": ["사크레쾨르", "Sacré-Cœur"],
+        "t": "scam",
+        "lat": 48.8867,
+        "lng": 2.3431,
+        "r": 240,
+        "s": ["팔찌 채우고 돈 요구·서명 사기", "Bracelet and clipboard scams"],
+        "why": [
+          "계단에서 손목에 실을 묶어주겠다며 팔찌를 채우고 20~50유로를 요구하는 수법이 상습적입니다. 클립보드 서명을 받으며 지갑을 노리는 일도 있습니다.",
+          "Men tie a thread bracelet on your wrist then demand 20–50 EUR, and clipboard petitions are used to get close to wallets."
+        ],
+        "how": [
+          "손을 내밀지 말고 'Non, merci' 하고 지나가세요. 서명 요청은 무시하고, 계단 아래에서는 가방을 앞으로 메세요.",
+          "Keep your hands to yourself, say 'non, merci' and walk on. Ignore clipboards and wear your bag in front at the bottom of the steps."
+        ]
+      },
+      {
+        "id": "par-garenord",
+        "n": ["파리 북역", "Gare du Nord"],
+        "tag": ["북역", "Gare du Nord"],
+        "t": "pick",
+        "lat": 48.8809,
+        "lng": 2.3553,
+        "r": 260,
+        "s": ["개찰구·에스컬레이터 소매치기", "Pickpockets at gates and escalators"],
+        "why": [
+          "유럽에서 소매치기가 가장 많은 역 중 하나입니다. 개찰구와 에스컬레이터에서 가방 지퍼를 열거나, 도와주는 척하며 지갑을 가져갑니다.",
+          "One of Europe's worst stations for pickpockets: zips opened at gates and escalators, wallets lifted by 'helpers'."
+        ],
+        "how": [
+          "역 안에서는 가방을 앞으로 메고 폰은 손에 들지 마세요. 표를 사주겠다며 다가오는 사람은 무시하고 기계로 사세요.",
+          "Bag in front inside the station and phone pocketed. Ignore anyone offering to buy your ticket and use the machines."
+        ]
+      },
+      {
+        "id": "par-chatelet",
+        "n": ["샤틀레·레알", "Châtelet–Les Halles"],
+        "tag": ["샤틀레", "Châtelet"],
+        "t": "pick",
+        "lat": 48.859,
+        "lng": 2.347,
+        "r": 300,
+        "s": ["대형 환승역 혼잡 소매치기", "Pickpockets in the big interchange"],
+        "why": [
+          "환승객이 많은 대형 지하역으로, 혼잡한 계단과 에스컬레이터에서 소매치기와 가방 날치기가 잦습니다.",
+          "A huge interchange where pickpockets and bag snatches work the crowded stairs and escalators."
+        ],
+        "how": [
+          "지하로 내려가기 전에 소지품을 정리하고 가방은 앞으로 메세요. 문이 닫히기 직전에 칸에 타지 마세요.",
+          "Sort your valuables before going underground, bag in front, and don't board as the doors close."
+        ]
+      }
+    ],
+    "london": [
+      {
+        "id": "lon-oxford",
+        "n": ["옥스퍼드 서커스·소호", "Oxford Circus & Soho"],
+        "tag": ["옥스퍼드", "Oxford Circus"],
+        "t": "pick",
+        "lat": 51.5152,
+        "lng": -0.1419,
+        "r": 300,
+        "s": ["오토바이 폰 날치기·테이블 절도", "Moped phone snatches, table theft"],
+        "why": [
+          "관광객이 많은 거리에서 오토바이·자전거를 탄 날치기와 카페 테이블 위 폰 절도가 잦습니다. 폰을 테이블에 두면 그대로 사라집니다.",
+          "Moped and bicycle phone snatches and café table theft are common; a phone left on a table disappears."
+        ],
+        "how": [
+          "폰은 가방 안쪽에 넣고 길에서는 차도 반대쪽으로 걸으세요. 카페에서 폰을 테이블에 두지 마세요.",
+          "Keep the phone in an inner pocket, walk away from the kerb, and never leave it on a café table."
+        ]
+      },
+      {
+        "id": "lon-leicester",
+        "n": ["레스터 스퀘어·코벤트가든", "Leicester Square & Covent Garden"],
+        "tag": ["레스터Sq", "Leicester Sq"],
+        "t": "night",
+        "lat": 51.5104,
+        "lng": -0.1281,
+        "r": 280,
+        "s": ["밤 공연표·사진 사기", "Night ticket and photo scams"],
+        "why": [
+          "밤에는 공연·술집 인파로 붐비고, '무료 공연 표'나 '사진 찍어주기' 사기가 있습니다. 소매치기도 늘어납니다.",
+          "Night crowds bring 'free show tickets', 'photo' scams and more pickpockets."
+        ],
+        "how": [
+          "표는 공식 박스오피스에서만 사세요. 사진을 찍어주겠다는 사람에게 폰을 건네지 마세요.",
+          "Buy tickets only at the official box office, and never hand your phone to a 'photographer'."
+        ]
+      },
+      {
+        "id": "lon-westminster",
+        "n": ["웨스트민스터·사우스뱅크", "Westminster & South Bank"],
+        "tag": ["웨스트민스터", "Westminster"],
+        "t": "scam",
+        "lat": 51.5007,
+        "lng": -0.122,
+        "r": 280,
+        "s": ["컵 게임·릭샤 바가지", "Shell games, rickshaw fares"],
+        "why": [
+          "다리 위에서 컵 게임 같은 도박 판이 열리고, 사진을 찍어주겠다며 폰을 들고 달아나는 수법, 미터기 없는 릭샤가 터무니없는 값을 부르는 일이 있습니다.",
+          "Shell games run on the bridge, phones are grabbed by fake photographers, and unmetered rickshaws quote huge fares."
+        ],
+        "how": [
+          "구경만 하고 돈을 걸지 마세요. 릭샤는 타기 전에 총액을 정하고, 폰은 건네지 마세요.",
+          "Watch but don't bet, fix a rickshaw price before getting in, and don't hand over your phone."
+        ]
+      }
+    ],
+    "singapore": [
+      {
+        "id": "sin-geylang",
+        "n": ["게일랑", "Geylang"],
+        "tag": ["게일랑", "Geylang"],
+        "t": "night",
+        "lat": 1.312,
+        "lng": 103.883,
+        "r": 400,
+        "s": ["심야 유흥가·어두운 골목", "Late-night vice area, dim lanes"],
+        "why": [
+          "심야에 유흥업소와 호객이 많고 골목이 어두워 소매치기와 바가지가 생깁니다. 관광지가 아니라 생활·유흥 구역이라 밤에는 분위기가 다릅니다.",
+          "Late-night entertainment, touts and dim lanes bring pickpocketing and inflated prices; it is a residential and red-light district, not a sightseeing area."
+        ],
+        "how": [
+          "밤에는 큰길 쪽으로만 다니고 숙소를 게일랑 안쪽에 잡지 마세요. 식당은 값이 적힌 곳으로 가세요.",
+          "Stick to the main road at night, don't book a hotel deep in Geylang, and eat where prices are posted."
+        ]
+      },
+      {
+        "id": "sin-littleindia",
+        "n": ["리틀인디아", "Little India"],
+        "tag": ["리틀인디아", "Little India"],
+        "t": "pick",
+        "lat": 1.306,
+        "lng": 103.851,
+        "r": 300,
+        "s": ["주말 저녁 인파 소매치기", "Weekend-evening crowd theft"],
+        "why": [
+          "주말 저녁에는 인파가 매우 붐비고, 그 틈에서 소매치기와 가방 절도가 생깁니다. 노점은 관광객에게 값을 다르게 부르기도 합니다.",
+          "Weekend evenings are packed, pickpockets work the crowd, and stalls quote visitors more."
+        ],
+        "how": [
+          "주말 저녁에는 가방을 앞으로 메고 현금은 나눠 갖고 다니세요. 값은 적힌 곳에서 사세요.",
+          "On weekend evenings wear the bag in front, split your cash, and buy where prices are posted."
+        ]
+      },
+      {
+        "id": "sin-clarkequay",
+        "n": ["클락키 강변", "Clarke Quay"],
+        "tag": ["클락키", "Clarke Quay"],
+        "t": "night",
+        "lat": 1.2906,
+        "lng": 103.8465,
+        "r": 260,
+        "s": ["심야 술집 바가지·소매치기", "Bar bills and pickpockets"],
+        "why": [
+          "술집이 몰린 강변으로, 심야에 취객을 노린 바가지 요금과 소매치기가 있습니다. 택시 승강장 대기 줄에서 가방을 여는 일도 있습니다.",
+          "The bar strip has inflated bills and pickpockets targeting drinkers, and bags get opened in taxi queues."
+        ],
+        "how": [
+          "술값은 메뉴로 확인하고 카드로 결제하세요. 택시는 앱으로 부르고 줄에서는 가방을 앞으로 메세요.",
+          "Check drink prices, pay by card, and book taxis in the app with your bag in front."
+        ]
+      }
+    ],
+    "bali": [
+      {
+        "id": "bli-kuta",
+        "n": ["쿠따·레기안", "Kuta & Legian"],
+        "tag": ["쿠따", "Kuta"],
+        "t": "night",
+        "lat": -8.718,
+        "lng": 115.168,
+        "r": 400,
+        "s": ["밤 오토바이 가방 날치기", "Motorbike bag snatches at night"],
+        "why": [
+          "밤 거리에서 오토바이를 탄 두 명이 가방을 낚아채는 날치기가 잦습니다. 해변 쪽 골목은 가로등이 적습니다.",
+          "Two-up motorbike bag snatches are common at night, and beach lanes are dim."
+        ],
+        "how": [
+          "가방은 차도 반대쪽 어깨에 메고, 밤에는 해변 골목 대신 큰길로 다니세요. 폰은 손에 들지 마세요.",
+          "Carry the bag on the side away from traffic, use main roads at night, and keep the phone pocketed."
+        ]
+      },
+      {
+        "id": "bli-seminyak",
+        "n": ["스미냑", "Seminyak"],
+        "tag": ["스미냑", "Seminyak"],
+        "t": "scam",
+        "lat": -8.6913,
+        "lng": 115.157,
+        "r": 350,
+        "s": ["무허가 환전소·기사 값 부르기", "Unlicensed exchange, flat fares"],
+        "why": [
+          "무허가 환전소가 표시된 환율보다 낮게 바꿔주거나, 돈을 세다 손을 바꿔치기합니다. 기사가 미터 없이 값을 부르는 일도 흔합니다.",
+          "Unlicensed changers pay below the posted rate or switch notes while counting, and drivers often quote flat, inflated fares."
+        ],
+        "how": [
+          "환전은 공인 환전소나 은행에서 하고 영수증을 받으세요. 이동은 Grab·Gojek 같은 앱으로 값을 미리 정하세요.",
+          "Change money at authorised counters or banks and keep the receipt; use Grab or Gojek so the fare is fixed in the app."
+        ]
+      },
+      {
+        "id": "bli-ubud",
+        "n": ["우붓 시장·원숭이숲길", "Ubud Market & Monkey Forest Rd"],
+        "tag": ["우붓", "Ubud"],
+        "t": "scam",
+        "lat": -8.507,
+        "lng": 115.262,
+        "r": 300,
+        "s": ["시장 첫 값 3~4배·원숭이 소지품", "3–4× market prices, monkey theft"],
+        "why": [
+          "시장 첫 값이 3~4배로 시작하고, '택시'라며 부르는 차가 실제보다 두 배 값을 부릅니다. 원숭이 숲 주변에서는 원숭이가 안경·모자를 채갑니다.",
+          "Market opening prices are 3–4×, 'taxi' drivers ask double, and monkeys near the forest grab glasses and hats."
+        ],
+        "how": [
+          "값은 3분의 1부터 불러 보세요. 차는 앱으로 부르고, 원숭이 숲에서는 안경·모자·폰을 가방에 넣으세요.",
+          "Open at a third of the price, use the app for rides, and put glasses, hats and phones away at the monkey forest."
+        ]
+      }
+    ],
+    "rome": [
+      {
+        "id": "rom-termini",
+        "n": ["테르미니역 주변", "Termini Station area"],
+        "tag": ["테르미니", "Termini"],
+        "t": "pick",
+        "lat": 41.9005,
+        "lng": 12.502,
+        "r": 320,
+        "s": ["역 앞 소매치기단·어두운 뒤편", "Pickpocket crews, dark back lanes"],
+        "why": [
+          "역 앞 버스 정류장과 패스트푸드점 주변에서 소매치기단이 상습적으로 활동합니다. 밤에는 역 뒤편 골목이 어둡습니다.",
+          "Pickpocket crews work the bus stops and fast-food spots outside, and the lanes behind the station are dark at night."
+        ],
+        "how": [
+          "역 앞에서는 가방을 앞으로 메고 폰은 주머니에 넣으세요. 밤에는 정문 쪽 큰길로만 다니고 뒤편 골목은 피하세요.",
+          "Bag in front outside, phone pocketed, and at night use the main road by the front entrance."
+        ]
+      },
+      {
+        "id": "rom-trevi",
+        "n": ["트레비 분수", "Trevi Fountain"],
+        "tag": ["트레비", "Trevi"],
+        "t": "pick",
+        "lat": 41.9009,
+        "lng": 12.4833,
+        "r": 200,
+        "s": ["사진 찍는 사이 가방 지퍼", "Zips opened while you photograph"],
+        "why": [
+          "사진을 찍느라 한눈파는 사이 가방 지퍼가 열립니다. 동전을 주우려는 척하며 다가오는 사람도 있습니다.",
+          "Zips get opened while you take photos, and some reach in pretending to pick up coins."
+        ],
+        "how": [
+          "사진은 가방을 앞으로 멘 채로 찍고, 한 사람이 찍을 때 한 사람은 주변을 보세요. 동전은 가까이서 던지세요.",
+          "Photograph with the bag in front, one of you keeping watch, and toss coins close in."
+        ]
+      },
+      {
+        "id": "rom-spagna",
+        "n": ["스페인 광장·스파냐역", "Spanish Steps & Spagna"],
+        "tag": ["스페인광장", "Spanish Steps"],
+        "t": "scam",
+        "lat": 41.9058,
+        "lng": 12.4823,
+        "r": 240,
+        "s": ["장미 '선물' 후 돈 요구", "'Gift' rose then a demand"],
+        "why": [
+          "장미를 선물이라며 손에 쥐여주고 돈을 요구하는 수법, 셀카를 찍어주겠다며 폰을 들고 달아나는 수법이 있습니다.",
+          "A rose is placed in your hand as a 'gift' and then charged for, and fake photographers grab phones."
+        ],
+        "how": [
+          "손에 쥐여주는 것은 받지 마세요. 사진은 직접 찍고, 찍어주겠다는 부탁은 거절하세요.",
+          "Don't accept anything placed in your hand, take your own photos, and decline offers to take them."
+        ]
+      }
+    ]
+  }
+}

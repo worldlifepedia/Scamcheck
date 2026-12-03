@@ -275,6 +275,654 @@
  ],
  "items": [
   {
+   "id": "lisbon-v9-006",
+   "c": "taxi",
+   "n": [
+    "렌터카 1일 소형",
+    "Compact rental car, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    30,
+    60
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "공항·시내 렌터카",
+    "airport / city desks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "보험료 하루 12유로 별도. 알파마 골목은 차가 못 들어갑니다.",
+    "Posted fare at airport / city desks; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-202",
+   "c": "taxi",
+   "n": [
+    "리스본 → 포르투 기차",
+    "Lisbon → Porto train"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    30,
+    45
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "오리엔테역",
+    "Oriente Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 30유로. 2주 전에 팔리는 편이 많습니다.",
+    "Posted fare at Oriente Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 60.8,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-013",
+   "c": "taxi",
+   "n": [
+    "보트 투어 1시간",
+    "Boat tour, 1 hour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "벨렘·코메르시우 광장",
+    "Belem / Comercio"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 20유로, 40인승. 일몰 코스는 40유로입니다.",
+    "Posted fare at Belem / Comercio; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-014",
+   "c": "taxi",
+   "n": [
+    "자전거 투어 3시간",
+    "Bicycle tour, 3 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 25유로, 자전거·헬멧 포함. 벨렘 방향은 평지입니다.",
+    "Posted fare at Baixa; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bike",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-206",
+   "c": "taxi",
+   "n": [
+    "리스본 자전거 대여 3일",
+    "Lisbon bike rental, 3 days"
+   ],
+   "s": [
+    "1일권",
+    "pass"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1일권",
+    "pass"
+   ],
+   "tp": [
+    "카이스 두 소드레",
+    "Cais do Sodre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3일 25유로, 자물쇠 포함. 전기 자전거는 2배입니다.",
+    "Posted fare at Cais do Sodre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bike",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-205",
+   "c": "taxi",
+   "n": [
+    "리스본 → 파루 버스",
+    "Lisbon → Faro bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    20,
+    25
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "세테 히우스 버스터미널",
+    "Sete Rios terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 30분 20유로. 기차는 3시간입니다.",
+    "Posted fare at Sete Rios terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-001",
+   "c": "taxi",
+   "n": [
+    "공항 → 알파마 택시",
+    "Airport → Alfama taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    15,
+    22
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "리스본공항",
+    "LIS"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메트로로 바이샤까지 2유로, 20분입니다.",
+    "Posted fare at LIS; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-003",
+   "c": "taxi",
+   "n": [
+    "공항 → 카이스 두 소드레 택시",
+    "Airport → Cais do Sodre taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    15,
+    22
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "리스본공항",
+    "LIS"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "메트로 2유로, 25분. 야간에는 5유로 더 붙습니다.",
+    "Posted fare at LIS; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-002",
+   "c": "taxi",
+   "n": [
+    "공항 → 벨렘 택시",
+    "Airport → Belem taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    14,
+    20
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "리스본공항",
+    "LIS"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "택시 14유로, 20분. 버스 750번은 2유로입니다.",
+    "Posted fare at LIS; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-009",
+   "c": "taxi",
+   "n": [
+    "자전거 대여 1일",
+    "Bicycle rental, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "카이스 두 소드레",
+    "Cais do Sodre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 10유로, 자물쇠 포함. 언덕이 많아 전기 자전거가 편합니다.",
+    "Posted fare at Cais do Sodre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bike",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-204",
+   "c": "taxi",
+   "n": [
+    "리스본 → 에보라 버스",
+    "Lisbon → Evora bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    13,
+    18
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "세테 히우스 버스터미널",
+    "Sete Rios terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 40분 13유로. 기차는 2시간 걸립니다.",
+    "Posted fare at Sete Rios terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-015",
+   "c": "taxi",
+   "n": [
+    "택시 10km",
+    "Taxi, 10 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    10,
+    16
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "시내",
+    "city centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10km 10유로부터. 미터 시작 3.5유로입니다.",
+    "Posted fare at city centre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-005",
+   "c": "taxi",
+   "n": [
+    "볼트 8km",
+    "Bolt, 8 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    8,
+    14
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "시내",
+    "city centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "8km 8유로부터, 우버보다 15% 쌉니다.",
+    "Posted fare at city centre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-011",
+   "c": "taxi",
+   "n": [
+    "세투발 기차",
+    "Train to Setubal"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    5,
+    6
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "오리엔테역",
+    "Oriente Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "50분 5유로. 페리로 트로이아 해변에 갈 수 있습니다.",
+    "Posted fare at Oriente Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-008",
+   "c": "taxi",
+   "n": [
+    "시내 주차 1시간",
+    "City parking, 1 hour"
+   ],
+   "s": [
+    "hour",
+    "hour"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "hour",
+    "hour"
+   ],
+   "tp": [
+    "시내 주차장",
+    "city garages"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 2~4유로, 바이샤는 4유로입니다.",
+    "Posted fare at city garages; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-012",
+   "c": "taxi",
+   "n": [
+    "카실랴스 페리",
+    "Cacilhas ferry"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "카이스 두 소드레",
+    "Cais do Sodre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2~4유로, 10분. 리스본 남쪽 언덕이 보입니다.",
+    "Posted fare at Cais do Sodre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-010",
+   "c": "taxi",
+   "n": [
+    "카스카이스 기차",
+    "Train to Cascais"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    2.5,
+    2.5
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "카이스 두 소드레역",
+    "Cais do Sodre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2.5유로, 40분, 20분 간격. 해안선을 따라 갑니다.",
+    "Posted fare at Cais do Sodre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 1
+  },
+  {
+   "id": "lisbon-v9-007",
+   "c": "taxi",
+   "n": [
+    "휘발유 95 1L",
+    "Petrol 95, 1 litre"
+   ],
+   "s": [
+    "1L",
+    "1 litre"
+   ],
+   "f": [
+    1.7,
+    1.9
+   ],
+   "tg": [
+    "1L",
+    "1 litre"
+   ],
+   "tp": [
+    "갈프·BP 주유소",
+    "Galp / BP"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1L 1.8유로 안팎. 고속도로는 0.1유로 비쌉니다.",
+    "Posted fare at Galp / BP; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 2.6,
+   "rip": 3.8,
+   "fixed": 0
+  },
+  {
    "id": "lis-airport",
    "c": "taxi",
    "ic": "taxi",
@@ -851,6 +1499,690 @@
    "ph": []
   },
   {
+   "id": "lisbon-v9-119",
+   "c": "fruit",
+   "n": [
+    "딸기 1kg 마트",
+    "Strawberries, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Ribeira Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-132",
+   "c": "fruit",
+   "n": [
+    "건무화과 500g",
+    "Dried figs, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Ribeira Market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-120",
+   "c": "fruit",
+   "n": [
+    "체리 500g 마트",
+    "Cherries, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Ribeira Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-121",
+   "c": "fruit",
+   "n": [
+    "포도 500g 마트",
+    "Grapes, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Ribeira Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-122",
+   "c": "fruit",
+   "n": [
+    "무화과 500g 마트",
+    "Figs, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Ribeira Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-268",
+   "c": "fruit",
+   "n": [
+    "리스본 복숭아 3개",
+    "Peaches, three"
+   ],
+   "s": [
+    "3개",
+    "three"
+   ],
+   "f": [
+    3.5,
+    6
+   ],
+   "tg": [
+    "3개",
+    "three"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Ribeira Market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-270",
+   "c": "fruit",
+   "n": [
+    "리스본 살구 500g",
+    "Apricots, half kilo"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    3.5,
+    6
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Ribeira Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-126",
+   "c": "fruit",
+   "n": [
+    "아보카도 2개 마트",
+    "Avocados, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "supermarket price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-129",
+   "c": "fruit",
+   "n": [
+    "살구 500g",
+    "Apricots, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Ribeira Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-131",
+   "c": "fruit",
+   "n": [
+    "시장 컷과일 컵",
+    "Market fruit cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Ribeira Market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-267",
+   "c": "fruit",
+   "n": [
+    "리스본 배 2개",
+    "Pears, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Ribeira Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-269",
+   "c": "fruit",
+   "n": [
+    "리스본 자두 500g",
+    "Plums, half kilo"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Ribeira Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-288",
+   "c": "fruit",
+   "n": [
+    "리스본 바나나 2kg",
+    "Bananas, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Ribeira Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-127",
+   "c": "fruit",
+   "n": [
+    "수박 1/4쪽 마트",
+    "Watermelon, quarter"
+   ],
+   "s": [
+    "1/4쪽",
+    "quarter"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "1/4쪽",
+    "quarter"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Ribeira Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.1,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-289",
+   "c": "fruit",
+   "n": [
+    "리스본 수박 컵",
+    "Watermelon cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Ribeira Market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 6.1,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-125",
+   "c": "fruit",
+   "n": [
+    "키위 4개 마트",
+    "Kiwis, four"
+   ],
+   "s": [
+    "4개",
+    "four"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "4개",
+    "four"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "supermarket price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-128",
+   "c": "fruit",
+   "n": [
+    "멜론 1개 마트",
+    "Melon, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Ribeira Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-130",
+   "c": "fruit",
+   "n": [
+    "자두 500g",
+    "Plums, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Ribeira Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-124",
+   "c": "fruit",
+   "n": [
+    "레몬 4개 마트",
+    "Lemons, four"
+   ],
+   "s": [
+    "4개",
+    "four"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "4개",
+    "four"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Ribeira Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
    "id": "lis-nata",
    "c": "fruit",
    "ic": "food",
@@ -1410,6 +2742,1950 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "lisbon-v9-107",
+   "c": "dining",
+   "n": [
+    "호텔 뷔페",
+    "Hotel buffet"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    30,
+    55
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바이샤 호텔",
+    "Baixa hotels"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 호텔 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Baixa hotels tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 74.2,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-108",
+   "c": "dining",
+   "n": [
+    "알파마 뷰 레스토랑",
+    "Alfama view restaurant"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    30,
+    55
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "알파마",
+    "Alfama"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알파마 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Alfama tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 74.2,
+   "rip": 110.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-087",
+   "c": "dining",
+   "n": [
+    "카타플라나 2인",
+    "Cataplana for two"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "알파마",
+    "Alfama"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알파마 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Alfama local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-095",
+   "c": "dining",
+   "n": [
+    "해산물 라이스 2인",
+    "Seafood rice for two"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "카이스 두 소드레",
+    "Cais do Sodre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카이스 두 소드레 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Cais do Sodre local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-089",
+   "c": "dining",
+   "n": [
+    "코지두 2인",
+    "Cozido for two"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "그라사",
+    "Graca"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라사 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Graca local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 47.2,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-105",
+   "c": "dining",
+   "n": [
+    "카스카이스 해변 식당",
+    "Cascais beach restaurant"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    18,
+    30
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "카스카이스",
+    "Cascais"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카스카이스 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Cascais tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-106",
+   "c": "dining",
+   "n": [
+    "신트라 관광지 식당",
+    "Sintra tourist restaurant"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    18,
+    30
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "신트라",
+    "Sintra"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "신트라 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Sintra tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-099",
+   "c": "dining",
+   "n": [
+    "스시 세트 마트",
+    "Sushi set at a shop"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 시세. 무게를 재기 전에 값을 정하세요.",
+    "Baixa price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-096",
+   "c": "dining",
+   "n": [
+    "이탈리안 파스타 마트",
+    "Italian pasta at a cafe"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 시세. 무게를 재기 전에 값을 정하세요.",
+    "Baixa price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-100",
+   "c": "dining",
+   "n": [
+    "인도 커리 세트",
+    "Indian curry set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바이루 알투",
+    "Bairro Alto"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이루 알투 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Bairro Alto local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-101",
+   "c": "dining",
+   "n": [
+    "브런치 세트",
+    "Brunch set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "프린시페 레알",
+    "Principe Real"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "프린시페 레알 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Principe Real price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-217",
+   "c": "dining",
+   "n": [
+    "리스본 치즈 플레이트",
+    "Portuguese cheese plate"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    10,
+    18
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Baixa local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-085",
+   "c": "dining",
+   "n": [
+    "폴보 마트",
+    "Polvo at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    10,
+    16
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "타임아웃 마켓",
+    "Time Out Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타임아웃 마켓 시세. 무게를 재기 전에 값을 정하세요.",
+    "Time Out Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-088",
+   "c": "dining",
+   "n": [
+    "프란세지냐",
+    "Francesinha"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    10,
+    16
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Baixa local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-090",
+   "c": "dining",
+   "n": [
+    "페이조아다 마트",
+    "Feijoada at a cafe"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    10,
+    16
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "알파마",
+    "Alfama"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알파마 시세. 무게를 재기 전에 값을 정하세요.",
+    "Alfama price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-213",
+   "c": "dining",
+   "n": [
+    "리스본 문어 샐러드",
+    "Octopus salad"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    10,
+    16
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "알파마",
+    "Alfama"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알파마 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Alfama local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-113",
+   "c": "dining",
+   "n": [
+    "공항 푸드코트",
+    "Airport food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "리스본공항",
+    "LIS"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리스본공항 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "LIS dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-082",
+   "c": "dining",
+   "n": [
+    "알헤이라 마트",
+    "Alheira at a cafe"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    8,
+    14
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 시세. 무게를 재기 전에 값을 정하세요.",
+    "Baixa price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-086",
+   "c": "dining",
+   "n": [
+    "사르디냐 마트",
+    "Sardinhas at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    8,
+    14
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "타임아웃 마켓",
+    "Time Out Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타임아웃 마켓 시세. 무게를 재기 전에 값을 정하세요.",
+    "Time Out Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-091",
+   "c": "dining",
+   "n": [
+    "미가스 마트",
+    "Migas at a cafe"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    8,
+    14
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "알렌테주 식당",
+    "Alentejo diner"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알렌테주 식당 시세. 무게를 재기 전에 값을 정하세요.",
+    "Alentejo diner price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-102",
+   "c": "dining",
+   "n": [
+    "LX 팩토리 스낵",
+    "LX Factory snack"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    8,
+    14
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "LX 팩토리",
+    "LX Factory"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "LX 팩토리 시세. 무게를 재기 전에 값을 정하세요.",
+    "LX Factory price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-110",
+   "c": "dining",
+   "n": [
+    "맥도날드 리스본 세트",
+    "McDonald's Lisbon set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "맥도날드",
+    "McDonald's"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "맥도날드 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "McDonald's posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-114",
+   "c": "dining",
+   "n": [
+    "콜롬보 몰 푸드코트",
+    "Colombo food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    7,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "콜롬보 몰",
+    "Colombo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "콜롬보 몰 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Colombo dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-115",
+   "c": "dining",
+   "n": [
+    "오리엔테 푸드코트",
+    "Oriente food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    7,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바스쿠 다 가마 몰",
+    "Vasco da Gama"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바스쿠 다 가마 몰 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Vasco da Gama dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-216",
+   "c": "dining",
+   "n": [
+    "리스본 비파나 2개",
+    "Two bifanas"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "카이스 두 소드레",
+    "Cais do Sodre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카이스 두 소드레 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Cais do Sodre; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-111",
+   "c": "dining",
+   "n": [
+    "KFC 리스본 세트",
+    "KFC Lisbon set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    7,
+    11
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "KFC",
+    "KFC"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "KFC 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "KFC posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 14.9,
+   "rip": 22.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-083",
+   "c": "dining",
+   "n": [
+    "페시뉴스 다 오르타 마트",
+    "Peixinhos da horta at a cafe"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "알파마",
+    "Alfama"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알파마 시세. 무게를 재기 전에 값을 정하세요.",
+    "Alfama price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-104",
+   "c": "dining",
+   "n": [
+    "벨렘 카페 세트",
+    "Belem cafe set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "벨렘",
+    "Belem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "벨렘 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Belem price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-112",
+   "c": "dining",
+   "n": [
+    "포르투갈 패스트푸드 세트",
+    "Portuguese fast food"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Baixa posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-215",
+   "c": "dining",
+   "n": [
+    "리스본 감자튀김 세트",
+    "Portuguese fries set"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    6,
+    10
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Baixa; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-084",
+   "c": "dining",
+   "n": [
+    "카라코이스",
+    "Caracois at a bar"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "그라사",
+    "Graca"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그라사 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Graca price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-103",
+   "c": "dining",
+   "n": [
+    "타임아웃 마켓 디저트",
+    "Time Out dessert"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "타임아웃 마켓",
+    "Time Out Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타임아웃 마켓 시세. 무게를 재기 전에 값을 정하세요.",
+    "Time Out Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-116",
+   "c": "dining",
+   "n": [
+    "바이루 알투 바 스낵",
+    "Bairro Alto bar snack"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "바이루 알투",
+    "Bairro Alto"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이루 알투 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Bairro Alto price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-274",
+   "c": "dining",
+   "n": [
+    "리스본 시장 아침",
+    "Market breakfast plate"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Ribeira Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-057",
+   "c": "dining",
+   "n": [
+    "프레구 마트",
+    "Prego at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    5,
+    8
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "타임아웃 마켓",
+    "Time Out Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타임아웃 마켓 시세. 무게를 재기 전에 값을 정하세요.",
+    "Time Out Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-214",
+   "c": "dining",
+   "n": [
+    "리스본 정어리 파테",
+    "Sardine pate"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    4,
+    8
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Baixa price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-056",
+   "c": "dining",
+   "n": [
+    "비파나 마트",
+    "Bifana at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "타임아웃 마켓",
+    "Time Out Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "타임아웃 마켓 시세. 무게를 재기 전에 값을 정하세요.",
+    "Time Out Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-064",
+   "c": "dining",
+   "n": [
+    "푸딩 마트",
+    "Pudim at a cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Baixa price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-081",
+   "c": "dining",
+   "n": [
+    "아소르다 마트",
+    "Acorda at a cafe"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "알렌테주 식당",
+    "Alentejo diner"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알렌테주 식당 시세. 무게를 재기 전에 값을 정하세요.",
+    "Alentejo diner price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-275",
+   "c": "dining",
+   "n": [
+    "리스본 올리브 플레이트",
+    "Olive plate"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Ribeira Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-117",
+   "c": "dining",
+   "n": [
+    "알파마 길거리 스낵",
+    "Alfama street snack"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "알파마",
+    "Alfama"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알파마 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Alfama; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-118",
+   "c": "dining",
+   "n": [
+    "신트라 길거리 스낵",
+    "Sintra street snack"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "신트라",
+    "Sintra"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "신트라 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Sintra; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-059",
+   "c": "dining",
+   "n": [
+    "리스오이스 마트",
+    "Rissois at a cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Baixa price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-061",
+   "c": "dining",
+   "n": [
+    "크로케테 마트",
+    "Croquetes at a cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Baixa price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-062",
+   "c": "dining",
+   "n": [
+    "엠파다 마트",
+    "Empada at a cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Baixa price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-079",
+   "c": "dining",
+   "n": [
+    "바티도 마트",
+    "Batido at a cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Baixa price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-097",
+   "c": "dining",
+   "n": [
+    "피자 마트",
+    "Pizza slice at a shop"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 시세. 무게를 재기 전에 값을 정하세요.",
+    "Baixa price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-109",
+   "c": "dining",
+   "n": [
+    "스타벅스 리스본 라떼",
+    "Starbucks Lisbon latte"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "스타벅스",
+    "Starbucks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스타벅스 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Starbucks posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-067",
+   "c": "dining",
+   "n": [
+    "토르당 마트",
+    "Torrao at a bakery"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "알가르브 상점",
+    "Algarve shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알가르브 상점 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Algarve shops price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-078",
+   "c": "dining",
+   "n": [
+    "오렌지 주스 마트",
+    "Orange juice at a cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Baixa price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-068",
+   "c": "dining",
+   "n": [
+    "진지냐 1잔 마트",
+    "Ginjinha at a bar"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    2,
+    3
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "알파마",
+    "Alfama"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알파마 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Alfama price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-072",
+   "c": "dining",
+   "n": [
+    "임페리알 맥주",
+    "Imperial beer"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    1.5,
+    3
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Baixa price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-075",
+   "c": "dining",
+   "n": [
+    "갈랑",
+    "Galao coffee"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Baixa price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-076",
+   "c": "dining",
+   "n": [
+    "메이아 드 레이테",
+    "Meia de leite"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    1.2,
+    2
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Baixa price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 2.7,
+   "rip": 4.0,
+   "fixed": 0
   },
   {
    "id": "lisbon-pizza",
@@ -2529,6 +5805,1482 @@
    "ph": []
   },
   {
+   "id": "lisbon-v9-250",
+   "c": "gift",
+   "n": [
+    "리스본 은 팔찌",
+    "Lisbon silver bracelet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    25,
+    60
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 보석점",
+    "Baixa jewellers"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 보석점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Baixa jewellers shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 81.0,
+   "rip": 120.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-263",
+   "c": "gift",
+   "n": [
+    "리스본 은반지",
+    "Lisbon silver ring"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    20,
+    50
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 보석점",
+    "Baixa jewellers"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 보석점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Baixa jewellers shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-178",
+   "c": "gift",
+   "n": [
+    "필리그리 하트",
+    "Filigree heart"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15,
+    35
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 보석점",
+    "Baixa jewellers"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 보석점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Baixa jewellers shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 47.2,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-251",
+   "c": "gift",
+   "n": [
+    "리스본 가죽 지갑",
+    "Lisbon leather wallet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15,
+    35
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Baixa shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 47.2,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-286",
+   "c": "gift",
+   "n": [
+    "리스본 실크 스카프 2",
+    "Lisbon silk scarf"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    12,
+    30
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Baixa shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-249",
+   "c": "gift",
+   "n": [
+    "리스본 도자기 주전자",
+    "Lisbon ceramic pot"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12,
+    28
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "알파마 상점",
+    "Alfama shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알파마 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Alfama shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 37.8,
+   "rip": 56.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-252",
+   "c": "gift",
+   "n": [
+    "리스본 가죽 벨트",
+    "Lisbon leather belt"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12,
+    28
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Baixa shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 37.8,
+   "rip": 56.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-253",
+   "c": "gift",
+   "n": [
+    "리스본 실크 쿠션",
+    "Lisbon silk cushion"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12,
+    28
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Baixa shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 37.8,
+   "rip": 56.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-177",
+   "c": "gift",
+   "n": [
+    "코르크 모자",
+    "Cork hat"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12,
+    25
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 기념품점",
+    "Baixa souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Baixa souvenir shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-191",
+   "c": "gift",
+   "n": [
+    "리스본 티셔츠",
+    "Lisbon T-shirt"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    12,
+    25
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "바이샤 기념품점",
+    "Baixa souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Baixa souvenir shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-285",
+   "c": "gift",
+   "n": [
+    "리스본 가죽 필통",
+    "Lisbon leather pencil case"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    10,
+    25
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Baixa shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-201",
+   "c": "gift",
+   "n": [
+    "포르투갈 직조 가방",
+    "Woven Portuguese bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    10,
+    22
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Baixa shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-261",
+   "c": "gift",
+   "n": [
+    "리스본 직조 가방",
+    "Woven Lisbon bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    10,
+    22
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Baixa shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 29.7,
+   "rip": 44.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-173",
+   "c": "gift",
+   "n": [
+    "아줄레주 접시",
+    "Azulejo plate"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    20
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "알파마 기념품점",
+    "Alfama souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알파마 기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Alfama souvenir shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-185",
+   "c": "gift",
+   "n": [
+    "포르투갈 꿀 500g 선물",
+    "Portuguese honey gift"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Baixa shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-194",
+   "c": "gift",
+   "n": [
+    "리스본 에코백",
+    "Lisbon tote bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    9,
+    20
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 기념품점",
+    "Baixa souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Baixa souvenir shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-248",
+   "c": "gift",
+   "n": [
+    "리스본 마블 접시",
+    "Lisbon marbled plate"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    20
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "알파마 상점",
+    "Alfama shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알파마 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Alfama shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-255",
+   "c": "gift",
+   "n": [
+    "리스본 나무 상자",
+    "Lisbon wooden box"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    20
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Baixa shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-287",
+   "c": "gift",
+   "n": [
+    "리스본 도자기 그릇",
+    "Portuguese ceramic bowl"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    20
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Baixa shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-182",
+   "c": "gift",
+   "n": [
+    "포르투갈 타월",
+    "Portuguese towel"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Baixa shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-198",
+   "c": "gift",
+   "n": [
+    "포르투갈 도자기 컵",
+    "Portuguese ceramic cup"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Baixa shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-199",
+   "c": "gift",
+   "n": [
+    "포르투갈 목각 인형",
+    "Portuguese wooden doll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Baixa shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-256",
+   "c": "gift",
+   "n": [
+    "리스본 크리스탈 찻잔",
+    "Lisbon crystal tea glass"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Baixa shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-265",
+   "c": "gift",
+   "n": [
+    "리스본 나무 쟁반",
+    "Portuguese wooden tray"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Baixa shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-184",
+   "c": "gift",
+   "n": [
+    "포르투갈 올리브오일 선물",
+    "Olive oil gift"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    8,
+    16
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Baixa shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-258",
+   "c": "gift",
+   "n": [
+    "리스본 견과 500g",
+    "Portuguese nuts, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    8,
+    16
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Baixa shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-187",
+   "c": "gift",
+   "n": [
+    "포르투갈 초콜릿 선물",
+    "Portuguese chocolate gift"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    7,
+    15
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Baixa shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-262",
+   "c": "gift",
+   "n": [
+    "리스본 도장",
+    "Lisbon seal"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    6,
+    15
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Baixa shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-183",
+   "c": "gift",
+   "n": [
+    "포르투갈 비누 세트",
+    "Portuguese soap set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    6,
+    14
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Baixa shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-200",
+   "c": "gift",
+   "n": [
+    "포르투갈 향초",
+    "Portuguese scented candle"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    6,
+    14
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Baixa shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-257",
+   "c": "gift",
+   "n": [
+    "리스본 커피 분말 선물",
+    "Lisbon coffee gift"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    6,
+    14
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Baixa shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-259",
+   "c": "gift",
+   "n": [
+    "리스본 건과일 500g",
+    "Portuguese dried fruit, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    7,
+    14
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Baixa shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-260",
+   "c": "gift",
+   "n": [
+    "리스본 목각 인형",
+    "Lisbon wooden doll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    6,
+    14
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Baixa shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-264",
+   "c": "gift",
+   "n": [
+    "리스본 타월 마트",
+    "Lisbon towel"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    6,
+    14
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Baixa shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-192",
+   "c": "gift",
+   "n": [
+    "리스본 자석 3개",
+    "Lisbon magnets, 3"
+   ],
+   "s": [
+    "3개",
+    "3 pcs"
+   ],
+   "f": [
+    5,
+    12
+   ],
+   "tg": [
+    "3개",
+    "3 pcs"
+   ],
+   "tp": [
+    "바이샤 기념품점",
+    "Baixa souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Baixa souvenir shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-195",
+   "c": "gift",
+   "n": [
+    "리스본 머그컵",
+    "Lisbon mug"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    6,
+    12
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "바이샤 기념품점",
+    "Baixa souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Baixa souvenir shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-196",
+   "c": "gift",
+   "n": [
+    "리스본 손수건",
+    "Lisbon handkerchief"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    5,
+    12
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Baixa shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-254",
+   "c": "gift",
+   "n": [
+    "리스본 자수 손수건 마트",
+    "Lisbon embroidered handkerchief"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    5,
+    12
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Baixa shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-174",
+   "c": "gift",
+   "n": [
+    "아줄레주 냄비받침",
+    "Azulejo trivet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    4,
+    9
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "알파마 기념품점",
+    "Alfama souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "알파마 기념품점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Alfama souvenir shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-193",
+   "c": "gift",
+   "n": [
+    "리스본 엽서 10장",
+    "Lisbon postcards, 10"
+   ],
+   "s": [
+    "10장",
+    "10 sheets"
+   ],
+   "f": [
+    2,
+    6
+   ],
+   "tg": [
+    "10장",
+    "10 sheets"
+   ],
+   "tp": [
+    "바이샤 기념품점",
+    "Baixa souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 기념품점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Baixa souvenir shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-266",
+   "c": "gift",
+   "n": [
+    "리스본 엽서 세트 마트",
+    "Lisbon postcard set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    2,
+    6
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "바이샤 상점",
+    "Baixa shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "바이샤 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Baixa shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
    "id": "lisbon-c082",
    "c": "gift",
    "ic": "gift",
@@ -3332,6 +8084,1590 @@
    "ph": []
   },
   {
+   "id": "lisbon-v9-050",
+   "c": "ticket",
+   "n": [
+    "프라이빗 보트",
+    "Private boat"
+   ],
+   "s": [
+    "1대",
+    "per boat"
+   ],
+   "f": [
+    80,
+    150
+   ],
+   "tg": [
+    "1대",
+    "per boat"
+   ],
+   "tp": [
+    "벨렘",
+    "Belem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 80유로부터, 8인승. 음료 반입은 무료입니다.",
+    "Posted gate price at Belem; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-207",
+   "c": "ticket",
+   "n": [
+    "리스본 사진 촬영",
+    "Lisbon photo shoot"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "알파마",
+    "Alfama"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 90유로, 원본 30장. 일출이 가장 좋습니다.",
+    "Posted gate price at Alfama; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 202.5,
+   "rip": 300.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-208",
+   "c": "ticket",
+   "n": [
+    "리스본 스파 90분",
+    "Lisbon spa, 90 min"
+   ],
+   "s": [
+    "90분",
+    "90 min"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "90분",
+    "90 min"
+   ],
+   "tp": [
+    "바이샤·시아두",
+    "Baixa / Chiado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90분 80유로, 사우나 포함. 예약이 필요합니다.",
+    "Posted gate price at Baixa / Chiado; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 175.5,
+   "rip": 260.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-046",
+   "c": "ticket",
+   "n": [
+    "사진 투어",
+    "Photo walk"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "알파마",
+    "Alfama"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 50유로, 보정본 20장. 일출이 가장 좋습니다.",
+    "Posted gate price at Alfama; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 121.5,
+   "rip": 180.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-045",
+   "c": "ticket",
+   "n": [
+    "포르투갈 요리 클래스",
+    "Portuguese cooking class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    50,
+    80
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바이샤·알파마",
+    "Baixa / Alfama"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 50유로, 3접시. 시장 장보기 포함은 80유로입니다.",
+    "Posted gate price at Baixa / Alfama; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 108.0,
+   "rip": 160.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-052",
+   "c": "ticket",
+   "n": [
+    "낚시 투어 4시간",
+    "Fishing trip, 4 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "카스카이스",
+    "Cascais"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "4시간 40유로, 장비 포함. 6인 단독 차터는 200유로입니다.",
+    "Posted gate price at Cascais; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-210",
+   "c": "ticket",
+   "n": [
+    "리스본 도자기 교실",
+    "Lisbon ceramics class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    45,
+    70
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "알칸타라",
+    "Alcantara"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 45유로, 재료 포함. 완성품은 일주일 뒤 찾습니다.",
+    "Posted gate price at Alcantara; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 94.5,
+   "rip": 140.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-044",
+   "c": "ticket",
+   "n": [
+    "콘서트 공연",
+    "Concert ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    20,
+    50
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "벨렘 문화센터",
+    "Belem cultural centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "20유로부터, 발코니석 50유로입니다.",
+    "Posted gate price at Belem cultural centre; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-051",
+   "c": "ticket",
+   "n": [
+    "카약 2시간",
+    "Kayak, 2 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "카실랴스",
+    "Cacilhas"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 30유로, 구명조끼 포함. 조류가 강합니다.",
+    "Posted gate price at Cacilhas; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-272",
+   "c": "ticket",
+   "n": [
+    "리스본 마사지 45분 마트",
+    "Lisbon massage, 45 min"
+   ],
+   "s": [
+    "45분",
+    "45 min"
+   ],
+   "f": [
+    30,
+    50
+   ],
+   "tg": [
+    "45분",
+    "45 min"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "45분 30유로, 어깨·등 위주입니다.",
+    "Posted gate price at Baixa; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 67.5,
+   "rip": 100.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-042",
+   "c": "ticket",
+   "n": [
+    "파두 하우스 저녁",
+    "Fado house dinner"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "알파마",
+    "Alfama"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "25~45유로, 최소 소비 포함. 공연은 21시에 시작합니다.",
+    "Posted gate price at Alfama; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 60.8,
+   "rip": 90.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-035",
+   "c": "ticket",
+   "n": [
+    "네일 1회",
+    "Manicure"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "시아두",
+    "Chiado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "25유로부터, 젤은 40유로입니다.",
+    "Posted gate price at Chiado; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-048",
+   "c": "ticket",
+   "n": [
+    "공항 라운지",
+    "Airport lounge"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    25,
+    40
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "리스본공항 1터미널",
+    "LIS T1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "25~40유로, 3시간. 카드 무료 라운지를 먼저 확인하세요.",
+    "Posted gate price at LIS T1; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 54.0,
+   "rip": 80.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-033",
+   "c": "ticket",
+   "n": [
+    "발마사지 45분",
+    "Foot massage, 45 min"
+   ],
+   "s": [
+    "45분",
+    "45 min"
+   ],
+   "f": [
+    25,
+    35
+   ],
+   "tg": [
+    "45분",
+    "45 min"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "45분 25유로. 관광지 상점은 45유로입니다.",
+    "Posted gate price at Baixa; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 47.2,
+   "rip": 70.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-047",
+   "c": "ticket",
+   "n": [
+    "도보 투어",
+    "Walking tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "코메르시우 광장",
+    "Comercio Square"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 15유로, 무료 투어는 팁제입니다.",
+    "Posted gate price at Comercio Square; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 40.5,
+   "rip": 60.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-034",
+   "c": "ticket",
+   "n": [
+    "사우나 2시간",
+    "Sauna, 2 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바이루 알투",
+    "Bairro Alto"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 15유로, 수건 대여 3유로입니다.",
+    "Posted gate price at Bairro Alto; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-036",
+   "c": "ticket",
+   "n": [
+    "이발",
+    "Haircut"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "15~25유로, 40분. 예약 없이 들어갑니다.",
+    "Posted gate price at Baixa; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-049",
+   "c": "ticket",
+   "n": [
+    "짐 배송 호텔→공항",
+    "Luggage delivery hotel → airport"
+   ],
+   "s": [
+    "1개",
+    "per bag"
+   ],
+   "f": [
+    15,
+    25
+   ],
+   "tg": [
+    "1개",
+    "per bag"
+   ],
+   "tp": [
+    "호텔 프런트",
+    "hotel front desk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1개 15유로부터, 전날 접수. 당일 도착은 오전 마감입니다.",
+    "Posted gate price at hotel front desk; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-054",
+   "c": "ticket",
+   "n": [
+    "리스본 동물원",
+    "Lisbon Zoo"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    20,
+    25
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "세테 히우스",
+    "Sete Rios"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "20~25유로, 하루. 케이블카는 별도입니다.",
+    "Posted gate price at Sete Rios; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-038",
+   "c": "ticket",
+   "n": [
+    "실내 클라이밍",
+    "Indoor climbing"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    12,
+    20
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "알칸타라",
+    "Alcantara"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 12유로, 슈즈 3유로입니다.",
+    "Posted gate price at Alcantara; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-041",
+   "c": "ticket",
+   "n": [
+    "클럽 입장",
+    "Club entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "카이스 두 소드레",
+    "Cais do Sodre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "입장 10~20유로, 2시 이후가 가장 붐빕니다.",
+    "Posted gate price at Cais do Sodre; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-043",
+   "c": "ticket",
+   "n": [
+    "재즈 클럽 커버",
+    "Jazz club cover"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바이루 알투",
+    "Bairro Alto"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "커버 10유로, 음료 별도. 23시 공연이 좋습니다.",
+    "Posted gate price at Bairro Alto; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-212",
+   "c": "ticket",
+   "n": [
+    "리스본 자전거 대여 1일 마트",
+    "Lisbon bike hire, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "벨렘",
+    "Belem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 10유로, 자물쇠 포함. 벨렘 강변은 평탄합니다.",
+    "Posted gate price at Belem; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 27.0,
+   "rip": 40.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-037",
+   "c": "ticket",
+   "n": [
+    "요가 클래스 1회",
+    "Yoga class, drop-in"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    10,
+    18
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "프린시페 레알",
+    "Principe Real"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 10유로, 매트 대여 무료입니다.",
+    "Posted gate price at Principe Real; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-020",
+   "c": "ticket",
+   "n": [
+    "베라르두 미술관",
+    "Berardo Collection"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    16,
+    16
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "벨렘",
+    "Belem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "16유로, 2시간. 현대미술 컬렉션입니다.",
+    "Posted gate price at Belem; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 21.6,
+   "rip": 32.0,
+   "fixed": 1
+  },
+  {
+   "id": "lisbon-v9-016",
+   "c": "ticket",
+   "n": [
+    "상 조르제 성",
+    "Sao Jorge Castle"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    15,
+    15
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "알파마",
+    "Alfama"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "15유로, 2시간. 성벽 위에서 도시 전체가 보입니다.",
+    "Posted gate price at Alfama; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 1
+  },
+  {
+   "id": "lisbon-v9-053",
+   "c": "ticket",
+   "n": [
+    "과학관",
+    "Pavilion of Knowledge"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    10,
+    15
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "파르케 다스 나송이스",
+    "Parque das Nacoes"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10~15유로, 2시간. 아이와 가기 좋습니다.",
+    "Posted gate price at Parque das Nacoes; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-019",
+   "c": "ticket",
+   "n": [
+    "구벤키안 미술관",
+    "Gulbenkian Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    14,
+    14
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "아베니다",
+    "Avenidas Novas"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "14유로, 2시간. 정원은 무료입니다.",
+    "Posted gate price at Avenidas Novas; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 18.9,
+   "rip": 28.0,
+   "fixed": 1
+  },
+  {
+   "id": "lisbon-v9-025",
+   "c": "ticket",
+   "n": [
+    "킨타 다 레갈레이라",
+    "Quinta da Regaleira"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    12,
+    12
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "신트라",
+    "Sintra"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "12유로, 2시간. 우물 계단이 대표 명소입니다.",
+    "Posted gate price at Sintra; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 1
+  },
+  {
+   "id": "lisbon-v9-026",
+   "c": "ticket",
+   "n": [
+    "몬세라트 궁전",
+    "Monserrate Palace"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    12,
+    12
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "신트라",
+    "Sintra"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "12유로, 1시간. 사람이 적어 한산합니다.",
+    "Posted gate price at Sintra; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 1
+  },
+  {
+   "id": "lisbon-v9-039",
+   "c": "ticket",
+   "n": [
+    "영화관 1회",
+    "Cinema ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바이샤·시아두",
+    "Baixa / Chiado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "8~12유로, 영어 자막 상영관을 확인하세요.",
+    "Posted gate price at Baixa / Chiado; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-040",
+   "c": "ticket",
+   "n": [
+    "볼링 1게임",
+    "Bowling, one game"
+   ],
+   "s": [
+    "1게임",
+    "one game"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1게임",
+    "one game"
+   ],
+   "tp": [
+    "오리엔테",
+    "Oriente"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1게임 8유로, 신발 2유로입니다.",
+    "Posted gate price at Oriente; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-273",
+   "c": "ticket",
+   "n": [
+    "리스본 영화관 마트",
+    "Lisbon cinema ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    8,
+    12
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바이샤·시아두",
+    "Baixa / Chiado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "8~12유로, 영어 자막 여부를 확인하세요.",
+    "Posted gate price at Baixa / Chiado; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-023",
+   "c": "ticket",
+   "n": [
+    "MAAT",
+    "MAAT museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    11,
+    11
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "벨렘",
+    "Belem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "11유로, 1시간. 건물 자체가 사진 명소입니다.",
+    "Posted gate price at Belem; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 14.9,
+   "rip": 22.0,
+   "fixed": 1
+  },
+  {
+   "id": "lisbon-v9-021",
+   "c": "ticket",
+   "n": [
+    "국립 고대미술관",
+    "National Museum of Ancient Art"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    8,
+    8
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "알칸타라",
+    "Alcantara"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "8유로, 1시간 반. 일요일 오전은 무료입니다.",
+    "Posted gate price at Alcantara; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 1
+  },
+  {
+   "id": "lisbon-v9-022",
+   "c": "ticket",
+   "n": [
+    "마차 박물관",
+    "National Coach Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    8,
+    8
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "벨렘",
+    "Belem"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "8유로, 1시간. 왕실 마차가 전시됩니다.",
+    "Posted gate price at Belem; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 1
+  },
+  {
+   "id": "lisbon-v9-028",
+   "c": "ticket",
+   "n": [
+    "마프라 궁전",
+    "Mafra Palace"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    8,
+    8
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "마프라",
+    "Mafra"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "8유로, 2시간. 신트라에서 버스로 40분입니다.",
+    "Posted gate price at Mafra; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 1
+  },
+  {
+   "id": "lisbon-v9-018",
+   "c": "ticket",
+   "n": [
+    "아주다 궁전",
+    "Ajuda Palace"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    7,
+    7
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "아주다",
+    "Ajuda"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "7유로, 1시간. 벨렘에서 버스로 10분입니다.",
+    "Posted gate price at Ajuda; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 1
+  },
+  {
+   "id": "lisbon-v9-017",
+   "c": "ticket",
+   "n": [
+    "리스본 대성당",
+    "Lisbon Cathedral"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    5,
+    5
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "알파마",
+    "Alfama"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5유로, 30분. 고고학관 포함입니다.",
+    "Posted gate price at Alfama; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 1
+  },
+  {
+   "id": "lisbon-v9-024",
+   "c": "ticket",
+   "n": [
+    "카르무 수도원",
+    "Carmo Convent"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    5,
+    5
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "시아두",
+    "Chiado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5유로, 30분. 지붕 없이 남은 성당입니다.",
+    "Posted gate price at Chiado; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 1
+  },
+  {
+   "id": "lisbon-v9-027",
+   "c": "ticket",
+   "n": [
+    "카스카이스 성채",
+    "Cascais citadel"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    5,
+    5
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "카스카이스",
+    "Cascais"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5유로, 1시간. 바다 전망이 좋습니다.",
+    "Posted gate price at Cascais; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 1
+  },
+  {
+   "id": "lisbon-v9-030",
+   "c": "ticket",
+   "n": [
+    "에보라 로마 신전",
+    "Evora Roman temple"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    4,
+    4
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "에보라",
+    "Evora"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "4유로, 30분. 뼈 예배당은 6유로입니다.",
+    "Posted gate price at Evora; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 1
+  },
+  {
+   "id": "lisbon-v9-029",
+   "c": "ticket",
+   "n": [
+    "오비두스 성벽",
+    "Obidos walls"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    3,
+    3
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "오비두스",
+    "Obidos"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3유로, 성벽 산책. 리스본에서 1시간 20분입니다.",
+    "Posted gate price at Obidos; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 1
+  },
+  {
+   "id": "lisbon-v9-211",
+   "c": "ticket",
+   "n": [
+    "리스본 사진 인화",
+    "Lisbon photo print"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    1,
+    3
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "바이샤",
+    "Baixa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1장 1유로, 10분. 4x6 기준입니다.",
+    "Posted gate price at Baixa; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
    "id": "lisbon-c095",
    "c": "ticket",
    "ic": "ticket",
@@ -4008,6 +10344,2490 @@
     "Airport to town: metro €2 (20 min), taxi €12–18. A 24-hour Viva Viagem pass is €6.8; watch for pickpockets on tram 28."
    ],
    "ph": []
+  },
+  {
+   "id": "lisbon-v9-166",
+   "c": "mart",
+   "n": [
+    "보조배터리",
+    "Power bank"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12,
+    25
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가",
+    "electronics shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "electronics shops shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-245",
+   "c": "mart",
+   "n": [
+    "리스본 보조배터리",
+    "Power bank, 20000 mAh"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12,
+    25
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가",
+    "electronics shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "electronics shops shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 33.8,
+   "rip": 50.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-138",
+   "c": "mart",
+   "n": [
+    "포트 와인 750ml 마트",
+    "Port wine, 750 ml"
+   ],
+   "s": [
+    "750ml",
+    "750 ml"
+   ],
+   "f": [
+    8,
+    18
+   ],
+   "tg": [
+    "750ml",
+    "750 ml"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-150",
+   "c": "mart",
+   "n": [
+    "소고기 1kg 마트",
+    "Beef, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    11,
+    18
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-228",
+   "c": "mart",
+   "n": [
+    "리스본 치즈 1kg",
+    "Portuguese cheese, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    10,
+    18
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 24.3,
+   "rip": 36.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-151",
+   "c": "mart",
+   "n": [
+    "생선 1kg 마트",
+    "Fish, 1 kg at a market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Ribeira Market shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-231",
+   "c": "mart",
+   "n": [
+    "리스본 생선 1kg 마트",
+    "Fish, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Ribeira Market shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-236",
+   "c": "mart",
+   "n": [
+    "리스본 꿀 1kg",
+    "Honey, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-243",
+   "c": "mart",
+   "n": [
+    "리스본 수건 2장",
+    "Towels, 2"
+   ],
+   "s": [
+    "2장",
+    "2 pcs"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "2장",
+    "2 pcs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 20.2,
+   "rip": 30.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-165",
+   "c": "mart",
+   "n": [
+    "접이식 우산",
+    "Folding umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    6,
+    12
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트·관광상점",
+    "supermarket / tourist shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·관광상점 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket / tourist shops shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-169",
+   "c": "mart",
+   "n": [
+    "정어리 캔 선물팩",
+    "Sardine gift pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    6,
+    12
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-234",
+   "c": "mart",
+   "n": [
+    "리스본 커피 500g 마트",
+    "Coffee, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    6,
+    12
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-244",
+   "c": "mart",
+   "n": [
+    "리스본 우산 1개",
+    "Umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    6,
+    12
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 16.2,
+   "rip": 24.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-136",
+   "c": "mart",
+   "n": [
+    "포르투갈 와인 750ml 마트",
+    "Portuguese wine, 750 ml"
+   ],
+   "s": [
+    "750ml",
+    "750 ml"
+   ],
+   "f": [
+    4,
+    10
+   ],
+   "tg": [
+    "750ml",
+    "750 ml"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-237",
+   "c": "mart",
+   "n": [
+    "리스본 과자 1상자 마트",
+    "Portuguese sweets box"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 13.5,
+   "rip": 20.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-139",
+   "c": "mart",
+   "n": [
+    "수페르 보크 맥주 6캔",
+    "Super Bock, 6 cans"
+   ],
+   "s": [
+    "6캔",
+    "6 cans"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "6캔",
+    "6 cans"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-140",
+   "c": "mart",
+   "n": [
+    "사그레스 맥주 6캔",
+    "Sagres beer, 6 cans"
+   ],
+   "s": [
+    "6캔",
+    "6 cans"
+   ],
+   "f": [
+    5,
+    9
+   ],
+   "tg": [
+    "6캔",
+    "6 cans"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-149",
+   "c": "mart",
+   "n": [
+    "돼지고기 1kg 마트",
+    "Pork, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    6,
+    9
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 12.2,
+   "rip": 18.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-167",
+   "c": "mart",
+   "n": [
+    "수건 1장 마트",
+    "Towel at a supermarket"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    4,
+    8
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-171",
+   "c": "mart",
+   "n": [
+    "포르투갈 커피 250g",
+    "Portuguese coffee, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    4,
+    8
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-242",
+   "c": "mart",
+   "n": [
+    "리스본 세제 2L",
+    "Laundry detergent, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    4.5,
+    8
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 10.8,
+   "rip": 16.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-134",
+   "c": "mart",
+   "n": [
+    "참치 통조림 3개",
+    "Tuna tins, 3"
+   ],
+   "s": [
+    "3개",
+    "3 tins"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "3개",
+    "3 tins"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-146",
+   "c": "mart",
+   "n": [
+    "치즈 400g 마트",
+    "Cheese, 400 g"
+   ],
+   "s": [
+    "400g",
+    "400 g"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "400g",
+    "400 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-229",
+   "c": "mart",
+   "n": [
+    "리스본 햄 300g",
+    "Ham, 300 g"
+   ],
+   "s": [
+    "300g",
+    "300 g"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "300g",
+    "300 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-239",
+   "c": "mart",
+   "n": [
+    "리스본 치약 2개",
+    "Toothpaste, 2"
+   ],
+   "s": [
+    "2개",
+    "2 pcs"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "2개",
+    "2 pcs"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "drugstore price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-241",
+   "c": "mart",
+   "n": [
+    "리스본 휴지 12롤",
+    "Toilet paper, 12 rolls"
+   ],
+   "s": [
+    "12롤",
+    "12 rolls"
+   ],
+   "f": [
+    4,
+    7
+   ],
+   "tg": [
+    "12롤",
+    "12 rolls"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 9.5,
+   "rip": 14.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-148",
+   "c": "mart",
+   "n": [
+    "닭고기 1kg 마트",
+    "Chicken, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    3.5,
+    6
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-162",
+   "c": "mart",
+   "n": [
+    "샴푸 1병 마트",
+    "Shampoo at a supermarket"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "drugstore shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-170",
+   "c": "mart",
+   "n": [
+    "포르투갈 초콜릿 1팩",
+    "Portuguese chocolate pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-218",
+   "c": "mart",
+   "n": [
+    "리스본 사과 3개",
+    "Apples, three"
+   ],
+   "s": [
+    "3개",
+    "three"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "3개",
+    "three"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Ribeira Market price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-225",
+   "c": "mart",
+   "n": [
+    "리스본 계란 18알",
+    "Eggs, 18"
+   ],
+   "s": [
+    "18알",
+    "18 eggs"
+   ],
+   "f": [
+    4,
+    6
+   ],
+   "tg": [
+    "18알",
+    "18 eggs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-230",
+   "c": "mart",
+   "n": [
+    "리스본 닭고기 1kg 마트",
+    "Chicken, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    3.5,
+    6
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-238",
+   "c": "mart",
+   "n": [
+    "리스본 아이스크림 1통",
+    "Ice cream tub"
+   ],
+   "s": [
+    "1통",
+    "per tub"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "1통",
+    "per tub"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-240",
+   "c": "mart",
+   "n": [
+    "리스본 샴푸 1병 마트",
+    "Shampoo bottle"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    3,
+    6
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "drugstore shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 8.1,
+   "rip": 12.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-164",
+   "c": "mart",
+   "n": [
+    "세탁세제 1L 마트",
+    "Laundry detergent refill, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    2.5,
+    5
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-219",
+   "c": "mart",
+   "n": [
+    "리스본 오렌지 1kg 마트",
+    "Oranges, one kilo"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Ribeira Market price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-280",
+   "c": "mart",
+   "n": [
+    "리스본 아보카도 2개 마트",
+    "Avocados pack, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    3,
+    5
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.8,
+   "rip": 10.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-163",
+   "c": "mart",
+   "n": [
+    "휴지 6롤 마트",
+    "Toilet paper, 6 rolls"
+   ],
+   "s": [
+    "6롤",
+    "6 rolls"
+   ],
+   "f": [
+    2.2,
+    4.5
+   ],
+   "tg": [
+    "6롤",
+    "6 rolls"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.1,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-235",
+   "c": "mart",
+   "n": [
+    "리스본 잼 1병 마트",
+    "Jam jar"
+   ],
+   "s": [
+    "1병",
+    "per jar"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "1병",
+    "per jar"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.1,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-278",
+   "c": "mart",
+   "n": [
+    "리스본 차 20봉 마트",
+    "Tea, 20 bags"
+   ],
+   "s": [
+    "20봉",
+    "20 bags"
+   ],
+   "f": [
+    2.5,
+    4.5
+   ],
+   "tg": [
+    "20봉",
+    "20 bags"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 6.1,
+   "rip": 9.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-152",
+   "c": "mart",
+   "n": [
+    "감자 2kg 마트",
+    "Potatoes, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    2.2,
+    4
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-160",
+   "c": "mart",
+   "n": [
+    "치약 1개 마트",
+    "Toothpaste at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "drugstore shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-161",
+   "c": "mart",
+   "n": [
+    "비누 3개 마트",
+    "Soap, 3 bars"
+   ],
+   "s": [
+    "3개",
+    "3 bars"
+   ],
+   "f": [
+    2,
+    4
+   ],
+   "tg": [
+    "3개",
+    "3 bars"
+   ],
+   "tp": [
+    "드러그스토어",
+    "drugstore"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "드러그스토어 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "drugstore price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-220",
+   "c": "mart",
+   "n": [
+    "리스본 바나나 1kg 마트",
+    "Bananas, one kilo"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Ribeira Market price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-224",
+   "c": "mart",
+   "n": [
+    "리스본 요구르트 6입",
+    "Yoghurt, 6-pack"
+   ],
+   "s": [
+    "6입",
+    "6 packs"
+   ],
+   "f": [
+    2.5,
+    4
+   ],
+   "tg": [
+    "6입",
+    "6 packs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-232",
+   "c": "mart",
+   "n": [
+    "리스본 감자 2kg 마트",
+    "Potatoes, two kilos"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    2.2,
+    4
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.4,
+   "rip": 8.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-147",
+   "c": "mart",
+   "n": [
+    "버터 250g 마트",
+    "Butter, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    2.2,
+    3.8
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 5.1,
+   "rip": 7.6,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-143",
+   "c": "mart",
+   "n": [
+    "계란 12알 마트",
+    "Eggs, 12 at a supermarket"
+   ],
+   "s": [
+    "12알",
+    "12 eggs"
+   ],
+   "f": [
+    2.2,
+    3.6
+   ],
+   "tg": [
+    "12알",
+    "12 eggs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.9,
+   "rip": 7.2,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-221",
+   "c": "mart",
+   "n": [
+    "리스본 오이 2개",
+    "Cucumbers, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Ribeira Market shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-277",
+   "c": "mart",
+   "n": [
+    "리스본 주스 1L 마트",
+    "Juice, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    2,
+    3.5
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-279",
+   "c": "mart",
+   "n": [
+    "리스본 버터 250g 마트",
+    "Butter block, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    2.2,
+    3.5
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.7,
+   "rip": 7.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-142",
+   "c": "mart",
+   "n": [
+    "요구르트 4입 마트",
+    "Yoghurt, 4-pack"
+   ],
+   "s": [
+    "4입",
+    "4 packs"
+   ],
+   "f": [
+    1.8,
+    3
+   ],
+   "tg": [
+    "4입",
+    "4 packs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-158",
+   "c": "mart",
+   "n": [
+    "아이스크림 1개 마트",
+    "Ice cream at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    1.5,
+    3
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-159",
+   "c": "mart",
+   "n": [
+    "컵라면 1개 마트",
+    "Cup noodles at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    1.3,
+    3
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-226",
+   "c": "mart",
+   "n": [
+    "리스본 우유 2L",
+    "Milk, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    2,
+    3
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-233",
+   "c": "mart",
+   "n": [
+    "리스본 토마토 500g 마트",
+    "Tomatoes, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    1.6,
+    3
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Ribeira Market shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 4.1,
+   "rip": 6.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-157",
+   "c": "mart",
+   "n": [
+    "과자 1봉 마트",
+    "Snack bag at a supermarket"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    1.2,
+    2.8
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.8,
+   "rip": 5.6,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-168",
+   "c": "mart",
+   "n": [
+    "생수 6병 팩 마트",
+    "Water six-pack"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    1.4,
+    2.8
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.8,
+   "rip": 5.6,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-246",
+   "c": "mart",
+   "n": [
+    "리스본 생수 6병",
+    "Water pack, 6 bottles"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    1.4,
+    2.8
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.8,
+   "rip": 5.6,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-144",
+   "c": "mart",
+   "n": [
+    "식빵 1봉 마트",
+    "Bread loaf at a supermarket"
+   ],
+   "s": [
+    "1봉",
+    "one loaf"
+   ],
+   "f": [
+    1.4,
+    2.5
+   ],
+   "tg": [
+    "1봉",
+    "one loaf"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-155",
+   "c": "mart",
+   "n": [
+    "콜라 1.5L 마트",
+    "Cola, 1.5 L"
+   ],
+   "s": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-222",
+   "c": "mart",
+   "n": [
+    "리스본 당근 1kg 마트",
+    "Carrots, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Ribeira Market shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-223",
+   "c": "mart",
+   "n": [
+    "리스본 양배추 1통",
+    "Cabbage head"
+   ],
+   "s": [
+    "1통",
+    "each"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1통",
+    "each"
+   ],
+   "tp": [
+    "리베이라 시장",
+    "Ribeira Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리베이라 시장 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Ribeira Market price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-247",
+   "c": "mart",
+   "n": [
+    "리스본 콜라 1.5L 마트",
+    "Cola bottle, 1.5 L"
+   ],
+   "s": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "f": [
+    1.5,
+    2.5
+   ],
+   "tg": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3.4,
+   "rip": 5.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-153",
+   "c": "mart",
+   "n": [
+    "양파 1kg 마트",
+    "Onions, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    1.1,
+    2
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 2.7,
+   "rip": 4.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-227",
+   "c": "mart",
+   "n": [
+    "리스본 빵 2개",
+    "Portuguese rolls, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    1,
+    2
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "베이커리",
+    "bakery"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "베이커리 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "bakery price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 2.7,
+   "rip": 4.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-141",
+   "c": "mart",
+   "n": [
+    "우유 1L 마트",
+    "Milk, 1 L at a supermarket"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    0.9,
+    1.5
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 2.0,
+   "rip": 3.0,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-154",
+   "c": "mart",
+   "n": [
+    "생수 1.5L 마트",
+    "Water, 1.5 L"
+   ],
+   "s": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "f": [
+    0.4,
+    0.9
+   ],
+   "tg": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 1.2,
+   "rip": 1.8,
+   "fixed": 0
+  },
+  {
+   "id": "lisbon-v9-145",
+   "c": "mart",
+   "n": [
+    "포르투갈 빵 1개",
+    "Portuguese roll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    0.3,
+    0.7
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "베이커리",
+    "bakery"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "베이커리 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "bakery shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 0.9,
+   "rip": 1.4,
+   "fixed": 0
   },
   {
    "id": "lisbon-m26",

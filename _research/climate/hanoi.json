@@ -1,0 +1,97 @@
+{
+ "slug": "hanoi",
+ "name": [
+  "하노이",
+  "Hanoi"
+ ],
+ "tz": "Asia/Ho_Chi_Minh",
+ "lat": 21.0278,
+ "lng": 105.8342,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 20.9,
+   "lo": 14.2,
+   "rain_mm": 64,
+   "rain_days": 11.0
+  },
+  {
+   "m": 2,
+   "hi": 22.4,
+   "lo": 15.4,
+   "rain_mm": 51,
+   "rain_days": 9.2
+  },
+  {
+   "m": 3,
+   "hi": 25.8,
+   "lo": 19.0,
+   "rain_mm": 74,
+   "rain_days": 13.0
+  },
+  {
+   "m": 4,
+   "hi": 29.1,
+   "lo": 21.6,
+   "rain_mm": 99,
+   "rain_days": 11.8
+  },
+  {
+   "m": 5,
+   "hi": 31.8,
+   "lo": 24.8,
+   "rain_mm": 208,
+   "rain_days": 18.0
+  },
+  {
+   "m": 6,
+   "hi": 33.5,
+   "lo": 26.6,
+   "rain_mm": 245,
+   "rain_days": 17.1
+  },
+  {
+   "m": 7,
+   "hi": 32.8,
+   "lo": 26.3,
+   "rain_mm": 296,
+   "rain_days": 20.2
+  },
+  {
+   "m": 8,
+   "hi": 31.9,
+   "lo": 25.8,
+   "rain_mm": 397,
+   "rain_days": 24.1
+  },
+  {
+   "m": 9,
+   "hi": 30.8,
+   "lo": 24.8,
+   "rain_mm": 352,
+   "rain_days": 21.6
+  },
+  {
+   "m": 10,
+   "hi": 28.3,
+   "lo": 21.8,
+   "rain_mm": 186,
+   "rain_days": 13.4
+  },
+  {
+   "m": 11,
+   "hi": 26.1,
+   "lo": 19.1,
+   "rain_mm": 60,
+   "rain_days": 8.8
+  },
+  {
+   "m": 12,
+   "hi": 21.3,
+   "lo": 14.5,
+   "rain_mm": 34,
+   "rain_days": 6.8
+  }
+ ]
+}

@@ -232,6 +232,654 @@
  ],
  "items": [
   {
+   "id": "cairo-v9-012",
+   "c": "taxi",
+   "n": [
+    "렌터카 1일 소형",
+    "Compact rental car, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    1200,
+    2000
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "공항·다운타운 렌터카",
+    "airport / downtown desks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기사 포함 1,200EGP부터. 자차 운전은 비추천입니다.",
+    "Posted fare at airport / downtown desks; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 2700,
+   "rip": 4000,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-010",
+   "c": "taxi",
+   "n": [
+    "기차 룩소르",
+    "Train to Luxor"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "람시스 역",
+    "Ramses Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "9시간 400EGP, 침대칸 700EGP. 야간 열차는 2주 전에 팔립니다.",
+    "Posted fare at Ramses Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-211",
+   "c": "taxi",
+   "n": [
+    "카이로 → 다합 버스",
+    "Cairo → Dahab bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    400,
+    600
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "투르고만 버스터미널",
+    "Turgoman terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "9시간 400EGP. 야간 버스가 시간을 아낍니다.",
+    "Posted fare at Turgoman terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-212",
+   "c": "taxi",
+   "n": [
+    "카이로 → 샤름 버스",
+    "Cairo → Sharm bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "투르고만 버스터미널",
+    "Turgoman terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "8시간 300EGP. 항공편은 2,000EGP부터입니다.",
+    "Posted fare at Turgoman terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-001",
+   "c": "taxi",
+   "n": [
+    "공항 → 자말렉 택시",
+    "Airport → Zamalek taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "카이로공항 3터미널",
+    "CAI T3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "우버로 250EGP 안팎, 40분. 새벽에는 차가 적습니다.",
+    "Posted fare at CAI T3; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-011",
+   "c": "taxi",
+   "n": [
+    "버스 후르가다",
+    "Bus to Hurghada"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "투르고만 버스터미널",
+    "Turgoman terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "6시간 250EGP. 항공편이 1,500EGP부터입니다.",
+    "Posted fare at Turgoman terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-002",
+   "c": "taxi",
+   "n": [
+    "공항 → 마디 택시",
+    "Airport → Maadi taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    250,
+    350
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "카이로공항 3터미널",
+    "CAI T3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40분 250EGP. 공항 셔틀 100EGP + 메트로 조합도 가능합니다.",
+    "Posted fare at CAI T3; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-210",
+   "c": "taxi",
+   "n": [
+    "카이로 → 알렉산드리아 버스",
+    "Cairo → Alexandria bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    200,
+    300
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "투르고만 버스터미널",
+    "Turgoman terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 200EGP. 기차는 150EGP, 2시간 30분입니다.",
+    "Posted fare at Turgoman terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-009",
+   "c": "taxi",
+   "n": [
+    "기차 알렉산드리아",
+    "Train to Alexandria"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "람시스 역",
+    "Ramses Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 30분 150EGP, 1등석 250EGP. 30분 전에 도착하세요.",
+    "Posted fare at Ramses Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-003",
+   "c": "taxi",
+   "n": [
+    "공항 → 헬리오폴리스 택시",
+    "Airport → Heliopolis taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "카이로공항 3터미널",
+    "CAI T3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "15분 120EGP. 공항과 가장 가까운 동네입니다.",
+    "Posted fare at CAI T3; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-004",
+   "c": "taxi",
+   "n": [
+    "다운타운 → 기자 피라미드 택시",
+    "Downtown → Giza pyramids taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "타흐리르 광장",
+    "Tahrir Square"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "우버 120EGP, 30분. 정문이 아니라 남문으로 가는 차도 있습니다.",
+    "Posted fare at Tahrir Square; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-215",
+   "c": "taxi",
+   "n": [
+    "카이로 → 소카르나 버스",
+    "Cairo → Sokhna bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    100,
+    150
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "투르고만 버스터미널",
+    "Turgoman terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 30분 100EGP. 홍해 리조트로 갑니다.",
+    "Posted fare at Turgoman terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-005",
+   "c": "taxi",
+   "n": [
+    "다운타운 → 칸 엘 칼릴리 택시",
+    "Downtown → Khan el-Khalili taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "타흐리르 광장",
+    "Tahrir Square"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "15분 60EGP. 금요일 오후는 시장 입구가 막힙니다.",
+    "Posted fare at Tahrir Square; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-007",
+   "c": "taxi",
+   "n": [
+    "투투 3km",
+    "Tuk-tuk, 3 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "기자·마디",
+    "Giza / Maadi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3km 20~40EGP, 현금만 받습니다. 출발 전에 값을 정하세요.",
+    "Posted fare at Giza / Maadi; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 54,
+   "rip": 80,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-213",
+   "c": "taxi",
+   "n": [
+    "카이로 메트로 1일권",
+    "Cairo metro day pass"
+   ],
+   "s": [
+    "1일권",
+    "pass"
+   ],
+   "f": [
+    20,
+    30
+   ],
+   "tg": [
+    "1일권",
+    "pass"
+   ],
+   "tp": [
+    "메트로역",
+    "metro stations"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "20~30EGP, 1일 무제한. 여성 전용 칸이 있습니다.",
+    "Posted fare at metro stations; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 40,
+   "rip": 60,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-008",
+   "c": "taxi",
+   "n": [
+    "미니버스 1회",
+    "Minibus ride"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "시내 정류장",
+    "city stops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "8~15EGP, 정류장이 따로 없어 손을 들어 세웁니다.",
+    "Posted fare at city stops; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 20,
+   "rip": 30,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-013",
+   "c": "taxi",
+   "n": [
+    "휘발유 1L",
+    "Petrol, 1 litre"
+   ],
+   "s": [
+    "1L",
+    "1 litre"
+   ],
+   "f": [
+    13,
+    15
+   ],
+   "tg": [
+    "1L",
+    "1 litre"
+   ],
+   "tp": [
+    "왓타니아·모빌 주유소",
+    "Wataniya / Mobil"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1L 13~15EGP. 2026년 인상 후 가격입니다.",
+    "Posted fare at Wataniya / Mobil; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 20,
+   "rip": 30,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-214",
+   "c": "taxi",
+   "n": [
+    "카이로 트램 1회",
+    "Cairo tram ride"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    5,
+    10
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "트램 정류장",
+    "tram stops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5~10EGP, 현금만 받습니다. 카이로 동쪽 노선입니다.",
+    "Posted fare at tram stops; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 14,
+   "rip": 20,
+   "fixed": 0
+  },
+  {
    "id": "cai-airport",
    "c": "taxi",
    "ic": "taxi",
@@ -593,6 +1241,654 @@
    "ph": []
   },
   {
+   "id": "cairo-v9-278",
+   "c": "fruit",
+   "n": [
+    "카이로 무화과 2kg",
+    "Figs, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    100,
+    170
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "기자 시장",
+    "Giza market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기자 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Giza market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 230,
+   "rip": 340,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-279",
+   "c": "fruit",
+   "n": [
+    "카이로 포도 2kg",
+    "Grapes, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "기자 시장",
+    "Giza market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기자 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Giza market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-133",
+   "c": "fruit",
+   "n": [
+    "건살구 500g 마트",
+    "Dried apricots, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    80,
+    140
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "기자 시장",
+    "Giza market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기자 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Giza market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189,
+   "rip": 280,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-122",
+   "c": "fruit",
+   "n": [
+    "석류 1kg",
+    "Pomegranates, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    70,
+    120
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "기자 시장",
+    "Giza market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기자 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Giza market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-121",
+   "c": "fruit",
+   "n": [
+    "무화과 1kg",
+    "Figs, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    60,
+    110
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "기자 시장",
+    "Giza market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기자 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Giza market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 148,
+   "rip": 220,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-119",
+   "c": "fruit",
+   "n": [
+    "수박 1통 마트",
+    "Watermelon, whole"
+   ],
+   "s": [
+    "1통",
+    "whole"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1통",
+    "whole"
+   ],
+   "tp": [
+    "기자 시장",
+    "Giza market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기자 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Giza market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-277",
+   "c": "fruit",
+   "n": [
+    "카이로 사포테 1kg",
+    "Zapote, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "기자 시장",
+    "Giza market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기자 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Giza market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-120",
+   "c": "fruit",
+   "n": [
+    "포도 1kg",
+    "Grapes, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "기자 시장",
+    "Giza market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기자 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Giza market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-129",
+   "c": "fruit",
+   "n": [
+    "자두 1kg",
+    "Plums, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "기자 시장",
+    "Giza market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기자 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Giza market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-125",
+   "c": "fruit",
+   "n": [
+    "구아바 1kg",
+    "Guava, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "기자 시장",
+    "Giza market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기자 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Giza market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-131",
+   "c": "fruit",
+   "n": [
+    "컷과일 컵 마트",
+    "Fruit cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Downtown price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-132",
+   "c": "fruit",
+   "n": [
+    "파파야 1개",
+    "Papaya, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "기자 시장",
+    "Giza market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기자 시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Giza market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-280",
+   "c": "fruit",
+   "n": [
+    "카이로 수박 1/2통",
+    "Watermelon, half"
+   ],
+   "s": [
+    "1/2통",
+    "half"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1/2통",
+    "half"
+   ],
+   "tp": [
+    "기자 시장",
+    "Giza market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기자 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Giza market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-281",
+   "c": "fruit",
+   "n": [
+    "카이로 레몬 1kg",
+    "Lemons, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "기자 시장",
+    "Giza market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기자 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Giza market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-123",
+   "c": "fruit",
+   "n": [
+    "바나나 1kg 마트",
+    "Bananas, 1 kg at a market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    32,
+    55
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "기자 시장",
+    "Giza market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기자 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Giza market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 74,
+   "rip": 110,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-130",
+   "c": "fruit",
+   "n": [
+    "멜론 1개 마트",
+    "Melon, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    30,
+    55
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "기자 시장",
+    "Giza market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기자 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Giza market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 74,
+   "rip": 110,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-124",
+   "c": "fruit",
+   "n": [
+    "레몬 500g",
+    "Lemons, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "기자 시장",
+    "Giza market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기자 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Giza market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 61,
+   "rip": 90,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-303",
+   "c": "fruit",
+   "n": [
+    "카이로 수박 1컵",
+    "Watermelon cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Downtown price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 40,
+   "rip": 60,
+   "fixed": 0
+  },
+  {
    "id": "cairo-cai-feteer",
    "c": "fruit",
    "ic": "food",
@@ -743,6 +2039,1914 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "cairo-v9-091",
+   "c": "dining",
+   "n": [
+    "호텔 뷔페",
+    "Hotel buffet"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "자말렉 호텔",
+    "Zamalek hotels"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "자말렉 호텔 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Zamalek hotels tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-225",
+   "c": "dining",
+   "n": [
+    "카이로 케밥 접시 2인",
+    "Cairo kebab plate for two"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Downtown local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-099",
+   "c": "dining",
+   "n": [
+    "스시 세트",
+    "Sushi set"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "자말렉",
+    "Zamalek"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "자말렉 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Zamalek tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-090",
+   "c": "dining",
+   "n": [
+    "나일 강변 저녁",
+    "Nile riverside dinner"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "나일 강변",
+    "Nile riverside"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "나일 강변 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Nile riverside tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-089",
+   "c": "dining",
+   "n": [
+    "해산물 레스토랑 1kg",
+    "Seafood restaurant, 1 kg"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    250,
+    450
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "나일 강변",
+    "Nile riverside"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "나일 강변 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Nile riverside tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-101",
+   "c": "dining",
+   "n": [
+    "한국식 치킨",
+    "Korean fried chicken"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    300,
+    450
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "마디",
+    "Maadi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마디 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Maadi local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-100",
+   "c": "dining",
+   "n": [
+    "인도 커리 세트",
+    "Indian curry set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "자말렉",
+    "Zamalek"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "자말렉 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Zamalek local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-103",
+   "c": "dining",
+   "n": [
+    "레바논 메제 세트",
+    "Lebanese mezze set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "자말렉",
+    "Zamalek"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "자말렉 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Zamalek local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-226",
+   "c": "dining",
+   "n": [
+    "카이로 생선 구이",
+    "Cairo grilled fish"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "나일 강변",
+    "Nile riverside"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "나일 강변 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Nile riverside local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-064",
+   "c": "dining",
+   "n": [
+    "포아그라스 샌드위치",
+    "Foie gras sandwich"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "자말렉",
+    "Zamalek"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "자말렉 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Zamalek local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-066",
+   "c": "dining",
+   "n": [
+    "파타 마트",
+    "Fattah at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 시세. 무게를 재기 전에 값을 정하세요.",
+    "Downtown price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-088",
+   "c": "dining",
+   "n": [
+    "와인 바 1잔",
+    "Wine bar glass"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "자말렉",
+    "Zamalek"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "자말렉 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Zamalek price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-093",
+   "c": "dining",
+   "n": [
+    "헬리오폴리스 브런치",
+    "Heliopolis brunch"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "헬리오폴리스",
+    "Heliopolis"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "헬리오폴리스 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Heliopolis price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-094",
+   "c": "dining",
+   "n": [
+    "마디 브런치",
+    "Maadi brunch"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "마디",
+    "Maadi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마디 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Maadi price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-098",
+   "c": "dining",
+   "n": [
+    "이집트식 피자",
+    "Egyptian-style pizza"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Downtown local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-102",
+   "c": "dining",
+   "n": [
+    "중국 볶음면",
+    "Chinese fried noodles"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Downtown local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-114",
+   "c": "dining",
+   "n": [
+    "공항 푸드코트",
+    "Airport food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "카이로공항",
+    "CAI"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카이로공항 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "CAI dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-116",
+   "c": "dining",
+   "n": [
+    "자말렉 루프탑 1잔",
+    "Zamalek rooftop drink"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "자말렉",
+    "Zamalek"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "자말렉 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Zamalek price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-285",
+   "c": "dining",
+   "n": [
+    "카이로 탈리 세트",
+    "Cairo thali set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Downtown local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-057",
+   "c": "dining",
+   "n": [
+    "코프타 마트",
+    "Kofta at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    150,
+    230
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 시세. 무게를 재기 전에 값을 정하세요.",
+    "Downtown price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 310,
+   "rip": 460,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-059",
+   "c": "dining",
+   "n": [
+    "그릴 치킨 마트",
+    "Grilled chicken at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    150,
+    230
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 시세. 무게를 재기 전에 값을 정하세요.",
+    "Downtown price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 310,
+   "rip": 460,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-111",
+   "c": "dining",
+   "n": [
+    "맥도날드 카이로 세트",
+    "McDonald's Cairo set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    150,
+    220
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "맥도날드",
+    "McDonald's"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "맥도날드 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "McDonald's posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 297,
+   "rip": 440,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-092",
+   "c": "dining",
+   "n": [
+    "자말렉 카페 세트",
+    "Zamalek cafe set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "자말렉",
+    "Zamalek"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "자말렉 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Zamalek price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-112",
+   "c": "dining",
+   "n": [
+    "KFC 카이로 세트",
+    "KFC Cairo set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    140,
+    200
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "KFC",
+    "KFC"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "KFC 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "KFC posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-115",
+   "c": "dining",
+   "n": [
+    "시티스타즈 푸드코트",
+    "City Stars food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "시티스타즈 몰",
+    "City Stars"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시티스타즈 몰 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "City Stars dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-286",
+   "c": "dining",
+   "n": [
+    "카이로 콥티아 식당",
+    "Coptic diner plate"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "코프트 카이로",
+    "Coptic Cairo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코프트 카이로 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Coptic Cairo local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-104",
+   "c": "dining",
+   "n": [
+    "코샤리 세트 2인",
+    "Koshari set for two"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    120,
+    180
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Downtown local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-113",
+   "c": "dining",
+   "n": [
+    "이집트 패스트푸드 세트",
+    "Egyptian fast-food set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    100,
+    160
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Downtown posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 216,
+   "rip": 320,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-227",
+   "c": "dining",
+   "n": [
+    "카이로 쿠샤리 세트",
+    "Cairo koshari set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    100,
+    160
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Downtown local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 216,
+   "rip": 320,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-055",
+   "c": "dining",
+   "n": [
+    "마흐시 마트",
+    "Mahshi at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 시세. 무게를 재기 전에 값을 정하세요.",
+    "Downtown price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-067",
+   "c": "dining",
+   "n": [
+    "바미아 마트",
+    "Bamia at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 시세. 무게를 재기 전에 값을 정하세요.",
+    "Downtown price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-106",
+   "c": "dining",
+   "n": [
+    "이집트 소시지",
+    "Egyptian sausage"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Downtown; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-095",
+   "c": "dining",
+   "n": [
+    "이집트 아침 세트",
+    "Egyptian breakfast set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    80,
+    140
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Downtown local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189,
+   "rip": 280,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-224",
+   "c": "dining",
+   "n": [
+    "카이로 샤와르마 접시",
+    "Cairo shawarma plate"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    80,
+    140
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Downtown local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189,
+   "rip": 280,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-105",
+   "c": "dining",
+   "n": [
+    "훼이훼이 국수",
+    "Noodle soup bowl"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Downtown local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 176,
+   "rip": 260,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-110",
+   "c": "dining",
+   "n": [
+    "스타벅스 카이로 아메리카노",
+    "Starbucks Cairo americano"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    90,
+    130
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "스타벅스",
+    "Starbucks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스타벅스 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Starbucks posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 176,
+   "rip": 260,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-086",
+   "c": "dining",
+   "n": [
+    "시샤 카페",
+    "Shisha at a cafe"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    60,
+    120
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "자말렉",
+    "Zamalek"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "자말렉 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Zamalek price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-117",
+   "c": "dining",
+   "n": [
+    "퀸스 벨 라반 마트",
+    "Roz bel laban at a cafeteria"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    70,
+    110
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "이슬람 카이로",
+    "Islamic Cairo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "이슬람 카이로 시세. 무게를 재기 전에 값을 정하세요.",
+    "Islamic Cairo price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 148,
+   "rip": 220,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-051",
+   "c": "dining",
+   "n": [
+    "코샤리 마트",
+    "Koshari at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 시세. 무게를 재기 전에 값을 정하세요.",
+    "Downtown price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-074",
+   "c": "dining",
+   "n": [
+    "코나파 마트",
+    "Konafa at a sweets shop"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 시세. 무게를 재기 전에 값을 정하세요.",
+    "Downtown price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-076",
+   "c": "dining",
+   "n": [
+    "파투시 마트",
+    "Fattoush at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 시세. 무게를 재기 전에 값을 정하세요.",
+    "Downtown price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-072",
+   "c": "dining",
+   "n": [
+    "하라와 마트",
+    "Halawa at a sweets shop"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 시세. 무게를 재기 전에 값을 정하세요.",
+    "Downtown price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-077",
+   "c": "dining",
+   "n": [
+    "호모스 마트",
+    "Hummus at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 시세. 무게를 재기 전에 값을 정하세요.",
+    "Downtown price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-078",
+   "c": "dining",
+   "n": [
+    "타히니 마트",
+    "Tahini dip at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 시세. 무게를 재기 전에 값을 정하세요.",
+    "Downtown price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-096",
+   "c": "dining",
+   "n": [
+    "쌀 푸딩 마트",
+    "Rice pudding at a sweets shop"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 시세. 무게를 재기 전에 값을 정하세요.",
+    "Downtown price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-097",
+   "c": "dining",
+   "n": [
+    "사흘라브 마트",
+    "Sahlab at a cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Downtown price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-109",
+   "c": "dining",
+   "n": [
+    "이집트 아이스크림",
+    "Egyptian ice cream"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Downtown; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-108",
+   "c": "dining",
+   "n": [
+    "군고구마 노점",
+    "Roasted sweet potato"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    25,
+    45
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Downtown; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 61,
+   "rip": 90,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-053",
+   "c": "dining",
+   "n": [
+    "타미야 마트",
+    "Taameya at a market"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 시세. 무게를 재기 전에 값을 정하세요.",
+    "Downtown price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54,
+   "rip": 80,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-080",
+   "c": "dining",
+   "n": [
+    "샤이 마트",
+    "Shai tea at a cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Downtown price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 54,
+   "rip": 80,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-081",
+   "c": "dining",
+   "n": [
+    "민트 차 마트",
+    "Mint tea at a cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Downtown price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 54,
+   "rip": 80,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-107",
+   "c": "dining",
+   "n": [
+    "구운 옥수수 노점",
+    "Grilled corn"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Downtown; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54,
+   "rip": 80,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-287",
+   "c": "dining",
+   "n": [
+    "카이로 길거리 콘",
+    "Street corn cup"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Downtown; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 40,
+   "rip": 60,
+   "fixed": 0
   },
   {
    "id": "cai-koshary",
@@ -2242,6 +5446,1626 @@
    "ph": []
   },
   {
+   "id": "cairo-v9-209",
+   "c": "gift",
+   "n": [
+    "이집트 은반지",
+    "Egyptian silver ring"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    700
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Khan el-Khalili price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-262",
+   "c": "gift",
+   "n": [
+    "카이로 은 팔찌",
+    "Cairo silver bracelet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    700
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Khan el-Khalili shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-272",
+   "c": "gift",
+   "n": [
+    "카이로 견과 1kg",
+    "Cairo nuts, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "카이로 시내",
+    "central Cairo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카이로 시내 가격. 선물 포장은 5~10% 추가됩니다.",
+    "central Cairo price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-273",
+   "c": "gift",
+   "n": [
+    "카이로 건과일 1kg",
+    "Cairo dried fruit, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    350,
+    600
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "카이로 시내",
+    "central Cairo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카이로 시내 가격. 선물 포장은 5~10% 추가됩니다.",
+    "central Cairo price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-187",
+   "c": "gift",
+   "n": [
+    "이집트 램프 소형",
+    "Small Egyptian lamp"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    250,
+    500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Khan el-Khalili price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-276",
+   "c": "gift",
+   "n": [
+    "카이로 도장",
+    "Cairo seal"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Khan el-Khalili price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-182",
+   "c": "gift",
+   "n": [
+    "이집트 향수 오일 12ml",
+    "Egyptian perfume oil, 12 ml"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    200,
+    450
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Khan el-Khalili price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-204",
+   "c": "gift",
+   "n": [
+    "이집트 가죽 지갑",
+    "Egyptian leather wallet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    450
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Khan el-Khalili price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-263",
+   "c": "gift",
+   "n": [
+    "카이로 가죽 지갑",
+    "Cairo leather wallet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    450
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Khan el-Khalili price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-265",
+   "c": "gift",
+   "n": [
+    "카이로 실크 쿠션",
+    "Cairo silk cushion"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    450
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Khan el-Khalili shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-301",
+   "c": "gift",
+   "n": [
+    "카이로 실크 스카프 2",
+    "Cairo silk scarf"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    200,
+    450
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Khan el-Khalili price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-179",
+   "c": "gift",
+   "n": [
+    "카르투슈 목걸이",
+    "Cartouche necklace"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    400
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Khan el-Khalili price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-261",
+   "c": "gift",
+   "n": [
+    "카이로 도자기 주전자",
+    "Cairo ceramic pot"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    400
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Khan el-Khalili shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-181",
+   "c": "gift",
+   "n": [
+    "알라바스터 공예 소품",
+    "Alabaster craft"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    350
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Khan el-Khalili price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-192",
+   "c": "gift",
+   "n": [
+    "이집트 꿀 500g 마트",
+    "Egyptian honey, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "다운타운 시장",
+    "downtown market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 시장 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "downtown market price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-208",
+   "c": "gift",
+   "n": [
+    "이집트 향수병",
+    "Egyptian perfume bottle"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    350
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Khan el-Khalili price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-260",
+   "c": "gift",
+   "n": [
+    "카이로 마블 접시",
+    "Cairo marbled plate"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    350
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Khan el-Khalili price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-264",
+   "c": "gift",
+   "n": [
+    "카이로 가죽 벨트",
+    "Cairo leather belt"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    350
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Khan el-Khalili price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-267",
+   "c": "gift",
+   "n": [
+    "카이로 나무 상자",
+    "Cairo wooden box"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    350
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Khan el-Khalili price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-297",
+   "c": "gift",
+   "n": [
+    "카이로 나무 쟁반",
+    "Cairo wooden tray"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    350
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Khan el-Khalili price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-203",
+   "c": "gift",
+   "n": [
+    "이집트 직조 가방",
+    "Woven Egyptian bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Khan el-Khalili price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-259",
+   "c": "gift",
+   "n": [
+    "카이로 아랍어 서예",
+    "Cairo Arabic calligraphy"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    100,
+    300
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Khan el-Khalili price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-271",
+   "c": "gift",
+   "n": [
+    "카이로 로쿰 1kg",
+    "Cairo delight box"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "카이로 시내",
+    "central Cairo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카이로 시내 가격. 선물 포장은 5~10% 추가됩니다.",
+    "central Cairo price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-275",
+   "c": "gift",
+   "n": [
+    "카이로 직조 가방",
+    "Cairo woven bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Khan el-Khalili price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-202",
+   "c": "gift",
+   "n": [
+    "이집트 목각 인형",
+    "Egyptian wooden doll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    120,
+    280
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Khan el-Khalili shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 378,
+   "rip": 560,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-274",
+   "c": "gift",
+   "n": [
+    "카이로 목각 인형",
+    "Cairo wooden doll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    120,
+    280
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Khan el-Khalili price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 378,
+   "rip": 560,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-194",
+   "c": "gift",
+   "n": [
+    "이집트 차 세트 마트",
+    "Egyptian tea set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    120,
+    250
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Khan el-Khalili price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-199",
+   "c": "gift",
+   "n": [
+    "투탕카멘 마스크 미니",
+    "Tutankhamun mask miniature"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    100,
+    250
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "이집트 박물관 앞",
+    "by the Egyptian Museum"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "이집트 박물관 앞 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "by the Egyptian Museum price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-200",
+   "c": "gift",
+   "n": [
+    "이집트 도자기 컵",
+    "Egyptian ceramic cup"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    100,
+    250
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Khan el-Khalili price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-268",
+   "c": "gift",
+   "n": [
+    "카이로 크리스탈 찻잔",
+    "Cairo crystal tea glass"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    100,
+    250
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Khan el-Khalili price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-270",
+   "c": "gift",
+   "n": [
+    "카이로 커피 분말 선물",
+    "Cairo coffee gift"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    120,
+    250
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "카이로 시내",
+    "central Cairo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카이로 시내 판매가. 공항 면세점은 1.3~2배입니다.",
+    "central Cairo shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-300",
+   "c": "gift",
+   "n": [
+    "카이로 가죽 필통",
+    "Cairo leather pencil case"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    100,
+    250
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Khan el-Khalili price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-193",
+   "c": "gift",
+   "n": [
+    "이집트 초콜릿 선물",
+    "Egyptian chocolate gift"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Downtown shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-198",
+   "c": "gift",
+   "n": [
+    "피라미드 미니어처",
+    "Pyramid miniature"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    80,
+    200
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "기자 기념품점",
+    "Giza souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기자 기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Giza souvenir shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-201",
+   "c": "gift",
+   "n": [
+    "이집트 향초",
+    "Egyptian scented candle"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Khan el-Khalili price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-269",
+   "c": "gift",
+   "n": [
+    "카이로 향초 마트",
+    "Cairo scented candle"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "카이로 시내",
+    "central Cairo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카이로 시내 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "central Cairo price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-296",
+   "c": "gift",
+   "n": [
+    "카이로 타월 마트",
+    "Cairo towel"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "카이로 시내",
+    "central Cairo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카이로 시내 판매가. 공항 면세점은 1.3~2배입니다.",
+    "central Cairo shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-205",
+   "c": "gift",
+   "n": [
+    "이집트 코스터 세트",
+    "Egyptian coaster set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    80,
+    180
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Khan el-Khalili price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-266",
+   "c": "gift",
+   "n": [
+    "카이로 자수 손수건",
+    "Cairo embroidered handkerchief"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    60,
+    150
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Khan el-Khalili shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-207",
+   "c": "gift",
+   "n": [
+    "이집트 손수건",
+    "Egyptian handkerchief"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    60,
+    140
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Downtown price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 189,
+   "rip": 280,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-206",
+   "c": "gift",
+   "n": [
+    "이집트 향 스틱",
+    "Egyptian incense sticks"
+   ],
+   "s": [
+    "1묶음",
+    "one bundle"
+   ],
+   "f": [
+    40,
+    100
+   ],
+   "tg": [
+    "1묶음",
+    "one bundle"
+   ],
+   "tp": [
+    "칸 엘 칼릴리",
+    "Khan el-Khalili"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "칸 엘 칼릴리 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Khan el-Khalili price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-190",
+   "c": "gift",
+   "n": [
+    "허브 차 100g 마트",
+    "Herbal tea pack, 100 g"
+   ],
+   "s": [
+    "100g",
+    "100 g"
+   ],
+   "f": [
+    40,
+    90
+   ],
+   "tg": [
+    "100g",
+    "100 g"
+   ],
+   "tp": [
+    "다운타운 시장",
+    "downtown market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 시장 판매가. 공항 면세점은 1.3~2배입니다.",
+    "downtown market shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-196",
+   "c": "gift",
+   "n": [
+    "이집트 자석 3개",
+    "Egyptian magnets, 3"
+   ],
+   "s": [
+    "3개",
+    "3 pcs"
+   ],
+   "f": [
+    40,
+    90
+   ],
+   "tg": [
+    "3개",
+    "3 pcs"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Downtown price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-197",
+   "c": "gift",
+   "n": [
+    "이집트 엽서 10장",
+    "Egyptian postcards, 10"
+   ],
+   "s": [
+    "10장",
+    "10 sheets"
+   ],
+   "f": [
+    20,
+    60
+   ],
+   "tg": [
+    "10장",
+    "10 sheets"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다운타운 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Downtown shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 81,
+   "rip": 120,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-298",
+   "c": "gift",
+   "n": [
+    "카이로 엽서 세트 마트",
+    "Cairo postcard set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    20,
+    60
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "카이로 시내",
+    "central Cairo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카이로 시내 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "central Cairo price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 81,
+   "rip": 120,
+   "fixed": 0
+  },
+  {
    "id": "cairo-c054",
    "c": "gift",
    "ic": "gift",
@@ -3122,6 +7946,1518 @@
    "ph": []
   },
   {
+   "id": "cairo-v9-032",
+   "c": "ticket",
+   "n": [
+    "화이트 사막 2일",
+    "White Desert two days"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    4000,
+    6000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "카이로 픽업",
+    "Cairo pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2일 4,000EGP, 캠프·식사 포함. 밤 기온이 10도까지 떨어집니다.",
+    "Posted gate price at Cairo pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 8100,
+   "rip": 12000,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-028",
+   "c": "ticket",
+   "n": [
+    "룩소르 열기구",
+    "Luxor hot-air balloon"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    3000,
+    5000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "룩소르",
+    "Luxor"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3,000~5,000EGP, 새벽 4시 픽업. 바람이 세면 취소됩니다.",
+    "Posted gate price at Luxor; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 6750,
+   "rip": 10000,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-033",
+   "c": "ticket",
+   "n": [
+    "후르가다 2일",
+    "Hurghada two-day trip"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    3000,
+    4500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "카이로 픽업",
+    "Cairo pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2일 3,000EGP, 다이빙 추가 1,500EGP입니다.",
+    "Posted gate price at Cairo pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 6075,
+   "rip": 9000,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-030",
+   "c": "ticket",
+   "n": [
+    "알렉산드리아 1일 투어",
+    "Alexandria day tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    2000,
+    3000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "카이로 픽업",
+    "Cairo pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 2,000EGP, 점심 포함. 기차로 혼자 가면 250EGP입니다.",
+    "Posted gate price at Cairo pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 4050,
+   "rip": 6000,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-031",
+   "c": "ticket",
+   "n": [
+    "파이윰 1일 투어",
+    "Fayoum day tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "카이로 픽업",
+    "Cairo pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 1,500EGP, 와디 엘히탄 포함. 사막 호수가 볼 만합니다.",
+    "Posted gate price at Cairo pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 3375,
+   "rip": 5000,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-040",
+   "c": "ticket",
+   "n": [
+    "사진 투어",
+    "Photo walk"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    800,
+    1500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "이슬람 카이로",
+    "Islamic Cairo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 800EGP, 보정본 20장. 금요일은 사람이 가장 많습니다.",
+    "Posted gate price at Islamic Cairo; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-029",
+   "c": "ticket",
+   "n": [
+    "룩소르 왕가의 계곡",
+    "Valley of the Kings"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    750,
+    1000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "룩소르",
+    "Luxor"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "750~1,000EGP, 무덤 3곳. 투탕카멘 무덤은 따로 500EGP입니다.",
+    "Posted gate price at Luxor; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1350,
+   "rip": 2000,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-042",
+   "c": "ticket",
+   "n": [
+    "낚시 투어 4시간",
+    "Fishing trip, 4 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    600,
+    1000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "나일 강변",
+    "Nile riverside"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "4시간 600EGP, 장비 포함. 강에서 잡은 물고기는 조리해 줍니다.",
+    "Posted gate price at Nile riverside; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1350,
+   "rip": 2000,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-218",
+   "c": "ticket",
+   "n": [
+    "카이로 스파 90분",
+    "Cairo spa, 90 min"
+   ],
+   "s": [
+    "90분",
+    "90 min"
+   ],
+   "f": [
+    600,
+    1000
+   ],
+   "tg": [
+    "90분",
+    "90 min"
+   ],
+   "tp": [
+    "자말렉·헬리오폴리스",
+    "Zamalek / Heliopolis"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90분 600EGP, 사우나 포함. 예약이 필요합니다.",
+    "Posted gate price at Zamalek / Heliopolis; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 1350,
+   "rip": 2000,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-043",
+   "c": "ticket",
+   "n": [
+    "승마 1시간",
+    "Horse ride, 1 hour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "피라미드 뒤 사막",
+    "desert behind the pyramids"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 500EGP, 헬멧 포함. 말 관리 상태를 먼저 보세요.",
+    "Posted gate price at desert behind the pyramids; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-041",
+   "c": "ticket",
+   "n": [
+    "자전거 투어",
+    "Bicycle tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "마디·자말렉",
+    "Maadi / Zamalek"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 500EGP, 자전거·헬멧 포함. 차량이 많은 구간을 피합니다.",
+    "Posted gate price at Maadi / Zamalek; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-222",
+   "c": "ticket",
+   "n": [
+    "카이로 도예 교실",
+    "Cairo pottery class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "푸스타트",
+    "Fustat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 500EGP, 재료 포함. 완성품은 일주일 뒤 찾습니다.",
+    "Posted gate price at Fustat; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-017",
+   "c": "ticket",
+   "n": [
+    "국가 이집트 문명 박물관",
+    "National Museum of Egyptian Civilization"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    700
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "푸스타트",
+    "Fustat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "500~700EGP, 왕실 미이라관 포함. 2시간이면 충분합니다.",
+    "Posted gate price at Fustat; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-049",
+   "c": "ticket",
+   "n": [
+    "공항 라운지",
+    "Airport lounge"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "카이로공항 3터미널",
+    "CAI T3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "400~700EGP, 3시간. 카드 무료 라운지를 먼저 확인하세요.",
+    "Posted gate price at CAI T3; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-217",
+   "c": "ticket",
+   "n": [
+    "카이로 오페라",
+    "Cairo Opera House"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "자말렉",
+    "Zamalek"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "300EGP부터, 발코니석 600EGP. 프로그램을 먼저 확인하세요.",
+    "Posted gate price at Zamalek; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-016",
+   "c": "ticket",
+   "n": [
+    "다슈르 피라미드",
+    "Dahshur pyramids entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    450
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다슈르",
+    "Dahshur"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "300~450EGP, 40분 거리. 사람이 적어 사진이 좋습니다.",
+    "Posted gate price at Dahshur; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-044",
+   "c": "ticket",
+   "n": [
+    "클럽 입장",
+    "Club entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "자말렉·헬리오폴리스",
+    "Zamalek / Heliopolis"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "입장 200EGP, 테이블 미니멈 500EGP 별도입니다.",
+    "Posted gate price at Zamalek / Heliopolis; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-048",
+   "c": "ticket",
+   "n": [
+    "짐 배송 호텔→공항",
+    "Luggage delivery hotel → airport"
+   ],
+   "s": [
+    "1개",
+    "per bag"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "1개",
+    "per bag"
+   ],
+   "tp": [
+    "호텔 프런트",
+    "hotel front desk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1개 200EGP부터, 전날 접수. 당일 도착은 오전 마감입니다.",
+    "Posted gate price at hotel front desk; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-220",
+   "c": "ticket",
+   "n": [
+    "카이로 재즈 클럽",
+    "Cairo jazz club"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "자말렉",
+    "Zamalek"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "커버 200EGP, 음료 별도. 22시 공연이 좋습니다.",
+    "Posted gate price at Zamalek; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-282",
+   "c": "ticket",
+   "n": [
+    "카이로 마사지 45분",
+    "Cairo massage, 45 min"
+   ],
+   "s": [
+    "45분",
+    "45 min"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "45분",
+    "45 min"
+   ],
+   "tp": [
+    "자말렉",
+    "Zamalek"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "45분 250EGP, 어깨·등 위주입니다.",
+    "Posted gate price at Zamalek; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-036",
+   "c": "ticket",
+   "n": [
+    "하맘 60분",
+    "Hammam, 60 min"
+   ],
+   "s": [
+    "60분",
+    "60 min"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "60분",
+    "60 min"
+   ],
+   "tp": [
+    "이슬람 카이로",
+    "Islamic Cairo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "60분 200EGP, 비누 마사지 포함. 남녀 시간대가 나뉩니다.",
+    "Posted gate price at Islamic Cairo; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-038",
+   "c": "ticket",
+   "n": [
+    "네일 1회",
+    "Manicure"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "자말렉·마디",
+    "Zamalek / Maadi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "200EGP부터, 젤은 350EGP입니다.",
+    "Posted gate price at Zamalek / Maadi; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-219",
+   "c": "ticket",
+   "n": [
+    "카이로 사우나 1회",
+    "Cairo sauna session"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "자말렉",
+    "Zamalek"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 200EGP, 수건 포함. 남녀 시간대가 나뉩니다.",
+    "Posted gate price at Zamalek; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-283",
+   "c": "ticket",
+   "n": [
+    "카이로 네일 마트",
+    "Cairo nail salon"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "자말렉",
+    "Zamalek"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "200EGP부터, 젤은 350EGP입니다.",
+    "Posted gate price at Zamalek; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-035",
+   "c": "ticket",
+   "n": [
+    "발마사지 45분",
+    "Foot massage, 45 min"
+   ],
+   "s": [
+    "45분",
+    "45 min"
+   ],
+   "f": [
+    200,
+    300
+   ],
+   "tg": [
+    "45분",
+    "45 min"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "45분 200EGP. 호텔 스파는 2배입니다.",
+    "Posted gate price at Downtown; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-039",
+   "c": "ticket",
+   "n": [
+    "요가 클래스 1회",
+    "Yoga class, drop-in"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "자말렉·마디",
+    "Zamalek / Maadi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 150EGP, 매트 대여 무료입니다.",
+    "Posted gate price at Zamalek / Maadi; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-019",
+   "c": "ticket",
+   "n": [
+    "술탄 하산 모스크",
+    "Sultan Hassan Mosque"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "이슬람 카이로",
+    "Islamic Cairo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100~200EGP, 45분. 입구에서 신발을 벗습니다.",
+    "Posted gate price at Islamic Cairo; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-021",
+   "c": "ticket",
+   "n": [
+    "마니알 궁전",
+    "Manial Palace"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "로다섬",
+    "Roda Island"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100~200EGP, 1시간. 정원이 조용합니다.",
+    "Posted gate price at Roda Island; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-024",
+   "c": "ticket",
+   "n": [
+    "동굴 교회",
+    "Cave Church"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "모카탐",
+    "Mokattam"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100~200EGP, 계단이 많습니다. 저녁 조명이 좋습니다.",
+    "Posted gate price at Mokattam; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-025",
+   "c": "ticket",
+   "n": [
+    "코프트 카이로 교회",
+    "Coptic Cairo churches"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "코프트 카이로",
+    "Coptic Cairo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100~200EGP, 교회 4곳을 한 번에 봅니다.",
+    "Posted gate price at Coptic Cairo; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-026",
+   "c": "ticket",
+   "n": [
+    "벤 에즈라 회당",
+    "Ben Ezra Synagogue"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "코프트 카이로",
+    "Coptic Cairo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100~200EGP, 20분. 오전이 한산합니다.",
+    "Posted gate price at Coptic Cairo; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-223",
+   "c": "ticket",
+   "n": [
+    "카이로 자전거 대여 1일",
+    "Cairo bike rental, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "마디",
+    "Maadi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 100EGP, 자물쇠 포함. 마디 안이 가장 안전합니다.",
+    "Posted gate price at Maadi; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-037",
+   "c": "ticket",
+   "n": [
+    "이발",
+    "Haircut"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100~180EGP, 30분. 예약 없이 들어갑니다.",
+    "Posted gate price at Downtown; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-046",
+   "c": "ticket",
+   "n": [
+    "볼링 1게임",
+    "Bowling, one game"
+   ],
+   "s": [
+    "1게임",
+    "one game"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1게임",
+    "one game"
+   ],
+   "tp": [
+    "마디·헬리오폴리스",
+    "Maadi / Heliopolis"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1게임 100EGP, 신발 30EGP입니다.",
+    "Posted gate price at Maadi / Heliopolis; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-045",
+   "c": "ticket",
+   "n": [
+    "영화관 1회",
+    "Cinema ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    160
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "시내 몰",
+    "city malls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100~160EGP, 영어 자막 여부를 확인하세요.",
+    "Posted gate price at city malls; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 216,
+   "rip": 320,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-284",
+   "c": "ticket",
+   "n": [
+    "카이로 영화관 마트",
+    "Cairo cinema ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    160
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "시내 몰",
+    "city malls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100~160EGP, 영어 자막 여부를 확인하세요.",
+    "Posted gate price at city malls; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 216,
+   "rip": 320,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-022",
+   "c": "ticket",
+   "n": [
+    "아브딘 궁전",
+    "Abdeen Palace"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    150
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100~150EGP, 1시간. 사진 촬영은 별도입니다.",
+    "Posted gate price at Downtown; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-023",
+   "c": "ticket",
+   "n": [
+    "바론 궁전",
+    "Baron Palace"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    150
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "헬리오폴리스",
+    "Heliopolis"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100~150EGP, 외관만 보는 날이 많습니다. 방문 전에 확인하세요.",
+    "Posted gate price at Heliopolis; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-216",
+   "c": "ticket",
+   "n": [
+    "카이로 동물원",
+    "Cairo Zoo"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100,
+    150
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "기자",
+    "Giza"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "100~150EGP, 2시간. 주말 오후는 붐빕니다.",
+    "Posted gate price at Giza; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-020",
+   "c": "ticket",
+   "n": [
+    "알 아즈하르 모스크",
+    "Al-Azhar Mosque"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    50,
+    100
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "이슬람 카이로",
+    "Islamic Cairo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "입장 무료, 기부 50EGP. 예배 시간에는 관광객 입장이 멈춥니다.",
+    "Posted gate price at Islamic Cairo; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-027",
+   "c": "ticket",
+   "n": [
+    "와디 데글라 보호구역",
+    "Wadi Degla reserve"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    50,
+    100
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "마디",
+    "Maadi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "50~100EGP, 산책로가 5km. 자전거를 가져가면 좋습니다.",
+    "Posted gate price at Maadi; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-221",
+   "c": "ticket",
+   "n": [
+    "카이로 사진 인화",
+    "Cairo photo print"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    10,
+    20
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "다운타운",
+    "Downtown"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1장 10EGP, 10분. 4x6 기준입니다.",
+    "Posted gate price at Downtown; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 27,
+   "rip": 40,
+   "fixed": 0
+  },
+  {
    "id": "cairo-c038",
    "c": "ticket",
    "ic": "ticket",
@@ -3735,6 +10071,2814 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "cairo-v9-174",
+   "c": "mart",
+   "n": [
+    "보조배터리",
+    "Power bank"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    400,
+    800
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가",
+    "electronics shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "electronics shops shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-257",
+   "c": "mart",
+   "n": [
+    "카이로 보조배터리 마트",
+    "Power bank, 20000 mAh"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    400,
+    800
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가",
+    "electronics shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "electronics shops shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-154",
+   "c": "mart",
+   "n": [
+    "양고기 1kg 마트",
+    "Lamb, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    450,
+    650
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 878,
+   "rip": 1300,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-153",
+   "c": "mart",
+   "n": [
+    "소고기 1kg 마트",
+    "Beef, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    400,
+    600
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-248",
+   "c": "mart",
+   "n": [
+    "카이로 꿀 1kg 마트",
+    "Honey, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-241",
+   "c": "mart",
+   "n": [
+    "카이로 닭고기 2kg",
+    "Chicken, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    300,
+    450
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-239",
+   "c": "mart",
+   "n": [
+    "카이로 치즈 1kg",
+    "White cheese, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-242",
+   "c": "mart",
+   "n": [
+    "카이로 생선 2kg",
+    "Fish, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-173",
+   "c": "mart",
+   "n": [
+    "접이식 우산",
+    "Folding umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-256",
+   "c": "mart",
+   "n": [
+    "카이로 우산 1개",
+    "Umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-178",
+   "c": "mart",
+   "n": [
+    "견과류 500g 마트",
+    "Nuts, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    150,
+    280
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 378,
+   "rip": 560,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-246",
+   "c": "mart",
+   "n": [
+    "카이로 커피 500g",
+    "Coffee, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    150,
+    280
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 378,
+   "rip": 560,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-139",
+   "c": "mart",
+   "n": [
+    "쌀 5kg 마트",
+    "Rice, 5 kg"
+   ],
+   "s": [
+    "5kg",
+    "5 kg"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "5kg",
+    "5 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-240",
+   "c": "mart",
+   "n": [
+    "카이로 햄 500g",
+    "Turkey ham, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-245",
+   "c": "mart",
+   "n": [
+    "카이로 쌀 5kg 마트",
+    "Rice bag, 5 kg"
+   ],
+   "s": [
+    "5kg",
+    "5 kg"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "5kg",
+    "5 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-254",
+   "c": "mart",
+   "n": [
+    "카이로 세제 2L",
+    "Laundry detergent, 2 L"
+   ],
+   "s": [
+    "2L",
+    "2 L"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "2L",
+    "2 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-152",
+   "c": "mart",
+   "n": [
+    "닭고기 1kg 마트",
+    "Chicken, 1 kg at a supermarket"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    160,
+    240
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 324,
+   "rip": 480,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-148",
+   "c": "mart",
+   "n": [
+    "치즈 500g 마트",
+    "White cheese, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-175",
+   "c": "mart",
+   "n": [
+    "수건 1장 마트",
+    "Towel at a supermarket"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-249",
+   "c": "mart",
+   "n": [
+    "카이로 과자 1상자",
+    "Egyptian sweets box"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-253",
+   "c": "mart",
+   "n": [
+    "카이로 휴지 12롤",
+    "Toilet paper, 12 rolls"
+   ],
+   "s": [
+    "12롤",
+    "12 rolls"
+   ],
+   "f": [
+    120,
+    200
+   ],
+   "tg": [
+    "12롤",
+    "12 rolls"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-255",
+   "c": "mart",
+   "n": [
+    "카이로 수건 2장",
+    "Towels, 2"
+   ],
+   "s": [
+    "2장",
+    "2 pcs"
+   ],
+   "f": [
+    100,
+    200
+   ],
+   "tg": [
+    "2장",
+    "2 pcs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 270,
+   "rip": 400,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-155",
+   "c": "mart",
+   "n": [
+    "생선 1kg 마트",
+    "Fish, 1 kg at a market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-162",
+   "c": "mart",
+   "n": [
+    "무알콜 맥주 6캔",
+    "Non-alcoholic beer, 6 cans"
+   ],
+   "s": [
+    "6캔",
+    "6 cans"
+   ],
+   "f": [
+    120,
+    180
+   ],
+   "tg": [
+    "6캔",
+    "6 cans"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-295",
+   "c": "mart",
+   "n": [
+    "카이로 차 500g 마트",
+    "Cairo tea, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    100,
+    180
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-169",
+   "c": "mart",
+   "n": [
+    "샴푸 1병 마트",
+    "Shampoo at a supermarket"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    90,
+    160
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 216,
+   "rip": 320,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-172",
+   "c": "mart",
+   "n": [
+    "벌레 퇴치 스프레이",
+    "Insect repellent spray"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    90,
+    160
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트·약국",
+    "supermarket / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·약국 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket / pharmacy shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 216,
+   "rip": 320,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-177",
+   "c": "mart",
+   "n": [
+    "건과일 500g 마트",
+    "Dried fruit, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    90,
+    160
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 216,
+   "rip": 320,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-252",
+   "c": "mart",
+   "n": [
+    "카이로 샴푸 1병",
+    "Shampoo bottle"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    90,
+    160
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 216,
+   "rip": 320,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-147",
+   "c": "mart",
+   "n": [
+    "커피 250g 마트",
+    "Coffee, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    90,
+    150
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-171",
+   "c": "mart",
+   "n": [
+    "세탁세제 1L 마트",
+    "Laundry detergent refill, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    80,
+    140
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 189,
+   "rip": 280,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-237",
+   "c": "mart",
+   "n": [
+    "카이로 계란 18알",
+    "Eggs, 18"
+   ],
+   "s": [
+    "18알",
+    "18 eggs"
+   ],
+   "f": [
+    90,
+    140
+   ],
+   "tg": [
+    "18알",
+    "18 eggs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 189,
+   "rip": 280,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-251",
+   "c": "mart",
+   "n": [
+    "카이로 치약 2개",
+    "Toothpaste, 2"
+   ],
+   "s": [
+    "2개",
+    "2 pcs"
+   ],
+   "f": [
+    80,
+    140
+   ],
+   "tg": [
+    "2개",
+    "2 pcs"
+   ],
+   "tp": [
+    "약국·마트",
+    "pharmacy / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "약국·마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "pharmacy / supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 189,
+   "rip": 280,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-293",
+   "c": "mart",
+   "n": [
+    "카이로 생수 12병",
+    "Water, 12 bottles"
+   ],
+   "s": [
+    "12병",
+    "12 bottles"
+   ],
+   "f": [
+    80,
+    130
+   ],
+   "tg": [
+    "12병",
+    "12 bottles"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 176,
+   "rip": 260,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-142",
+   "c": "mart",
+   "n": [
+    "식용유 1L 마트",
+    "Cooking oil refill, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    70,
+    120
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-170",
+   "c": "mart",
+   "n": [
+    "휴지 6롤 마트",
+    "Toilet paper, 6 rolls"
+   ],
+   "s": [
+    "6롤",
+    "6 rolls"
+   ],
+   "f": [
+    70,
+    120
+   ],
+   "tg": [
+    "6롤",
+    "6 rolls"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-289",
+   "c": "mart",
+   "n": [
+    "카이로 무화과 1kg 마트",
+    "Fresh figs, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    70,
+    120
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162,
+   "rip": 240,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-247",
+   "c": "mart",
+   "n": [
+    "카이로 잼 1병",
+    "Jam jar"
+   ],
+   "s": [
+    "1병",
+    "per jar"
+   ],
+   "f": [
+    60,
+    110
+   ],
+   "tg": [
+    "1병",
+    "per jar"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 148,
+   "rip": 220,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-151",
+   "c": "mart",
+   "n": [
+    "요구르트 1kg 마트",
+    "Yoghurt, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-229",
+   "c": "mart",
+   "n": [
+    "카이로 오렌지 3kg",
+    "Oranges, 3 kg"
+   ],
+   "s": [
+    "3kg",
+    "3 kg"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "3kg",
+    "3 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-236",
+   "c": "mart",
+   "n": [
+    "카이로 요구르트 6입",
+    "Yoghurt, 6-pack"
+   ],
+   "s": [
+    "6입",
+    "6 packs"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "6입",
+    "6 packs"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-258",
+   "c": "mart",
+   "n": [
+    "카이로 수면 안대",
+    "Sleep mask"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    50,
+    100
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트·약국",
+    "supermarket / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·약국 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket / pharmacy shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-288",
+   "c": "mart",
+   "n": [
+    "카이로 사포테 1kg 마트",
+    "Zapote fruit, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    60,
+    100
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135,
+   "rip": 200,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-228",
+   "c": "mart",
+   "n": [
+    "카이로 사과 1kg",
+    "Apples, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    55,
+    95
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 128,
+   "rip": 190,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-144",
+   "c": "mart",
+   "n": [
+    "차 250g 마트",
+    "Black tea, 250 g"
+   ],
+   "s": [
+    "250g",
+    "250 g"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "250g",
+    "250 g"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-243",
+   "c": "mart",
+   "n": [
+    "카이로 감자 3kg",
+    "Potatoes, 3 kg"
+   ],
+   "s": [
+    "3kg",
+    "3 kg"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "3kg",
+    "3 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-290",
+   "c": "mart",
+   "n": [
+    "카이로 포도 1kg 마트",
+    "Table grapes, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    50,
+    90
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 122,
+   "rip": 180,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-167",
+   "c": "mart",
+   "n": [
+    "치약 1개 마트",
+    "Toothpaste at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    40,
+    80
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트·약국",
+    "supermarket / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·약국 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket / pharmacy shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-244",
+   "c": "mart",
+   "n": [
+    "카이로 양파 3kg",
+    "Onions, 3 kg"
+   ],
+   "s": [
+    "3kg",
+    "3 kg"
+   ],
+   "f": [
+    45,
+    80
+   ],
+   "tg": [
+    "3kg",
+    "3 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108,
+   "rip": 160,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-141",
+   "c": "mart",
+   "n": [
+    "병아리콩 1kg",
+    "Chickpeas, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    45,
+    75
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 101,
+   "rip": 150,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-176",
+   "c": "mart",
+   "n": [
+    "생수 6병 팩 마트",
+    "Water six-pack"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    45,
+    75
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 101,
+   "rip": 150,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-234",
+   "c": "mart",
+   "n": [
+    "카이로 생수 6병 마트",
+    "Water pack, 6 bottles"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    45,
+    75
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 101,
+   "rip": 150,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-138",
+   "c": "mart",
+   "n": [
+    "코샤리 재료 1팩",
+    "Koshari mix"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-140",
+   "c": "mart",
+   "n": [
+    "렌틸콩 1kg 마트",
+    "Lentils, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-145",
+   "c": "mart",
+   "n": [
+    "민트 티 1박스",
+    "Mint tea box"
+   ],
+   "s": [
+    "1박스",
+    "per box"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1박스",
+    "per box"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-168",
+   "c": "mart",
+   "n": [
+    "비누 3개 마트",
+    "Soap, 3 bars"
+   ],
+   "s": [
+    "3개",
+    "3 bars"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "3개",
+    "3 bars"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-235",
+   "c": "mart",
+   "n": [
+    "카이로 콜라 2.5L",
+    "Cola, 2.5 L"
+   ],
+   "s": [
+    "2.5L",
+    "2.5 L"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "2.5L",
+    "2.5 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-291",
+   "c": "mart",
+   "n": [
+    "카이로 수박 1/2통 마트",
+    "Half watermelon"
+   ],
+   "s": [
+    "1/2통",
+    "half"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1/2통",
+    "half"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-292",
+   "c": "mart",
+   "n": [
+    "카이로 레몬 1kg 마트",
+    "Lemons bag, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-294",
+   "c": "mart",
+   "n": [
+    "카이로 주스 1L",
+    "Juice, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    40,
+    70
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94,
+   "rip": 140,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-150",
+   "c": "mart",
+   "n": [
+    "우유 1L 마트",
+    "Milk, 1 L at a supermarket"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    40,
+    60
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81,
+   "rip": 120,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-157",
+   "c": "mart",
+   "n": [
+    "감자 2kg 마트",
+    "Potatoes, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    35,
+    60
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81,
+   "rip": 120,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-165",
+   "c": "mart",
+   "n": [
+    "아이스크림 1개 마트",
+    "Ice cream at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    30,
+    60
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81,
+   "rip": 120,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-250",
+   "c": "mart",
+   "n": [
+    "카이로 아이스크림 1개 마트",
+    "Ice cream pack"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    30,
+    60
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81,
+   "rip": 120,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-136",
+   "c": "mart",
+   "n": [
+    "후무스 1팩",
+    "Hummus pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    30,
+    55
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74,
+   "rip": 110,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-143",
+   "c": "mart",
+   "n": [
+    "설탕 1kg 마트",
+    "Sugar bag, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    35,
+    55
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74,
+   "rip": 110,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-158",
+   "c": "mart",
+   "n": [
+    "양파 2kg 마트",
+    "Onions, 2 kg"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    30,
+    55
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74,
+   "rip": 110,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-230",
+   "c": "mart",
+   "n": [
+    "카이로 바나나 1kg",
+    "Bananas, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    32,
+    55
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74,
+   "rip": 110,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-164",
+   "c": "mart",
+   "n": [
+    "과자 1봉 마트",
+    "Snack bag at a supermarket"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    20,
+    45
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 61,
+   "rip": 90,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-166",
+   "c": "mart",
+   "n": [
+    "컵라면 1개 마트",
+    "Cup noodles at a supermarket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    20,
+    40
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54,
+   "rip": 80,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-135",
+   "c": "mart",
+   "n": [
+    "피타 10개",
+    "Pita bread, 10"
+   ],
+   "s": [
+    "10개",
+    "10 pcs"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "10개",
+    "10 pcs"
+   ],
+   "tp": [
+    "빵집",
+    "bakery"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빵집 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "bakery price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47,
+   "rip": 70,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-161",
+   "c": "mart",
+   "n": [
+    "콜라 1L 마트",
+    "Cola, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47,
+   "rip": 70,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-231",
+   "c": "mart",
+   "n": [
+    "카이로 당근 1kg",
+    "Carrots, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47,
+   "rip": 70,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-232",
+   "c": "mart",
+   "n": [
+    "카이로 오이 1kg",
+    "Cucumbers, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47,
+   "rip": 70,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-238",
+   "c": "mart",
+   "n": [
+    "카이로 빵 10개",
+    "Baladi bread pack, 10"
+   ],
+   "s": [
+    "10개",
+    "10 pcs"
+   ],
+   "f": [
+    20,
+    35
+   ],
+   "tg": [
+    "10개",
+    "10 pcs"
+   ],
+   "tp": [
+    "빵집",
+    "bakery"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빵집 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "bakery shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47,
+   "rip": 70,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-134",
+   "c": "mart",
+   "n": [
+    "아이시 발라디 10개",
+    "Baladi bread, 10"
+   ],
+   "s": [
+    "10개",
+    "10 pcs"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "10개",
+    "10 pcs"
+   ],
+   "tp": [
+    "빵집·마트",
+    "bakery / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빵집·마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "bakery / supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40,
+   "rip": 60,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-233",
+   "c": "mart",
+   "n": [
+    "카이로 양상추 1통",
+    "Lettuce head"
+   ],
+   "s": [
+    "1통",
+    "each"
+   ],
+   "f": [
+    15,
+    30
+   ],
+   "tg": [
+    "1통",
+    "each"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40,
+   "rip": 60,
+   "fixed": 0
+  },
+  {
+   "id": "cairo-v9-160",
+   "c": "mart",
+   "n": [
+    "생수 1.5L 마트",
+    "Water, 1.5 L"
+   ],
+   "s": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "f": [
+    8,
+    15
+   ],
+   "tg": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "tp": [
+    "마트",
+    "supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 20,
+   "rip": 30,
+   "fixed": 0
   },
   {
    "id": "cairo-m01",

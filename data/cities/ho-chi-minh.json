@@ -239,6 +239,582 @@
  ],
  "items": [
   {
+   "id": "ho-chi-minh-v9-012",
+   "c": "taxi",
+   "n": [
+    "렌터카 1일 소형",
+    "Compact rental car, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    1200000,
+    1800000
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "공항·1군 렌터카",
+    "airport / District 1 desks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기사 포함 1,200,000동부터. 자차 대여는 국제면허가 필요합니다.",
+    "Posted fare at airport / District 1 desks; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 2430000,
+   "rip": 3600000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-010",
+   "c": "taxi",
+   "n": [
+    "호치민 → 달랏 버스",
+    "HCMC → Da Lat bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    290000,
+    400000
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "미엔동 버스터미널",
+    "Mien Dong terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "7시간 290,000동부터. 낮차가 경치가 좋습니다.",
+    "Posted fare at Mien Dong terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-009",
+   "c": "taxi",
+   "n": [
+    "호치민 → 무이네 슬리핑버스",
+    "HCMC → Mui Ne sleeper bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    250000,
+    350000
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "미엔동 버스터미널",
+    "Mien Dong terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "4시간 250,000동. 밤차는 22시 출발이 가장 많습니다.",
+    "Posted fare at Mien Dong terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-225",
+   "c": "taxi",
+   "n": [
+    "호치민 → 붕따우 페리",
+    "HCMC → Vung Tau ferry"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    250000,
+    350000
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "1군 박동 선착장",
+    "Bach Dang pier"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "페리 250,000동, 75분. 버스보다 1시간 빠릅니다.",
+    "Posted fare at Bach Dang pier; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-003",
+   "c": "taxi",
+   "n": [
+    "공항 → 빈탄 택시",
+    "Airport → Binh Thanh taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    180000,
+    250000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "떤선녓공항",
+    "Tan Son Nhat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "버스 152번이 5,000동이지만 짐이 크면 거절당합니다.",
+    "Posted fare at Tan Son Nhat; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-011",
+   "c": "taxi",
+   "n": [
+    "호치민 → 껀터 버스",
+    "HCMC → Can Tho bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    130000,
+    180000
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "미엔떠이 버스터미널",
+    "Mien Tay terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 130,000동. 메콩 델타 투어보다 훨씬 쌉니다.",
+    "Posted fare at Mien Tay terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 243000,
+   "rip": 360000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-226",
+   "c": "taxi",
+   "n": [
+    "호치민 → 타이닌 버스",
+    "HCMC → Tay Ninh bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    120000,
+    180000
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "미엔떠이 버스터미널",
+    "Mien Tay terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 120,000동. 바덴산까지는 택시로 30분 더 갑니다.",
+    "Posted fare at Mien Tay terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 243000,
+   "rip": 360000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-224",
+   "c": "taxi",
+   "n": [
+    "공항 → 1군 그랩카",
+    "Airport → District 1 Grab car"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    120000,
+    160000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "떤선녓공항",
+    "Tan Son Nhat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그랩카 120,000동부터. 대기 줄이 길면 10분씩 더 걸립니다.",
+    "Posted fare at Tan Son Nhat; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 216000,
+   "rip": 320000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-008",
+   "c": "taxi",
+   "n": [
+    "시클로 1시간",
+    "Cyclo, 1 hour"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    100000,
+    150000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "벤탄시장 앞",
+    "by Ben Thanh Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 100,000동, 2인승. 출발 전에 시간과 값을 정하세요.",
+    "Posted fare at by Ben Thanh Market; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-006",
+   "c": "taxi",
+   "n": [
+    "그랩카 7km",
+    "Grab car, 7 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    90000,
+    130000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "1군 도심",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "7km 90,000동부터. 비 오는 시간대는 30% 오릅니다.",
+    "Posted fare at District 1; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 175500,
+   "rip": 260000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-227",
+   "c": "taxi",
+   "n": [
+    "호치민 → 미토 버스",
+    "HCMC → My Tho bus"
+   ],
+   "s": [
+    "편도",
+    "one way"
+   ],
+   "f": [
+    90000,
+    130000
+   ],
+   "tg": [
+    "편도",
+    "one way"
+   ],
+   "tp": [
+    "미엔떠이 버스터미널",
+    "Mien Tay terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 90,000동. 메콩 투어보다 자유롭게 다닐 수 있습니다.",
+    "Posted fare at Mien Tay terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 175500,
+   "rip": 260000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-005",
+   "c": "taxi",
+   "n": [
+    "사이공 수상버스 1일권",
+    "Saigon water bus day pass"
+   ],
+   "s": [
+    "1일권",
+    "pass"
+   ],
+   "f": [
+    45000,
+    60000
+   ],
+   "tg": [
+    "1일권",
+    "pass"
+   ],
+   "tp": [
+    "박동 선착장",
+    "Bach Dang pier"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일권 45,000동, 30분 간격. 1군과 투득을 잇습니다.",
+    "Posted fare at Bach Dang pier; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-223",
+   "c": "taxi",
+   "n": [
+    "그랩 익스프레스 5km",
+    "Grab Express, 5 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "1군 도심",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "오토바이 배달 40,000동. 짐이 있으면 그랩카를 부르세요.",
+    "Posted fare at District 1; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-007",
+   "c": "taxi",
+   "n": [
+    "쎄옴 3km",
+    "Xe om, 3 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    20000,
+    30000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "부이비엔·1군",
+    "Bui Vien / District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3km 20,000~30,000동. 헬멧을 반드시 받으세요.",
+    "Posted fare at Bui Vien / District 1; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-013",
+   "c": "taxi",
+   "n": [
+    "휘발유 1L",
+    "Petrol, 1 litre"
+   ],
+   "s": [
+    "1L",
+    "1 litre"
+   ],
+   "f": [
+    21000,
+    23000
+   ],
+   "tg": [
+    "1L",
+    "1 litre"
+   ],
+   "tp": [
+    "페트로베트남 주유소",
+    "Petrolimex"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1L 21,000~23,000동. 오토바이는 3L면 일주일 탑니다.",
+    "Posted fare at Petrolimex; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 31050,
+   "rip": 46000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-004",
+   "c": "taxi",
+   "n": [
+    "공항 152번 버스",
+    "Airport bus 152"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    5000,
+    10000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "떤선녓공항",
+    "Tan Son Nhat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5,000~10,000동, 1군까지 40분. 캐리어 한 개는 5,000동 추가입니다.",
+    "Posted fare at Tan Son Nhat; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 13500,
+   "rip": 20000,
+   "fixed": 0
+  },
+  {
    "id": "hcm-airport-d1",
    "c": "taxi",
    "ic": "taxi",
@@ -742,6 +1318,618 @@
    "ph": []
   },
   {
+   "id": "ho-chi-minh-v9-139",
+   "c": "fruit",
+   "n": [
+    "청포도 1kg",
+    "Green grapes, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    60000,
+    110000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "1군 시장",
+    "District 1 market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "District 1 market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 148500,
+   "rip": 220000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-132",
+   "c": "fruit",
+   "n": [
+    "리치 1kg",
+    "Lychee, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "5군 시장",
+    "District 5 market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "District 5 market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-134",
+   "c": "fruit",
+   "n": [
+    "살락 1kg",
+    "Salak, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "1군 시장",
+    "District 1 market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "District 1 market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-240",
+   "c": "fruit",
+   "n": [
+    "포도 500g",
+    "Grapes, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "1군 시장",
+    "District 1 market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "District 1 market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-136",
+   "c": "fruit",
+   "n": [
+    "포멜로 1개",
+    "Pomelo, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    30000,
+    60000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "1군 시장",
+    "District 1 market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "District 1 market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-144",
+   "c": "fruit",
+   "n": [
+    "타마린드 1kg",
+    "Tamarind, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    30000,
+    60000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "5군 시장",
+    "District 5 market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "District 5 market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-133",
+   "c": "fruit",
+   "n": [
+    "롱안 1kg",
+    "Longan, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    30000,
+    55000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "5군 시장",
+    "District 5 market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "District 5 market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 74250,
+   "rip": 110000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-131",
+   "c": "fruit",
+   "n": [
+    "사포체 1kg",
+    "Sapoche, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    25000,
+    45000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "1군 시장",
+    "District 1 market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "District 1 market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 60750,
+   "rip": 90000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-135",
+   "c": "fruit",
+   "n": [
+    "자몽 1개",
+    "Grapefruit, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "탄딘 시장",
+    "Tan Dinh Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "탄딘 시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Tan Dinh Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-141",
+   "c": "fruit",
+   "n": [
+    "망고 컷 1팩",
+    "Cut mango pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "시장 노점",
+    "market stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 노점 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "market stalls price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-143",
+   "c": "fruit",
+   "n": [
+    "구아바 1kg",
+    "Guava, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "시장 노점",
+    "market stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 노점 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "market stalls price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-145",
+   "c": "fruit",
+   "n": [
+    "옥수수 2개",
+    "Sweet corn, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    15000,
+    30000
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "시장 노점",
+    "market stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 노점 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "market stalls price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-140",
+   "c": "fruit",
+   "n": [
+    "파인애플 1개",
+    "Pineapple, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "시장 노점",
+    "market stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 노점 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "market stalls price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-146",
+   "c": "fruit",
+   "n": [
+    "삶은 땅콩 1팩",
+    "Boiled peanuts"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "길거리 노점",
+    "street stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "길거리 노점 시세. 제철이 아니면 2배까지 오릅니다.",
+    "street stalls price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-147",
+   "c": "fruit",
+   "n": [
+    "수박 컵",
+    "Watermelon cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "시장 노점",
+    "market stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 노점 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "market stalls price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-237",
+   "c": "fruit",
+   "n": [
+    "바나나 1손",
+    "Bananas, one hand"
+   ],
+   "s": [
+    "1손",
+    "one hand"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1손",
+    "one hand"
+   ],
+   "tp": [
+    "시장 노점",
+    "market stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 노점 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "market stalls price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-148",
+   "c": "fruit",
+   "n": [
+    "코코넛 1개 시장가",
+    "Coconut at the market"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12000,
+    20000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "시장 노점",
+    "market stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 노점 시세. 제철이 아니면 2배까지 오릅니다.",
+    "market stalls price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 27000,
+   "rip": 40000,
+   "fixed": 0
+  },
+  {
    "id": "ho-chi-minh-c037",
    "c": "fruit",
    "ic": "fruit",
@@ -1169,6 +2357,2814 @@
     "Dong Ba and Binh Thanh markets are 30% under Ben Thanh; street fruit cups VND 20,000."
    ],
    "ph": []
+  },
+  {
+   "id": "ho-chi-minh-v9-093",
+   "c": "dining",
+   "n": [
+    "프렌치 3코스",
+    "French three-course dinner"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    800000,
+    1500000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군·3군",
+    "District 1 / 3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군·3군 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "District 1 / 3 tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 2025000,
+   "rip": 3000000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-094",
+   "c": "dining",
+   "n": [
+    "호텔 뷔페",
+    "Hotel buffet"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    700000,
+    1200000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군 호텔",
+    "District 1 hotels"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 호텔 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "District 1 hotels tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1620000,
+   "rip": 2400000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-098",
+   "c": "dining",
+   "n": [
+    "스테이크 250g",
+    "Steak, 250 g"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    400000,
+    700000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "District 1 tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 945000,
+   "rip": 1400000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-100",
+   "c": "dining",
+   "n": [
+    "스시 세트",
+    "Sushi set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    300000,
+    500000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군·7군",
+    "District 1 / 7"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군·7군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 1 / 7 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 675000,
+   "rip": 1000000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-102",
+   "c": "dining",
+   "n": [
+    "한국 치킨 1마리",
+    "Korean fried chicken"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    350000,
+    500000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "7군·1군",
+    "District 7 / 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "7군·1군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 7 / 1 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 675000,
+   "rip": 1000000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-103",
+   "c": "dining",
+   "n": [
+    "삼겹살 1인",
+    "Samgyeopsal, per person"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    300000,
+    450000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군·7군",
+    "District 1 / 7"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군·7군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 1 / 7 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 607500,
+   "rip": 900000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-066",
+   "c": "dining",
+   "n": [
+    "오리구이 반마리",
+    "Roast duck, half"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    250000,
+    400000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "5군",
+    "District 5"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 5 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-071",
+   "c": "dining",
+   "n": [
+    "라우 남부식",
+    "Lau, southern hot pot"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    200000,
+    350000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군·5군",
+    "District 1 / 5"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군·5군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 1 / 5 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-095",
+   "c": "dining",
+   "n": [
+    "브런치 세트",
+    "Brunch set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    200000,
+    350000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "1군·7군",
+    "District 1 / 7"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군·7군 기준. 테이크아웃이 10~20% 쌉니다.",
+    "District 1 / 7 price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-096",
+   "c": "dining",
+   "n": [
+    "피자 1판",
+    "Pizza, one"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    200000,
+    350000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "District 1 tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-101",
+   "c": "dining",
+   "n": [
+    "라멘 1그릇",
+    "Ramen"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    180000,
+    280000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 1 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 378000,
+   "rip": 560000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-097",
+   "c": "dining",
+   "n": [
+    "버거 세트",
+    "Burger set"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    150000,
+    250000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "District 1 tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-099",
+   "c": "dining",
+   "n": [
+    "인도 커리 1인",
+    "Indian curry set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150000,
+    250000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 1 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-110",
+   "c": "dining",
+   "n": [
+    "타카시마야 푸드코트",
+    "Takashimaya food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    150000,
+    250000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "District 1 dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-130",
+   "c": "dining",
+   "n": [
+    "깜치엔 게",
+    "Crab fried rice"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150000,
+    250000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "5군",
+    "District 5"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 5 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-082",
+   "c": "dining",
+   "n": [
+    "부이비엔 콕테일",
+    "Bui Vien cocktail"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    100000,
+    200000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "부이비엔",
+    "Bui Vien"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "부이비엔 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Bui Vien price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 270000,
+   "rip": 400000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-128",
+   "c": "dining",
+   "n": [
+    "똠 얌 사이공",
+    "Tom yam, Saigon style"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    120000,
+    200000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 1 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 270000,
+   "rip": 400000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-090",
+   "c": "dining",
+   "n": [
+    "맥도날드 사이공 세트",
+    "McDonald's Saigon set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    110000,
+    160000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "맥도날드",
+    "McDonald's"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "맥도날드 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "McDonald's posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 216000,
+   "rip": 320000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-073",
+   "c": "dining",
+   "n": [
+    "바리아",
+    "Ba ria, fried fish"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    90000,
+    150000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 1 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-083",
+   "c": "dining",
+   "n": [
+    "루프탑 맥주",
+    "Rooftop beer"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    100000,
+    150000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "1군 루프탑",
+    "District 1 rooftops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 루프탑 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "District 1 rooftops price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-091",
+   "c": "dining",
+   "n": [
+    "KFC 사이공 세트",
+    "KFC Saigon set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    100000,
+    150000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "KFC",
+    "KFC"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "KFC 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "KFC posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-089",
+   "c": "dining",
+   "n": [
+    "스타벅스 사이공 라떼",
+    "Starbucks Saigon latte"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    100000,
+    140000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "스타벅스",
+    "Starbucks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스타벅스 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Starbucks posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 189000,
+   "rip": 280000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-112",
+   "c": "dining",
+   "n": [
+    "공항 푸드코트",
+    "Airport food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    80000,
+    140000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "떤선녓공항",
+    "Tan Son Nhat"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "떤선녓공항 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Tan Son Nhat dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189000,
+   "rip": 280000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-129",
+   "c": "dining",
+   "n": [
+    "식당 반미 세트",
+    "Restaurant banh mi set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    90000,
+    140000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "3군",
+    "District 3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 3 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189000,
+   "rip": 280000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-072",
+   "c": "dining",
+   "n": [
+    "옥쏘이",
+    "Oc xao"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    80000,
+    130000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "4군",
+    "District 4"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "4군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 4 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 175500,
+   "rip": 260000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-085",
+   "c": "dining",
+   "n": [
+    "커피 아파트먼트 카페",
+    "Cafe Apartment cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    80000,
+    130000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "응우옌후에",
+    "Nguyen Hue"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "응우옌후에 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Nguyen Hue price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 175500,
+   "rip": 260000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-092",
+   "c": "dining",
+   "n": [
+    "로테리아 세트",
+    "Lotteria set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    90000,
+    130000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "로테리아",
+    "Lotteria"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로테리아 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Lotteria posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 175500,
+   "rip": 260000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-111",
+   "c": "dining",
+   "n": [
+    "AEON 몰 푸드코트",
+    "AEON Mall food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    80000,
+    130000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "10군·빈탄",
+    "District 10 / Binh Thanh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10군·빈탄 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "District 10 / Binh Thanh dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 175500,
+   "rip": 260000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-084",
+   "c": "dining",
+   "n": [
+    "사이공 스페셜티 커피",
+    "Saigon specialty coffee"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    70000,
+    110000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "1군·3군",
+    "District 1 / 3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군·3군 기준. 테이크아웃이 10~20% 쌉니다.",
+    "District 1 / 3 price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 148500,
+   "rip": 220000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-108",
+   "c": "dining",
+   "n": [
+    "벤탄시장 푸드코트",
+    "Ben Thanh food court"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    60000,
+    100000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "벤탄시장",
+    "Ben Thanh Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "벤탄시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "Ben Thanh Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135000,
+   "rip": 200000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-123",
+   "c": "dining",
+   "n": [
+    "까오러우 남부식",
+    "Cao lau, southern version"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    70000,
+    100000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 1 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 135000,
+   "rip": 200000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-058",
+   "c": "dining",
+   "n": [
+    "분짜 남부식",
+    "Bun cha, southern style"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    60000,
+    90000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군·3군",
+    "District 1 / 3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군·3군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 1 / 3 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121500,
+   "rip": 180000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-062",
+   "c": "dining",
+   "n": [
+    "후띠에우 찌엔",
+    "Hu tieu chien"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    60000,
+    90000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "5군",
+    "District 5"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 5 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121500,
+   "rip": 180000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-067",
+   "c": "dining",
+   "n": [
+    "까리 가",
+    "Chicken curry with bread"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    60000,
+    90000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 1 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121500,
+   "rip": 180000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-070",
+   "c": "dining",
+   "n": [
+    "분만",
+    "Bun mam"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    60000,
+    90000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "4군·7군",
+    "District 4 / 7"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "4군·7군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 4 / 7 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121500,
+   "rip": 180000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-118",
+   "c": "dining",
+   "n": [
+    "반쎄오 새우",
+    "Banh xeo with shrimp"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    60000,
+    90000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 1 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121500,
+   "rip": 180000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-065",
+   "c": "dining",
+   "n": [
+    "완탕면",
+    "Wonton noodles"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    55000,
+    85000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "5군",
+    "District 5"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 5 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 114750,
+   "rip": 170000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-051",
+   "c": "dining",
+   "n": [
+    "분보남보",
+    "Bun bo Nam Bo"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    55000,
+    80000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 1 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-055",
+   "c": "dining",
+   "n": [
+    "반미 푸",
+    "Banh mi phu"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군·3군",
+    "District 1 / 3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군·3군 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At District 1 / 3; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-059",
+   "c": "dining",
+   "n": [
+    "껌치엔",
+    "Com chien duong chau"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 1 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-063",
+   "c": "dining",
+   "n": [
+    "하카우 딤섬",
+    "Har gow dumplings"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "5군 쫄론",
+    "Cholon, District 5"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 쫄론 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Cholon, District 5 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-064",
+   "c": "dining",
+   "n": [
+    "시우마이 딤섬",
+    "Siu mai dumplings"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "5군 쫄론",
+    "Cholon, District 5"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 쫄론 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Cholon, District 5 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-114",
+   "c": "dining",
+   "n": [
+    "크로와상 1개",
+    "Croissant"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "1군 베이커리",
+    "District 1 bakeries"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 베이커리 기준. 테이크아웃이 10~20% 쌉니다.",
+    "District 1 bakeries price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-124",
+   "c": "dining",
+   "n": [
+    "호아미 껌가",
+    "Hoa mi com ga"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "5군",
+    "District 5"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 5 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-052",
+   "c": "dining",
+   "n": [
+    "후띠에우 남",
+    "Hu tieu nam vang"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    50000,
+    70000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "5군·1군",
+    "District 5 / 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군·1군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 5 / 1 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-056",
+   "c": "dining",
+   "n": [
+    "반미 쩌",
+    "Banh mi cha"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At District 1; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-061",
+   "c": "dining",
+   "n": [
+    "넴짜",
+    "Nem chua"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군·5군",
+    "District 1 / 5"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군·5군 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At District 1 / 5; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-069",
+   "c": "dining",
+   "n": [
+    "부른",
+    "Bun rieu crab noodle soup"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군·4군",
+    "District 1 / 4"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군·4군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 1 / 4 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-087",
+   "c": "dining",
+   "n": [
+    "하이랜드 커피",
+    "Highlands Coffee"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "하이랜드",
+    "Highlands Coffee"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "하이랜드 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Highlands Coffee posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-088",
+   "c": "dining",
+   "n": [
+    "푹롱 커피",
+    "Phuc Long tea"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "푹롱",
+    "Phuc Long"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "푹롱 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Phuc Long posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-109",
+   "c": "dining",
+   "n": [
+    "사이공 스퀘어 스낵",
+    "Saigon Square snack"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "사이공 스퀘어",
+    "Saigon Square"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "사이공 스퀘어 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Saigon Square posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-120",
+   "c": "dining",
+   "n": [
+    "분리우 4군식",
+    "Bun rieu, District 4 bowl"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "4군",
+    "District 4"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "4군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 4 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-122",
+   "c": "dining",
+   "n": [
+    "반미 오뚜이",
+    "Banh mi op la"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군·3군",
+    "District 1 / 3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군·3군 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At District 1 / 3; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-053",
+   "c": "dining",
+   "n": [
+    "미퀑",
+    "Mi Quang"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    45000,
+    65000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "3군·빈탄",
+    "District 3 / Binh Thanh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3군·빈탄 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 3 / Binh Thanh local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 87750,
+   "rip": 130000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-086",
+   "c": "dining",
+   "n": [
+    "버터 커피",
+    "Butter coffee"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    45000,
+    65000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 기준. 테이크아웃이 10~20% 쌉니다.",
+    "District 1 price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 87750,
+   "rip": 130000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-127",
+   "c": "dining",
+   "n": [
+    "미엔 스프",
+    "Mien ga soup"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    45000,
+    65000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 1 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 87750,
+   "rip": 130000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-054",
+   "c": "dining",
+   "n": [
+    "미호아인",
+    "Mi hoanh thanh"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "5군",
+    "District 5"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 5 local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-057",
+   "c": "dining",
+   "n": [
+    "반미 보",
+    "Banh mi bo"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "부이비엔",
+    "Bui Vien"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "부이비엔 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Bui Vien; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-060",
+   "c": "dining",
+   "n": [
+    "넴누옹",
+    "Nem nuong"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군·3군",
+    "District 1 / 3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군·3군 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At District 1 / 3; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-074",
+   "c": "dining",
+   "n": [
+    "짜오응에우",
+    "Chao ngheu, clam rice porridge"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At District 1; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-116",
+   "c": "dining",
+   "n": [
+    "껨땀 계란",
+    "Com tam with egg"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "3군·빈탄",
+    "District 3 / Binh Thanh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3군·빈탄 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "District 3 / Binh Thanh local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-077",
+   "c": "dining",
+   "n": [
+    "아보카도 스무디",
+    "Avocado smoothie"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    35000,
+    55000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 기준. 테이크아웃이 10~20% 쌉니다.",
+    "District 1 price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 74250,
+   "rip": 110000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-119",
+   "c": "dining",
+   "n": [
+    "짜지오 5개",
+    "Cha gio, five rolls"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    35000,
+    55000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At District 1; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 74250,
+   "rip": 110000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-125",
+   "c": "dining",
+   "n": [
+    "짜오 보 비엔",
+    "Chao bo vien"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    35000,
+    55000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At District 1; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 74250,
+   "rip": 110000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-068",
+   "c": "dining",
+   "n": [
+    "곡아이",
+    "Goi cuon, fresh rolls"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At District 1; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 67500,
+   "rip": 100000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-076",
+   "c": "dining",
+   "n": [
+    "코코넛 아이스크림",
+    "Coconut ice cream"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "부이비엔",
+    "Bui Vien"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "부이비엔 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Bui Vien; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 67500,
+   "rip": 100000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-081",
+   "c": "dining",
+   "n": [
+    "부이비엔 맥주",
+    "Bui Vien beer"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "부이비엔",
+    "Bui Vien"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "부이비엔 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Bui Vien price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 67500,
+   "rip": 100000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-105",
+   "c": "dining",
+   "n": [
+    "빈떠이 시장 국수",
+    "Binh Tay market noodles"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    35000,
+    50000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "5군 빈떠이",
+    "Binh Tay Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 빈떠이 시세. 무게를 재기 전에 값을 정하세요.",
+    "Binh Tay Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 67500,
+   "rip": 100000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-107",
+   "c": "dining",
+   "n": [
+    "호티끼 시장 분",
+    "Ho Thi Ky market noodles"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    35000,
+    50000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "10군 호티끼",
+    "Ho Thi Ky"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10군 호티끼 시세. 무게를 재기 전에 값을 정하세요.",
+    "Ho Thi Ky price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 67500,
+   "rip": 100000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-104",
+   "c": "dining",
+   "n": [
+    "안동시장 반미",
+    "An Dong market banh mi"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    30000,
+    45000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "5군 안동시장",
+    "An Dong Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 안동시장 시세. 무게를 재기 전에 값을 정하세요.",
+    "An Dong Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 60750,
+   "rip": 90000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-106",
+   "c": "dining",
+   "n": [
+    "탄딘 시장 반미",
+    "Tan Dinh market banh mi"
+   ],
+   "s": [
+    "시장·노점 · 1인분",
+    "Market stall · per person"
+   ],
+   "f": [
+    30000,
+    45000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군 탄딘",
+    "Tan Dinh Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 탄딘 시세. 무게를 재기 전에 값을 정하세요.",
+    "Tan Dinh Market price; agree the total before anything is weighed."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 60750,
+   "rip": 90000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-078",
+   "c": "dining",
+   "n": [
+    "수박 주스",
+    "Watermelon juice"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "시장·노점",
+    "market / stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장·노점 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At market / stalls; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-115",
+   "c": "dining",
+   "n": [
+    "바게트 1개",
+    "Baguette"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "마트·베이커리",
+    "supermarket / bakery"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·베이커리 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "supermarket / bakery posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-121",
+   "c": "dining",
+   "n": [
+    "쏘이 라이스플레이크",
+    "Xoi, sticky rice plate"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군 아침 노점",
+    "District 1 morning stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 아침 노점 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At District 1 morning stalls; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-075",
+   "c": "dining",
+   "n": [
+    "쩨 바 마우",
+    "Che ba mau"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    20000,
+    30000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군·10군",
+    "District 1 / 10"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군·10군 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At District 1 / 10; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-079",
+   "c": "dining",
+   "n": [
+    "아이스 티",
+    "Iced tea"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    20000,
+    30000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "1군 카페",
+    "District 1 cafes"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 카페 기준. 테이크아웃이 10~20% 쌉니다.",
+    "District 1 cafes price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-080",
+   "c": "dining",
+   "n": [
+    "333 맥주",
+    "333 beer"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    20000,
+    30000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "부이비엔",
+    "Bui Vien"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "부이비엔 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Bui Vien price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-113",
+   "c": "dining",
+   "n": [
+    "베트남 푸딩",
+    "Vietnamese flan"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    20000,
+    30000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At District 1; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 0
   },
   {
    "id": "hcm-banhmi",
@@ -3234,6 +7230,1482 @@
    "ph": []
   },
   {
+   "id": "ho-chi-minh-v9-217",
+   "c": "gift",
+   "n": [
+    "커피 원두 1kg 선물",
+    "Coffee beans gift, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    500000,
+    900000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "1군 로스터리",
+    "District 1 roasteries"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 로스터리 가격. 선물 포장은 5~10% 추가됩니다.",
+    "District 1 roasteries price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1215000,
+   "rip": 1800000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-258",
+   "c": "gift",
+   "n": [
+    "사이공 진주 목걸이",
+    "Saigon pearl necklace"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    400000,
+    900000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "1군 진주점",
+    "District 1 pearl shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 진주점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "District 1 pearl shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1215000,
+   "rip": 1800000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-212",
+   "c": "gift",
+   "n": [
+    "옻칠 그림",
+    "Lacquer painting"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300000,
+    800000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "1군·5군 공예점",
+    "District 1 / 5 craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군·5군 공예점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "District 1 / 5 craft shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1080000,
+   "rip": 1600000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-191",
+   "c": "gift",
+   "n": [
+    "자수 그림",
+    "Embroidered picture"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300000,
+    700000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "1군·5군 공예점",
+    "District 1 / 5 craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군·5군 공예점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "District 1 / 5 craft shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945000,
+   "rip": 1400000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-203",
+   "c": "gift",
+   "n": [
+    "가죽 지갑",
+    "Leather wallet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300000,
+    700000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "1군 가죽점",
+    "District 1 leather shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 가죽점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "District 1 leather shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945000,
+   "rip": 1400000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-198",
+   "c": "gift",
+   "n": [
+    "커피 선물 박스",
+    "Coffee gift box"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    300000,
+    600000
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "1군 로스터리",
+    "District 1 roasteries"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 로스터리 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "District 1 roasteries price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 810000,
+   "rip": 1200000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-211",
+   "c": "gift",
+   "n": [
+    "실크 베갯잇",
+    "Silk pillowcase"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    250000,
+    500000
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "1군 직물점",
+    "District 1 textile shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 직물점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "District 1 textile shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 675000,
+   "rip": 1000000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-220",
+   "c": "gift",
+   "n": [
+    "연꽃차 선물세트",
+    "Lotus tea gift set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    200000,
+    450000
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "10군 시장",
+    "District 10 market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10군 시장 가격. 선물 포장은 5~10% 추가됩니다.",
+    "District 10 market price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 607500,
+   "rip": 900000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-221",
+   "c": "gift",
+   "n": [
+    "칠기 쟁반",
+    "Lacquer tray"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200000,
+    450000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "1군 공예점",
+    "District 1 craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 공예점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "District 1 craft shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 607500,
+   "rip": 900000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-262",
+   "c": "gift",
+   "n": [
+    "사이공 등불 2개 세트",
+    "Lanterns, 2"
+   ],
+   "s": [
+    "2개",
+    "2 pcs"
+   ],
+   "f": [
+    250000,
+    450000
+   ],
+   "tg": [
+    "2개",
+    "2 pcs"
+   ],
+   "tp": [
+    "5군 쫄론",
+    "Cholon, District 5"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 쫄론 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Cholon, District 5 shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 607500,
+   "rip": 900000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-200",
+   "c": "gift",
+   "n": [
+    "베트남 전통 인형",
+    "Vietnamese traditional doll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150000,
+    400000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "1군 기념품점",
+    "District 1 souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 기념품점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "District 1 souvenir shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-251",
+   "c": "gift",
+   "n": [
+    "커피컵 세트",
+    "Coffee cup set, 2"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    200000,
+    400000
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "1군 카페용품점",
+    "District 1 coffee shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 카페용품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "District 1 coffee shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-254",
+   "c": "gift",
+   "n": [
+    "베트남 전통 악기",
+    "Vietnamese traditional instrument"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200000,
+    400000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "1군 공예점",
+    "District 1 craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 공예점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "District 1 craft shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-192",
+   "c": "gift",
+   "n": [
+    "실크 넥타이",
+    "Silk tie"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150000,
+    350000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "1군 직물점",
+    "District 1 textile shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 직물점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "District 1 textile shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-201",
+   "c": "gift",
+   "n": [
+    "목각 코끼리",
+    "Carved wooden elephant"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150000,
+    350000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "5군 공예점",
+    "District 5 craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 공예점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "District 5 craft shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-207",
+   "c": "gift",
+   "n": [
+    "라탄 가방",
+    "Rattan bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150000,
+    350000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "시장 상점",
+    "market shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "market shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-263",
+   "c": "gift",
+   "n": [
+    "사이공 목각 상자",
+    "Carved wooden box"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150000,
+    350000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "5군 공예점",
+    "District 5 craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 공예점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "District 5 craft shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-194",
+   "c": "gift",
+   "n": [
+    "코코넛 볼 세트",
+    "Coconut bowl set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    150000,
+    300000
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "5군 시장",
+    "District 5 market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 시장 가격. 선물 포장은 5~10% 추가됩니다.",
+    "District 5 market price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-209",
+   "c": "gift",
+   "n": [
+    "차 세트",
+    "Vietnamese tea set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    150000,
+    300000
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "1군 찻집",
+    "District 1 tea shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 찻집 판매가. 공항 면세점은 1.3~2배입니다.",
+    "District 1 tea shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-214",
+   "c": "gift",
+   "n": [
+    "등불 1개",
+    "Decorative lantern"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150000,
+    300000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "5군 쫄론",
+    "Cholon, District 5"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 쫄론 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Cholon, District 5 price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-250",
+   "c": "gift",
+   "n": [
+    "도자기 다관",
+    "Ceramic teapot"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150000,
+    300000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "1군 찻집",
+    "District 1 tea shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 찻집 판매가. 공항 면세점은 1.3~2배입니다.",
+    "District 1 tea shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-259",
+   "c": "gift",
+   "n": [
+    "사이공 비치 타월",
+    "Beach towel"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    150000,
+    300000
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "1군 상점",
+    "District 1 shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "District 1 shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-193",
+   "c": "gift",
+   "n": [
+    "도자기 찻잔 세트",
+    "Ceramic tea cup set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    100000,
+    250000
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "1군 공예점",
+    "District 1 craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 공예점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "District 1 craft shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-196",
+   "c": "gift",
+   "n": [
+    "라탄 트레이",
+    "Rattan tray"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    120000,
+    250000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "시장 상점",
+    "market shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "market shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-205",
+   "c": "gift",
+   "n": [
+    "사이공 티셔츠",
+    "Saigon T-shirt"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    120000,
+    250000
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "부이비엔·1군",
+    "Bui Vien / District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "부이비엔·1군 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Bui Vien / District 1 price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-213",
+   "c": "gift",
+   "n": [
+    "나무 그릇",
+    "Wooden bowl"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    100000,
+    250000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "시장 상점",
+    "market shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "market shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-215",
+   "c": "gift",
+   "n": [
+    "아오자이 인형",
+    "Ao dai doll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    120000,
+    250000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "1군 기념품점",
+    "District 1 souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "District 1 souvenir shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-261",
+   "c": "gift",
+   "n": [
+    "사이공 향수 오일 10ml",
+    "Perfume oil, 10 ml"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    100000,
+    250000
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "5군 시장",
+    "District 5 market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 시장 판매가. 공항 면세점은 1.3~2배입니다.",
+    "District 5 market shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-204",
+   "c": "gift",
+   "n": [
+    "모자 1개",
+    "Sun hat"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    100000,
+    200000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "시장 상점",
+    "market shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "market shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 270000,
+   "rip": 400000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-208",
+   "c": "gift",
+   "n": [
+    "초콜릿 1상자",
+    "Vietnamese chocolate box"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    100000,
+    200000
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "1군 편의점·공항",
+    "District 1 / airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 편의점·공항 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "District 1 / airport price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 270000,
+   "rip": 400000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-190",
+   "c": "gift",
+   "n": [
+    "논라 미니어처",
+    "Miniature non la hat"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    80000,
+    150000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "1군 기념품점",
+    "District 1 souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "District 1 souvenir shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-199",
+   "c": "gift",
+   "n": [
+    "연꽃 씨앗 1팩",
+    "Lotus seeds"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    80000,
+    150000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "10군 시장",
+    "District 10 market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10군 시장 판매가. 공항 면세점은 1.3~2배입니다.",
+    "District 10 market shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-252",
+   "c": "gift",
+   "n": [
+    "수제 비누 3개",
+    "Handmade soap, 3"
+   ],
+   "s": [
+    "3개",
+    "3 bars"
+   ],
+   "f": [
+    80000,
+    150000
+   ],
+   "tg": [
+    "3개",
+    "3 bars"
+   ],
+   "tp": [
+    "1군 공예점",
+    "District 1 craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 공예점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "District 1 craft shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-195",
+   "c": "gift",
+   "n": [
+    "대나무 컵 2개",
+    "Bamboo cups, 2"
+   ],
+   "s": [
+    "2개",
+    "2 pcs"
+   ],
+   "f": [
+    60000,
+    120000
+   ],
+   "tg": [
+    "2개",
+    "2 pcs"
+   ],
+   "tp": [
+    "시장 상점",
+    "market shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "market shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-202",
+   "c": "gift",
+   "n": [
+    "자수 손수건",
+    "Embroidered handkerchief"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    60000,
+    120000
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "1군 기념품점",
+    "District 1 shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "District 1 shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-249",
+   "c": "gift",
+   "n": [
+    "논라 부채",
+    "Non la palm fan"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60000,
+    120000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "1군 기념품점",
+    "District 1 souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "District 1 souvenir shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-253",
+   "c": "gift",
+   "n": [
+    "나무 도장",
+    "Wooden seal"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60000,
+    120000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "1군 상점",
+    "District 1 shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1군 상점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "District 1 shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-210",
+   "c": "gift",
+   "n": [
+    "향 스틱 1묶음",
+    "Incense sticks"
+   ],
+   "s": [
+    "1묶음",
+    "one bundle"
+   ],
+   "f": [
+    40000,
+    90000
+   ],
+   "tg": [
+    "1묶음",
+    "one bundle"
+   ],
+   "tp": [
+    "5군 사원 앞",
+    "by District 5 temples"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5군 사원 앞 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "by District 5 temples price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 121500,
+   "rip": 180000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-216",
+   "c": "gift",
+   "n": [
+    "베트남 자석 3개",
+    "Vietnam magnets, 3"
+   ],
+   "s": [
+    "3개",
+    "3 pcs"
+   ],
+   "f": [
+    45000,
+    90000
+   ],
+   "tg": [
+    "3개",
+    "3 pcs"
+   ],
+   "tp": [
+    "공항·1군",
+    "airport / District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "공항·1군 판매가. 공항 면세점은 1.3~2배입니다.",
+    "airport / District 1 shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 121500,
+   "rip": 180000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-206",
+   "c": "gift",
+   "n": [
+    "열쇠고리 3개",
+    "Keychains, 3"
+   ],
+   "s": [
+    "3개",
+    "3 pcs"
+   ],
+   "f": [
+    30000,
+    60000
+   ],
+   "tg": [
+    "3개",
+    "3 pcs"
+   ],
+   "tp": [
+    "시장 상점",
+    "market shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 상점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "market shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-255",
+   "c": "gift",
+   "n": [
+    "전통 모자 키링",
+    "Traditional hat keyring"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    30000,
+    60000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "시장 상점",
+    "market shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 상점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "market shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
    "id": "ho-chi-minh-hcm-market",
    "c": "gift",
    "ic": "gift",
@@ -4089,6 +9561,1554 @@
    "ph": []
   },
   {
+   "id": "ho-chi-minh-v9-024",
+   "c": "ticket",
+   "n": [
+    "달랏 2일 투어",
+    "Da Lat two-day tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1300000,
+    1800000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군 픽업",
+    "District 1 pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2일 1,300,000동부터, 호텔 1박 포함. 꽃밭 입장료는 별도입니다.",
+    "Posted gate price at District 1 pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2430000,
+   "rip": 3600000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-033",
+   "c": "ticket",
+   "n": [
+    "아오자이 사진 촬영",
+    "Ao dai photo shoot"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    800000,
+    1500000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군·중앙우체국",
+    "District 1 / post office"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 800,000동부터, 의상·헤어 포함. 원본 전체는 1,500,000동입니다.",
+    "Posted gate price at District 1 / post office; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2025000,
+   "rip": 3000000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-025",
+   "c": "ticket",
+   "n": [
+    "무이네 1박 투어",
+    "Mui Ne overnight tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    900000,
+    1300000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군 픽업",
+    "District 1 pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1박 900,000동부터, 사막 지프 포함. 주말은 200,000동 오릅니다.",
+    "Posted gate price at District 1 pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1755000,
+   "rip": 2600000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-034",
+   "c": "ticket",
+   "n": [
+    "사이공 오페라하우스 공연",
+    "Saigon Opera House show"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500000,
+    1200000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "500,000동부터, 발코니석이 1,200,000동. 19시 공연이 인기입니다.",
+    "Posted gate price at District 1; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1620000,
+   "rip": 2400000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-035",
+   "c": "ticket",
+   "n": [
+    "AO 쇼",
+    "AO Show"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    700000,
+    1200000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "사이공 오페라하우스",
+    "Saigon Opera House"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "700,000동부터, 60분. 온라인 예매가 현장보다 10% 쌉니다.",
+    "Posted gate price at Saigon Opera House; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1620000,
+   "rip": 2400000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-045",
+   "c": "ticket",
+   "n": [
+    "메콩 자전거 투어",
+    "Mekong cycling tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    700000,
+    1000000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군 픽업",
+    "District 1 pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 700,000동부터, 자전거·점심 포함. 우기에는 코스가 줄어듭니다.",
+    "Posted gate price at District 1 pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1350000,
+   "rip": 2000000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-046",
+   "c": "ticket",
+   "n": [
+    "사이공 사진 투어",
+    "Saigon photo walk"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    700000,
+    1000000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군·5군",
+    "District 1 / 5"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 700,000동, 사진 보정 포함. 골목 촬영은 허락을 받아야 합니다.",
+    "Posted gate price at District 1 / 5; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1350000,
+   "rip": 2000000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-228",
+   "c": "ticket",
+   "n": [
+    "꾸찌 터널 자전거 투어",
+    "Cu Chi tunnel bike tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    700000,
+    1000000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군 픽업",
+    "District 1 pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "반나절 700,000동부터, 자전거·점심 포함. 터널 입장료는 별도입니다.",
+    "Posted gate price at District 1 pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1350000,
+   "rip": 2000000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-023",
+   "c": "ticket",
+   "n": [
+    "붕따우 데이투어",
+    "Vung Tau day trip"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    600000,
+    900000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군 픽업",
+    "District 1 pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 600,000동부터, 점심 포함. 페리는 250,000동 별도입니다.",
+    "Posted gate price at District 1 pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1215000,
+   "rip": 1800000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-028",
+   "c": "ticket",
+   "n": [
+    "아로마 마사지 90분",
+    "Aroma massage, 90 min"
+   ],
+   "s": [
+    "90분",
+    "90 min"
+   ],
+   "f": [
+    600000,
+    900000
+   ],
+   "tg": [
+    "90분",
+    "90 min"
+   ],
+   "tp": [
+    "3군·빈탄",
+    "District 3 / Binh Thanh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90분 600,000동부터, 오일 포함. 예약이 필요한 곳이 많습니다.",
+    "Posted gate price at District 3 / Binh Thanh; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 1215000,
+   "rip": 1800000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-044",
+   "c": "ticket",
+   "n": [
+    "야간 바이크 투어",
+    "Night motorbike tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    600000,
+    900000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 600,000동부터, 기사·헬멧 포함. 음식값은 별도입니다.",
+    "Posted gate price at District 1; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1215000,
+   "rip": 1800000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-230",
+   "c": "ticket",
+   "n": [
+    "사이공 강 디너 크루즈",
+    "Saigon River dinner cruise"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500000,
+    900000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군 선착장",
+    "District 1 pier"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 500,000동부터, 식사 포함. 창가 자리는 200,000동 추가입니다.",
+    "Posted gate price at District 1 pier; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 1215000,
+   "rip": 1800000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-232",
+   "c": "ticket",
+   "n": [
+    "아오자이 메이크업",
+    "Ao dai makeup session"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500000,
+    900000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군·3군",
+    "District 1 / 3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 500,000동부터, 헤어 포함. 사진 촬영과 함께 예약하면 쌉니다.",
+    "Posted gate price at District 1 / 3; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1215000,
+   "rip": 1800000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-022",
+   "c": "ticket",
+   "n": [
+    "깐지오 원숭이섬 투어",
+    "Can Gio monkey island tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500000,
+    700000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군 픽업",
+    "District 1 pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "반나절 500,000동부터, 배·점심 포함. 원숭이에게 음식을 들고 다니면 안 됩니다.",
+    "Posted gate price at District 1 pickup; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 945000,
+   "rip": 1400000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-042",
+   "c": "ticket",
+   "n": [
+    "공항 라운지",
+    "Airport lounge"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500000,
+    700000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "떤선녓 국제선",
+    "Tan Son Nhat international"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "500,000~700,000동, 3시간. 카드 무료 라운지를 먼저 확인하세요.",
+    "Posted gate price at Tan Son Nhat international; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 945000,
+   "rip": 1400000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-229",
+   "c": "ticket",
+   "n": [
+    "빈떠이 시장 미식 투어",
+    "Binh Tay market food tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500000,
+    700000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "5군",
+    "District 5"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 500,000동, 시식 6종 포함. 오전 8시 투어가 가장 신선합니다.",
+    "Posted gate price at District 5; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 945000,
+   "rip": 1400000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-027",
+   "c": "ticket",
+   "n": [
+    "타이 마사지 90분",
+    "Thai massage, 90 min"
+   ],
+   "s": [
+    "90분",
+    "90 min"
+   ],
+   "f": [
+    400000,
+    600000
+   ],
+   "tg": [
+    "90분",
+    "90 min"
+   ],
+   "tp": [
+    "1군·7군",
+    "District 1 / 7"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90분 400,000동부터. 관광지 업소는 700,000동을 부릅니다.",
+    "Posted gate price at District 1 / 7; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 810000,
+   "rip": 1200000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-043",
+   "c": "ticket",
+   "n": [
+    "커피 로스팅 워크숍",
+    "Coffee roasting workshop"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    400000,
+    600000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "3군·빈탄",
+    "District 3 / Binh Thanh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 400,000동, 원두 250g 포함. 영어 진행은 600,000동입니다.",
+    "Posted gate price at District 3 / Binh Thanh; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 810000,
+   "rip": 1200000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-047",
+   "c": "ticket",
+   "n": [
+    "쫄론 도보 투어",
+    "Cholon walking tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    400000,
+    600000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "5군",
+    "District 5"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 400,000동, 시장 간식 포함. 사원 복장 규정을 지키세요.",
+    "Posted gate price at District 5; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 810000,
+   "rip": 1200000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-236",
+   "c": "ticket",
+   "n": [
+    "도자기 페인팅 클래스",
+    "Ceramic painting class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    350000,
+    550000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군·3군",
+    "District 1 / 3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 350,000동, 소성비 포함. 완성품은 3일 뒤 찾습니다.",
+    "Posted gate price at District 1 / 3; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 742500,
+   "rip": 1100000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-032",
+   "c": "ticket",
+   "n": [
+    "아오자이 대여 2시간",
+    "Ao dai rental, 2 hours"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300000,
+    500000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군·3군",
+    "District 1 / 3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 300,000동부터, 헤어 별도. 세탁비 50,000동이 붙습니다.",
+    "Posted gate price at District 1 / 3; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 675000,
+   "rip": 1000000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-235",
+   "c": "ticket",
+   "n": [
+    "복싱 클래스 1회",
+    "Boxing class, drop-in"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300000,
+    500000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군·빈탄",
+    "District 1 / Binh Thanh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 300,000동, 글러브 대여 포함. 5회권이 1,200,000동입니다.",
+    "Posted gate price at District 1 / Binh Thanh; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 675000,
+   "rip": 1000000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-030",
+   "c": "ticket",
+   "n": [
+    "네일 1회",
+    "Manicure and pedicure"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    250000,
+    400000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군·3군",
+    "District 1 / 3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "250,000동부터, 젤 네일은 400,000동입니다.",
+    "Posted gate price at District 1 / 3; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-231",
+   "c": "ticket",
+   "n": [
+    "야경 버스 2층",
+    "Night double-decker bus"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    250000,
+    400000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "45분 250,000동, 2층 야외석. 19시 출발이 가장 좋습니다.",
+    "Posted gate price at District 1; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-026",
+   "c": "ticket",
+   "n": [
+    "발마사지 45분",
+    "Foot massage, 45 min"
+   ],
+   "s": [
+    "45분",
+    "45 min"
+   ],
+   "f": [
+    250000,
+    350000
+   ],
+   "tg": [
+    "45분",
+    "45 min"
+   ],
+   "tp": [
+    "1군·3군",
+    "District 1 / 3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "45분 250,000동, 팁 50,000동이 관행입니다.",
+    "Posted gate price at District 1 / 3; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-048",
+   "c": "ticket",
+   "n": [
+    "시티투어 버스 1일",
+    "City tour bus, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    250000,
+    350000
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일권 250,000동, 30분 간격. 야간 코스는 350,000동입니다.",
+    "Posted gate price at District 1; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-234",
+   "c": "ticket",
+   "n": [
+    "요가 클래스 1회",
+    "Yoga class, drop-in"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200000,
+    350000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "3군·7군",
+    "District 3 / 7"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 200,000동, 매트 대여 무료. 아침 6시 수업이 많습니다.",
+    "Posted gate price at District 3 / 7; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-029",
+   "c": "ticket",
+   "n": [
+    "사우나·스팀 1회",
+    "Sauna and steam session"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200000,
+    300000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군·5군",
+    "District 1 / 5"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 200,000동, 수건 포함. 남녀 시간대가 나뉘는 곳이 있습니다.",
+    "Posted gate price at District 1 / 5; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-038",
+   "c": "ticket",
+   "n": [
+    "클럽 입장",
+    "Club entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    150000,
+    300000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군·부이비엔",
+    "District 1 / Bui Vien"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "입장 150,000동, 테이블 미니멈 1,000,000동 별도입니다.",
+    "Posted gate price at District 1 / Bui Vien; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-049",
+   "c": "ticket",
+   "n": [
+    "보빈남 무술 1회",
+    "Vovinam class, drop-in"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200000,
+    300000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "3군·빈탄",
+    "District 3 / Binh Thanh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 200,000동, 도복 대여 50,000동입니다.",
+    "Posted gate price at District 3 / Binh Thanh; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-050",
+   "c": "ticket",
+   "n": [
+    "휴대폰 유심 30일",
+    "Tourist SIM, 30 days"
+   ],
+   "s": [
+    "1개",
+    "per SIM"
+   ],
+   "f": [
+    150000,
+    300000
+   ],
+   "tg": [
+    "1개",
+    "per SIM"
+   ],
+   "tp": [
+    "공항·편의점",
+    "airport / convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30일 데이터 150,000동부터. 여권 등록이 필요합니다.",
+    "Posted gate price at airport / convenience store; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-031",
+   "c": "ticket",
+   "n": [
+    "이발·면도",
+    "Haircut and shave"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    150000,
+    250000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군·3군",
+    "District 1 / 3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "150,000~250,000동, 40분. 예약 없이 들어가는 곳이 대부분입니다.",
+    "Posted gate price at District 1 / 3; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-037",
+   "c": "ticket",
+   "n": [
+    "루프탑 바 커버",
+    "Rooftop bar cover charge"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    150000,
+    250000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "커버 150,000동, 음료 1잔 포함인 곳도 있습니다. 복장 규정이 있습니다.",
+    "Posted gate price at District 1; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-020",
+   "c": "ticket",
+   "n": [
+    "수이띠엔 공원",
+    "Suoi Tien park"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    150000,
+    200000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "9군",
+    "District 9"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "150,000~200,000동, 입장만. 놀이기구는 따로 받습니다.",
+    "Posted gate price at District 9; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 270000,
+   "rip": 400000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-021",
+   "c": "ticket",
+   "n": [
+    "담센 공원",
+    "Dam Sen park"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    150000,
+    200000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "11군",
+    "District 11"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "150,000동, 워터파크 포함 250,000동입니다.",
+    "Posted gate price at District 11; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 270000,
+   "rip": 400000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-036",
+   "c": "ticket",
+   "n": [
+    "재즈 클럽 커버",
+    "Jazz club cover charge"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100000,
+    200000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "커버 100,000~200,000동, 음료 별도. 21시 이후 자리가 없습니다.",
+    "Posted gate price at District 1; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 270000,
+   "rip": 400000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-040",
+   "c": "ticket",
+   "n": [
+    "영화관 1회",
+    "Cinema ticket"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100000,
+    150000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군·7군",
+    "District 1 / 7"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2D 100,000동, 4DX 250,000동. 평일 낮이 30% 쌉니다.",
+    "Posted gate price at District 1 / 7; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-039",
+   "c": "ticket",
+   "n": [
+    "볼링 1게임",
+    "Bowling, one game"
+   ],
+   "s": [
+    "1게임",
+    "one game"
+   ],
+   "f": [
+    60000,
+    100000
+   ],
+   "tg": [
+    "1게임",
+    "one game"
+   ],
+   "tp": [
+    "1군·7군",
+    "District 1 / 7"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1게임 60,000동, 신발 대여 20,000동입니다.",
+    "Posted gate price at District 1 / 7; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 135000,
+   "rip": 200000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-019",
+   "c": "ticket",
+   "n": [
+    "FITO 전통의학박물관",
+    "FITO Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "10군",
+    "District 10"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "50,000~80,000동, 1시간. 한약 재료 전시가 흥미롭습니다.",
+    "Posted gate price at District 10; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-041",
+   "c": "ticket",
+   "n": [
+    "짐 보관 1일",
+    "Luggage storage, 1 day"
+   ],
+   "s": [
+    "1개",
+    "per bag"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1개",
+    "per bag"
+   ],
+   "tp": [
+    "1군·벤탄",
+    "District 1 / Ben Thanh"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1개 50,000동, 24시간. 호텔 프런트는 무료인 경우가 많습니다.",
+    "Posted gate price at District 1 / Ben Thanh; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-015",
+   "c": "ticket",
+   "n": [
+    "사이공 동물원·식물원",
+    "Saigon Zoo and Botanical Gardens"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    60000,
+    60000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "성인 60,000동, 어린이 40,000동. 주말 오전이 가장 붐빕니다.",
+    "Posted gate price at District 1; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 1
+  },
+  {
+   "id": "ho-chi-minh-v9-017",
+   "c": "ticket",
+   "n": [
+    "호치민시 역사박물관",
+    "Museum of Vietnamese History"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40000,
+    40000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40,000동, 1시간. 정원이 넓어 사진 찍기 좋습니다.",
+    "Posted gate price at District 1; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 1
+  },
+  {
+   "id": "ho-chi-minh-v9-016",
+   "c": "ticket",
+   "n": [
+    "사이공 미술관",
+    "Fine Arts Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    30000,
+    30000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "1군",
+    "District 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "30,000동, 3층 건물. 사진 촬영은 무료입니다.",
+    "Posted gate price at District 1; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 1
+  },
+  {
    "id": "ho-chi-minh-c062",
    "c": "ticket",
    "ic": "ticket",
@@ -4448,6 +11468,1554 @@
     "Online tours are 20% less with pickup."
    ],
    "ph": []
+  },
+  {
+   "id": "ho-chi-minh-v9-161",
+   "c": "mart",
+   "n": [
+    "위스키 700ml",
+    "Whisky, 700 ml"
+   ],
+   "s": [
+    "700ml",
+    "700 ml"
+   ],
+   "f": [
+    700000,
+    1200000
+   ],
+   "tg": [
+    "700ml",
+    "700 ml"
+   ],
+   "tp": [
+    "빅C·면세점",
+    "Big C / duty-free"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빅C·면세점 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Big C / duty-free shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 1620000,
+   "rip": 2400000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-162",
+   "c": "mart",
+   "n": [
+    "럼 700ml",
+    "Rum, 700 ml"
+   ],
+   "s": [
+    "700ml",
+    "700 ml"
+   ],
+   "f": [
+    300000,
+    500000
+   ],
+   "tg": [
+    "700ml",
+    "700 ml"
+   ],
+   "tp": [
+    "빅C",
+    "Big C"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빅C 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Big C shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 675000,
+   "rip": 1000000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-168",
+   "c": "mart",
+   "n": [
+    "보조배터리 1개",
+    "Power bank"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200000,
+    400000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가",
+    "electronics arcade"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "electronics arcade price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-184",
+   "c": "mart",
+   "n": [
+    "캐슈넛 500g 마트",
+    "Cashews, 500 g at a supermarket"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    250000,
+    400000
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "코업마트·빅C",
+    "Co.opmart / Big C"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트·빅C 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Co.opmart / Big C price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-169",
+   "c": "mart",
+   "n": [
+    "슬리퍼 1켤레",
+    "Flip-flops"
+   ],
+   "s": [
+    "1켤레",
+    "a pair"
+   ],
+   "f": [
+    80000,
+    150000
+   ],
+   "tg": [
+    "1켤레",
+    "a pair"
+   ],
+   "tp": [
+    "마트·시장",
+    "supermarket / market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마트·시장 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "supermarket / market price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-170",
+   "c": "mart",
+   "n": [
+    "벌레 퇴치 스프레이",
+    "Insect repellent spray"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    80000,
+    150000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "약국·코업마트",
+    "pharmacy / Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "약국·코업마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "pharmacy / Co.opmart shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-165",
+   "c": "mart",
+   "n": [
+    "샴푸 500ml",
+    "Shampoo, 500 ml"
+   ],
+   "s": [
+    "500ml",
+    "500 ml"
+   ],
+   "f": [
+    60000,
+    120000
+   ],
+   "tg": [
+    "500ml",
+    "500 ml"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Co.opmart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-167",
+   "c": "mart",
+   "n": [
+    "방수팩 1개",
+    "Waterproof phone pouch"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60000,
+    120000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점·마트",
+    "convenience store / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "convenience store / supermarket price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-154",
+   "c": "mart",
+   "n": [
+    "커피 분말 1팩",
+    "Ground coffee, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    60000,
+    100000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Co.opmart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135000,
+   "rip": 200000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-245",
+   "c": "mart",
+   "n": [
+    "커피 믹스 20개",
+    "Instant coffee mix, 20"
+   ],
+   "s": [
+    "20개",
+    "20 sticks"
+   ],
+   "f": [
+    60000,
+    100000
+   ],
+   "tg": [
+    "20개",
+    "20 sticks"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Co.opmart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135000,
+   "rip": 200000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-247",
+   "c": "mart",
+   "n": [
+    "수건 1장",
+    "Towel"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    50000,
+    100000
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Co.opmart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 135000,
+   "rip": 200000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-166",
+   "c": "mart",
+   "n": [
+    "우비 1개",
+    "Rain poncho"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    50000,
+    90000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점",
+    "convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "convenience store price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 121500,
+   "rip": 180000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-183",
+   "c": "mart",
+   "n": [
+    "견과류 200g",
+    "Mixed nuts, 200 g"
+   ],
+   "s": [
+    "200g",
+    "200 g"
+   ],
+   "f": [
+    50000,
+    90000
+   ],
+   "tg": [
+    "200g",
+    "200 g"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Co.opmart price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 121500,
+   "rip": 180000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-178",
+   "c": "mart",
+   "n": [
+    "스팸 1캔",
+    "Spam, one can"
+   ],
+   "s": [
+    "1캔",
+    "per can"
+   ],
+   "f": [
+    55000,
+    85000
+   ],
+   "tg": [
+    "1캔",
+    "per can"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Co.opmart price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 114750,
+   "rip": 170000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-180",
+   "c": "mart",
+   "n": [
+    "냉동 만두 1팩",
+    "Frozen dumplings"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    45000,
+    80000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Co.opmart shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-246",
+   "c": "mart",
+   "n": [
+    "면도기 1개",
+    "Razor"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    40000,
+    80000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점·약국",
+    "convenience store / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·약국 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "convenience store / pharmacy price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-150",
+   "c": "mart",
+   "n": [
+    "분보후에 컵라면 5입",
+    "Bun bo Hue cup noodles, 5"
+   ],
+   "s": [
+    "5입",
+    "5 packs"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "tg": [
+    "5입",
+    "5 packs"
+   ],
+   "tp": [
+    "코업마트·빈마트",
+    "Co.opmart / VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트·빈마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Co.opmart / VinMart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-152",
+   "c": "mart",
+   "n": [
+    "피시소스 500ml",
+    "Fish sauce, 500 ml"
+   ],
+   "s": [
+    "500ml",
+    "500 ml"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "tg": [
+    "500ml",
+    "500 ml"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Co.opmart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-179",
+   "c": "mart",
+   "n": [
+    "참치캔 3개",
+    "Tuna cans, 3"
+   ],
+   "s": [
+    "3개",
+    "3 cans"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "3개",
+    "3 cans"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Co.opmart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-181",
+   "c": "mart",
+   "n": [
+    "닭가슴살 1팩",
+    "Chicken breast, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Co.opmart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-182",
+   "c": "mart",
+   "n": [
+    "샐러드 1팩",
+    "Prepared salad"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    40000,
+    65000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "코업마트·편의점",
+    "Co.opmart / convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트·편의점 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Co.opmart / convenience store shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 87750,
+   "rip": 130000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-186",
+   "c": "mart",
+   "n": [
+    "생수 6병 팩",
+    "Water, six-pack"
+   ],
+   "s": [
+    "6병",
+    "6 bottles"
+   ],
+   "f": [
+    40000,
+    65000
+   ],
+   "tg": [
+    "6병",
+    "6 bottles"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Co.opmart price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 87750,
+   "rip": 130000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-149",
+   "c": "mart",
+   "n": [
+    "인스턴트 쌀국수 5입",
+    "Instant pho, 5 packs"
+   ],
+   "s": [
+    "5입",
+    "5 packs"
+   ],
+   "f": [
+    35000,
+    60000
+   ],
+   "tg": [
+    "5입",
+    "5 packs"
+   ],
+   "tp": [
+    "코업마트·빈마트",
+    "Co.opmart / VinMart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트·빈마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Co.opmart / VinMart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-164",
+   "c": "mart",
+   "n": [
+    "비누 3개",
+    "Soap, 3 bars"
+   ],
+   "s": [
+    "3개",
+    "3 bars"
+   ],
+   "f": [
+    30000,
+    60000
+   ],
+   "tg": [
+    "3개",
+    "3 bars"
+   ],
+   "tp": [
+    "편의점·약국",
+    "convenience store / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·약국 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "convenience store / pharmacy price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-185",
+   "c": "mart",
+   "n": [
+    "차 1팩",
+    "Tea pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    30000,
+    60000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Co.opmart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-256",
+   "c": "mart",
+   "n": [
+    "사이공 라면 5입",
+    "Saigon instant noodles, 5"
+   ],
+   "s": [
+    "5입",
+    "5 packs"
+   ],
+   "f": [
+    35000,
+    60000
+   ],
+   "tg": [
+    "5입",
+    "5 packs"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Co.opmart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-177",
+   "c": "mart",
+   "n": [
+    "소시지 1팩",
+    "Sausages, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    30000,
+    55000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Co.opmart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74250,
+   "rip": 110000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-242",
+   "c": "mart",
+   "n": [
+    "어묵 1팩",
+    "Fish cake, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    30000,
+    55000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Co.opmart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74250,
+   "rip": 110000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-163",
+   "c": "mart",
+   "n": [
+    "치약 1개",
+    "Toothpaste"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    25000,
+    45000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점·약국",
+    "convenience store / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·약국 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "convenience store / pharmacy shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60750,
+   "rip": 90000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-243",
+   "c": "mart",
+   "n": [
+    "고등어 통조림 1캔",
+    "Canned mackerel"
+   ],
+   "s": [
+    "1캔",
+    "per can"
+   ],
+   "f": [
+    25000,
+    45000
+   ],
+   "tg": [
+    "1캔",
+    "per can"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Co.opmart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60750,
+   "rip": 90000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-244",
+   "c": "mart",
+   "n": [
+    "김 1팩",
+    "Roasted seaweed pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    25000,
+    45000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Co.opmart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60750,
+   "rip": 90000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-257",
+   "c": "mart",
+   "n": [
+    "사이공 고추소스 1병",
+    "Chili sauce, 1 bottle"
+   ],
+   "s": [
+    "1병",
+    "per bottle"
+   ],
+   "f": [
+    25000,
+    45000
+   ],
+   "tg": [
+    "1병",
+    "per bottle"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Co.opmart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60750,
+   "rip": 90000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-153",
+   "c": "mart",
+   "n": [
+    "연유 1캔",
+    "Condensed milk, one can"
+   ],
+   "s": [
+    "1캔",
+    "per can"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1캔",
+    "per can"
+   ],
+   "tp": [
+    "코업마트·편의점",
+    "Co.opmart / convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트·편의점 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Co.opmart / convenience store price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-171",
+   "c": "mart",
+   "n": [
+    "요구르트 4입",
+    "Yoghurt, 4-pack"
+   ],
+   "s": [
+    "4입",
+    "4 packs"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "4입",
+    "4 packs"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Co.opmart price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-172",
+   "c": "mart",
+   "n": [
+    "아이스크림 1개",
+    "Ice cream, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    20000,
+    40000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점",
+    "convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "convenience store price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-155",
+   "c": "mart",
+   "n": [
+    "코코넛 밀크 1캔",
+    "Coconut milk, one can"
+   ],
+   "s": [
+    "1캔",
+    "per can"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1캔",
+    "per can"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Co.opmart shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-248",
+   "c": "mart",
+   "n": [
+    "소면 500g",
+    "Dried noodles, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "코업마트",
+    "Co.opmart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Co.opmart shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-173",
+   "c": "mart",
+   "n": [
+    "과자 1봉",
+    "Snack bag"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    15000,
+    30000
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "편의점",
+    "convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "convenience store shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-157",
+   "c": "mart",
+   "n": [
+    "콜라 1.5L",
+    "Cola, 1.5 L"
+   ],
+   "s": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "tp": [
+    "편의점·마트",
+    "convenience store / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "convenience store / supermarket shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-175",
+   "c": "mart",
+   "n": [
+    "즉석죽 1컵",
+    "Instant congee cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "편의점",
+    "convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "convenience store price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-241",
+   "c": "mart",
+   "n": [
+    "즉석 쌀밥 1팩",
+    "Instant rice pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "코업마트·편의점",
+    "Co.opmart / convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코업마트·편의점 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Co.opmart / convenience store price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-176",
+   "c": "mart",
+   "n": [
+    "두유 1팩",
+    "Soy milk"
+   ],
+   "s": [
+    "1팩",
+    "per pack"
+   ],
+   "f": [
+    12000,
+    20000
+   ],
+   "tg": [
+    "1팩",
+    "per pack"
+   ],
+   "tp": [
+    "편의점·마트",
+    "convenience store / supermarket"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "convenience store / supermarket shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 27000,
+   "rip": 40000,
+   "fixed": 0
+  },
+  {
+   "id": "ho-chi-minh-v9-174",
+   "c": "mart",
+   "n": [
+    "컵라면 1개",
+    "Cup noodles"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    10000,
+    18000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점",
+    "convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "convenience store shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 24300,
+   "rip": 36000,
+   "fixed": 0
   },
   {
    "id": "ho-chi-minh-m26",

@@ -260,6 +260,906 @@
  },
  "items": [
   {
+   "id": "da-nang-v9-006",
+   "c": "taxi",
+   "n": [
+    "다낭 → 후에 전용차",
+    "Da Nang → Hue private car"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    1200000,
+    1800000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "다낭 호텔 픽업",
+    "hotel pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기차 90,000~150,000동, 2시간 30분. 4인 이상이면 차가 낫습니다.",
+    "Posted fare at hotel pickup; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 2430000,
+   "rip": 3600000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-209",
+   "c": "taxi",
+   "n": [
+    "다낭 → 후에 그랩",
+    "Da Nang → Hue by Grab"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    900000,
+    1300000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기차 90,000동, 2시간 30분. 4인 이상이면 차가 낫습니다.",
+    "Posted fare at Da Nang centre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 1755000,
+   "rip": 2600000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-013",
+   "c": "taxi",
+   "n": [
+    "다낭 렌터카 1일",
+    "Da Nang rental car, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    700000,
+    1200000
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "다낭 렌터카 업체",
+    "Da Nang rental shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기사 포함 1일 700,000동부터. 국제면허와 보험을 확인하세요.",
+    "Posted fare at Da Nang rental shops; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 1620000,
+   "rip": 2400000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-210",
+   "c": "taxi",
+   "n": [
+    "4섬 투어 보트",
+    "Four-island tour boat"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    400000,
+    600000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다낭 항구",
+    "Da Nang harbour"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "보트+스노클+점심 400,000동. 섬마다 추가 입장료가 있습니다.",
+    "Posted fare at Da Nang harbour; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 810000,
+   "rip": 1200000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-004",
+   "c": "taxi",
+   "n": [
+    "다낭 → 바나힐 그랩",
+    "Da Nang → Ba Na Hills by Grab"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    300000,
+    450000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "왕복 700,000동까지 부릅니다. 픽업 시간을 정하고 반환을 확인하세요.",
+    "Posted fare at Da Nang centre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 607500,
+   "rip": 900000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-205",
+   "c": "taxi",
+   "n": [
+    "공항 → 호이안 그랩",
+    "Airport → Hoi An by Grab"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    350000,
+    450000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "다낭공항",
+    "Da Nang Airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "공항에서 호이안까지 30km, 그랩 350,000동. 셔틀은 120,000동입니다.",
+    "Posted fare at Da Nang Airport; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 607500,
+   "rip": 900000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-003",
+   "c": "taxi",
+   "n": [
+    "다낭 → 호이안 그랩",
+    "Da Nang → Hoi An by Grab"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    300000,
+    400000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "셔틀버스 30,000동, 1시간. 4인 이상이면 그랩이 비슷합니다.",
+    "Posted fare at Da Nang centre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-005",
+   "c": "taxi",
+   "n": [
+    "다낭 → 미선 그랩",
+    "Da Nang → My Son by Grab"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    250000,
+    350000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미선까지 40km, 편도 250,000동. 투어가 비슷한 가격에 해설을 줍니다.",
+    "Posted fare at Da Nang centre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-023",
+   "c": "taxi",
+   "n": [
+    "다낭 → 동허이 버스",
+    "Da Nang → Dong Hoi bus"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    250000,
+    350000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다낭 버스터미널",
+    "Da Nang bus terminal"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "침대버스 250,000동, 5시간. 야간 출발이 일정에 낫습니다.",
+    "Posted fare at Da Nang bus terminal; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-018",
+   "c": "taxi",
+   "n": [
+    "다낭 → 참섬 배",
+    "Da Nang → Cham Island ferry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    200000,
+    300000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호이안 께어대 선착장",
+    "Cua Dai pier"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "고속정 200,000동, 30분. 투어는 점심 포함 500,000동입니다.",
+    "Posted fare at Cua Dai pier; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-015",
+   "c": "taxi",
+   "n": [
+    "다낭 스쿠터 1일",
+    "Da Nang scooter, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    120000,
+    200000
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "다낭 숙소·렌탈점",
+    "hotel / rental shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 120,000동부터. 국제면허와 헬멧 2개 포함 여부를 확인하세요.",
+    "Posted fare at hotel / rental shop; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bike",
+   "cau": 270000,
+   "rip": 400000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-016",
+   "c": "taxi",
+   "n": [
+    "호이안 → 미선 셔틀",
+    "Hoi An → My Son shuttle"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    150000,
+    200000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호이안 숙소 픽업",
+    "Hoi An pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "왕복 150,000동, 새벽 5시 출발이 일출을 봅니다.",
+    "Posted fare at Hoi An pickup; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 270000,
+   "rip": 400000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-007",
+   "c": "taxi",
+   "n": [
+    "다낭 → 후에 기차",
+    "Da Nang → Hue train"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    90000,
+    150000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다낭역",
+    "Da Nang Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "소프트시트 90,000동부터. 해안 구간 좌석은 왼쪽입니다.",
+    "Posted fare at Da Nang Station; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-011",
+   "c": "taxi",
+   "n": [
+    "다낭 시내 그랩 10km",
+    "Da Nang Grab, 10 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    100000,
+    150000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10km 100,000동. 미터 택시는 20% 비쌉니다.",
+    "Posted fare at Da Nang centre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-012",
+   "c": "taxi",
+   "n": [
+    "다낭 시티버스 1일권",
+    "Da Nang city bus day pass"
+   ],
+   "s": [
+    "1일권",
+    "pass"
+   ],
+   "f": [
+    100000,
+    150000
+   ],
+   "tg": [
+    "1일권",
+    "pass"
+   ],
+   "tp": [
+    "다낭 시내 버스",
+    "Da Nang buses"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 100,000동. 노선도가 영어로 된 버스만 이용하세요.",
+    "Posted fare at Da Nang buses; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-206",
+   "c": "taxi",
+   "n": [
+    "바나힐 셔틀 버스",
+    "Ba Na Hills shuttle bus"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    100000,
+    150000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시내 셔틀 정류장",
+    "Da Nang shuttle stops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "왕복 100,000동. 케이블카권과 묶은 상품이 20,000동 쌉니다.",
+    "Posted fare at Da Nang shuttle stops; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-002",
+   "c": "taxi",
+   "n": [
+    "공항 → 미케 해변 택시",
+    "Airport → My Khe taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    90000,
+    130000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "다낭공항",
+    "Da Nang Airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미케까지 5km, 그랩 80,000동입니다.",
+    "Posted fare at Da Nang Airport; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 175500,
+   "rip": 260000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-017",
+   "c": "taxi",
+   "n": [
+    "다낭 공항 그랩카",
+    "Da Nang Airport Grab car"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    80000,
+    120000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "다낭공항 그랩 승차장",
+    "Airport Grab point"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "공항 호객 택시는 2배를 부릅니다. 그랩 앱으로만 호출하세요.",
+    "Posted fare at Airport Grab point; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-001",
+   "c": "taxi",
+   "n": [
+    "공항 → 한시장 택시",
+    "Airport → Han Market taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    70000,
+    100000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "다낭공항",
+    "Da Nang Airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장까지 3km, 그랩 60,000동 안팎입니다.",
+    "Posted fare at Da Nang Airport; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 135000,
+   "rip": 200000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-020",
+   "c": "taxi",
+   "n": [
+    "다낭 공항 리무진",
+    "Da Nang airport shuttle"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다낭공항 1층",
+    "Airport level 1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "공항 셔틀 50,000동. 12번 버스는 시내까지 8,000동입니다.",
+    "Posted fare at Airport level 1; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-021",
+   "c": "taxi",
+   "n": [
+    "다낭 그랩바이크 10km",
+    "Da Nang GrabBike, 10 km"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10km 40,000동. 헬멧은 기사가 제공합니다.",
+    "Posted fare at Da Nang centre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bike",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-022",
+   "c": "taxi",
+   "n": [
+    "호이안 자전거 대여",
+    "Hoi An bicycle rental"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "호이안 올드타운",
+    "Hoi An Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 30,000동. 논길 코스는 오전이 덜 덥습니다.",
+    "Posted fare at Hoi An Old Town; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bike",
+   "cau": 67500,
+   "rip": 100000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-010",
+   "c": "taxi",
+   "n": [
+    "호이안 전기차 셔틀",
+    "Hoi An electric shuttle"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    20000,
+    40000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호이안 올드타운",
+    "Hoi An Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "올드타운 순환 20,000동. 차량 통행 금지 시간에는 도보가 빠릅니다.",
+    "Posted fare at Hoi An Old Town; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-208",
+   "c": "taxi",
+   "n": [
+    "다낭 오토바이 택시 3km",
+    "Motorbike taxi, 3 km"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    20000,
+    30000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3km 20,000동. 그랩바이크가 호객보다 30% 쌉니다.",
+    "Posted fare at Da Nang centre; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bike",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-014",
+   "c": "taxi",
+   "n": [
+    "주유 휘발유 1L",
+    "Petrol, 1 litre"
+   ],
+   "s": [
+    "1L",
+    "1 litre"
+   ],
+   "f": [
+    22000,
+    24000
+   ],
+   "tg": [
+    "1L",
+    "1 litre"
+   ],
+   "tp": [
+    "Petrolimex 주유소",
+    "Petrolimex"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1L 22,000~24,000동. 바이크 렌탈 시 셀프 주유가 일반적입니다.",
+    "Posted fare at Petrolimex; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 32400,
+   "rip": 48000,
+   "fixed": 0
+  },
+  {
    "id": "dad-airport-mykhe",
    "c": "taxi",
    "ic": "taxi",
@@ -763,6 +1663,870 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "da-nang-v9-127",
+   "c": "fruit",
+   "n": [
+    "다낭 두리안 1kg",
+    "Durian, Da Nang market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    80000,
+    130000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "꼰시장",
+    "Con Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "꼰시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Con Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 175500,
+   "rip": 260000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-136",
+   "c": "fruit",
+   "n": [
+    "다낭 시장 포도",
+    "Market grapes"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    70000,
+    120000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "꼰시장",
+    "Con Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "꼰시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Con Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-252",
+   "c": "fruit",
+   "n": [
+    "다낭 과일가게 포도",
+    "Fruit-shop grapes"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    70000,
+    120000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "다낭 시내 과일가게",
+    "Da Nang fruit shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 시내 과일가게 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Da Nang fruit shops price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-135",
+   "c": "fruit",
+   "n": [
+    "다낭 시장 딸기",
+    "Market strawberries"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    60000,
+    100000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Han Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 135000,
+   "rip": 200000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-250",
+   "c": "fruit",
+   "n": [
+    "다낭 시장 사과",
+    "Market apples"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "꼰시장",
+    "Con Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "꼰시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Con Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-124",
+   "c": "fruit",
+   "n": [
+    "다낭 람부탄 1kg",
+    "Rambutan, Da Nang market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Han Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-125",
+   "c": "fruit",
+   "n": [
+    "다낭 리치 1kg",
+    "Lychee, Da Nang market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "꼰시장",
+    "Con Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "꼰시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Con Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-245",
+   "c": "fruit",
+   "n": [
+    "다낭 사포딜라 1kg",
+    "Sapodilla, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Han Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-247",
+   "c": "fruit",
+   "n": [
+    "다낭 살락 1kg",
+    "Salak, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Han Market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-118",
+   "c": "fruit",
+   "n": [
+    "다낭 망고 1kg",
+    "Da Nang mango, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "한시장·꼰시장",
+    "Han / Con Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장·꼰시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Han / Con Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-132",
+   "c": "fruit",
+   "n": [
+    "다낭 포멜로 1개",
+    "Pomelo, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    35000,
+    60000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Han Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-248",
+   "c": "fruit",
+   "n": [
+    "다낭 건바나나 1팩",
+    "Dried banana pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    30000,
+    60000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Han Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-251",
+   "c": "fruit",
+   "n": [
+    "다낭 시장 오렌지",
+    "Market oranges"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    35000,
+    55000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Han Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 74250,
+   "rip": 110000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-133",
+   "c": "fruit",
+   "n": [
+    "다낭 잭프룻 1kg",
+    "Jackfruit, Da Nang market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "꼰시장",
+    "Con Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "꼰시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Con Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 67500,
+   "rip": 100000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-141",
+   "c": "fruit",
+   "n": [
+    "다낭 신토",
+    "Sinh to fruit shake"
+   ],
+   "s": [
+    "1잔",
+    "per glass"
+   ],
+   "f": [
+    30000,
+    45000
+   ],
+   "tg": [
+    "1잔",
+    "per glass"
+   ],
+   "tp": [
+    "다낭 카페",
+    "Da Nang cafes"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 카페 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Da Nang cafes price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 60750,
+   "rip": 90000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-120",
+   "c": "fruit",
+   "n": [
+    "다낭 용과 1kg",
+    "Dragon fruit, Da Nang market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "꼰시장",
+    "Con Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "꼰시장 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Con Market price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-121",
+   "c": "fruit",
+   "n": [
+    "다낭 파파야 1kg",
+    "Papaya, Da Nang market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Han Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-128",
+   "c": "fruit",
+   "n": [
+    "다낭 구아바 1kg",
+    "Guava, Da Nang market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Han Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-119",
+   "c": "fruit",
+   "n": [
+    "다낭 바나나 1송이",
+    "Da Nang bananas, one bunch"
+   ],
+   "s": [
+    "1송이",
+    "one bunch"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1송이",
+    "one bunch"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Han Market price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-130",
+   "c": "fruit",
+   "n": [
+    "다낭 컷과일 컵",
+    "Cut-fruit cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Han Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-122",
+   "c": "fruit",
+   "n": [
+    "다낭 파인애플 1개",
+    "Pineapple, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Han Market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-123",
+   "c": "fruit",
+   "n": [
+    "다낭 수박 1kg",
+    "Watermelon, Da Nang market"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "꼰시장",
+    "Con Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "꼰시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Con Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-143",
+   "c": "fruit",
+   "n": [
+    "다낭 바나나 꽃",
+    "Banana blossom"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "꼰시장",
+    "Con Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "꼰시장 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Con Market price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-246",
+   "c": "fruit",
+   "n": [
+    "다낭 스타프루트 1개",
+    "Starfruit, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "꼰시장",
+    "Con Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "꼰시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Con Market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
   },
   {
    "id": "da-nang-c076",
@@ -1453,6 +3217,2706 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "da-nang-v9-232",
+   "c": "dining",
+   "n": [
+    "다낭 게찜 1kg",
+    "Steamed crab, 1 kg"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    500000,
+    800000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미케 해변 식당",
+    "My Khe restaurants"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미케 해변 식당 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "My Khe restaurants local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1080000,
+   "rip": 1600000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-231",
+   "c": "dining",
+   "n": [
+    "다낭 해산물 라우 2인",
+    "Seafood hot pot for two"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    400000,
+    700000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미케 해변 식당",
+    "My Khe restaurants"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2인 400,000동부터, 해산물 무게 별도. 국물 추가는 50,000동입니다.",
+    "VND 400,000 for two plus seafood by weight; a broth refill is VND 50,000."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 945000,
+   "rip": 1400000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-060",
+   "c": "dining",
+   "n": [
+    "다낭 호텔 뷔페",
+    "Hotel buffet dinner"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    250000,
+    450000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미케 4성급 호텔",
+    "4-star My Khe hotels"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "250,000동부터. 해산물 무제한은 400,000동대이고 20~30% 할인 시간대가 있습니다.",
+    "From VND 250,000; unlimited seafood runs VND 400,000 with 20–30% early-bird discounts."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 607500,
+   "rip": 900000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-051",
+   "c": "dining",
+   "n": [
+    "다낭 문어구이",
+    "Grilled octopus"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    250000,
+    400000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미케 해변 식당",
+    "My Khe seafood restaurants"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미케 해변 식당 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "My Khe seafood restaurants local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-049",
+   "c": "dining",
+   "n": [
+    "다낭 전복구이",
+    "Grilled abalone"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    200000,
+    350000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미케 해변 식당",
+    "My Khe seafood restaurants"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1kg 200,000동부터. 무게를 재는 자리에서 눈으로 확인하세요.",
+    "From VND 200,000 a kilo; watch the scale at the table."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-061",
+   "c": "dining",
+   "n": [
+    "다낭 조식 뷔페",
+    "Breakfast buffet"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    200000,
+    350000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미케 호텔",
+    "My Khe hotels"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미케 호텔 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "My Khe hotels tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-096",
+   "c": "dining",
+   "n": [
+    "다낭 호이안 세트",
+    "Hoi An set menu"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    200000,
+    350000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호이안 올드타운",
+    "Hoi An Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호이안 올드타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Hoi An Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-050",
+   "c": "dining",
+   "n": [
+    "다낭 성게알",
+    "Sea urchin"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150000,
+    250000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미케 해변 식당",
+    "My Khe seafood restaurants"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미케 해변 식당 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "My Khe seafood restaurants local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-053",
+   "c": "dining",
+   "n": [
+    "다낭 생선구이",
+    "Grilled fish"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150000,
+    250000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미케 해변 식당",
+    "My Khe seafood restaurants"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미케 해변 식당 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "My Khe seafood restaurants local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-068",
+   "c": "dining",
+   "n": [
+    "다낭 루프탑 바 1인",
+    "Rooftop bar, per head"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    120000,
+    250000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "한강 루프탑",
+    "Han River rooftops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한강 루프탑 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Han River rooftops price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-095",
+   "c": "dining",
+   "n": [
+    "다낭 호이안 구운 오리",
+    "Hoi An roast duck"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    150000,
+    250000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호이안 올드타운",
+    "Hoi An Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호이안 올드타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Hoi An Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-063",
+   "c": "dining",
+   "n": [
+    "다낭 야시장 해산물",
+    "Night-market seafood"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    100000,
+    200000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 야시장",
+    "Da Nang night market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 야시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Da Nang night market; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 270000,
+   "rip": 400000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-069",
+   "c": "dining",
+   "n": [
+    "다낭 해변 바 1인",
+    "Beach bar, per head"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    80000,
+    150000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "미케 해변",
+    "My Khe Beach"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미케 해변 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "My Khe Beach price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-242",
+   "c": "dining",
+   "n": [
+    "다낭 오징어 볶음",
+    "Stir-fried squid"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    90000,
+    140000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미케 해변 식당",
+    "My Khe restaurants"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미케 해변 식당 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "My Khe restaurants local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 189000,
+   "rip": 280000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-075",
+   "c": "dining",
+   "n": [
+    "다낭 맥도날드 세트",
+    "McDonald's Da Nang set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    90000,
+    130000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 맥도날ド",
+    "McDonald's Da Nang"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 맥도날ド 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "McDonald's Da Nang posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 175500,
+   "rip": 260000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-048",
+   "c": "dining",
+   "n": [
+    "다낭 굴전",
+    "Da Nang oyster pancake"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    80000,
+    120000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미케·한시장",
+    "My Khe / Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미케·한시장 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "My Khe / Han Market local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-052",
+   "c": "dining",
+   "n": [
+    "다낭 홍합",
+    "Mussels"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    80000,
+    120000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "한시장 푸드코트",
+    "Han Market food court"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 푸드코트 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Han Market food court local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-076",
+   "c": "dining",
+   "n": [
+    "다낭 KFC 세트",
+    "KFC Da Nang set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    80000,
+    120000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 KFC",
+    "KFC Da Nang"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 KFC 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "KFC Da Nang posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-077",
+   "c": "dining",
+   "n": [
+    "다낭 롯데리아 세트",
+    "Lotteria set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    80000,
+    120000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 롯데리아",
+    "Lotteria"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 롯데리아 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Lotteria posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-089",
+   "c": "dining",
+   "n": [
+    "다낭 해산물 볶음면",
+    "Seafood fried noodles, Da Nang"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    70000,
+    110000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미케 해변 식당",
+    "My Khe restaurants"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미케 해변 식당 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "My Khe restaurants local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 148500,
+   "rip": 220000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-046",
+   "c": "dining",
+   "n": [
+    "호이안 화이트 로즈 만두",
+    "Hoi An white rose dumplings"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    60000,
+    90000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호이안 올드타운",
+    "Hoi An Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호이안 올드타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Hoi An Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121500,
+   "rip": 180000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-066",
+   "c": "dining",
+   "n": [
+    "호이안 찻집 세트",
+    "Hoi An tea house set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    50000,
+    90000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "호이안 올드타운",
+    "Hoi An Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호이안 올드타운 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Hoi An Old Town price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 121500,
+   "rip": 180000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-081",
+   "c": "dining",
+   "n": [
+    "다낭 스타벅스",
+    "Starbucks Da Nang"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    60000,
+    90000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "다낭 스타벅스",
+    "Starbucks Da Nang"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 스타벅스 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Starbucks Da Nang price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121500,
+   "rip": 180000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-239",
+   "c": "dining",
+   "n": [
+    "호이안 만두",
+    "Hoi An dumplings"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    60000,
+    90000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호이안 올드타운",
+    "Hoi An Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호이안 올드타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Hoi An Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121500,
+   "rip": 180000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-243",
+   "c": "dining",
+   "n": [
+    "다낭 반미 스테이크",
+    "Banh mi steak"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    60000,
+    90000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 시내 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Da Nang centre local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 121500,
+   "rip": 180000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-072",
+   "c": "dining",
+   "n": [
+    "다낭 콘마트 푸드코트",
+    "Con Market food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "콘시장",
+    "Con Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "콘시장 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Con Market dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-073",
+   "c": "dining",
+   "n": [
+    "다낭 롯데마트 푸드코트",
+    "Lotte Mart food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "롯데마트 다낭",
+    "Lotte Mart Da Nang"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "롯데마트 다낭 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Lotte Mart Da Nang dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-074",
+   "c": "dining",
+   "n": [
+    "다낭 빈컴 푸드코트",
+    "Vincom food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "빈컴 플라자",
+    "Vincom Plaza"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "빈컴 플라자 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Vincom Plaza dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-101",
+   "c": "dining",
+   "n": [
+    "다낭 넴느엉 (로컬)",
+    "Nem nuong local shop"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 시내 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Da Nang centre local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-238",
+   "c": "dining",
+   "n": [
+    "호이안 반쎄오",
+    "Hoi An banh xeo"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호이안 올드타운",
+    "Hoi An Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호이안 올드타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Hoi An Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-240",
+   "c": "dining",
+   "n": [
+    "다낭 해물 죽",
+    "Seafood porridge"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미케 해변 식당",
+    "My Khe restaurants"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미케 해변 식당 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "My Khe restaurants local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-057",
+   "c": "dining",
+   "n": [
+    "다낭 미엔 만두",
+    "Mi hoanh thanh"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 시내 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Da Nang centre local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-067",
+   "c": "dining",
+   "n": [
+    "다낭 강변 카페",
+    "Riverside cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "한강 강변",
+    "Han River promenade"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한강 강변 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Han River promenade price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-071",
+   "c": "dining",
+   "n": [
+    "다낭 한시장 푸드코트",
+    "Han Market food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    40000,
+    70000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "한시장 2층",
+    "Han Market 2F"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 2층 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Han Market 2F dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-078",
+   "c": "dining",
+   "n": [
+    "다낭 하이랜드 커피",
+    "Highlands Coffee"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "하이랜드 커피",
+    "Highlands Coffee"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "하이랜드 커피 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Highlands Coffee price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-100",
+   "c": "dining",
+   "n": [
+    "다낭 반쎄오 (로컬)",
+    "Banh xeo local shop"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 시내 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Da Nang centre local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-237",
+   "c": "dining",
+   "n": [
+    "호이안 분짜",
+    "Hoi An bun cha"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호이안 올드타운",
+    "Hoi An Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호이안 올드타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Hoi An Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-098",
+   "c": "dining",
+   "n": [
+    "다낭 까오러우 (로컬)",
+    "Cao lau local shop"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    45000,
+    65000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "호이안 올드타운",
+    "Hoi An Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호이안 올드타운 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Hoi An Old Town local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 87750,
+   "rip": 130000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-054",
+   "c": "dining",
+   "n": [
+    "다낭 소고기 쌀국수",
+    "Beef pho, Da Nang"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 시내 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Da Nang centre local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-056",
+   "c": "dining",
+   "n": [
+    "다낭 고기 완자 국수",
+    "Pork meatball noodle soup"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "한시장 골목",
+    "Han Market alleys"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 골목 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Han Market alleys; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-079",
+   "c": "dining",
+   "n": [
+    "다낭 푹롱 커피",
+    "Phuc Long tea"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "푹롱",
+    "Phuc Long"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "푹롱 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Phuc Long price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-084",
+   "c": "dining",
+   "n": [
+    "다낭 반미 짜오",
+    "Banh mi chao"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 시내 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Da Nang centre local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-085",
+   "c": "dining",
+   "n": [
+    "다낭 껌가 (로컬)",
+    "Com ga local shop"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 시내 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Da Nang centre local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-086",
+   "c": "dining",
+   "n": [
+    "다낭 분짜 (로컬)",
+    "Bun cha local shop"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 시내 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Da Nang centre local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-099",
+   "c": "dining",
+   "n": [
+    "다낭 미꽝 (로컬)",
+    "Mi quang local shop"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 시내 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Da Nang centre local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-102",
+   "c": "dining",
+   "n": [
+    "다낭 짜지오 (로컬)",
+    "Fried spring rolls"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 시내 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Da Nang centre local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-241",
+   "c": "dining",
+   "n": [
+    "다낭 조개탕",
+    "Clam soup"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    40000,
+    60000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "한시장 푸드코트",
+    "Han Market food court"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 푸드코트 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Han Market food court local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-055",
+   "c": "dining",
+   "n": [
+    "다낭 닭 쌀국수",
+    "Chicken pho, Da Nang"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    35000,
+    55000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 시내 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Da Nang centre local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 74250,
+   "rip": 110000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-080",
+   "c": "dining",
+   "n": [
+    "다낭 카페 콩",
+    "Cong Caphe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    35000,
+    55000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "카페 콩",
+    "Cong Caphe"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "카페 콩 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Cong Caphe price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 74250,
+   "rip": 110000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-094",
+   "c": "dining",
+   "n": [
+    "다낭 반미 오팔라",
+    "Banh mi Opla"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    35000,
+    55000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 시내 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Da Nang centre price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 74250,
+   "rip": 110000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-103",
+   "c": "dining",
+   "n": [
+    "다낭 고이꾸온 (로컬)",
+    "Fresh spring rolls"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    35000,
+    55000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 시내 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Da Nang centre local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 74250,
+   "rip": 110000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-092",
+   "c": "dining",
+   "n": [
+    "다낭 코코넛 스무디",
+    "Coconut smoothie"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "다낭 카페",
+    "Da Nang cafes"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 카페 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Da Nang cafes price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 67500,
+   "rip": 100000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-104",
+   "c": "dining",
+   "n": [
+    "다낭 반꾸온 (로컬)",
+    "Banh cuon, Da Nang"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시장",
+    "Da Nang markets"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Da Nang markets; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 67500,
+   "rip": 100000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-236",
+   "c": "dining",
+   "n": [
+    "호이안 연꽃차",
+    "Hoi An lotus tea"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "호이안 올드타운",
+    "Hoi An Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호이안 올드타운 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Hoi An Old Town price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 67500,
+   "rip": 100000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-244",
+   "c": "dining",
+   "n": [
+    "다낭 쌀국수 (로컬)",
+    "Local pho shop"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    35000,
+    50000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 시내 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Da Nang centre local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 67500,
+   "rip": 100000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-087",
+   "c": "dining",
+   "n": [
+    "다낭 쌀국수 (아침)",
+    "Morning pho stall"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    30000,
+    45000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 아침 노점",
+    "Da Nang morning stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 아침 노점 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Da Nang morning stalls; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 60750,
+   "rip": 90000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-106",
+   "c": "dining",
+   "n": [
+    "다낭 반깐 (로컬)",
+    "Banh can"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    30000,
+    45000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시장",
+    "Da Nang markets"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Da Nang markets; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 60750,
+   "rip": 90000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-062",
+   "c": "dining",
+   "n": [
+    "다낭 야시장 꼬치",
+    "Night-market skewers"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    20000,
+    40000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "한시장 야시장",
+    "Han Market night market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 야시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Han Market night market; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-064",
+   "c": "dining",
+   "n": [
+    "다낭 길거리 죽",
+    "Street rice porridge"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시내 골목",
+    "Da Nang alleys"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 시내 골목 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Da Nang alleys; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-065",
+   "c": "dining",
+   "n": [
+    "다낭 반미 계란",
+    "Egg banh mi"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 노점",
+    "Da Nang street stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 노점 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Da Nang street stalls; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-109",
+   "c": "dining",
+   "n": [
+    "다낭 봇찌엔 (로컬)",
+    "Bot chien, Da Nang"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 노점",
+    "Da Nang street stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 노점 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Da Nang street stalls; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-233",
+   "c": "dining",
+   "n": [
+    "다낭 반미 (한시장)",
+    "Banh mi at Han Market"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Han Market; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-234",
+   "c": "dining",
+   "n": [
+    "다낭 반미 (미케)",
+    "Banh mi at My Khe"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "미케 해변",
+    "My Khe Beach"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "미케 해변 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At My Khe Beach; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-058",
+   "c": "dining",
+   "n": [
+    "다낭 로부스타 커피",
+    "Da Nang robusta coffee"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    25000,
+    35000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "다낭 카페",
+    "Da Nang cafes"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 카페 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Da Nang cafes price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-059",
+   "c": "dining",
+   "n": [
+    "다낭 레몬차",
+    "Lemon tea"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "다낭 카페",
+    "Da Nang cafes"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 카페 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Da Nang cafes price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-070",
+   "c": "dining",
+   "n": [
+    "호이안 야시장 맥주",
+    "Hoi An night-market beer"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "호이안 야시장",
+    "Hoi An night market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호이안 야시장 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Hoi An night market price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-114",
+   "c": "dining",
+   "n": [
+    "다낭 연유 커피 (로컬)",
+    "Condensed-milk coffee"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    25000,
+    35000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "다낭 카페",
+    "Da Nang cafes"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 카페 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Da Nang cafes price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-107",
+   "c": "dining",
+   "n": [
+    "다낭 반플란 (로컬)",
+    "Banh flan, Da Nang"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    20000,
+    30000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "다낭 카페",
+    "Da Nang cafes"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 카페 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Da Nang cafes price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-235",
+   "c": "dining",
+   "n": [
+    "다낭 시장 커피",
+    "Market coffee"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    20000,
+    30000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Han Market price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-083",
+   "c": "dining",
+   "n": [
+    "다낭 바인 바오",
+    "Banh bao"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 노점",
+    "Da Nang street stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 노점 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Da Nang street stalls; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-097",
+   "c": "dining",
+   "n": [
+    "다낭 생맥주 1잔",
+    "Draft beer, one glass"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "다낭 비어홀",
+    "Da Nang beer halls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 비어홀 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Da Nang beer halls price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-108",
+   "c": "dining",
+   "n": [
+    "다낭 쏘이 (로컬)",
+    "Da Nang sticky rice"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 아침 노점",
+    "Da Nang morning stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 아침 노점 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Da Nang morning stalls; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-110",
+   "c": "dining",
+   "n": [
+    "다낭 체 (로컬)",
+    "Da Nang sweet soup"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    15000,
+    25000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 노점",
+    "Da Nang street stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 노점 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Da Nang street stalls; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-082",
+   "c": "dining",
+   "n": [
+    "다낭 베트남 도넛",
+    "Vietnamese doughnut"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    10000,
+    20000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 노점",
+    "Da Nang street stalls"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 노점 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Da Nang street stalls; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27000,
+   "rip": 40000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-093",
+   "c": "dining",
+   "n": [
+    "다낭 요거트",
+    "Vietnamese yoghurt"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    10000,
+    20000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다낭 편의점·노점",
+    "Da Nang stores"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다낭 편의점·노점 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Da Nang stores; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 27000,
+   "rip": 40000,
+   "fixed": 0
   },
   {
    "id": "dad-coconutcoffee",
@@ -3969,6 +8433,1050 @@
    "ph": []
   },
   {
+   "id": "da-nang-v9-253",
+   "c": "gift",
+   "n": [
+    "다낭 그림",
+    "Da Nang painting"
+   ],
+   "s": [
+    "1점",
+    "per piece"
+   ],
+   "f": [
+    300000,
+    800000
+   ],
+   "tg": [
+    "1점",
+    "per piece"
+   ],
+   "tp": [
+    "호이안 화랑",
+    "Hoi An galleries"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호이안 화랑 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Hoi An galleries price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1080000,
+   "rip": 1600000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-262",
+   "c": "gift",
+   "n": [
+    "다낭 자수 그림",
+    "Embroidered picture"
+   ],
+   "s": [
+    "1점",
+    "per piece"
+   ],
+   "f": [
+    250000,
+    500000
+   ],
+   "tg": [
+    "1점",
+    "per piece"
+   ],
+   "tp": [
+    "호이안 올드타운",
+    "Hoi An Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호이안 올드타운 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Hoi An Old Town price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 675000,
+   "rip": 1000000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-182",
+   "c": "gift",
+   "n": [
+    "다낭 칠기 함",
+    "Lacquer box, Hoi An"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200000,
+    400000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "호이안 올드타운",
+    "Hoi An Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호이안 올드타운 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Hoi An Old Town price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-204",
+   "c": "gift",
+   "n": [
+    "다낭 실크 넥타이",
+    "Silk tie"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    180000,
+    350000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "호이안 재단사",
+    "Hoi An tailors"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호이안 재단사 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Hoi An tailors price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-178",
+   "c": "gift",
+   "n": [
+    "다낭 라탄 백",
+    "Rattan bag"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150000,
+    300000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Han Market price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-258",
+   "c": "gift",
+   "n": [
+    "다낭 수공예 인형",
+    "Handmade doll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150000,
+    300000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "호이안 올드타운",
+    "Hoi An Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호이안 올드타운 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Hoi An Old Town price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-183",
+   "c": "gift",
+   "n": [
+    "다낭 캐슈넛 500g",
+    "Cashews, Da Nang"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    150000,
+    250000
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Han Market shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-186",
+   "c": "gift",
+   "n": [
+    "다낭 원두 500g",
+    "Da Nang coffee beans, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    150000,
+    250000
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "한시장·카페",
+    "Han Market / cafes"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장·카페 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Han Market / cafes price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-199",
+   "c": "gift",
+   "n": [
+    "다낭 대나무 바구니",
+    "Bamboo tote basket"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    120000,
+    250000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Han Market price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-203",
+   "c": "gift",
+   "n": [
+    "다낭 말린 과일 세트",
+    "Dried fruit gift set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    150000,
+    250000
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Han Market price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-259",
+   "c": "gift",
+   "n": [
+    "다낭 죽세공",
+    "Bamboo craft"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    100000,
+    250000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "호이안 공예점",
+    "Hoi An craft shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호이안 공예점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Hoi An craft shops price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-260",
+   "c": "gift",
+   "n": [
+    "다낭 실크 원단",
+    "Silk by the metre"
+   ],
+   "s": [
+    "1m",
+    "per metre"
+   ],
+   "f": [
+    150000,
+    250000
+   ],
+   "tg": [
+    "1m",
+    "per metre"
+   ],
+   "tp": [
+    "호이안 재단사",
+    "Hoi An tailors"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호이안 재단사 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Hoi An tailors price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-177",
+   "c": "gift",
+   "n": [
+    "다낭 코코넛 그릇",
+    "Coconut bowl gift set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    120000,
+    220000
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Han Market price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 297000,
+   "rip": 440000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-200",
+   "c": "gift",
+   "n": [
+    "다낭 호이안 랜턴",
+    "Hoi An lantern"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    80000,
+    180000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "호이안 야시장",
+    "Hoi An night market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호이안 야시장 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Hoi An night market price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 243000,
+   "rip": 360000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-202",
+   "c": "gift",
+   "n": [
+    "다낭 커피 필터 세트",
+    "Coffee filter gift set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    100000,
+    180000
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Han Market price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 243000,
+   "rip": 360000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-255",
+   "c": "gift",
+   "n": [
+    "다낭 티셔츠",
+    "Da Nang T-shirt"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    100000,
+    180000
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Han Market price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 243000,
+   "rip": 360000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-261",
+   "c": "gift",
+   "n": [
+    "다낭 도자기 접시",
+    "Ceramic plate"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    80000,
+    160000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Han Market price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 216000,
+   "rip": 320000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-185",
+   "c": "gift",
+   "n": [
+    "다낭 녹차 200g",
+    "Vietnamese green tea, 200 g"
+   ],
+   "s": [
+    "200g",
+    "200 g"
+   ],
+   "f": [
+    80000,
+    150000
+   ],
+   "tg": [
+    "200g",
+    "200 g"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Han Market price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-179",
+   "c": "gift",
+   "n": [
+    "다낭 논라",
+    "Non la conical hat"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60000,
+    120000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Han Market price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-189",
+   "c": "gift",
+   "n": [
+    "다낭 연꽃차",
+    "Lotus tea pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    60000,
+    120000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Han Market shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-201",
+   "c": "gift",
+   "n": [
+    "다낭 도자기 찻잔",
+    "Ceramic tea cup"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60000,
+    120000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Han Market shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-256",
+   "c": "gift",
+   "n": [
+    "다낭 커피컵",
+    "Vietnamese coffee cup"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    60000,
+    120000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Han Market price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-198",
+   "c": "gift",
+   "n": [
+    "다낭 누옥맘 1병",
+    "Fish sauce, Da Nang"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    60000,
+    110000
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Han Market shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 148500,
+   "rip": 220000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-254",
+   "c": "gift",
+   "n": [
+    "다낭 부채",
+    "Da Nang fan"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    50000,
+    100000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Han Market price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 135000,
+   "rip": 200000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-264",
+   "c": "gift",
+   "n": [
+    "다낭 호이안 부채",
+    "Hoi An paper fan"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    50000,
+    100000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "호이안 야시장",
+    "Hoi An night market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "호이안 야시장 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Hoi An night market price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 135000,
+   "rip": 200000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-192",
+   "c": "gift",
+   "n": [
+    "다낭 핀 필터",
+    "Vietnamese phin filter"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    40000,
+    80000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Han Market price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-263",
+   "c": "gift",
+   "n": [
+    "다낭 코코넛 사탕",
+    "Coconut candy"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    40000,
+    80000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Han Market price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-195",
+   "c": "gift",
+   "n": [
+    "다낭 자석",
+    "Da Nang magnet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    30000,
+    60000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Han Market price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-257",
+   "c": "gift",
+   "n": [
+    "다낭 열쇠고리",
+    "Da Nang keyring"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    20000,
+    40000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "한시장",
+    "Han Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "한시장 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Han Market price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
    "id": "dad-aodai",
    "c": "gift",
    "ic": "gift",
@@ -5004,6 +10512,1482 @@
    "ph": []
   },
   {
+   "id": "da-nang-v9-045",
+   "c": "ticket",
+   "n": [
+    "다낭 골프 1라운드",
+    "Da Nang golf round"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    2500000,
+    4500000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "BRG·호이안 쇼어스",
+    "BRG / Hoiana Shores"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "그린피 2,500,000동부터, 캐디·카트 별도. 주말은 30% 비쌉니다.",
+    "Posted gate price at BRG / Hoiana Shores; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 6075000,
+   "rip": 9000000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-038",
+   "c": "ticket",
+   "n": [
+    "다낭 사진 스냅",
+    "Da Nang photo shoot"
+   ],
+   "s": [
+    "1시간",
+    "1 hour"
+   ],
+   "f": [
+    1000000,
+    2000000
+   ],
+   "tg": [
+    "1시간",
+    "1 hour"
+   ],
+   "tp": [
+    "미케·호이안",
+    "My Khe / Hoi An"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 1,000,000동, 원본 30장. 보정본 추가는 300,000동입니다.",
+    "Posted gate price at My Khe / Hoi An; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2700000,
+   "rip": 4000000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-044",
+   "c": "ticket",
+   "n": [
+    "다낭 열기구 체험",
+    "Da Nang hot-air balloon"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1200000,
+    2000000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다낭 근교",
+    "near Da Nang"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "15분 1,200,000동. 일출편만 운항합니다.",
+    "Posted gate price at near Da Nang; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2700000,
+   "rip": 4000000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-032",
+   "c": "ticket",
+   "n": [
+    "다낭 스쿠버다이빙",
+    "Da Nang scuba diving"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1200000,
+    1800000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "쩜섬",
+    "Cham Island"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2회 다이빙 1,200,000동, 장비·점심 포함. 자격증이 없으면 체험 다이빙입니다.",
+    "Posted gate price at Cham Island; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2430000,
+   "rip": 3600000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-225",
+   "c": "ticket",
+   "n": [
+    "호이안 맞춤 원피스",
+    "Hoi An tailor dress"
+   ],
+   "s": [
+    "1벌",
+    "per dress"
+   ],
+   "f": [
+    800000,
+    1500000
+   ],
+   "tg": [
+    "1벌",
+    "per dress"
+   ],
+   "tp": [
+    "호이안 재단사",
+    "Hoi An tailors"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "원피스 800,000동부터, 2일 소요. 첫 피팅 후 수정 1회 포함입니다.",
+    "Posted gate price at Hoi An tailors; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2025000,
+   "rip": 3000000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-026",
+   "c": "ticket",
+   "n": [
+    "전신 스파 패키지",
+    "Full spa package"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    700000,
+    1200000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다낭 4성급 스파",
+    "4-star hotel spas"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스크럽+마사지 2시간 700,000동부터. 5성급은 1,500,000동입니다.",
+    "Posted gate price at 4-star hotel spas; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 1620000,
+   "rip": 2400000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-226",
+   "c": "ticket",
+   "n": [
+    "호이안 맞춤 구두",
+    "Hoi An bespoke shoes"
+   ],
+   "s": [
+    "1켤레",
+    "per pair"
+   ],
+   "f": [
+    600000,
+    1000000
+   ],
+   "tg": [
+    "1켤레",
+    "per pair"
+   ],
+   "tp": [
+    "호이안 재단사",
+    "Hoi An tailors"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "600,000동부터, 3일 소요. 가죽 등급에 따라 2배까지 오릅니다.",
+    "Posted gate price at Hoi An tailors; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1350000,
+   "rip": 2000000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-228",
+   "c": "ticket",
+   "n": [
+    "다낭 마사지 2시간",
+    "Two-hour massage"
+   ],
+   "s": [
+    "2시간",
+    "2 hours"
+   ],
+   "f": [
+    600000,
+    900000
+   ],
+   "tg": [
+    "2시간",
+    "2 hours"
+   ],
+   "tp": [
+    "다낭 시내 스파",
+    "Da Nang spas"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 600,000동부터. 관광지 상점은 1,000,000동입니다.",
+    "Posted gate price at Da Nang spas; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 1215000,
+   "rip": 1800000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-025",
+   "c": "ticket",
+   "n": [
+    "아로마 마사지 90분",
+    "Aroma massage, 90 min"
+   ],
+   "s": [
+    "90분",
+    "90 min"
+   ],
+   "f": [
+    500000,
+    800000
+   ],
+   "tg": [
+    "90분",
+    "90 min"
+   ],
+   "tp": [
+    "다낭 시내 스파",
+    "Da Nang spas"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90분 500,000동, 오일·샤워 포함 여부를 확인하세요.",
+    "Posted gate price at Da Nang spas; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 1080000,
+   "rip": 1600000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-030",
+   "c": "ticket",
+   "n": [
+    "호이안 오토바이 투어",
+    "Hoi An motorbike tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500000,
+    800000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호이안 올드타운",
+    "Hoi An Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "반일 500,000동, 기사·헬멧 포함. 운전은 기사가 합니다.",
+    "Posted gate price at Hoi An Old Town; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1080000,
+   "rip": 1600000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-041",
+   "c": "ticket",
+   "n": [
+    "호이안 요리 클래스",
+    "Hoi An cooking class with market visit"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500000,
+    800000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호이안 올드타운",
+    "Hoi An Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시장 장보기 포함 500,000동, 4시간. 2인부터 예약됩니다.",
+    "Posted gate price at Hoi An Old Town; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1080000,
+   "rip": 1600000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-042",
+   "c": "ticket",
+   "n": [
+    "다낭 한강 디너 크루즈",
+    "Da Nang Han River dinner cruise"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500000,
+    800000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "한강 선착장",
+    "Han River pier"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 30분 500,000동, 식사 포함. 주말 불꽃쇼 시간대가 인기입니다.",
+    "Posted gate price at Han River pier; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 1080000,
+   "rip": 1600000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-222",
+   "c": "ticket",
+   "n": [
+    "다낭 서핑 강습",
+    "Surf lesson"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500000,
+    800000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "미케 해변",
+    "My Khe Beach"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 500,000동, 보드 포함. 9~11월 파도가 좋습니다.",
+    "Posted gate price at My Khe Beach; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1080000,
+   "rip": 1600000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-224",
+   "c": "ticket",
+   "n": [
+    "다낭 4섬 투어",
+    "Da Nang four-island tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500000,
+    800000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다낭 항구",
+    "Da Nang harbour"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스노클+점심 500,000동. 섬 입장료 별도인 상품을 확인하세요.",
+    "Posted gate price at Da Nang harbour; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1080000,
+   "rip": 1600000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-029",
+   "c": "ticket",
+   "n": [
+    "호이안 기억의 쇼",
+    "Hoi An Memories Show"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    400000,
+    700000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호이안 기억공원",
+    "Hoi An Impression Park"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "일반석 400,000동, VIP 700,000동. 우천 시 취소 규정을 확인하세요.",
+    "Posted gate price at Hoi An Impression Park; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 945000,
+   "rip": 1400000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-034",
+   "c": "ticket",
+   "n": [
+    "다낭 야시장 투어",
+    "Da Nang night-market tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    400000,
+    700000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "한시장·콘시장",
+    "Han / Con Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 400,000동, 시식 5종 포함. 개별로 먹으면 200,000동입니다.",
+    "Posted gate price at Han / Con Market; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 945000,
+   "rip": 1400000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-040",
+   "c": "ticket",
+   "n": [
+    "다낭 공항 라운지",
+    "Da Nang airport lounge"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    450000,
+    700000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다낭공항 국제선",
+    "Da Nang international"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 450,000동. 신용카드 무료 라운지를 먼저 확인하세요.",
+    "Posted gate price at Da Nang international; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 945000,
+   "rip": 1400000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-027",
+   "c": "ticket",
+   "n": [
+    "썬월드 아시아파크",
+    "Sun World Asia Park"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    450000,
+    650000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다낭 아시아파크",
+    "Asia Park"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "놀이기구 1일 450,000동, 대관람차 포함. 야간 입장이 30% 쌉니다.",
+    "Posted gate price at Asia Park; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 877500,
+   "rip": 1300000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-024",
+   "c": "ticket",
+   "n": [
+    "타이 마사지 90분",
+    "Thai massage, 90 min"
+   ],
+   "s": [
+    "90분",
+    "90 min"
+   ],
+   "f": [
+    400000,
+    600000
+   ],
+   "tg": [
+    "90분",
+    "90 min"
+   ],
+   "tp": [
+    "한시장·미케",
+    "Han Market / My Khe"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "90분 400,000동부터. 관광지 상점은 700,000동을 부릅니다.",
+    "Posted gate price at Han Market / My Khe; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 810000,
+   "rip": 1200000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-043",
+   "c": "ticket",
+   "n": [
+    "다낭 대리석 조각 체험",
+    "Da Nang marble carving class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    400000,
+    600000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "응우하인선 마을",
+    "Ngu Hanh Son village"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 400,000동, 재료 포함. 완성품 배송은 별도입니다.",
+    "Posted gate price at Ngu Hanh Son village; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 810000,
+   "rip": 1200000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-028",
+   "c": "ticket",
+   "n": [
+    "바나힐 뷔페",
+    "Ba Na Hills buffet"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    350000,
+    500000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "바나힐 정상",
+    "Ba Na summit"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "뷔페 350,000동. 케이블카권과 별도입니다.",
+    "Posted gate price at Ba Na summit; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 675000,
+   "rip": 1000000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-037",
+   "c": "ticket",
+   "n": [
+    "호이안 아오자이 렌탈",
+    "Hoi An ao dai rental"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    300000,
+    500000
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "호이안 올드타운",
+    "Hoi An Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 300,000동부터. 맞춤 제작은 700,000동, 2일 소요.",
+    "Posted gate price at Hoi An Old Town; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 675000,
+   "rip": 1000000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-227",
+   "c": "ticket",
+   "n": [
+    "호이안 자전거 투어",
+    "Hoi An bicycle tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    350000,
+    500000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "호이안 올드타운",
+    "Hoi An Old Town"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "반일 350,000동, 자전거·가이드 포함. 논길 코스는 오전이 시원합니다.",
+    "Posted gate price at Hoi An Old Town; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 675000,
+   "rip": 1000000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-212",
+   "c": "ticket",
+   "n": [
+    "다낭 속눈썹 연장",
+    "Eyelash extensions"
+   ],
+   "s": [
+    "1회",
+    "per set"
+   ],
+   "f": [
+    250000,
+    400000
+   ],
+   "tg": [
+    "1회",
+    "per set"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "250,000동부터, 유지 3~4주. 리터치 비용을 먼저 물으세요.",
+    "Posted gate price at Da Nang centre; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-219",
+   "c": "ticket",
+   "n": [
+    "다낭 노래방",
+    "Karaoke room"
+   ],
+   "s": [
+    "1시간",
+    "1 hour"
+   ],
+   "f": [
+    200000,
+    400000
+   ],
+   "tg": [
+    "1시간",
+    "1 hour"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 200,000동, 음료 별도. 룸 차지가 붙는 곳을 확인하세요.",
+    "Posted gate price at Da Nang centre; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-230",
+   "c": "ticket",
+   "n": [
+    "다낭 공항 픽업 서비스",
+    "Airport meet-and-greet"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    250000,
+    400000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다낭공항 도착장",
+    "Da Nang arrivals"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "피켓 픽업 250,000동. 그랩보다 3배지만 첫 방문에 편합니다.",
+    "Posted gate price at Da Nang arrivals; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540000,
+   "rip": 800000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-211",
+   "c": "ticket",
+   "n": [
+    "다낭 네일 1회",
+    "Nail set, Da Nang"
+   ],
+   "s": [
+    "1회",
+    "per set"
+   ],
+   "f": [
+    200000,
+    350000
+   ],
+   "tg": [
+    "1회",
+    "per set"
+   ],
+   "tp": [
+    "한시장·미케",
+    "Han Market / My Khe"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "젤 네일 200,000동부터. 디자인 추가는 50,000동입니다.",
+    "Posted gate price at Han Market / My Khe; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 472500,
+   "rip": 700000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-031",
+   "c": "ticket",
+   "n": [
+    "다낭 서핑 보드 렌탈",
+    "Da Nang surfboard rental"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    200000,
+    300000
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "미케 해변",
+    "My Khe Beach"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 200,000동, 보드+리시 포함. 오전 파도가 가장 좋습니다.",
+    "Posted gate price at My Khe Beach; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-220",
+   "c": "ticket",
+   "n": [
+    "다낭 SUP 보드",
+    "Stand-up paddle board"
+   ],
+   "s": [
+    "1시간",
+    "1 hour"
+   ],
+   "f": [
+    200000,
+    300000
+   ],
+   "tg": [
+    "1시간",
+    "1 hour"
+   ],
+   "tp": [
+    "미케 해변",
+    "My Khe Beach"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 200,000동. 일출 시간대가 가장 잔잔합니다.",
+    "Posted gate price at My Khe Beach; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405000,
+   "rip": 600000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-216",
+   "c": "ticket",
+   "n": [
+    "다낭 요가 1회",
+    "Yoga class, Da Nang"
+   ],
+   "s": [
+    "1회",
+    "per class"
+   ],
+   "f": [
+    150000,
+    250000
+   ],
+   "tg": [
+    "1회",
+    "per class"
+   ],
+   "tp": [
+    "미케·한강",
+    "My Khe / Han River"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 150,000동. 5회권은 600,000동입니다.",
+    "Posted gate price at My Khe / Han River; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-221",
+   "c": "ticket",
+   "n": [
+    "다낭 카약",
+    "Kayak rental"
+   ],
+   "s": [
+    "1시간",
+    "1 hour"
+   ],
+   "f": [
+    150000,
+    250000
+   ],
+   "tg": [
+    "1시간",
+    "1 hour"
+   ],
+   "tp": [
+    "미케 해변",
+    "My Khe Beach"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 150,000동, 구명조끼 포함. 파도가 높으면 운항 중단입니다.",
+    "Posted gate price at My Khe Beach; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 337500,
+   "rip": 500000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-213",
+   "c": "ticket",
+   "n": [
+    "다낭 이발",
+    "Haircut, Da Nang"
+   ],
+   "s": [
+    "1회",
+    "per cut"
+   ],
+   "f": [
+    80000,
+    150000
+   ],
+   "tg": [
+    "1회",
+    "per cut"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "남성 컷 80,000동. 샴푸·면도 포함 여부를 확인하세요.",
+    "Posted gate price at Da Nang centre; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-217",
+   "c": "ticket",
+   "n": [
+    "다낭 헬스장 1일",
+    "Gym day pass"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    100000,
+    150000
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 100,000동, 수건 포함. 호텔 짐은 투숙객 무료입니다.",
+    "Posted gate price at Da Nang centre; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 202500,
+   "rip": 300000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-218",
+   "c": "ticket",
+   "n": [
+    "다낭 영화관",
+    "Cinema ticket, Da Nang"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    70000,
+    120000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "빈컴·롯데시네마",
+    "Vincom / Lotte Cinema"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2D 70,000동, 3D 120,000동. 영어 자막은 작은 관에서만 나옵니다.",
+    "Posted gate price at Vincom / Lotte Cinema; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-039",
+   "c": "ticket",
+   "n": [
+    "다낭 짐 보관 1일",
+    "Da Nang luggage storage"
+   ],
+   "s": [
+    "1개",
+    "per bag"
+   ],
+   "f": [
+    50000,
+    100000
+   ],
+   "tg": [
+    "1개",
+    "per bag"
+   ],
+   "tp": [
+    "한시장·공항",
+    "Han Market / airport"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1개 1일 50,000동. 공항 코인락커는 100,000동입니다.",
+    "Posted gate price at Han Market / airport; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 135000,
+   "rip": 200000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-223",
+   "c": "ticket",
+   "n": [
+    "다낭 파라솔 세트",
+    "Beach umbrella set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    50000,
+    100000
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "미케 해변",
+    "My Khe Beach"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "파라솔+선베드 1일 50,000동. 호텔 비치클럽은 300,000동입니다.",
+    "Posted gate price at My Khe Beach; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 135000,
+   "rip": 200000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-215",
+   "c": "ticket",
+   "n": [
+    "다낭 드라이클리닝",
+    "Dry cleaning"
+   ],
+   "s": [
+    "1벌",
+    "per item"
+   ],
+   "f": [
+    50000,
+    80000
+   ],
+   "tg": [
+    "1벌",
+    "per item"
+   ],
+   "tp": [
+    "다낭 시내 세탁소",
+    "Da Nang laundries"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "셔츠 1벌 50,000동. 2일 걸리는 곳이 많습니다.",
+    "Posted gate price at Da Nang laundries; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-035",
+   "c": "ticket",
+   "n": [
+    "참 조각박물관 입장",
+    "Cham Sculpture Museum entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    60000,
+    60000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다낭 한강 남쪽",
+    "south bank, Han River"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "60,000동 정찰. 30분이면 충분합니다.",
+    "Posted gate price at south bank, Han River; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 1
+  },
+  {
+   "id": "da-nang-v9-036",
+   "c": "ticket",
+   "n": [
+    "다낭 박물관 입장",
+    "Da Nang Museum entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    40000,
+    40000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다낭 시내",
+    "Da Nang centre"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40,000동. 월요일 휴관입니다.",
+    "Posted gate price at Da Nang centre; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 1
+  },
+  {
+   "id": "da-nang-v9-214",
+   "c": "ticket",
+   "n": [
+    "다낭 세탁 1kg",
+    "Laundry, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    20000,
+    30000
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "다낭 시내 세탁소",
+    "Da Nang laundries"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1kg 20,000동, 당일 완료. 드라이클리닝은 별도입니다.",
+    "Posted gate price at Da Nang laundries; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-229",
+   "c": "ticket",
+   "n": [
+    "다낭 사진 인화",
+    "Photo printing"
+   ],
+   "s": [
+    "1장",
+    "per print"
+   ],
+   "f": [
+    5000,
+    15000
+   ],
+   "tg": [
+    "1장",
+    "per print"
+   ],
+   "tp": [
+    "다낭 시내 사진관",
+    "Da Nang photo shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1장 5,000동, 10분 소요. 여권사진은 50,000동입니다.",
+    "Posted gate price at Da Nang photo shops; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 20250,
+   "rip": 30000,
+   "fixed": 0
+  },
+  {
    "id": "dad-massage",
    "c": "ticket",
    "ic": "massage",
@@ -5546,6 +12530,1050 @@
    ],
    "v5": 1,
    "ph": []
+  },
+  {
+   "id": "da-nang-v9-167",
+   "c": "mart",
+   "n": [
+    "다낭 보조배터리",
+    "Power bank"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    250000,
+    450000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "전자상가·편의점",
+    "electronics shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전자상가·편의점 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "electronics shop price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 607500,
+   "rip": 900000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-157",
+   "c": "mart",
+   "n": [
+    "다낭 커피 원두 500g",
+    "Coffee beans, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    100000,
+    160000
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "WinMart / Co.op Mart price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 216000,
+   "rip": 320000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-158",
+   "c": "mart",
+   "n": [
+    "다낭 맥주 6캔",
+    "Beer, 6 cans"
+   ],
+   "s": [
+    "6캔",
+    "6 cans"
+   ],
+   "f": [
+    90000,
+    130000
+   ],
+   "tg": [
+    "6캔",
+    "6 cans"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "WinMart / Co.op Mart shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 175500,
+   "rip": 260000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-166",
+   "c": "mart",
+   "n": [
+    "다낭 우산 1개",
+    "Umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    70000,
+    120000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점·시장",
+    "convenience store / market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·시장 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "convenience store / market shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 162000,
+   "rip": 240000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-163",
+   "c": "mart",
+   "n": [
+    "다낭 샴푸 1병",
+    "Shampoo"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    60000,
+    90000
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "편의점·마트",
+    "convenience store / mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "convenience store / mart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 121500,
+   "rip": 180000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-169",
+   "c": "mart",
+   "n": [
+    "다낭 모기 스프레이",
+    "Mosquito spray"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    45000,
+    80000
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "약국·마트",
+    "pharmacy / mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "약국·마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "pharmacy / mart price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 108000,
+   "rip": 160000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-149",
+   "c": "mart",
+   "n": [
+    "다낭 인스턴트 커피 1박스",
+    "Instant coffee box"
+   ],
+   "s": [
+    "1박스",
+    "per box"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1박스",
+    "per box"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "WinMart / Co.op Mart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-152",
+   "c": "mart",
+   "n": [
+    "다낭 쌀 2kg",
+    "Rice, two-kilo bag"
+   ],
+   "s": [
+    "2kg",
+    "2 kg"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "2kg",
+    "2 kg"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "WinMart / Co.op Mart price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-159",
+   "c": "mart",
+   "n": [
+    "다낭 사이다 6캔",
+    "Soda, 6 cans"
+   ],
+   "s": [
+    "6캔",
+    "6 cans"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "6캔",
+    "6 cans"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "WinMart / Co.op Mart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-164",
+   "c": "mart",
+   "n": [
+    "다낭 세탁세제 1L",
+    "Laundry detergent, one litre"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    45000,
+    70000
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "WinMart / Co.op Mart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 94500,
+   "rip": 140000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-175",
+   "c": "mart",
+   "n": [
+    "다낭 냉동 만두",
+    "Frozen dumplings"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    35000,
+    55000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "WinMart / Co.op Mart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 74250,
+   "rip": 110000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-151",
+   "c": "mart",
+   "n": [
+    "다낭 라면 5개",
+    "Instant noodles, 5"
+   ],
+   "s": [
+    "5개",
+    "5 packs"
+   ],
+   "f": [
+    35000,
+    50000
+   ],
+   "tg": [
+    "5개",
+    "5 packs"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "WinMart / Co.op Mart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 67500,
+   "rip": 100000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-155",
+   "c": "mart",
+   "n": [
+    "다낭 느억맘 1병",
+    "Fish sauce bottle"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    30000,
+    50000
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "WinMart / Co.op Mart shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 67500,
+   "rip": 100000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-145",
+   "c": "mart",
+   "n": [
+    "다낭 우유 1L",
+    "Milk carton, one litre"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    30000,
+    45000
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "WinMart / Co.op Mart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 60750,
+   "rip": 90000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-153",
+   "c": "mart",
+   "n": [
+    "다낭 어묵 1팩",
+    "Fish cake pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "WinMart / Co.op Mart shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-165",
+   "c": "mart",
+   "n": [
+    "다낭 휴지 4롤",
+    "Toilet paper, 4 rolls"
+   ],
+   "s": [
+    "4롤",
+    "4 rolls"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "4롤",
+    "4 rolls"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "WinMart / Co.op Mart price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-171",
+   "c": "mart",
+   "n": [
+    "다낭 코코넛 워터",
+    "Coconut water bottle"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "편의점",
+    "convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "convenience store shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-174",
+   "c": "mart",
+   "n": [
+    "다낭 통조림 참치",
+    "Canned tuna"
+   ],
+   "s": [
+    "1캔",
+    "one can"
+   ],
+   "f": [
+    25000,
+    40000
+   ],
+   "tg": [
+    "1캔",
+    "one can"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "WinMart / Co.op Mart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 54000,
+   "rip": 80000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-147",
+   "c": "mart",
+   "n": [
+    "다낭 계란 10개",
+    "Eggs, 10"
+   ],
+   "s": [
+    "10개",
+    "10 eggs"
+   ],
+   "f": [
+    25000,
+    35000
+   ],
+   "tg": [
+    "10개",
+    "10 eggs"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "WinMart / Co.op Mart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-150",
+   "c": "mart",
+   "n": [
+    "다낭 연유 1캔",
+    "Condensed milk"
+   ],
+   "s": [
+    "1캔",
+    "one can"
+   ],
+   "f": [
+    25000,
+    35000
+   ],
+   "tg": [
+    "1캔",
+    "one can"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "WinMart / Co.op Mart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-156",
+   "c": "mart",
+   "n": [
+    "다낭 칠리소스 1병",
+    "Chilli sauce bottle"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "WinMart / Co.op Mart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-161",
+   "c": "mart",
+   "n": [
+    "다낭 과자 1봉",
+    "Local snacks"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "WinMart / Co.op Mart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-162",
+   "c": "mart",
+   "n": [
+    "다낭 치약 1개",
+    "Toothpaste"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점·약국",
+    "convenience store / pharmacy"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·약국 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "convenience store / pharmacy price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-170",
+   "c": "mart",
+   "n": [
+    "다낭 밀크티 1병",
+    "Bottled milk tea"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    20000,
+    35000
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "편의점",
+    "convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "convenience store price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 47250,
+   "rip": 70000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-148",
+   "c": "mart",
+   "n": [
+    "다낭 식빵 1봉",
+    "Sliced bread"
+   ],
+   "s": [
+    "1봉",
+    "one loaf"
+   ],
+   "f": [
+    20000,
+    30000
+   ],
+   "tg": [
+    "1봉",
+    "one loaf"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "WinMart / Co.op Mart price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-172",
+   "c": "mart",
+   "n": [
+    "다낭 아이스크림",
+    "Ice cream, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    15000,
+    30000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점",
+    "convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "convenience store price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-173",
+   "c": "mart",
+   "n": [
+    "다낭 컵라면",
+    "Cup noodles"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    12000,
+    20000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점",
+    "convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "convenience store shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 27000,
+   "rip": 40000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-154",
+   "c": "mart",
+   "n": [
+    "다낭 두부 1팩",
+    "Tofu, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    10000,
+    18000
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "WinMart / Co.op Mart price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 24300,
+   "rip": 36000,
+   "fixed": 0
+  },
+  {
+   "id": "da-nang-v9-144",
+   "c": "mart",
+   "n": [
+    "다낭 생수 1.5L",
+    "Water, 1.5 L"
+   ],
+   "s": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "f": [
+    8000,
+    12000
+   ],
+   "tg": [
+    "1.5L",
+    "1.5 L"
+   ],
+   "tp": [
+    "윈마트·코업마트",
+    "WinMart / Co.op Mart"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "윈마트·코업마트 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "WinMart / Co.op Mart shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 16200,
+   "rip": 24000,
+   "fixed": 0
   },
   {
    "id": "da-nang-m26",

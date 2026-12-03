@@ -30,7 +30,7 @@ RULES["bangkok"] = [
 
 # ---------------------------------------------------------------- Tokyo
 RULES["tokyo"] = [
-    (r"규동|gyudon|스키야|sukiya|요시노야|yoshinoya|마쓰야|matsuya", "스키야·요시노야·마쓰야 규동 400~500엔, 24시간. 맛·위생 평타 이상이라 아침·야식은 체인이 합리적. 전문점은 900엔+.", "Sukiya, Yoshinoya and Matsuya serve gyudon for ¥400–500, 24 hours, with dependable quality — chains are the sensible breakfast or late-night choice; specialist shops start at ¥900."),
+    (r"규동|gyudon|스키야(?!키)|sukiya(?!ki)|요시노야|yoshinoya|마쓰야|matsuya", "스키야·요시노야·마쓰야 규동 400~500엔, 24시간. 맛·위생 평타 이상이라 아침·야식은 체인이 합리적. 전문점은 900엔+.", "Sukiya, Yoshinoya and Matsuya serve gyudon for ¥400–500, 24 hours, with dependable quality — chains are the sensible breakfast or late-night choice; specialist shops start at ¥900."),
     (r"회전초밥|sushi|스시로|sushiro|쿠라|kura|하마즈시|hama", "스시로·쿠라초밥 1접시 120~180엔, 앱 예약하면 대기 없음. 관광지 노점 초밥은 2배. 백화점 지하 식당가는 1.5배.", "Sushiro and Kura-zushi run ¥120–180 a plate; book in-app to skip the queue. Sightseeing stalls are double, department-store restaurants 1.5×."),
     (r"편의점|convenience|도시락|bento|오니기리|onigiri|샌드위치|sandwich|우유|milk", "세븐일레븐·로손·패밀리마트 가격 동일. 오니기리 130~180엔, 도시락 500~700엔. 관광지보다 주택가 점포가 한산합니다.", "7-Eleven, Lawson and FamilyMart price the same everywhere: onigiri ¥130–180, bento ¥500–700. Residential branches are quieter than tourist ones."),
     (r"돈키호테|don ?quijote|donki|기념품|souvenir|과자|snack|말차|matcha|센베이|senbei", "돈키호테가 과자·기념품 최저가(면세 카운터). 공항 면세점은 1.2~1.5배. 슈퍼 '이토요카도'가 과자류는 더 쌉니다.", "Don Quijote is cheapest for snacks and souvenirs, with a tax-free counter; airport shops run 1.2–1.5×. Ito-Yokado supermarkets undercut it on snacks."),
@@ -555,6 +555,11 @@ GUARDS = [
 # A handful of rows where the generic bucket is still the wrong shop or the wrong
 # price. Keyed by (city, item id) so a rename elsewhere cannot move them.
 OVERRIDE = {
+    # Bangkok 2026-12 rows whose "공항" name would otherwise attract the airport-taxi tip
+    ("bangkok", "bkk-new-040"): ["공항–숙소 짐 배송은 300~550밧, 접수 마감 뒤엔 당일 도착이 어렵습니다. 호텔 프런트 수령 가능 여부를 예약 전에 확인하세요.", "Airport-to-hotel bag delivery runs 300–550 baht and cannot make same-day after the cutoff; confirm hotel front-desk receipt before booking."],
+    ("bangkok", "bkk-new-064"): ["패스트트랙은 1,200~2,800밧, 공식 라운지 업체(예: AOT) 예약이 가장 안전합니다. 출국 3시간 전 여유를 두세요.", "Fast-track service runs 1,200–2,800 baht; book an official operator (AOT) rather than a lobby tout, and arrive three hours before departure."],
+    ("bangkok", "bkk-new-068"): ["BTS는 역 발권기에서 17~62밧 정찰, 공항철도 ARL은 별도 45밧입니다. 라빗 카드는 BTS·MRT를 함께 쓰지 못하니 주의하세요.", "BTS fares are a posted 17–62 baht at station machines and the Airport Rail Link is 45 baht separately; the Rabbit card does not cover the MRT."],
+    ("bangkok", "bkk-new-077"): ["시내 공항버스·셔틀은 노선별 30~150밧 정찰입니다. 막차 시각과 짐 적재 크기를 정류장 안내판에서 확인하세요.", "City airport buses and shuttles are a posted 30–150 baht by route; check the last departure and luggage allowance on the stop sign."],
     ("fukuoka", "fukuoka-c043"): ["텐진·하카타 백화점 대여점 3,000~6,000엔, 반납 시간 확인. 다자이후 관광지 대여는 6,000엔+.", "Department-store rental in Tenjin and Hakata is ¥3,000–6,000 with a return time; Dazaifu tourist rentals start at ¥6,000."],
     ("fukuoka", "fukuoka-c044"): ["하카타·텐진 다도 교실 2,500~5,000엔(1시간). 관광지 체험은 2배.", "Tea-ceremony classes in Hakata and Tenjin are ¥2,500–5,000 an hour; tourist experiences double it."],
     ("fukuoka", "fuk-ohori"): ["오호리 공원 보트장에서 직접 1,000~1,500엔(30분). 주말은 30분 대기.", "Rent at the Ohori Park boathouse for ¥1,000–1,500 per 30 minutes; weekends queue about 30 minutes."],
@@ -671,7 +676,7 @@ def pick(text, slug, cat=None):
     out = None
     for pat, ko, en in RULES.get(slug, []):
         try:
-            if _re.search(pat, text, _re.I) and _fits([ko, en], text, cat):
+            if _re.search(pat, text, _re.I) and _fits([ko, en], text, cat) and _cat_ok([ko, en], cat, text):
                 out = [ko, en]
                 break
         except Exception:
@@ -695,3 +700,43 @@ def pick(text, slug, cat=None):
     if out and _re.search(r"과일|fruit", out[0] + " " + out[1], _re.I) and not is_fruit:
         out = list(d["snack"]) if d.get("snack") else (list(SNACK[slug]) if slug in SNACK else list(GENERIC_MARKET))
     return out
+
+
+TRANSIT_TIP = __import__("re").compile(r"스이카|파스모|IC카드|교통카드|지하철|전철|환승|Suica|PASMO|\bMRT\b|metro|subway|이지카드|EasyCard|승차", __import__("re").I)
+CONV_TIP = __import__("re").compile(r"편의점|convenience store|7-Eleven|세븐일레븐", __import__("re").I)
+
+
+def _cat_ok(tip, cat, name=""):
+    """A subway/IC-card line is only for a ride row; elsewhere it is a copy-paste defect."""
+    if cat != "taxi" and tip and TRANSIT_TIP.search(tip[0] + " " + tip[1]):
+        return False
+    if cat not in ("taxi", "mart", "dining", "fruit") and tip and CONV_TIP.search(tip[0] + " " + tip[1]):
+        return False
+    if cat == "fruit" and tip and CONV_TIP.search(tip[0] + " " + tip[1]) and not __import__("re").search(
+            r"생수|\bwater\b|맥주|beer|과자|snack|라면|컵|우유|milk|아이스|ice|초콜릿|chocolate|음료|drink|커피|coffee", name, __import__("re").I):
+        return False
+    return True
+
+
+def specific(text, slug, cat=None):
+    """Only a named rule/override — no category default.
+
+    The build prefers this, then the row's own curated tip, then pick()'s default, so a
+    hand-written line is never replaced by the same generic sentence 40 times.
+    """
+    import re as _re
+    iid = text.get("id") if isinstance(text, dict) else None
+    if isinstance(text, dict):
+        name = text.get("n", ["", ""])
+        text = (name[0] if name else "") + " " + (name[1] if len(name) > 1 else "")
+    if _re.search(r"짐 보관|locker|라운지|lounge|보관함", text, _re.I):
+        return None
+    if iid and (slug, iid) in OVERRIDE:
+        return list(OVERRIDE[(slug, iid)])
+    for pat, ko, en in RULES.get(slug, []):
+        try:
+            if _re.search(pat, text, _re.I) and _fits([ko, en], text, cat) and _cat_ok([ko, en], cat, text):
+                return [ko, en]
+        except Exception:
+            continue
+    return None

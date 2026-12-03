@@ -1,4 +1,4 @@
-/* LocalBible — local storage: settings, reports, offline packs */
+/* LocalVible — local storage: settings, reports, offline packs */
 (function () {
   const K = "sc_v2_";
   // Safari private mode and a full quota throw on every write. Keep the value in

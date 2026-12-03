@@ -207,6 +207,906 @@
  ],
  "items": [
   {
+   "id": "tokyo-v9-024",
+   "c": "taxi",
+   "n": [
+    "도쿄 → 후지산 전세 차량 10시간",
+    "Private car Tokyo → Mt Fuji, 10 hours"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    55000,
+    75000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "도쿄 호텔 픽업",
+    "hotel pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "가와구치코·하코네 10시간 55,000엔부터. 5인승 기준입니다.",
+    "Posted fare at hotel pickup; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 101250,
+   "rip": 150000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-023",
+   "c": "taxi",
+   "n": [
+    "도쿄 → 닛코 전세 차량 8시간",
+    "Private car Tokyo → Nikko, 8 hours"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    45000,
+    60000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "도쿄 호텔 픽업",
+    "hotel pickup"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기사 포함 8시간 45,000엔부터. 고속도로 요금은 별도입니다.",
+    "Posted fare at hotel pickup; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 81000,
+   "rip": 120000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-001",
+   "c": "taxi",
+   "n": [
+    "나리타 공항 → 요코하마 택시",
+    "Narita Airport → Yokohama taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    22000,
+    30000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "나리타 공항 1터미널",
+    "Narita T1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "N'EX 요코하마행이 4,500엔대라 택시의 5분의 1입니다.",
+    "Posted fare at Narita T1; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 40500,
+   "rip": 60000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-002",
+   "c": "taxi",
+   "n": [
+    "나리타 공항 → 오다이바 택시",
+    "Narita Airport → Odaiba taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    20000,
+    27000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "나리타 공항 1터미널",
+    "Narita T1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "리무진 버스가 도쿄역 경유 오다이바까지 3,200엔입니다.",
+    "Posted fare at Narita T1; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 36450,
+   "rip": 54000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-005",
+   "c": "taxi",
+   "n": [
+    "나리타 공항 → 이케부쿠로 택시",
+    "Narita Airport → Ikebukuro taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    20000,
+    26000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "나리타 공항 1터미널",
+    "Narita T1"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "N'EX가 이케부쿠로까지 직결 3,250엔입니다.",
+    "Posted fare at Narita T1; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 35100,
+   "rip": 52000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-003",
+   "c": "taxi",
+   "n": [
+    "나리타 공항 → 긴자 택시",
+    "Narita Airport → Ginza taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    18000,
+    24000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "나리타 공항 2터미널",
+    "Narita T2"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스카이라이너+지하철 조합이 2,900엔 안팎입니다.",
+    "Posted fare at Narita T2; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 32400,
+   "rip": 48000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-004",
+   "c": "taxi",
+   "n": [
+    "나리타 공항 → 아사쿠사 택시",
+    "Narita Airport → Asakusa taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    17000,
+    23000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "나리타 공항 2터미널",
+    "Narita T2"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "게이세이 본선 쾌속이 1,100엔대로 50분 걸립니다.",
+    "Posted fare at Narita T2; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 31050,
+   "rip": 46000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-014",
+   "c": "taxi",
+   "n": [
+    "JR 도쿄 와이드 패스 3일",
+    "JR Tokyo Wide Pass, 3 days"
+   ],
+   "s": [
+    "1일권",
+    "pass"
+   ],
+   "f": [
+    15000,
+    15000
+   ],
+   "tg": [
+    "1일권",
+    "pass"
+   ],
+   "tp": [
+    "JR 동일본 역 매표소",
+    "JR East ticket office"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "닛코·가루이자와·이즈까지 3일 15,000엔. 신칸센 왕복 한 번이면 본전입니다.",
+    "Posted fare at JR East ticket office; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 20250,
+   "rip": 30000,
+   "fixed": 1
+  },
+  {
+   "id": "tokyo-v9-009",
+   "c": "taxi",
+   "n": [
+    "하네다 공항 → 롯폰기 택시",
+    "Haneda Airport → Roppongi taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    7000,
+    10000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "하네다 공항 3터미널",
+    "Haneda T3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "도쿄 모노레일+히비야선이 700엔대입니다.",
+    "Posted fare at Haneda T3; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 13500,
+   "rip": 20000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-008",
+   "c": "taxi",
+   "n": [
+    "하네다 공항 → 우에노 택시",
+    "Haneda Airport → Ueno taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    7000,
+    9500
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "하네다 공항 3터미널",
+    "Haneda T3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "게이큐+JR 조합이 700엔 안팎, 45분입니다.",
+    "Posted fare at Haneda T3; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 12825,
+   "rip": 19000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-021",
+   "c": "taxi",
+   "n": [
+    "소형 렌터카 1일",
+    "Compact rental car, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    6000,
+    9000
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "도요타 렌터카·닛폰 렌터카",
+    "Toyota / Nippon Rent-A-Car"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "면허 번역본과 국제면허가 필요합니다. 보험료가 하루 2,000엔 별도.",
+    "Posted fare at Toyota / Nippon Rent-A-Car; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 12150,
+   "rip": 18000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-006",
+   "c": "taxi",
+   "n": [
+    "하네다 공항 → 긴자 택시",
+    "Haneda Airport → Ginza taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    6000,
+    8500
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "하네다 공항 3터미널",
+    "Haneda T3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "게이큐·아사쿠사선 직통이 600엔 안팎입니다.",
+    "Posted fare at Haneda T3; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 11475,
+   "rip": 17000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-007",
+   "c": "taxi",
+   "n": [
+    "하네다 공항 → 아사쿠사 택시",
+    "Haneda Airport → Asakusa taxi"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    6000,
+    8000
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "하네다 공항 3터미널",
+    "Haneda T3"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "게이큐 공항선 직통으로 40분, 600엔대입니다.",
+    "Posted fare at Haneda T3; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 10800,
+   "rip": 16000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-010",
+   "c": "taxi",
+   "n": [
+    "도쿄 시내 택시 10km",
+    "Tokyo city taxi, 10 km"
+   ],
+   "s": [
+    "1대",
+    "per car"
+   ],
+   "f": [
+    3500,
+    4500
+   ],
+   "tg": [
+    "1대",
+    "per car"
+   ],
+   "tp": [
+    "도쿄 도심",
+    "central Tokyo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "10km면 지하철로 30분·200엔대 구간입니다. 짐이 많을 때만 택시를 쓰세요.",
+    "Posted fare at central Tokyo; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 6075,
+   "rip": 9000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-012",
+   "c": "taxi",
+   "n": [
+    "나리타 익스프레스 N'EX 도쿄역",
+    "Narita Express to Tokyo Station"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    3070,
+    3070
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "나리타 공항역",
+    "Narita Airport Sta."
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전석 지정제 정찰 3,070엔. 왕복권이 5,000엔이라 편도 두 번이면 손해입니다.",
+    "Posted fare at Narita Airport Sta.; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 4144,
+   "rip": 6140,
+   "fixed": 1
+  },
+  {
+   "id": "tokyo-v9-019",
+   "c": "taxi",
+   "n": [
+    "도부 닛코 패스 2일",
+    "Tobu Nikko Pass, 2 days"
+   ],
+   "s": [
+    "1일권",
+    "pass"
+   ],
+   "f": [
+    2780,
+    2780
+   ],
+   "tg": [
+    "1일권",
+    "pass"
+   ],
+   "tp": [
+    "아사쿠사역 도부 매표소",
+    "Tobu counter, Asakusa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아사쿠사 발 왕복+니코 시내버스 포함 2,780엔. 특급은 별도.",
+    "Posted fare at Tobu counter, Asakusa; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 3753,
+   "rip": 5560,
+   "fixed": 1
+  },
+  {
+   "id": "tokyo-v9-018",
+   "c": "taxi",
+   "n": [
+    "하코네 로망스카 신주쿠→하코네유모토",
+    "Hakone Romancecar Shinjuku → Hakone-Yumoto"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    2470,
+    2470
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "신주쿠역 오다큐 매표소",
+    "Odakyu counter, Shinjuku"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전석 지정 2,470엔. 하코네 프리패스와 묶으면 할인됩니다.",
+    "Posted fare at Odakyu counter, Shinjuku; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 3334,
+   "rip": 4940,
+   "fixed": 1
+  },
+  {
+   "id": "tokyo-v9-013",
+   "c": "taxi",
+   "n": [
+    "도쿄 메트로 72시간권",
+    "Tokyo Metro 72-hour pass"
+   ],
+   "s": [
+    "1일권",
+    "pass"
+   ],
+   "f": [
+    1500,
+    1500
+   ],
+   "tg": [
+    "1일권",
+    "pass"
+   ],
+   "tp": [
+    "도쿄 메트로 역 발권기",
+    "Tokyo Metro machines"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "72시간 1,500엔, 1일 500엔꼴입니다. 도에이선은 적용되지 않습니다.",
+    "Posted fare at Tokyo Metro machines; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 1
+  },
+  {
+   "id": "tokyo-v9-011",
+   "c": "taxi",
+   "n": [
+    "게이세이 본선 쾌속 나리타→우에노",
+    "Keisei rapid Narita → Ueno"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1050,
+    1250
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "게이세이 나리타역",
+    "Keisei Narita Sta."
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스카이라이너보다 40분 느리지만 1,400엔 쌉니다. 좌석 지정은 별도.",
+    "Posted fare at Keisei Narita Sta.; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 1688,
+   "rip": 2500,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-017",
+   "c": "taxi",
+   "n": [
+    "리무진 버스 하네다→도쿄역",
+    "Airport limousine Haneda → Tokyo Sta."
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1000,
+    1000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "하네다 공항 버스 승강장",
+    "Haneda bus stop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "도쿄역까지 1,000엔, 30~40분. 택시의 5분의 1입니다.",
+    "Posted fare at Haneda bus stop; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 1350,
+   "rip": 2000,
+   "fixed": 1
+  },
+  {
+   "id": "tokyo-v9-020",
+   "c": "taxi",
+   "n": [
+    "에노덴 1일권",
+    "Enoden one-day pass"
+   ],
+   "s": [
+    "1일권",
+    "pass"
+   ],
+   "f": [
+    800,
+    800
+   ],
+   "tg": [
+    "1일권",
+    "pass"
+   ],
+   "tp": [
+    "가마쿠라역 에노덴 창구",
+    "Enoden window, Kamakura"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "가마쿠라-에노시마 1일 800엔. 편도 4회면 본전입니다.",
+    "Posted fare at Enoden window, Kamakura; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 1
+  },
+  {
+   "id": "tokyo-v9-025",
+   "c": "taxi",
+   "n": [
+    "하네다 → 시부야 전철",
+    "Haneda → Shibuya by train"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "하네다 공항역",
+    "Haneda Airport Sta."
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "게이큐+야마노테 500엔, 40분. 택시는 6,000엔입니다.",
+    "Posted fare at Haneda Airport Sta.; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "train",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 1
+  },
+  {
+   "id": "tokyo-v9-015",
+   "c": "taxi",
+   "n": [
+    "유리카모메 1회",
+    "Yurikamome, one ride"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    390,
+    390
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "신바시 유리카모메역",
+    "Shimbashi Sta."
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "오다이바까지 390엔. JR 패스로는 탈 수 없습니다.",
+    "Posted fare at Shimbashi Sta.; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 526,
+   "rip": 780,
+   "fixed": 1
+  },
+  {
+   "id": "tokyo-v9-016",
+   "c": "taxi",
+   "n": [
+    "도에이 버스 1회",
+    "Toei bus, one ride"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    210,
+    210
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "도에이 버스 차내",
+    "Toei bus"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "현금 210엔, IC카드 210엔. 하루 승차권은 500엔입니다.",
+    "Posted fare at Toei bus; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "bus",
+   "cau": 284,
+   "rip": 420,
+   "fixed": 1
+  },
+  {
+   "id": "tokyo-v9-022",
+   "c": "taxi",
+   "n": [
+    "레귤러 휘발유 1L",
+    "Regular petrol, 1 litre"
+   ],
+   "s": [
+    "1L",
+    "1 litre"
+   ],
+   "f": [
+    175,
+    185
+   ],
+   "tg": [
+    "1L",
+    "1 litre"
+   ],
+   "tp": [
+    "ENEOS·이데미쓰 주유소",
+    "ENEOS / Idemitsu"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "셀프 주유 기준 175~185엔. 고속도로 휴게소는 20엔 비쌉니다.",
+    "Posted fare at ENEOS / Idemitsu; pay the meter or app price, not a tout's quote."
+   ],
+   "wtown": 1,
+   "ic": "taxi",
+   "cau": 250,
+   "rip": 370,
+   "fixed": 0
+  },
+  {
    "id": "tokyo-tyo-nex",
    "c": "taxi",
    "ic": "taxi",
@@ -818,6 +1718,978 @@
    "ph": []
   },
   {
+   "id": "tokyo-v9-139",
+   "c": "fruit",
+   "n": [
+    "체리 200g",
+    "Cherries, 200 g"
+   ],
+   "s": [
+    "200g",
+    "200 g"
+   ],
+   "f": [
+    800,
+    1500
+   ],
+   "tg": [
+    "200g",
+    "200 g"
+   ],
+   "tp": [
+    "야나카·스가모 과일가게",
+    "Yanaka / Sugamo fruit shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "야나카·스가모 과일가게 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Yanaka / Sugamo fruit shops price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-152",
+   "c": "fruit",
+   "n": [
+    "시장 딸기 1팩",
+    "Market strawberries"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    800,
+    1500
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "오츠카 시장",
+    "Otsuka market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "오츠카 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Otsuka market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-156",
+   "c": "fruit",
+   "n": [
+    "멜론 1/2쪽",
+    "Melon, half"
+   ],
+   "s": [
+    "1/2쪽",
+    "half"
+   ],
+   "f": [
+    800,
+    1500
+   ],
+   "tg": [
+    "1/2쪽",
+    "half"
+   ],
+   "tp": [
+    "오츠카 과일가게",
+    "Otsuka fruit shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "오츠카 과일가게 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Otsuka fruit shops price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-143",
+   "c": "fruit",
+   "n": [
+    "파인애플 1통",
+    "Pineapple, whole"
+   ],
+   "s": [
+    "1통",
+    "whole"
+   ],
+   "f": [
+    800,
+    1300
+   ],
+   "tg": [
+    "1통",
+    "whole"
+   ],
+   "tp": [
+    "아메요코 과일가게",
+    "Ameyoko fruit shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아메요코 과일가게 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Ameyoko fruit shops price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 1755,
+   "rip": 2600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-138",
+   "c": "fruit",
+   "n": [
+    "피오네 포도 1송이",
+    "Pione grapes, one bunch"
+   ],
+   "s": [
+    "1송이",
+    "one bunch"
+   ],
+   "f": [
+    600,
+    1200
+   ],
+   "tg": [
+    "1송이",
+    "one bunch"
+   ],
+   "tp": [
+    "오츠카·스미다 과일가게",
+    "Otsuka / Sumida fruit shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "오츠카·스미다 과일가게 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Otsuka / Sumida fruit shops price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-165",
+   "c": "fruit",
+   "n": [
+    "과일가게 딸기 산도",
+    "Fruit-shop strawberry sando"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    700,
+    1100
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "오츠카 과일가게",
+    "Otsuka fruit shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "오츠카 과일가게 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Otsuka fruit shops price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 1485,
+   "rip": 2200,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-150",
+   "c": "fruit",
+   "n": [
+    "츠키지 컷과일 컵",
+    "Tsukiji cut-fruit cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    600,
+    1000
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "츠키지 장외시장",
+    "Tsukiji Outer Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "츠키지 장외시장 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Tsukiji Outer Market price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 1350,
+   "rip": 2000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-142",
+   "c": "fruit",
+   "n": [
+    "망고 1개",
+    "Mango, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "오츠카 과일가게",
+    "Otsuka fruit shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "오츠카 과일가게 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Otsuka fruit shops price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-144",
+   "c": "fruit",
+   "n": [
+    "수박 1/4쪽",
+    "Watermelon, quarter"
+   ],
+   "s": [
+    "1/4쪽",
+    "quarter"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "tg": [
+    "1/4쪽",
+    "quarter"
+   ],
+   "tp": [
+    "스미다 과일가게",
+    "Sumida fruit shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스미다 과일가게 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Sumida fruit shops price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-149",
+   "c": "fruit",
+   "n": [
+    "무화과 4개",
+    "Figs, four"
+   ],
+   "s": [
+    "4개",
+    "four"
+   ],
+   "f": [
+    600,
+    900
+   ],
+   "tg": [
+    "4개",
+    "four"
+   ],
+   "tp": [
+    "오츠카 과일가게",
+    "Otsuka fruit shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "오츠카 과일가게 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Otsuka fruit shops price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-151",
+   "c": "fruit",
+   "n": [
+    "아메요코 컷과일",
+    "Ameyoko cut fruit"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "아메요코",
+    "Ameyoko"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아메요코 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Ameyoko price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-153",
+   "c": "fruit",
+   "n": [
+    "시장 귤 1kg",
+    "Market mandarins, 1 kg"
+   ],
+   "s": [
+    "1kg",
+    "1 kg"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "tg": [
+    "1kg",
+    "1 kg"
+   ],
+   "tp": [
+    "스가모 시장",
+    "Sugamo market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스가모 시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Sugamo market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-158",
+   "c": "fruit",
+   "n": [
+    "석류 1개",
+    "Pomegranate, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "오츠카 과일가게",
+    "Otsuka fruit shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "오츠카 과일가게 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Otsuka fruit shops price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-159",
+   "c": "fruit",
+   "n": [
+    "청포도 1송이",
+    "Green grapes, one bunch"
+   ],
+   "s": [
+    "1송이",
+    "one bunch"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "tg": [
+    "1송이",
+    "one bunch"
+   ],
+   "tp": [
+    "스미다 과일가게",
+    "Sumida fruit shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스미다 과일가게 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Sumida fruit shops price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-160",
+   "c": "fruit",
+   "n": [
+    "샤인머스캣 컵",
+    "Shine Muscat cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "아메요코 과일가게",
+    "Ameyoko fruit shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아메요코 과일가게 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Ameyoko fruit shops price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-154",
+   "c": "fruit",
+   "n": [
+    "건과일 믹스 1팩",
+    "Dried fruit mix"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "아메요코 상점가",
+    "Ameyoko arcade"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아메요코 상점가 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Ameyoko arcade price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-140",
+   "c": "fruit",
+   "n": [
+    "블루베리 1팩",
+    "Blueberries, one punnet"
+   ],
+   "s": [
+    "1팩",
+    "one punnet"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1팩",
+    "one punnet"
+   ],
+   "tp": [
+    "이토요카도",
+    "Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "이토요카도 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Ito-Yokado price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-155",
+   "c": "fruit",
+   "n": [
+    "말린 고구마 1팩",
+    "Dried sweet potato"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "아사쿠사 상점가",
+    "Asakusa arcade"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아사쿠사 상점가 가격. 같은 과일이 관광지 노점에서는 1.5~2배입니다.",
+    "Asakusa arcade price; the same fruit runs 1.5–2× at sightseeing stalls."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-163",
+   "c": "fruit",
+   "n": [
+    "시장 망고 컷",
+    "Market mango cut"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "츠키지 장외시장",
+    "Tsukiji Outer Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "츠키지 장외시장 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Tsukiji Outer Market price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-164",
+   "c": "fruit",
+   "n": [
+    "아사쿠사 군고구마",
+    "Asakusa roasted sweet potato"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "아사쿠사 상점가",
+    "Asakusa arcade"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아사쿠사 상점가 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Asakusa arcade price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-141",
+   "c": "fruit",
+   "n": [
+    "키위 1팩",
+    "Kiwi, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 가격. 중량으로만 계산하고 부르는 값은 없습니다.",
+    "Seiyu / Ito-Yokado price, sold by weight with no quote to bargain."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-145",
+   "c": "fruit",
+   "n": [
+    "감 2개",
+    "Persimmons, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "야나카 과일가게",
+    "Yanaka fruit shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "야나카 과일가게 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Yanaka fruit shops price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-161",
+   "c": "fruit",
+   "n": [
+    "시장 수박 컵",
+    "Market watermelon cup"
+   ],
+   "s": [
+    "1컵",
+    "per cup"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1컵",
+    "per cup"
+   ],
+   "tp": [
+    "아메요코",
+    "Ameyoko"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아메요코 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Ameyoko price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-146",
+   "c": "fruit",
+   "n": [
+    "배 1개",
+    "Japanese pear, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Seiyu / Ito-Yokado price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-147",
+   "c": "fruit",
+   "n": [
+    "레몬 2개",
+    "Lemons, two"
+   ],
+   "s": [
+    "2개",
+    "two"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "2개",
+    "two"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 시세. 1kg 단위로 달아 주는 곳이 가장 정확합니다.",
+    "Seiyu / Ito-Yokado price; a shop that weighs by the kilo is the safest."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-148",
+   "c": "fruit",
+   "n": [
+    "아보카도 1개",
+    "Avocado, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 시세. 잘라 파는 컷과일 팩은 20~30% 비쌉니다.",
+    "Seiyu / Ito-Yokado price; pre-cut fruit packs cost 20–30% more."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-157",
+   "c": "fruit",
+   "n": [
+    "자몽 1개",
+    "Grapefruit, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 시세. 제철이 아니면 2배까지 오릅니다.",
+    "Seiyu / Ito-Yokado price; out of season it can double."
+   ],
+   "wtown": 1,
+   "ic": "fruit",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
    "id": "tokyo-melon",
    "c": "fruit",
    "ic": "food",
@@ -1322,6 +3194,2814 @@
     "7-Eleven, Lawson and FamilyMart price the same everywhere: onigiri ¥130–180, bento ¥500–700. Residential branches are quieter than tourist ones."
    ],
    "ph": []
+  },
+  {
+   "id": "tokyo-v9-061",
+   "c": "dining",
+   "n": [
+    "스시 오마카세",
+    "Sushi omakase"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    12000,
+    25000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "긴자·니혼바시",
+    "Ginza / Nihonbashi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "점심 오마카세가 12,000엔부터, 저녁은 25,000엔 안팎입니다. 예약금이 붙는 집이 늘었습니다.",
+    "Lunch omakase starts at ¥12,000 and dinner runs about ¥25,000; more shops now take a booking deposit."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 33750,
+   "rip": 50000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-111",
+   "c": "dining",
+   "n": [
+    "롯폰기 바 1인",
+    "Roppongi bar, per head"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    5000,
+    9000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "롯폰기·니시아자부",
+    "Roppongi / Nishiazabu"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "롯폰기·니시아자부 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Roppongi / Nishiazabu price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 12150,
+   "rip": 18000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-060",
+   "c": "dining",
+   "n": [
+    "샤부샤부 코스",
+    "Shabu-shabu course"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    4000,
+    8000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "신주쿠·이케부쿠로",
+    "Shinjuku / Ikebukuro"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 무제한 코스 4,000엔부터. 음료 무제한은 1,500엔 별도인 곳이 많습니다.",
+    "All-you-can-eat courses start at ¥4,000; drink packages usually add ¥1,500."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 10800,
+   "rip": 16000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-059",
+   "c": "dining",
+   "n": [
+    "스키야키 정식",
+    "Sukiyaki set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    3500,
+    6000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "아사쿠사·신주쿠",
+    "Asakusa / Shinjuku"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아사쿠사·신주쿠 로컬 정식집 가격. 관광지 료칸 스타일은 8,000엔 이상입니다.",
+    "Local set restaurants in Asakusa and Shinjuku; tourist ryokan-style sukiyaki starts at ¥8,000."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8100,
+   "rip": 12000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-062",
+   "c": "dining",
+   "n": [
+    "우니동 (성게알 덮밥)",
+    "Uni sea-urchin rice bowl"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    3500,
+    6000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "츠키지 장외시장",
+    "Tsukiji Outer Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3,500~6,000엔. 성게 시세에 따라 하루 단위로 가격이 바뀌니 입구 가격표를 보세요.",
+    "¥3,500–6,000, repriced daily with the sea-urchin market — read the board at the door."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8100,
+   "rip": 12000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-120",
+   "c": "dining",
+   "n": [
+    "긴자 텐푸라 카운터",
+    "Ginza tempura counter"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    3000,
+    6000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "긴자",
+    "Ginza"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "긴자 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Ginza tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 8100,
+   "rip": 12000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-130",
+   "c": "dining",
+   "n": [
+    "요요기 장어덮밥",
+    "Yoyogi unagi bowl"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    2500,
+    4500
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "요요기·하라주쿠",
+    "Yoyogi / Harajuku"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "요요기·하라주쿠 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Yoyogi / Harajuku local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 6075,
+   "rip": 9000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-063",
+   "c": "dining",
+   "n": [
+    "사시미 정식",
+    "Sashimi set meal"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    2000,
+    3500
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "우에노·이케부쿠로",
+    "Ueno / Ikebukuro"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "점심 정식 2,000엔대, 저녁은 3,500엔. 밥·된장국 리필은 무료인 곳이 많습니다.",
+    "Lunch sets run ¥2,000 and dinner ¥3,500; rice and miso soup are often refilled free."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 4725,
+   "rip": 7000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-129",
+   "c": "dining",
+   "n": [
+    "시부야 스시",
+    "Shibuya sushi"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    2000,
+    3500
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "시부야",
+    "Shibuya"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시부야 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Shibuya local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 4725,
+   "rip": 7000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-121",
+   "c": "dining",
+   "n": [
+    "츠키지 아침 해산물 정식",
+    "Tsukiji breakfast set"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    1800,
+    3000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "츠키지 장외시장",
+    "Tsukiji Outer Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "츠키지 장외시장 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Tsukiji Outer Market tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 4050,
+   "rip": 6000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-066",
+   "c": "dining",
+   "n": [
+    "규카츠 정식",
+    "Gyukatsu set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    1800,
+    2600
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "신주쿠·시부야",
+    "Shinjuku / Shibuya"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "정식 1,800~2,600엔. 줄 서는 집은 11시 오픈 직전이 가장 짧습니다.",
+    "Sets are ¥1,800–2,600; at queue-heavy shops the line is shortest just before 11:00."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 3510,
+   "rip": 5200,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-072",
+   "c": "dining",
+   "n": [
+    "호르몬 야키",
+    "Hormone grill"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "아메요코·우에노",
+    "Ameyoko / Ueno"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1인분 1,500~2,500엔. 부위별로 가격이 달라 주문 전에 1인분 양을 확인하세요.",
+    "¥1,500–2,500 a portion; cuts differ, so confirm the portion size before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 3375,
+   "rip": 5000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-094",
+   "c": "dining",
+   "n": [
+    "로열호스트 뷔페",
+    "Royal Host set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "로열호스트",
+    "Royal Host"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "로열호스트 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Royal Host posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 3375,
+   "rip": 5000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-113",
+   "c": "dining",
+   "n": [
+    "아오야마 브런치",
+    "Aoyama brunch"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "오모테산도·아오야마",
+    "Omotesando / Aoyama"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "오모테산도·아오야마 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Omotesando / Aoyama price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 3375,
+   "rip": 5000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-133",
+   "c": "dining",
+   "n": [
+    "아키하바라 메이드 카페",
+    "Akihabara maid cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "아키하바라",
+    "Akihabara"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1시간 1,500~2,500엔, 음료·사진 촬영이 별도인 곳이 많습니다. 입장 전에 총액을 확인하세요.",
+    "¥1,500–2,500 for an hour with drinks and photos often extra — ask the total at the door."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 3375,
+   "rip": 5000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-136",
+   "c": "dining",
+   "n": [
+    "오모테산도 파스타",
+    "Omotesando pasta"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "오모테산도",
+    "Omotesando"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "오모테산도 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Omotesando price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 3375,
+   "rip": 5000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-100",
+   "c": "dining",
+   "n": [
+    "백화점 지하 도시락",
+    "Department-store bento"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    1200,
+    2000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "이세탄·미쓰코시 지하",
+    "Isetan / Mitsukoshi basement"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "이세탄·미쓰코시 지하 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Isetan / Mitsukoshi basement dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 2700,
+   "rip": 4000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-117",
+   "c": "dining",
+   "n": [
+    "다이칸야마 델리",
+    "Daikanyama deli"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    1200,
+    2000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "다이칸야마",
+    "Daikanyama"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다이칸야마 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Daikanyama price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 2700,
+   "rip": 4000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-122",
+   "c": "dining",
+   "n": [
+    "아메요코 호르몬 구이",
+    "Ameyoko hormone grill"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    1000,
+    2000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "아메요코",
+    "Ameyoko"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아메요코 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Ameyoko; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 2700,
+   "rip": 4000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-128",
+   "c": "dining",
+   "n": [
+    "하라주쿠 팬케이크",
+    "Harajuku pancakes"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    1400,
+    2000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "하라주쿠",
+    "Harajuku"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "하라주쿠 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Harajuku price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 2700,
+   "rip": 4000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-065",
+   "c": "dining",
+   "n": [
+    "몬자야키",
+    "Monjayaki, Tsukishima"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    1200,
+    1800
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "츠키시마",
+    "Tsukishima"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "츠키시마 몬자 거리 1인 1,200~1,800엔. 철판 대여료가 붙는 집은 300엔입니다.",
+    "Tsukishima monja street is ¥1,200–1,800 a head; some shops add a ¥300 griddle charge."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 2430,
+   "rip": 3600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-071",
+   "c": "dining",
+   "n": [
+    "에비후라이 정식",
+    "Fried shrimp set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    1200,
+    1800
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "우에노·아사쿠사",
+    "Ueno / Asakusa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "우에노·아사쿠사 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Ueno / Asakusa local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 2430,
+   "rip": 3600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-106",
+   "c": "dining",
+   "n": [
+    "시부야 라멘요코초",
+    "Shibuya ramen alley"
+   ],
+   "s": [
+    "관광지 식당 · 1인분",
+    "Tourist restaurant · per person"
+   ],
+   "f": [
+    1200,
+    1800
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "시부야 센터가이",
+    "Shibuya Center-gai"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시부야 센터가이 관광지 가격. 한 블록 안쪽 식당이 20~30% 쌉니다.",
+    "Shibuya Center-gai tourist price; a block inland is 20–30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 2430,
+   "rip": 3600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-127",
+   "c": "dining",
+   "n": [
+    "오다이바 팬케이크",
+    "Odaiba pancakes"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    1200,
+    1800
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "오다이바",
+    "Odaiba"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "오다이바 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Odaiba price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 2430,
+   "rip": 3600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-101",
+   "c": "dining",
+   "n": [
+    "에키벤",
+    "Ekiben"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    1000,
+    1600
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "도쿄역·우에노역",
+    "Tokyo / Ueno Station"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "도쿄역·우에노역 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Tokyo / Ueno Station dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 2160,
+   "rip": 3200,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-125",
+   "c": "dining",
+   "n": [
+    "스카이트리 푸드코트",
+    "Skytree food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    1000,
+    1600
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "도쿄 소라마치",
+    "Tokyo Solamachi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "도쿄 소라마치 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Tokyo Solamachi dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 2160,
+   "rip": 3200,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-093",
+   "c": "dining",
+   "n": [
+    "가스트 정식",
+    "Gusto set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    1000,
+    1500
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "가스트",
+    "Gusto"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "가스트 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Gusto posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-107",
+   "c": "dining",
+   "n": [
+    "오다이바 푸드코트",
+    "Odaiba food court"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    1000,
+    1500
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "다이버시티·아쿠아시티",
+    "DiverCity / Aqua City"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "다이버시티·아쿠아시티 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "DiverCity / Aqua City dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-108",
+   "c": "dining",
+   "n": [
+    "도쿄역 라멘가",
+    "Tokyo Station Ramen Street"
+   ],
+   "s": [
+    "백화점·역 식당가 · 1인분",
+    "Department store dining · per person"
+   ],
+   "f": [
+    1000,
+    1500
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "도쿄역 야에스 지하",
+    "Tokyo Sta. Yaesu basement"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "도쿄역 야에스 지하 식당가 가격. 같은 메뉴가 지하 식품관에서는 30% 쌉니다.",
+    "Tokyo Sta. Yaesu basement dining floor price; the basement food hall sells the same dish 30% cheaper."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-132",
+   "c": "dining",
+   "n": [
+    "아키하바라 라멘",
+    "Akihabara ramen"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    1000,
+    1500
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "아키하바라",
+    "Akihabara"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아키하바라 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Akihabara local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-075",
+   "c": "dining",
+   "n": [
+    "자루소바",
+    "Zaru soba"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    900,
+    1400
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "니혼바시·아사쿠사",
+    "Nihonbashi / Asakusa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "니혼바시·아사쿠사 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Nihonbashi / Asakusa local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1890,
+   "rip": 2800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-114",
+   "c": "dining",
+   "n": [
+    "기치조지 카레",
+    "Kichijoji curry"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    1000,
+    1400
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "기치조지 상점가",
+    "Kichijoji sunroad"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기치조지 상점가 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Kichijoji sunroad local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1890,
+   "rip": 2800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-118",
+   "c": "dining",
+   "n": [
+    "유라쿠초 점심 정식",
+    "Yurakucho lunch set"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    900,
+    1400
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "유라쿠초 가드 아래",
+    "under the Yurakucho tracks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "유라쿠초 가드 아래 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "under the Yurakucho tracks local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1890,
+   "rip": 2800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-068",
+   "c": "dining",
+   "n": [
+    "타이완 라멘",
+    "Taiwan ramen"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    950,
+    1300
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "신주쿠·기치조지",
+    "Shinjuku / Kichijoji"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "신주쿠·기치조지 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Shinjuku / Kichijoji local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1755,
+   "rip": 2600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-069",
+   "c": "dining",
+   "n": [
+    "나폴리탄",
+    "Napolitan pasta"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    900,
+    1300
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "긴자·우에노",
+    "Ginza / Ueno"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "긴자·우에노 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Ginza / Ueno local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1755,
+   "rip": 2600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-070",
+   "c": "dining",
+   "n": [
+    "하야시라이스",
+    "Hayashi rice"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    900,
+    1300
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "니혼바시·긴자",
+    "Nihonbashi / Ginza"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "니혼바시·긴자 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Nihonbashi / Ginza local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1755,
+   "rip": 2600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-109",
+   "c": "dining",
+   "n": [
+    "이케부쿠로 라멘",
+    "Ikebukuro ramen"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    900,
+    1300
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "이케부쿠로 동口",
+    "Ikebukuro east side"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "이케부쿠로 동口 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Ikebukuro east side local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1755,
+   "rip": 2600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-067",
+   "c": "dining",
+   "n": [
+    "마제소바",
+    "Mazesoba"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    900,
+    1200
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "이케부쿠로·아키하바라",
+    "Ikebukuro / Akihabara"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "이케부쿠로·아키하바라 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Ikebukuro / Akihabara posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-073",
+   "c": "dining",
+   "n": [
+    "시오라멘",
+    "Shio ramen"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    850,
+    1200
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "신바시·긴자",
+    "Shimbashi / Ginza"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "신바시·긴자 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Shimbashi / Ginza local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-074",
+   "c": "dining",
+   "n": [
+    "미소라멘",
+    "Miso ramen"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    900,
+    1200
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "이케부쿠로·스가모",
+    "Ikebukuro / Sugamo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "이케부쿠로·스가모 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Ikebukuro / Sugamo local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-077",
+   "c": "dining",
+   "n": [
+    "카레우동",
+    "Curry udon"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    900,
+    1200
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "우에노·아키하바라",
+    "Ueno / Akihabara"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "우에노·아키하바라 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Ueno / Akihabara local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-089",
+   "c": "dining",
+   "n": [
+    "스탠딩 바 1잔",
+    "Standing bar drink"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    700,
+    1200
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "신바시·유라쿠초",
+    "Shimbashi / Yurakucho"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "신바시·유라쿠초 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Shimbashi / Yurakucho price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-091",
+   "c": "dining",
+   "n": [
+    "니혼슈 1고 (180ml)",
+    "Sake, one go (180 ml)"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    700,
+    1200
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "이자카야·사케바",
+    "izakaya / sake bar"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "이자카야·사케바 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "izakaya / sake bar price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-092",
+   "c": "dining",
+   "n": [
+    "사이제리야 정식",
+    "Saizeriya set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    800,
+    1200
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "사이제리야",
+    "Saizeriya"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "사이제리야 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Saizeriya posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-115",
+   "c": "dining",
+   "n": [
+    "시모키타자와 수제 맥주",
+    "Shimokitazawa craft beer"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    800,
+    1200
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "시모키타자와",
+    "Shimokitazawa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시모키타자와 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Shimokitazawa price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-119",
+   "c": "dining",
+   "n": [
+    "니혼바시 소바",
+    "Nihonbashi soba"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    800,
+    1200
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "니혼바시",
+    "Nihonbashi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "니혼바시 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Nihonbashi local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-131",
+   "c": "dining",
+   "n": [
+    "오차노미즈 카레",
+    "Ochanomizu curry"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    800,
+    1200
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "오차노미즈",
+    "Ochanomizu"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "오차노미즈 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Ochanomizu local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-064",
+   "c": "dining",
+   "n": [
+    "야키소바",
+    "Yakisoba"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    700,
+    1100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "아메요코·아사쿠사",
+    "Ameyoko / Asakusa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아메요코·아사쿠사 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Ameyoko / Asakusa; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1485,
+   "rip": 2200,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-088",
+   "c": "dining",
+   "n": [
+    "과일 산도",
+    "Fruit sando"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    700,
+    1100
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "아메요코 과일가게",
+    "Ameyoko fruit shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아메요코 과일가게 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Ameyoko fruit shops price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1485,
+   "rip": 2200,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-096",
+   "c": "dining",
+   "n": [
+    "모스버거 세트",
+    "MOS Burger set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    800,
+    1100
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "모스버거",
+    "MOS Burger"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "모스버거 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "MOS Burger posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1485,
+   "rip": 2200,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-126",
+   "c": "dining",
+   "n": [
+    "도쿄타워 카페",
+    "Tokyo Tower cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    700,
+    1100
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "도쿄타워 1층",
+    "Tokyo Tower 1F"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "도쿄타워 1층 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Tokyo Tower 1F price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1485,
+   "rip": 2200,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-076",
+   "c": "dining",
+   "n": [
+    "키츠네 우동",
+    "Kitsune udon"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    700,
+    1000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "역 우동집",
+    "station udon shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "역 우동집 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "station udon shop posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1350,
+   "rip": 2000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-097",
+   "c": "dining",
+   "n": [
+    "프레시네스 버거 세트",
+    "Freshness Burger set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    700,
+    1000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "프레시네스 버거",
+    "Freshness Burger"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "프레시네스 버거 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Freshness Burger posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1350,
+   "rip": 2000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-105",
+   "c": "dining",
+   "n": [
+    "무인양품 카페",
+    "MUJI cafe"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    600,
+    1000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "무인양품 긴자·유라쿠초",
+    "MUJI Ginza / Yurakucho"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "무인양품 긴자·유라쿠초 기준. 테이크아웃이 10~20% 쌉니다.",
+    "MUJI Ginza / Yurakucho price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1350,
+   "rip": 2000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-135",
+   "c": "dining",
+   "n": [
+    "아사쿠사 소바",
+    "Asakusa soba"
+   ],
+   "s": [
+    "로컬 식당 · 1인분",
+    "Local diner · per person"
+   ],
+   "f": [
+    700,
+    1000
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "아사쿠사",
+    "Asakusa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아사쿠사 로컬 식당 가격. 메뉴판 가격을 먼저 확인하세요.",
+    "Asakusa local diner price — check the menu board before ordering."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1350,
+   "rip": 2000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-137",
+   "c": "dining",
+   "n": [
+    "에비스 맥주 1잔",
+    "Yebisu beer, one glass"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    700,
+    1000
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "에비스·신주쿠",
+    "Ebisu / Shinjuku"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "에비스·신주쿠 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "Ebisu / Shinjuku price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "beer",
+   "cau": 1350,
+   "rip": 2000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-087",
+   "c": "dining",
+   "n": [
+    "츠키지 계란 산도",
+    "Tsukiji tamago sando"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    600,
+    900
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "츠키지 장외시장",
+    "Tsukiji Outer Market"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "츠키지 장외시장 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Tsukiji Outer Market price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-090",
+   "c": "dining",
+   "n": [
+    "우메슈 소다",
+    "Umeshu soda"
+   ],
+   "s": [
+    "바·펍 · 1잔",
+    "Bar / pub · per drink"
+   ],
+   "f": [
+    600,
+    900
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "이자카야·스탠딩 바",
+    "izakaya / standing bar"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "이자카야·스탠딩 바 기준, 자릿세·봉사료 별도 여부를 확인하세요.",
+    "izakaya / standing bar price; check whether a seating or service charge is added."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-095",
+   "c": "dining",
+   "n": [
+    "맥도날드 세트",
+    "McDonald's set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    700,
+    900
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "맥도날드",
+    "McDonald's"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "맥도날드 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "McDonald's posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-086",
+   "c": "dining",
+   "n": [
+    "타피오카 밀크티",
+    "Tapioca milk tea"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    600,
+    850
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "하라주쿠·시부야",
+    "Harajuku / Shibuya"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "하라주쿠·시부야 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Harajuku / Shibuya price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 1148,
+   "rip": 1700,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-078",
+   "c": "dining",
+   "n": [
+    "오니기리 세트",
+    "Onigiri set"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "편의점·체인",
+    "convenience store / chain"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·체인 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "convenience store / chain posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-098",
+   "c": "dining",
+   "n": [
+    "마루가메 우동",
+    "Marugame udon"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "마루가메 세이멘",
+    "Marugame Seimen"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마루가메 세이멘 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Marugame Seimen posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-102",
+   "c": "dining",
+   "n": [
+    "편의점 오뎅",
+    "Convenience-store oden"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "세븐일레븐·로손",
+    "7-Eleven / Lawson"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·로손 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "7-Eleven / Lawson posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-112",
+   "c": "dining",
+   "n": [
+    "시부야 플랫화이트",
+    "Shibuya flat white"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    600,
+    800
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "시부야 카페",
+    "Shibuya cafes"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시부야 카페 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Shibuya cafes price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-116",
+   "c": "dining",
+   "n": [
+    "나카메구로 커피",
+    "Nakameguro coffee"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "나카메구로",
+    "Nakameguro"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "나카메구로 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Nakameguro price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-124",
+   "c": "dining",
+   "n": [
+    "스미다 강변 커피",
+    "Sumida riverside coffee"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "아사쿠사 강변",
+    "Asakusa riverside"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아사쿠사 강변 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Asakusa riverside price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-083",
+   "c": "dining",
+   "n": [
+    "스타벅스 라떼",
+    "Starbucks latte"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    500,
+    700
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "스타벅스 전 지점",
+    "any Starbucks"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "스타벅스 전 지점 기준. 테이크아웃이 10~20% 쌉니다.",
+    "any Starbucks price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-085",
+   "c": "dining",
+   "n": [
+    "코메다 커피 세트",
+    "Komeda coffee set"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    450,
+    700
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "코메다 커피점",
+    "Komeda"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "코메다 커피점 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Komeda price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-099",
+   "c": "dining",
+   "n": [
+    "후지소바",
+    "Fuji Soba"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    400,
+    600
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "후지소바",
+    "Fuji Soba"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "후지소바 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Fuji Soba posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-079",
+   "c": "dining",
+   "n": [
+    "편의점 샌드위치",
+    "Convenience-store sandwich"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    350,
+    550
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "세븐일레븐·로손",
+    "7-Eleven / Lawson"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·로손 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "7-Eleven / Lawson posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 742,
+   "rip": 1100,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-123",
+   "c": "dining",
+   "n": [
+    "아사쿠사 아게만주",
+    "Asakusa agemanju"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "아사쿠사 나카미세",
+    "Nakamise, Asakusa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아사쿠사 나카미세 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Nakamise, Asakusa; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-103",
+   "c": "dining",
+   "n": [
+    "편의점 닭꼬치",
+    "Convenience-store yakitori"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    300,
+    450
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "세븐일레븐·로손",
+    "7-Eleven / Lawson"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·로손 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "7-Eleven / Lawson posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-084",
+   "c": "dining",
+   "n": [
+    "도토루 아메리카노",
+    "Doutor americano"
+   ],
+   "s": [
+    "카페 · 1잔",
+    "Cafe · per drink"
+   ],
+   "f": [
+    300,
+    400
+   ],
+   "tg": [
+    "1잔",
+    "per drink"
+   ],
+   "tp": [
+    "도토루",
+    "Doutor"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "도토루 기준. 테이크아웃이 10~20% 쌉니다.",
+    "Doutor price; takeaway is 10–20% less."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-134",
+   "c": "dining",
+   "n": [
+    "우에노 고로케",
+    "Ueno korokke"
+   ],
+   "s": [
+    "길거리·노점 · 1인분",
+    "Street stall · per person"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "우에노 아메요코",
+    "Ameyoko, Ueno"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "우에노 아메요코 기준. 같은 메뉴가 관광지에서는 1.5~2배입니다.",
+    "At Ameyoko, Ueno; the same dish runs 1.5–2× at sightseeing spots."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-080",
+   "c": "dining",
+   "n": [
+    "편의점 컵라면",
+    "Convenience-store cup noodles"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    230,
+    300
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "세븐일레븐·로손",
+    "7-Eleven / Lawson"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·로손 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "7-Eleven / Lawson posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-081",
+   "c": "dining",
+   "n": [
+    "편의점 푸딩",
+    "Convenience-store pudding"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    160,
+    250
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "세븐일레븐·로손",
+    "7-Eleven / Lawson"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·로손 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "7-Eleven / Lawson posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "ice",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-082",
+   "c": "dining",
+   "n": [
+    "편의점 아이스커피",
+    "Convenience-store iced coffee"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    120,
+    180
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "세븐일레븐·로손",
+    "7-Eleven / Lawson"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·로손 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "7-Eleven / Lawson posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "coffee",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-104",
+   "c": "dining",
+   "n": [
+    "쿠라초밥 1접시",
+    "Kura Sushi per plate"
+   ],
+   "s": [
+    "체인점 · 1인분",
+    "Chain shop · per person"
+   ],
+   "f": [
+    120,
+    180
+   ],
+   "tg": [
+    "1인분",
+    "per person"
+   ],
+   "tp": [
+    "쿠라초밥",
+    "Kura Sushi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "쿠라초밥 정찰 가격, 지점별 차이는 거의 없습니다.",
+    "Kura Sushi posted price, with almost no difference between branches."
+   ],
+   "wtown": 1,
+   "ic": "food",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
   },
   {
    "id": "tyo-ramen",
@@ -3175,6 +7855,906 @@
    "ph": []
   },
   {
+   "id": "tokyo-v9-228",
+   "c": "gift",
+   "n": [
+    "다도 도구 세트",
+    "Tea ceremony set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    3000,
+    8000
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "우에노·아사쿠사 다구점",
+    "Ueno / Asakusa tea shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "우에노·아사쿠사 다구점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Ueno / Asakusa tea shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 10800,
+   "rip": 16000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-224",
+   "c": "gift",
+   "n": [
+    "아키하바라 피규어",
+    "Akihabara figure"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    1500,
+    6000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "아키하바라 상점",
+    "Akihabara shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아키하바라 상점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Akihabara shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 8100,
+   "rip": 12000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-232",
+   "c": "gift",
+   "n": [
+    "일본 전통 인형",
+    "Traditional doll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    2000,
+    5000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "아사쿠사 인형점",
+    "Asakusa doll shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아사쿠사 인형점 판매가. 정찰제라 부르는 값과 실제 값이 같습니다.",
+    "Asakusa doll shops price; it is fixed, so the quote and the till agree."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 6750,
+   "rip": 10000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-210",
+   "c": "gift",
+   "n": [
+    "마이센 찻잔",
+    "Mino-yaki teacup"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    2000,
+    4000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "긴자·아사쿠사 도자기점",
+    "Ginza / Asakusa ceramics"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "긴자·아사쿠사 도자기점 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Ginza / Asakusa ceramics price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 5400,
+   "rip": 8000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-211",
+   "c": "gift",
+   "n": [
+    "에도 유리 잔",
+    "Edo glass tumbler"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    2500,
+    4000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "니혼바시·아사쿠사",
+    "Nihonbashi / Asakusa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "니혼바시·아사쿠사 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Nihonbashi / Asakusa shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 5400,
+   "rip": 8000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-225",
+   "c": "gift",
+   "n": [
+    "아키하바라 중고 게임",
+    "Used game, Akihabara"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    1000,
+    4000
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "아키하바라 중고점",
+    "Akihabara secondhand"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아키하바라 중고점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Akihabara secondhand price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 5400,
+   "rip": 8000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-213",
+   "c": "gift",
+   "n": [
+    "포켓몬 봉제인형",
+    "Pokemon plush"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    1500,
+    3500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "포켓몬센터 도쿄",
+    "Pokemon Center Tokyo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "포켓몬센터 도쿄 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Pokemon Center Tokyo price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 4725,
+   "rip": 7000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-216",
+   "c": "gift",
+   "n": [
+    "닌텐도 텀블러",
+    "Nintendo tumbler"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    1800,
+    2800
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "닌텐도 도쿄",
+    "Nintendo Tokyo"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "닌텐도 도쿄 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Nintendo Tokyo shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 3780,
+   "rip": 5600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-221",
+   "c": "gift",
+   "n": [
+    "화과자 세트",
+    "Wagashi assortment"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    1200,
+    2500
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "긴자·니혼바시 화과자점",
+    "Ginza / Nihonbashi wagashi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "긴자·니혼바시 화과자점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Ginza / Nihonbashi wagashi shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 3375,
+   "rip": 5000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-212",
+   "c": "gift",
+   "n": [
+    "스카이트리 미니어처",
+    "Skytree miniature"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    800,
+    1500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "도쿄 소라마치",
+    "Tokyo Solamachi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "도쿄 소라마치 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Tokyo Solamachi shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-214",
+   "c": "gift",
+   "n": [
+    "산리오 파우치",
+    "Sanrio pouch"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    800,
+    1500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "산리오 스토어",
+    "Sanrio store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "산리오 스토어 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Sanrio store shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-215",
+   "c": "gift",
+   "n": [
+    "점프샵 굿즈",
+    "Jump Shop goods"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    500,
+    1500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "점프샵 도쿄돔",
+    "Jump Shop Tokyo Dome"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "점프샵 도쿄돔 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Jump Shop Tokyo Dome shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-218",
+   "c": "gift",
+   "n": [
+    "코케시 인형",
+    "Kokeshi doll"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    800,
+    1500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "아사쿠사 기념품점",
+    "Asakusa souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아사쿠사 기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Asakusa souvenir shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-223",
+   "c": "gift",
+   "n": [
+    "하치코 피규어",
+    "Hachiko figure"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    800,
+    1500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "시부야 기념품점",
+    "Shibuya souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "시부야 기념품점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Shibuya souvenir shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-229",
+   "c": "gift",
+   "n": [
+    "일본 부채 (센스)",
+    "Folding fan (sensu)"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    800,
+    1500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "아사쿠사 기념품점",
+    "Asakusa souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아사쿠사 기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Asakusa souvenir shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-231",
+   "c": "gift",
+   "n": [
+    "도쿄 대학 굿즈",
+    "University of Tokyo goods"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    800,
+    1500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "혼고 캠퍼스 숍",
+    "Hongo campus shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "혼고 캠퍼스 숍 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Hongo campus shop shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-233",
+   "c": "gift",
+   "n": [
+    "요코하마 하버 굿즈",
+    "Yokohama harbour goods"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    800,
+    1500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "요코하마 적창고",
+    "Yokohama Red Brick"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "요코하마 적창고 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Yokohama Red Brick price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-227",
+   "c": "gift",
+   "n": [
+    "일본 우표 세트",
+    "Japanese stamp set"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    500,
+    1000
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "우체국·도쿄역",
+    "post office / Tokyo Sta."
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "우체국·도쿄역 판매가. 공항 면세점은 1.3~2배입니다.",
+    "post office / Tokyo Sta. shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1350,
+   "rip": 2000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-222",
+   "c": "gift",
+   "n": [
+    "말차 초콜릿",
+    "Matcha chocolate"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "돈키호테·역 키오스크",
+    "Don Quijote / station kiosk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "돈키호테·역 키오스크 가격. 선물 포장은 5~10% 추가됩니다.",
+    "Don Quijote / station kiosk price; gift wrapping adds 5–10%."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-220",
+   "c": "gift",
+   "n": [
+    "도쿄타워 키링",
+    "Tokyo Tower keyring"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    400,
+    800
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "도쿄타워 숍",
+    "Tokyo Tower shop"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "도쿄타워 숍 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Tokyo Tower shop price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-226",
+   "c": "gift",
+   "n": [
+    "만화 1권",
+    "Manga volume"
+   ],
+   "s": [
+    "1권",
+    "per volume"
+   ],
+   "f": [
+    400,
+    800
+   ],
+   "tg": [
+    "1권",
+    "per volume"
+   ],
+   "tp": [
+    "서점·편의점",
+    "bookstore / convenience store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "서점·편의점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "bookstore / convenience store price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-217",
+   "c": "gift",
+   "n": [
+    "네리키리 과자",
+    "Nerikiri sweets"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "아사쿠사 화과자점",
+    "Asakusa wagashi shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아사쿠사 화과자점 판매가. 공항 면세점은 1.3~2배입니다.",
+    "Asakusa wagashi shops shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-234",
+   "c": "gift",
+   "n": [
+    "귤 젤리",
+    "Mikan jelly"
+   ],
+   "s": [
+    "1상자",
+    "per box"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1상자",
+    "per box"
+   ],
+   "tp": [
+    "역 키오스크·돈키호테",
+    "station kiosk / Don Quijote"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "역 키오스크·돈키호테 판매가. 공항 면세점은 1.3~2배입니다.",
+    "station kiosk / Don Quijote shop price; airport duty-free runs 1.3–2×."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-209",
+   "c": "gift",
+   "n": [
+    "후지산 자석",
+    "Mt Fuji magnet"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    300,
+    600
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "아사쿠사·스카이트리",
+    "Asakusa / Skytree"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아사쿠사·스카이트리 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Asakusa / Skytree price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-208",
+   "c": "gift",
+   "n": [
+    "우키요에 엽서",
+    "Ukiyo-e postcards"
+   ],
+   "s": [
+    "1세트",
+    "per set"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "1세트",
+    "per set"
+   ],
+   "tp": [
+    "아사쿠사 기념품점",
+    "Asakusa souvenir shops"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아사쿠사 기념품점 가격. 시장 안쪽 상점이 큰길보다 20~30% 쌉니다.",
+    "Asakusa souvenir shops price; shops inside the market run 20–30% under the main road."
+   ],
+   "wtown": 1,
+   "ic": "gift",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
    "id": "tokyo-knife",
    "c": "gift",
    "ic": "gift",
@@ -4345,6 +9925,1194 @@
    "ph": []
   },
   {
+   "id": "tokyo-v9-049",
+   "c": "ticket",
+   "n": [
+    "도쿄만 디너 크루즈",
+    "Tokyo Bay dinner cruise"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    12000,
+    18000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "히노데·오다이바",
+    "Hinode / Odaiba"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 코스 12,000~18,000엔. 창가석은 3,000엔 추가입니다.",
+    "Posted gate price at Hinode / Odaiba; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 24300,
+   "rip": 36000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-044",
+   "c": "ticket",
+   "n": [
+    "아로마 마사지 60분",
+    "Aroma massage, 60 min"
+   ],
+   "s": [
+    "60분",
+    "60 min"
+   ],
+   "f": [
+    9000,
+    14000
+   ],
+   "tg": [
+    "60분",
+    "60 min"
+   ],
+   "tp": [
+    "긴자·롯폰기",
+    "Ginza / Roppongi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "60분 9,000엔부터. 호텔 스파는 20,000엔대입니다.",
+    "Posted gate price at Ginza / Roppongi; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 18900,
+   "rip": 28000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-048",
+   "c": "ticket",
+   "n": [
+    "스시 만들기 체험",
+    "Sushi-making class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    9000,
+    13000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "긴자·아사쿠사",
+    "Ginza / Asakusa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2시간 9,000엔부터. 10% 할인은 예약 사이트에서만 붙습니다.",
+    "Posted gate price at Ginza / Asakusa; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 17550,
+   "rip": 26000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-047",
+   "c": "ticket",
+   "n": [
+    "일본 가정식 쿠킹 클래스",
+    "Japanese home-cooking class"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    8000,
+    12000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "쓰키지·신주쿠",
+    "Tsukiji / Shinjuku"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3시간 8,000~12,000엔, 시장 장보기 포함 여부를 확인하세요.",
+    "Posted gate price at Tsukiji / Shinjuku; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 16200,
+   "rip": 24000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-057",
+   "c": "ticket",
+   "n": [
+    "호텔 스파 데이패스",
+    "Hotel spa day pass"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    5000,
+    12000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "도쿄 도심 호텔",
+    "central Tokyo hotels"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "5,000엔부터, 수영장·사우나 포함 여부가 다릅니다. 수건 대여 확인.",
+    "Posted gate price at central Tokyo hotels; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 16200,
+   "rip": 24000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-039",
+   "c": "ticket",
+   "n": [
+    "아사쿠사 인력거 30분",
+    "Asakusa rickshaw, 30 min"
+   ],
+   "s": [
+    "2인",
+    "two people"
+   ],
+   "f": [
+    6000,
+    9000
+   ],
+   "tg": [
+    "2인",
+    "two people"
+   ],
+   "tp": [
+    "아사쿠사 센소지",
+    "Sensoji"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "2인 30분 6,000~9,000엔. 코스와 사진 촬영 포함 여부를 타기 전에 확인하세요.",
+    "Posted gate price at Sensoji; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 12150,
+   "rip": 18000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-043",
+   "c": "ticket",
+   "n": [
+    "타이 마사지 60분",
+    "Thai massage, 60 min"
+   ],
+   "s": [
+    "60분",
+    "60 min"
+   ],
+   "f": [
+    6000,
+    9000
+   ],
+   "tg": [
+    "60분",
+    "60 min"
+   ],
+   "tp": [
+    "신주쿠·이케부쿠로",
+    "Shinjuku / Ikebukuro"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "60분 6,000~9,000엔. 관광지 상점은 12,000엔을 부릅니다.",
+    "Posted gate price at Shinjuku / Ikebukuro; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 12150,
+   "rip": 18000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-033",
+   "c": "ticket",
+   "n": [
+    "도쿄 돔 야구 관람",
+    "Tokyo Dome baseball seat"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    2000,
+    7000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "도쿄 돔",
+    "Tokyo Dome"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "외야 자유석 2,000엔부터. 인기 경기는 공식 리셀에서만 정가로 나옵니다.",
+    "Posted gate price at Tokyo Dome; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 9450,
+   "rip": 14000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-035",
+   "c": "ticket",
+   "n": [
+    "후지큐 하이랜드 1일권",
+    "Fuji-Q Highland day pass"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    6200,
+    7000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "후지큐 하이랜드",
+    "Fuji-Q Highland"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일권 6,200~7,000엔. 온라인 사전권이 현장보다 500엔 쌉니다.",
+    "Posted gate price at Fuji-Q Highland; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 9450,
+   "rip": 14000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-045",
+   "c": "ticket",
+   "n": [
+    "발마사지 40분",
+    "Foot massage, 40 min"
+   ],
+   "s": [
+    "40분",
+    "40 min"
+   ],
+   "f": [
+    4000,
+    6000
+   ],
+   "tg": [
+    "40분",
+    "40 min"
+   ],
+   "tp": [
+    "아사쿠사·우에노",
+    "Asakusa / Ueno"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "40분 4,000~6,000엔. 관광지 메인 거리는 1.5배입니다.",
+    "Posted gate price at Asakusa / Ueno; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 8100,
+   "rip": 12000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-046",
+   "c": "ticket",
+   "n": [
+    "유카타 렌탈 1일",
+    "Yukata rental, 1 day"
+   ],
+   "s": [
+    "1일",
+    "1 day"
+   ],
+   "f": [
+    4000,
+    6000
+   ],
+   "tg": [
+    "1일",
+    "1 day"
+   ],
+   "tp": [
+    "아사쿠사",
+    "Asakusa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일 4,000엔부터, 반납 17시. 헤어 세트는 2,000엔 별도입니다.",
+    "Posted gate price at Asakusa; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 8100,
+   "rip": 12000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-032",
+   "c": "ticket",
+   "n": [
+    "산리오 퓨로랜드 1일권",
+    "Sanrio Puroland day pass"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    3900,
+    5900
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다마센터",
+    "Tama Center"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "평일 3,900엔, 주말 5,900엔. 날짜 지정권이 현장보다 500엔 쌉니다.",
+    "Posted gate price at Tama Center; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 7965,
+   "rip": 11800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-034",
+   "c": "ticket",
+   "n": [
+    "요코하마 코스모월드 1일권",
+    "Yokohama Cosmo World day pass"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    5000,
+    5500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "미나토미라이",
+    "Minatomirai"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "놀이기구 1일권 5,000엔. 관람차만 타면 1,000엔입니다.",
+    "Posted gate price at Minatomirai; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 7425,
+   "rip": 11000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-040",
+   "c": "ticket",
+   "n": [
+    "스모 아사게이조 연습 관람",
+    "Sumo morning practice tour"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    3500,
+    5000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "료고쿠 아사게이조",
+    "Ryogoku"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "3500~5,000엔, 새벽 7시대 시작. 사진 촬영 규칙이 있습니다.",
+    "Posted gate price at Ryogoku; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 6750,
+   "rip": 10000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-038",
+   "c": "ticket",
+   "n": [
+    "닛코 에도무라 입장",
+    "Nikko Edo Wonderland entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    4800,
+    4800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "닛코 기누가와",
+    "Kinugawa, Nikko"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1일권 4,800엔. 전통 의상 대여는 별도 3,000엔부터입니다.",
+    "Posted gate price at Kinugawa, Nikko; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 6480,
+   "rip": 9600,
+   "fixed": 1
+  },
+  {
+   "id": "tokyo-v9-053",
+   "c": "ticket",
+   "n": [
+    "이머시브 포트 도쿄",
+    "Immersive Fort Tokyo"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    3200,
+    4800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "오다이바",
+    "Odaiba"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "평일 3,200엔, 주말 4,800엔. 시간 지정제라 온라인 예약이 확실합니다.",
+    "Posted gate price at Odaiba; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 6480,
+   "rip": 9600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-041",
+   "c": "ticket",
+   "n": [
+    "오다이바 온천 모노가타리",
+    "Odaiba Ooedo Onsen"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    3000,
+    3500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "오다이바",
+    "Odaiba"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "입욕 3,000엔대, 수건·유카타 대여 포함. 심야 할증이 있습니다.",
+    "Posted gate price at Odaiba; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "massage",
+   "cau": 4725,
+   "rip": 7000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-056",
+   "c": "ticket",
+   "n": [
+    "짐 배송 호텔→공항",
+    "Luggage delivery hotel → airport"
+   ],
+   "s": [
+    "1개",
+    "per bag"
+   ],
+   "f": [
+    2000,
+    3000
+   ],
+   "tg": [
+    "1개",
+    "per bag"
+   ],
+   "tp": [
+    "호텔 프런트",
+    "hotel front desk"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1개 2,000~3,000엔, 전날 접수. 공항 도착은 보통 다음 날입니다.",
+    "Posted gate price at hotel front desk; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 4050,
+   "rip": 6000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-029",
+   "c": "ticket",
+   "n": [
+    "모리 미술관",
+    "Mori Art Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1800,
+    2000
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "롯폰기 힐즈 53층",
+    "Roppongi Hills 53F"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "전시별 1,800~2,000엔, 52층 도쿄시티뷰는 별도 2,000엔입니다.",
+    "Posted gate price at Roppongi Hills 53F; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 2700,
+   "rip": 4000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-055",
+   "c": "ticket",
+   "n": [
+    "오와쿠다니 로프웨이",
+    "Owakudani ropeway"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1500,
+    1800
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "소운산",
+    "Sounzan"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "소운산-오와쿠다니 왕복 1,500엔대. 화산가스 경보 시 운휴합니다.",
+    "Posted gate price at Sounzan; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2430,
+   "rip": 3600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-037",
+   "c": "ticket",
+   "n": [
+    "닛코 동조궁 입장",
+    "Nikko Toshogu entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1600,
+    1600
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "닛코 산내",
+    "Nikko"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "본전·양명문 포함 1,600엔. 동조궁만 보고 나오면 1,300엔입니다.",
+    "Posted gate price at Nikko; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "temple",
+   "cau": 2160,
+   "rip": 3200,
+   "fixed": 1
+  },
+  {
+   "id": "tokyo-v9-054",
+   "c": "ticket",
+   "n": [
+    "하코네 유람선",
+    "Hakone sightseeing cruise"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1200,
+    1500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "하코네마치",
+    "Hakone-machi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "아시노코 1구간 1,200엔. 하코네 프리패스에 포함됩니다.",
+    "Posted gate price at Hakone-machi; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "boat",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-058",
+   "c": "ticket",
+   "n": [
+    "이케부쿠로 선샤인 전망대",
+    "Ikebukuro Sunshine observatory"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1200,
+    1500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "이케부쿠로",
+    "Ikebukuro"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1,200엔, 일몰 전 1시간이 가장 붐빕니다. 온라인 100엔 할인.",
+    "Posted gate price at Ikebukuro; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-031",
+   "c": "ticket",
+   "n": [
+    "네즈 미술관",
+    "Nezu Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1100,
+    1300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "아오야마",
+    "Aoyama"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1,100엔, 정원 포함. 월요일 휴관입니다.",
+    "Posted gate price at Aoyama; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 1755,
+   "rip": 2600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-050",
+   "c": "ticket",
+   "n": [
+    "오다이바 대관람차",
+    "Odaiba Ferris wheel"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    1000,
+    1200
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "오다이바",
+    "Odaiba"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "1회 1,000엔, 15분. 일몰 시간대 대기가 40분입니다.",
+    "Posted gate price at Odaiba; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-030",
+   "c": "ticket",
+   "n": [
+    "도쿄도 미술관",
+    "Tokyo Metropolitan Art Museum"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    700
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "우에노 공원",
+    "Ueno Park"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "기획전별 500~2,200엔. 상설 없이 전시마다 가격이 다릅니다.",
+    "Posted gate price at Ueno Park; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-027",
+   "c": "ticket",
+   "n": [
+    "국립과학박물관 상설전",
+    "National Museum of Nature and Science"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    630,
+    630
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "우에노 공원",
+    "Ueno Park"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "상설전 630엔, 특별전은 별도 1,600엔대입니다. 온라인 예약이 입장 줄을 줄입니다.",
+    "Posted gate price at Ueno Park; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 850,
+   "rip": 1260,
+   "fixed": 1
+  },
+  {
+   "id": "tokyo-v9-026",
+   "c": "ticket",
+   "n": [
+    "우에노 동물원 입장",
+    "Ueno Zoo entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    600,
+    600
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "우에노 공원",
+    "Ueno Park"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "성인 600엔, 9시 30분 개원. 월요일 휴관이니 일정에서 빼세요.",
+    "Posted gate price at Ueno Park; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 1
+  },
+  {
+   "id": "tokyo-v9-042",
+   "c": "ticket",
+   "n": [
+    "센토 입장 (도쿄 도내)",
+    "Public sento entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    520,
+    570
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "도쿄 도내 센토",
+    "Tokyo sento"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "도내 센토 520~570엔, 수건 대여 100엔. 사우나 추가는 300엔입니다.",
+    "Posted gate price at Tokyo sento; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 770,
+   "rip": 1140,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-028",
+   "c": "ticket",
+   "n": [
+    "도쿄 국립근대미술관",
+    "National Museum of Modern Art, Tokyo"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    500,
+    500
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "다케바시",
+    "Takebashi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "500엔 정찰. 금·토는 20시까지 연장합니다.",
+    "Posted gate price at Takebashi; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "gem",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 1
+  },
+  {
+   "id": "tokyo-v9-051",
+   "c": "ticket",
+   "n": [
+    "기요스미 정원 입장",
+    "Kiyosumi Garden entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    400,
+    400
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "기요스미 시라카와",
+    "Kiyosumi-shirakawa"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "성인 400엔 정찰, 월요일 휴원. 다실 말차는 700엔 별도입니다.",
+    "Posted gate price at Kiyosumi-shirakawa; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 1
+  },
+  {
+   "id": "tokyo-v9-036",
+   "c": "ticket",
+   "n": [
+    "가마쿠라 대불 입장",
+    "Kotoku-in Great Buddha entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "가마쿠라 고토쿠인",
+    "Kotoku-in, Kamakura"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "300엔 정찰. 대불 내부 관람은 50엔 별도입니다.",
+    "Posted gate price at Kotoku-in, Kamakura; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 1
+  },
+  {
+   "id": "tokyo-v9-052",
+   "c": "ticket",
+   "n": [
+    "하마리큐 정원 입장",
+    "Hama-rikyu Gardens entry"
+   ],
+   "s": [
+    "1인",
+    "per person"
+   ],
+   "f": [
+    300,
+    300
+   ],
+   "tg": [
+    "1인",
+    "per person"
+   ],
+   "tp": [
+    "시오도메",
+    "Shiodome"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "300엔, 수상버스 승선장이 안에 있습니다.",
+    "Posted gate price at Shiodome; book at the official counter or online."
+   ],
+   "wtown": 1,
+   "ic": "ticket",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 1
+  },
+  {
    "id": "tokyo-c071",
    "c": "ticket",
    "ic": "ticket",
@@ -5073,6 +11841,1446 @@
    ],
    "v4": 1,
    "ph": []
+  },
+  {
+   "id": "tokyo-v9-190",
+   "c": "mart",
+   "n": [
+    "사케 720ml",
+    "Sake bottle, 720 ml"
+   ],
+   "s": [
+    "720ml",
+    "720 ml"
+   ],
+   "f": [
+    1500,
+    2500
+   ],
+   "tg": [
+    "720ml",
+    "720 ml"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Seiyu / Ito-Yokado shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 3375,
+   "rip": 5000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-191",
+   "c": "mart",
+   "n": [
+    "와인 750ml",
+    "Wine, 750 ml"
+   ],
+   "s": [
+    "750ml",
+    "750 ml"
+   ],
+   "f": [
+    1200,
+    2000
+   ],
+   "tg": [
+    "750ml",
+    "750 ml"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Seiyu / Ito-Yokado price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 2700,
+   "rip": 4000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-194",
+   "c": "mart",
+   "n": [
+    "접이식 우산",
+    "Folding umbrella"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    800,
+    1500
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "편의점·돈키호테",
+    "convenience store / Don Quijote"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·돈키호테 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "convenience store / Don Quijote shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 2025,
+   "rip": 3000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-179",
+   "c": "mart",
+   "n": [
+    "컵라면 5개 세트",
+    "Cup noodles, 5-pack"
+   ],
+   "s": [
+    "5개",
+    "5 packs"
+   ],
+   "f": [
+    800,
+    1200
+   ],
+   "tg": [
+    "5개",
+    "5 packs"
+   ],
+   "tp": [
+    "돈키호테",
+    "Don Quijote"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "돈키호테 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Don Quijote shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 1620,
+   "rip": 2400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-192",
+   "c": "mart",
+   "n": [
+    "샴푸 1병",
+    "Shampoo, one bottle"
+   ],
+   "s": [
+    "1병",
+    "one bottle"
+   ],
+   "f": [
+    700,
+    1000
+   ],
+   "tg": [
+    "1병",
+    "one bottle"
+   ],
+   "tp": [
+    "마쓰모토키요시·돈키호테",
+    "Matsumoto Kiyoshi / Don Quijote"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마쓰모토키요시·돈키호테 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Matsumoto Kiyoshi / Don Quijote shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 1350,
+   "rip": 2000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-203",
+   "c": "mart",
+   "n": [
+    "명란 1팩",
+    "Mentaiko, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    500,
+    900
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Seiyu / Ito-Yokado price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 1215,
+   "rip": 1800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-195",
+   "c": "mart",
+   "n": [
+    "수건 1장",
+    "Towel"
+   ],
+   "s": [
+    "1장",
+    "each"
+   ],
+   "f": [
+    500,
+    800
+   ],
+   "tg": [
+    "1장",
+    "each"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Seiyu / Ito-Yokado shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 1080,
+   "rip": 1600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-173",
+   "c": "mart",
+   "n": [
+    "참기름 200ml",
+    "Sesame oil, 200 ml"
+   ],
+   "s": [
+    "200ml",
+    "200 ml"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "200ml",
+    "200 ml"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Seiyu / Ito-Yokado price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-201",
+   "c": "mart",
+   "n": [
+    "냉동 피자 1판",
+    "Frozen pizza"
+   ],
+   "s": [
+    "1판",
+    "one"
+   ],
+   "f": [
+    400,
+    700
+   ],
+   "tg": [
+    "1판",
+    "one"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Seiyu / Ito-Yokado price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 945,
+   "rip": 1400,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-176",
+   "c": "mart",
+   "n": [
+    "참치캔 3개",
+    "Tuna cans, 3"
+   ],
+   "s": [
+    "3개",
+    "3 cans"
+   ],
+   "f": [
+    400,
+    600
+   ],
+   "tg": [
+    "3개",
+    "3 cans"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Seiyu / Ito-Yokado price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-178",
+   "c": "mart",
+   "n": [
+    "냉동 우동 5팩",
+    "Frozen udon, 5 packs"
+   ],
+   "s": [
+    "5팩",
+    "5 packs"
+   ],
+   "f": [
+    400,
+    600
+   ],
+   "tg": [
+    "5팩",
+    "5 packs"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Seiyu / Ito-Yokado price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-196",
+   "c": "mart",
+   "n": [
+    "배터리 AA 4개",
+    "AA batteries, 4"
+   ],
+   "s": [
+    "4개",
+    "4 pcs"
+   ],
+   "f": [
+    400,
+    600
+   ],
+   "tg": [
+    "4개",
+    "4 pcs"
+   ],
+   "tp": [
+    "편의점·돈키호테",
+    "convenience store / Don Quijote"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "편의점·돈키호테 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "convenience store / Don Quijote shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 810,
+   "rip": 1200,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-172",
+   "c": "mart",
+   "n": [
+    "간장 1L",
+    "Soy sauce, 1 L"
+   ],
+   "s": [
+    "1L",
+    "1 L"
+   ],
+   "f": [
+    350,
+    550
+   ],
+   "tg": [
+    "1L",
+    "1 L"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Seiyu / Ito-Yokado shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 742,
+   "rip": 1100,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-171",
+   "c": "mart",
+   "n": [
+    "미소 500g",
+    "Miso, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    350,
+    500
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Seiyu / Ito-Yokado shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-205",
+   "c": "mart",
+   "n": [
+    "녹차 티백 20개",
+    "Green tea bags, 20"
+   ],
+   "s": [
+    "20개",
+    "20 bags"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "20개",
+    "20 bags"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Seiyu / Ito-Yokado shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-206",
+   "c": "mart",
+   "n": [
+    "닭가슴살 1팩",
+    "Chicken breast, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    300,
+    500
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Seiyu / Ito-Yokado price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 675,
+   "rip": 1000,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-174",
+   "c": "mart",
+   "n": [
+    "마요네즈 450g",
+    "Mayonnaise, 450 g"
+   ],
+   "s": [
+    "450g",
+    "450 g"
+   ],
+   "f": [
+    300,
+    450
+   ],
+   "tg": [
+    "450g",
+    "450 g"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Seiyu / Ito-Yokado shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 608,
+   "rip": 900,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-169",
+   "c": "mart",
+   "n": [
+    "절임 1팩",
+    "Pickles, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Seiyu / Ito-Yokado shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-175",
+   "c": "mart",
+   "n": [
+    "케첩 500g",
+    "Ketchup, 500 g"
+   ],
+   "s": [
+    "500g",
+    "500 g"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "500g",
+    "500 g"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "Seiyu / Ito-Yokado price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-177",
+   "c": "mart",
+   "n": [
+    "냉동 만두 1팩",
+    "Frozen gyoza, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Seiyu / Ito-Yokado shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-202",
+   "c": "mart",
+   "n": [
+    "김 1팩",
+    "Nori, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    200,
+    400
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Seiyu / Ito-Yokado shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-207",
+   "c": "mart",
+   "n": [
+    "샐러드 1팩",
+    "Prepared salad"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    250,
+    400
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "세븐일레븐·로손",
+    "7-Eleven / Lawson"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·로손 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "7-Eleven / Lawson shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 540,
+   "rip": 800,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-168",
+   "c": "mart",
+   "n": [
+    "어묵 1팩",
+    "Kamaboko, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "Seiyu / Ito-Yokado price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-193",
+   "c": "mart",
+   "n": [
+    "칫솔 1개",
+    "Toothbrush"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "마쓰모토키요시",
+    "Matsumoto Kiyoshi"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "마쓰모토키요시 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Matsumoto Kiyoshi shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-204",
+   "c": "mart",
+   "n": [
+    "쌀과자 1봉",
+    "Rice crackers"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    200,
+    350
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Seiyu / Ito-Yokado shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 473,
+   "rip": 700,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-180",
+   "c": "mart",
+   "n": [
+    "포테이토칩 1봉",
+    "Potato chips, one bag"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    180,
+    300
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "세븐일레븐·로손",
+    "7-Eleven / Lawson"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·로손 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "7-Eleven / Lawson price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-186",
+   "c": "mart",
+   "n": [
+    "비타민 음료 1병",
+    "Vitamin drink"
+   ],
+   "s": [
+    "1병",
+    "each"
+   ],
+   "f": [
+    200,
+    300
+   ],
+   "tg": [
+    "1병",
+    "each"
+   ],
+   "tp": [
+    "세븐일레븐·로손",
+    "7-Eleven / Lawson"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·로손 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "7-Eleven / Lawson shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-200",
+   "c": "mart",
+   "n": [
+    "아이스크림 1개",
+    "Ice cream, one"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    300
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "세븐일레븐·로손",
+    "7-Eleven / Lawson"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·로손 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "7-Eleven / Lawson price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 405,
+   "rip": 600,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-188",
+   "c": "mart",
+   "n": [
+    "맥주 350ml",
+    "Beer, 350 ml"
+   ],
+   "s": [
+    "350ml",
+    "350 ml"
+   ],
+   "f": [
+    200,
+    280
+   ],
+   "tg": [
+    "350ml",
+    "350 ml"
+   ],
+   "tp": [
+    "세븐일레븐·로손",
+    "7-Eleven / Lawson"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·로손 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "7-Eleven / Lawson shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 378,
+   "rip": 560,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-170",
+   "c": "mart",
+   "n": [
+    "즉석밥 1팩",
+    "Instant rice, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "세븐일레븐·로손",
+    "7-Eleven / Lawson"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·로손 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "7-Eleven / Lawson price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-181",
+   "c": "mart",
+   "n": [
+    "초콜릿 1개",
+    "Chocolate bar"
+   ],
+   "s": [
+    "1개",
+    "each"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1개",
+    "each"
+   ],
+   "tp": [
+    "세븐일레븐·로손",
+    "7-Eleven / Lawson"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·로손 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "7-Eleven / Lawson shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-185",
+   "c": "mart",
+   "n": [
+    "스포츠드링크 500ml",
+    "Sports drink, 500 ml"
+   ],
+   "s": [
+    "500ml",
+    "500 ml"
+   ],
+   "f": [
+    180,
+    250
+   ],
+   "tg": [
+    "500ml",
+    "500 ml"
+   ],
+   "tp": [
+    "세븐일레븐·로손",
+    "7-Eleven / Lawson"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·로손 가격. 같은 상품이 관광지 상점에서는 2배입니다.",
+    "7-Eleven / Lawson price; the same product doubles in tourist shops."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-197",
+   "c": "mart",
+   "n": [
+    "커피 우유 1병",
+    "Coffee milk"
+   ],
+   "s": [
+    "1병",
+    "each"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1병",
+    "each"
+   ],
+   "tp": [
+    "세븐일레븐·로손",
+    "7-Eleven / Lawson"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·로손 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "7-Eleven / Lawson shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-198",
+   "c": "mart",
+   "n": [
+    "요구르트 음료 1병",
+    "Yoghurt drink"
+   ],
+   "s": [
+    "1병",
+    "each"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1병",
+    "each"
+   ],
+   "tp": [
+    "세븐일레븐·로손",
+    "7-Eleven / Lawson"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·로손 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "7-Eleven / Lawson shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-199",
+   "c": "mart",
+   "n": [
+    "젤리 1봉",
+    "Jelly pack"
+   ],
+   "s": [
+    "1봉",
+    "one bag"
+   ],
+   "f": [
+    150,
+    250
+   ],
+   "tg": [
+    "1봉",
+    "one bag"
+   ],
+   "tp": [
+    "세븐일레븐·로손",
+    "7-Eleven / Lawson"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·로손 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "7-Eleven / Lawson shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 338,
+   "rip": 500,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-183",
+   "c": "mart",
+   "n": [
+    "오차 500ml",
+    "Green tea, 500 ml"
+   ],
+   "s": [
+    "500ml",
+    "500 ml"
+   ],
+   "f": [
+    150,
+    220
+   ],
+   "tg": [
+    "500ml",
+    "500 ml"
+   ],
+   "tp": [
+    "세븐일레븐·로손",
+    "7-Eleven / Lawson"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·로손 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "7-Eleven / Lawson shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 297,
+   "rip": 440,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-184",
+   "c": "mart",
+   "n": [
+    "콜라 500ml",
+    "Cola, 500 ml"
+   ],
+   "s": [
+    "500ml",
+    "500 ml"
+   ],
+   "f": [
+    160,
+    220
+   ],
+   "tg": [
+    "500ml",
+    "500 ml"
+   ],
+   "tp": [
+    "세븐일레븐·로손",
+    "7-Eleven / Lawson"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세븐일레븐·로손 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "7-Eleven / Lawson shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 297,
+   "rip": 440,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-166",
+   "c": "mart",
+   "n": [
+    "나토 3팩",
+    "Natto, 3 packs"
+   ],
+   "s": [
+    "3팩",
+    "3 packs"
+   ],
+   "f": [
+    120,
+    180
+   ],
+   "tg": [
+    "3팩",
+    "3 packs"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 진열가 기준. 관광지 미니마트는 20~30% 비쌉니다.",
+    "Seiyu / Ito-Yokado shelf price; tourist-area minimarts add 20–30%."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-187",
+   "c": "mart",
+   "n": [
+    "캔커피 1캔",
+    "Canned coffee"
+   ],
+   "s": [
+    "1캔",
+    "each"
+   ],
+   "f": [
+    120,
+    180
+   ],
+   "tg": [
+    "1캔",
+    "each"
+   ],
+   "tp": [
+    "자판기·편의점",
+    "vending machine / store"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "자판기·편의점 가격. 대형마트가 편의점보다 10~20% 쌉니다.",
+    "vending machine / store price; hypermarkets run 10–20% under convenience stores."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 243,
+   "rip": 360,
+   "fixed": 0
+  },
+  {
+   "id": "tokyo-v9-167",
+   "c": "mart",
+   "n": [
+    "두부 1팩",
+    "Tofu, one pack"
+   ],
+   "s": [
+    "1팩",
+    "one pack"
+   ],
+   "f": [
+    80,
+    150
+   ],
+   "tg": [
+    "1팩",
+    "one pack"
+   ],
+   "tp": [
+    "세이유·이토요카도",
+    "Seiyu / Ito-Yokado"
+   ],
+   "si": 0,
+   "top": 0,
+   "ng": 0,
+   "wt": [
+    "세이유·이토요카도 진열가. 1+1 행사가 붙는 품목이 많습니다.",
+    "Seiyu / Ito-Yokado shelf price; many lines carry buy-one-get-one deals."
+   ],
+   "wtown": 1,
+   "ic": "market",
+   "cau": 202,
+   "rip": 300,
+   "fixed": 0
   },
   {
    "id": "tokyo-m02",
