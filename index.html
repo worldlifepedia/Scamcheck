@@ -26,7 +26,7 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" onerror="this.onerror=null;this.href='vendor/leaflet/leaflet.css'">
-<link rel="stylesheet" href="styles.css?v=10.6.0">
+<link rel="stylesheet" href="styles.css?v=10.7.0">
 </head>
 <body>
 
@@ -89,12 +89,12 @@
 
 <header class="top">
   <button class="brand" id="brandBtn" aria-label="LocalVible 홈"><span class="brand-mark"><svg viewBox="0 0 48 46.6" aria-hidden="true"><use href="#i-brand"/></svg></span><span class="brand-name">Local<b>Vible</b></span></button>
-  <nav class="gnav" id="gnav" aria-label="주요 화면">
-    <a href="#/" data-nav="home">홈</a>
-    <a href="#/map" data-nav="map">지도</a>
-    <a href="#/" data-nav="tips">꿀팁</a>
-    <a href="#/tools" data-nav="tools">도구</a>
-    <a href="#/trip" data-nav="trip">내 여행</a>
+  <nav class="gnav" id="gnav" aria-label="주요 화면" data-ko-aria="주요 화면" data-en-aria="Main screens">
+    <a href="#/" data-nav="home" data-ko="홈" data-en="Home">홈</a>
+    <a href="#/map" data-nav="map" data-ko="지도" data-en="Map">지도</a>
+    <a href="#/" data-nav="tips" data-ko="꿀팁" data-en="Tips">꿀팁</a>
+    <a href="#/tools" data-nav="tools" data-ko="도구" data-en="Tools">도구</a>
+    <a href="#/trip" data-nav="trip" data-ko="내 여행" data-en="My trip">내 여행</a>
   </nav>
   <div class="top-actions">
     <button class="pill" id="homeBtn" aria-label="내 나라·통화 바꾸기"><span id="homeFlag"><i class="cflag">KR</i></span><span id="homeCur">KRW</span></button>
@@ -110,9 +110,16 @@
       <span class="hero-kicker" id="heroKicker">2026 여행지 물가 · 바가지 판정</span>
       <h1 id="heroTitle">혹시 지금 바가지?</h1>
       <p id="heroSub">택시부터 야시장까지, 현지 실제 물가 3초 확인</p>
-      <div class="hero-row">
-        <button class="searchbar" id="homeSearch"><svg><use href="#i-search"/></svg><span id="homeSearchTxt">도시·음식 검색 (예: 방콕 망고)</span></button>
-        <button type="button" class="date-btn-desk" id="tripBtnDesk">📅 날짜</button>
+      <div class="hero-main">
+        <div class="hero-row">
+          <button class="searchbar" id="homeSearch"><svg><use href="#i-search"/></svg><span id="homeSearchTxt">도시·음식 검색 (예: 방콕 망고)</span></button>
+          <button type="button" class="date-btn-desk" id="tripBtnDesk">📅 날짜</button>
+        </div>
+        <button type="button" class="qj-cta" id="homeQuickJudge">
+          <span class="qj-ico"><svg><use href="#i-tag"/></svg></span>
+          <span class="qj-t"><b>가격 넣고 3초 판정</b><em>택시·야시장·한 끼 — 부른 값을 바로</em></span>
+          <svg class="qj-chev"><use href="#i-chev"/></svg>
+        </button>
       </div>
     </div>
 
@@ -146,7 +153,7 @@
       <span class="subtop-name" id="pricesTopName"></span>
       <button class="pill city-home-pill" id="pricesTopHome" aria-label="내 나라·통화 바꾸기"><span id="pricesTopFlag"><i class="cflag">KR</i></span><span id="pricesTopCur">KRW</span></button>
     </div>
-          <nav class="crumbs" aria-label="위치"><a href="#/">홈</a><span class="sep">/</span><span class="crumb-city"></span><span class="sep">/</span><span class="crumb-here">물가</span></nav>
+          <nav class="crumbs" aria-label="위치" data-ko-aria="위치" data-en-aria="Breadcrumb"><a href="#/" data-ko="홈" data-en="Home">홈</a><span class="sep">/</span><span class="crumb-city"></span><span class="sep">/</span><span class="crumb-here" data-ko="물가" data-en="Prices">물가</span></nav>
 <div class="pagehead">
       <h1 data-ko="물가 &amp; 하루 예산" data-en="Prices &amp; daily budget">물가 &amp; 하루 예산</h1>
       <p class="pagelead" data-ko="뭘 사면 얼마고, 내 나라와 얼마나 다른지" data-en="What things cost, and how far from home">뭘 사면 얼마고, 내 나라와 얼마나 다른지</p>
@@ -166,7 +173,7 @@
       <span class="subtop-name" id="tipsTopName"></span>
       <button class="pill city-home-pill" id="tipsTopHome" aria-label="내 나라·통화 바꾸기"><span id="tipsTopFlag"><i class="cflag">KR</i></span><span id="tipsTopCur">KRW</span></button>
     </div>
-          <nav class="crumbs" aria-label="위치"><a href="#/">홈</a><span class="sep">/</span><span class="crumb-city"></span><span class="sep">/</span><span class="crumb-here">꿀팁</span></nav>
+          <nav class="crumbs" aria-label="위치" data-ko-aria="위치" data-en-aria="Breadcrumb"><a href="#/" data-ko="홈" data-en="Home">홈</a><span class="sep">/</span><span class="crumb-city"></span><span class="sep">/</span><span class="crumb-here" data-ko="꿀팁" data-en="Tips">꿀팁</span></nav>
 <div class="pagehead">
       <h1 data-ko="꿀팁 &amp; 할인" data-en="Tips &amp; deals">꿀팁 &amp; 할인</h1>
       <p class="pagelead" data-ko="도착 직후부터 결제까지, 이 도시에서 필요한 것만" data-en="From landing to paying — only what this city needs">도착 직후부터 결제까지, 이 도시에서 필요한 것만</p>
@@ -182,7 +189,7 @@
       <span class="subtop-name" id="spotsTopName"></span>
       <button class="pill city-home-pill" id="spotsTopHome" aria-label="내 나라·통화 바꾸기"><span id="spotsTopFlag"><i class="cflag">KR</i></span><span id="spotsTopCur">KRW</span></button>
     </div>
-          <nav class="crumbs" aria-label="위치"><a href="#/">홈</a><span class="sep">/</span><span class="crumb-city"></span><span class="sep">/</span><span class="crumb-here">스팟 지도</span></nav>
+          <nav class="crumbs" aria-label="위치" data-ko-aria="위치" data-en-aria="Breadcrumb"><a href="#/" data-ko="홈" data-en="Home">홈</a><span class="sep">/</span><span class="crumb-city"></span><span class="sep">/</span><span class="crumb-here" data-ko="스팟 지도" data-en="Spots">스팟 지도</span></nav>
 <div class="pagehead">
       <h1 data-ko="스팟 지도" data-en="Spots &amp; areas">스팟 지도</h1>
       <p class="pagelead" data-ko="어느 동네에 묵고, 뭘 보고, 얼마인지" data-en="Where to stay, what to see, what it costs">어느 동네에 묵고, 뭘 보고, 얼마인지</p>
@@ -259,10 +266,10 @@
 
 <div class="toast" id="toast" hidden></div>
 
-<script src="data.js?v=10.6.0"></script>
+<script src="data.js?v=10.7.0"></script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script src="map.js?v=7.5.0"></script>
 <script src="store.js?v=9.0.0"></script>
-<script src="app.js?v=10.6.0"></script>
+<script src="app.js?v=10.7.0"></script>
 </body>
 </html>

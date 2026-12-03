@@ -177,7 +177,7 @@
    "id": "meter",
    "loc": "เปิดมิเตอร์ด้วยครับ / ค่ะ",
    "rom": "bpòet mí-dtêr dûai kráp / kâ",
-   "kr": "쁘엇 미떠 도이 크랍 / 카",
+   "kr": "쁘엇 미떠 도이 캅 / 카",
    "ko": "미터기 켜 주세요",
    "en": "Please turn on the meter"
   },
@@ -185,7 +185,7 @@
    "id": "howmuch",
    "loc": "เท่าไหร่ครับ / คะ",
    "rom": "thâo rài kráp / ká",
-   "kr": "타오라이 크랍 / 카",
+   "kr": "타오라이 캅 / 카",
    "ko": "얼마예요?",
    "en": "How much is it?"
   },
@@ -193,7 +193,7 @@
    "id": "cheap",
    "loc": "ลดหน่อยได้ไหมครับ / ค่ะ",
    "rom": "lót nòi dâi mǎi kráp / kâ",
-   "kr": "롯너이 다이마이 크랍 / 카",
+   "kr": "롯너이 다이마이 캅 / 카",
    "ko": "조금 깎아 주세요",
    "en": "Can you lower the price?"
   },
@@ -201,7 +201,7 @@
    "id": "toomuch",
    "loc": "แพงเกินไปครับ / ค่ะ",
    "rom": "phaeng koen bpai kráp / kâ",
-   "kr": "팽끈빠이 크랍 / 카",
+   "kr": "팽끈빠이 캅 / 카",
    "ko": "너무 비싸요",
    "en": "That is too expensive"
   },
@@ -209,7 +209,7 @@
    "id": "dcc",
    "loc": "คิดเป็นเงินบาทนะครับ / คะ",
    "rom": "kít bpen ngern bâat ná kráp / ká",
-   "kr": "킷 뺀 응언 밧 나 크랍 / 카",
+   "kr": "킷 뺀 응언 밧 나 캅 / 카",
    "ko": "바트(현지 통화)로 결제해 주세요",
    "en": "Please charge me in baht"
   },
@@ -217,7 +217,7 @@
    "id": "no",
    "loc": "ไม่เป็นไรครับ / ค่ะ",
    "rom": "mâi bpen rai kráp / kâ",
-   "kr": "마이 뺀라이 크랍 / 카",
+   "kr": "마이 뺀라이 캅 / 카",
    "ko": "괜찮습니다, 사양할게요",
    "en": "No, thank you"
   }
@@ -14680,7 +14680,7 @@
   }
  ],
  "phr_note": [
-  "태국어는 말하는 사람 성별로 끝이 달라집니다. 남성은 ครับ(크랍), 여성은 ค่ะ(카)로 끝냅니다.",
+  "태국어는 말하는 사람 성별로 끝이 달라집니다. 남성은 ครับ(캅), 여성은 ค่ะ(카)로 끝냅니다.",
   "Thai endings depend on the speaker: men use ครับ (kráp), women use ค่ะ (kâ)."
  ],
  "tips": {

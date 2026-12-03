@@ -799,70 +799,70 @@
     "ko": "안 맵게",
     "loc": "ไม่เผ็ดครับ/ค่ะ",
     "rom": "mâi phèt khráp / khâ",
-    "kr": "마이 펫 크랍/카",
+    "kr": "마이 펫 캅/카",
     "en": "Not spicy, please"
    },
    {
     "ko": "고수 빼고",
     "loc": "ไม่ใส่ผักชีครับ/ค่ะ",
     "rom": "mâi sài phàk-chii khráp / khâ",
-    "kr": "마이 싸이 팍치 크랍/카",
+    "kr": "마이 싸이 팍치 캅/카",
     "en": "No coriander, please"
    },
    {
     "ko": "얼음 빼고",
     "loc": "ไม่ใส่น้ำแข็งครับ/ค่ะ",
     "rom": "mâi sài nám-khæ̌ng khráp / khâ",
-    "kr": "마이 싸이 남캥 크랍/카",
+    "kr": "마이 싸이 남캥 캅/카",
     "en": "No ice, please"
    },
    {
     "ko": "물 주세요",
     "loc": "ขอน้ำเปล่าครับ/ค่ะ",
     "rom": "khɔ̌ɔ nám plàao khráp / khâ",
-    "kr": "커 남쁠라오 크랍/카",
+    "kr": "커 남쁠라오 캅/카",
     "en": "Plain water, please"
    },
    {
     "ko": "계산서 주세요",
     "loc": "เช็กบิลครับ/ค่ะ",
     "rom": "chék bin khráp / khâ",
-    "kr": "첵 빈 크랍/카",
+    "kr": "첵 빈 캅/카",
     "en": "The bill, please"
    },
    {
     "ko": "이거 얼마예요?",
     "loc": "อันนี้เท่าไหร่ครับ/ค่ะ",
     "rom": "an-níi thâo-rài khráp / khâ",
-    "kr": "안 니 타오라이 크랍/카",
+    "kr": "안 니 타오라이 캅/카",
     "en": "How much is this?"
    },
    {
     "ko": "너무 비싸요, 좀 깎아 주세요",
     "loc": "แพงไปครับ/ค่ะ ลดหน่อยได้ไหมครับ/ค่ะ",
     "rom": "phaeng pai, lót nòi dâi mái khráp / khâ",
-    "kr": "팽 빠이, 롯 노이 다이 마이 크랍/카",
+    "kr": "팽 빠이, 롯 노이 다이 마이 캅/카",
     "en": "Too expensive, can you discount a little?"
    },
    {
     "ko": "미터기 켜 주세요",
     "loc": "เปิดมิเตอร์ด้วยครับ/ค่ะ",
     "rom": "pòet mii-tôe dûai khráp / khâ",
-    "kr": "쁘엇 미터 두아이 크랍/카",
+    "kr": "쁘엇 미터 두아이 캅/카",
     "en": "Please turn on the meter"
    },
    {
     "ko": "여기 세워 주세요",
     "loc": "จอดตรงนี้ครับ/ค่ะ",
     "rom": "jòot trong níi khráp / khâ",
-    "kr": "졷 뜨롱 니 크랍/카",
+    "kr": "졷 뜨롱 니 캅/카",
     "en": "Please stop here"
    },
    {
     "ko": "화장실 어디예요?",
     "loc": "ห้องน้ำอยู่ที่ไหนครับ/ค่ะ",
     "rom": "hông-náam yùu thîi nǎi khráp / khâ",
-    "kr": "홍남 유 티 나이 크랍/카",
+    "kr": "홍남 유 티 나이 캅/카",
     "en": "Where is the restroom?"
    }
   ],

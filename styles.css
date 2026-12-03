@@ -1260,7 +1260,6 @@ body.in-city .city-top{background:var(--bg);-webkit-backdrop-filter:none;backdro
 .g-mark{background:var(--ink);box-shadow:0 0 0 2px var(--surface)}
 .g-labels{position:relative;height:14px;margin-top:6px;color:var(--muted)}
 .g-labels span{position:absolute;top:0;white-space:nowrap}
-.g-labels span:first-child{left:0}
 .g-labels .gl-fair{left:var(--pos-fair,40%);transform:translateX(-50%)}
 .g-labels .gl-rip{left:var(--pos-rip,70%);transform:translateX(-50%)}
 .g-labels .gl-rip{text-align:right}
@@ -3017,3 +3016,82 @@ html[data-theme="dark"] .hub-brief{border-color:var(--line)}
   #hubBody.has-brief{grid-template-areas:"hero brief" "kpi brief" "cards photo" "lines photo"}
   .hub-brief{grid-area:brief;align-self:start;position:sticky;top:80px;margin-top:0}
 }
+
+/* ================= v10.7 — critic Top 5 ================= */
+/* (1) EN city names: two lines instead of an ellipsis. "Ho Chi Minh City" and
+   "Singapore" used to end in "…" next to the ratio badge on a 375px card. */
+.city-grid .cc-head{align-items:flex-start}
+.city-grid .cc-name{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;white-space:normal;overflow:hidden;text-overflow:clip;line-height:1.22;word-break:keep-all}
+.city-grid .cc-head .cc-ratio{flex:0 0 auto;margin-top:2px}
+/* The card's photo was a 4:3 block, so two rows of cards filled a phone screen.
+   16:10 keeps the place recognisable and gives the grid back ~20px a row. */
+.city-grid .cc-photo{aspect-ratio:16/10}
+/* Third line: meal and alert are two blocks — when the alert is long it wraps to
+   its own line whole, instead of being cut mid-word by an ellipsis. */
+.city-grid .cc-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 6px;white-space:normal}
+.city-grid .cc-meta > span{white-space:nowrap}
+.city-grid .cc-meta.cc-season{overflow:visible;text-overflow:clip}
+
+/* (3) home first-screen entry to the verdict: one strip under the search bar */
+.qj-cta{display:flex;align-items:center;gap:10px;width:100%;margin-top:8px;padding:9px 12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;text-align:left}
+.qj-cta:active{background:var(--surface-2)}
+.qj-cta .qj-ico{flex:0 0 auto;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand-dark,#9A3412)}
+.qj-cta .qj-ico svg{width:17px;height:17px}
+.qj-cta .qj-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.qj-cta .qj-t b{font-size:13.5px;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.qj-cta .qj-t em{font-style:normal;font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.qj-cta .qj-chev{flex:0 0 auto;width:15px;height:15px;color:#C9C1B5}
+@media (min-width:1024px){
+  .qj-cta{max-width:640px;margin-top:10px}
+  .qj-cta .qj-t b{font-size:14px}
+}
+html[data-theme="dark"] .qj-cta{background:var(--surface)}
+html[data-theme="dark"] .qj-cta .qj-ico{background:rgba(200,67,30,.22);color:#FCA5A5}
+
+/* quick judge sheet: city select, five rows, then the same judge block */
+.qj-city{display:flex;align-items:center;gap:10px;margin:2px 0 10px;font-size:12px;color:var(--muted)}
+.qj-city > span{flex:0 0 auto;font-weight:600}
+.qj-city select{flex:1;min-width:0;height:42px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font:inherit;font-size:14px;font-weight:600;color:var(--ink)}
+.qj-list{display:grid;gap:6px;margin-bottom:12px}
+.qj-row{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:8px 11px;border:1px solid var(--line);border-radius:11px;background:var(--surface);text-align:left}
+.qj-row.on{border-color:var(--brand);background:var(--brand-soft)}
+.qj-row .qj-n{flex:1;min-width:0;font-size:13px;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.qj-row .qj-r{flex:0 0 auto;font-size:12.5px;font-weight:600;color:var(--ink2);font-variant-numeric:tabular-nums}
+.qj-load{padding:14px 0;font-size:13px;color:var(--muted)}
+.qj-more{display:flex;align-items:center;justify-content:center;gap:4px;width:100%;min-height:42px;margin-top:10px;border:1px dashed #D7CFC3;border-radius:11px;background:transparent;font-size:12.5px;font-weight:600;color:var(--ink2)}
+.qj-more svg{width:14px;height:14px;color:#C9C1B5}
+html[data-theme="dark"] .qj-row{background:var(--surface)}
+
+/* (4) the judge sheet: no numbers on the gauge, no repeated target line */
+/* counter-offer editor waits behind one link */
+.offer-edit[hidden]{display:none}
+.offer-edit-toggle{align-self:flex-end;margin:6px auto 0;padding:4px 6px;font-size:11.5px;font-weight:600;color:var(--muted);background:none}
+.offer-card{display:flex;flex-direction:column}
+/* ladder: closed until asked for */
+details.haggle-ladder{display:block}
+details.haggle-ladder > summary{display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;list-style:none;font-size:11px;font-weight:800;color:var(--muted);padding:2px 0}
+details.haggle-ladder > summary::-webkit-details-marker{display:none}
+details.haggle-ladder > summary span{font-weight:600;color:var(--ink2)}
+details.haggle-ladder[open] > summary{margin-bottom:6px}
+details.haggle-ladder[open] > summary span{font-size:10.5px;color:var(--muted)}
+.hc-ico.judge{background:var(--brand);color:#fff}
+details.haggle-ladder > summary .hl-chev{width:13px;height:13px;color:#C9C1B5;transition:transform .18s}
+details.haggle-ladder[open] > summary .hl-chev{transform:rotate(90deg)}
+/* desktop: the verdict entry fills the empty right end of the search row */
+@media (min-width:1024px){
+  .hero-main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:12px;align-items:center;margin-top:24px}
+  .hero-main .hero-row{margin-top:0}
+  .hero-main .qj-cta{margin-top:0;min-height:44px}
+}
+/* quick judge: two columns on a desktop sheet so the counter-offer is on screen */
+@media (min-width:1024px){
+  .qj-body{display:grid;grid-template-columns:320px minmax(0,1fr);gap:18px;align-items:start}
+  .qj-left .qj-city{margin-top:0}
+  .qj-list{margin-bottom:0}
+}
+details.haggle-ladder > summary .hl-open{display:inline-flex;align-items:center;gap:3px}
+details.haggle-ladder > summary .hl-open i{font-style:normal;font-size:10.5px;font-weight:600;color:var(--ink2)}
+details.haggle-ladder > summary .hl-c{display:none}
+details.haggle-ladder[open] > summary .hl-o{display:none}
+details.haggle-ladder[open] > summary .hl-c{display:inline}
+details.haggle-ladder[open] > summary .hl-open i{color:var(--muted)}

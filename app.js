@@ -4,6 +4,10 @@
 (function () {
   "use strict";
   const M = window.FP_META, MAP = window.FP_MAP, S = window.FPStore;
+  // One version string for every place the app shows its own version. It used to
+  // drift (settings said v8.2, my trip said v9), so the settings sheet and the trip
+  // summary now read this one constant.
+  const VER = "10.7";
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -90,7 +94,7 @@
       fair: "정상", negotiable: "깎으면 OK", rip: "바가지",
       fairTop: "정상 상한", caution: "흥정 시작", ripShort: "바가지",
       pricePh: "부른 값", verdictIdle: "부른 값을 넣으면 바로 판정해요",
-      payFair: "그대로 내도 됩니다", payNego: "정상 상한까지 깎아보세요", payRip: "바가지예요, 다시 부르세요",
+      payFair: "그대로 내도 됩니다", payNego: "정상 상한까지 깎아보세요", payRip: "이 값이면 사지 마세요",
       fairRange: "정상 시세", sayIt: "이렇게 말하세요", showIt: "상대에게 보여주기",
       sayHint: "카드를 눌러 크게 보여주기",
       showVendor: "기사·상인에게 보여주기",
@@ -213,7 +217,7 @@
       fair: "Fair", negotiable: "Bargain", rip: "Overcharged",
       fairTop: "Fair top", caution: "Bargain line", ripShort: "Overcharged",
       pricePh: "Quoted price", verdictIdle: "Type a price to judge it",
-      payFair: "Pay it — this is normal", payNego: "Counter down to the fair top", payRip: "Overcharged — ask again",
+      payFair: "Pay it — this is normal", payNego: "Counter down to the fair top", payRip: "Don’t pay this price",
       fairRange: "Fair range", sayIt: "Say it like this", showIt: "Show this to them",
       sayHint: "Tap a card to enlarge",
       showVendor: "Show the driver / vendor",
@@ -680,11 +684,14 @@
       return true;
     });
   }
+  // The card line needs a subject: "12.31 혼잡" does not say what is crowded.
+  // Each word names the thing that changes, not just the impact.
   const IMPACT_WORD = {
-    closed: ["휴무", "closed"], shop_closed: ["휴무", "closed"], some_closed: ["일부 휴무", "some shut"],
+    closed: ["관공서 휴무", "offices shut"], shop_closed: ["상점 휴무", "shops shut"],
+    some_closed: ["일부 상점 휴무", "some shops shut"],
     attractions_closed: ["관광지 휴무", "sights shut"], early_close: ["조기 마감", "early close"],
-    alcohol_ban: ["주류 판매 중단", "no alcohol"], crowded: ["혼잡", "crowded"],
-    price_up: ["요금 인상", "prices up"], transport_busy: ["혼잡", "busy"],
+    alcohol_ban: ["주류 판매 중단", "no alcohol"], crowded: ["시내 혼잡", "crowds in town"],
+    price_up: ["요금 인상", "prices up"], transport_busy: ["교통 혼잡", "transit busy"],
     traffic_control: ["도로 통제", "road closed"], book_ahead: ["예약 필수", "book ahead"],
     quiet: ["한산", "quiet"], rain: ["비", "rain"], heat: ["더위", "heat"],
   };
@@ -714,15 +721,17 @@
     const today = todayIn(cs.tz);
     const now = t.start <= today && today <= t.end;
     const hits = now ? holidayHits(cs, today, today) : holidayHits(cs, t.start, t.end);
-    const pat = now ? patternHits(cs, today) : [];
     const cl = climateOf(cs, t.start, t.end);
     const temp = cl ? `${cl.lo}~${cl.hi}°` : "";
+    // Only real dated holidays go on the card: a weekly/seasonal habit needs the
+    // whole sentence to make sense, so it stays in the hub briefing instead of
+    // being cut to six characters here.
     const warns = hits.filter(x => x.h.type !== "festival" && (x.h.severity === "high" || x.h.severity === "medium"));
     const fests = hits.filter(x => x.h.type === "festival");
-    if (warns.length || pat.length) {
+    if (warns.length) {
       const w = warns[0];
-      const word = w ? warnWord(w.h, ko) : shortName(pat[0].title, ko, 6);
-      const when = now ? (ko ? "오늘 " : "today ") : (w && w.date ? mmdd(w.date) + " " : "");
+      const word = warnWord(w.h, ko);
+      const when = now ? (ko ? "오늘 " : "today ") : (w.date ? mmdd(w.date) + " " : "");
       return { tone: "warn", icon: "⚠", text: `${when}${word}`, temp };
     }
     if (fests.length) {
@@ -1103,7 +1112,7 @@
     // new 40px bar would push the first city card down for everyone, and that an
     // icon inside the search field reads as a search filter. Same row, no height.
     el.innerHTML = `<div class="base-row">
-      <button type="button" class="base-line-row" id="homeBaseChip"><span>${ko ? "기준" : "Base"} <b>${esc(h.short[ko ? 0 : 1] || h.short[0])}</b> · ${ko ? "내 나라와 비교 중" : "comparing with home"}</span></button>
+      <button type="button" class="base-line-row" id="homeBaseChip"><span>${ko ? "기준" : "Base"} <b>${esc(h.short[ko ? 0 : 1] || h.short[0])}</b> · ${ko ? "내 나라와 비교 중" : "vs home"}</span></button>
       <button type="button" class="date-chip${t ? " on" : ""}" id="homeDateChip" aria-label="${ko ? "여행 날짜 선택" : "Choose trip dates"}">${esc(tripLabel(ko))}</button>
       <button type="button" class="base-change" id="homeChange">${ko ? "변경" : "Change"}</button>
     </div>`;
@@ -1122,6 +1131,13 @@
     if (ps) ps.textContent = state.lang === "ko" ? "빅맥 지수 · 서울 대비 · 로컬 한 끼" : "Big Mac price · vs home · local meal";
     $("#allCitiesBtn").innerHTML = t("allCities") + " " + (state.list ? state.list.length : 28) + '<svg><use href="#i-chev"/></svg>';
     renderHeroFacts(); renderHomeBase(); renderRegions(); renderCityPicker(); renderQuickBar();
+    const qj = $("#homeQuickJudge");
+    if (qj) {
+      qj.onclick = () => openQuickJudge();
+      const t1 = qj.querySelector(".qj-t b"), t2 = qj.querySelector(".qj-t em");
+      if (t1) t1.textContent = state.lang === "ko" ? "가격 넣고 3초 판정" : "Price in, verdict out";
+      if (t2) t2.textContent = state.lang === "ko" ? "택시·야시장·한 끼 — 부른 값을 바로" : "Taxi, night market, a meal — check the quote";
+    }
     if (tripGet()) {
       // Cards get their third line only once the seasonal file is here; until
       // then the screen shows the plain v10.4 cards, not a loading state.
@@ -1150,7 +1166,7 @@
     const ko = state.lang === "ko";
     const tripNowCache = tripGet();
     const bmHome = (h.base && h.base.bigmac) || null;
-    const sameTxt = ko ? (h.code === "KR" ? "서울과 비슷" : "내 나라와 비슷") : "about home";
+    const sameTxt = ko ? (h.code === "KR" ? "서울과 비슷" : "내 나라와 비슷") : "≈ home";
     const list = state.list.filter(c => state.region === "all" || c.region === state.region);
     box.innerHTML = list.map(c => {
       const v = v9City(c.slug);
@@ -1176,9 +1192,9 @@
         <span class="cc-body">
           <span class="cc-head"><span class="cc-name">${esc(L(c.name))}</span>${badge}</span>
           <span class="cc-country">${esc(L(c.country))}${bmHomeTxt ? ` · ${ko ? "빅맥" : "Big Mac"} <b>${esc(bmHomeTxt)}</b>` : ""}</span>
-          ${sl && mealTxt ? `<span class="cc-meta cc-season ${sl.tone}">${ko ? "한 끼" : "Meal"} <b>${esc(mealTxt)}</b> · ${sl.icon} ${esc(sl.text)}</span>`
-            : (sl ? `<span class="cc-meta cc-season ${sl.tone}">${sl.icon} ${esc(sl.text)}</span>`
-            : (mealTxt ? `<span class="cc-meta">${ko ? "한 끼" : "Meal"} <b>${esc(mealTxt)}</b></span>` : ""))}
+          ${sl && mealTxt ? `<span class="cc-meta cc-season ${sl.tone}"><span class="cc-meal-t">${ko ? "한 끼" : "Meal"} <b>${esc(mealTxt)}</b></span><span class="cc-alert">${sl.icon} ${esc(sl.text)}</span></span>`
+            : (sl ? `<span class="cc-meta cc-season ${sl.tone}"><span class="cc-alert">${sl.icon} ${esc(sl.text)}</span></span>`
+            : (mealTxt ? `<span class="cc-meta"><span class="cc-meal-t">${ko ? "한 끼" : "Meal"} <b>${esc(mealTxt)}</b></span></span>` : ""))}
         </span>
       </button>`;
     }).join("");
@@ -1224,6 +1240,11 @@
       </div>
       ${tripGet() ? `<section class="hub-brief" id="hubBrief" hidden></section>` : ""}
       <div class="hub-cards">
+        <button class="hub-card hub-judge" id="hubJudge">
+          <span class="hc-ico judge"><svg><use href="#i-tag"/></svg></span>
+          <span class="hc-t"><b>${ko ? "지금 이 가격, 바가지?" : "Is this price fair?"}</b><em>${ko ? "부른 값을 넣으면 바로 판정" : "Type the quote, get a verdict"}</em></span>
+          <svg class="hc-chev"><use href="#i-chev"/></svg>
+        </button>
         <button class="hub-card" data-go="prices">
           <span class="hc-ico prices"><svg><use href="#i-wallet"/></svg></span>
           <span class="hc-t"><b>${ko ? "물가 & 하루 예산" : "Prices & daily budget"}</b><em>${ko ? `알뜰·중간·고급 3단과 ${meta.count}개 품목` : `3 budget tiers, ${meta.count} items`}</em></span>
@@ -1245,6 +1266,7 @@
         <button class="hub-line-row" id="hubComm"><span class="hl-ico"><svg><use href="#i-chat"/></svg></span><span>${ko ? `이 도시 이야기 보기 · ${postN}개` : `${postN} city posts`}</span><svg><use href="#i-chev"/></svg></button>
       </div>`;
     $("#hubBody").querySelectorAll("[data-go]").forEach(b => b.onclick = () => go("#/c/" + meta.slug + "/" + b.dataset.go));
+    const hj = $("#hubJudge"); if (hj) hj.onclick = () => openQuickJudge(meta.slug);
     const hc = $("#hubCheck"); if (hc) hc.onclick = () => openChecklist(countrySlug);
     const hm = $("#hubComm"); if (hm) hm.onclick = () => openCommunity(meta.slug);
     const hubEl = $(".hub");
@@ -1315,7 +1337,7 @@
     const hName = h.short[ko ? 0 : 1];
     $("#compareBody").innerHTML = `
       <section class="cmp-sec">
-        <div class="secthead"><h2>${ko ? "내 나라와 실비교" : "Against home prices"}</h2><span>${ko ? `${hName} 기준 · 7개 고정 품목` : `7 fixed items vs ${hName}`}</span></div>
+        <div class="secthead"><h2>${ko ? `${hName}과 비교` : `vs ${hName}`}</h2><span>${ko ? "7개 고정 품목" : "7 fixed items"}</span></div>
         <div class="cmp-rows">${cmpRows || `<p class="cmp-empty">${ko ? "비교 데이터가 없습니다" : "No comparison data"}</p>`}</div>
         <p class="cmp-note">${ko ? "일반 상권·비성수기 중위 기준. 관광지·성수기에는 차이가 더 커질 수 있습니다. 공산품은 환율·브랜드 정책에 따라 다릅니다." : "Median of ordinary districts, off-peak. Tourist areas and peak season can differ more. Goods vary with FX and brand pricing."}</p>
       </section>`;
@@ -2370,7 +2392,7 @@
           <div class="langsw set-lang"><button data-triplang="ko" class="${state.lang === "ko" ? "on" : ""}">KO</button><button data-triplang="en" class="${state.lang === "en" ? "on" : ""}">EN</button></div></div>
         <button type="button" class="set-row" id="tripSettings"><span class="set-ico"><svg><use href="#i-gear"/></svg></span><span class="set-txt"><b>${ko ? "설정 더 보기" : "More settings"}</b><em>${ko ? "오프라인 저장 · 기준 통화" : "Offline saving, base currency"}</em></span><svg class="set-chev"><use href="#i-chev"/></svg></button>
       </section>
-      <p class="set-note">${ko ? `LocalVible v9 · 데이터 기준 ${updatedTxt()} · 설정은 이 기기에만 저장됩니다.` : `LocalVible v9 · data ${updatedTxt()} · settings stay on this device.`}</p>`;
+      <p class="set-note">${ko ? `LocalVible v${VER} · 데이터 기준 ${updatedTxt()} · 설정은 이 기기에만 저장됩니다.` : `LocalVible v${VER} · data ${updatedTxt()} · settings stay on this device.`}</p>`;
     const tc = $("#tripCheck"); if (tc) tc.onclick = () => openChecklist(slug);
     const tm = $("#tripComm"); if (tm) tm.onclick = () => openCommunity(state.city || "all");
     const tsv = $("#tripSaved"); if (tsv) tsv.onclick = openOffline;
@@ -3296,6 +3318,7 @@
   }
 
   let judgeCtx = null;   // the item sheet the counter-offer button belongs to
+  let judgeQuick = false; // the quick-judge sheet: no haggle ladder, no item chrome
   // v8.0: the verdict reads the whole price ladder (fair low → fair high → the yellow
   // line stored as `cau` → the red line `rip`), and an ask far under the fair low is
   // flagged too — that is usually a bait price that gets topped up later.
@@ -3313,7 +3336,27 @@
     return "rip";
   }
 
+  // Three numbers, one job each: the fair range (reference), the verdict on what
+  // you were quoted (judgement), and the single number to say back (counter-offer).
+  // The gauge keeps the shape without repeating the amounts, and the haggle ladder
+  // sits behind a closed <details> so a phone screen is not five prices at once.
+  function judgeHTML(it, city) {
+    const sym = city.sym, cur = city.cur;
+    return `<div class="judge">
+        <div class="judge-label"><span>${t("fairRange")}</span><b>${esc(range(it, city))} <em>${esc(homeRange(it, cur))}</em></b></div>
+        <label class="judge-in"><span>${sym}</span><input id="jIn" type="text" inputmode="decimal" autocomplete="off" placeholder="0"><em>${cur}</em></label>
+        <div class="judge-home" id="jHome"></div>
+        <div class="gauge" id="gauge">
+          <div class="g-track"><i class="z-fair"></i><i class="z-nego"></i><i class="z-rip"></i><b class="g-mark" id="gMark"></b></div>
+          <div class="g-labels"><span class="gl-fair">${t("fair")}</span><span class="gl-rip">${t("ripShort")}</span></div>
+        </div>
+        <div class="verdict" id="verdict"><span class="v-chip">—</span><span class="v-main">${t("verdictIdle")}</span><span class="v-sub"></span></div>
+        <div class="offer-slot" id="offerSlot"></div>
+      </div>`;
+  }
+
   function openItem(city, it) {
+    judgeQuick = false;
     const lg = state.lang, sym = city.sym, cur = city.cur;
     const FALLBACK_PH = { taxi: "meter", fruit: "howmuch", dining: "howmuch", mart: "howmuch", gift: "cheap", ticket: "howmuch" };
     const fallbackId = (it.c === "taxi" && /페리|보트|boat|ferry|버스|bus|지하철|메트로|metro|기차|train|철도|rail|셔틀|shuttle/i.test(it.n[0] + it.n[1]))
@@ -3333,22 +3376,11 @@
       <div class="sheet-head">
         <div class="sh-txt"><h2 id="sheetTitle">${esc(L(it.n))}</h2><p>${esc(catLabel(it.c))}${it.vl ? " · " + esc(venueLabel(it.vl)) : ""} · ${esc(L(it.s))}</p></div>
       </div>
-      ${(!it.fixed && (it.ng || it.c === "taxi")) ? `<div class="judge">
-        <div class="judge-label"><span>${t("fairRange")}</span><b>${esc(range(it, city))} <em>${esc(homeRange(it, cur))}</em></b></div>
-        <label class="judge-in"><span>${sym}</span><input id="jIn" type="text" inputmode="decimal" autocomplete="off" placeholder="0"><em>${cur}</em></label>
-        <div class="judge-home" id="jHome"></div>
-        <div class="gauge" id="gauge">
-          <div class="g-track"><i class="z-fair"></i><i class="z-nego"></i><i class="z-rip"></i><b class="g-mark" id="gMark"></b></div>
-          <div class="g-labels"><span>0</span><span class="gl-fair">${t("fair")} ${esc(money(it.f[1], sym, cur))}</span><span class="gl-rip">${t("ripShort")} ${esc(money(Number(it.cau) || it.rip, sym, cur))}</span></div>
-        </div>
-        <div class="verdict" id="verdict"><span class="v-chip">—</span><span class="v-main">${t("verdictIdle")}</span><span class="v-sub"></span></div>
-        <div class="offer-slot" id="offerSlot"></div>
-      </div>` : `<div class="fixed-price">
+      ${(!it.fixed && (it.ng || it.c === "taxi")) ? judgeHTML(it, city) : `<div class="fixed-price">
         <div class="fp-head"><span class="fp-badge">${t("fixedBadge")}</span><span>${it.vl ? esc(venueLabel(it.vl)) : esc(catLabel(it.c))}</span></div>
         <div class="fp-value"><span>${t("fairRange")}</span><b>${esc(range(it, city))}</b><em>${esc(homeRange(it, cur))}</em></div>
         <p class="fp-note">${t("fixedNote")}</p>
       </div>`}
-      ${it.c === "taxi" ? taxiCompare(it, city) : ""}
       <div class="say">
         <div class="say-head"><h3>${t("sayIt")}</h3><button class="say-more" id="sayShow">${esc(t("showJump"))} →</button></div>
         ${phrases.slice(0, 2).map((p, idx) => `<button class="phrase" data-show="${idx}" aria-label="${esc(lg === "ko" ? p.ko : p.en)}">
@@ -3359,7 +3391,7 @@
         </button>`).join("")}
         ${city.phr_note ? `<p class="say-note">${esc(city.phr_note[lg === "ko" ? 0 : 1])}</p>` : ""}
       </div>
-      ${it.note && it.c !== "taxi" ? `<div class="warnline"><b>${t("ripShort")}</b> ${esc(L(it.note))}</div>` : ""}
+      ${it.note ? `<div class="warnline"><b>${t("ripShort")}</b> ${esc(L(it.note))}</div>` : ""}
       ${it.wt ? `<div class="buybox"><span class="bb-ico"><svg><use href="#${it.c === "taxi" ? "i-train" : "i-bag"}"/></svg></span><div><b>${esc(it.c === "taxi" ? t("howRide") : t("whereBuy"))}</b><p>${esc(L(it.wt))}</p></div></div>` : ""}
       ${tipTxt(it) ? `<div class="tipbox"><span class="tip-ico"><svg><use href="#i-star"/></svg></span><div><b>${t("tip")}</b><p>${esc(tipTxt(it))}</p></div></div>` : ""}
       ${affFor(city, it)}
@@ -3444,17 +3476,19 @@
     // offer above the fair top, "normal at this price" would be a lie
     const fairTop = Number(it.f[1]) || 0;
     const subTxt = (v) => (fairTop && v > fairTop + 0.001)
-      ? (state.lang === "ko" ? `정상 상한 ${money(fairTop, city.sym, city.cur)}보다 높음`
-        : `Above the fair top of ${money(fairTop, city.sym, city.cur)}`)
+      ? (state.lang === "ko" ? "정상 상한보다 높아요" : "Above the fair top")
       : t("offerSub");
+    // The editor is behind one link: the first thing on screen is the number and the
+    // button that shows it, not a second input that repeats the same amount.
     slot.innerHTML = `<div class="offer-card">
       <div class="oc-head"><span>${esc(t("offerTitle"))}</span><b id="offerCurAmt">${esc(money(amt, city.sym, city.cur))}</b><em id="offerHomeAmt">${esc(homeTxt(amt))}</em></div>
       <div class="oc-sub" id="offerSub">${esc(subTxt(amt))}</div>
-      <div class="offer-edit">
+      <button class="offer-btn" id="offerMainBtn" data-offer="${amt}"><span>${esc(t("offerBtn")(money(amt, city.sym, city.cur)))}</span></button>
+      <div class="offer-edit" id="offerEdit" hidden>
         <input id="offerCustomAmt" type="text" inputmode="decimal" value="${esc(String(amt))}" aria-label="${esc(t("offerTitle"))}">
         <button type="button" id="offerApplyBtn">${esc(editLbl)}</button>
       </div>
-      <button class="offer-btn" id="offerMainBtn" data-offer="${amt}"><span>${esc(t("offerBtn")(money(amt, city.sym, city.cur)))}</span></button>
+      <button type="button" class="offer-edit-toggle" id="offerEditToggle">${esc(editLbl)}</button>
     </div>`;
     const apply = () => {
       const raw = numVal($("#offerCustomAmt").value);
@@ -3472,6 +3506,12 @@
     };
     const ap = $("#offerApplyBtn"); if (ap) ap.onclick = apply;
     const ci = $("#offerCustomAmt"); if (ci) ci.addEventListener("change", apply);
+    const tog = $("#offerEditToggle");
+    if (tog) tog.onclick = () => {
+      const box = $("#offerEdit"); if (!box) return;
+      box.hidden = false; tog.hidden = true;
+      const inp = $("#offerCustomAmt"); if (inp) { inp.focus(); inp.select(); }
+    };
   }
 
   function updateJudge(it, city) {
@@ -3496,23 +3536,94 @@
       vd.querySelector(".v-main").textContent = state.lang === "ko" ? "정상 하한보다 많이 낮아요" : "Well below the fair range";
       vd.querySelector(".v-sub").textContent = state.lang === "ko" ? `정상 범위 ${range(it, city)} 확인` : `Fair range ${range(it, city)}`;
     } else {
-      const targetAmt = offerTargetFor(it, city.cur);
-      const targetTxt = money(targetAmt, city.sym, city.cur);
       const map = {
         fair: [t("fair"), "🟢", t("payFair"), ""],
-        nego: [t("negotiable"), "🟡", t("payNego"), targetTxt],
-        rip: [t("rip"), "🔴", t("payRip"), targetTxt],
+        nego: [t("negotiable"), "🟡", t("payNego"), state.lang === "ko" ? "아래 추천가부터 다시 부르세요" : "Open again at the counter price below"],
+        rip: [t("rip"), "🔴", t("payRip"), state.lang === "ko" ? "아래 가격을 보여주세요" : "Show the price below"],
       };
       const m = map[kind];
       vd.querySelector(".v-chip").textContent = m[0];
       vd.querySelector(".v-main").textContent = m[2];
-      const gap = kind === "fair" ? 0 : Math.max(0, v - targetAmt);
-      vd.querySelector(".v-sub").textContent = kind === "fair" ? "" : (state.lang === "ko"
-        ? (kind === "nego" ? `제안 목표 ${targetTxt} · ${money(gap, city.sym, city.cur)} 조정` : `제안 목표 ${targetTxt} · ${money(gap, city.sym, city.cur)} 초과`)
-        : (kind === "nego" ? `Target ${targetTxt} · ${money(gap, city.sym, city.cur)} to trim` : `Target ${targetTxt} · ${money(gap, city.sym, city.cur)} over`));
+      vd.querySelector(".v-sub").textContent = m[3] || "";
     }
     renderOfferSlot(it, city, kind);
     syncHaggleLadder(it, city, isFinite(v) && v > 0 ? v : 0);
+  }
+
+  /* ---------- quick judge: the home first screen's "price in, verdict out" ----------
+     The old road to a verdict was home → city → prices → item → type (4 screens).
+     This sheet takes the city as a select and the city's five most likely items as
+     rows, so one tap from home opens the amount field and the same verdict engine. */
+  function quickItems(pack) {
+    const out = [], seen = new Set();
+    const add = (it) => {
+      if (it && it.id && !seen.has(it.id) && !it.fixed) { seen.add(it.id); out.push(it); }
+    };
+    pack.items.filter(i => i.top).sort((a, b) => a.top - b.top).slice(0, 3).forEach(add);
+    ["-meal", "-short2", "-meter5", "-app5"].forEach(suf => {
+      if (out.length >= 5) return;
+      add(pack.items.find(i => i.id.endsWith(suf)));
+    });
+    return out.slice(0, 5);
+  }
+  async function openQuickJudge(slug) {
+    const ko = state.lang === "ko";
+    const list = state.list || [];
+    const first = slug || state.city || S.prefs().lastCity || "bangkok";
+    const city0 = list.find(c => c.slug === first) || list[0];
+    if (!city0) return;
+    const body = $("#sheetBody");
+    body.innerHTML = `
+      <div class="sheet-head"><span class="sh-ico" style="--ac:var(--brand)"><svg><use href="#i-tag"/></svg></span>
+        <div class="sh-txt"><h2 id="sheetTitle">${ko ? "가격 넣고 3초 판정" : "Price in, verdict out"}</h2><p>${ko ? "부른 값이 정상인지 바로 확인" : "Check a quoted price in one screen"}</p></div>
+        <button class="iconbtn" data-close aria-label="${ko ? "닫기" : "Close"}"><svg><use href="#i-close"/></svg></button></div>
+      <div class="qj-body">
+        <div class="qj-left">
+          <label class="qj-city"><span>${ko ? "도시" : "City"}</span><select id="qjCity">${list.map(c => `<option value="${esc(c.slug)}"${c.slug === city0.slug ? " selected" : ""}>${esc(L(c.name))}</option>`).join("")}</select></label>
+          <div class="qj-list" id="qjItems"></div>
+        </div>
+        <div class="qj-right" id="qjJudge"></div>
+      </div>
+      <button type="button" class="qj-more" id="qjMore">${ko ? "이 품목 자세히 · 쇼카드" : "Full item and show card"}<svg><use href="#i-chev"/></svg></button>`;
+    openSheet();
+    judgeQuick = true;
+    body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+
+    const paintJudge = (pack, it) => {
+      const box = $("#qjJudge"); if (!box || !it) return;
+      box.innerHTML = judgeHTML(it, pack);
+      judgeCtx = { city: pack, it };
+      const input = $("#jIn");
+      if (input) input.addEventListener("input", () => updateJudge(it, pack));
+      updateJudge(it, pack);
+      const more = $("#qjMore");
+      if (more) more.onclick = () => openItem(pack, it);
+    };
+    const load = async (s) => {
+      const items = $("#qjItems"), judgeBox = $("#qjJudge");
+      if (!items || !judgeBox) return;
+      items.innerHTML = `<p class="qj-load">${ko ? "불러오는 중…" : "Loading…"}</p>`;
+      judgeBox.innerHTML = "";
+      let pack;
+      try { pack = await loadCity(s); } catch (e) { items.innerHTML = `<p class="qj-load">${ko ? "이 도시 데이터를 불러오지 못했어요" : "Could not load this city"}</p>`; return; }
+      const rows = quickItems(pack);
+      if (!rows.length) { items.innerHTML = `<p class="qj-load">${ko ? "판정할 품목이 없어요" : "No items to judge"}</p>`; return; }
+      items.innerHTML = rows.map(it => `<button type="button" class="qj-row" data-qj="${esc(it.id)}"><span class="qj-n">${esc(L(it.n))}</span><span class="qj-r">${esc(range(it, pack))}</span></button>`).join("");
+      const pick = (id) => {
+        const it = rows.find(r => r.id === id) || rows[0];
+        items.querySelectorAll("[data-qj]").forEach(b => b.classList.toggle("on", b.dataset.qj === it.id));
+        paintJudge(pack, it);
+        const inp = $("#jIn"); if (inp) inp.focus({ preventScroll: true });
+      };
+      items.querySelectorAll("[data-qj]").forEach(b => b.onclick = () => pick(b.dataset.qj));
+      pick(rows[0].id);
+    };
+    const sel = $("#qjCity");
+    if (sel) sel.onchange = () => load(sel.value);
+    await load(city0.slug);
+    // the sheet is only useful once the amount field has the cursor
+    const inp = $("#jIn");
+    if (inp) setTimeout(() => { try { inp.focus({ preventScroll: true }); } catch (e) { } }, 320);
   }
 
   function affFor(city, it) {
@@ -3911,16 +4022,6 @@
     $("#showCard").hidden = false;
     document.body.classList.add("locked");
   }
-  function taxiCompare(it, city) {
-    if (it.fixed || (it.f[0] === it.f[1] && !it.note)) return "";
-    let tout = it.note ? L(it.note) : money(it.rip, city.sym, city.cur) + "+";
-    if (/^[0-9]/.test(tout)) tout = city.sym + tout;
-    return `<div class="cmp">
-      <div class="cmp-col good"><span>${state.lang === "ko" ? "공식 앱·미터" : "App / meter"}</span><b>${esc(range(it, city))}</b><em>${state.lang === "ko" ? "이 안이면 정상" : "Normal range"}</em></div>
-      <div class="cmp-vs">VS</div>
-      <div class="cmp-col bad"><span>${state.lang === "ko" ? "호객·정액 요구" : "Tout / flat quote"}</span><b>${esc(tout)}</b><em>${state.lang === "ko" ? "이 값이면 거절" : "Walk away"}</em></div>
-    </div>`;
-  }
   $("#showClose").onclick = () => closeShowCard();
   // the counter-offer card under the verdict, and the DCC card button, both open the
   // same full-screen show card — one tap from a number to something to hold up.
@@ -4225,18 +4326,21 @@
     if (!it || it.fixed || it.ng === 0) return "";
     const steps = buildHaggleLadder(it, city, quoted);
     const ko = state.lang === "ko";
-    return `<div class="haggle-ladder">
-      <div class="hl-title">${ko ? "3단계 협상 사다리 · 누르면 쇼카드" : "3-step ladder · tap for the card"}</div>
+    // Closed by default: the ladder is three more amounts, so it waits until the
+    // traveller asks for the whole negotiation.
+    return `<details class="haggle-ladder">
+      <summary class="hl-title"><span>${ko ? "3단계 협상 사다리" : "3-step haggle ladder"}</span><span class="hl-open"><i class="hl-o">${ko ? "펼치기" : "open"}</i><i class="hl-c">${ko ? "접기" : "close"}</i><svg class="hl-chev"><use href="#i-chev"/></svg></span></summary>
       ${steps.map(s => `<button type="button" class="show-row hl-step" data-ladder-amt="${s.amt}">
         <span class="hl-n">${s.n}</span>
         <span class="hl-txt"><b>${esc(s.tag)} · ${esc(money(s.amt, city.sym, city.cur))}</b><em>${esc(s.desc)}</em></span>
         <span class="hl-cta">${ko ? "카드" : "Card"}</span>
       </button>`).join("")}
-    </div>`;
+    </details>`;
   }
   function syncHaggleLadder(it, city, quoted) {
     const slot = $("#offerSlot"); if (!slot) return;
     const old = slot.querySelector(".haggle-ladder"); if (old) old.remove();
+    if (judgeQuick) return;
     if (!(quoted > 0) || verdictOf(it, quoted) === "fair") return;
     const html = renderHaggleLadder(it, city, quoted);
     if (!html) return;
@@ -4501,7 +4605,7 @@
           <div class="langsw set-lang"><button data-setlang="ko">KO</button><button data-setlang="en">EN</button></div>
         </div>
       </div>
-      <p class="set-note">${ko ? "LocalVible v8.2 · 데이터 기준 2026-12-01 · 설정은 이 기기에만 저장됩니다." : "LocalVible v8.2 · data as of 2026-12-01 · settings stay on this device."}</p>`;
+      <p class="set-note">${ko ? `LocalVible v${VER} · 데이터 기준 ${updatedTxt()} · 설정은 이 기기에만 저장됩니다.` : `LocalVible v${VER} · data ${updatedTxt()} · settings stay on this device.`}</p>`;
     openSheet();
     body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
     const tgl = $("#setDark");
@@ -4658,7 +4762,7 @@
       <div class="sheet-head"><span class="sh-ico" style="--ac:var(--brand)"><svg><use href="#i-chat"/></svg></span>
         <div class="sh-txt"><h2 id="sheetTitle">${ko ? "커뮤니티" : "Community"}</h2><p>${ko ? "도시별 물가 제보 · 꿀팁 · 주의사항" : "Price reports, tips and warnings by city"}</p></div>
         <button class="iconbtn" data-close aria-label="${ko ? "닫기" : "Close"}"><svg><use href="#i-close"/></svg></button></div>
-      <p class="comm-mode">${ko ? "현재 기기 저장 모드 — 서버 연동 전입니다. 내가 쓴 글은 이 기기에만 남습니다." : "Device-only mode — not synced to a server yet. Your posts stay on this device."}</p>
+      <p class="comm-mode">${ko ? "내가 쓴 글은 이 기기에만 저장돼요. 다른 기기에서는 보이지 않습니다." : "Your posts are saved on this device only — they won’t show up on another phone."}</p>
       <div class="comm-filters">
         <select id="commCity" aria-label="${ko ? "도시" : "City"}">
           <option value="all"${state.commCity === "all" ? " selected" : ""}>${ko ? "모든 도시" : "All cities"}</option>
@@ -4843,7 +4947,7 @@
     else document.body.classList.remove("locked", "sheet-open");
   }
   function openSheet() { $("#sheetWrap").hidden = false; document.body.classList.add("locked", "sheet-open"); $("#sheet").scrollTop = 0; bindSheetDelegate(null); }
-  function closeSheet() { $("#sheetWrap").hidden = true; judgeCtx = null; document.body.classList.remove("locked", "sheet-open"); }
+  function closeSheet() { $("#sheetWrap").hidden = true; judgeCtx = null; judgeQuick = false; document.body.classList.remove("locked", "sheet-open"); }
   $$("#sheetWrap [data-close]").forEach(b => b.onclick = closeSheet);
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") resetOverlays(); });
   $("#showCard").addEventListener("click", (e) => { if (e.target.id === "showCard") closeShowCard(); });
