@@ -7,7 +7,7 @@
   // One version string for every place the app shows its own version. It used to
   // drift (settings said v8.2, my trip said v9), so the settings sheet and the trip
   // summary now read this one constant.
-  const VER = "10.7";
+  const VER = "11.0";
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -315,7 +315,8 @@
     collapsed: {}, region: "all", mapOpen: false, scamAll: false, guideTab: "prep",
     scene: "all", sub: "all", warnOpen: false,
     chkCountry: null, commCity: null, commCat: "all", finger: null,
-    view: "home", tier: "mid", priceTab: "budget", chapter: "arrive", calcPeople: 1, calcDays: 3, calcTier: "mid", toolCity: null,
+    view: "home", tier: "mid", priceTab: "budget", chapter: "arrive", spotAreas: [], spotKinds: [], spotZones: false, calcPeople: 1, calcDays: 3, calcTier: "mid", toolCity: null,
+    splitPeople: 2, splitPct: 0, splitAmt: "",
   };
   const homeC = () => M.homeCountries.find(h => h.code === state.home) || M.homeCountries[0];
   const rate = (cur) => state.rates[cur] || FALLBACK_FX[cur] || 1;
@@ -1798,6 +1799,31 @@
     const px = z.r / mPerPx(z.lat, zoom);
     return Math.round(Math.min(120, Math.max(22, px)));
   }
+  /* ---------- shape styles: a street is a line, a block is a filled edge ---------- */
+  function hoodShapeStyle(h, part, phase) {
+    const dark = document.documentElement.getAttribute("data-theme") === "dark";
+    const c = dark ? h.col[1] : h.col[0];
+    const lineO = phase === "active" ? (dark ? .95 : .9) : phase === "faint" ? (dark ? .5 : .34) : 0;
+    const fillO = phase === "active" ? (dark ? .26 : .18) : phase === "faint" ? (dark ? .08 : .05) : 0;
+    if (part === "poly") return { color: c, weight: 2.2, opacity: lineO, fillColor: c, fillOpacity: fillO, lineJoin: "round" };
+    if (part === "casing") return { color: dark ? "#1B1917" : "#FFFFFF", weight: 11, opacity: lineO ? (dark ? .55 : .8) : 0, lineCap: "round", lineJoin: "round" };
+    return { color: c, weight: 5.5, opacity: lineO, lineCap: "round", lineJoin: "round" };
+  }
+  function zoneShapeStyle(part, phase) {
+    const dark = document.documentElement.getAttribute("data-theme") === "dark";
+    const line = dark ? "#FCA5A5" : ZONE_RED;
+    const lineO = phase === "active" ? 1 : phase === "off" ? 0 : phase === "faint" ? (dark ? .55 : .4) : (dark ? .92 : .78);
+    const fillO = phase === "active" ? (dark ? .3 : .18) : phase === "off" ? 0 : phase === "faint" ? (dark ? .1 : .06) : (dark ? .22 : .13);
+    if (part === "poly") return { color: line, weight: phase === "active" ? 2.6 : 2, opacity: lineO, dashArray: "6 5", fillColor: line, fillOpacity: fillO, lineJoin: "round" };
+    if (part === "casing") return { color: dark ? "#1B1917" : "#FFFFFF", weight: 8, opacity: lineO ? (dark ? .5 : .75) : 0, dashArray: "6 5", lineCap: "round" };
+    return { color: line, weight: 3, opacity: lineO, dashArray: "6 5", lineCap: "round" };
+  }
+  function spotShapeStyle(s, part) {
+    const c = shapeColor(s.k);
+    if (part === "poly") return { color: c, weight: 2.4, opacity: .92, fillColor: c, fillOpacity: .16, lineJoin: "round" };
+    if (part === "casing") return { color: "#FFFFFF", weight: 10, opacity: .85, lineCap: "round", lineJoin: "round" };
+    return { color: c, weight: 5, opacity: .95, lineCap: "round", lineJoin: "round" };
+  }
   const gmapsUrl = (q) => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
   // The original name, next to the Korean one: "왓포" alone reads empty to a
   // traveller standing at the gate, where every sign says Wat Pho / วัดโพธิ์.
@@ -1817,38 +1843,394 @@
     if (s.fee > 0) return (ko ? "입장 " : "entry ") + money(s.fee, meta.sym, meta.cur);
     return ko ? "무료" : "free";
   }
+  function spotThumb(s) {
+    if (!s.img) return `<span class="spot-ico" style="--c:${(SPOT_KIND[s.k] || SPOT_KIND.sight)[2]}"><svg><use href="#${(SPOT_KIND[s.k] || SPOT_KIND.sight)[3]}"/></svg></span>`;
+    return `<span class="spot-th"><img src="${esc(s.img)}" alt="" width="64" height="64" loading="lazy" decoding="async"></span>`;
+  }
   function spotRow(s, meta, ko) {
     const k = SPOT_KIND[s.k] || SPOT_KIND.sight;
-    return `<button type="button" class="spot-row" data-spot="${esc(s.id)}">
-      <span class="spot-ico" style="--c:${k[2]}"><svg><use href="#${k[3]}"/></svg></span>
+    return `<button type="button" class="spot-row${s.img ? " has-th" : ""}" data-spot="${esc(s.id)}">
+      ${spotThumb(s)}
       <span class="spot-t"><b>${esc(L(s.n))}</b>${spotOrig(s) ? `<span class="spot-orig">${esc(spotOrig(s))}</span>` : ""}<em>${esc(ko ? k[0] : k[1])} · ${esc(spotPrice(s, meta, ko))}</em>
         <span class="spot-n">${esc(spotWhy(s) || (ko ? s.note[0] : (s.note[1] || s.note[0])))}</span></span>
       <svg class="spot-chev"><use href="#i-chev"/></svg>
     </button>`;
   }
-  function openSpotCard(meta, s) {
+  /* Photo credit for the CC images: author + licence, linked to the Commons page. */
+  function spotCredit(s, ko) {
+    if (!s.img || !s.img_c) return "";
+    const [author, lic, page] = s.img_c;
+    const who = author ? esc(author) : (ko ? "위키미디어 기여자" : "Wikimedia contributor");
+    const l = lic ? esc(lic) : "CC";
+    const txt = `${ko ? "사진" : "Photo"} ${who} · ${l}`;
+    return page ? `<a class="spot-credit" href="${esc(page)}" target="_blank" rel="noopener noreferrer">${txt}</a>` : `<span class="spot-credit">${txt}</span>`;
+  }
+  /* ---------- order show card: dish, portions, and the asks that travel ----------
+     A menu is the one thing a spot file cannot always know. When `s.menu` is there
+     it wins; otherwise the city's own dishes stand in, priced from the city pack's
+     dining rows (no invented numbers), and the asks come from the country phrase
+     book the app already ships (data/meta.json → order), topped up with the few
+     words that book does not carry (맵게, 땅콩, 덜 달게). */
+  const ORDER_LANG_BY_COUNTRY = {
+    thailand: "th", vietnam: "vi", japan: "ja", taiwan: "zh", france: "fr",
+    "united-kingdom": "en", singapore: "en", indonesia: "id", italy: "it",
+    "south-korea": "ko", spain: "es", portugal: "pt", czechia: "cs", hungary: "hu",
+    turkiye: "tr", uae: "ar", morocco: "fr", egypt: "ar", india: "hi",
+    mexico: "es", netherlands: "nl", "united-states": "en",
+  };
+  const ORDER_OPTS = {
+    th: {
+      hot: ["เผ็ดมากครับ/ค่ะ", "phèt mâak khráp/khâ"],
+      coriander: ["ไม่ใส่ผักชีครับ/ค่ะ", "mâi sài phàk-chii khráp/khâ"],
+      peanut: ["ไม่ใส่ถั่วครับ/ค่ะ", "mâi sài thùa khráp/khâ"],
+      sweet: ["หวานน้อยครับ/ค่ะ", "wǎan nói khráp/khâ"],
+      ice: ["น้ำแข็งน้อยครับ/ค่ะ", "nám-khæ̌ng nói khráp/khâ"],
+      takeaway: ["ใส่กล่องกลับบ้านครับ/ค่ะ", "sài klɔ̀ng klàp bâan khráp/khâ"],
+    },
+    vi: {
+      hot: ["Cay nhiều ạ", "kai nhieu a"],
+      coriander: ["Không rau mùi ạ", "khong rau mui a"],
+      peanut: ["Không đậu phộng ạ", "khong dau phong a"],
+      sweet: ["Ít đường ạ", "it duong a"],
+      ice: ["Ít đá ạ", "it da a"],
+      takeaway: ["Cho mình mang về ạ", "cho minh mang ve a"],
+    },
+    ja: {
+      hot: ["辛めでお願いします", "karame de onegaishimasu"],
+      coriander: ["パクチー抜きでお願いします", "pakuchī nuki de onegaishimasu"],
+      peanut: ["ピーナッツ抜きでお願いします", "pīnattsu nuki de onegaishimasu"],
+      sweet: ["甘さ控えめでお願いします", "amasa hikaeme de onegaishimasu"],
+      ice: ["氷少なめでお願いします", "kōri sukuname de onegaishimasu"],
+      takeaway: ["お持ち帰りでお願いします", "omochikaeri de onegaishimasu"],
+    },
+    zh: {
+      hot: ["大辣，謝謝", "dà là, xièxie"],
+      coriander: ["不要香菜，謝謝", "bùyào xiāngcài, xièxie"],
+      peanut: ["不要花生，謝謝", "bùyào huāshēng, xièxie"],
+      sweet: ["少糖，謝謝", "shǎo táng, xièxie"],
+      ice: ["少冰，謝謝", "shǎo bīng, xièxie"],
+      takeaway: ["打包，謝謝", "dǎbāo, xièxie"],
+    },
+    fr: {
+      hot: ["Bien épicé, s'il vous plaît", ""],
+      coriander: ["Sans coriandre, s'il vous plaît", ""],
+      peanut: ["Sans cacahuètes, s'il vous plaît", ""],
+      sweet: ["Moins sucré, s'il vous plaît", ""],
+      ice: ["Sans glaçons, s'il vous plaît", ""],
+      takeaway: ["À emporter, s'il vous plaît", ""],
+    },
+    en: {
+      hot: ["Extra spicy, please", ""],
+      coriander: ["No coriander, please", ""],
+      peanut: ["No peanuts, please", ""],
+      sweet: ["Less sweet, please", ""],
+      ice: ["Less ice, please", ""],
+      takeaway: ["Takeaway, please", ""],
+    },
+    id: {
+      hot: ["Pedas, ya", ""],
+      coriander: ["Tanpa daun ketumbar, ya", ""],
+      peanut: ["Tanpa kacang, ya", ""],
+      sweet: ["Kurang manis, ya", ""],
+      ice: ["Es sedikit, ya", ""],
+      takeaway: ["Bungkus, ya", ""],
+    },
+    it: {
+      hot: ["Molto piccante, per favore", ""],
+      coriander: ["Senza coriandolo, per favore", ""],
+      peanut: ["Senza arachidi, per favore", ""],
+      sweet: ["Meno dolce, per favore", ""],
+      ice: ["Poco ghiaccio, per favore", ""],
+      takeaway: ["Da asporto, per favore", ""],
+    },
+  };
+  const ORDER_DISHES = {
+    bangkok: [
+      { ko: "팟타이", en: "Pad Thai", local: "ผัดไทย", rom: "phàt thai", key: "팟타이" },
+      { ko: "똠얌꿍", en: "Tom yum goong", local: "ต้มยำกุ้ง", rom: "dtôm yam gûng", key: "똠얌꿍" },
+      { ko: "카오팟", en: "Khao pad", local: "ข้าวผัด", rom: "khâao phàt", key: "카오팟" },
+      { ko: "쏨땀", en: "Som tam", local: "ส้มตำ", rom: "sôm dtam", key: "쏨땀" },
+      { ko: "팟씨유", en: "Pad see ew", local: "ผัดซีอิ๊ว", rom: "phàt sii-íu", key: "팟씨유" },
+    ],
+    "da-nang": [
+      { ko: "포보", en: "Pho bo", local: "Phở bò", rom: "", key: "포보" },
+      { ko: "반미", en: "Banh mi", local: "Bánh mì", rom: "", key: "반미" },
+      { ko: "까오러우", en: "Cao lau", local: "Cao lầu", rom: "", key: "까오러우" },
+      { ko: "분짜", en: "Bun cha", local: "Bún chả", rom: "", key: "분짜" },
+      { ko: "분보후에", en: "Bun bo hue", local: "Bún bò Huế", rom: "", key: "분보" },
+    ],
+    tokyo: [
+      { ko: "라멘", en: "Ramen", local: "ラーメン", rom: "rāmen", key: "라멘" },
+      { ko: "스시", en: "Sushi", local: "寿司", rom: "sushi", key: "스시" },
+      { ko: "야키토리", en: "Yakitori", local: "焼き鳥", rom: "yakitori", key: "야키토리" },
+      { ko: "소바", en: "Soba", local: "そば", rom: "soba", key: "소바" },
+      { ko: "우동", en: "Udon", local: "うどん", rom: "udon", key: "우동" },
+    ],
+    osaka: [
+      { ko: "타코야키", en: "Takoyaki", local: "たこ焼き", rom: "takoyaki", key: "타코야키" },
+      { ko: "오코노미야키", en: "Okonomiyaki", local: "お好み焼き", rom: "okonomiyaki", key: "오코노미야키" },
+      { ko: "쿠시카츠", en: "Kushikatsu", local: "串カツ", rom: "kushikatsu", key: "쿠시카츠" },
+      { ko: "우동", en: "Udon", local: "うどん", rom: "udon", key: "우동" },
+      { ko: "라멘", en: "Ramen", local: "ラーメン", rom: "rāmen", key: "라멘" },
+    ],
+    taipei: [
+      { ko: "우육면", en: "Beef noodle soup", local: "牛肉麵", rom: "niúròu miàn", key: "우육면" },
+      { ko: "루러우판", en: "Lu rou fan", local: "滷肉飯", rom: "lǔ ròu fàn", key: "루러우판" },
+      { ko: "샤오롱바오", en: "Xiaolongbao", local: "小籠包", rom: "xiǎolóngbāo", key: "샤오롱바오" },
+    ],
+    paris: [
+      { ko: "스테이크 프리트", en: "Steak frites", local: "Steak frites", rom: "", key: "스테이크 프리트" },
+      { ko: "프렌치 어니언 수프", en: "French onion soup", local: "Soupe à l'oignon", rom: "", key: "프렌치 어니언" },
+      { ko: "크렘 브륄레", en: "Crème brûlée", local: "Crème brûlée", rom: "", key: "크렘 브륄레" },
+    ],
+    london: [
+      { ko: "피시앤칩스", en: "Fish and chips", local: "Fish and chips", rom: "", key: "피시앤칩스" },
+      { ko: "선데이 로스트", en: "Sunday roast", local: "Sunday roast", rom: "", key: "선데이 로스트" },
+      { ko: "풀 잉글리시", en: "Full English breakfast", local: "Full English breakfast", rom: "", key: "풀 잉글리시" },
+      { ko: "스테이크 파이", en: "Steak pie", local: "Steak pie", rom: "", key: "스테이크 파이" },
+    ],
+    singapore: [
+      { ko: "락사", en: "Laksa", local: "Laksa", rom: "", key: "락사" },
+      { ko: "치킨라이스", en: "Chicken rice", local: "Chicken rice", rom: "", key: "치킨라이스" },
+      { ko: "칠리크랩", en: "Chili crab", local: "Chili crab", rom: "", key: "칠리크랩" },
+    ],
+    bali: [
+      { ko: "나시고렝", en: "Nasi goreng", local: "Nasi goreng", rom: "", key: "나시고렝" },
+      { ko: "미고렝", en: "Mie goreng", local: "Mie goreng", rom: "", key: "미고렝" },
+      { ko: "바비굴링", en: "Babi guling", local: "Babi guling", rom: "", key: "바비굴링" },
+      { ko: "사테 릴리트", en: "Sate lilit", local: "Sate lilit", rom: "", key: "사테 릴리트" },
+    ],
+    rome: [
+      { ko: "카르보나라", en: "Carbonara", local: "Carbonara", rom: "", key: "카르보나라" },
+      { ko: "카치오 에 페페", en: "Cacio e pepe", local: "Cacio e pepe", rom: "", key: "카치오" },
+      { ko: "피자 마르게리타", en: "Pizza margherita", local: "Pizza margherita", rom: "", key: "마르게리타" },
+      { ko: "수플리", en: "Supplì", local: "Supplì", rom: "", key: "수플리" },
+    ],
+  };
+  const ORDER_QTY = {
+    th: (d, n) => `ขอ${d} ${n} ที่ครับ`,
+    vi: (d, n) => `Cho mình ${n} ${d} ạ`,
+    ja: (d, n) => `${d}を${n}つお願いします`,
+    zh: (d, n) => `${d}${n}份，謝謝`,
+    fr: (d, n) => n === 1 ? `Je voudrais ${d}, s'il vous plaît` : `Je voudrais ${n} ${d}, s'il vous plaît`,
+    en: (d, n) => n === 1 ? `One ${d}, please` : `${["", "", "Two", "Three", "Four"][n] || n} ${d}, please`,
+    id: (d, n) => `Pesan ${d} ${n} porsi, ya`,
+    it: (d, n) => n === 1 ? `Vorrei ${d}, per favore` : `Vorrei ${n} ${d}, per favore`,
+    es: (d, n) => n === 1 ? `Quisiera ${d}, por favor` : `Quisiera ${n} ${d}, por favor`,
+    pt: (d, n) => n === 1 ? `Queria ${d}, por favor` : `Queria ${n} ${d}, por favor`,
+    cs: (d, n) => `Dám si ${n} ${d}, prosím`,
+    hu: (d, n) => `Szeretnék ${n} ${d}, kérem`,
+    tr: (d, n) => `${n} ${d}, lütfen`,
+    ar: (d, n) => `أريد ${n} ${d}، لو سمحت`,
+    hi: (d, n) => `${n} ${d} चाहिए`,
+    nl: (d, n) => `Ik wil graag ${n} ${d}, alstublieft`,
+    ko: (d, n) => `${d} ${n}인분 주세요`,
+  };
+  const ORDER_EXTRA_LABEL = {
+    coriander: ["고수 빼기", "No coriander"],
+    peanut: ["땅콩 빼기", "No peanuts"],
+    sweet: ["덜 달게", "Less sweet"],
+    ice: ["얼음 빼기", "Less ice"],
+    takeaway: ["포장", "Takeaway"],
+  };
+  const orderLang = (meta) => ORDER_LANG_BY_COUNTRY[(meta && meta.countrySlug) || ""] || "";
+  function itemDishPrice(pack, key) {
+    if (!pack || !pack.items || !key) return null;
+    const rows = pack.items.filter(i => (i.c === "dining" || i.c === "mart") && i.f && i.f[0] > 0);
+    const exact = rows.find(i => i.n[0] === key || String(i.n[1] || "").toLowerCase() === String(key).toLowerCase());
+    if (exact) return [Number(exact.f[0]), Number(exact.f[1])];
+    const hits = rows.filter(i => i.n[0].includes(key) || String(i.n[1] || "").toLowerCase().includes(String(key).toLowerCase()));
+    if (!hits.length) return null;
+    hits.sort((a, b) => a.n[0].length - b.n[0].length);
+    return [Number(hits[0].f[0]), Number(hits[0].f[1])];
+  }
+  function orderMenu(meta, s, pack) {
+    const ko = state.lang === "ko";
+    if (Array.isArray(s.menu) && s.menu.length) {
+      const out = s.menu.map((d, i) => {
+        const local = d.local || d.loc || (d.n && (d.n[1] || d.n[0])) || "";
+        return {
+          id: "m" + i,
+          name: L(d.n) || local,
+          local,
+          rom: d.rom || "",
+          price: Array.isArray(d.price) ? d.price.map(Number) : (isFinite(d.price) ? [+d.price, +d.price] : null),
+        };
+      }).filter(d => d.local);
+      if (out.length) return out;
+    }
+    const table = ORDER_DISHES[meta.slug];
+    if (table) {
+      return table.map((d, i) => ({
+        id: "d" + i,
+        name: ko ? d.ko : d.en,
+        local: d.local,
+        rom: d.rom,
+        price: itemDishPrice(pack, d.key),
+      }));
+    }
+    const local = (s.orig && (s.orig[1] || s.orig[0])) || (s.n && s.n[1]) || L(s.n);
+    return [{ id: "self", name: L(s.n), local, rom: "", price: s.price && s.price.length ? s.price.map(Number) : null }];
+  }
+  function optionPhrase(meta, s, id) {
+    const raw = s.order_options;
+    if (Array.isArray(raw)) {
+      const hit = raw.find(o => o && (o.id === id || o.k === id));
+      if (hit && (hit.local || hit.loc)) return [hit.local || hit.loc, hit.rom || ""];
+    } else if (raw && typeof raw === "object" && raw[id]) {
+      const v = raw[id];
+      if (Array.isArray(v)) return [v[0], v[1] || ""];
+      if (typeof v === "string") return [v, ""];
+    }
+    const rows = (M.order || {})[meta.countrySlug] || [];
+    const want = {
+      mild: ["안 맵게", "덜 맵게 해 주세요"],
+      coriander: ["고수 빼고"],
+      ice: ["얼음 빼고", "얼음 빼 주세요"],
+      takeaway: ["포장 되나요?", "남은 음식 포장해 주세요"],
+    }[id];
+    if (want) {
+      const row = rows.find(r => want.includes(r.ko));
+      if (row && row.loc) return [row.loc, row.rom || row.kr || ""];
+    }
+    const lang = orderLang(meta);
+    const t2 = ORDER_OPTS[lang] && ORDER_OPTS[lang][id];
+    return t2 ? [t2[0], t2[1]] : null;
+  }
+  function googleOf(s) {
+    const g = s.google || (s.g && typeof s.g === "object" ? s.g : null);
+    if (g && isFinite(g.rating)) {
+      return { rating: +g.rating, reviews: isFinite(g.reviews) ? +g.reviews : (isFinite(g.count) ? +g.count : null), url: g.url || null };
+    }
+    if (isFinite(s.rating)) return { rating: +s.rating, reviews: isFinite(s.reviews) ? +s.reviews : null, url: s.gurl || null };
+    return null;
+  }
+  function orderBuilderHTML(meta, s, menu, ko) {
+    if (!menu.length) return "";
+    const has = (id) => !!optionPhrase(meta, s, id);
+    const priceTxt = (d) => d.price ? (ko ? "1인 " : "1p ") + meta.sym + shortNum(d.price[0], meta.cur) + (d.price[1] !== d.price[0] ? "–" + shortNum(d.price[1], meta.cur) : "") : "";
+    const extras = ["coriander", "peanut", "sweet", "ice", "takeaway"].filter(has);
+    return `<section class="ord-build" id="ordBuild">
+      <div class="ob-head"><h3>${ko ? "주문 만들기" : "Build the order"}</h3><span>${ko ? "골라서 화면으로 보여주세요" : "Pick, then show"}</span></div>
+      <p class="ob-lab">${ko ? "메뉴" : "Dish"}</p>
+      <div class="ob-menu">${menu.map((d, i) => `<button type="button" class="ob-dish${i === 0 ? " on" : ""}" data-dish="${i}">
+        <b>${esc(d.name)}</b><em>${esc(d.local)}</em>${priceTxt(d) ? `<i>${esc(priceTxt(d))}</i>` : ""}</button>`).join("")}</div>
+      <div class="ob-two">
+        <div>
+          <p class="ob-lab">${ko ? "인분" : "Portions"}</p>
+          <div class="chips ob-qty">${[1, 2, 3, 4].map(n => `<button type="button" class="chip${n === 1 ? " on" : ""}" data-qty="${n}">${n}${n === 4 ? "+" : ""}${ko ? "인분" : ""}</button>`).join("")}</div>
+        </div>
+        <div>
+          <p class="ob-lab">${ko ? "맵기" : "Spice"}</p>
+          <div class="chips ob-spice">
+            ${has("mild") ? `<button type="button" class="chip" data-spice="mild">${ko ? "안 맵게" : "Mild"}</button>` : ""}
+            <button type="button" class="chip on" data-spice="medium">${ko ? "보통" : "Regular"}</button>
+            ${has("hot") ? `<button type="button" class="chip" data-spice="hot">${ko ? "맵게" : "Spicy"}</button>` : ""}
+          </div>
+        </div>
+      </div>
+      ${extras.length ? `<p class="ob-lab">${ko ? "옵션" : "Options"}</p>
+      <div class="chips ob-extras">${extras.map(id => `<button type="button" class="chip" data-extra="${id}">${ko ? ORDER_EXTRA_LABEL[id][0] : ORDER_EXTRA_LABEL[id][1]}</button>`).join("")}</div>` : ""}
+      <button type="button" class="btn-primary ob-go" id="ordGo">${ko ? "주문 쇼카드 보기" : "Show the order card"}</button>
+    </section>`;
+  }
+  function bindOrderBuilder(meta, s, menu, pack) {
+    const ob = $("#ordBuild");
+    if (!ob) return;
+    const st = { dish: 0, qty: 1, spice: "medium", extras: new Set() };
+    const sync = () => {
+      ob.querySelectorAll("[data-dish]").forEach(b => b.classList.toggle("on", +b.dataset.dish === st.dish));
+      ob.querySelectorAll("[data-qty]").forEach(b => b.classList.toggle("on", +b.dataset.qty === st.qty));
+      ob.querySelectorAll("[data-spice]").forEach(b => b.classList.toggle("on", b.dataset.spice === st.spice));
+      ob.querySelectorAll("[data-extra]").forEach(b => b.classList.toggle("on", st.extras.has(b.dataset.extra)));
+    };
+    ob.querySelectorAll("[data-dish]").forEach(b => b.onclick = () => { st.dish = +b.dataset.dish; sync(); });
+    ob.querySelectorAll("[data-qty]").forEach(b => b.onclick = () => { st.qty = +b.dataset.qty; sync(); });
+    ob.querySelectorAll("[data-spice]").forEach(b => b.onclick = () => { st.spice = b.dataset.spice; sync(); });
+    ob.querySelectorAll("[data-extra]").forEach(b => b.onclick = () => {
+      const id = b.dataset.extra;
+      if (st.extras.has(id)) st.extras.delete(id); else st.extras.add(id);
+      sync();
+    });
+    const go = $("#ordGo");
+    if (go) go.onclick = () => openOrderCard(meta, s, menu, st, pack);
+  }
+  function openOrderCard(meta, s, menu, st, pack) {
+    const ko = state.lang === "ko";
+    const d = menu[st.dish] || menu[0];
+    if (!d) return;
+    const lang = orderLang(meta);
+    const qtyFn = ORDER_QTY[lang] || ((dish, n) => `${n} × ${dish}`);
+    const main = qtyFn(d.local, st.qty);
+    const lines = [];
+    if (st.spice === "mild") { const p = optionPhrase(meta, s, "mild"); if (p) lines.push(p); }
+    if (st.spice === "hot") { const p = optionPhrase(meta, s, "hot"); if (p) lines.push(p); }
+    const koBits = [`${d.name} ${st.qty}${ko ? "인분" : ""}`];
+    if (st.spice === "mild") koBits.push(ko ? "안 맵게" : "mild");
+    if (st.spice === "hot") koBits.push(ko ? "맵게" : "spicy");
+    ["coriander", "peanut", "sweet", "ice", "takeaway"].forEach(id => {
+      if (!st.extras.has(id)) return;
+      const p = optionPhrase(meta, s, id);
+      if (p) { lines.push(p); koBits.push(ko ? ORDER_EXTRA_LABEL[id][0] : ORDER_EXTRA_LABEL[id][1]); }
+    });
+    const roms = [d.rom, ...lines.map(l => l[1])].filter(Boolean).join(" · ");
+    let priceTxt = "";
+    if (d.price) {
+      const lo = d.price[0] * st.qty, hi = d.price[1] * st.qty;
+      const one = `${ko ? "1인" : "1p"} ${meta.sym}${shortNum(d.price[0], meta.cur)}${d.price[1] !== d.price[0] ? "–" + shortNum(d.price[1], meta.cur) : ""}`;
+      const est = `${st.qty}${ko ? "인분" : ""} ${ko ? "약" : "≈"} ${meta.sym}${shortNum(lo, meta.cur)}${hi !== lo ? "–" + shortNum(hi, meta.cur) : ""}`;
+      priceTxt = st.qty === 1 ? one : `${one} · ${est}`;
+    }
+    $("#showInner").innerHTML = `<div class="ord-card">
+      <div class="ord-lang">${esc(L(meta.name))} · ${esc(ko ? "주문" : "Order")}</div>
+      <div class="ord-main">${esc(main)}</div>
+      ${lines.length ? `<div class="ord-lines">${lines.map(l => `<span>${esc(l[0])}</span>`).join("")}</div>` : ""}
+      ${roms ? `<div class="ord-rom">${esc(roms)}</div>` : ""}
+      <div class="ord-ko">${esc(koBits.join(" · "))}</div>
+      ${priceTxt ? `<div class="ord-price">${esc(priceTxt)}</div>` : ""}
+      <div class="show-foot">${ko ? "이 화면을 그대로 보여주세요" : "Show this screen as it is"}</div>
+    </div>`;
+    $("#showCard").hidden = false;
+    document.body.classList.add("locked");
+  }
+
+  function openSpotCard(meta, s, pack) {
     if (!s) return;
     const ko = state.lang === "ko";
     const k = SPOT_KIND[s.k] || SPOT_KIND.sight;
     const q = (s.n[1] || s.n[0]) + ", " + (meta.name[1] || meta.name[0]);
+    const g = googleOf(s);
+    const isFood = s.k === "food" || s.k === "night" && /먹|food|야시장|시장/i.test((s.n || []).join(" ") + (s.why || []).join(" "));
+    const menu = isFood ? orderMenu(meta, s, pack) : [];
+    const scoreLine = `<div class="spot-score${g ? "" : " plain"}">
+      ${g ? `<b class="ss-star">★ ${g.rating.toFixed(1)}</b><span class="ss-n">${ko ? "구글 리뷰" : "Google reviews"} ${g.reviews != null ? new Intl.NumberFormat(ko ? "ko-KR" : "en-US").format(g.reviews) : ""}</span>` : `<span class="ss-n">${ko ? "구글 평점·리뷰로 확인" : "Check ratings on Google"}</span>`}
+      <a class="ss-go" href="${esc(g && g.url ? g.url : gmapsUrl(q))}" target="_blank" rel="noopener noreferrer">Google<svg><use href="#i-chev"/></svg></a>
+    </div>`;
+    const detail = s.detail ? (s.detail[ko ? 0 : 1] || s.detail[0]) : "";
+    const best = s.bk ? (s.bk[ko ? 0 : 1] || s.bk[0]) : "";
     $("#sheetBody").innerHTML = `
+      ${s.img ? `<figure class="spot-hero"><img src="${esc(s.img)}" alt="${esc(L(s.n))}" loading="lazy" decoding="async">${s.img_c ? `<figcaption>${spotCredit(s, ko)}</figcaption>` : ""}</figure>` : `<div class="spot-hero none" style="--c:${k[2]}"><svg><use href="#${k[3]}"/></svg><span>${esc(ko ? k[0] : k[1])}</span></div>`}
       <div class="sheet-head"><span class="sh-ico" style="--ac:${k[2]}"><svg><use href="#${k[3]}"/></svg></span>
         <div class="sh-txt"><h2 id="sheetTitle">${esc(L(s.n))}</h2><p>${esc(L(meta.name))} · ${esc(ko ? k[0] : k[1])} · ${esc(spotPrice(s, meta, ko))}</p></div>
         <button class="iconbtn" data-close aria-label="${ko ? "닫기" : "Close"}"><svg><use href="#i-close"/></svg></button></div>
       ${spotOrig(s) ? `<p class="spot-orig-line">${esc(spotOrig(s))}</p>` : ""}
       ${spotWhy(s) ? `<p class="spot-why">${esc(spotWhy(s))}</p>` : ""}
+      ${detail ? `<div class="spot-detail"><h3>${ko ? "이곳은" : "About"}</h3><p>${esc(detail)}</p>${best ? `<p class="spot-best"><span class="sb-lab">${ko ? "가기 좋은 때" : "Best time"}</span> ${esc(best)}</p>` : ""}</div>` : (best ? `<p class="spot-best"><span class="sb-lab">${ko ? "가기 좋은 때" : "Best time"}</span> ${esc(best)}</p>` : "")}
+      ${scoreLine}
+      ${isFood ? orderBuilderHTML(meta, s, menu, ko) : ""}
       <p class="spot-note"><span class="sn-lab">${ko ? "팁" : "Tip"}</span> ${esc(ko ? s.note[0] : (s.note[1] || s.note[0]))}</p>
       <a class="big-action" href="${gmapsUrl(q)}" target="_blank" rel="noopener noreferrer">
         <span class="ba-ico"><svg><use href="#i-pin"/></svg></span><span><b>${ko ? "구글맵에서 열기" : "Open in Google Maps"}</b><em>${esc(s.n[1] || s.n[0])}</em></span><svg><use href="#i-chev"/></svg></a>
       <p class="cmp-note">${ko ? "핀 좌표는 장소 자체 기준입니다. 영업시간·휴무는 구글맵에서 확인하세요." : "The pin is the place itself; check hours and closures in Google Maps."}</p>`;
     openSheet();
+    if (isFood) bindOrderBuilder(meta, s, menu, pack);
   }
   /* ---------- caution zones: the same row and sheet as a spot, in warning red ---------- */
   function zoneRow(z, ko) {
     const t = ZONE_TYPE[z.t] || ZONE_TYPE.scam;
     return `<button type="button" class="spot-row zone-row" data-zone="${esc(z.id)}">
       <span class="spot-ico zone-ico"><svg><use href="#i-alert"/></svg></span>
-      <span class="spot-t"><b>${esc(L(z.n))}</b><em>${esc(ko ? t[0] : t[1])} · ${ko ? "반경" : "~"}${z.r}m</em>
+      <span class="spot-t"><b>${esc(L(z.n))}</b><em>${esc(ko ? t[0] : t[1])} · ${z.shape ? (ko ? "구역" : "area") : `${ko ? "반경 " : "~"}${z.r}m`}</em>
         <span class="spot-n">${esc(L(z.s))}</span></span>
       <svg class="spot-chev"><use href="#i-chev"/></svg>
     </button>`;
@@ -1857,77 +2239,214 @@
     if (!z) return;
     const ko = state.lang === "ko";
     const t = ZONE_TYPE[z.t] || ZONE_TYPE.scam;
-    const q = z.lat.toFixed(5) + "," + z.lng.toFixed(5);
+    const zc = z.shape ? shapeCenter(z.shape) : [z.lat, z.lng];
+    const q = zc[0].toFixed(5) + "," + zc[1].toFixed(5);
+    const sizeTxt = z.shape ? (ko ? "구역 경계" : "marked area") : (ko ? "반경 약" : "~") + z.r + "m";
     const how = (z.how && z.how[ko ? 0 : 1]) || (z.how && z.how[0]) || "";
     $("#sheetBody").innerHTML = `
       <div class="sheet-head"><span class="sh-ico zone-ico"><svg><use href="#i-alert"/></svg></span>
-        <div class="sh-txt"><h2 id="sheetTitle">${esc(L(z.n))}</h2><p>${esc(L(meta.name))} · ${esc(ko ? t[0] : t[1])} · ${ko ? "반경 약" : "~"}${z.r}m</p></div>
+        <div class="sh-txt"><h2 id="sheetTitle">${esc(L(z.n))}</h2><p>${esc(L(meta.name))} · ${esc(ko ? t[0] : t[1])} · ${esc(sizeTxt)}</p></div>
         <button class="iconbtn" data-close aria-label="${ko ? "닫기" : "Close"}"><svg><use href="#i-close"/></svg></button></div>
       <div class="zone-warn"><span class="zw-t">${esc(ko ? "주의 구역" : "Caution zone")}</span><p>${esc(L(z.why))}</p></div>
       <div class="zone-how"><h3>${esc(ko ? "이렇게 하세요" : "What to do")}</h3><p>${esc(how)}</p></div>
       <a class="big-action" href="${gmapsUrl(q)}" target="_blank" rel="noopener noreferrer">
-        <span class="ba-ico"><svg><use href="#i-pin"/></svg></span><span><b>${ko ? "구글맵에서 위치 보기" : "Open the area in Google Maps"}</b><em>${esc(ko ? "반경 " : "~") + z.r + "m"}</em></span><svg><use href="#i-chev"/></svg></a>
+        <span class="ba-ico"><svg><use href="#i-pin"/></svg></span><span><b>${ko ? "구글맵에서 위치 보기" : "Open the area in Google Maps"}</b><em>${esc(sizeTxt)}</em></span><svg><use href="#i-chev"/></svg></a>
       <p class="cmp-note">${ko ? "여행자 신고와 현지 안내를 바탕으로 잡은 대략적인 범위입니다. 시간대·계절에 따라 다르고, 이 구역 밖에서도 같은 일이 생깁니다." : "An approximate area drawn from traveller reports and local advice. It shifts by hour and season, and the same things happen outside it."}</p>`;
     openSheet();
   }
 
   /* ---------- spots view ---------- */
   let spotCtx = null;
+  // A place is a point, a street or a block. The data gives `path` (the road a
+  // street runs along) or `polygon` (a real boundary) when it is known; anything
+  // without one keeps its pin, so an older city file draws exactly as before.
+  function toLatLngs(arr) {
+    if (!Array.isArray(arr)) return null;
+    const out = [];
+    arr.forEach(p => {
+      if (Array.isArray(p) && p.length >= 2 && isFinite(p[0]) && isFinite(p[1])) out.push([+p[0], +p[1]]);
+      else if (p && isFinite(p.lat) && isFinite(p.lng)) out.push([+p.lat, +p.lng]);
+    });
+    return out.length >= 2 ? out : null;
+  }
+  function spotShape(o) {
+    if (!o || typeof o !== "object") return null;
+    if (Array.isArray(o.polygon)) { const ll = toLatLngs(o.polygon); if (ll && ll.length >= 3) return { type: "polygon", ll }; }
+    if (Array.isArray(o.path)) { const ll = toLatLngs(o.path); if (ll && ll.length >= 2) return { type: "path", ll }; }
+    return null;
+  }
+  const shapePointCount = (sh) => (sh ? sh.ll.length : 0);
+  function shapeCenter(sh) {
+    if (!sh) return null;
+    const n = sh.ll.length;
+    return [sh.ll.reduce((a, p) => a + p[0], 0) / n, sh.ll.reduce((a, p) => a + p[1], 0) / n];
+  }
+  const shapeColor = (k) => (SPOT_KIND[k] || SPOT_KIND.sight)[2];
+  // One painter for a line or a block, so a district, a street and a caution zone
+  // differ only in the style they hand it.
+  function drawShape(shape, styleFn, group, onClick) {
+    if (!shape) return [];
+    const L2 = lf(), made = [];
+    if (shape.type === "polygon") {
+      const poly = L2.polygon(shape.ll, styleFn("poly")).addTo(group);
+      if (onClick) { poly.on("click", (e) => { L2.DomEvent.stopPropagation(e); onClick(); }); poly.getElement && poly.getElement(); }
+      made.push(poly);
+    } else {
+      const casing = L2.polyline(shape.ll, styleFn("casing")).addTo(group);
+      const line = L2.polyline(shape.ll, styleFn("line")).addTo(group);
+      if (onClick) {
+        casing.on("click", (e) => { L2.DomEvent.stopPropagation(e); onClick(); });
+        line.on("click", (e) => { L2.DomEvent.stopPropagation(e); onClick(); });
+      }
+      made.push(casing, line);
+    }
+    made.forEach(l => { const el = l.getElement && l.getElement(); if (el) el.classList.add("geo-layer"); });
+    return made;
+  }
   async function renderSpots(meta, pack) {
     const ko = state.lang === "ko";
     const box = $("#spotsBody");
     const city = SPOTS.data && SPOTS.data.cities ? SPOTS.data.cities[meta.slug] : null;
     if (spotCtx && spotCtx.map) { spotCtx.map.remove(); spotCtx.map = null; }
     if (!city || !city.spots || !city.spots.length) return renderSpotsZones(meta, pack, ko);
-    state.spotArea = "all";
+    // opening the map is the one moment "전체" is the honest state
+    state.spotAreas = [];
+    state.spotKinds = [];
+    state.spotZones = false;
     state.spotZone = null;
     await loadSafetyZones();
-    const zones = ((SAFETY.data && SAFETY.data.cities) || {})[meta.slug] || [];
+    const zones = (((SAFETY.data && SAFETY.data.cities) || {})[meta.slug] || []).map(z => Object.assign({}, z, { shape: spotShape(z) }));
     const areas = city.areas || [];
-    const chip = (id, label, dot, orig) => `<button type="button" class="chip${id === "all" ? " on" : ""}" data-area="${esc(id)}" title="${esc(orig || "")}">${dot ? `<i class="chip-dot" style="--c:${dot[0]};--cd:${dot[1]}"></i>` : ""}${esc(label)}</button>`;
-    const zoneChip = zones.length ? `<button type="button" class="chip chip-danger" data-area="zones">${ko ? "⚠️ 주의 구역" : "⚠️ Caution"} <b class="chip-n">${zones.length}</b></button>` : "";
     const kinds = ["food", "market", "shop", "sight", "night", "area"].filter(k => city.spots.some(s => s.k === k));
-    const legend = `<div class="spot-legend">${kinds.map(k => { const m = SPOT_KIND[k]; return `<span><i style="background:${m[2]}"></i>${esc(ko ? m[0] : m[1])}</span>`; }).join("")}${zones.length ? `<span class="lg-zone"><i></i>${ko ? "주의" : "Caution"}</span>` : ""}</div>`;
+    const kindN = {};
+    kinds.forEach(k => { kindN[k] = city.spots.filter(s => s.k === k).length; });
+    const areaSel = () => state.spotAreas || [];
+    const kindSel = () => state.spotKinds || [];
+    const zonesOn = () => !!state.spotZones;
+    const filtering = () => areaSel().length > 0 || kindSel().length > 0 || zonesOn();
+    const visible = () => city.spots.filter(s =>
+      (!areaSel().length || areaSel().includes(s.a)) &&
+      (!kindSel().length || kindSel().includes(s.k)));
+    const chip = (attr, id, label, dot, extra) => `<button type="button" class="chip${extra && extra.on ? " on" : ""}${extra && extra.cls ? " " + extra.cls : ""}" ${attr}="${esc(id)}">${dot ? `<i class="chip-dot" style="--c:${dot[0]};--cd:${dot[1]}"></i>` : ""}${label}</button>`;
+    const kindChip = (k) => {
+      const m = SPOT_KIND[k] || SPOT_KIND.sight;
+      return `<button type="button" class="chip chip-kind" data-kind="${esc(k)}"><i class="kd" style="--c:${m[2]}"></i>${esc(ko ? m[0] : m[1])}<b class="chip-n">${kindN[k]}</b></button>`;
+    };
     box.innerHTML = `
       <div class="spots-split">
         <div class="spots-canvas">
           <div class="spotmap-card"><div id="spotMap" class="spotmap" role="application" aria-label="${esc(L(meta.name))} ${ko ? "스팟 지도" : "spots map"}"></div><button type="button" class="spot-preview" id="spotPreview" hidden></button></div>
         </div>
         <div class="spots-side">
-          <div class="chips scroll-lg spot-chips" id="spotChips">
-            ${chip("all", ko ? "전체" : "All")}${zoneChip}${areas.map((a, ai) => chip(a.id, L(a.n), hoodColor(ai), a.orig && a.orig.filter(Boolean).join(" · "))).join("")}
+          <div class="spot-filter-row">
+            <button type="button" class="chip spot-all on" id="spotAll">${ko ? "전체" : "All"}</button>
+            <div class="chips scroll-lg spot-chips" id="spotChips">
+              ${zones.length ? `<button type="button" class="chip chip-danger" data-zones="1">${ko ? "⚠️ 주의 구역" : "⚠️ Caution"}<b class="chip-n">${zones.length}</b></button>` : ""}
+              ${areas.map((a, ai) => chip("data-area", a.id, esc(L(a.n)), hoodColor(ai))).join("")}
+            </div>
           </div>
-          <div class="spot-meta"><span class="spot-count" id="spotCount"></span>${legend}</div>
+          <div class="chips scroll-lg spot-chips spot-kind-chips" id="spotKindChips">${kinds.map(kindChip).join("")}</div>
+          <div class="spot-meta"><span class="spot-count" id="spotCount"></span><span class="spot-sel" id="spotSel"></span></div>
           <div class="spot-list" id="spotList"></div>
         </div>
       </div>
-      <p class="cmp-note">${ko ? "핀을 누르면 아래 카드가 뜨고, 카드를 누르면 장소 정보가 열립니다. 동네 칩을 누르면 그 동네가, ⚠️ 주의 구역을 누르면 여행자가 자주 겪는 주의 구역이 지도에 표시됩니다." : "Tap a pin for its preview card, then the card for details. A neighbourhood chip shows that district on the map; ⚠️ Caution shows the zones travellers report here."}</p>`;
-    const pick = (area) => area === "zones" ? [] : city.spots.filter(s => area === "all" || s.a === area);
-    const paintList = (rows, zoneMode) => {
-      const cnt = $("#spotCount"), lst = $("#spotList");
-      if (!lst) return;
-      if (zoneMode) {
-        if (cnt) cnt.textContent = ko ? `${zones.length}곳` : `${zones.length} zones`;
-        lst.innerHTML = zones.map(z => zoneRow(z, ko)).join("");
-        lst.querySelectorAll("[data-zone]").forEach(b => {
-          b.onclick = () => openZoneCard(meta, zones.find(x => x.id === b.dataset.zone));
-        });
-        return;
-      }
-      if (cnt) cnt.textContent = ko ? `${rows.length}곳` : `${rows.length} places`;
-      lst.innerHTML = rows.map(s => spotRow(s, meta, ko)).join("");
-      lst.querySelectorAll("[data-spot]").forEach(b => {
-        b.onclick = () => openSpotCard(meta, city.spots.find(x => x.id === b.dataset.spot));
+      <p class="cmp-note">${ko ? "동네·카테고리·주의 구역을 여러 개 켜 두면 지도에 겹쳐 보여줍니다. 실선은 여행자 거리, 반투명 면은 동네·블록, 빨간 점선은 주의 구역입니다." : "Turn on several districts, categories or caution zones and they stack on the map — solid lines for streets, shaded areas for blocks, red dashes for caution."}</p>`;
+    // ---- list ----
+    const bindRows = () => {
+      $$("#spotList [data-spot]").forEach(b => {
+        b.onclick = () => openSpotCard(meta, city.spots.find(x => x.id === b.dataset.spot), pack);
       });
+      $$("#spotList [data-zone]").forEach(b => {
+        b.onclick = () => openZoneCard(meta, zones.find(x => x.id === b.dataset.zone));
+      });
+      const reset = $("#spotReset");
+      if (reset) reset.onclick = () => { resetFilters(); };
     };
-    paintList(city.spots);
+    const paintList = () => {
+      const lst = $("#spotList"); if (!lst) return;
+      const rows = visible();
+      const showZones = zonesOn() && zones.length > 0;
+      let html = "";
+      if (showZones) {
+        html += `<p class="spot-sec zone-sec"><svg><use href="#i-alert"/></svg>${ko ? "주의 구역" : "Caution zones"}</p>` + zones.map(z => zoneRow(z, ko)).join("");
+      }
+      if (rows.length) {
+        if (showZones) html += `<p class="spot-sec">${ko ? "스팟" : "Places"}</p>`;
+        html += rows.map(s => spotRow(s, meta, ko)).join("");
+      }
+      if (!html) {
+        html = `<div class="spot-empty"><b>${ko ? "켜 둔 조건에 맞는 곳이 없어요" : "Nothing under these filters"}</b><p>${ko ? "동네나 카테고리를 하나 풀어 보세요." : "Turn one filter off."}</p><button type="button" class="btn-ghost" id="spotReset">${ko ? "전체로 보기" : "Show all"}</button></div>`;
+      }
+      lst.innerHTML = html;
+      bindRows();
+      const cnt = $("#spotCount");
+      if (cnt) cnt.textContent = ko
+        ? `${rows.length}곳${showZones ? ` + 주의 구역 ${zones.length}` : ""}`
+        : `${rows.length} places${showZones ? ` + ${zones.length} zones` : ""}`;
+      const sel = $("#spotSel");
+      if (sel) {
+        const names = areaSel().map(id => { const a = areas.find(x => x.id === id); return a ? L(a.n) : id; });
+        const kn = kindSel().map(k => (SPOT_KIND[k] || SPOT_KIND.sight)[ko ? 0 : 1]);
+        const bits = [];
+        if (names.length) bits.push(names.join(" · "));
+        if (kn.length) bits.push(kn.join(" + "));
+        if (showZones) bits.push(ko ? "주의 구역" : "caution");
+        sel.textContent = bits.length ? bits.join(" / ") : "";
+      }
+    };
+    const syncChips = () => {
+      const all = $("#spotAll");
+      if (all) all.classList.toggle("on", !filtering());
+      $$("#spotChips [data-area]").forEach(b => b.classList.toggle("on", areaSel().includes(b.dataset.area)));
+      const zc = $("#spotChips [data-zones]");
+      if (zc) zc.classList.toggle("on", zonesOn());
+      $$("#spotKindChips [data-kind]").forEach(b => b.classList.toggle("on", kindSel().includes(b.dataset.kind)));
+    };
+    const refresh = () => {
+      syncChips();
+      paintList();
+      hidePreview();
+      if (spotCtx && spotCtx.map) {
+        paintLayers();
+        if (spotCtx.draw) spotCtx.draw(visible());
+      }
+    };
+    const resetFilters = () => {
+      state.spotAreas = []; state.spotKinds = []; state.spotZones = false; state.spotZone = null;
+      refresh();
+    };
+    const toggleArea = (id) => {
+      const cur = areaSel().slice();
+      const i = cur.indexOf(id);
+      if (i >= 0) cur.splice(i, 1); else cur.push(id);
+      state.spotAreas = cur;
+      if (cur.length) state.spotZone = null;
+      refresh();
+    };
+    const toggleKind = (k) => {
+      const cur = kindSel().slice();
+      const i = cur.indexOf(k);
+      if (i >= 0) cur.splice(i, 1); else cur.push(k);
+      state.spotKinds = cur;
+      refresh();
+    };
+    const toggleZones = () => {
+      state.spotZones = !state.spotZones;
+      if (!state.spotZones) state.spotZone = null;
+      refresh();
+    };
+    const allBtn = $("#spotAll"); if (allBtn) allBtn.onclick = resetFilters;
+    const zBtn = box.querySelector("[data-zones]"); if (zBtn) zBtn.onclick = toggleZones;
+    box.querySelectorAll("[data-area]").forEach(b => b.onclick = () => toggleArea(b.dataset.area));
+    box.querySelectorAll("[data-kind]").forEach(b => b.onclick = () => toggleKind(b.dataset.kind));
+    paintList();
     // A pin and its card are one thing: tapping the pin brings the card into view.
     const focusRow = (attr, id) => {
       const row = $('.spot-row[' + attr + '="' + id + '"]');
       if (!row) return;
       $$(".spot-row.on").forEach(x => x.classList.remove("on"));
       row.classList.add("on");
-      try { row.scrollIntoView({ block: "center", behavior: "smooth" }); } catch (e) {}
+      try { row.scrollIntoView({ block: "center", behavior: "smooth" }); } catch (e) { }
     };
     const focusSpotRow = (id) => focusRow("data-spot", id);
     // The floating preview card: name, kind, price, then tap for the full sheet.
@@ -1938,7 +2457,7 @@
         <span class="sp-t"><span class="sp-k">${esc(ko ? k[0] : k[1])}</span><span class="sp-n">${esc(L(s.n))}</span>${spotOrig(s) ? `<span class="sp-o">${esc(spotOrig(s))}</span>` : ""}<span class="sp-p">${esc(spotPrice(s, meta, ko))}</span></span>
         <span class="sp-go"><svg><use href="#i-chev"/></svg></span>`;
       el.hidden = false;
-      el.onclick = () => openSpotCard(meta, s);
+      el.onclick = () => openSpotCard(meta, s, pack);
     };
     // A caution zone previews the same way, in the colour that only warnings use.
     const showZonePreview = (z) => {
@@ -1951,22 +2470,6 @@
       el.onclick = () => openZoneCard(meta, z);
     };
     const hidePreview = () => { const el = $("#spotPreview"); if (el) { el.hidden = true; el.innerHTML = ""; } };
-    let hoodCtl = null, zoneCtl = null;
-    const applyArea = (id) => {
-      if (!id) return;
-      state.spotArea = id;
-      if (id !== "zones") state.spotZone = null;
-      box.querySelectorAll("[data-area]").forEach(x => x.classList.toggle("on", x.dataset.area === id));
-      paintList(pick(id), id === "zones");
-      hidePreview();
-      if (zoneCtl) zoneCtl.setActive(null);
-      if (hoodCtl) hoodCtl.setActive(id);
-      if (spotCtx && spotCtx.draw) {
-        if (id === "zones") { if (spotCtx.fitZones) spotCtx.fitZones(); }
-        else spotCtx.draw(pick(id));
-      }
-    };
-    box.querySelectorAll("[data-area]").forEach(b => { b.onclick = () => applyArea(b.dataset.area); });
     spotCtx = { meta, city, map: null, draw: null };
     const ok = await ensureLeaflet();
     const el = $("#spotMap");
@@ -1979,86 +2482,95 @@
     const map = newMap(el, city.center, city.zoom);
     const layer = lf().layerGroup().addTo(map);
     spotCtx.map = map;
-    /* v10.4 — layer order, not more decoration. A 375×238 map can carry pins
-       and names; six washes, three warning rings and nine labels at once was
-       the noise the old 전체 view had. So the pin layer is always on, a district
-       field opens on its chip or when you zoom into it, and the caution layer
-       opens on the ⚠️ chip or at deep zoom. Names live in panes under the
+    /* Layer order, not more decoration. The pin layer is always on; a district
+       field opens when its chip is on or when you zoom into it; the caution
+       layer opens on the ⚠️ chip or at deep zoom. Names live in panes under the
        markers (580/585 vs 600), so a pin can never be hidden by a label. */
     map.createPane("lbHoodLabel").style.zIndex = 580;
     map.createPane("lbZoneLabel").style.zIndex = 585;
-    // Every city opens between z10.4 and z12.4, so these gates keep the opening
-    // view clean in all ten cities; zooming in is what reveals the fields.
     const RING_Z = 13.4, ZONE_Z = 13.5, ZONE_NAME_Z = 14.4;
-    const hoodSel = () => (state.spotArea && state.spotArea !== "all" && state.spotArea !== "zones") ? state.spotArea : null;
-    const zoneMode = () => state.spotArea === "zones" || !!state.spotZone;
-    const ringsOn = () => !!hoodSel() || (!zoneMode() && map.getZoom() >= RING_Z);
-    const zonesOn = () => zoneMode() || map.getZoom() >= ZONE_Z;
+    const zoneMode = () => zonesOn();
+    const ringsOn = () => areaSel().length > 0 || (!zoneMode() && map.getZoom() >= RING_Z);
+    const zonesVisible = () => zoneMode() || map.getZoom() >= ZONE_Z;
     const zoneNamesOn = () => zoneMode() || map.getZoom() >= ZONE_NAME_Z;
-    const hoods = (city.areas || []).map((a, ai) => {
+    const hoods = areas.map((a, ai) => {
       const pts = city.spots.filter(s => s.a === a.id);
-      const z = hoodArea(pts);
-      return z ? Object.assign({ id: a.id, name: L(a.n), n: pts.length, pts }, z, { col: hoodColor(ai) }) : null;
+      const shape = spotShape(a);
+      const z = pts.length ? hoodArea(pts) : null;
+      const center = shape ? shapeCenter(shape) : (z ? z.center : null);
+      if (!center) return null;
+      return Object.assign({ id: a.id, name: L(a.n), n: pts.length, pts, shape, center, reach: z ? z.reach : 0, col: hoodColor(ai) }, {});
     }).filter(Boolean);
     const zonePaths = {}, labelMks = {};
     hoods.forEach(h => {
-      const wash = lf().circleMarker(h.center, Object.assign({ radius: hoodRadiusPx(h, map.getZoom()), className: "hood-wash off", interactive: true }, hoodStyle(h, "wash", "off")))
-        .addTo(map)
-        .on("click", () => applyArea(h.id));
-      if (wash.getElement()) wash.getElement().setAttribute("aria-label", h.name);
-      const edge = lf().circleMarker(h.center, Object.assign({ radius: hoodRadiusPx(h, map.getZoom()), className: "hood-edge off", interactive: false }, hoodStyle(h, "edge", "off"))).addTo(map);
-      zonePaths[h.id] = { wash, edge };
+      const ent = {};
+      if (h.shape) {
+        const style = (part) => hoodShapeStyle(h, part, "off");
+        const made = drawShape(h.shape, style, map, () => toggleArea(h.id));
+        ent.made = made; ent.shape = h.shape;
+      } else {
+        const wash = lf().circleMarker(h.center, Object.assign({ radius: hoodRadiusPx(h, map.getZoom()), className: "hood-wash off", interactive: true }, hoodStyle(h, "wash", "off")))
+          .addTo(map)
+          .on("click", () => toggleArea(h.id));
+        if (wash.getElement()) wash.getElement().setAttribute("aria-label", h.name);
+        const edge = lf().circleMarker(h.center, Object.assign({ radius: hoodRadiusPx(h, map.getZoom()), className: "hood-edge off", interactive: false }, hoodStyle(h, "edge", "off"))).addTo(map);
+        ent.wash = wash; ent.edge = edge;
+      }
+      zonePaths[h.id] = ent;
       const mk = lf().marker(h.center, {
         pane: "lbHoodLabel",
         keyboard: false,
         title: h.name,
         icon: lf().divIcon({ className: "hood-tag", html: `<span style="--hc:${h.col[0]};--hd:${h.col[1]}"><i></i>${esc(h.name)}</span>` }),
-      }).addTo(map).on("click", () => applyArea(h.id));
+      }).addTo(map).on("click", () => toggleArea(h.id));
       labelMks[h.id] = mk;
     });
     /* Caution zones: the same red fields, on their own layer. */
     const zoneLabelMks = {};
     const pickZone = (z) => {
       state.spotZone = z.id;
-      if (state.spotArea !== "zones") {
-        state.spotArea = "zones";
-        box.querySelectorAll("[data-area]").forEach(x => x.classList.toggle("on", x.dataset.area === "zones"));
-        paintList(null, true);
-        if (hoodCtl) hoodCtl.setActive("zones");
-      }
-      if (zoneCtl) zoneCtl.setActive(z.id);
-      map.setView([z.lat, z.lng], 15, { animate: true });
+      const wasOff = !zonesOn();
+      state.spotZones = true;
+      if (wasOff) { syncChips(); paintList(); }
+      paintLayers();
+      if (z.shape) map.fitBounds(lf().latLngBounds(z.shape.ll).pad(0.25), { maxZoom: 16 }); else map.setView([z.lat, z.lng], 15, { animate: true });
       showZonePreview(z);
       focusRow("data-zone", z.id);
     };
     zones.forEach(z => {
-      const wash = lf().circleMarker([z.lat, z.lng], Object.assign({ radius: zoneRadiusPx(z, map.getZoom()), className: "zone-wash off", interactive: true, bubblingMouseEvents: false }, zoneStyle("off")))
-        .addTo(map)
-        .on("click", () => pickZone(z));
-      if (wash.getElement()) wash.getElement().setAttribute("aria-label", `⚠️ ${L(z.n)}`);
-      zonePaths["z:" + z.id] = { wash };
-      const mk = lf().marker([z.lat, z.lng], {
-        pane: "lbZoneLabel",
-        keyboard: false,
-        title: L(z.n),
-        icon: lf().divIcon({ className: "zone-tag", html: `<span><svg><use href="#i-alert"/></svg>${esc(L(z.tag))}</span>` }),
-      }).addTo(map).on("click", () => pickZone(z));
-      zoneLabelMks[z.id] = mk;
+      const ent = {};
+      if (z.shape) {
+        const made = drawShape(z.shape, (part) => zoneShapeStyle(part, "off"), map, () => pickZone(z));
+        ent.made = made; ent.shape = z.shape;
+        const c = shapeCenter(z.shape);
+        const mk = lf().marker(c, {
+          pane: "lbZoneLabel", keyboard: false, title: L(z.n),
+          icon: lf().divIcon({ className: "zone-tag", html: `<span><svg><use href="#i-alert"/></svg>${esc(L(z.tag))}</span>` }),
+        }).addTo(map).on("click", () => pickZone(z));
+        zoneLabelMks[z.id] = mk;
+      } else {
+        const wash = lf().circleMarker([z.lat, z.lng], Object.assign({ radius: zoneRadiusPx(z, map.getZoom()), className: "zone-wash off", interactive: true, bubblingMouseEvents: false }, zoneStyle("off")))
+          .addTo(map)
+          .on("click", () => pickZone(z));
+        if (wash.getElement()) wash.getElement().setAttribute("aria-label", `⚠️ ${L(z.n)}`);
+        ent.wash = wash;
+        const mk = lf().marker([z.lat, z.lng], {
+          pane: "lbZoneLabel",
+          keyboard: false,
+          title: L(z.n),
+          icon: lf().divIcon({ className: "zone-tag", html: `<span><svg><use href="#i-alert"/></svg>${esc(L(z.tag))}</span>` }),
+        }).addTo(map).on("click", () => pickZone(z));
+        zoneLabelMks[z.id] = mk;
+      }
+      zonePaths["z:" + z.id] = ent;
     });
-    // Names never sit on each other or under a pin; the chosen field always shows.
+    // Names never sit on each other or under a pin; a chosen field always shows.
     // Zone names come first: a warning name matters more than a district name.
-    // A name shows only where it fits. v10.4: names carry no pill behind them
-    // any more — a white sticker over Thai street names was most of what made
-    // a clean map read as busy — so a name that cannot find a free spot is
-    // dropped instead of being shoved into the middle. The chip row still
-    // lists every district, and the chosen one keeps its label where it is.
     const layoutLabels = () => {
       if (!spotCtx || spotCtx.map !== map) return;
       const size = map.getSize();
-      const forcedHood = hoodSel();
+      const forcedHoods = areaSel().slice();
       const forcedZone = state.spotZone || null;
-      // Pin boxes come from the coordinates we drew, not from the DOM: a marker
-      // measured mid-animation gave a name a spot it later overlapped.
       const pins = [];
       pinGeo.forEach(g => {
         const p = map.latLngToContainerPoint([g.lat, g.lng]);
@@ -2069,11 +2581,11 @@
       Object.values(labelMks).forEach(mk => { const n = mk.getElement(); if (n) n.style.visibility = "hidden"; });
       Object.values(zoneLabelMks).forEach(mk => { const n = mk.getElement(); if (n) n.style.visibility = "hidden"; });
       const items = [];
-      if (!zoneMode()) hoods.forEach(h => {
-        if (forcedHood && forcedHood !== h.id) return;
-        items.push({ mk: labelMks[h.id], center: h.center, zone: false, force: forcedHood === h.id, up: ringsOn() ? -Math.round(hoodRadiusPx(h, map.getZoom()) * .55) : -9, n: h.n });
+      if (!zoneMode() || areaSel().length) hoods.forEach(h => {
+        if (forcedHoods.length && !forcedHoods.includes(h.id)) return;
+        items.push({ mk: labelMks[h.id], center: h.center, zone: false, force: forcedHoods.includes(h.id), up: ringsOn() ? -Math.round((h.shape ? 34 : hoodRadiusPx(h, map.getZoom())) * .55) : -9, n: h.n });
       });
-      if (zoneNamesOn()) zones.forEach(z => items.push({ mk: zoneLabelMks[z.id], center: [z.lat, z.lng], zone: true, force: forcedZone === z.id, up: -Math.max(17, Math.round(zoneRadiusPx(z, map.getZoom()) * .58)) }));
+      if (zoneNamesOn()) zones.forEach(z => items.push({ mk: zoneLabelMks[z.id], center: z.shape ? shapeCenter(z.shape) : [z.lat, z.lng], zone: true, force: forcedZone === z.id, up: -Math.max(17, Math.round((z.shape ? 34 : zoneRadiusPx(z, map.getZoom())) * .58)) }));
       items.sort((a, b) => (b.force ? 1 : 0) - (a.force ? 1 : 0) || (b.zone ? 1 : 0) - (a.zone ? 1 : 0) || (b.n || 0) - (a.n || 0));
       items.forEach(it => {
         const mk = it.mk; if (!mk) return;
@@ -2088,9 +2600,6 @@
         let off = [0, it.up];
         if (show && !it.force) {
           const up = it.up;
-          // No pushing to make room: a name either sits clearly in open map or
-          // it stays off. A zone name may sit over a pin (it has to stay on its
-          // ring); a district name never covers a pin.
           const cands = it.zone
             ? [[0, up], [0, up - 12], [0, up + 11], [0, 0]]
             : [[0, up], [0, up - 14], [0, up + 13], [0, -26], [0, 26], [-28, up], [28, up], [-32, -14], [32, -14], [0, -40], [0, 40]];
@@ -2098,7 +2607,6 @@
           if (free) off = free; else show = false;
         }
         if (show) {
-          // a name never hangs off the map edge: pull it back inside
           const halfW = w / 2 + 3, halfH = hgt / 2 + 3;
           const loX = -pt.x + halfW, hiX = size.x - pt.x - halfW;
           const loY = -pt.y + halfH, hiY = size.y - pt.y - halfH;
@@ -2116,48 +2624,54 @@
       if (!spotCtx || spotCtx.map !== map) return;
       const z = map.getZoom();
       hoods.forEach(h => {
-        const z2 = zonePaths[h.id]; if (!z2) return;
+        const e = zonePaths[h.id]; if (!e || !e.wash) return;
         const r = hoodRadiusPx(h, z);
-        z2.wash.setRadius(r); z2.edge.setRadius(r);
+        e.wash.setRadius(r); e.edge.setRadius(r);
       });
       zones.forEach(x => {
-        const p = zonePaths["z:" + x.id]; if (!p) return;
+        const p = zonePaths["z:" + x.id]; if (!p || !p.wash) return;
         p.wash.setRadius(zoneRadiusPx(x, z));
       });
     };
-    // One paint decides every field: which layer is on, which field is chosen.
+    // One paint decides every field: which layer is on, which fields are chosen.
     const paintLayers = () => {
       if (!spotCtx || spotCtx.map !== map) return;
-      const sel = hoodSel();
-      const inZones = zoneMode();
-      const rings = ringsOn(), zOn = zonesOn();
+      const selA = areaSel(), inZones = zoneMode();
+      const rings = ringsOn(), zOn = zonesVisible();
       hoods.forEach(h => {
-        const p = zonePaths[h.id]; if (!p) return;
-        const phase = inZones || !rings ? "off" : sel ? (sel === h.id ? "active" : "off") : "faint";
-        p.wash.setStyle(hoodStyle(h, "wash", phase));
-        p.edge.setStyle(hoodStyle(h, "edge", phase));
-        [p.wash, p.edge].forEach(l => {
-          const e = l.getElement(); if (!e) return;
-          e.classList.toggle("off", phase === "off");
-          e.setAttribute("aria-hidden", phase === "off" ? "true" : "false");
-        });
+        const e = zonePaths[h.id]; if (!e) return;
+        const phase = selA.includes(h.id) ? "active" : selA.length ? "off" : (!inZones && rings ? "faint" : "off");
+        if (e.made) {
+          e.made.forEach((l, i) => l.setStyle(hoodShapeStyle(h, e.shape.type === "polygon" ? "poly" : (i === 0 ? "casing" : "line"), phase)));
+          e.made.forEach(l => { const n = l.getElement && l.getElement(); if (n) { n.classList.toggle("off", phase === "off"); n.setAttribute("aria-hidden", phase === "off" ? "true" : "false"); } });
+        } else {
+          e.wash.setStyle(hoodStyle(h, "wash", phase));
+          e.edge.setStyle(hoodStyle(h, "edge", phase));
+          [e.wash, e.edge].forEach(l => {
+            const n = l.getElement(); if (!n) return;
+            n.classList.toggle("off", phase === "off");
+            n.setAttribute("aria-hidden", phase === "off" ? "true" : "false");
+          });
+        }
       });
       zones.forEach(z => {
-        const p = zonePaths["z:" + z.id]; if (!p) return;
+        const e = zonePaths["z:" + z.id]; if (!e) return;
         const phase = !zOn ? "off" : inZones ? (state.spotZone === z.id ? "active" : "base") : "faint";
-        p.wash.setStyle(zoneStyle(phase));
-        const e = p.wash.getElement(); if (!e) return;
-        e.classList.toggle("off", phase === "off");
-        e.setAttribute("aria-hidden", phase === "off" ? "true" : "false");
+        if (e.made) {
+          e.made.forEach((l, i) => l.setStyle(zoneShapeStyle(e.shape.type === "polygon" ? "poly" : (i === 0 ? "casing" : "line"), phase)));
+          e.made.forEach(l => { const n = l.getElement && l.getElement(); if (n) { n.classList.toggle("off", phase === "off"); n.setAttribute("aria-hidden", phase === "off" ? "true" : "false"); } });
+        } else {
+          e.wash.setStyle(zoneStyle(phase));
+          const n = e.wash.getElement(); if (!n) return;
+          n.classList.toggle("off", phase === "off");
+          n.setAttribute("aria-hidden", phase === "off" ? "true" : "false");
+        }
       });
       layoutLabels();
     };
-    hoodCtl = { setActive: () => paintLayers() };
-    zoneCtl = { setActive: () => paintLayers() };
     // Pins that would sit on top of each other collapse into a count badge;
     // tapping it zooms in. Nothing is nudged, so every pin stays on its place.
     let drawn = [];
-    // what renderPins actually put on the map: used by the name layout
     let pinGeo = [];
     const addSpotMarker = (s) => {
       const mk = lf().marker([s.lat, s.lng], { icon: spotPin(s.k), title: L(s.n), riseOnHover: true })
@@ -2177,8 +2691,13 @@
       if (!spotCtx || spotCtx.map !== map) return;
       layer.clearLayers();
       pinGeo = [];
-      if (!drawn.length) return;
       if (!map.getSize().x) return;
+      // a street or a block draws its shape first, so its pin sits on top
+      drawn.forEach(s => {
+        const sh = spotShape(s);
+        if (sh) drawShape(sh, (part) => spotShapeStyle(s, part), layer, () => { showPreview(s); focusSpotRow(s.id); });
+      });
+      if (!drawn.length) return;
       const pts = drawn.map(s => map.latLngToContainerPoint([s.lat, s.lng]));
       const used = new Array(drawn.length).fill(false);
       const groups = [];
@@ -2206,38 +2725,31 @@
           .on("click", () => map.setView([lat, lng], Math.min(map.getZoom() + 2, 16), { animate: true }));
       });
       layoutLabels();
-      // the map may still be settling under the pins: place the names once more
       setTimeout(layoutLabels, 260);
     };
     spotCtx.draw = (rows) => {
       drawn = rows;
       layer.clearLayers();
-      const hood = state.spotArea && state.spotArea !== "all" && state.spotArea !== "zones" ? hoods.find(h => h.id === state.spotArea) : null;
-      if (hood && hood.pts.length > 1) {
-        // chosen hood: show the whole district, not just its pins
-        map.fitBounds(lf().latLngBounds(hood.pts.map(s => [s.lat, s.lng])).pad(0.45), { padding: [20, 20], updateWhenIdle: false, maxZoom: 15 });
-      } else if (rows.length > 1) map.fitBounds(lf().latLngBounds(rows.map(s => [s.lat, s.lng])), { padding: [30, 30], updateWhenIdle: false, maxZoom: 15 });
-      else if (rows.length === 1) map.setView([rows[0].lat, rows[0].lng], 15);
-      setTimeout(renderPins, 60);
-    };
-    // Caution chip: the pins stay as context, the view moves to the warning fields.
-    spotCtx.fitZones = () => {
-      drawn = city.spots;
-      if (zones.length > 1) map.fitBounds(lf().latLngBounds(zones.map(z => [z.lat, z.lng])), { padding: [44, 44], updateWhenIdle: false, maxZoom: 13 });
-      else if (zones.length === 1) map.setView([zones[0].lat, zones[0].lng], 14);
+      const pts = [];
+      rows.forEach(s => { pts.push([s.lat, s.lng]); const sh = spotShape(s); if (sh) sh.ll.forEach(p => pts.push(p)); });
+      if (zonesOn()) zones.forEach(z => { if (z.shape) z.shape.ll.forEach(p => pts.push(p)); else pts.push([z.lat, z.lng]); });
+      if (pts.length > 1) map.fitBounds(lf().latLngBounds(pts).pad(0.06), { padding: [26, 26], updateWhenIdle: false, maxZoom: 15 });
+      else if (pts.length === 1) map.setView(pts[0], 15);
       setTimeout(renderPins, 60);
     };
     // Night mode swaps the basemap; the fields need the dark half of their palette too.
     spotCtx.retheme = () => { paintLayers(); };
     map.on("zoomend", () => { scaleHoods(); paintLayers(); setTimeout(renderPins, 60); });
     map.on("moveend", () => setTimeout(layoutLabels, 80));
+    syncChips();
     paintLayers();
-    spotCtx.draw(city.spots);
-    // the container was just filled: a hidden map measures 0×0, so remeasure
+    spotCtx.draw(visible());
     requestAnimationFrame(() => {
       map.invalidateSize();
-      if (spotCtx && spotCtx.map === map) spotCtx.draw(pick(state.spotArea || "all"));
+      if (spotCtx && spotCtx.map === map) spotCtx.draw(visible());
     });
+    // the sheet opens from a tap on a shape as well as on a pin
+    spotCtx.showPreview = showPreview;
   }
 
   /* ---------- spots fallback: areas + signature prices (18 other cities) ---------- */
@@ -2294,16 +2806,8 @@
     if (!meta) return;
     state.toolCity = meta.slug;
     const h = homeC();
-    const v = v9City(meta.slug);
-    const tier = state.calcTier || "mid";
-    const people = state.calcPeople || 1;
-    const days = state.calcDays || 3;
-    const b = v ? v.budgets[tier] : null;
-    const totalLocal = b ? b.total * people * days : 0;
-    const totalHome = totalLocal ? conv(totalLocal, meta.cur, h.cur) : 0;
-    const he = v9HomeEntry();
-    const homeBase = he ? conv(he.budgets[tier].total, he.cur, h.cur) * people * days : null;
-    const diff = homeBase ? totalHome - homeBase : null;
+    const peopleSplit = Math.max(2, Math.min(10, state.splitPeople || 2));
+    const splitPct = Math.max(0, Math.min(50, Number(state.splitPct) || 0));
     const c = meta.cur, sym = meta.sym;
     const convTxt = (amt, from, to) => `${fmtNum(ring(conv(amt, from, to), to), to)} ${to}`;
     const anchorLocal = (amt, cur) => `${fmtNum(amt, cur)} ${cur}`;
@@ -2331,6 +2835,39 @@
       <label class="fld tool-city"><span>${ko ? "도시" : "City"}</span>
         <select id="toolCitySel">${state.list.map(x => `<option value="${x.slug}"${x.slug === meta.slug ? " selected" : ""}>${esc(L(x.name))} · ${x.cur}</option>`).join("")}</select>
       </label>
+      <section class="tool-card split-card">
+        <div class="secthead"><h2>${ko ? "N빵 계산기" : "Split the bill"}</h2><span>${ko ? "현장 계산서" : "at the table"}</span></div>
+        <label class="split-amt"><span>${ko ? "영수증 총액" : "Bill total"}</span>
+          <div class="split-in"><b>${esc(sym)}</b><input id="splitAmt" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value="${esc(state.splitAmt || "")}" aria-label="${ko ? "영수증 총액" : "Bill total"}"><em>${esc(c)}</em></div>
+        </label>
+        <div class="split-row">
+          <span>${ko ? "인원" : "People"}</span>
+          <div class="split-stepper">
+            <button type="button" class="ss-b" data-spp="-1" aria-label="${ko ? "한 명 줄이기" : "One fewer"}"${peopleSplit <= 2 ? " disabled" : ""}>−</button>
+            <b id="splitPeopleTxt">${peopleSplit}${ko ? "명" : ""}</b>
+            <button type="button" class="ss-b" data-spp="1" aria-label="${ko ? "한 명 늘리기" : "One more"}"${peopleSplit >= 10 ? " disabled" : ""}>+</button>
+          </div>
+        </div>
+        <div class="split-row split-pct-row">
+          <span>${ko ? "팁·세금" : "Tip / tax"} <em>${ko ? "선택" : "optional"}</em></span>
+          <div class="chips split-pct" id="splitPctChips">
+            ${[0, 5, 10].map(v => `<button type="button" class="chip${splitPct === v ? " on" : ""}" data-sppct="${v}">${v ? v + "%" : (ko ? "없음" : "none")}</button>`).join("")}
+            <button type="button" class="chip${[0, 5, 10].includes(splitPct) ? "" : " on"}" data-sppct="custom">${ko ? "직접" : "Custom"}</button>
+            <input id="splitPctIn" class="split-pct-in" type="text" inputmode="decimal" value="${[0, 5, 10].includes(splitPct) ? "" : splitPct}" placeholder="%" aria-label="${ko ? "직접 입력한 팁·세금 비율" : "Custom percent"}"${[0, 5, 10].includes(splitPct) ? " hidden" : ""}>
+          </div>
+        </div>
+        <div class="split-out">
+          <div class="split-figs">
+            <div class="sf"><span>${ko ? "총액" : "Total"}</span><b id="splitTotal">—</b><em id="splitTotalHome"></em></div>
+            <div class="sf"><span>${ko ? "1인당" : "Each"}</span><b id="splitEach">—</b><em id="splitEachNote"></em></div>
+            <div class="sf home"><span>${ko ? "내 돈 1인당" : "Each in home"}</span><b id="splitEachHome">—</b><em>${esc(c)} → ${esc(h.cur)}</em></div>
+          </div>
+          <p class="split-note" id="splitNote"></p>
+          <p class="split-tip" id="splitTipNote"></p>
+        </div>
+      </section>
+      </div>
+      <div class="tools-col tools-col-b">
       <section class="tool-card">
         <div class="secthead"><h2>${ko ? "암산 치트시트" : "Mental maths"}</h2><span>${fxLine(c) || "1:1"}</span></div>
         <div class="anchor-grid">
@@ -2341,18 +2878,6 @@
         <p class="cmp-note">${ko ? "지폐를 먼저 내 돈으로 읽는 연습이 빠릅니다. 환율은 실시간 공개 환율, 기준 " : "Read the note first, then your money. Live public rates, "}${updatedTxt()}. ${ko ? "시장·노점에서는 100·1,000 단위로 반올림해 부르세요." : "Round to 100s or 1,000s at markets."}</p>
       </section>
       </div>
-      <div class="tools-col tools-col-b">
-      <section class="tool-card">
-        <div class="secthead"><h2>${ko ? "예산 계산기" : "Trip budget"}</h2><span>${ko ? "숙소 제외" : "no stay"}</span></div>
-        <div class="calc-row"><span>${ko ? "인원" : "People"}</span><div class="chips c3">${[1, 2, 3, 4, 5, 6].map(n => `<button type="button" class="opt${n === people ? " on" : ""}" data-people="${n}">${n}${ko ? "인" : ""}</button>`).join("")}</div></div>
-        <div class="calc-row"><span>${ko ? "일수" : "Days"}</span><div class="chips c4">${[1, 2, 3, 4, 5, 7, 10].map(n => `<button type="button" class="opt${n === days ? " on" : ""}" data-days="${n}">${n}${ko ? "일" : "d"}</button>`).join("")}</div></div>
-        <div class="calc-row"><span>${ko ? "스타일" : "Style"}</span><div class="chips c3">${TIER_ORDER.map(k => `<button type="button" class="opt${k === tier ? " on" : ""}" data-tiert="${k}">${ko ? TIER[k][0] : TIER[k][1]}</button>`).join("")}</div></div>
-        <div class="calc-out">
-          <div class="co-total"><span>${people}${ko ? "인" : "p"} · ${days}${ko ? "일" : "d"} · ${ko ? TIER[tier][0] : TIER[tier][1]}</span><b>${esc(money(totalLocal, sym, c))}</b><em>${esc(homeLabel(totalHome))}</em></div>
-          ${diff != null ? `<p class="bc-cmp ${diff <= 0 ? "good" : "bad"}">${ko ? "내 나라 같은 일정" : "Same trip at home"} ${esc(homeLabel(homeBase))} · ${diff <= 0 ? `${esc(homeLabel(Math.abs(diff)))} ${ko ? "아껴요" : "less"}` : `${esc(homeLabel(diff))} ${ko ? "더 들어요" : "more"}`}</p>` : ""}
-        </div>
-      </section>
-      </div>
       <section class="tool-card">
         <div class="secthead"><h2>${ko ? "점원·기사에게 보여주기" : "Show it to them"}</h2><span>${esc(L(meta.name))}</span></div>
         <button class="big-action" id="toolShow"><span class="ba-ico"><svg><use href="#i-chat"/></svg></span><span><b>${ko ? "주문·요청 쇼카드" : "Order & ask cards"}</b><em>${ko ? "큰 글씨 현지어 문장" : "Full-screen local phrases"}</em></span><svg><use href="#i-chev"/></svg></button>
@@ -2361,9 +2886,83 @@
       </section>`;
     const sel = $("#toolCitySel");
     if (sel) sel.onchange = () => { state.toolCity = sel.value; S.setPref("toolCity", sel.value); renderTools(); };
-    $("#toolsBody").querySelectorAll("[data-people]").forEach(b => b.onclick = () => { state.calcPeople = +b.dataset.people; renderTools(); });
-    $("#toolsBody").querySelectorAll("[data-days]").forEach(b => b.onclick = () => { state.calcDays = +b.dataset.days; renderTools(); });
-    $("#toolsBody").querySelectorAll("[data-tiert]").forEach(b => b.onclick = () => { state.calcTier = b.dataset.tiert; renderTools(); });
+    /* N빵: every edit re-paints the three figures in place, so the amount field
+       keeps its cursor and the number changes as you type. */
+    const splitDec = NO_DEC.has(c) ? 0 : 2;
+    const splitFmt = (v) => (NO_DEC.has(c) ? Math.round(v) : Math.round(v * 100) / 100)
+      .toLocaleString(state.lang === "ko" ? "ko-KR" : "en-US", { minimumFractionDigits: 0, maximumFractionDigits: splitDec });
+    const updateSplit = () => {
+      const inp = $("#splitAmt");
+      if (inp) state.splitAmt = inp.value;
+      const raw = inp ? numVal(inp.value) : NaN;
+      const amt = isFinite(raw) && raw > 0 ? raw : 0;
+      const pct = Math.max(0, Math.min(50, Number(state.splitPct) || 0));
+      const people = Math.max(2, Math.min(10, state.splitPeople || 2));
+      const total = amt * (1 + pct / 100);
+      const each = people ? total / people : 0;
+      const set = (id, txt) => { const el = $("#" + id); if (el) el.textContent = txt; };
+      set("splitTotal", amt > 0 ? sym + splitFmt(total) : "—");
+      set("splitEach", amt > 0 ? sym + splitFmt(each) : "—");
+      set("splitTotalHome", amt > 0 ? homeLabel(conv(total, c, h.cur)) : "");
+      set("splitEachHome", amt > 0 ? homeLabel(conv(each, c, h.cur)) : "—");
+      set("splitEachNote", amt > 0 ? `${people}${ko ? "명" : "p"}${pct ? ` · +${pct}%` : ""}` : "");
+      const nt = $("#splitNote");
+      if (nt) {
+        if (!amt) nt.textContent = ko ? "영수증 총액을 넣으면 1인당 금액이 바로 나옵니다." : "Enter the bill total to see the split.";
+        else if (pct) nt.textContent = ko ? `팁·세금 ${pct}%를 더한 총액 기준입니다. 1인당 금액은 반올림해서 보여줘요.` : `Includes ${pct}% tip/tax. Per-person amounts are rounded.`;
+        else nt.textContent = ko ? "영수증에 봉사료·세금이 따로 붙었으면 위에서 더하세요." : "If service or tax is added on the bill, add it above.";
+      }
+      const tt = (state.packs[meta.slug] || {}).tax_tip;
+      const tip = $("#splitTipNote");
+      if (tip) tip.textContent = (tt && tt.note) ? L(tt.note) : "";
+    };
+    const amtIn = $("#splitAmt");
+    if (amtIn) {
+      amtIn.addEventListener("input", updateSplit);
+      amtIn.addEventListener("change", () => {
+        const v = numVal(amtIn.value);
+        if (isFinite(v) && v > 0) amtIn.value = splitFmt(v);
+        updateSplit();
+      });
+    }
+    const syncPeople = () => {
+      const b = $("#splitPeopleTxt");
+      if (b) b.textContent = `${state.splitPeople}${ko ? "명" : "p"}`;
+      $("#toolsBody").querySelectorAll("[data-spp]").forEach(x => {
+        x.disabled = x.dataset.spp === "-1" ? state.splitPeople <= 2 : state.splitPeople >= 10;
+      });
+    };
+    $("#toolsBody").querySelectorAll("[data-spp]").forEach(b => b.onclick = () => {
+      state.splitPeople = Math.max(2, Math.min(10, (state.splitPeople || 2) + (+b.dataset.spp)));
+      syncPeople(); updateSplit();
+    });
+    const pctChips = $$("#splitPctChips [data-sppct]");
+    const pctIn = $("#splitPctIn");
+    const paintPct = () => {
+      const isCustom = ![0, 5, 10].includes(Number(state.splitPct) || 0);
+      pctChips.forEach(x => x.classList.toggle("on", isCustom ? x.dataset.sppct === "custom" : +x.dataset.sppct === Number(state.splitPct)));
+      if (pctIn) pctIn.hidden = !isCustom;
+    };
+    pctChips.forEach(b => b.onclick = () => {
+      if (b.dataset.sppct === "custom") {
+        if (pctIn) { pctIn.hidden = false; pctIn.focus(); pctIn.select(); }
+        pctChips.forEach(x => x.classList.toggle("on", x.dataset.sppct === "custom"));
+        return;
+      }
+      state.splitPct = +b.dataset.sppct;
+      if (pctIn) pctIn.value = "";
+      paintPct(); updateSplit();
+    });
+    if (pctIn) pctIn.addEventListener("input", () => {
+      const v = numVal(pctIn.value);
+      state.splitPct = isFinite(v) ? Math.max(0, Math.min(50, v)) : 0;
+      paintPct(); updateSplit();
+    });
+    updateSplit();
+    // the city's own "++" note needs the pack; the tools screen itself never loads one
+    if (!(state.packs[meta.slug] || {}).tax_tip) {
+      loadCity(meta.slug).then(() => { if (state.view === "tools") updateSplit(); }).catch(() => { });
+    }
     const loadAnd = (fn) => async () => { try { const p = await loadCity(meta.slug); fn(p); } catch (e) { toast(t("cityLoadFail")); } };
     const ts = $("#toolShow"); if (ts) ts.onclick = loadAnd((p) => openShowcards(p, "order"));
     const tc = $("#toolCard"); if (tc) tc.onclick = loadAnd((p) => openCard(p, false));
@@ -2807,10 +3406,12 @@
     const ko = state.lang === "ko";
     const base = ko ? "ko/" : "en/";
     el.innerHTML = ko
-      ? `<p><b>LocalVible</b> 현지 여행 바이블 · 데이터 기준 2026-12-01 · <a href="${base}methodology/">데이터 기준</a> · <a href="${base}about/">소개</a> · <a href="${base}privacy/">개인정보</a> · <a href="${base}affiliate/">제휴 고지</a></p>
+      ? `<nav class="foot-links" aria-label="사이트 안내"><a href="about.html">소개</a><a href="contact.html">문의</a><a href="privacy.html">개인정보</a><a href="terms.html">이용약관</a><a href="${base}methodology/">데이터 기준</a><a href="${base}affiliate/">제휴 고지</a></nav>
+         <p><b>LocalVible</b> 현지 여행 바이블 · 데이터 기준 2026-12-01 · 회원가입 없이 쓰고, 입력한 값은 이 기기에만 저장됩니다.</p>
          <p>환율은 <a href="https://open.er-api.com" target="_blank" rel="noopener noreferrer">open.er-api.com</a>의 공개 환율을 씁니다. 가격은 공개 요금표·현지 물가 자료를 교차한 범위이며 현장에서 달라질 수 있습니다.</p>
          <p>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. Amazon Associate로서 해당 구매에서 수수료를 받습니다.</p>`
-      : `<p><b>LocalVible</b> — The Local Travel Bible · data as of 2026-12-01 · <a href="${base}methodology/">How the data works</a> · <a href="${base}about/">About</a> · <a href="${base}privacy/">Privacy</a> · <a href="${base}affiliate/">Affiliate notice</a></p>
+      : `<nav class="foot-links" aria-label="Site"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="${base}methodology/">How the data works</a><a href="${base}affiliate/">Affiliate notice</a></nav>
+         <p><b>LocalVible</b> — The Local Travel Bible · data as of 2026-12-01 · No account, and what you type stays on this device.</p>
          <p>Rates come from the public <a href="https://open.er-api.com" target="_blank" rel="noopener noreferrer">open.er-api.com</a> feed. Prices are ranges cross-checked against public tariffs and local price data and can differ on the ground.</p>
          <p>We take part in the Coupang Partners programme and the Amazon Associates programme and may earn a commission on qualifying purchases.</p>`;
   }
@@ -3372,6 +3973,18 @@
       </div>`;
   }
 
+  // A board price has nothing to judge: the sheet and the quick judge both show
+  // the one number, the country it is written in, and why there is no haggling.
+  function fixedHTML(it, city) {
+    const cur = city.cur;
+    return `<div class="fixed-price">
+        <div class="fp-head"><span class="fp-badge">${t("fixedBadge")}</span><span>${it.vl ? esc(venueLabel(it.vl)) : esc(catLabel(it.c))}</span></div>
+        <div class="fp-value"><span>${t("fairRange")}</span><b>${esc(range(it, city))}</b><em>${esc(homeRange(it, cur))}</em></div>
+        <p class="fp-note">${t("fixedNote")}</p>
+      </div>`;
+  }
+  const isJudgeable = (it) => !!it && !it.fixed && !!(it.ng || it.c === "taxi");
+
   function openItem(city, it) {
     judgeQuick = false;
     const lg = state.lang, sym = city.sym, cur = city.cur;
@@ -3393,11 +4006,7 @@
       <div class="sheet-head">
         <div class="sh-txt"><h2 id="sheetTitle">${esc(L(it.n))}</h2><p>${esc(catLabel(it.c))}${it.vl ? " · " + esc(venueLabel(it.vl)) : ""} · ${esc(L(it.s))}</p></div>
       </div>
-      ${(!it.fixed && (it.ng || it.c === "taxi")) ? judgeHTML(it, city) : `<div class="fixed-price">
-        <div class="fp-head"><span class="fp-badge">${t("fixedBadge")}</span><span>${it.vl ? esc(venueLabel(it.vl)) : esc(catLabel(it.c))}</span></div>
-        <div class="fp-value"><span>${t("fairRange")}</span><b>${esc(range(it, city))}</b><em>${esc(homeRange(it, cur))}</em></div>
-        <p class="fp-note">${t("fixedNote")}</p>
-      </div>`}
+      ${isJudgeable(it) ? judgeHTML(it, city) : fixedHTML(it, city)}
       <div class="say">
         <div class="say-head"><h3>${t("sayIt")}</h3><button class="say-more" id="sayShow">${esc(t("showJump"))} →</button></div>
         ${phrases.slice(0, 2).map((p, idx) => `<button class="phrase" data-show="${idx}" aria-label="${esc(lg === "ko" ? p.ko : p.en)}">
@@ -3569,8 +4178,10 @@
 
   /* ---------- quick judge: the home first screen's "price in, verdict out" ----------
      The old road to a verdict was home → city → prices → item → type (4 screens).
-     This sheet takes the city as a select and the city's five most likely items as
-     rows, so one tap from home opens the amount field and the same verdict engine. */
+     v11: the sheet opens on one search field over every row in the city (380–420 of
+     them). The five fixed rows could only ever judge five items and ate half the
+     screen; now the three likeliest asks sit under the field as small chips for the
+     no-typing case, and everything else is one spelling away. */
   function quickItems(pack) {
     const out = [], seen = new Set();
     const add = (it) => {
@@ -3578,10 +4189,61 @@
     };
     pack.items.filter(i => i.top).sort((a, b) => a.top - b.top).slice(0, 3).forEach(add);
     ["-meal", "-short2", "-meter5", "-app5"].forEach(suf => {
-      if (out.length >= 5) return;
+      if (out.length >= 6) return;
       add(pack.items.find(i => i.id.endsWith(suf)));
     });
-    return out.slice(0, 5);
+    return out;
+  }
+  // what the field shows before a single key is pressed: the city's own headline
+  // rows, then the handful a traveller asks about on day one
+  function qjSuggest(pack) {
+    const out = quickItems(pack).slice(0, 3), seen = new Set(out.map(i => i.id));
+    const want = ["-meal", "-meter5", "-short2", "-water", "-coffee", "-sim", "-massage", "-beer", "-app5"];
+    want.forEach(suf => {
+      if (out.length >= 8) return;
+      const it = pack.items.find(i => i.id.endsWith(suf) && !seen.has(i.id));
+      if (it) { seen.add(it.id); out.push(it); }
+    });
+    return out;
+  }
+  const qjFlat = (s) => String(s == null ? "" : s).toLowerCase().replace(/[\s·,\.\-–()/]+/g, "");
+  // One index per city load: matching 400 rows on every keystroke is a scan, not a
+  // build, so the rows are prepared once (name, original name, sub line, category).
+  function qjIndex(pack) {
+    return pack.items.map(it => {
+      const ko = String((it.n && it.n[0]) || "");
+      const en = String((it.n && it.n[1]) || "");
+      const sk = String((it.s && it.s[0]) || "");
+      const se = String((it.s && it.s[1]) || "");
+      const cat = catLabel(it.c);
+      const catEn = (CAT_META[it.c] && CAT_META[it.c].en) || "";
+      return {
+        it, ko, en, sk, se, cat, catEn,
+        nKo: qjFlat(ko), nEn: qjFlat(en),
+        hay: qjFlat(ko + " " + en + " " + sk + " " + se + " " + cat + " " + catEn),
+      };
+    });
+  }
+  function qjScore(row, qn) {
+    if (!qn) return 0;
+    if (row.nKo === qn || row.nEn === qn) return 100;
+    if (row.nKo.startsWith(qn) || row.nEn.startsWith(qn)) return 84;
+    if (row.nKo.includes(qn) || row.nEn.includes(qn)) return 64;
+    if (qjFlat(row.sk).includes(qn) || qjFlat(row.se).includes(qn)) return 36;
+    if (qjFlat(row.cat).includes(qn) || row.catEn.toLowerCase().includes(qn)) return 24;
+    if (row.hay.includes(qn)) return 14;
+    return 0;
+  }
+  function qjSearch(index, q, pack) {
+    const qn = qjFlat(q);
+    if (!qn) return qjSuggest(pack || {}).map(it => ({ it, sub: L(it.s) }));
+    const hits = [];
+    for (const row of index) {
+      const sc = qjScore(row, qn);
+      if (sc) hits.push({ row, sc });
+    }
+    hits.sort((a, b) => b.sc - a.sc || (a.row.ko.length - b.row.ko.length) || a.row.ko.localeCompare(b.row.ko));
+    return hits.slice(0, 24).map(h => ({ it: h.row.it, sub: L(h.row.it.s) }));
   }
   async function openQuickJudge(slug) {
     const ko = state.lang === "ko";
@@ -3592,55 +4254,141 @@
     const body = $("#sheetBody");
     body.innerHTML = `
       <div class="sheet-head"><span class="sh-ico" style="--ac:var(--brand)"><svg><use href="#i-tag"/></svg></span>
-        <div class="sh-txt"><h2 id="sheetTitle">${ko ? "가격 넣고 3초 판정" : "Price in, verdict out"}</h2><p>${ko ? "부른 값이 정상인지 바로 확인" : "Check a quoted price in one screen"}</p></div>
+        <div class="sh-txt"><h2 id="sheetTitle">${ko ? "가격 넣고 3초 판정" : "Price in, verdict out"}</h2><p>${ko ? "품목을 검색해 부른 값을 넣으면 바로 판정" : "Search an item, type the ask, get the verdict"}</p></div>
         <button class="iconbtn" data-close aria-label="${ko ? "닫기" : "Close"}"><svg><use href="#i-close"/></svg></button></div>
       <div class="qj-body">
         <div class="qj-left">
           <label class="qj-city"><span>${ko ? "도시" : "City"}</span><select id="qjCity">${list.map(c => `<option value="${esc(c.slug)}"${c.slug === city0.slug ? " selected" : ""}>${esc(L(c.name))}</option>`).join("")}</select></label>
-          <div class="qj-list" id="qjItems"></div>
+          <div class="qj-search" role="search">
+            <svg class="qj-s-ico"><use href="#i-search"/></svg>
+            <input id="qjSearch" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ko ? "품목 검색 — 택시, 망고, 마사지…" : "Search — taxi, mango, massage…"}" aria-label="${ko ? "품목 검색" : "Search items"}">
+            <button type="button" class="qj-clear" id="qjClear" hidden aria-label="${ko ? "지우기" : "Clear"}"><svg><use href="#i-close"/></svg></button>
+          </div>
+          <div class="qj-chips" id="qjChips"></div>
+          <div class="qj-results" id="qjResults"></div>
+          <div class="qj-picked" id="qjPicked" hidden></div>
         </div>
         <div class="qj-right" id="qjJudge"></div>
       </div>
-      <button type="button" class="qj-more" id="qjMore">${ko ? "이 품목 자세히 · 쇼카드" : "Full item and show card"}<svg><use href="#i-chev"/></svg></button>`;
+      <button type="button" class="qj-more" id="qjMore" hidden>${ko ? "이 품목 자세히 · 쇼카드" : "Full item and show card"}<svg><use href="#i-chev"/></svg></button>`;
     openSheet();
     judgeQuick = true;
     body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
 
-    const paintJudge = (pack, it) => {
+    let pack = null, index = null, chipIds = new Set(), chipCount = 0;
+    const paintJudge = (it) => {
       const box = $("#qjJudge"); if (!box || !it) return;
+      if (!isJudgeable(it)) {
+        box.innerHTML = fixedHTML(it, pack);
+        judgeCtx = { city: pack, it };
+        const more0 = $("#qjMore");
+        if (more0) { more0.hidden = false; more0.onclick = () => openItem(pack, it); }
+        return;
+      }
       box.innerHTML = judgeHTML(it, pack);
       judgeCtx = { city: pack, it };
       const input = $("#jIn");
       if (input) input.addEventListener("input", () => updateJudge(it, pack));
       updateJudge(it, pack);
       const more = $("#qjMore");
-      if (more) more.onclick = () => openItem(pack, it);
+      if (more) {
+        more.hidden = false;
+        more.onclick = () => openItem(pack, it);
+      }
+    };
+    const setPicked = (it) => {
+      const p = $("#qjPicked"); if (!p) return;
+      p.hidden = false;
+      p.innerHTML = `<span class="qp-t"><span class="qp-k">${esc(catLabel(it.c))}</span><b>${esc(L(it.n))}</b></span><span class="qp-r">${esc(range(it, pack))}</span><button type="button" class="qp-x" id="qjChange">${ko ? "바꾸기" : "Change"}</button>`;
+      const ch = $("#qjChange");
+      if (ch) ch.onclick = () => { const s = $("#qjSearch"); if (s) { s.value = ""; showResults(""); s.focus(); } };
+    };
+    const showResults = (q) => {
+      const box = $("#qjResults"), chips = $("#qjChips"), picked = $("#qjPicked");
+      if (!box || !index) return;
+      box.hidden = false;
+      if (chips) chips.hidden = !!q;
+      if (picked) picked.hidden = true;
+      let rows = qjSearch(index, q, pack);
+      if (!q) rows = rows.filter(r => !chipIds.has(r.it.id));
+      if (!rows.length) {
+        box.innerHTML = `<p class="qj-load">${ko ? `“${esc(q)}”에 맞는 품목이 없어요. 다른 말로 찾아보세요.` : `No item matches “${esc(q)}”.`}</p>`;
+        return;
+      }
+      const cap = q
+        ? (ko ? `${rows.length}개` : `${rows.length} found`)
+        : (ko ? `자주 찾는 품목 · ${chipCount}개 품목` : `Most asked · ${chipCount} items`);
+      box.innerHTML = `<p class="qj-cap">${esc(cap)}</p>` +
+        rows.map(r => `<button type="button" class="qj-row" data-qj="${esc(r.it.id)}">
+          <span class="qj-t"><b class="qj-n">${esc(L(r.it.n))}</b><em class="qj-s">${esc(r.sub || catLabel(r.it.c))}</em></span>
+          <span class="qj-r">${esc(range(r.it, pack))}</span></button>`).join("");
+      box.querySelectorAll("[data-qj]").forEach(b => b.onclick = () => {
+        const it = pack.items.find(x => x.id === b.dataset.qj);
+        if (!it) return;
+        const s = $("#qjSearch");
+        if (s) s.value = L(it.n);
+        box.hidden = true;
+        $("#qjChips").hidden = true;
+        setPicked(it);
+        paintJudge(it);
+        const inp = $("#jIn"); if (inp) inp.focus({ preventScroll: true });
+      });
     };
     const load = async (s) => {
-      const items = $("#qjItems"), judgeBox = $("#qjJudge");
-      if (!items || !judgeBox) return;
-      items.innerHTML = `<p class="qj-load">${ko ? "불러오는 중…" : "Loading…"}</p>`;
-      judgeBox.innerHTML = "";
-      let pack;
-      try { pack = await loadCity(s); } catch (e) { items.innerHTML = `<p class="qj-load">${ko ? "이 도시 데이터를 불러오지 못했어요" : "Could not load this city"}</p>`; return; }
-      const rows = quickItems(pack);
-      if (!rows.length) { items.innerHTML = `<p class="qj-load">${ko ? "판정할 품목이 없어요" : "No items to judge"}</p>`; return; }
-      items.innerHTML = rows.map(it => `<button type="button" class="qj-row" data-qj="${esc(it.id)}"><span class="qj-n">${esc(L(it.n))}</span><span class="qj-r">${esc(range(it, pack))}</span></button>`).join("");
-      const pick = (id) => {
-        const it = rows.find(r => r.id === id) || rows[0];
-        items.querySelectorAll("[data-qj]").forEach(b => b.classList.toggle("on", b.dataset.qj === it.id));
-        paintJudge(pack, it);
-        const inp = $("#jIn"); if (inp) inp.focus({ preventScroll: true });
-      };
-      items.querySelectorAll("[data-qj]").forEach(b => b.onclick = () => pick(b.dataset.qj));
-      pick(rows[0].id);
+      const results = $("#qjResults"), judgeBox = $("#qjJudge"), chips = $("#qjChips");
+      if (!results || !judgeBox) return;
+      results.innerHTML = `<p class="qj-load">${ko ? "불러오는 중…" : "Loading…"}</p>`;
+      judgeBox.innerHTML = `<div class="qj-hint"><b>${ko ? "품목을 고르면 바로 판정합니다" : "Pick an item and judge it"}</b><p>${ko ? "위에서 검색하거나 자주 찾는 품목을 누르세요. 정상 시세와 판정이 이 자리에 나옵니다." : "Search above or tap a common ask — the fair range and verdict appear here."}</p></div>`;
+      $("#qjMore").hidden = true;
+      $("#qjPicked").hidden = true;
+      try { pack = await loadCity(s); } catch (e) {
+        results.innerHTML = `<p class="qj-load">${ko ? "이 도시 데이터를 불러오지 못했어요" : "Could not load this city"}</p>`;
+        return;
+      }
+      index = qjIndex(pack);
+      chipCount = new Intl.NumberFormat(ko ? "ko-KR" : "en-US").format(pack.items.length);
+      const sub = document.querySelector("#qjSearch");
+      const chipsRows = quickItems(pack).slice(0, 3);
+      chipIds = new Set(chipsRows.map(it => it.id));
+      if (chips) {
+        chips.hidden = false;
+        chips.innerHTML = chipsRows.map(it => `<button type="button" class="qj-chip" data-quick="${esc(it.id)}">${esc(L(it.n))}</button>`).join("");
+        chips.querySelectorAll("[data-quick]").forEach(b => b.onclick = () => {
+          const it = pack.items.find(x => x.id === b.dataset.quick);
+          if (!it) return;
+          $("#qjSearch").value = L(it.n);
+          $("#qjResults").hidden = true;
+          chips.hidden = true;
+          setPicked(it); paintJudge(it);
+          const inp = $("#jIn"); if (inp) inp.focus({ preventScroll: true });
+        });
+      }
+      if (sub) sub.value = "";
+      showResults("");
     };
+    const search = $("#qjSearch");
+    let qjTimer = 0;
+    if (search) {
+      const onType = () => {
+        const q = search.value.trim();
+        const cl = $("#qjClear"); if (cl) cl.hidden = !q;
+        clearTimeout(qjTimer);
+        qjTimer = setTimeout(() => showResults(q), 40);
+      };
+      search.addEventListener("input", onType);
+      search.addEventListener("focus", () => { if (!search.value.trim()) showResults(""); });
+      search.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+          const firstRow = $("#qjResults") && $("#qjResults").querySelector("[data-qj]");
+          if (firstRow) { e.preventDefault(); firstRow.click(); }
+        }
+      });
+    }
+    const clr = $("#qjClear");
+    if (clr) clr.onclick = () => { const s = $("#qjSearch"); s.value = ""; clr.hidden = true; showResults(""); s.focus(); };
     const sel = $("#qjCity");
     if (sel) sel.onchange = () => load(sel.value);
     await load(city0.slug);
-    // the sheet is only useful once the amount field has the cursor
-    const inp = $("#jIn");
-    if (inp) setTimeout(() => { try { inp.focus({ preventScroll: true }); } catch (e) { } }, 320);
   }
 
   function affFor(city, it) {

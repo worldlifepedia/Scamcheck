@@ -1,0 +1,97 @@
+{
+ "slug": "zurich",
+ "name": [
+  "취리히",
+  "Zurich"
+ ],
+ "tz": "Europe/Zurich",
+ "lat": 47.3769,
+ "lng": 8.5417,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 4.5,
+   "lo": -1.8,
+   "rain_mm": 100,
+   "rain_days": 14.4
+  },
+  {
+   "m": 2,
+   "hi": 7.4,
+   "lo": -0.8,
+   "rain_mm": 76,
+   "rain_days": 11.9
+  },
+  {
+   "m": 3,
+   "hi": 10.8,
+   "lo": 1.0,
+   "rain_mm": 74,
+   "rain_days": 12.8
+  },
+  {
+   "m": 4,
+   "hi": 14.6,
+   "lo": 4.0,
+   "rain_mm": 96,
+   "rain_days": 12.6
+  },
+  {
+   "m": 5,
+   "hi": 18.0,
+   "lo": 8.5,
+   "rain_mm": 136,
+   "rain_days": 17.3
+  },
+  {
+   "m": 6,
+   "hi": 23.1,
+   "lo": 13.4,
+   "rain_mm": 129,
+   "rain_days": 15.2
+  },
+  {
+   "m": 7,
+   "hi": 25.1,
+   "lo": 15.5,
+   "rain_mm": 119,
+   "rain_days": 14.7
+  },
+  {
+   "m": 8,
+   "hi": 24.8,
+   "lo": 15.4,
+   "rain_mm": 117,
+   "rain_days": 12.4
+  },
+  {
+   "m": 9,
+   "hi": 20.0,
+   "lo": 11.5,
+   "rain_mm": 91,
+   "rain_days": 11.5
+  },
+  {
+   "m": 10,
+   "hi": 15.3,
+   "lo": 7.4,
+   "rain_mm": 85,
+   "rain_days": 11.2
+  },
+  {
+   "m": 11,
+   "hi": 8.8,
+   "lo": 2.6,
+   "rain_mm": 95,
+   "rain_days": 12.8
+  },
+  {
+   "m": 12,
+   "hi": 5.7,
+   "lo": -0.3,
+   "rain_mm": 97,
+   "rain_days": 14.2
+  }
+ ]
+}

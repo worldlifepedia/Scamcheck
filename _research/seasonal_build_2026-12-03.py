@@ -138,6 +138,24 @@ KO_NAME = {
     "Victory Day": "승전기념일",
 }
 
+
+KO_NAME.update({
+    "National Holiday": "국경일", "Anzac Day": "안작의 날", "Australia Day": "호주 데이",
+    "Canada Day": "캐나다 데이", "National Day for Truth and Reconciliation": "진실과 화해의 날",
+    "Thanksgiving": "추수감사절", "Victoria Day": "빅토리아 데이", "Swiss National Day": "스위스 국경일",
+    "Chinese New Year (Spring Festival)": "춘절", "Dragon Boat Festival": "단오절",
+    "Mid-Autumn Festival": "중추절", "German Unity Day": "독일 통일의 날", "Annunciation": "수태고지",
+    "Clean Monday": "정결 월요일", "Ochi Day": "오히의 날", "Boxing Day": "박싱 데이",
+    "Ching Ming Festival": "청명절", "Chung Yeung Festival": "중양절",
+    "Day following the Mid-Autumn Festival": "중추절 다음 날", "Holy Saturday": "성토요일",
+    "Hong Kong Special Administrative Region Establishment Day": "홍콩 특별행정구 설립기념일",
+    "Second day of Lunar New Year": "음력설 둘째 날", "Third day of Lunar New Year": "음력설 셋째 날",
+    "All Saints' Day Eve": "만성절 전야", "Bonifacio Day": "보니파시오의 날", "Day of Valor": "용기의 날",
+    "Feast of the Immaculate Conception of Mary": "성모 무염시태 축일",
+    "Last Day of The Year": "연말", "National Heroes Day": "국가 영웅의 날",
+    "Ninoy Aquino Day": "니노이 아키노의 날", "Rizal Day": "리잘의 날",
+})
+
 # names whose Korean differs by country
 KO_OVERRIDE = {
     ("KR", "Memorial Day"): "현충일",
@@ -193,6 +211,14 @@ COUNTRY_NAME = {
     "MX": ("멕시코", "Mexico"),
 }
 
+
+COUNTRY_NAME.update({
+    "HK": ("홍콩", "Hong Kong"), "MO": ("마카오", "Macau"), "CN": ("중국", "China"),
+    "PH": ("필리핀", "Philippines"), "MY": ("말레이시아", "Malaysia"), "AT": ("오스트리아", "Austria"),
+    "CH": ("스위스", "Switzerland"), "DE": ("독일", "Germany"), "GR": ("그리스", "Greece"),
+    "QA": ("카타르", "Qatar"), "AU": ("호주", "Australia"), "CA": ("캐나다", "Canada"),
+})
+
 # per-country default impact & one-line note for a public holiday
 STYLE = {
     "TH": ("some_closed", "관공서·은행 휴무. 쇼핑몰·식당은 대부분 영업하고 관광지는 더 붐빕니다."),
@@ -218,6 +244,22 @@ STYLE = {
     "US": ("some_closed", "은행·관공서 휴무. 상점은 영업하고 세일로 붐빕니다."),
     "MX": ("some_closed", "은행·관공서 휴무. 상점은 대부분 영업합니다."),
 }
+
+
+STYLE.update({
+    "HK": ("some_closed", "관공서·은행 휴무. 쇼핑몰·식당은 대부분 영업하고 관광지가 붐빕니다."),
+    "MO": ("some_closed", "관공서·은행 휴무. 카지노·호텔 식당은 영업합니다."),
+    "CN": ("some_closed", "관공서·은행 휴무. 연휴엔 관광지가 매우 붐비고 항공·숙소가 오릅니다."),
+    "PH": ("shop_closed", "관공서·은행·일부 상점 휴무. 몰·식당은 대부분 영업합니다."),
+    "MY": ("some_closed", "관공서·은행 휴무. 몰은 영업하고 연휴엔 도로가 막힙니다."),
+    "AT": ("shop_closed", "관공서·은행·대부분의 상점이 문을 닫습니다."),
+    "CH": ("some_closed", "관공서·은행 휴무. 주(州)별 공휴일이 달라 상점 상황이 다릅니다."),
+    "DE": ("shop_closed", "관공서·은행·대부분의 상점이 문을 닫습니다."),
+    "GR": ("some_closed", "관공서·은행 휴무. 관광지·타베르나는 대부분 영업합니다."),
+    "QA": ("some_closed", "관공서 휴무. 몰·호텔 식당은 영업합니다."),
+    "AU": ("some_closed", "관공서·은행 휴무. 대형마트·식당은 영업하고 일부는 할증료를 붙입니다."),
+    "CA": ("some_closed", "관공서·은행 휴무. 몰·식당은 영업합니다."),
+})
 
 # curated overrides: id -> (severity, extra impacts, ko note, en note)
 CURATED_PUBLIC = {
@@ -498,6 +540,88 @@ def curated_country_holidays(iso):
             E("vn-hung-kings", "public", "훙왕 기일", "Hung Kings' Commemoration Day", 4,
               ["2026-04-26", "2027-04-16", "2028-04-04"], "medium",
               ["some_closed", "crowded"], "북부 푸토 사원은 성지 순례객으로 붐빕니다.", verify=True, recurring="lunar"),
+        ]
+    return out
+
+
+def curated_extra(iso):
+    """Macau, Malaysia and Qatar are not in Nager; China's golden weeks are longer
+    than the API's national list."""
+    out = []
+    if iso == "MO":
+        out += [
+            E("mo-new-year", "public", "새해 첫날", "New Year's Day", 1,
+              [d for y in YEARS for d in iso_dates(y, 1, 1)], "medium", ["some_closed"]),
+            E("mo-cny", "public", "춘절", "Lunar New Year", 2,
+              [d for y in (2026,) for d in iso_dates(y, 2, 17, 2, 19)] +
+              [d for y in (2027,) for d in iso_dates(y, 2, 6, 2, 8)] +
+              [d for y in (2028,) for d in iso_dates(y, 1, 26, 1, 28)], "high",
+              ["shop_closed", "crowded", "price_up"], "춘절 연휴. 작은 상점이 1~2일 쉬고 카지노·호텔은 붐빕니다.", recurring="lunar"),
+            E("mo-ching-ming", "public", "청명절", "Ching Ming Festival", 4,
+              ["2026-04-05", "2027-04-05", "2028-04-04"], "medium", ["some_closed"], "성묘 명절. 관공서 휴무.", verify=True, recurring="lunar"),
+            E("mo-labour", "public", "노동절", "Labour Day", 5,
+              [d for y in YEARS for d in iso_dates(y, 5, 1)], "medium", ["some_closed"]),
+            E("mo-buddha", "public", "부처님 오신 날", "Buddha's Birthday", 5,
+              ["2026-05-24", "2027-05-13", "2028-05-02"], "medium", ["some_closed", "crowded"], "사원 행사로 붐빕니다.", verify=True, recurring="lunar"),
+            E("mo-tuen-ng", "public", "단오절", "Tuen Ng Festival", 6,
+              ["2026-06-19", "2027-06-09", "2028-05-28"], "medium", ["crowded"], "용선 경기. 남완호 주변이 붐빕니다.", recurring="lunar"),
+            E("mo-mid-autumn", "public", "중추절 다음 날", "Day after Mid-Autumn", 9,
+              ["2026-09-26", "2027-09-16", "2028-10-04"], "medium", ["crowded"], "등불·월병. 세나도 광장이 붐빕니다.", recurring="lunar"),
+            E("mo-national", "public", "중국 국경일", "National Day", 10,
+              [d for y in YEARS for d in iso_dates(y, 10, 1, 10, 2)], "high", ["crowded", "price_up"], "10/1~2 연휴. 관광지와 국경이 붐빕니다."),
+            E("mo-chung-yeung", "public", "중양절", "Chung Yeung Festival", 10,
+              ["2026-10-18", "2027-10-08", "2028-10-26"], "medium", ["crowded"], "등산 명절. 사원·산이 붐빕니다.", recurring="lunar"),
+            E("mo-sar", "public", "마카오 특별행정구 설립기념일", "Macau SAR Establishment Day", 12,
+              [d for y in YEARS for d in iso_dates(y, 12, 20)], "medium", ["some_closed", "crowded"]),
+            E("mo-christmas", "public", "크리스마스", "Christmas", 12,
+              [d for y in YEARS for d in iso_dates(y, 12, 24, 12, 25)], "high", ["crowded", "price_up"], "카지노·호텔이 만실이고 페리·항공이 붐빕니다."),
+        ]
+    if iso == "MY":
+        out += [
+            E("my-new-year", "public", "새해 첫날", "New Year's Day", 1,
+              [d for y in YEARS for d in iso_dates(y, 1, 1)], "medium", ["some_closed"]),
+            E("my-cny", "public", "춘절", "Chinese New Year", 2,
+              [d for y in (2026,) for d in iso_dates(y, 2, 17, 2, 18)] +
+              [d for y in (2027,) for d in iso_dates(y, 2, 6, 2, 7)] +
+              [d for y in (2028,) for d in iso_dates(y, 1, 26, 1, 27)], "high",
+              ["shop_closed", "crowded", "price_up"], "춘절 연휴. 상점 상당수가 1~2일 쉬고 코타키나발루에 국내 관광객이 몰립니다.", recurring="lunar"),
+            E("my-labour", "public", "노동절", "Labour Day", 5,
+              [d for y in YEARS for d in iso_dates(y, 5, 1)], "medium", ["some_closed"]),
+            E("my-wesak", "public", "베삭 축제", "Wesak Day", 5,
+              ["2026-05-31", "2027-05-20", "2028-05-09"], "medium", ["some_closed", "crowded"], "사원 행사. 관공서 휴무.", verify=True, recurring="lunar"),
+            E("my-agong", "public", "국왕 탄생일", "Agong's Birthday", 6,
+              [d for y in YEARS for d in iso_dates(y, 6, 1)], "medium", ["some_closed"]),
+            E("my-merdeka", "public", "독립기념일", "Merdeka Day", 8,
+              [d for y in YEARS for d in iso_dates(y, 8, 31)], "medium", ["some_closed", "crowded"]),
+            E("my-day", "public", "말레이시아의 날", "Malaysia Day", 9,
+              [d for y in YEARS for d in iso_dates(y, 9, 16)], "medium", ["some_closed"]),
+            E("my-deepavali", "public", "디파발리", "Deepavali", 11,
+              ["2026-11-08", "2027-10-29", "2028-10-17"], "medium", ["some_closed", "crowded"], "인도계 명절. 상점 일부 휴무.", recurring="lunar"),
+            E("my-christmas", "public", "크리스마스", "Christmas Day", 12,
+              [d for y in YEARS for d in iso_dates(y, 12, 25)], "medium", ["some_closed", "crowded"]),
+        ]
+    if iso == "QA":
+        out += [
+            E("qa-sport", "public", "국가 스포츠의 날", "National Sports Day", 2,
+              [d for y in YEARS for d in iso_dates(y, 2, 11)], "medium", ["some_closed"], "관공서 휴무, 야외 행사가 열립니다.", verify=True),
+            E("qa-eid-fitr", "public", "이드 알피트르", "Eid al-Fitr", 3,
+              ["2026-03-20", "2027-03-10", "2028-02-27"], "high", ["shop_closed", "crowded", "price_up"], "3일 연휴. 몰은 밤늦게까지 붐빕니다.", verify=True, recurring="lunar"),
+            E("qa-eid-adha", "public", "이드 알아드하", "Eid al-Adha", 5,
+              ["2026-05-27", "2027-05-17", "2028-05-06"], "high", ["shop_closed", "crowded"], "4일 연휴. 공항이 매우 붐빕니다.", verify=True, recurring="lunar"),
+            E("qa-national", "public", "카타르 국경일", "National Day", 12,
+              [d for y in YEARS for d in iso_dates(y, 12, 18)], "high", ["crowded", "transport_busy"], "퍼레이드와 불꽃. 코르니시 도로가 통제됩니다."),
+        ]
+    if iso == "CN":
+        out += [
+            E("cn-spring-festival", "period", "춘절 연휴", "Spring Festival travel rush", 2,
+              [d for y in (2026,) for d in iso_dates(y, 2, 15, 2, 23)] +
+              [d for y in (2027,) for d in iso_dates(y, 2, 4, 2, 12)] +
+              [d for y in (2028,) for d in iso_dates(y, 1, 24, 2, 1)], "high",
+              ["shop_closed", "crowded", "price_up", "transport_busy"],
+              "춘절 연휴. 40일 이동 대란으로 기차·항공이 만석이고 소도시 식당이 쉽니다. 상하이·베이징은 오히려 한산합니다.", verify=True, recurring="lunar"),
+            E("cn-golden-week", "period", "국경절 연휴", "National Day Golden Week", 10,
+              [d for y in YEARS for d in iso_dates(y, 10, 1, 10, 7)], "high",
+              ["crowded", "price_up", "book_ahead"], "10/1~7 연휴. 관광지가 인산인해이고 숙소가 2배가 됩니다.", recurring="annual"),
         ]
     return out
 
@@ -1287,6 +1411,338 @@ CITY = {
   ]},
 }
 
+CITY.update({
+"kyoto": {"festivals": [
+    E("kyo-gion", "festival", "기온 마쓰리", "Gion Matsuri", 7,
+      [d for y in YEARS for d in iso_dates(y, 7, 1, 7, 31)], "high", ["crowded", "price_up", "traffic_control"],
+      "7월 한 달 행렬과 야경, 17일·24일이 본행렬입니다. 시조·가와라마치가 통제되고 숙소가 2배가 됩니다.", verify=True, recurring="annual")],
+  "patterns": [
+    {"id": "jp-temple-hours", "kind": "weekly", "weekdays": [], "months": [], "severity": "medium",
+     "title": {"ko": "사찰은 16~17시에 닫아요", "en": "Temples close 16:00–17:00"},
+     "detail": {"ko": "마지막 입장은 30분 전. 아침 8~9시에 여는 곳이 많아 오전에 사찰, 오후에 시장이 효율적입니다.",
+                "en": "Last entry is 30 minutes before closing; many open 8–9am, so temples in the morning and markets after lunch."}},
+    {"id": "jp-autumn-leaf", "kind": "seasonal", "weekdays": [], "months": [11], "severity": "high",
+     "title": {"ko": "11월 단풍철엔 두 배로 붐벼요", "en": "November foliage doubles the crowds"},
+     "detail": {"ko": "도후쿠지·기요미즈데라 대기가 40분을 넘습니다. 평일 오전 8시 전이 유일한 한적한 시간입니다.",
+                "en": "Queues at Tofuku-ji and Kiyomizu-dera pass 40 minutes; before 08:00 on a weekday is the only quiet slot."}},
+  ]},
+"sapporo": {"festivals": [
+    E("sap-snow", "festival", "삿포로 눈 축제", "Sapporo Snow Festival", 2,
+      [d for y in YEARS for d in iso_dates(y, 2, 4, 2, 11)], "high", ["crowded", "price_up", "book_ahead"],
+      "2월 첫 주 오도리·스스키노에 눈 조각이 늘어섭니다. 숙소는 3개월 전에 마감되고 가격이 2배가 됩니다.", verify=True, recurring="annual")],
+  "patterns": [
+    {"id": "jp-ski-season", "kind": "seasonal", "weekdays": [], "months": [12, 1, 2, 3], "severity": "medium",
+     "title": {"ko": "12~3월은 스키 시즌", "en": "Ski season runs Dec–Mar"},
+     "detail": {"ko": "데이네·곤도 스키장 셔틀이 8시에 출발합니다. 장비는 시내 렌탈이 공항보다 20% 쌉니다.",
+                "en": "Teine and Kondo shuttles leave at 08:00; gear in town costs 20% less than at the airport."}},
+    {"id": "jp-snow-ice", "kind": "seasonal", "weekdays": [], "months": [12, 1, 2], "severity": "high",
+     "title": {"ko": "보도가 얼어요", "en": "Pavements freeze"},
+     "detail": {"ko": "12~2월 보도가 얼어 낙상이 잦습니다. 방수 미끄럼 방지 부츠를 신으세요.",
+                "en": "Pavements freeze Dec–Feb and falls are common; wear waterproof grippy boots."}},
+  ]},
+"hongkong": {"festivals": [
+    E("hkg-cny", "festival", "춘절", "Chinese New Year", 2,
+      ["2026-02-17", "2026-02-18", "2026-02-19", "2027-02-06", "2027-02-07", "2027-02-08", "2028-01-26", "2028-01-27", "2028-01-28"],
+      "high", ["shop_closed", "crowded", "price_up"], "작은 상점이 1~2일 쉬고, 침사추이·몽콕이 매우 붐빕니다.", verify=True, recurring="lunar")],
+  "patterns": [
+    {"id": "hk-typhoon", "kind": "seasonal", "weekdays": [], "months": [6, 7, 8, 9], "severity": "high",
+     "title": {"ko": "태풍 신호 8호면 도시가 멈춰요", "en": "Typhoon signal 8 shuts the city"},
+     "detail": {"ko": "신호 8호가 오면 MTR·버스가 줄고 상점이 닫습니다. 항공 결항도 잦으니 3일 전 예보를 확인하세요.",
+                "en": "Signal 8 cuts MTR and bus service and closes shops; flights get cancelled, so check forecasts three days out."}},
+    {"id": "hk-sunday-central", "kind": "weekly", "weekdays": [7], "months": [], "severity": "low",
+     "title": {"ko": "일요일 센트럴은 인파", "en": "Central fills on Sundays"},
+     "detail": {"ko": "일요일엔 센트럴·코즈웨이베이 공공 공간이 매우 붐빕니다. 관광지는 평일이 낫습니다.",
+                "en": "Central and Causeway Bay get very busy on Sundays; visit sights on weekdays."}},
+  ]},
+"macau": {"festivals": [
+    E("mac-gp", "festival", "마카오 그랑프리", "Macau Grand Prix", 11,
+      [d for y in YEARS for d in iso_dates(y, 11, 14, 11, 17)], "high", ["crowded", "price_up", "traffic_control"],
+      "11월 셋째 주 시내 도로가 경주로로 바뀝니다. 호텔 가격이 2배, 택시 잡기가 어렵습니다.", verify=True, recurring="annual")],
+  "patterns": [
+    {"id": "mo-typhoon", "kind": "seasonal", "weekdays": [], "months": [6, 7, 8, 9], "severity": "high",
+     "title": {"ko": "태풍이 오면 페리·항공이 끊겨요", "en": "Typhoons stop ferries and flights"},
+     "detail": {"ko": "태풍 신호 8호에 페리가 결항하고 카지노 셔틀도 멈춥니다. 홍콩 이동 일정은 하루 여유를 두세요.",
+                "en": "Signal 8 cancels ferries and casino shuttles; keep a spare day for the Hong Kong crossing."}},
+    {"id": "mo-casino-age", "kind": "cultural_law", "weekdays": [], "months": [], "severity": "medium",
+     "title": {"ko": "카지노는 만 21세 이상", "en": "Casinos admit 21 and over"},
+     "detail": {"ko": "입구에서 여권을 검사합니다. 복장 규정은 없지만 슬리퍼는 거절될 수 있습니다.",
+                "en": "Passports are checked at the door; there is no dress code, but flip-flops may be refused."}},
+  ]},
+"shanghai": {"festivals": [
+    E("sha-golden", "period", "국경절 골든위크", "National Day Golden Week", 10,
+      [d for y in YEARS for d in iso_dates(y, 10, 1, 10, 7)], "high", ["crowded", "price_up", "book_ahead"],
+      "10/1~7 연휴엔 와이탄·난징루가 인산인해이고 항공·숙소가 2배가 됩니다. 가능하면 피하세요.", recurring="annual")],
+  "patterns": [
+    {"id": "cn-plum-rain", "kind": "seasonal", "weekdays": [], "months": [6, 7], "severity": "medium",
+     "title": {"ko": "6~7월 매실장마", "en": "Plum rain in June–July"},
+     "detail": {"ko": "2~3주간 비가 길게 옵니다. 우산과 방수 신발을 챙기고 실내 일정을 섞으세요.",
+                "en": "Weeks of steady rain; bring an umbrella and waterproof shoes and mix in indoor plans."}},
+    {"id": "cn-museum-monday", "kind": "weekly", "weekdays": [1], "months": [], "severity": "medium",
+     "title": {"ko": "월요일 박물관 휴관", "en": "Museums close Mondays"},
+     "detail": {"ko": "상하이 박물관·과학기술관이 월요일 휴관입니다. 위챗으로 사전 예약이 필요합니다.",
+                "en": "The Shanghai Museum and Science Museum close Mondays; book ahead on WeChat."}},
+  ]},
+"beijing": {"festivals": [
+    E("bei-golden", "period", "국경절 골든위크", "National Day Golden Week", 10,
+      [d for y in YEARS for d in iso_dates(y, 10, 1, 10, 7)], "high", ["crowded", "price_up", "book_ahead", "traffic_control"],
+      "10/1~7 자금성·만리장성 예약이 조기 마감되고 도로가 막힙니다. 이 기간은 피하는 게 좋습니다.", recurring="annual")],
+  "patterns": [
+    {"id": "cn-forbidden-monday", "kind": "weekly", "weekdays": [1], "months": [], "severity": "high",
+     "title": {"ko": "자금성 월요일 휴관·예약제", "en": "Forbidden City closed Mondays, timed tickets"},
+     "detail": {"ko": "하루 3만 장 예약제로 7일 전 오전 8시에 풀립니다. 여권 번호로 위챗 예약하세요.",
+                "en": "Capped at 30,000 tickets released 8am seven days ahead; book on WeChat with your passport number."}},
+    {"id": "cn-winter-smog", "kind": "seasonal", "weekdays": [], "months": [11, 12, 1, 2], "severity": "high",
+     "title": {"ko": "겨울 미세먼지 경보", "en": "Winter smog alerts"},
+     "detail": {"ko": "AQI 300을 넘으면 학교·야외 활동이 중단됩니다. 마스크와 실내 일정을 준비하세요.",
+                "en": "Above AQI 300 outdoor activity is curtailed; bring a mask and plan indoor days."}},
+  ]},
+"cebu": {"festivals": [
+    E("ceb-sinulog", "festival", "시눌로그 축제", "Sinulog Festival", 1,
+      [d for y in YEARS for d in iso_dates(y, 1, 15, 1, 19)], "high", ["crowded", "price_up", "traffic_control"],
+      "1월 셋째 일요일 성대행렬. 시내 도로가 통제되고 호텔이 2배가 됩니다.", verify=True, recurring="annual")],
+  "patterns": [
+    {"id": "ph-typhoon", "kind": "seasonal", "weekdays": [], "months": [7, 8, 9, 10, 11, 12], "severity": "high",
+     "title": {"ko": "7~12월 태풍 시즌", "en": "Typhoon season Jul–Dec"},
+     "detail": {"ko": "섬투어·페리가 결항하고 항공이 지연됩니다. 여행자보험에 결항 특약을 확인하세요.",
+                "en": "Island tours and ferries are cancelled and flights delayed; check your insurance covers cancellations."}},
+    {"id": "ph-fiesta", "kind": "weekly", "weekdays": [7], "months": [], "severity": "low",
+     "title": {"ko": "일요일엔 몰이 붐벼요", "en": "Malls get busy Sundays"},
+     "detail": {"ko": "가족 나들이로 IT파크·아얄라가 붐빕니다. 쇼핑은 평일 오전이 편합니다.",
+                "en": "Families fill IT Park and Ayala on Sundays; shop on a weekday morning."}},
+  ]},
+"kotakinabalu": {"festivals": [
+    E("bki-kaamatan", "festival", "카아마탄 수확제", "Kaamatan Harvest Festival", 5,
+      [d for y in YEARS for d in iso_dates(y, 5, 30, 5, 31)], "medium", ["some_closed", "crowded"],
+      "5/30~31 사바 원주민 수확제. 시내 행사와 전통주 행사가 열립니다.", verify=True, recurring="annual")],
+  "patterns": [
+    {"id": "my-rainy", "kind": "seasonal", "weekdays": [], "months": [10, 11, 12, 1], "severity": "medium",
+     "title": {"ko": "10~1월 오후 소나기", "en": "Afternoon storms Oct–Jan"},
+     "detail": {"ko": "섬 투어는 오전 출발이 안전합니다. 오후엔 파도가 높아 보트가 취소되기도 합니다.",
+                "en": "Book island boats for the morning; afternoon seas often cancel them."}},
+    {"id": "my-sunday-market", "kind": "weekly", "weekdays": [7], "months": [], "severity": "low",
+     "title": {"ko": "일요일 가야 스트리트 시장", "en": "Gaya Street market Sundays"},
+     "detail": {"ko": "일요일 6~13시에만 섭니다. 오전 8시 전이 사진 찍기 좋고, 10시 이후 붐빕니다.",
+                "en": "It runs Sundays 06:00–13:00; before 08:00 is best for photos, after 10:00 it is packed."}},
+  ]},
+"phuquoc": {"festivals": [
+    E("pqc-tet", "festival", "뗏(베트남 설)", "Tet", 2,
+      ["2026-02-16", "2026-02-17", "2026-02-18", "2027-02-05", "2027-02-06", "2027-02-07", "2028-01-25", "2028-01-26", "2028-01-27"],
+      "high", ["shop_closed", "price_up", "transport_busy"], "식당·상점 상당수가 3~5일 쉬고 항공·숙소가 만석입니다.", recurring="lunar")],
+  "patterns": [
+    {"id": "vn-island-rain", "kind": "seasonal", "weekdays": [], "months": [5, 6, 7, 8, 9, 10, 11], "severity": "high",
+     "title": {"ko": "5~11월 우기엔 배가 결항", "en": "Boat trips cancel in the May–Nov rains"},
+     "detail": {"ko": "스노클·케이블카 일정은 오전으로 잡고, 결항 시 대체 일정을 준비하세요.",
+                "en": "Schedule snorkelling and the cable car for mornings and keep a wet-day backup."}},
+    {"id": "vn-tet-closures", "kind": "seasonal", "weekdays": [], "months": [1, 2], "severity": "high",
+     "title": {"ko": "뗏 연휴엔 문 닫는 집이 많아요", "en": "Tet closes many businesses"},
+     "detail": {"ko": "뗏 전후 3~5일은 로컬 식당·시장이 쉽니다. 호텔 식당은 영업합니다.",
+                "en": "Local restaurants and markets close for 3–5 days around Tet; hotel restaurants stay open."}},
+  ]},
+"chiangmai": {"festivals": [
+    E("cnx-songkran", "festival", "송끄란(태국 설)", "Songkran", 4,
+      [d for y in YEARS for d in iso_dates(y, 4, 13, 4, 15)], "high", ["crowded", "price_up", "transport_busy"],
+      "4/13~15 온 도시가 물싸움. 해자 주변이 통제되고 숙소가 2배가 됩니다.", recurring="annual"),
+    E("cnx-yipeng", "festival", "이펭(등불 축제)", "Yi Peng Lantern Festival", 11,
+      ["2026-11-24", "2027-11-13", "2028-11-02"], "high", ["crowded", "price_up", "book_ahead"],
+      "11월 보름 이펭 등불. 정식 행사 티켓은 몇 달 전에 마감됩니다.", verify=True, recurring="lunar")],
+  "patterns": [
+    {"id": "th-burning", "kind": "seasonal", "weekdays": [], "months": [2, 3, 4], "severity": "high",
+     "title": {"ko": "2~4월은 소각 연무", "en": "Burning season Feb–Apr"},
+     "detail": {"ko": "AQI가 200을 넘고 목이 아픕니다. 마스크를 챙기고 민감하면 이 시기를 피하세요.",
+                "en": "AQI passes 200 and throats sting; bring a mask or avoid these months if sensitive."}},
+    {"id": "th-sunday-walk", "kind": "weekly", "weekdays": [7], "months": [], "severity": "medium",
+     "title": {"ko": "일요일 워킹스트리트", "en": "Sunday Walking Street"},
+     "detail": {"ko": "일요일 17~23시 라차담넌로가 보행거리로 바뀝니다. 차량 통행이 막히니 도보로.",
+                "en": "Ratchadamnoen Road becomes pedestrian 17:00–23:00; cars cannot pass, so walk."}},
+  ]},
+"guam": {"festivals": [
+    E("gum-discovery", "festival", "디스커버리 데이", "Discovery Day", 3,
+      [d for y in YEARS for d in iso_dates(y, 3, 1)], "medium", ["some_closed", "crowded"],
+      "3월 첫 월요일. 퍼레이드와 축제로 투몬이 붐빕니다.", recurring="annual")],
+  "patterns": [
+    {"id": "gu-typhoon", "kind": "seasonal", "weekdays": [], "months": [7, 8, 9, 10, 11], "severity": "high",
+     "title": {"ko": "7~11월 태풍 시즌", "en": "Typhoon season Jul–Nov"},
+     "detail": {"ko": "태풍이 오면 항공이 취소되고 리조트가 대피합니다. 3일 전 예보와 보험을 확인하세요.",
+                "en": "Typhoons cancel flights and evacuate resorts; check forecasts three days out and carry insurance."}},
+    {"id": "gu-wednesday-market", "kind": "weekly", "weekdays": [3], "months": [], "severity": "low",
+     "title": {"ko": "차모로 빌리지는 수요일만", "en": "Chamorro Village Wednesdays only"},
+     "detail": {"ko": "수요일 17~21시 야시장. 접시 8~15달러, 공연 19시.",
+                "en": "The Wednesday night market runs 17:00–21:00 with $8–15 plates and a 19:00 show."}},
+  ]},
+"milan": {"festivals": [
+    E("mil-fashion", "festival", "밀라노 패션위크", "Milan Fashion Week", 2,
+      [d for y in YEARS for d in iso_dates(y, 2, 20, 2, 26)], "medium", ["price_up", "crowded"],
+      "2월·9월 패션위크엔 호텔 가격이 2배가 됩니다.", verify=True, recurring="annual")],
+  "patterns": [
+    {"id": "it-august", "kind": "seasonal", "weekdays": [], "months": [8], "severity": "high",
+     "title": {"ko": "8월엔 많은 가게가 휴업", "en": "Many shops close in August"},
+     "detail": {"ko": "8월 중순 베이커리·식당·세탁소가 2주 쉬고 관광지도 단축 운영합니다.",
+                "en": "Mid-August closes bakeries, diners and laundries for two weeks, and sights run shorter hours."}},
+    {"id": "it-sunday", "kind": "weekly", "weekdays": [7], "months": [], "severity": "low",
+     "title": {"ko": "일요일 나빌리 붐빔", "en": "Navigli crowds on Sundays"},
+     "detail": {"ko": "일요일 저녁 나빌리 아페리티보는 1시간 대기. 평일이 여유롭습니다.",
+                "en": "Sunday aperitivo on the Navigli means an hour's wait; weekdays are calmer."}},
+  ]},
+"venice": {"festivals": [
+    E("ven-carnival", "festival", "베네치아 카니발", "Venice Carnival", 2,
+      [d for y in YEARS for d in iso_dates(y, 2, 1, 2, 17)], "high", ["crowded", "price_up", "book_ahead"],
+      "2월 카니발 기간엔 산 마르코가 인산인해이고 숙소가 2배가 됩니다.", verify=True, recurring="annual")],
+  "patterns": [
+    {"id": "it-acqua-alta", "kind": "seasonal", "weekdays": [], "months": [10, 11, 12], "severity": "high",
+     "title": {"ko": "10~12월 아쿠아 알타", "en": "Acqua alta Oct–Dec"},
+     "detail": {"ko": "만조에 산 마르코 광장이 30cm 잠깁니다. 부츠 10유로 대여, 산책로를 이용하세요.",
+                "en": "High tides flood St Mark's Square by 30 cm; rent boots for €10 and use the raised walkways."}},
+    {"id": "it-august", "kind": "seasonal", "weekdays": [], "months": [8], "severity": "medium",
+     "title": {"ko": "8월엔 현지 가게가 쉬어요", "en": "Local shops close in August"},
+     "detail": {"ko": "8월 중순엔 현지인이 떠나 관광객만 남습니다. 물·식사 가격은 그대로입니다.",
+                "en": "Mid-August leaves mostly tourists; prices do not drop."}},
+  ]},
+"florence": {"patterns": [
+    {"id": "it-uffizi-monday", "kind": "weekly", "weekdays": [1], "months": [], "severity": "high",
+     "title": {"ko": "우피치 월요일 휴관", "en": "Uffizi closed Mondays"},
+     "detail": {"ko": "우피치·아카데미아는 시간 지정 예약이 필수. 월요일 휴관이라 화요일 오전이 가장 여유롭습니다.",
+                "en": "The Uffizi and Accademia need timed tickets and close Mondays; Tuesday morning is quietest."}},
+    {"id": "it-august", "kind": "seasonal", "weekdays": [], "months": [8], "severity": "medium",
+     "title": {"ko": "8월 중순 휴업", "en": "Mid-August closures"},
+     "detail": {"ko": "8월 10~20일 가죽 공방·식당이 쉽니다. 쇼핑은 7월이나 9월이 낫습니다.",
+                "en": "Leather workshops and diners close 10–20 August; shop in July or September."}},
+  ]},
+"vienna": {"festivals": [
+    E("vie-christmas", "festival", "크리스마스 시장", "Christmas Markets", 11,
+      [d for y in YEARS for d in iso_dates(y, 11, 15, 12, 26)], "medium", ["crowded"],
+      "11월 중순~12/26 시청 광장·쇤브룬에 시장이 섭니다. 평일 저녁이 덜 붐빕니다.", recurring="annual")],
+  "patterns": [
+    {"id": "at-sunday", "kind": "weekly", "weekdays": [7], "months": [], "severity": "high",
+     "title": {"ko": "일요일 상점 휴무", "en": "Shops close Sundays"},
+     "detail": {"ko": "슈퍼마켓·쇼핑몰이 문을 닫습니다. 역 안 상점과 식당만 영업합니다.",
+                "en": "Supermarkets and malls close; only station shops and restaurants open."}},
+    {"id": "at-ball", "kind": "seasonal", "weekdays": [], "months": [1, 2], "severity": "medium",
+     "title": {"ko": "1~2월 무도회 시즌", "en": "Ball season Jan–Feb"},
+     "detail": {"ko": "무도회 시즌엔 호텔 가격이 오르고 드레스코드 행사가 많습니다. 정장을 준비하세요.",
+                "en": "Ball season lifts hotel prices and brings dress-code events; pack formal wear."}},
+  ]},
+"zurich": {"patterns": [
+    {"id": "ch-sunday", "kind": "weekly", "weekdays": [7], "months": [], "severity": "high",
+     "title": {"ko": "일요일 상점 휴무", "en": "Shops close Sundays"},
+     "detail": {"ko": "미그로·코프도 일요일에 닫습니다. 토요일 저녁 18시 전에 장을 보세요.",
+                "en": "Even Migros and Coop close Sundays; shop before 18:00 Saturday."}},
+    {"id": "ch-sechselauten", "kind": "seasonal", "weekdays": [], "months": [4], "severity": "medium",
+     "title": {"ko": "4월 세셀로이텐", "en": "Sechseläuten in April"},
+     "detail": {"ko": "4월 셋째 월요일 광장 행사와 불꽃으로 중심가가 붐빕니다.",
+                "en": "The third Monday of April brings parades and fireworks to the centre."}},
+  ]},
+"munich": {"festivals": [
+    E("muc-oktoberfest", "festival", "옥토버페스트", "Oktoberfest", 9,
+      [d for y in YEARS for d in iso_dates(y, 9, 19, 10, 4)], "high", ["crowded", "price_up", "book_ahead", "transport_busy"],
+      "9월 하순~10월 초 테레지엔비제. 숙소는 6개월 전 마감되고 가격이 3배가 됩니다.", verify=True, recurring="annual")],
+  "patterns": [
+    {"id": "de-sunday", "kind": "weekly", "weekdays": [7], "months": [], "severity": "high",
+     "title": {"ko": "일요일 상점 휴무", "en": "Shops close Sundays"},
+     "detail": {"ko": "슈퍼마켓이 닫습니다. 역 안 에데카·뮐러는 영업합니다.",
+                "en": "Supermarkets close; station Edeka and Müller stay open."}},
+    {"id": "de-bike-lane", "kind": "weekly", "weekdays": [], "months": [], "severity": "medium",
+     "title": {"ko": "붉은 포장은 자전거 도로", "en": "Red paving is a bike lane"},
+     "detail": {"ko": "보도처럼 보이는 붉은 길에 서 있으면 자전거와 부딪힙니다. 비켜서세요.",
+                "en": "The red surface is a bike lane; standing on it invites a collision."}},
+  ]},
+"madrid": {"patterns": [
+    {"id": "es-august", "kind": "seasonal", "weekdays": [], "months": [8], "severity": "high",
+     "title": {"ko": "8월엔 현지인이 떠나요", "en": "Locals leave in August"},
+     "detail": {"ko": "동네 식당·가게가 2주 쉬고 40℃가 이어집니다. 관광지 위주로 다니세요.",
+                "en": "Neighbourhood diners close for two weeks and 40°C persists; stick to the sights."}},
+    {"id": "es-late-dinner", "kind": "weekly", "weekdays": [], "months": [], "severity": "low",
+     "title": {"ko": "저녁은 21시 이후", "en": "Dinner starts after 21:00"},
+     "detail": {"ko": "19시에 문 연 식당은 관광지뿐입니다. 현지 타파스 바는 20시 30분부터 붐빕니다.",
+                "en": "Only tourist restaurants serve at 19:00; local tapas bars fill from 20:30."}},
+  ]},
+"athens": {"patterns": [
+    {"id": "gr-heat", "kind": "seasonal", "weekdays": [], "months": [7, 8], "severity": "high",
+     "title": {"ko": "7~8월 아크로폴리스 폭염", "en": "Acropolis heat in July–August"},
+     "detail": {"ko": "낮 38℃에 아크로폴리스가 일시 폐쇄되기도 합니다. 8시 개장 직후가 유일한 답입니다.",
+                "en": "At 38°C the Acropolis sometimes closes midday; right at the 08:00 opening is the only answer."}},
+    {"id": "gr-protests", "kind": "weekly", "weekdays": [], "months": [], "severity": "medium",
+     "title": {"ko": "신타그마 시위", "en": "Syntagma protests"},
+     "detail": {"ko": "시위가 있으면 신타그마 광장과 주변 도로·지하철역이 막힙니다. 우회하세요.",
+                "en": "Protests close Syntagma Square, nearby roads and metro stations; plan around them."}},
+  ]},
+"doha": {"patterns": [
+    {"id": "qa-ramadan", "kind": "cultural_law", "weekdays": [], "months": [], "severity": "high",
+     "title": {"ko": "라마단 낮엔 먹고 마시지 마세요", "en": "No public eating in Ramadan daylight"},
+     "detail": {"ko": "일출~일몰 공공장소 식사·음주가 금지됩니다. 호텔 식당과 실내 카페는 가림막 뒤에서 영업합니다.",
+                "en": "Eating and drinking in public are banned from sunrise to sunset; hotel restaurants serve behind screens."}},
+    {"id": "qa-friday", "kind": "weekly", "weekdays": [5], "months": [], "severity": "medium",
+     "title": {"ko": "금요일 낮 상점 휴무", "en": "Shops close Friday midday"},
+     "detail": {"ko": "12~14시 수크·몰 일부가 문을 닫습니다. 오전에 쇼핑을 끝내세요.",
+                "en": "Some souq and mall shops close 12:00–14:00; shop in the morning."}},
+    {"id": "qa-summer", "kind": "seasonal", "weekdays": [], "months": [6, 7, 8, 9], "severity": "high",
+     "title": {"ko": "6~9월 45℃", "en": "45°C from June to September"},
+     "detail": {"ko": "야외 활동은 해 진 뒤로. 실내 냉방이 강해 겉옷이 필요합니다.",
+                "en": "Do outdoor things after sunset; A/C is fierce indoors, so bring a layer."}},
+  ]},
+"sydney": {"festivals": [
+    E("syd-nye", "festival", "새해 불꽃놀이", "Sydney New Year's Eve", 12,
+      [d for y in YEARS for d in iso_dates(y, 12, 31)], "high", ["crowded", "transport_busy", "traffic_control"],
+      "12/31 항구 불꽃놀이. 15시부터 자리 잡고, 서큘러키 통제와 열차 혼잡을 감안하세요.", recurring="annual")],
+  "patterns": [
+    {"id": "au-uv", "kind": "seasonal", "weekdays": [], "months": [11, 12, 1, 2, 3], "severity": "high",
+     "title": {"ko": "자외선 지수 12", "en": "UV index hits 12"},
+     "detail": {"ko": "11~3월 15분이면 화상입니다. 선크림 50+와 모자를 11~15시에 꼭.",
+                "en": "November–March burns in 15 minutes; SPF 50+ and a hat are essential from 11:00 to 15:00."}},
+    {"id": "au-toll", "kind": "weekly", "weekdays": [], "months": [], "severity": "medium",
+     "title": {"ko": "렌터카 통행료 주의", "en": "Watch rental tolls"},
+     "detail": {"ko": "통행료가 나중에 관리 수수료와 함께 청구됩니다. 패스를 사거나 무료 도로를 쓰세요.",
+                "en": "Tolls arrive later with an admin fee; buy a pass or use toll-free roads."}},
+  ]},
+"melbourne": {"festivals": [
+    E("mel-cup", "festival", "멜버른 컵 데이", "Melbourne Cup Day", 11,
+      [d for y in YEARS for d in iso_dates(y, 11, 3)], "medium", ["some_closed", "crowded", "price_up"],
+      "11월 첫 화요일 공휴일. 경마 행사로 호텔·식당이 붐빕니다.", verify=True, recurring="annual")],
+  "patterns": [
+    {"id": "au-myki", "kind": "weekly", "weekdays": [], "months": [], "severity": "high",
+     "title": {"ko": "마이키 태그를 안 하면 벌금", "en": "Untagged Myki means a fine"},
+     "detail": {"ko": "CBD 무료 트램 구역을 벗어나면 태그해야 합니다. 벌금 296달러.",
+                "en": "Tag when you leave the free CBD tram zone; fines are A$296."}},
+    {"id": "au-weather", "kind": "seasonal", "weekdays": [], "months": [], "severity": "low",
+     "title": {"ko": "하루에 사계절", "en": "Four seasons a day"},
+     "detail": {"ko": "아침 12℃, 낮 28℃, 오후 소나기. 얇은 겉옷을 항상 챙기세요.",
+                "en": "12°C mornings, 28°C afternoons and showers; always carry a layer."}},
+  ]},
+"honolulu": {"festivals": [
+    E("hnl-hula", "festival", "메리 모나크 훌라 페스티벌", "Merrie Monarch Hula Festival", 4,
+      [d for y in YEARS for d in iso_dates(y, 4, 1, 4, 30)], "medium", ["crowded", "price_up"],
+      "4월 힐로에서 열리는 훌라 대회. 오아후 숙소도 오르고 항공이 붐빕니다.", verify=True, recurring="annual")],
+  "patterns": [
+    {"id": "us-aloha-friday", "kind": "weekly", "weekdays": [5], "months": [], "severity": "low",
+     "title": {"ko": "금요일 불꽃놀이", "en": "Friday fireworks"},
+     "detail": {"ko": "금요일 19시 45분 힐튼 하와이안 빌리지 불꽃놀이. 와이키키 해변에서 무료로 보입니다.",
+                "en": "Fireworks at 19:45 Friday from Hilton Hawaiian Village, free from Waikiki beach."}},
+    {"id": "us-whale", "kind": "seasonal", "weekdays": [], "months": [12, 1, 2, 3, 4], "severity": "low",
+     "title": {"ko": "12~4월 고래 시즌", "en": "Whale season Dec–Apr"},
+     "detail": {"ko": "혹등고래 관찰 투어 70~110달러. 오전 출항이 파도가 잔잔합니다.",
+                "en": "Humpback tours run $70–110; morning departures have calmer seas."}},
+  ]},
+"vancouver": {"patterns": [
+    {"id": "ca-rain", "kind": "seasonal", "weekdays": [], "months": [10, 11, 12, 1, 2, 3], "severity": "high",
+     "title": {"ko": "10~3월은 비 시즌", "en": "Rain season Oct–Mar"},
+     "detail": {"ko": "한 달에 15일 비가 옵니다. 방수 재킷과 우산, 실내 일정을 섞으세요.",
+                "en": "It rains about 15 days a month; bring a waterproof jacket and mix in indoor plans."}},
+    {"id": "ca-rental-parking", "kind": "weekly", "weekdays": [], "months": [], "severity": "medium",
+     "title": {"ko": "주차 위반은 나중에 2배", "en": "Parking fines arrive doubled"},
+     "detail": {"ko": "렌터카 주차 위반 고지가 관리 수수료와 함께 옵니다. 표지판을 사진으로 남기세요.",
+                "en": "Rental parking tickets arrive with an admin fee; photograph the signs."}},
+  ]},
+"losangeles": {"patterns": [
+    {"id": "us-la-traffic", "kind": "weekly", "weekdays": [], "months": [], "severity": "high",
+     "title": {"ko": "7~10시·16~19시 정체", "en": "Rush hours 07–10 and 16–19"},
+     "detail": {"ko": "프리웨이가 하루 3시간씩 막힙니다. 관광지 이동은 10~15시 사이에 하세요.",
+                "en": "Freeways jam three hours a day; move between sights from 10:00 to 15:00."}},
+    {"id": "us-la-fire", "kind": "seasonal", "weekdays": [], "months": [9, 10, 11, 12], "severity": "high",
+     "title": {"ko": "9~12월 산불 시즌", "en": "Fire season Sep–Dec"},
+     "detail": {"ko": "산불 연기로 공기가 나빠지고 일부 도로가 통제됩니다. 마스크와 일정 여유를 두세요.",
+                "en": "Wildfire smoke worsens air quality and closes roads; carry a mask and leave slack in plans."}},
+  ]},
+})
+
 # ---------------------------------------------------------------- climate season bands
 S = lambda f, t, ko, en, pk, pe: {"from": f, "to": t, "label": {"ko": ko, "en": en},
                                   "pack": {"ko": pk, "en": pe}}
@@ -1398,6 +1854,100 @@ SEASONS = {
            S(11,11,"우기 끝","end of wet season","반팔·우산, 29°C","T-shirt and umbrella, 29°C")],
 }
 
+SEASONS.update({
+"kyoto": [S(12,2,"겨울·건조","cold, dry","코트·목도리, 밤 0~3℃","Coat and scarf; nights 0–3°C"),
+          S(3,5,"봄","spring","트렌치코트, 벚꽃 3월 말~4월 초","Trench coat; blossom late Mar–early Apr"),
+          S(6,7,"장마","rainy season","우산 필수, 습함","Umbrella essential; humid"),
+          S(8,9,"더위·습함","hot, humid","반팔, 35℃·체감 더 높음","T-shirt; 35°C and muggy"),
+          S(10,11,"가을·단풍","autumn","가디건, 단풍 11월 중순","Cardigan; foliage mid-November")],
+"sapporo": [S(12,2,"겨울·눈","snow","패딩·방수 부츠, -7~1℃","Down coat and waterproof boots, -7 to 1°C"),
+            S(3,5,"봄","spring","재킷, 벚꽃 5월 초","Jacket; blossom early May"),
+            S(6,8,"여름·선선","mild summer","반팔+얇은 겉옷, 26℃","T-shirt plus a layer, 26°C"),
+            S(9,11,"가을·단풍","autumn","재킷, 단풍 10월","Jacket; foliage in October")],
+"hongkong": [S(12,2,"겨울·선선","cool, dry","반팔+얇은 겉옷, 18℃","T-shirt plus a layer, 18°C"),
+              S(3,5,"봄·습함","humid spring","반팔·우산, 안개","T-shirt and umbrella; fog"),
+              S(6,9,"더위·태풍","hot, typhoons","반팔·우비, 33℃·태풍 주의","T-shirt and raincoat; 33°C and typhoons"),
+              S(10,11,"가을·맑음","dry autumn","반팔+얇은 겉옷, 여행 적기","T-shirt plus a layer; best months")],
+"macau": [S(12,2,"겨울·선선","cool, dry","반팔+얇은 겉옷, 17℃","T-shirt plus a layer, 17°C"),
+          S(3,5,"봄·습함","humid spring","반팔·우산, 안개","T-shirt and umbrella; fog"),
+          S(6,9,"더위·태풍","hot, typhoons","반팔·우비, 32℃·태풍 주의","T-shirt and raincoat; 32°C and typhoons"),
+          S(10,11,"가을·맑음","dry autumn","반팔+얇은 겉옷, 여행 적기","T-shirt plus a layer; best months")],
+"shanghai": [S(12,2,"겨울·건조","cold, dry","코트, 3~9℃","Coat, 3–9°C"),
+             S(3,5,"봄","spring","재킷, 12~22℃","Jacket, 12–22°C"),
+             S(6,9,"더위·장마","hot, wet","반팔·우산, 35℃","T-shirt and umbrella, 35°C"),
+             S(10,11,"가을·맑음","dry autumn","반팔+얇은 겉옷, 여행 적기","T-shirt plus a layer; best months")],
+"beijing": [S(12,2,"겨울·건조","cold, dry","패딩, -5~4℃·미세먼지","Down coat, -5 to 4°C; smog days"),
+            S(3,5,"봄·황사","spring, dust","재킷·마스크, 10~22℃","Jacket and mask, 10–22°C"),
+            S(6,8,"더위","hot","반팔, 33℃","T-shirt, 33°C"),
+            S(9,11,"가을·맑음","clear autumn","재킷, 여행 적기","Jacket; best months")],
+"cebu": [S(12,5,"건기·맑음","dry, sunny","반팔·선크림, 30℃","T-shirt and sunscreen, 30°C"),
+         S(6,11,"우기","rainy","반팔·우비, 오후 소나기","T-shirt and raincoat; afternoon storms")],
+"kotakinabalu": [S(1,3,"건기·덜 더움","drier","반팔·선크림, 30℃","T-shirt and sunscreen, 30°C"),
+                  S(4,9,"덥고 습함","hot, humid","반팔·우비, 32℃","T-shirt and raincoat, 32°C"),
+                  S(10,12,"우기","rainy","반팔·우비, 오후 소나기","T-shirt and raincoat; afternoon storms")],
+"phuquoc": [S(12,4,"건기·맑음","dry, sunny","반팔·선크림, 30℃","T-shirt and sunscreen, 30°C"),
+             S(5,11,"우기","rainy","반팔·우비, 섬투어 취소 대비","T-shirt and raincoat; island tours get cancelled")],
+"chiangmai": [S(11,2,"선선·건기","cool, dry","반팔+얇은 겉옷, 22~28℃","T-shirt plus a layer, 22–28°C"),
+               S(3,5,"더위·연무","hot, smoky","반팔·마스크, 38℃·미세먼지","T-shirt and mask; 38°C and smoke"),
+               S(6,10,"우기","rainy","반팔·우비, 오후 소나기","T-shirt and raincoat; afternoon showers")],
+"guam": [S(12,6,"건기·맑음","dry, sunny","반팔·선크림, 30℃","T-shirt and sunscreen, 30°C"),
+         S(7,11,"우기·태풍","rainy, typhoons","반팔·우비, 태풍 주의","T-shirt and raincoat; watch typhoons")],
+"milan": [S(12,2,"겨울·안개","cold, foggy","코트, 2~8℃","Coat, 2–8°C"),
+          S(3,5,"봄","spring","트렌치코트, 10~20℃","Trench coat, 10–20°C"),
+          S(6,8,"여름·습함","hot, humid","반팔, 30℃·8월 휴업","T-shirt; 30°C, many shops close in August"),
+          S(9,11,"가을","autumn","재킷, 10~20℃","Jacket, 10–20°C")],
+"venice": [S(12,2,"겨울·안개","cold, foggy","코트·방수 부츠, 2~8℃","Coat and waterproof boots, 2–8°C"),
+           S(3,5,"봄","spring","트렌치코트, 10~20℃","Trench coat, 10–20°C"),
+           S(6,8,"여름·습함","hot, humid","반팔, 28℃·모기","T-shirt; 28°C and mosquitoes"),
+           S(9,11,"가을·만조","autumn, high tides","재킷·부츠, 10~20℃·침수","Jacket and boots, 10–20°C; acqua alta")],
+"florence": [S(12,2,"겨울·비","cool, wet","코트, 5~12℃","Coat, 5–12°C"),
+             S(3,5,"봄","spring","재킷, 12~22℃","Jacket, 12–22°C"),
+             S(6,8,"더위·건조","hot, dry","반팔·모자, 32℃·8월 휴업","T-shirt and hat; 32°C, August closures"),
+             S(9,11,"가을","autumn","재킷, 14~24℃","Jacket, 14–24°C")],
+"vienna": [S(12,2,"겨울·영하","freezing","두꺼운 코트, -3~4℃","Heavy coat, -3 to 4°C"),
+           S(3,5,"봄","spring","재킷, 10~20℃","Jacket, 10–20°C"),
+           S(6,8,"여름","summer","반팔, 28℃","T-shirt, 28°C"),
+           S(9,11,"가을","autumn","재킷, 10~20℃","Jacket, 10–20°C")],
+"zurich": [S(12,2,"겨울·눈","snow","두꺼운 코트, -2~3℃","Heavy coat, -2 to 3°C"),
+           S(3,5,"봄","spring","재킷, 8~18℃","Jacket, 8–18°C"),
+           S(6,8,"여름","summer","반팔, 24℃·호수 수영","T-shirt, 24°C; lake swimming"),
+           S(9,11,"가을","autumn","재킷, 8~18℃","Jacket, 8–18°C")],
+"munich": [S(12,2,"겨울·눈","snow","패딩, -3~4℃","Down coat, -3 to 4°C"),
+           S(3,5,"봄","spring","재킷, 8~19℃","Jacket, 8–19°C"),
+           S(6,8,"여름","summer","반팔, 24℃·비어가든","T-shirt, 24°C; beer gardens"),
+           S(9,11,"가을","autumn","재킷, 9~19℃·옥토버페스트","Jacket, 9–19°C; Oktoberfest")],
+"madrid": [S(12,2,"겨울·선선","cool","코트, 4~11℃","Coat, 4–11°C"),
+           S(3,5,"봄","spring","재킷, 13~22℃","Jacket, 13–22°C"),
+           S(6,8,"더위·건조","hot, dry","반팔·모자, 35℃","T-shirt and hat, 35°C"),
+           S(9,11,"가을","autumn","재킷, 15~24℃","Jacket, 15–24°C")],
+"athens": [S(12,2,"겨울·비","cool, wet","코트, 8~15℃","Coat, 8–15°C"),
+           S(3,5,"봄","spring","가벼운 재킷, 15~24℃","Light jacket, 15–24°C"),
+           S(6,9,"더위·건조","hot, dry","반팔·모자, 35℃","T-shirt and hat, 35°C"),
+           S(10,11,"가을","autumn","반팔+얇은 겉옷, 18~25℃","T-shirt plus a layer, 18–25°C")],
+"doha": [S(12,2,"선선·최적","cool, best","반팔+얇은 겉옷, 24℃","T-shirt plus a layer, 24°C"),
+         S(3,4,"따뜻함","warm","반팔, 30℃","T-shirt, 30°C"),
+         S(5,9,"폭염","extreme heat","반팔, 45℃·야외 활동 금지","T-shirt; 45°C, avoid outdoors"),
+         S(10,11,"선선","mild","반팔, 33℃","T-shirt, 33°C")],
+"sydney": [S(12,2,"여름·성수기","summer, peak","반팔·선크림, 28℃","T-shirt and sunscreen, 28°C"),
+           S(3,5,"가을","autumn","반팔+얇은 겉옷, 22℃","T-shirt plus a layer, 22°C"),
+           S(6,8,"겨울·비","winter, wet","재킷, 16℃","Jacket, 16°C"),
+           S(9,11,"봄","spring","얇은 재킷, 22℃","Light jacket, 22°C")],
+"melbourne": [S(12,2,"여름","summer","반팔·겉옷, 27℃·날씨 변덕","T-shirt plus a layer, 27°C; four seasons a day"),
+              S(3,5,"가을","autumn","재킷, 14~21℃","Jacket, 14–21°C"),
+              S(6,8,"겨울·비","winter, wet","코트, 8~15℃","Coat, 8–15°C"),
+              S(9,11,"봄","spring","재킷, 15~22℃","Jacket, 15–22°C")],
+"honolulu": [S(12,3,"우기·선선","wet season","반팔, 25℃·소나기","T-shirt, 25°C; showers"),
+              S(4,11,"건기·더움","dry season","반팔·선크림, 30℃","T-shirt and sunscreen, 30°C")],
+"vancouver": [S(12,2,"겨울·비","cold, wet","방수 재킷, 3~8℃","Waterproof jacket, 3–8°C"),
+              S(3,5,"봄","spring","재킷, 9~17℃","Jacket, 9–17°C"),
+              S(6,8,"여름·맑음","dry summer","반팔, 22℃","T-shirt, 22°C"),
+              S(9,11,"가을·비","wet autumn","재킷, 10~18℃","Jacket, 10–18°C")],
+"losangeles": [S(12,2,"선선·비","mild, wet","재킷, 14~20℃","Jacket, 14–20°C"),
+                S(3,5,"맑음","clear","반팔+얇은 겉옷, 22℃","T-shirt plus a layer, 22°C"),
+                S(6,9,"더위·건조","hot, dry","반팔·선크림, 30℃","T-shirt and sunscreen, 30°C"),
+                S(10,11,"맑음","clear","반팔+얇은 겉옷, 24℃","T-shirt plus a layer, 24°C")],
+})
+
 BEST = {
 "bangkok": ("11~2월", "Nov–Feb"), "danang": ("2~4월, 6~8월", "Feb–Apr, Jun–Aug"),
 "nhatrang": ("1~8월", "Jan–Aug"), "hanoi": ("10~11월, 3~4월", "Oct–Nov, Mar–Apr"),
@@ -1414,6 +1964,21 @@ BEST = {
 "marrakech": ("3~5월, 10~11월", "Mar–May, Oct–Nov"), "cairo": ("10~4월", "Oct–Apr"),
 "newyork": ("4~6월, 9~11월", "Apr–Jun, Sep–Nov"), "cancun": ("12~4월", "Dec–Apr"),
 }
+
+BEST.update({
+    "kyoto": ("3~5월, 10~11월", "Mar–May, Oct–Nov"), "sapporo": ("6~9월, 1~2월", "Jun–Sep, Jan–Feb"),
+    "hongkong": ("10~12월, 3~4월", "Oct–Dec, Mar–Apr"), "macau": ("10~12월", "Oct–Dec"),
+    "shanghai": ("3~5월, 9~11월", "Mar–May, Sep–Nov"), "beijing": ("4~5월, 9~10월", "Apr–May, Sep–Oct"),
+    "cebu": ("12~5월", "Dec–May"), "kotakinabalu": ("3~9월", "Mar–Sep"), "phuquoc": ("12~4월", "Dec–Apr"),
+    "chiangmai": ("11~2월", "Nov–Feb"), "guam": ("12~6월", "Dec–Jun"),
+    "milan": ("4~6월, 9~10월", "Apr–Jun, Sep–Oct"), "venice": ("4~6월, 9~10월", "Apr–Jun, Sep–Oct"),
+    "florence": ("4~6월, 9~10월", "Apr–Jun, Sep–Oct"), "vienna": ("4~6월, 9~10월", "Apr–Jun, Sep–Oct"),
+    "zurich": ("6~9월", "Jun–Sep"), "munich": ("5~9월", "May–Sep"),
+    "madrid": ("4~6월, 9~10월", "Apr–Jun, Sep–Oct"), "athens": ("4~6월, 9~10월", "Apr–Jun, Sep–Oct"),
+    "doha": ("11~3월", "Nov–Mar"), "sydney": ("10~11월, 3~4월", "Oct–Nov, Mar–Apr"),
+    "melbourne": ("3~4월, 10~11월", "Mar–Apr, Oct–Nov"), "honolulu": ("4~10월", "Apr–Oct"),
+    "vancouver": ("6~9월", "Jun–Sep"), "losangeles": ("4~6월, 9~11월", "Apr–Jun, Sep–Nov"),
+})
 
 STYLE_EN = {
  "TH": "Offices and banks close; malls and restaurants mostly stay open.",
@@ -1597,12 +2162,18 @@ def build():
                "singapore": "SG", "bali": "ID", "delhi": "IN", "seoul": "KR", "paris": "FR",
                "barcelona": "ES", "london": "GB", "rome": "IT", "amsterdam": "NL", "prague": "CZ",
                "lisbon": "PT", "budapest": "HU", "istanbul": "TR", "dubai": "AE", "marrakech": "MA",
-               "cairo": "EG", "newyork": "US", "cancun": "MX"}[sid]
-        if iso in ("TH", "TW", "IN", "AE"):
+               "cairo": "EG", "newyork": "US", "cancun": "MX",
+               "kyoto": "JP", "sapporo": "JP", "hongkong": "HK", "macau": "MO", "shanghai": "CN",
+               "beijing": "CN", "cebu": "PH", "kotakinabalu": "MY", "phuquoc": "VN", "chiangmai": "TH",
+               "guam": "US", "milan": "IT", "venice": "IT", "florence": "IT", "vienna": "AT",
+               "zurich": "CH", "munich": "DE", "madrid": "ES", "athens": "GR", "doha": "QA",
+               "sydney": "AU", "melbourne": "AU", "honolulu": "US", "vancouver": "CA",
+               "losangeles": "US"}[sid]
+        if iso in ("TH", "TW", "IN", "AE", "MO", "MY", "QA"):
             hol = curated_country_holidays(iso)
         else:
             hol = apply_curated(public_holidays(iso), iso) + curated_country_holidays(iso)
-        fest = CITY.get(sid, {}).get("festivals", [])
+        fest = CITY.get(sid, {}).get("festivals", []) + curated_extra(iso)
         pats = CITY.get(sid, {}).get("patterns", [])
         # drop entries that duplicate a country-level holiday already shown
         DROP = {
@@ -1660,7 +2231,15 @@ TZ_MAP = {"bangkok": "Asia/Bangkok", "danang": "Asia/Ho_Chi_Minh", "nhatrang": "
  "amsterdam": "Europe/Amsterdam", "prague": "Europe/Prague", "lisbon": "Europe/Lisbon",
  "budapest": "Europe/Budapest", "istanbul": "Europe/Istanbul", "dubai": "Asia/Dubai",
  "marrakech": "Africa/Casablanca", "cairo": "Africa/Cairo", "newyork": "America/New_York",
- "cancun": "America/Cancun"}
+ "cancun": "America/Cancun",
+ "kyoto": "Asia/Tokyo", "sapporo": "Asia/Tokyo", "hongkong": "Asia/Hong_Kong",
+ "macau": "Asia/Macau", "shanghai": "Asia/Shanghai", "beijing": "Asia/Shanghai", "cebu": "Asia/Manila",
+ "kotakinabalu": "Asia/Kuala_Lumpur", "phuquoc": "Asia/Ho_Chi_Minh", "chiangmai": "Asia/Bangkok",
+ "guam": "Pacific/Guam", "milan": "Europe/Rome", "venice": "Europe/Rome", "florence": "Europe/Rome",
+ "vienna": "Europe/Vienna", "zurich": "Europe/Zurich", "munich": "Europe/Berlin", "madrid": "Europe/Madrid",
+ "athens": "Europe/Athens", "doha": "Asia/Qatar", "sydney": "Australia/Sydney",
+ "melbourne": "Australia/Melbourne", "honolulu": "Pacific/Honolulu", "vancouver": "America/Vancouver",
+ "losangeles": "America/Los_Angeles"}
 
 if __name__ == "__main__":
     data = build()

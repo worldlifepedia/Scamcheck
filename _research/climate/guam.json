@@ -1,0 +1,97 @@
+{
+ "slug": "guam",
+ "name": [
+  "괌",
+  "Guam"
+ ],
+ "tz": "Pacific/Guam",
+ "lat": 13.4443,
+ "lng": 144.7937,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 28.5,
+   "lo": 24.7,
+   "rain_mm": 93,
+   "rain_days": 15.7
+  },
+  {
+   "m": 2,
+   "hi": 28.6,
+   "lo": 24.6,
+   "rain_mm": 75,
+   "rain_days": 12.5
+  },
+  {
+   "m": 3,
+   "hi": 29.2,
+   "lo": 24.6,
+   "rain_mm": 83,
+   "rain_days": 15.7
+  },
+  {
+   "m": 4,
+   "hi": 29.4,
+   "lo": 25.0,
+   "rain_mm": 121,
+   "rain_days": 19.2
+  },
+  {
+   "m": 5,
+   "hi": 30.0,
+   "lo": 25.4,
+   "rain_mm": 151,
+   "rain_days": 22.3
+  },
+  {
+   "m": 6,
+   "hi": 30.0,
+   "lo": 25.4,
+   "rain_mm": 174,
+   "rain_days": 24.1
+  },
+  {
+   "m": 7,
+   "hi": 29.6,
+   "lo": 25.0,
+   "rain_mm": 361,
+   "rain_days": 28.3
+  },
+  {
+   "m": 8,
+   "hi": 29.3,
+   "lo": 24.8,
+   "rain_mm": 502,
+   "rain_days": 29.8
+  },
+  {
+   "m": 9,
+   "hi": 29.4,
+   "lo": 24.8,
+   "rain_mm": 495,
+   "rain_days": 28.7
+  },
+  {
+   "m": 10,
+   "hi": 29.2,
+   "lo": 24.8,
+   "rain_mm": 444,
+   "rain_days": 29.0
+  },
+  {
+   "m": 11,
+   "hi": 29.6,
+   "lo": 25.4,
+   "rain_mm": 196,
+   "rain_days": 23.6
+  },
+  {
+   "m": 12,
+   "hi": 29.3,
+   "lo": 25.3,
+   "rain_mm": 126,
+   "rain_days": 19.4
+  }
+ ]
+}

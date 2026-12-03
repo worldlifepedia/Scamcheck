@@ -162,10 +162,13 @@ def merge_std(c, std, prices):
 # Popularity order inside each region (Korean travellers' demand, then item count).
 # Keeps Bangkok/Da Nang/Tokyo above alphabetical neighbours such as Bali or Delhi.
 POP = [
-    "bangkok", "da-nang", "nha-trang", "tokyo", "osaka", "fukuoka", "taipei", "hanoi", "ho-chi-minh",
-    "singapore", "bali", "delhi", "phuket", "seoul",
-    "paris", "barcelona", "london", "rome", "amsterdam", "prague", "lisbon", "budapest", "istanbul",
-    "dubai", "marrakech", "cairo", "new-york", "cancun",
+    "bangkok", "da-nang", "nha-trang", "tokyo", "osaka", "fukuoka", "kyoto", "sapporo", "taipei",
+    "hanoi", "ho-chi-minh", "hong-kong", "macau", "shanghai", "beijing", "cebu", "kota-kinabalu",
+    "phu-quoc", "chiang-mai", "guam", "singapore", "bali", "delhi", "phuket", "seoul",
+    "paris", "barcelona", "london", "rome", "milan", "venice", "florence", "amsterdam", "prague",
+    "lisbon", "budapest", "vienna", "munich", "madrid", "athens", "zurich", "istanbul",
+    "dubai", "doha", "marrakech", "cairo",
+    "new-york", "los-angeles", "honolulu", "sydney", "melbourne", "vancouver", "cancun",
 ]
 POP_RANK = {s: i for i, s in enumerate(POP)}
 
@@ -176,6 +179,9 @@ FLAG = {
     "czechia": "🇨🇿", "portugal": "🇵🇹", "hungary": "🇭🇺", "turkiye": "🇹🇷", "uae": "🇦🇪",
     "morocco": "🇲🇦", "egypt": "🇪🇬", "united-states": "🇺🇸", "mexico": "🇲🇽", "india": "🇮🇳",
     "indonesia": "🇮🇩", "south-korea": "🇰🇷",
+    "hong-kong": "🇭🇰", "macau": "🇲🇴", "china": "🇨🇳", "philippines": "🇵🇭", "malaysia": "🇲🇾",
+    "austria": "🇦🇹", "switzerland": "🇨🇭", "germany": "🇩🇪", "greece": "🇬🇷", "qatar": "🇶🇦",
+    "australia": "🇦🇺", "canada": "🇨🇦",
 }
 
 # Photo key for the 1,700+ items.  Specific dishes first, then category fallbacks.
@@ -808,10 +814,10 @@ def page_shell(lang, title, desc, rel, canonical, body, jsonld="", hreflang=None
 {jsonld}
 </head><body class="doc-body">
 <header class="doc-top"><a class="doc-brand" href="{rel}{lang}/">{esc('로컬바이블' if lang=='ko' else 'LocalVible')}</a>
-<nav class="doc-nav"><a href="{rel}{lang}/">{"도시" if lang=='ko' else "Cities"}</a><a href="{rel}{lang}/methodology/">{"기준" if lang=='ko' else "Method"}</a><a href="{rel}{lang}/about/">{"소개" if lang=='ko' else "About"}</a><a class="doc-lang" href="{rel}{'en' if lang=='ko' else 'ko'}/">{"EN" if lang=='ko' else "Korean"}</a></nav></header>
+<nav class="doc-nav"><a href="{rel}{lang}/">{"도시" if lang=='ko' else "Cities"}</a><a href="{rel}{lang}/methodology/">{"기준" if lang=='ko' else "Method"}</a><a href="{rel}{lang}/about/">{"소개" if lang=='ko' else "About"}</a><a href="{rel}contact.html">{"문의" if lang=='ko' else "Contact"}</a><a class="doc-lang" href="{rel}{'en' if lang=='ko' else 'ko'}/">{"EN" if lang=='ko' else "Korean"}</a></nav></header>
 {body}
 <footer class="doc-foot"><p>{footer_aff}</p>
-<p><a href="{rel}{lang}/about/">{"소개" if lang=='ko' else "About"}</a> · <a href="{rel}{lang}/privacy/">{"개인정보" if lang=='ko' else "Privacy"}</a> · <a href="{rel}{lang}/methodology/">{"데이터 기준" if lang=='ko' else "Methodology"}</a> · <a href="{rel}{lang}/affiliate/">{"제휴 고지" if lang=='ko' else "Affiliate disclosure"}</a></p></footer>
+<p><a href="{rel}{lang}/about/">{"소개" if lang=='ko' else "About"}</a> · <a href="{rel}{lang}/privacy/">{"개인정보" if lang=='ko' else "Privacy"}</a> · <a href="{rel}terms.html">{"이용약관" if lang=='ko' else "Terms"}</a> · <a href="{rel}contact.html">{"문의" if lang=='ko' else "Contact"}</a> · <a href="{rel}{lang}/methodology/">{"데이터 기준" if lang=='ko' else "Methodology"}</a> · <a href="{rel}{lang}/affiliate/">{"제휴 고지" if lang=='ko' else "Affiliate disclosure"}</a></p></footer>
 </body></html>"""
 
 # ---- v7.1 static page helpers -------------------------------------------
@@ -826,7 +832,7 @@ FX_REF = {  # local currency units per 1 USD, 2026-12-01
     "EGP": 48.2, "INR": 93.155, "CZK": 22.3206, "HUF": 352.4, "CAD": 1.4251,
     "AUD": 1.5048, "NZD": 1.8301, "CHF": 0.8365, "SEK": 10.2616, "NOK": 9.8007,
     "PLN": 4.0847, "CNY": 6.6639, "SAR": 3.75, "BRL": 5.5428, "PHP": 63.802,
-    "MYR": 4.1222, "CLP": 947.0, "PYG": 7350.0,
+    "MYR": 4.1222, "CLP": 947.0, "PYG": 7350.0, "MOP": 8.07, "QAR": 3.64,
 }
 FX_DATE = "2026-12-01"
 FX_NOTE = {"ko": f"원화 환산은 {FX_DATE} 기준 참고 환율입니다. 실제 결제 금액은 카드사 환율에 따라 다릅니다.",
@@ -1407,6 +1413,8 @@ def main():
         urls.append(f"{SITE}/ko/{c['countrySlug']}/{c['slug']}/")
     for key in INFO:
         urls += [f"{SITE}/en/{key}/", f"{SITE}/ko/{key}/"]
+    # root trust pages (hand-written, not generated): keep them in every rebuild
+    urls += [f"{SITE}/about.html", f"{SITE}/contact.html", f"{SITE}/privacy.html", f"{SITE}/terms.html"]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
         sm.append(f"<url><loc>{u}</loc><lastmod>2026-12-01</lastmod></url>")

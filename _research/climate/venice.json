@@ -1,0 +1,97 @@
+{
+ "slug": "venice",
+ "name": [
+  "베네치아",
+  "Venice"
+ ],
+ "tz": "Europe/Rome",
+ "lat": 45.4408,
+ "lng": 12.3155,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 7.6,
+   "lo": 0.7,
+   "rain_mm": 51,
+   "rain_days": 6.1
+  },
+  {
+   "m": 2,
+   "hi": 9.8,
+   "lo": 2.8,
+   "rain_mm": 72,
+   "rain_days": 7.0
+  },
+  {
+   "m": 3,
+   "hi": 12.9,
+   "lo": 5.2,
+   "rain_mm": 63,
+   "rain_days": 7.5
+  },
+  {
+   "m": 4,
+   "hi": 16.6,
+   "lo": 8.9,
+   "rain_mm": 76,
+   "rain_days": 9.0
+  },
+  {
+   "m": 5,
+   "hi": 20.8,
+   "lo": 13.7,
+   "rain_mm": 124,
+   "rain_days": 14.6
+  },
+  {
+   "m": 6,
+   "hi": 25.9,
+   "lo": 18.5,
+   "rain_mm": 79,
+   "rain_days": 8.5
+  },
+  {
+   "m": 7,
+   "hi": 28.6,
+   "lo": 20.8,
+   "rain_mm": 49,
+   "rain_days": 7.7
+  },
+  {
+   "m": 8,
+   "hi": 28.7,
+   "lo": 20.8,
+   "rain_mm": 72,
+   "rain_days": 7.4
+  },
+  {
+   "m": 9,
+   "hi": 23.9,
+   "lo": 16.6,
+   "rain_mm": 113,
+   "rain_days": 9.8
+  },
+  {
+   "m": 10,
+   "hi": 18.9,
+   "lo": 12.1,
+   "rain_mm": 99,
+   "rain_days": 9.7
+  },
+  {
+   "m": 11,
+   "hi": 13.1,
+   "lo": 6.7,
+   "rain_mm": 103,
+   "rain_days": 9.5
+  },
+  {
+   "m": 12,
+   "hi": 8.7,
+   "lo": 2.2,
+   "rain_mm": 59,
+   "rain_days": 6.8
+  }
+ ]
+}

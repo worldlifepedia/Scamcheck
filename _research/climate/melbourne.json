@@ -1,0 +1,97 @@
+{
+ "slug": "melbourne",
+ "name": [
+  "멜버른",
+  "Melbourne"
+ ],
+ "tz": "Australia/Melbourne",
+ "lat": -37.8136,
+ "lng": 144.9631,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 26.5,
+   "lo": 15.2,
+   "rain_mm": 70,
+   "rain_days": 7.9
+  },
+  {
+   "m": 2,
+   "hi": 25.6,
+   "lo": 14.5,
+   "rain_mm": 34,
+   "rain_days": 5.6
+  },
+  {
+   "m": 3,
+   "hi": 24.1,
+   "lo": 13.7,
+   "rain_mm": 38,
+   "rain_days": 7.0
+  },
+  {
+   "m": 4,
+   "hi": 20.1,
+   "lo": 10.8,
+   "rain_mm": 66,
+   "rain_days": 8.7
+  },
+  {
+   "m": 5,
+   "hi": 16.3,
+   "lo": 8.6,
+   "rain_mm": 60,
+   "rain_days": 11.1
+  },
+  {
+   "m": 6,
+   "hi": 13.7,
+   "lo": 6.5,
+   "rain_mm": 62,
+   "rain_days": 10.4
+  },
+  {
+   "m": 7,
+   "hi": 13.2,
+   "lo": 6.4,
+   "rain_mm": 55,
+   "rain_days": 13.0
+  },
+  {
+   "m": 8,
+   "hi": 14.3,
+   "lo": 6.8,
+   "rain_mm": 59,
+   "rain_days": 12.5
+  },
+  {
+   "m": 9,
+   "hi": 16.6,
+   "lo": 7.7,
+   "rain_mm": 68,
+   "rain_days": 12.3
+  },
+  {
+   "m": 10,
+   "hi": 19.7,
+   "lo": 9.2,
+   "rain_mm": 79,
+   "rain_days": 12.1
+  },
+  {
+   "m": 11,
+   "hi": 21.8,
+   "lo": 11.4,
+   "rain_mm": 82,
+   "rain_days": 10.9
+  },
+  {
+   "m": 12,
+   "hi": 24.6,
+   "lo": 13.1,
+   "rain_mm": 66,
+   "rain_days": 8.6
+  }
+ ]
+}

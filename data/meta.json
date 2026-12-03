@@ -2377,6 +2377,870 @@
     "kr": "돈데 에스따 엘 바뇨",
     "en": "Where is the restroom?"
    }
+  ],
+  "hong-kong": [
+   {
+    "ko": "덜 맵게 해 주세요",
+    "loc": "唔要辣",
+    "rom": "m sai laat",
+    "kr": "음 사이 랏",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "포장 되나요",
+    "loc": "外賣唔該",
+    "rom": "ngoi maai m goi",
+    "kr": "응오이 마이 음 고이",
+    "en": "Takeaway, please"
+   },
+   {
+    "ko": "얼음 빼 주세요",
+    "loc": "走冰",
+    "rom": "zau bing",
+    "kr": "자우 빙",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "唔該一杯水",
+    "rom": "m goi jat bui seoi",
+    "kr": "음 고이 얏 부이 서이",
+    "en": "Water, please"
+   },
+   {
+    "ko": "계산할게요",
+    "loc": "埋單唔該",
+    "rom": "maai daan m goi",
+    "kr": "마이 단 음 고이",
+    "en": "The bill, please"
+   },
+   {
+    "ko": "이거 얼마예요",
+    "loc": "幾多錢",
+    "rom": "gei do chin",
+    "kr": "게이 도 친",
+    "en": "How much is this"
+   },
+   {
+    "ko": "홍콩달러로 결제할게요",
+    "loc": "用港幣埋單",
+    "rom": "jung gong bai maai daan",
+    "kr": "융 공 바이 마이 단",
+    "en": "In Hong Kong dollars, please"
+   },
+   {
+    "ko": "미터기로 가 주세요",
+    "loc": "用咪錶",
+    "rom": "jung mai biu",
+    "kr": "융 마이 비우",
+    "en": "Please use the meter"
+   },
+   {
+    "ko": "여기 세워 주세요",
+    "loc": "喺呢度停",
+    "rom": "hai ni dou ting",
+    "kr": "하이 니 도 팅",
+    "en": "Please stop here"
+   },
+   {
+    "ko": "화장실 어디예요",
+    "loc": "洗手間喺邊",
+    "rom": "sai sau gaan hai bin",
+    "kr": "사이 사우 간 하이 빈",
+    "en": "Where is the toilet"
+   }
+  ],
+  "macau": [
+   {
+    "ko": "덜 맵게 해 주세요",
+    "loc": "唔要辣",
+    "rom": "m sai laat",
+    "kr": "음 사이 랏",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "포장 되나요",
+    "loc": "外賣唔該",
+    "rom": "ngoi maai m goi",
+    "kr": "응오이 마이 음 고이",
+    "en": "Takeaway, please"
+   },
+   {
+    "ko": "얼음 빼 주세요",
+    "loc": "走冰",
+    "rom": "zau bing",
+    "kr": "자우 빙",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "唔該一杯水",
+    "rom": "m goi jat bui seoi",
+    "kr": "음 고이 얏 부이 서이",
+    "en": "Water, please"
+   },
+   {
+    "ko": "계산할게요",
+    "loc": "埋單唔該",
+    "rom": "maai daan m goi",
+    "kr": "마이 단 음 고이",
+    "en": "The bill, please"
+   },
+   {
+    "ko": "이거 얼마예요",
+    "loc": "幾多錢",
+    "rom": "gei do chin",
+    "kr": "게이 도 친",
+    "en": "How much is this"
+   },
+   {
+    "ko": "파타카로 결제할게요",
+    "loc": "用澳門幣埋單",
+    "rom": "jung ou mun bai maai daan",
+    "kr": "융 오문 바이 마이 단",
+    "en": "In patacas, please"
+   },
+   {
+    "ko": "미터기로 가 주세요",
+    "loc": "用錶",
+    "rom": "jung biu",
+    "kr": "융 비우",
+    "en": "Please use the meter"
+   },
+   {
+    "ko": "여기 세워 주세요",
+    "loc": "喺呢度停",
+    "rom": "hai ni dou ting",
+    "kr": "하이 니 도 팅",
+    "en": "Please stop here"
+   },
+   {
+    "ko": "화장실 어디예요",
+    "loc": "洗手間喺邊",
+    "rom": "sai sau gaan hai bin",
+    "kr": "사이 사우 간 하이 빈",
+    "en": "Where is the toilet"
+   }
+  ],
+  "china": [
+   {
+    "ko": "덜 맵게 해 주세요",
+    "loc": "不要辣",
+    "rom": "bu yao la",
+    "kr": "뿌 야오 라",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "포장 되나요",
+    "loc": "打包",
+    "rom": "da bao",
+    "kr": "다 바오",
+    "en": "Takeaway, please"
+   },
+   {
+    "ko": "얼음 빼 주세요",
+    "loc": "不要冰",
+    "rom": "bu yao bing",
+    "kr": "뿌 야오 빙",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "请给我水",
+    "rom": "qing gei wo shui",
+    "kr": "칭 게이 워 슈이",
+    "en": "Water, please"
+   },
+   {
+    "ko": "계산할게요",
+    "loc": "买单",
+    "rom": "mai dan",
+    "kr": "마이 단",
+    "en": "The bill, please"
+   },
+   {
+    "ko": "이거 얼마예요",
+    "loc": "多少钱",
+    "rom": "duo shao qian",
+    "kr": "뚜어 샤오 치엔",
+    "en": "How much is this"
+   },
+   {
+    "ko": "위안으로 결제할게요",
+    "loc": "用人民币结账",
+    "rom": "yong renminbi jiezhang",
+    "kr": "융 런민비 지에장",
+    "en": "In yuan, please"
+   },
+   {
+    "ko": "미터기로 가 주세요",
+    "loc": "请打表",
+    "rom": "qing da biao",
+    "kr": "칭 다 뱌오",
+    "en": "Please use the meter"
+   },
+   {
+    "ko": "여기 세워 주세요",
+    "loc": "请在这里停",
+    "rom": "qing zai zheli ting",
+    "kr": "칭 짜이 저리 팅",
+    "en": "Please stop here"
+   },
+   {
+    "ko": "화장실 어디예요",
+    "loc": "洗手间在哪里",
+    "rom": "xishoujian zai nali",
+    "kr": "시서우지엔 짜이 나리",
+    "en": "Where is the toilet"
+   }
+  ],
+  "philippines": [
+   {
+    "ko": "덜 맵게 해 주세요",
+    "loc": "Hindi maanghang",
+    "rom": "hin-di ma-ang-hang",
+    "kr": "힌디 마앙항",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "포장 되나요",
+    "loc": "Pabalot po",
+    "rom": "pa-ba-lot po",
+    "kr": "파발롯 포",
+    "en": "Takeaway, please"
+   },
+   {
+    "ko": "얼음 빼 주세요",
+    "loc": "Walang yelo",
+    "rom": "wa-lang ye-lo",
+    "kr": "왈랑 예로",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "Tubig po",
+    "rom": "tu-big po",
+    "kr": "투빅 포",
+    "en": "Water, please"
+   },
+   {
+    "ko": "계산할게요",
+    "loc": "Pabill po",
+    "rom": "pa-bil po",
+    "kr": "파빌 포",
+    "en": "The bill, please"
+   },
+   {
+    "ko": "이거 얼마예요",
+    "loc": "Magkano po",
+    "rom": "mag-ka-no po",
+    "kr": "마그카노 포",
+    "en": "How much is this"
+   },
+   {
+    "ko": "페소로 결제할게요",
+    "loc": "Peso po ang bayad",
+    "rom": "pe-so po ang ba-yad",
+    "kr": "페소 포 앙 바야드",
+    "en": "In pesos, please"
+   },
+   {
+    "ko": "미터기로 가 주세요",
+    "loc": "Gamitin ang metro",
+    "rom": "ga-mi-tin ang met-ro",
+    "kr": "가미틴 앙 메트로",
+    "en": "Please use the meter"
+   },
+   {
+    "ko": "여기 세워 주세요",
+    "loc": "Dito po",
+    "rom": "di-to po",
+    "kr": "디토 포",
+    "en": "Please stop here"
+   },
+   {
+    "ko": "화장실 어디예요",
+    "loc": "Nasaan ang CR",
+    "rom": "na-sa-an ang si-ar",
+    "kr": "나사안 앙 시아르",
+    "en": "Where is the toilet"
+   }
+  ],
+  "malaysia": [
+   {
+    "ko": "덜 맵게 해 주세요",
+    "loc": "Tak pedas",
+    "rom": "tak pe-das",
+    "kr": "탁 페다스",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "포장 되나요",
+    "loc": "Bungkus",
+    "rom": "bung-kus",
+    "kr": "붕쿠스",
+    "en": "Takeaway, please"
+   },
+   {
+    "ko": "얼음 빼 주세요",
+    "loc": "Tanpa ais",
+    "rom": "tan-pa a-is",
+    "kr": "탄파 아이스",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "Air kosong",
+    "rom": "a-yer ko-song",
+    "kr": "아예르 코송",
+    "en": "Water, please"
+   },
+   {
+    "ko": "계산할게요",
+    "loc": "Kira bil",
+    "rom": "ki-ra bil",
+    "kr": "키라 빌",
+    "en": "The bill, please"
+   },
+   {
+    "ko": "이거 얼마예요",
+    "loc": "Berapa harga",
+    "rom": "be-ra-pa har-ga",
+    "kr": "베라파 하르가",
+    "en": "How much is this"
+   },
+   {
+    "ko": "링깃으로 결제할게요",
+    "loc": "Bayar dalam ringgit",
+    "rom": "ba-yar da-lam ring-git",
+    "kr": "바야르 달람 링깃",
+    "en": "In ringgit, please"
+   },
+   {
+    "ko": "미터기로 가 주세요",
+    "loc": "Guna meter",
+    "rom": "gu-na me-ter",
+    "kr": "구나 미터",
+    "en": "Please use the meter"
+   },
+   {
+    "ko": "여기 세워 주세요",
+    "loc": "Berhenti di sini",
+    "rom": "ber-hen-ti di si-ni",
+    "kr": "베르헨티 디 시니",
+    "en": "Please stop here"
+   },
+   {
+    "ko": "화장실 어디예요",
+    "loc": "Di mana tandas",
+    "rom": "di ma-na tan-das",
+    "kr": "디 마나 탄다스",
+    "en": "Where is the toilet"
+   }
+  ],
+  "austria": [
+   {
+    "ko": "덜 맵게 해 주세요",
+    "loc": "Nicht scharf, bitte",
+    "rom": "nikht sharf",
+    "kr": "니히트 샤르프",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "포장 되나요",
+    "loc": "Zum Mitnehmen, bitte",
+    "rom": "tsum mit-nay-men",
+    "kr": "춤 미트네멘",
+    "en": "Takeaway, please"
+   },
+   {
+    "ko": "얼음 빼 주세요",
+    "loc": "Ohne Eis, bitte",
+    "rom": "oh-ne ays",
+    "kr": "오네 아이스",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "수돗물 주세요",
+    "loc": "Leitungswasser, bitte",
+    "rom": "ly-toongs-vas-ser",
+    "kr": "라이퉁스바서",
+    "en": "Tap water, please"
+   },
+   {
+    "ko": "계산할게요",
+    "loc": "Die Rechnung, bitte",
+    "rom": "dee rekh-noong",
+    "kr": "디 레히눙",
+    "en": "The bill, please"
+   },
+   {
+    "ko": "이거 얼마예요",
+    "loc": "Wie viel kostet das",
+    "rom": "vee feel kos-tet das",
+    "kr": "비 필 코스테트 다스",
+    "en": "How much is this"
+   },
+   {
+    "ko": "유로로 결제할게요",
+    "loc": "In Euro, bitte",
+    "rom": "in oy-ro",
+    "kr": "인 오이로",
+    "en": "In euros, please"
+   },
+   {
+    "ko": "미터기로 가 주세요",
+    "loc": "Mit Taxameter, bitte",
+    "rom": "mit tak-sa-me-ter",
+    "kr": "미트 탁사메터",
+    "en": "Please use the meter"
+   },
+   {
+    "ko": "여기 세워 주세요",
+    "loc": "Bitte hier halten",
+    "rom": "bit-te heer hal-ten",
+    "kr": "비테 히어 할텐",
+    "en": "Please stop here"
+   },
+   {
+    "ko": "화장실 어디예요",
+    "loc": "Wo ist die Toilette",
+    "rom": "vo ist dee toy-let-te",
+    "kr": "보 이스트 디 토일레테",
+    "en": "Where is the toilet"
+   }
+  ],
+  "switzerland": [
+   {
+    "ko": "덜 맵게 해 주세요",
+    "loc": "Nicht scharf, bitte",
+    "rom": "nikht sharf",
+    "kr": "니히트 샤르프",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "포장 되나요",
+    "loc": "Zum Mitnehmen, bitte",
+    "rom": "tsum mit-nay-men",
+    "kr": "춤 미트네멘",
+    "en": "Takeaway, please"
+   },
+   {
+    "ko": "얼음 빼 주세요",
+    "loc": "Ohne Eis, bitte",
+    "rom": "oh-ne ays",
+    "kr": "오네 아이스",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "수돗물 주세요",
+    "loc": "Hahnenwasser, bitte",
+    "rom": "ha-nen-vas-ser",
+    "kr": "하넨바서",
+    "en": "Tap water, please"
+   },
+   {
+    "ko": "계산할게요",
+    "loc": "Die Rechnung, bitte",
+    "rom": "dee rekh-noong",
+    "kr": "디 레히눙",
+    "en": "The bill, please"
+   },
+   {
+    "ko": "이거 얼마예요",
+    "loc": "Wie viel kostet das",
+    "rom": "vee feel kos-tet das",
+    "kr": "비 필 코스테트 다스",
+    "en": "How much is this"
+   },
+   {
+    "ko": "프랑으로 결제할게요",
+    "loc": "In Franken, bitte",
+    "rom": "in fran-ken",
+    "kr": "인 프랑켄",
+    "en": "In francs, please"
+   },
+   {
+    "ko": "미터기로 가 주세요",
+    "loc": "Mit Taxameter, bitte",
+    "rom": "mit tak-sa-me-ter",
+    "kr": "미트 탁사메터",
+    "en": "Please use the meter"
+   },
+   {
+    "ko": "여기 세워 주세요",
+    "loc": "Bitte hier halten",
+    "rom": "bit-te heer hal-ten",
+    "kr": "비테 히어 할텐",
+    "en": "Please stop here"
+   },
+   {
+    "ko": "화장실 어디예요",
+    "loc": "Wo ist die Toilette",
+    "rom": "vo ist dee toy-let-te",
+    "kr": "보 이스트 디 토일레테",
+    "en": "Where is the toilet"
+   }
+  ],
+  "germany": [
+   {
+    "ko": "덜 맵게 해 주세요",
+    "loc": "Nicht scharf, bitte",
+    "rom": "nikht sharf",
+    "kr": "니히트 샤르프",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "포장 되나요",
+    "loc": "Zum Mitnehmen, bitte",
+    "rom": "tsum mit-nay-men",
+    "kr": "춤 미트네멘",
+    "en": "Takeaway, please"
+   },
+   {
+    "ko": "얼음 빼 주세요",
+    "loc": "Ohne Eis, bitte",
+    "rom": "oh-ne ays",
+    "kr": "오네 아이스",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "수돗물 주세요",
+    "loc": "Leitungswasser, bitte",
+    "rom": "ly-toongs-vas-ser",
+    "kr": "라이퉁스바서",
+    "en": "Tap water, please"
+   },
+   {
+    "ko": "계산할게요",
+    "loc": "Die Rechnung, bitte",
+    "rom": "dee rekh-noong",
+    "kr": "디 레히눙",
+    "en": "The bill, please"
+   },
+   {
+    "ko": "이거 얼마예요",
+    "loc": "Wie viel kostet das",
+    "rom": "vee feel kos-tet das",
+    "kr": "비 필 코스테트 다스",
+    "en": "How much is this"
+   },
+   {
+    "ko": "유로로 결제할게요",
+    "loc": "In Euro, bitte",
+    "rom": "in oy-ro",
+    "kr": "인 오이로",
+    "en": "In euros, please"
+   },
+   {
+    "ko": "미터기로 가 주세요",
+    "loc": "Mit Taxameter, bitte",
+    "rom": "mit tak-sa-me-ter",
+    "kr": "미트 탁사메터",
+    "en": "Please use the meter"
+   },
+   {
+    "ko": "여기 세워 주세요",
+    "loc": "Bitte hier halten",
+    "rom": "bit-te heer hal-ten",
+    "kr": "비테 히어 할텐",
+    "en": "Please stop here"
+   },
+   {
+    "ko": "화장실 어디예요",
+    "loc": "Wo ist die Toilette",
+    "rom": "vo ist dee toy-let-te",
+    "kr": "보 이스트 디 토일레테",
+    "en": "Where is the toilet"
+   }
+  ],
+  "greece": [
+   {
+    "ko": "덜 맵게 해 주세요",
+    "loc": "Χωρίς καυτερά",
+    "rom": "khris kaf-te-ra",
+    "kr": "흐리스 카프테라",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "포장 되나요",
+    "loc": "Σε πακέτο",
+    "rom": "se pa-ke-to",
+    "kr": "세 파케토",
+    "en": "Takeaway, please"
+   },
+   {
+    "ko": "얼음 빼 주세요",
+    "loc": "Χωρίς πάγο",
+    "rom": "khris pa-go",
+    "kr": "흐리스 파고",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "수돗물 주세요",
+    "loc": "Νερό βρύσης",
+    "rom": "ne-ro vri-sis",
+    "kr": "네로 브리시스",
+    "en": "Tap water, please"
+   },
+   {
+    "ko": "계산할게요",
+    "loc": "Τον λογαριασμό",
+    "rom": "ton lo-ga-ria-smo",
+    "kr": "톤 로가리아스모",
+    "en": "The bill, please"
+   },
+   {
+    "ko": "이거 얼마예요",
+    "loc": "Πόσο κάνει",
+    "rom": "po-so ka-ni",
+    "kr": "포소 카니",
+    "en": "How much is this"
+   },
+   {
+    "ko": "유로로 결제할게요",
+    "loc": "Σε ευρώ",
+    "rom": "se ev-ro",
+    "kr": "세 에브로",
+    "en": "In euros, please"
+   },
+   {
+    "ko": "미터기로 가 주세요",
+    "loc": "Με ταξίμετρο",
+    "rom": "me ta-xi-me-tro",
+    "kr": "메 탁시메트로",
+    "en": "Please use the meter"
+   },
+   {
+    "ko": "여기 세워 주세요",
+    "loc": "Σταματήστε εδώ",
+    "rom": "sta-ma-ti-ste e-do",
+    "kr": "스타마티스테 에도",
+    "en": "Please stop here"
+   },
+   {
+    "ko": "화장실 어디예요",
+    "loc": "Πού είναι η τουαλέτα",
+    "rom": "pou i-ne i tou-a-le-ta",
+    "kr": "푸 이네 이 투알레타",
+    "en": "Where is the toilet"
+   }
+  ],
+  "qatar": [
+   {
+    "ko": "덜 맵게 해 주세요",
+    "loc": "بدون فلفل",
+    "rom": "bidun filfil",
+    "kr": "비둔 필필",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "포장 되나요",
+    "loc": "سفري",
+    "rom": "safari",
+    "kr": "사파리",
+    "en": "Takeaway, please"
+   },
+   {
+    "ko": "얼음 빼 주세요",
+    "loc": "بدون ثلج",
+    "rom": "bidun thalj",
+    "kr": "비둔 탈지",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "물 주세요",
+    "loc": "ماء من فضلك",
+    "rom": "maa min fadlik",
+    "kr": "마 민 파들릭",
+    "en": "Water, please"
+   },
+   {
+    "ko": "계산할게요",
+    "loc": "الحساب",
+    "rom": "al-hisab",
+    "kr": "알히사브",
+    "en": "The bill, please"
+   },
+   {
+    "ko": "이거 얼마예요",
+    "loc": "كم السعر",
+    "rom": "kam al-si'r",
+    "kr": "캄 알시르",
+    "en": "How much is this"
+   },
+   {
+    "ko": "리얄로 결제할게요",
+    "loc": "بالريال",
+    "rom": "bil-riyal",
+    "kr": "빌리얄",
+    "en": "In riyals, please"
+   },
+   {
+    "ko": "미터기로 가 주세요",
+    "loc": "استخدم العداد",
+    "rom": "istakhdim al-addad",
+    "kr": "이스타크딤 알앗다드",
+    "en": "Please use the meter"
+   },
+   {
+    "ko": "여기 세워 주세요",
+    "loc": "هنا من فضلك",
+    "rom": "huna min fadlik",
+    "kr": "후나 민 파들릭",
+    "en": "Please stop here"
+   },
+   {
+    "ko": "화장실 어디예요",
+    "loc": "أين الحمام",
+    "rom": "ayna al-hammam",
+    "kr": "아이나 알함맘",
+    "en": "Where is the toilet"
+   }
+  ],
+  "australia": [
+   {
+    "ko": "덜 맵게 해 주세요",
+    "loc": "Not spicy, please",
+    "rom": "",
+    "kr": "낫 스파이시 플리즈",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "포장 되나요",
+    "loc": "Takeaway, please",
+    "rom": "",
+    "kr": "테이크어웨이 플리즈",
+    "en": "Takeaway, please"
+   },
+   {
+    "ko": "얼음 빼 주세요",
+    "loc": "No ice, please",
+    "rom": "",
+    "kr": "노 아이스 플리즈",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "수돗물 주세요",
+    "loc": "Tap water, please",
+    "rom": "",
+    "kr": "탭 워터 플리즈",
+    "en": "Tap water, please"
+   },
+   {
+    "ko": "계산할게요",
+    "loc": "The bill, please",
+    "rom": "",
+    "kr": "더 빌 플리즈",
+    "en": "The bill, please"
+   },
+   {
+    "ko": "이거 얼마예요",
+    "loc": "How much is it",
+    "rom": "",
+    "kr": "하우 머치 이즈 잇",
+    "en": "How much is this"
+   },
+   {
+    "ko": "호주달러로 결제할게요",
+    "loc": "In Australian dollars, please",
+    "rom": "",
+    "kr": "인 오스트레일리언 달러스 플리즈",
+    "en": "In Australian dollars, please"
+   },
+   {
+    "ko": "미터기로 가 주세요",
+    "loc": "Please use the meter",
+    "rom": "",
+    "kr": "플리즈 유즈 더 미터",
+    "en": "Please use the meter"
+   },
+   {
+    "ko": "여기 세워 주세요",
+    "loc": "Stop here, please",
+    "rom": "",
+    "kr": "스탑 히어 플리즈",
+    "en": "Please stop here"
+   },
+   {
+    "ko": "화장실 어디예요",
+    "loc": "Where is the toilet",
+    "rom": "",
+    "kr": "웨어 이즈 더 토일렛",
+    "en": "Where is the toilet"
+   }
+  ],
+  "canada": [
+   {
+    "ko": "덜 맵게 해 주세요",
+    "loc": "Not spicy, please",
+    "rom": "",
+    "kr": "낫 스파이시 플리즈",
+    "en": "Not spicy, please"
+   },
+   {
+    "ko": "포장 되나요",
+    "loc": "Takeout, please",
+    "rom": "",
+    "kr": "테이크아웃 플리즈",
+    "en": "Takeout, please"
+   },
+   {
+    "ko": "얼음 빼 주세요",
+    "loc": "No ice, please",
+    "rom": "",
+    "kr": "노 아이스 플리즈",
+    "en": "No ice, please"
+   },
+   {
+    "ko": "수돗물 주세요",
+    "loc": "Tap water, please",
+    "rom": "",
+    "kr": "탭 워터 플리즈",
+    "en": "Tap water, please"
+   },
+   {
+    "ko": "계산할게요",
+    "loc": "The bill, please",
+    "rom": "",
+    "kr": "더 빌 플리즈",
+    "en": "The bill, please"
+   },
+   {
+    "ko": "이거 얼마예요",
+    "loc": "How much is it",
+    "rom": "",
+    "kr": "하우 머치 이즈 잇",
+    "en": "How much is this"
+   },
+   {
+    "ko": "캐나다달러로 결제할게요",
+    "loc": "In Canadian dollars, please",
+    "rom": "",
+    "kr": "인 커네이디언 달러스 플리즈",
+    "en": "In Canadian dollars, please"
+   },
+   {
+    "ko": "미터기로 가 주세요",
+    "loc": "Please use the meter",
+    "rom": "",
+    "kr": "플리즈 유즈 더 미터",
+    "en": "Please use the meter"
+   },
+   {
+    "ko": "여기 세워 주세요",
+    "loc": "Stop here, please",
+    "rom": "",
+    "kr": "스탑 히어 플리즈",
+    "en": "Please stop here"
+   },
+   {
+    "ko": "화장실 어디예요",
+    "loc": "Where is the washroom",
+    "rom": "",
+    "kr": "웨어 이즈 더 워시룸",
+    "en": "Where is the washroom"
+   }
   ]
  },
  "consular": {
@@ -2496,6 +3360,78 @@
    "loc": "%s원에 해 주세요",
    "ko": "%s원에 해 주세요",
    "en": "Please do it for %s won"
+  },
+  "hong-kong": {
+   "loc": "%s蚊得唔得",
+   "rom": "%s man dak m dak",
+   "ko": "%s홍콩달러면 될까요",
+   "en": "Is HK$%s all right"
+  },
+  "macau": {
+   "loc": "%s蚊得唔得",
+   "rom": "%s man dak m dak",
+   "ko": "%s파타카면 될까요",
+   "en": "Is MOP$%s all right"
+  },
+  "china": {
+   "loc": "%s块可以吗",
+   "rom": "%s kuai keyi ma",
+   "ko": "%s위안이면 될까요",
+   "en": "Is %s yuan all right"
+  },
+  "philippines": {
+   "loc": "%s pesos lang po",
+   "rom": "%s pe-sos lang po",
+   "ko": "%s페소면 될까요",
+   "en": "Is %s pesos all right"
+  },
+  "malaysia": {
+   "loc": "Boleh RM%s",
+   "rom": "bo-leh RM %s",
+   "ko": "RM%s면 될까요",
+   "en": "Can you do RM%s"
+  },
+  "austria": {
+   "loc": "Ich zahle %s Euro",
+   "rom": "",
+   "ko": "%s유로면 할게요",
+   "en": "I will pay %s euros"
+  },
+  "switzerland": {
+   "loc": "Ich zahle %s Franken",
+   "rom": "",
+   "ko": "%s프랑이면 할게요",
+   "en": "I will pay %s francs"
+  },
+  "germany": {
+   "loc": "Ich zahle %s Euro",
+   "rom": "",
+   "ko": "%s유로면 할게요",
+   "en": "I will pay %s euros"
+  },
+  "greece": {
+   "loc": "Μπορώ %s ευρώ",
+   "rom": "bo-ro %s ev-ro",
+   "ko": "%s유로면 할게요",
+   "en": "I can do %s euros"
+  },
+  "qatar": {
+   "loc": "أقدر %s ريال",
+   "rom": "agdar %s riyal",
+   "ko": "%s리얄이면 될까요",
+   "en": "I can do %s riyals"
+  },
+  "australia": {
+   "loc": "I can do $%s",
+   "rom": "",
+   "ko": "%s달러면 할게요",
+   "en": "I can do $%s"
+  },
+  "canada": {
+   "loc": "I can do $%s",
+   "rom": "",
+   "ko": "%s달러면 할게요",
+   "en": "Can you do $%s"
   }
  }
 }

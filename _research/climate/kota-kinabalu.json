@@ -1,0 +1,97 @@
+{
+ "slug": "kota-kinabalu",
+ "name": [
+  "코타키나발루",
+  "Kota Kinabalu"
+ ],
+ "tz": "Asia/Kuala_Lumpur",
+ "lat": 5.9804,
+ "lng": 116.0735,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 28.5,
+   "lo": 23.7,
+   "rain_mm": 248,
+   "rain_days": 21.7
+  },
+  {
+   "m": 2,
+   "hi": 28.6,
+   "lo": 23.4,
+   "rain_mm": 110,
+   "rain_days": 15.6
+  },
+  {
+   "m": 3,
+   "hi": 29.4,
+   "lo": 23.8,
+   "rain_mm": 114,
+   "rain_days": 18.7
+  },
+  {
+   "m": 4,
+   "hi": 30.2,
+   "lo": 24.6,
+   "rain_mm": 156,
+   "rain_days": 21.0
+  },
+  {
+   "m": 5,
+   "hi": 30.3,
+   "lo": 25.1,
+   "rain_mm": 262,
+   "rain_days": 23.9
+  },
+  {
+   "m": 6,
+   "hi": 29.9,
+   "lo": 24.7,
+   "rain_mm": 232,
+   "rain_days": 21.1
+  },
+  {
+   "m": 7,
+   "hi": 29.7,
+   "lo": 24.5,
+   "rain_mm": 217,
+   "rain_days": 20.6
+  },
+  {
+   "m": 8,
+   "hi": 29.9,
+   "lo": 24.5,
+   "rain_mm": 226,
+   "rain_days": 20.5
+  },
+  {
+   "m": 9,
+   "hi": 29.5,
+   "lo": 24.3,
+   "rain_mm": 287,
+   "rain_days": 22.6
+  },
+  {
+   "m": 10,
+   "hi": 29.0,
+   "lo": 24.1,
+   "rain_mm": 346,
+   "rain_days": 27.1
+  },
+  {
+   "m": 11,
+   "hi": 28.9,
+   "lo": 24.1,
+   "rain_mm": 272,
+   "rain_days": 25.0
+  },
+  {
+   "m": 12,
+   "hi": 28.7,
+   "lo": 24.0,
+   "rain_mm": 277,
+   "rain_days": 25.7
+  }
+ ]
+}

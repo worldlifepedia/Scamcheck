@@ -1,0 +1,182 @@
+[
+ {
+  "date": "2027-01-01",
+  "name": "New Year's Day",
+  "countryCode": "PH",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-02-06",
+  "name": "Chinese New Year",
+  "countryCode": "PH",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-03-25",
+  "name": "Maundy Thursday",
+  "countryCode": "PH",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-03-26",
+  "name": "Good Friday",
+  "countryCode": "PH",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-03-27",
+  "name": "Holy Saturday",
+  "countryCode": "PH",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-04-09",
+  "name": "Day of Valor",
+  "countryCode": "PH",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-05-01",
+  "name": "Labour Day",
+  "countryCode": "PH",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-06-12",
+  "name": "Independence Day",
+  "countryCode": "PH",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-08-21",
+  "name": "Ninoy Aquino Day",
+  "countryCode": "PH",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-08-30",
+  "name": "National Heroes Day",
+  "countryCode": "PH",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-10-31",
+  "name": "All Saints' Day Eve",
+  "countryCode": "PH",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-11-01",
+  "name": "All Saints' Day",
+  "countryCode": "PH",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-11-30",
+  "name": "Bonifacio Day",
+  "countryCode": "PH",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-12-08",
+  "name": "Feast of the Immaculate Conception of Mary",
+  "countryCode": "PH",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-12-24",
+  "name": "Christmas Eve",
+  "countryCode": "PH",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-12-25",
+  "name": "Christmas Day",
+  "countryCode": "PH",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-12-30",
+  "name": "Rizal Day",
+  "countryCode": "PH",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2027-12-31",
+  "name": "Last Day of The Year",
+  "countryCode": "PH",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ }
+]

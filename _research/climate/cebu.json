@@ -1,0 +1,97 @@
+{
+ "slug": "cebu",
+ "name": [
+  "세부",
+  "Cebu"
+ ],
+ "tz": "Asia/Manila",
+ "lat": 10.3157,
+ "lng": 123.8854,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 28.1,
+   "lo": 24.4,
+   "rain_mm": 210,
+   "rain_days": 21.1
+  },
+  {
+   "m": 2,
+   "hi": 28.3,
+   "lo": 24.2,
+   "rain_mm": 131,
+   "rain_days": 15.6
+  },
+  {
+   "m": 3,
+   "hi": 29.3,
+   "lo": 24.6,
+   "rain_mm": 100,
+   "rain_days": 13.9
+  },
+  {
+   "m": 4,
+   "hi": 30.4,
+   "lo": 25.4,
+   "rain_mm": 111,
+   "rain_days": 16.6
+  },
+  {
+   "m": 5,
+   "hi": 30.6,
+   "lo": 25.9,
+   "rain_mm": 198,
+   "rain_days": 25.4
+  },
+  {
+   "m": 6,
+   "hi": 29.8,
+   "lo": 25.5,
+   "rain_mm": 283,
+   "rain_days": 27.3
+  },
+  {
+   "m": 7,
+   "hi": 29.5,
+   "lo": 25.5,
+   "rain_mm": 272,
+   "rain_days": 27.3
+  },
+  {
+   "m": 8,
+   "hi": 29.8,
+   "lo": 25.5,
+   "rain_mm": 210,
+   "rain_days": 25.0
+  },
+  {
+   "m": 9,
+   "hi": 29.7,
+   "lo": 25.4,
+   "rain_mm": 251,
+   "rain_days": 26.0
+  },
+  {
+   "m": 10,
+   "hi": 29.4,
+   "lo": 25.2,
+   "rain_mm": 296,
+   "rain_days": 28.4
+  },
+  {
+   "m": 11,
+   "hi": 29.3,
+   "lo": 25.2,
+   "rain_mm": 227,
+   "rain_days": 26.0
+  },
+  {
+   "m": 12,
+   "hi": 28.7,
+   "lo": 24.9,
+   "rain_mm": 235,
+   "rain_days": 25.5
+  }
+ ]
+}

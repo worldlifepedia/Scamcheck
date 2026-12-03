@@ -1,0 +1,97 @@
+{
+ "slug": "honolulu",
+ "name": [
+  "호놀룰루",
+  "Honolulu"
+ ],
+ "tz": "Pacific/Honolulu",
+ "lat": 21.3069,
+ "lng": -157.8583,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 25.2,
+   "lo": 20.2,
+   "rain_mm": 36,
+   "rain_days": 6.7
+  },
+  {
+   "m": 2,
+   "hi": 24.7,
+   "lo": 20.0,
+   "rain_mm": 54,
+   "rain_days": 8.5
+  },
+  {
+   "m": 3,
+   "hi": 25.0,
+   "lo": 20.3,
+   "rain_mm": 51,
+   "rain_days": 9.9
+  },
+  {
+   "m": 4,
+   "hi": 26.0,
+   "lo": 21.3,
+   "rain_mm": 46,
+   "rain_days": 10.8
+  },
+  {
+   "m": 5,
+   "hi": 26.8,
+   "lo": 22.0,
+   "rain_mm": 41,
+   "rain_days": 9.4
+  },
+  {
+   "m": 6,
+   "hi": 28.0,
+   "lo": 23.0,
+   "rain_mm": 26,
+   "rain_days": 7.0
+  },
+  {
+   "m": 7,
+   "hi": 28.6,
+   "lo": 23.6,
+   "rain_mm": 20,
+   "rain_days": 7.1
+  },
+  {
+   "m": 8,
+   "hi": 29.1,
+   "lo": 24.0,
+   "rain_mm": 36,
+   "rain_days": 9.0
+  },
+  {
+   "m": 9,
+   "hi": 29.0,
+   "lo": 23.9,
+   "rain_mm": 28,
+   "rain_days": 7.7
+  },
+  {
+   "m": 10,
+   "hi": 28.2,
+   "lo": 23.3,
+   "rain_mm": 38,
+   "rain_days": 9.5
+  },
+  {
+   "m": 11,
+   "hi": 27.0,
+   "lo": 22.5,
+   "rain_mm": 32,
+   "rain_days": 6.4
+  },
+  {
+   "m": 12,
+   "hi": 25.7,
+   "lo": 21.1,
+   "rain_mm": 54,
+   "rain_days": 7.4
+  }
+ ]
+}

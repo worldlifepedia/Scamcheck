@@ -1,0 +1,62 @@
+[
+ {
+  "date": "2028-01-01",
+  "name": "New Year's Day",
+  "countryCode": "CN",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-01-26",
+  "name": "Chinese New Year (Spring Festival)",
+  "countryCode": "CN",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-05-01",
+  "name": "Labour Day",
+  "countryCode": "CN",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-05-28",
+  "name": "Dragon Boat Festival",
+  "countryCode": "CN",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-10-01",
+  "name": "National Day",
+  "countryCode": "CN",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-10-03",
+  "name": "Mid-Autumn Festival",
+  "countryCode": "CN",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ }
+]

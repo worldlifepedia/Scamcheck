@@ -1,0 +1,97 @@
+{
+ "slug": "shanghai",
+ "name": [
+  "상하이",
+  "Shanghai"
+ ],
+ "tz": "Asia/Shanghai",
+ "lat": 31.2304,
+ "lng": 121.4737,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 9.3,
+   "lo": 1.6,
+   "rain_mm": 66,
+   "rain_days": 8.3
+  },
+  {
+   "m": 2,
+   "hi": 10.6,
+   "lo": 2.6,
+   "rain_mm": 74,
+   "rain_days": 9.4
+  },
+  {
+   "m": 3,
+   "hi": 15.6,
+   "lo": 6.7,
+   "rain_mm": 80,
+   "rain_days": 10.7
+  },
+  {
+   "m": 4,
+   "hi": 20.5,
+   "lo": 11.3,
+   "rain_mm": 103,
+   "rain_days": 10.0
+  },
+  {
+   "m": 5,
+   "hi": 24.9,
+   "lo": 16.1,
+   "rain_mm": 130,
+   "rain_days": 11.8
+  },
+  {
+   "m": 6,
+   "hi": 27.9,
+   "lo": 20.7,
+   "rain_mm": 267,
+   "rain_days": 17.1
+  },
+  {
+   "m": 7,
+   "hi": 31.9,
+   "lo": 25.3,
+   "rain_mm": 212,
+   "rain_days": 18.0
+  },
+  {
+   "m": 8,
+   "hi": 32.3,
+   "lo": 25.6,
+   "rain_mm": 128,
+   "rain_days": 15.2
+  },
+  {
+   "m": 9,
+   "hi": 27.8,
+   "lo": 21.5,
+   "rain_mm": 176,
+   "rain_days": 13.5
+  },
+  {
+   "m": 10,
+   "hi": 22.6,
+   "lo": 15.9,
+   "rain_mm": 77,
+   "rain_days": 8.0
+  },
+  {
+   "m": 11,
+   "hi": 17.8,
+   "lo": 10.4,
+   "rain_mm": 81,
+   "rain_days": 9.6
+  },
+  {
+   "m": 12,
+   "hi": 11.0,
+   "lo": 3.3,
+   "rain_mm": 45,
+   "rain_days": 7.0
+  }
+ ]
+}

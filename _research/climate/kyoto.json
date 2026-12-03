@@ -1,0 +1,97 @@
+{
+ "slug": "kyoto",
+ "name": [
+  "교토",
+  "Kyoto"
+ ],
+ "tz": "Asia/Tokyo",
+ "lat": 35.0116,
+ "lng": 135.7681,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 8.1,
+   "lo": -0.8,
+   "rain_mm": 62,
+   "rain_days": 8.0
+  },
+  {
+   "m": 2,
+   "hi": 9.2,
+   "lo": -0.2,
+   "rain_mm": 69,
+   "rain_days": 7.7
+  },
+  {
+   "m": 3,
+   "hi": 13.7,
+   "lo": 2.9,
+   "rain_mm": 121,
+   "rain_days": 11.3
+  },
+  {
+   "m": 4,
+   "hi": 18.7,
+   "lo": 7.9,
+   "rain_mm": 166,
+   "rain_days": 11.4
+  },
+  {
+   "m": 5,
+   "hi": 23.5,
+   "lo": 12.8,
+   "rain_mm": 170,
+   "rain_days": 11.4
+  },
+  {
+   "m": 6,
+   "hi": 26.4,
+   "lo": 17.3,
+   "rain_mm": 243,
+   "rain_days": 14.6
+  },
+  {
+   "m": 7,
+   "hi": 30.1,
+   "lo": 22.5,
+   "rain_mm": 269,
+   "rain_days": 17.5
+  },
+  {
+   "m": 8,
+   "hi": 31.9,
+   "lo": 23.7,
+   "rain_mm": 188,
+   "rain_days": 13.1
+  },
+  {
+   "m": 9,
+   "hi": 27.8,
+   "lo": 20.0,
+   "rain_mm": 204,
+   "rain_days": 14.6
+  },
+  {
+   "m": 10,
+   "hi": 21.8,
+   "lo": 12.9,
+   "rain_mm": 176,
+   "rain_days": 10.9
+  },
+  {
+   "m": 11,
+   "hi": 16.4,
+   "lo": 7.0,
+   "rain_mm": 81,
+   "rain_days": 7.4
+  },
+  {
+   "m": 12,
+   "hi": 10.6,
+   "lo": 1.4,
+   "rain_mm": 62,
+   "rain_days": 6.8
+  }
+ ]
+}

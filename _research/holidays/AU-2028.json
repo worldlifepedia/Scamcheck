@@ -1,0 +1,306 @@
+[
+ {
+  "date": "2028-01-01",
+  "name": "New Year's Day",
+  "countryCode": "AU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-01-26",
+  "name": "Australia Day",
+  "countryCode": "AU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-03-06",
+  "name": "Labour Day",
+  "countryCode": "AU",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "AU-WA"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-03-13",
+  "name": "Canberra Day",
+  "countryCode": "AU",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "AU-ACT"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-03-13",
+  "name": "Adelaide Cup Day",
+  "countryCode": "AU",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "AU-SA"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-03-13",
+  "name": "Eight Hours Day",
+  "countryCode": "AU",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "AU-TAS"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-03-13",
+  "name": "Labour Day",
+  "countryCode": "AU",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "AU-VIC"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-04-14",
+  "name": "Good Friday",
+  "countryCode": "AU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-04-15",
+  "name": "Holy Saturday",
+  "countryCode": "AU",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "AU-ACT",
+   "AU-NSW",
+   "AU-NT",
+   "AU-QLD",
+   "AU-SA",
+   "AU-VIC"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-04-16",
+  "name": "Easter Sunday",
+  "countryCode": "AU",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "AU-ACT",
+   "AU-NSW",
+   "AU-NT",
+   "AU-QLD",
+   "AU-SA",
+   "AU-VIC",
+   "AU-WA"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-04-17",
+  "name": "Easter Monday",
+  "countryCode": "AU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-04-25",
+  "name": "Anzac Day",
+  "countryCode": "AU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-05-01",
+  "name": "May Day",
+  "countryCode": "AU",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "AU-NT"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-05-01",
+  "name": "Labour Day",
+  "countryCode": "AU",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "AU-QLD"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-05-29",
+  "name": "Reconciliation Day",
+  "countryCode": "AU",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "AU-ACT"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-06-05",
+  "name": "Western Australia Day",
+  "countryCode": "AU",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "AU-WA"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-06-12",
+  "name": "King's Birthday",
+  "countryCode": "AU",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "AU-ACT",
+   "AU-NSW",
+   "AU-NT",
+   "AU-SA",
+   "AU-TAS",
+   "AU-VIC"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-08-07",
+  "name": "Picnic Day",
+  "countryCode": "AU",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "AU-NT"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-09-25",
+  "name": "King's Birthday",
+  "countryCode": "AU",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "AU-WA"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-09-29",
+  "name": "Friday before AFL Grand Final (Tentative Date)",
+  "countryCode": "AU",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "AU-VIC"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-10-02",
+  "name": "Labour Day",
+  "countryCode": "AU",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "AU-ACT",
+   "AU-NSW",
+   "AU-SA"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-10-02",
+  "name": "King's Birthday",
+  "countryCode": "AU",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "AU-QLD"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-11-07",
+  "name": "Melbourne Cup",
+  "countryCode": "AU",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "AU-VIC"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-12-25",
+  "name": "Christmas Day",
+  "countryCode": "AU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-12-26",
+  "name": "St. Stephen's Day",
+  "countryCode": "AU",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ }
+]

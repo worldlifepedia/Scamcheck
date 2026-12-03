@@ -1,0 +1,97 @@
+{
+ "slug": "phu-quoc",
+ "name": [
+  "푸꾸옥",
+  "Phu Quoc"
+ ],
+ "tz": "Asia/Ho_Chi_Minh",
+ "lat": 10.2899,
+ "lng": 103.984,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 29.3,
+   "lo": 23.2,
+   "rain_mm": 54,
+   "rain_days": 11.2
+  },
+  {
+   "m": 2,
+   "hi": 30.1,
+   "lo": 23.3,
+   "rain_mm": 40,
+   "rain_days": 10.7
+  },
+  {
+   "m": 3,
+   "hi": 31.2,
+   "lo": 24.2,
+   "rain_mm": 53,
+   "rain_days": 14.5
+  },
+  {
+   "m": 4,
+   "hi": 31.4,
+   "lo": 25.2,
+   "rain_mm": 126,
+   "rain_days": 20.3
+  },
+  {
+   "m": 5,
+   "hi": 30.6,
+   "lo": 25.5,
+   "rain_mm": 241,
+   "rain_days": 27.2
+  },
+  {
+   "m": 6,
+   "hi": 29.1,
+   "lo": 24.9,
+   "rain_mm": 310,
+   "rain_days": 26.8
+  },
+  {
+   "m": 7,
+   "hi": 28.4,
+   "lo": 24.4,
+   "rain_mm": 402,
+   "rain_days": 29.3
+  },
+  {
+   "m": 8,
+   "hi": 28.5,
+   "lo": 24.4,
+   "rain_mm": 344,
+   "rain_days": 29.5
+  },
+  {
+   "m": 9,
+   "hi": 28.3,
+   "lo": 24.2,
+   "rain_mm": 436,
+   "rain_days": 28.1
+  },
+  {
+   "m": 10,
+   "hi": 28.9,
+   "lo": 24.0,
+   "rain_mm": 351,
+   "rain_days": 28.4
+  },
+  {
+   "m": 11,
+   "hi": 29.4,
+   "lo": 24.1,
+   "rain_mm": 179,
+   "rain_days": 19.5
+  },
+  {
+   "m": 12,
+   "hi": 29.2,
+   "lo": 23.7,
+   "rain_mm": 68,
+   "rain_days": 12.1
+  }
+ ]
+}

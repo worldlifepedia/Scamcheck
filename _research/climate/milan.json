@@ -1,0 +1,97 @@
+{
+ "slug": "milan",
+ "name": [
+  "밀라노",
+  "Milan"
+ ],
+ "tz": "Europe/Rome",
+ "lat": 45.4642,
+ "lng": 9.19,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 7.8,
+   "lo": -0.7,
+   "rain_mm": 49,
+   "rain_days": 6.3
+  },
+  {
+   "m": 2,
+   "hi": 10.9,
+   "lo": 1.7,
+   "rain_mm": 87,
+   "rain_days": 8.3
+  },
+  {
+   "m": 3,
+   "hi": 14.5,
+   "lo": 4.1,
+   "rain_mm": 75,
+   "rain_days": 8.9
+  },
+  {
+   "m": 4,
+   "hi": 18.5,
+   "lo": 8.0,
+   "rain_mm": 89,
+   "rain_days": 8.8
+  },
+  {
+   "m": 5,
+   "hi": 21.9,
+   "lo": 12.5,
+   "rain_mm": 160,
+   "rain_days": 16.2
+  },
+  {
+   "m": 6,
+   "hi": 27.4,
+   "lo": 17.4,
+   "rain_mm": 116,
+   "rain_days": 11.0
+  },
+  {
+   "m": 7,
+   "hi": 29.9,
+   "lo": 20.0,
+   "rain_mm": 98,
+   "rain_days": 11.8
+  },
+  {
+   "m": 8,
+   "hi": 29.5,
+   "lo": 19.6,
+   "rain_mm": 104,
+   "rain_days": 10.2
+  },
+  {
+   "m": 9,
+   "hi": 24.3,
+   "lo": 15.3,
+   "rain_mm": 124,
+   "rain_days": 10.0
+  },
+  {
+   "m": 10,
+   "hi": 19.0,
+   "lo": 11.0,
+   "rain_mm": 139,
+   "rain_days": 11.3
+  },
+  {
+   "m": 11,
+   "hi": 12.4,
+   "lo": 5.1,
+   "rain_mm": 113,
+   "rain_days": 10.6
+  },
+  {
+   "m": 12,
+   "hi": 7.9,
+   "lo": 0.7,
+   "rain_mm": 62,
+   "rain_days": 6.9
+  }
+ ]
+}

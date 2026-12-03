@@ -1,0 +1,97 @@
+{
+ "slug": "florence",
+ "name": [
+  "피렌체",
+  "Florence"
+ ],
+ "tz": "Europe/Rome",
+ "lat": 43.7696,
+ "lng": 11.2558,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 10.6,
+   "lo": 2.1,
+   "rain_mm": 72,
+   "rain_days": 10.2
+  },
+  {
+   "m": 2,
+   "hi": 12.7,
+   "lo": 3.2,
+   "rain_mm": 98,
+   "rain_days": 10.6
+  },
+  {
+   "m": 3,
+   "hi": 15.3,
+   "lo": 4.7,
+   "rain_mm": 77,
+   "rain_days": 10.1
+  },
+  {
+   "m": 4,
+   "hi": 19.0,
+   "lo": 7.3,
+   "rain_mm": 76,
+   "rain_days": 9.9
+  },
+  {
+   "m": 5,
+   "hi": 22.5,
+   "lo": 11.7,
+   "rain_mm": 102,
+   "rain_days": 13.9
+  },
+  {
+   "m": 6,
+   "hi": 28.3,
+   "lo": 16.2,
+   "rain_mm": 56,
+   "rain_days": 7.9
+  },
+  {
+   "m": 7,
+   "hi": 32.3,
+   "lo": 19.2,
+   "rain_mm": 23,
+   "rain_days": 4.2
+  },
+  {
+   "m": 8,
+   "hi": 32.1,
+   "lo": 19.2,
+   "rain_mm": 42,
+   "rain_days": 6.1
+  },
+  {
+   "m": 9,
+   "hi": 26.4,
+   "lo": 15.2,
+   "rain_mm": 112,
+   "rain_days": 9.0
+  },
+  {
+   "m": 10,
+   "hi": 21.4,
+   "lo": 11.5,
+   "rain_mm": 112,
+   "rain_days": 11.8
+  },
+  {
+   "m": 11,
+   "hi": 15.4,
+   "lo": 7.1,
+   "rain_mm": 133,
+   "rain_days": 12.4
+  },
+  {
+   "m": 12,
+   "hi": 11.9,
+   "lo": 3.4,
+   "rain_mm": 102,
+   "rain_days": 12.3
+  }
+ ]
+}

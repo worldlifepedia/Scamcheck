@@ -1,0 +1,380 @@
+[
+ {
+  "date": "2028-01-01",
+  "name": "New Year's Day",
+  "countryCode": "CA",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-02-21",
+  "name": "Louis Riel Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-MB"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-02-21",
+  "name": "Islander Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-PE"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-02-21",
+  "name": "Heritage Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-NS"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-02-21",
+  "name": "Family Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-AB",
+   "CA-BC",
+   "CA-NB",
+   "CA-ON",
+   "CA-SK"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-03-17",
+  "name": "Saint Patrick's Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-NL"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-04-14",
+  "name": "Good Friday",
+  "countryCode": "CA",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-04-17",
+  "name": "Easter Monday",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-AB",
+   "CA-PE"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-04-23",
+  "name": "Saint George's Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-NL"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-05-22",
+  "name": "National Patriots' Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-QC"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-05-22",
+  "name": "Victoria Day",
+  "countryCode": "CA",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-06-21",
+  "name": "National Aboriginal Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-NT"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-06-24",
+  "name": "Discovery Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-NL"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-06-24",
+  "name": "National Holiday",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-QC"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-07-01",
+  "name": "Canada Day",
+  "countryCode": "CA",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-07-12",
+  "name": "Orangemen's Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-NL"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-08-07",
+  "name": "Civic Holiday",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-MB",
+   "CA-NL",
+   "CA-NT",
+   "CA-NU",
+   "CA-ON"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-08-07",
+  "name": "British Columbia Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-BC"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-08-07",
+  "name": "Heritage Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-AB",
+   "CA-YT"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-08-07",
+  "name": "New Brunswick Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-NB"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-08-07",
+  "name": "Natal Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-NS"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-08-07",
+  "name": "Saskatchewan Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-SK"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-08-21",
+  "name": "Gold Cup Parade Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-PE"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-08-21",
+  "name": "Discovery Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-YT"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-09-04",
+  "name": "Labour Day",
+  "countryCode": "CA",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-09-30",
+  "name": "National Day for Truth and Reconciliation",
+  "countryCode": "CA",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-10-09",
+  "name": "Thanksgiving",
+  "countryCode": "CA",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-11-11",
+  "name": "Armistice Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-NL"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-11-11",
+  "name": "Remembrance Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-AB",
+   "CA-BC",
+   "CA-NB",
+   "CA-NT",
+   "CA-NS",
+   "CA-NU",
+   "CA-PE",
+   "CA-SK",
+   "CA-YT"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-12-25",
+  "name": "Christmas Day",
+  "countryCode": "CA",
+  "nationalHoliday": true,
+  "subdivisionCodes": null,
+  "holidayTypes": [
+   "Public"
+  ]
+ },
+ {
+  "date": "2028-12-26",
+  "name": "St. Stephen's Day",
+  "countryCode": "CA",
+  "nationalHoliday": false,
+  "subdivisionCodes": [
+   "CA-AB",
+   "CA-NB",
+   "CA-NS",
+   "CA-ON",
+   "CA-PE"
+  ],
+  "holidayTypes": [
+   "Public"
+  ]
+ }
+]

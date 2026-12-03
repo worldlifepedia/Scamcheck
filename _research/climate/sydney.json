@@ -1,0 +1,97 @@
+{
+ "slug": "sydney",
+ "name": [
+  "시드니",
+  "Sydney"
+ ],
+ "tz": "Australia/Sydney",
+ "lat": -33.8688,
+ "lng": 151.2093,
+ "source": "Open-Meteo ERA5 archive, daily 2015-01-01..2024-12-31, 10-year monthly mean",
+ "months": [
+  {
+   "m": 1,
+   "hi": 26.6,
+   "lo": 19.4,
+   "rain_mm": 97,
+   "rain_days": 13.0
+  },
+  {
+   "m": 2,
+   "hi": 25.9,
+   "lo": 19.0,
+   "rain_mm": 114,
+   "rain_days": 13.1
+  },
+  {
+   "m": 3,
+   "hi": 24.7,
+   "lo": 17.9,
+   "rain_mm": 149,
+   "rain_days": 14.9
+  },
+  {
+   "m": 4,
+   "hi": 22.4,
+   "lo": 14.5,
+   "rain_mm": 97,
+   "rain_days": 10.3
+  },
+  {
+   "m": 5,
+   "hi": 19.5,
+   "lo": 11.0,
+   "rain_mm": 61,
+   "rain_days": 7.5
+  },
+  {
+   "m": 6,
+   "hi": 16.8,
+   "lo": 8.9,
+   "rain_mm": 78,
+   "rain_days": 9.8
+  },
+  {
+   "m": 7,
+   "hi": 16.9,
+   "lo": 8.0,
+   "rain_mm": 64,
+   "rain_days": 7.3
+  },
+  {
+   "m": 8,
+   "hi": 18.1,
+   "lo": 8.5,
+   "rain_mm": 48,
+   "rain_days": 6.3
+  },
+  {
+   "m": 9,
+   "hi": 20.5,
+   "lo": 10.5,
+   "rain_mm": 49,
+   "rain_days": 7.5
+  },
+  {
+   "m": 10,
+   "hi": 22.4,
+   "lo": 13.2,
+   "rain_mm": 73,
+   "rain_days": 11.3
+  },
+  {
+   "m": 11,
+   "hi": 23.6,
+   "lo": 15.4,
+   "rain_mm": 83,
+   "rain_days": 11.5
+  },
+  {
+   "m": 12,
+   "hi": 25.7,
+   "lo": 17.6,
+   "rain_mm": 65,
+   "rain_days": 10.5
+  }
+ ]
+}
