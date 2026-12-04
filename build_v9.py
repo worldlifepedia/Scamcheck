@@ -62,6 +62,33 @@ HERO = {
     "london": ("택시도 지하철도 비싼 도시 — 점심 Meal Deal이 예외", "Taxis and the Tube both sting; the lunch Meal Deal is the exception"),
     "new-york": ("팁과 세금이 붙는 도시, 메뉴판 가격은 시작가다", "Tax and tip land on top: the menu price is only the start"),
     "cancun": ("호텔존과 시내의 값이 두 배 차이 나는 해변", "Hotel zone and downtown are two different price lists"),
+    # v11.3 — the 25 cities added after v9 so every city has its own line.
+    "kyoto": ("사찰 입장료는 낮고, 버스 한 번이 230엔인 도시", "Temple entry stays low; every bus ride is ¥230"),
+    "sapporo": ("지하철 210엔, 해산물 덮밥이 값의 기준인 도시", "Subway ¥210 a ride, a seafood bowl from ¥2,000 — judge the city by these"),
+    "hong-kong": ("차찬탱 한 끼는 싸고, 숙소와 택시가 비싼 도시", "Cheap cha chaan teng meals; hotels and taxis cost more"),
+    "macau": ("걸어서 하루에 도는, 홍콩 달러도 통하는 도시", "Walkable in a day, and Hong Kong dollars work too"),
+    "shanghai": ("강 건너 값이 다른, 동네 식당이 가장 싼 도시", "Prices change across the river; neighbourhood canteens are cheapest"),
+    "beijing": ("궁 입장료는 싸고 택시 미터는 정확한 수도", "Cheap palace tickets, and taxis that run on the meter"),
+    "cebu": ("배 삯이 값을 정하는, 섬으로 나가는 항구 도시", "A port city where the boat fare sets the price"),
+    "kota-kinabalu": ("시장과 섬 투어 사이, 값이 느슨한 보르네오 항구", "A Borneo port where market and island-tour prices drift apart"),
+    "phu-quoc": ("리조트 안과 밖의 값이 두 배로 갈리는 섬", "An island where resort and street prices split twofold"),
+    "chiang-mai": ("한 달 살이 값으로 유명한, 사원과 카페의 북부 도시", "Temples and cafés in the north, priced for a month-long stay"),
+    "milan": ("서서 마시는 커피가 앉아 마시는 값의 절반인 도시", "Standing for coffee costs half of sitting down"),
+    "venice": ("모든 값에 배 삯이 붙는, 걸어서 다니는 물의 도시", "A walking city on water where every price carries a boat"),
+    "florence": ("미술관은 예약하고, 식당은 골목으로 들어가야 싼 도시", "Book the museums; eat a lane away from the sights"),
+    "vienna": ("커피하우스에 오래 앉아도 되는, 교통이 싼 도시", "Coffee houses let you linger, and transit is cheap"),
+    "munich": ("맥주 한 잔이 기준이고, 일요일엔 문을 닫는 도시", "A beer sets the benchmark, and Sunday closes the shops"),
+    "madrid": ("점심은 싸고 저녁은 늦고, 시간이 값을 바꾸는 도시", "Cheap lunch, late dinner: the hour changes the price"),
+    "athens": ("유적 입장료는 오르고, 동네 타베르나는 싼 도시", "Ruins cost more each year; neighbourhood tavernas stay cheap"),
+    "zurich": ("물은 무료, 나머지는 비싼, 정확한 도시", "Free drinking water, expensive everything else, exactly counted"),
+    "doha": ("택시는 싸고 호텔은 비싼, 사막 옆 도시", "Cheap taxis, costly hotels, a city beside the desert"),
+    "guam": ("리조트 값에 관광세가 붙는, 짧은 휴양지", "A short-haul resort island where tax lands on every bill"),
+    "los-angeles": ("차 없이는 힘들고, 팁이 최종 값을 바꾸는 도시", "Hard without a car, and the tip changes the final price"),
+    "honolulu": ("리조트와 플레이트런치, 값의 폭이 넓은 섬", "Resorts and plate lunches: a wide range on one island"),
+    "sydney": ("커피는 좋고 택시는 비싼, 바다 곁의 도시", "Good coffee, costly taxis, ocean alongside"),
+    "melbourne": ("골목 커피와 트램, 차 없이 다니는 도시", "Laneway coffee and trams: a city without a car"),
+    "vancouver": ("바다와 산 사이, 세금과 팁이 값을 올리는 도시", "Between sea and mountain, where tax and tip lift the bill"),
+
 }
 
 # units per USD, same table the app falls back to (app.js FALLBACK_FX).
@@ -73,13 +100,13 @@ FX = {"USD": 1, "KRW": 1334.28, "EUR": 0.9143, "GBP": 0.7634, "CAD": 1.4251,
       "HKD": 7.8286, "THB": 33.921, "VND": 25828.8, "IDR": 18342, "PHP": 63.802,
       "MYR": 4.1222, "INR": 93.155, "CNY": 6.6639, "AED": 3.6725, "SAR": 3.75,
       "BRL": 5.5428, "MXN": 19.634, "TRY": 50.794, "HUF": 352.4, "EGP": 48.2,
-      "MAD": 9.92}
+      "MAD": 9.92, "MOP": 8.06, "QAR": 3.64}
 SEOUL_BIGMAC = 5700.0
 
 
 ROUND = {"JPY": 10, "KRW": 100, "VND": 1000, "IDR": 500, "HUF": 50, "CLP": 100,
          "THB": 5, "TWD": 5, "PHP": 5, "INR": 5, "CZK": 5, "TRY": 5, "MXN": 5,
-         "EGP": 5, "MAD": 5, "CNY": 5, "MYR": 1, "BRL": 1, "PLN": 1, "SEK": 1,
+         "EGP": 5, "MAD": 5, "CNY": 5, "MYR": 1, "BRL": 1, "PLN": 1, "SEK": 1, "MOP": 0.5, "QAR": 0.5,
          "NOK": 1, "DKK": 1, "CHF": 0.5, "USD": 0.5, "EUR": 0.5, "GBP": 0.5,
          "SGD": 0.5, "AUD": 0.5, "CAD": 0.5, "NZD": 0.5, "AED": 0.5, "SAR": 0.5}
 

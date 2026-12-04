@@ -276,9 +276,14 @@ def apply(c):
                     it["cau"] = max(_round(hi * 1.55, c["cur"]), hi)
                     it["rip"] = max(_round(hi * 2.3, c["cur"]), hi)
                 it["ng"] = 0 if lo == hi else it.get("ng", 0)
-        # a taxi row should say so, or the headline reads like a generic transfer
+        # a taxi row should say so, or the headline reads like a generic transfer —
+        # but never invent "택시" for a train, bus, boat or shuttle row. City data
+        # carries rail rows inside the transport category; appending the word here
+        # is what once put a ¥1,150 JR fare under "공항 택시".
         nm = it["n"][0] + " " + it["n"][1]
-        if it["c"] == "taxi" and "→" in it["n"][0] and not NOT_A_TAXI.search(nm):
+        if (it["c"] == "taxi" and "→" in it["n"][0] and not NOT_A_TAXI.search(nm)
+                and re.search(r"택시|taxi|툭툭|tuk|그랩|grab|우버|uber|볼트|bolt", nm, re.I)
+                and not re.search(r"택시|taxi", nm, re.I)):
             it["n"] = [it["n"][0] + " 택시", it["n"][1] + " taxi"]
         # keep the "can I bargain?" flag honest after a rename
         it["fixed"] = 1 if it["f"][0] == it["f"][1] else 0

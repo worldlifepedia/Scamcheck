@@ -29,6 +29,33 @@ The app draws these when they exist and falls back cleanly when they do not. All
 - `data/img-credits.json → spots{spot-id: {file, page, author, license, title}}` holds the credit for every image beside the existing `cities{}` / `items{}` maps.
 - These are optional fields like the v11 shapes: without `img` the list keeps its category icon and the sheet keeps its coloured banner, and without `detail` the sheet simply shows `why` + `note`.
 
+## v11.3 data (2026-12-04, local only) — LocalVibe cards
+
+`data/like_local.json` — one entry per city (all 53), 3–4 cards each:
+
+```json
+{"updated": "2026-12-04",
+ "cities": {"barcelona": [{
+   "word": "tapear",
+   "title": {"ko": "...", "en": "..."},
+   "body":  {"ko": "...", "en": "..."},
+   "tip":   {"ko": "...", "en": "..."},
+   "spot": "bcn-tapas-bar",
+   "img":  "img/spots/bcn-tapas-bar.jpg",
+   "name": ["타파스 바", "Tapas bar"]
+ }]}}
+```
+
+Each card is one local word or habit (a daily rhythm, a meal schedule, a bar
+custom), a photo taken from that city's own `spots.json` entry, and a caution.
+Tapping a card opens the linked spot sheet; a card without a spot opens the map.
+Rebuild with `_build/like_local_build.py` after editing the card sets in
+`_build/like_local_1..4.py`.
+
+`data/seasonal_alerts.json` — every city now carries a `nye` period (12/31
+countdown) and the five Japanese cities carry `jp-new-year-period`
+(12/29–1/3 closures), so a year-end trip never shows an empty day.
+
 ## Structure
 - `data/safety_zones.json` — hand-curated caution zones for all 53 cities (v10.7: 116 zones, 2–3 per city), each also carrying a `polygon` block outline beside its `r` radius. `cities[slug] = [{id, n[ko,en], tag[ko,en] (short map label), t: pick|scam|night, lat, lng, r (radius in metres), s[ko,en] (one-line gist), why[ko,en], how[ko,en]}]`. 2–3 zones per city; the field is drawn as a dashed `#DC2626` circle and is not a crime map — the sheet says so.
 - `data/cities/{slug}.json` — the single source per city: items, scams (`gear`), tips (incl. `tips.entry`), guide, six phrases (`loc/rom/kr/ko/en`), emergency numbers (`emg`).

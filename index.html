@@ -26,7 +26,7 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" onerror="this.onerror=null;this.href='vendor/leaflet/leaflet.css'">
-<link rel="stylesheet" href="styles.css?v=11.0.0">
+<link rel="stylesheet" href="styles.css?v=11.4.0">
 </head>
 <body>
 
@@ -108,8 +108,8 @@
   <section class="view" id="view-home">
     <div class="hero">
       <span class="hero-kicker" id="heroKicker">2026 여행지 물가 · 바가지 판정</span>
-      <h1 id="heroTitle">혹시 지금 바가지?</h1>
-      <p id="heroSub">택시부터 야시장까지, 현지 실제 물가 3초 확인</p>
+      <h1 id="heroTitle">이 가격, 내도 되나?</h1>
+      <p id="heroSub">53개 도시 현지 시세 · 지금 현지인은 뭐 할까</p>
       <div class="hero-main">
         <div class="hero-row">
           <button class="searchbar" id="homeSearch"><svg><use href="#i-search"/></svg><span id="homeSearchTxt">도시·음식 검색 (예: 방콕 망고)</span></button>
@@ -125,15 +125,19 @@
 
     <div class="base-line" id="homeBaseLine"></div>
 
+    <section class="home-local" id="homeLocal" hidden></section>
+
     <section class="picker">
       <div class="picker-head">
-        <div class="picker-title"><h2 id="pickTitle">어디로 가세요?</h2><p id="pickSub">도시를 고르면 하루 예산부터 보여드립니다</p></div>
+        <div class="picker-title"><h2 id="pickTitle">어디로 가세요?</h2><p id="pickSub">도시를 고르면 한 끼·커피·택시 시세부터 보여드립니다</p></div>
         <button class="linkbtn" id="allCitiesBtn">도시 전체 28<svg><use href="#i-chev"/></svg></button>
       </div>
       <div class="chips scroll-lg" id="mapRegions"></div>
       <div class="city-grid" id="cityGrid"></div>
       <p class="hero-facts" id="heroFacts"></p>
     </section>
+
+    <section class="home-vibe" id="homeVibe" hidden></section>
   </section>
 
   <!-- CITY HUB -->
@@ -155,15 +159,12 @@
     </div>
           <nav class="crumbs" aria-label="위치" data-ko-aria="위치" data-en-aria="Breadcrumb"><a href="#/" data-ko="홈" data-en="Home">홈</a><span class="sep">/</span><span class="crumb-city"></span><span class="sep">/</span><span class="crumb-here" data-ko="물가" data-en="Prices">물가</span></nav>
 <div class="pagehead">
-      <h1 data-ko="물가 &amp; 하루 예산" data-en="Prices &amp; daily budget">물가 &amp; 하루 예산</h1>
-      <p class="pagelead" data-ko="뭘 사면 얼마고, 내 나라와 얼마나 다른지" data-en="What things cost, and how far from home">뭘 사면 얼마고, 내 나라와 얼마나 다른지</p>
+      <h1 data-ko="품목 시세" data-en="What things cost">품목 시세</h1>
+      <p class="pagelead" data-ko="품목별 적정가·흥정선·바가지선, 내 나라와 비교" data-en="Fair price, haggle line and rip-off line for every item">품목별 적정가·흥정선·바가지선, 내 나라와 비교</p>
       <p class="stamp" id="priceStamp"></p>
     </div>
-    <div class="subtab2" id="priceTabs" role="tablist" aria-label="물가 화면"></div>
-    <div class="seg3" id="budgetSeg" role="tablist" aria-label="하루 예산 단계"></div>
-    <div id="budgetBody"></div>
-    <div id="compareBody"></div>
     <div id="priceList"></div>
+    <div id="compareBody"></div>
   </section>
 
   <!-- TIPS -->
@@ -270,6 +271,6 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script src="map.js?v=7.5.0"></script>
 <script src="store.js?v=9.0.0"></script>
-<script src="app.js?v=11.0.0"></script>
+<script src="app.js?v=11.4.0"></script>
 </body>
 </html>

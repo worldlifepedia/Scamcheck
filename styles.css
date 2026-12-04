@@ -57,6 +57,9 @@ h1,h2,h3{font-family:var(--font)}
 .langsw button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
 
 main{max-width:1120px;margin:0 auto;padding:0 14px calc(104px + var(--safe-b))}
+/* the footer already carries the tab-bar clearance (.app-foot padding-bottom:90px).
+   Without this, the tools tab ended in a 135px empty band before the footer. */
+body:not(.subview) main{padding-bottom:24px}
 .view{animation:fade .2s ease}
 @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
 
@@ -81,6 +84,12 @@ main{max-width:1120px;margin:0 auto;padding:0 14px calc(104px + var(--safe-b))}
 
 .chips{display:flex;gap:7px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px;scroll-snap-type:x proximity}
 .chips::-webkit-scrollbar{display:none}
+/* the region row has five chips; on a 375px phone the fifth was simply off-screen.
+   Wrap it instead of hiding "Americas" behind a scroll nobody can see. */
+@media (max-width:520px){
+  #mapRegions{flex-wrap:wrap;overflow:visible;gap:6px;row-gap:6px}
+  #mapRegions .chip{min-height:34px;padding:0 11px;font-size:12.5px}
+}
 .scroll-lg{padding:1px 1px 9px}
 .scroll-lg .chip{scroll-snap-align:start}
 .chip{flex:0 0 auto;min-height:38px;display:inline-flex;align-items:center;gap:4px;padding:0 13px;border-radius:99px;background:#fff;border:1px solid var(--line);font-size:13px;font-weight:750;color:var(--ink2);letter-spacing:-.2px;box-shadow:0 1px 2px rgba(24,22,21,.03)}
@@ -236,7 +245,7 @@ main{max-width:1120px;margin:0 auto;padding:0 14px calc(104px + var(--safe-b))}
 .row-tag{align-self:flex-start;margin-top:2px;font-size:9.5px;font-weight:750;color:#4A4540;background:#F3EFE8;padding:2px 6px;border-radius:6px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .row-top{font-size:8px;font-weight:900;letter-spacing:.4px;color:#fff;background:var(--brand);padding:2px 5px;border-radius:5px;flex:0 0 auto}
 .row-scam{color:#B91C1C;font-size:12px}
-.row-price{display:flex;flex-direction:column;align-items:flex-end;flex:0 0 auto;max-width:37%}
+.row-price{display:flex;flex-direction:column;align-items:flex-end;flex:0 0 auto;max-width:44%}
 .row-price b{font-size:14px;font-weight:850;font-variant-numeric:tabular-nums;letter-spacing:-.4px;white-space:nowrap}
 .row-price em{font-style:normal;font-size:10px;color:#766F67;white-space:nowrap}
 .row-chev{width:14px;height:14px;color:#C9C1B5;flex:0 0 auto}
@@ -2639,8 +2648,8 @@ html[data-theme="dark"] .tabbar{background:rgba(14,16,19,.96)}
   .hub-hero h1{font-size:44px}
   #hubBody{display:grid;grid-template-columns:minmax(0,1fr) 420px;column-gap:56px;grid-template-areas:"hero photo" "kpi photo" "cards photo" "lines photo";align-items:start}
   .hub-hero{grid-area:hero}
-  .hub-photo{display:block;grid-area:photo;border-radius:14px;overflow:hidden;background:var(--surface-2);align-self:stretch;min-height:560px}
-  .hub-photo img{width:100%;height:100%;object-fit:cover;display:block}
+  .hub-photo{display:block;grid-area:photo;border-radius:14px;overflow:hidden;background:var(--surface-2);align-self:start;height:auto;min-height:0;max-height:560px;aspect-ratio:4/5;position:sticky;top:88px}
+  .hub-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
   .hub-kpi{grid-area:kpi;border-top:1px solid var(--line);padding-top:18px;margin-top:8px}
   .hub-cards{grid-area:cards}
   .hub-lines{grid-area:lines}
@@ -2649,12 +2658,14 @@ html[data-theme="dark"] .tabbar{background:rgba(14,16,19,.96)}
   /* prices: budget left, comparison right */
   #view-prices{display:grid;grid-template-columns:minmax(0,1fr) 420px;column-gap:56px;align-items:start}
   #view-prices .subtop{grid-column:1/-1;grid-row:1}
-  #view-prices .pagehead{grid-column:1/-1;grid-row:2}
-  #priceTabs{grid-column:1/-1;grid-row:3}
-  #budgetSeg{grid-column:1;grid-row:4;margin-top:0}
-  #budgetBody{grid-column:1;grid-row:5}
-  #compareBody{grid-column:2;grid-row:4 / span 2}
-  #priceList{grid-column:1/-1;grid-row:6;margin-top:8px}
+  #view-prices .crumbs{grid-column:1/-1;grid-row:2}
+  #view-prices .pagehead{grid-column:1/-1;grid-row:3}
+  #priceTabs{grid-column:1/-1;grid-row:4}
+  #budgetSeg{grid-column:1;grid-row:7;margin-top:0}
+  #budgetBody{grid-column:1;grid-row:8}
+  /* the list starts where the comparison panel starts: no 540px hole on the left */
+  #priceList{grid-column:1;grid-row:5 / span 2;margin-top:0}
+  #compareBody{grid-column:2;grid-row:5 / span 2;position:sticky;top:88px}
   .cmp-sec .secthead{padding-top:0}
 
   /* coupons two columns */
@@ -3280,4 +3291,404 @@ html[data-theme="dark"] .spot-detail{background:rgba(255,255,255,.04)}
 @media (min-width:700px){
   .spot-hero{margin:-8px -20px 14px}
   .spot-hero img{aspect-ratio:16/9}
+}
+
+/* ==========================================================================
+   v11.3 — pictures where the page used to be text
+   A traveller standing in a market needs to recognise a note, a terminal and a
+   meter before reading a sentence. Everything here is drawn from the app's own
+   data (spots with licensed photos, the city's taxi rows, the note colours),
+   in the same hairline system: no clip art, no coloured boxes without a job.
+   ========================================================================== */
+
+/* ---------- hub: the city's own spots, in pictures ---------- */
+.hub-spots{margin-top:22px}
+/* the last caption (price · ★) used to sit 4px above the next section's heading */
+.hub-areas{margin-top:14px}
+/* the row is a grid on phones too: icon, text, then the preview + chevron */
+.hub .hub-card{grid-template-columns:auto minmax(0,1fr) auto}
+.hs-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:0 2px 10px}
+.hs-head h2{font-size:18px;font-weight:850;letter-spacing:-.03em}
+.hs-all{display:inline-flex;align-items:center;gap:2px;font-size:11.5px;font-weight:750;color:var(--muted);min-height:32px;white-space:nowrap}
+.hs-all svg{width:13px;height:13px}
+.hs-rail{display:flex;gap:10px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;margin:0;padding:0 0 4px}
+.hs-rail::-webkit-scrollbar{display:none}
+.hs-card{flex:0 0 132px;scroll-snap-align:start;display:flex;flex-direction:column;gap:4px;text-align:left;min-width:0}
+.hs-ph{position:relative;display:block;aspect-ratio:4/5;border-radius:12px;overflow:hidden;background:var(--surface-3)}
+.hs-ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.hs-card:active .hs-ph img{transform:scale(1.04)}
+.hs-ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,19,21,0) 58%,rgba(17,19,21,.42) 100%)}
+.hs-k{position:absolute;left:7px;top:7px;z-index:1;display:inline-flex;align-items:center;gap:3px;height:20px;padding:0 7px;border-radius:99px;background:rgba(255,255,255,.94);color:var(--ink);font-size:9.5px;font-weight:800;letter-spacing:-.1px;box-shadow:0 1px 3px rgba(17,19,21,.16)}
+.hs-k i{width:5px;height:5px;border-radius:99px;background:var(--kc,var(--muted));display:block;flex:0 0 auto;box-shadow:0 0 0 1px rgba(17,19,21,.08)}
+.hs-n{font-size:12.5px;font-weight:800;letter-spacing:-.02em;line-height:1.3;white-space:normal;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;padding:0 1px}
+.hs-m{font-size:10.5px;color:var(--muted);font-weight:650;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 1px;margin-top:-2px}
+.exp-spots{margin:10px 0 4px}
+
+/* the hub rows say what is inside before you open them */
+.hc-end{display:flex;align-items:center;gap:8px;margin-left:auto;flex:0 0 auto}
+.hc-prev{flex:0 0 auto;display:flex;align-items:flex-end;justify-content:center;gap:3px;width:44px;height:30px;color:var(--muted)}
+.hc-bars{align-items:flex-end}
+.hc-bars i{display:block;width:6px;border-radius:2px 2px 0 0;background:var(--ink);opacity:.2}
+.hc-bars i:nth-child(2){opacity:.36}
+.hc-bars i:nth-child(3){opacity:.62}
+.hc-cur{align-items:center;gap:2px;font-size:12px;font-weight:800}
+.hc-cur s{text-decoration:line-through;color:var(--muted);font-weight:700}
+.hc-cur b{color:var(--brand);font-size:14.5px;line-height:1}
+.hc-shot{width:38px;height:30px;border-radius:8px;overflow:hidden;background:var(--surface-3);margin-left:auto}
+.hc-shot img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* ---------- tips: card terminal ---------- */
+.viz{margin:2px 0 14px}
+.vz-dev{position:relative;margin-top:4px;border:1px solid var(--line);border-radius:18px;background:var(--surface-2);padding:28px 13px 11px;box-shadow:var(--shadow-sm);overflow:hidden}
+.vz-tag{position:absolute;left:14px;top:9px;font-size:9px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.vz-screen{position:relative;border-radius:12px;background:var(--bg);border:1px solid var(--line);padding:12px 12px 11px}
+.vz-q{display:block;font-size:11px;font-weight:750;color:var(--muted);margin-bottom:9px}
+.vz-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.vz-opt{position:relative;display:flex;flex-direction:column;gap:1px;padding:9px 10px;border-radius:10px;border:1px solid var(--line)}
+.vz-opt b{font-size:13px;font-weight:850;letter-spacing:-.02em}
+.vz-opt em{font-style:normal;font-size:10px;color:var(--muted);font-weight:650}
+.vz-opt i{position:absolute;right:8px;top:7px;font-style:normal;font-size:11px;font-weight:900;line-height:1}
+.vz-opt.bad{background:var(--surface-2);color:var(--muted)}
+.vz-opt.bad b{color:var(--muted)}
+.vz-opt.bad i{color:var(--rip)}
+.vz-opt.good{border-color:#B7DECD;background:var(--fair-bg);color:var(--fair-ink)}
+.vz-opt.good b{color:var(--fair-ink)}
+.vz-opt.good i{color:var(--fair)}
+.vz-keys{display:grid;grid-template-columns:repeat(3,16px);grid-auto-rows:10px;gap:4px;justify-content:end;margin:11px 2px 0 auto}
+.vz-keys i{display:block;border-radius:3px;background:var(--line)}
+.vz-keys i.ok{background:var(--fair);opacity:.75}
+.vz-cap{margin:9px 2px 0;font-size:11.5px;line-height:1.55;color:var(--muted)}
+
+/* ---------- tips: meter vs app ---------- */
+.viz-taxi .vz-pair{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:stretch;gap:8px}
+.vz-side{display:flex;flex-direction:column;gap:2px;padding:12px 11px;border-radius:14px;background:var(--surface-2);border:1px solid var(--line);min-width:0}
+.vz-side.app{background:var(--surface-2);border-color:var(--line)}
+.vz-art{width:56px;height:40px;color:var(--ink2);margin-bottom:3px}
+.vz-art svg{width:56px;height:40px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.vz-art svg .fill{fill:currentColor;stroke:none}
+.vz-side b{font-size:13px;font-weight:850;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vz-side em{font-style:normal;font-size:9.5px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.vz-side strong{font-size:15px;font-weight:850;font-variant-numeric:tabular-nums;margin-top:2px;letter-spacing:-.02em}
+.vz-side .vz-note{font-size:10.5px;line-height:1.45;color:var(--muted);margin-top:4px}
+.vz-vs{align-self:center;font-size:9px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+
+/* ---------- tips: a badge per scam family ---------- */
+.scam-row{display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px;align-items:start;padding:13px 14px}
+.scam-tx{display:flex;flex-direction:column;gap:3px;min-width:0}
+.scam-k{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:var(--surface-2);color:var(--ink2);flex:0 0 auto;margin-top:1px}
+.scam-k svg{width:17px;height:17px}
+.scam-tx em:before{content:"→ ";opacity:.55}
+.sk-taxi{background:#FDF3E7;color:#9A5A16}
+.sk-money{background:#EAF3F1;color:#0F766E}
+.sk-price{background:#FBF1E6;color:#8A4A21}
+.sk-ticket{background:#EEF2F8;color:#3C5FA0}
+.sk-theft{background:#FDF0F0;color:#B91C1C}
+.sk-rental{background:#EFF3F7;color:#3E6FA8}
+.sk-bar{background:#F4F0F8;color:#6D45A8}
+.sk-police{background:#EEF1F5;color:#334155}
+.sk-fake{background:#F5F1E9;color:#7A5C2E}
+.sk-culture{background:#F3EFE8;color:#7A5C2E}
+.sk-tout{background:#FDF1EA;color:#B45309}
+.sk-safety{background:#FDF0F0;color:#B91C1C}
+.sk-other{background:var(--surface-2);color:var(--ink2)}
+.method{display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px;align-items:start}
+.method .scam-tx em:before{content:none}
+.method-gear{grid-column:2}
+
+/* ---------- tips: advice blocks with a topic picture ---------- */
+.tipblock-ic{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:start}
+.tb-ic{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--bg);border:1px solid var(--line2);color:var(--ink2);margin-top:1px}
+.tb-ic svg{width:16px;height:16px}
+.tipblock.warn .tb-ic{border-color:#EFDCC2;color:#9A5A16}
+.tb-tx{min-width:0}
+
+/* ---------- tools: notes by colour ---------- */
+.note-hint{margin:0 0 10px;font-size:11px;line-height:1.5;color:var(--muted)}
+.note-rail{display:flex;gap:7px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;padding:2px 0 6px;scroll-snap-type:x proximity;margin:0;align-self:stretch;width:100%;min-width:0;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent)}
+.note-rail::-webkit-scrollbar{display:none}
+.note-card{flex:0 0 auto;width:84px;display:flex;flex-direction:column;gap:3px;scroll-snap-align:start}
+.nc-bill{position:relative;display:block;width:100%;height:52px;border-radius:5px;overflow:hidden;background:var(--nc);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.42),0 4px 10px -5px rgba(17,19,21,.45)}
+.nc-bill:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(112deg,rgba(255,255,255,.18) 0 1px,rgba(255,255,255,0) 1px 5px)}
+.nc-bill:after{content:"";position:absolute;right:6%;top:50%;width:44%;aspect-ratio:1;transform:translateY(-50%);border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,rgba(255,255,255,.30),rgba(255,255,255,.09) 57%,rgba(255,255,255,0) 60%);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)}
+.nc-d{position:absolute;left:8px;bottom:5px;z-index:1;color:#fff;font-size:15px;font-weight:850;letter-spacing:-.03em;font-variant-numeric:tabular-nums;text-shadow:0 1px 2px rgba(0,0,0,.28)}
+.nc-sym{position:absolute;left:8px;top:4px;z-index:1;color:rgba(255,255,255,.92);font-size:9.5px;font-weight:800}
+.nc-home{font-size:12px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nc-buy{font-size:10px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:14px}
+
+/* dark: the note colours stay; the badges and pills follow the theme */
+html[data-theme="dark"] .hs-k{background:rgba(22,25,30,.9);color:#F3F4F6}
+html[data-theme="dark"] .hc-bars i{background:#F3F4F6}
+html[data-theme="dark"] .hc-cur s{color:#4A5260}
+html[data-theme="dark"] .vz-opt.good{border-color:#2F6B58}
+html[data-theme="dark"] .scam-k{background:var(--surface-2)}
+html[data-theme="dark"] .sk-taxi{color:#E0B96F}
+html[data-theme="dark"] .sk-money{color:#5EEAD4}
+html[data-theme="dark"] .sk-price{color:#F2C078}
+html[data-theme="dark"] .sk-ticket{color:#93B4F0}
+html[data-theme="dark"] .sk-theft{color:#F87171}
+html[data-theme="dark"] .sk-rental{color:#93B4F0}
+html[data-theme="dark"] .sk-bar{color:#C4A8F0}
+html[data-theme="dark"] .sk-police{color:#CBD5E1}
+html[data-theme="dark"] .sk-fake,html[data-theme="dark"] .sk-culture{color:#DCC7A6}
+html[data-theme="dark"] .sk-tout{color:#FBBF24}
+html[data-theme="dark"] .sk-safety{color:#F87171}
+html[data-theme="dark"] .tb-ic{background:var(--surface-3);border-color:var(--line)}
+html[data-theme="dark"] .tipblock.warn .tb-ic{background:var(--surface-3);border-color:#4A3722;color:#E0B96F}
+
+@media (min-width:1024px){
+  /* the photo strip sits between the one-day card and the entry rows */
+  #hubBody{grid-template-areas:"hero photo" "bench photo" "spots photo" "areas photo" "local photo" "prices photo" "brief photo" "lines photo"}
+  .hub-spots{grid-area:spots;margin-top:16px}
+  .hs-rail{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:0;padding:0 0 4px;overflow:visible}
+  .hs-rail .hs-card:nth-child(6){display:none}
+  .hs-card{flex:1 1 auto}
+  .hs-n{font-size:13px}
+  .hub-card{grid-template-columns:auto minmax(0,1fr) auto}
+  .hc-prev{width:52px}
+  .hc-shot{width:44px;height:34px}
+  .note-rail{display:flex;gap:16px;margin:0;padding-bottom:2px;overflow-x:auto;-webkit-mask-image:none;mask-image:none}
+  .note-card{width:calc(var(--ncw,100px) * 1.16)}
+  .nc-bill{height:58px}
+  .nc-d{font-size:17px}
+  .nc-home{font-size:13px}
+  .vz-dev{padding:30px 16px 13px}
+  .vz-screen{padding:14px 14px 13px}
+  .vz-opt b{font-size:14px}
+  .vz-cap{font-size:12px}
+}
+
+/* ==========================================================================
+   v11.3 — the city hub as a magazine page
+   Price strip, the city's own photos, neighbourhoods, LocalVibe, the prices
+   people ask about, then the dates. No second menu.
+   ========================================================================== */
+.hub-h1row{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.hub-judge-btn{display:inline-flex;align-items:center;gap:5px;flex:0 0 auto;min-height:36px;padding:0 13px;border-radius:99px;background:var(--brand);color:#fff;font-size:12.5px;font-weight:800;box-shadow:0 6px 14px -8px rgba(200,67,30,.9);margin-bottom:8px}
+.hub-judge-btn svg{width:14px;height:14px}
+.hub-judge-btn:active{transform:scale(.97)}
+
+/* four numbers instead of one made-up daily total */
+.hbn{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface);margin-top:2px}
+.hbn-cell{padding:12px 13px 11px;display:flex;flex-direction:column;gap:1px;border-right:1px solid var(--line2);border-bottom:1px solid var(--line2);min-width:0}
+.hbn-cell:nth-child(2n){border-right:0}
+.hbn-cell:nth-last-child(-n+2){border-bottom:0}
+.hbn-cell:last-child:nth-child(odd){border-bottom:0}
+.hbn-l{font-size:10.5px;font-weight:750;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hbn-v{font-size:17px;font-weight:850;letter-spacing:-.03em;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hbn-h{font-size:10.5px;color:var(--muted);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hbn-r{font-style:normal;font-size:10px;font-weight:800;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hbn-r.good{color:var(--fair-ink)}
+.hbn-r.bad{color:var(--rip-ink)}
+.hbn-r.mid{color:var(--muted)}
+.hbn-r.alt{color:var(--ink2);font-weight:650}
+.hub-stamp{margin:9px 2px 0;font-size:10.5px;color:var(--muted)}
+
+/* neighbourhoods: a name, a line, a price band */
+.ha-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ha-card{display:flex;flex-direction:column;gap:2px;padding:12px 12px 11px;border:1px solid var(--line);border-radius:14px;background:var(--surface);text-align:left;min-width:0}
+.ha-card:active{background:var(--surface-2)}
+.ha-card b{font-size:13.5px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ha-v{font-size:11.5px;color:var(--ink2);font-weight:650}
+.ha-card em{font-style:normal;font-size:10.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* the eight prices people ask about */
+.hp-list{border-top:1px solid var(--line)}
+.hp-row{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:11px 0;border-bottom:1px solid var(--line);text-align:left}
+.hp-t{display:flex;flex-direction:column;gap:1px;min-width:0}
+.hp-t b{font-size:13.5px;font-weight:800}
+.hp-t em{font-style:normal;font-size:10.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hp-p{display:flex;flex-direction:column;align-items:flex-end;gap:1px;flex:0 0 auto}
+.hp-p b{font-size:13.5px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.hp-p em{font-style:normal;font-size:10px;color:var(--muted);white-space:nowrap}
+.hp-all{display:flex;align-items:center;justify-content:center;gap:4px;width:100%;min-height:44px;margin-top:8px;font-size:12.5px;font-weight:800;color:var(--brand-dark);border:1px solid var(--line);border-radius:12px;background:var(--surface-2)}
+.hp-all svg{width:14px;height:14px}
+
+/* this month, when no dates are set */
+.hub-season{margin-top:26px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.hbs-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.hbs-head h2{font-size:15px;font-weight:850;letter-spacing:-.02em}
+.hbs-line{margin-top:6px;font-size:13px;color:var(--ink2)}
+.hbs-line b{font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums;margin-right:2px}
+.hbs-pack{margin-top:3px;font-size:11.5px;color:var(--muted)}
+.hbs-events{margin-top:10px;display:grid;gap:6px}
+.hbs-events p{display:flex;gap:7px;font-size:11.5px;color:var(--ink2);align-items:baseline}
+.hbs-events span{flex:0 0 34px;font-weight:800;color:var(--muted)}
+.hbs-events b{font-weight:800;white-space:nowrap}
+.hbs-events em{font-style:normal;color:var(--muted);font-size:11px;line-height:1.45}
+
+/* LocalVibe: photo cards of how the city actually runs */
+.hub-local{margin-top:26px}
+.hs-n{font-size:10.5px;color:var(--muted);text-align:right;font-weight:500}
+.lv-rail{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;padding-bottom:4px}
+.lv-rail::-webkit-scrollbar{display:none}
+.lv-card{flex:0 0 268px;scroll-snap-align:start;text-align:left;display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-sm);min-width:0}
+.lv-card:active{transform:scale(.99)}
+.lv-ph{position:relative;display:block;aspect-ratio:16/9;background:var(--surface-3);overflow:hidden}
+.lv-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.lv-ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,19,21,0) 48%,rgba(17,19,21,.6) 100%)}
+.lv-w{position:absolute;left:11px;bottom:9px;z-index:1;color:#fff;font-size:15.5px;font-weight:850;letter-spacing:-.02em;text-shadow:0 1px 6px rgba(0,0,0,.45)}
+.lv-spot{position:absolute;right:9px;bottom:9px;z-index:1;max-width:52%;font-size:9.5px;font-weight:750;color:#fff;background:rgba(0,0,0,.38);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);padding:3px 7px;border-radius:99px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lv-tx{display:flex;flex-direction:column;gap:3px;padding:11px 12px 12px;min-width:0}
+.lv-tx b{font-size:13px;font-weight:800;letter-spacing:-.02em;line-height:1.35}
+.lv-b{font-size:11.5px;line-height:1.55;color:var(--ink2)}
+.lv-tip{font-style:normal;font-size:10.5px;line-height:1.5;color:var(--brand-dark);font-weight:700;border-top:1px solid var(--line2);padding-top:6px;margin-top:3px}
+
+/* the briefing panel: one climate card, then only the dates that matter */
+.hb-wxsum{margin-top:10px;padding:12px 13px;border-radius:12px;background:var(--surface-2)}
+.hb-wx-top{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.hb-wx-top b{font-size:20px;font-weight:850;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.hb-wx-top em{font-style:normal;font-size:10.5px;color:var(--muted)}
+.hb-wx-pack{margin-top:6px;font-size:12px;color:var(--ink2);line-height:1.5}
+.hb-wx-pack span{display:inline-block;font-weight:800;margin-right:6px}
+.hb-wx-fig{margin-top:4px;font-size:10.5px;color:var(--muted)}
+.hb-events{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:9px}
+.hb-events li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:8px}
+.he-d{font-size:10.5px;font-weight:800;color:var(--muted);padding-top:1px;font-variant-numeric:tabular-nums}
+.hb-events b{display:block;font-size:12px;font-weight:800}
+.hb-events span{display:block;font-size:11.5px;color:var(--ink2);line-height:1.5}
+.hb-events em{display:block;font-style:normal;font-size:11px;font-weight:700;color:var(--teal);margin-top:2px;line-height:1.45}
+.hb-note{margin-top:8px;font-size:10.5px;color:var(--muted);line-height:1.5}
+
+/* bottom sheet: pinned to the bottom of the screen, dim covers all of it */
+.sheet-wrap{position:fixed;left:0;right:0;top:0;bottom:0;height:auto;min-height:0}
+.sheet-bg{position:fixed;inset:0;width:100%;height:100%;background:rgba(17,19,21,.55)}
+.sheet{max-height:calc(100% - 10px);padding-bottom:calc(22px + env(safe-area-inset-bottom,0px))}
+
+@media (min-width:1024px){
+  #hubBody{grid-template-areas:"hero photo" "bench photo" "spots photo" "areas photo" "local photo" "prices photo" "brief photo" "lines photo"}
+  .hub-hero{grid-area:hero}
+  .hbn{grid-area:bench;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .hbn-cell{border-bottom:0}
+  .hbn-cell:nth-child(2n){border-right:1px solid var(--line2)}
+  .hbn-cell:nth-child(4n){border-right:0}
+  .hub-stamp{grid-column:1}
+  .hub-spots{grid-area:spots}
+  .hub-areas{grid-area:areas}
+  .hub-local{grid-area:local}
+  .hub-prices{grid-area:prices}
+  .hub-brief,.hub-season{grid-area:brief}
+  .hub-lines{grid-area:lines}
+  .ha-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .hp-list{display:grid;grid-template-columns:1fr 1fr;column-gap:32px;border-top:0}
+  .hp-row{border-top:1px solid var(--line)}
+  .hp-all{max-width:280px}
+  .lv-card{flex-basis:300px}
+  .hub-local .lv-rail{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;overflow:visible}
+  .hub-line{max-width:520px;font-size:15px}
+  .lv-card{width:auto}
+  .hub-season{max-width:none}
+}
+
+/* ---------- v11.3 home: tighter first screen + one LocalVibe line ---------- */
+.hero{padding:10px 0 12px}
+.hero h1{margin-top:6px}
+.hero p{margin-top:5px}
+.searchbar{margin-top:10px}
+.base-line{margin:0}
+.picker{margin-top:12px}
+.picker-head{padding-bottom:8px}
+.home-local{margin:10px 0 2px}
+.hl-head{display:flex;align-items:baseline;gap:8px;padding:0 2px 8px}
+.hl-head h2{font-size:14px;font-weight:850;letter-spacing:-.02em}
+.hl-head span{font-size:10.5px;color:var(--muted)}
+.hl-rail{display:flex;gap:8px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;scroll-snap-type:x proximity;padding-bottom:2px}
+.hl-rail::-webkit-scrollbar{display:none}
+.hl-card{flex:0 0 104px;scroll-snap-align:start;display:flex;flex-direction:column;gap:3px;text-align:left;min-width:0}
+.hl-ph{position:relative;display:block;height:66px;border-radius:10px;overflow:hidden;background:var(--surface-3)}
+.hl-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.hl-ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,19,21,0) 40%,rgba(17,19,21,.62) 100%)}
+.hl-ph b{position:absolute;left:7px;bottom:5px;z-index:1;color:#fff;font-size:11.5px;font-weight:850;letter-spacing:-.02em;text-shadow:0 1px 4px rgba(0,0,0,.5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:calc(100% - 14px)}
+.hl-n{font-size:10px;color:var(--muted);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (min-width:1024px){
+  .hero{padding:36px 0 24px}
+  .home-local{margin:16px 0 4px}
+  .hl-card{flex:0 0 132px}
+  .hl-ph{height:84px}
+}
+
+/* a home-currency line is one line: no orphaned  */
+.row-price em{white-space:nowrap}
+
+/* the old two-column "brief on the right" no longer exists: the briefing is a row */
+@media (min-width:1024px){
+  #hubBody.has-brief{grid-template-areas:"hero photo" "bench photo" "spots photo" "areas photo" "local photo" "prices photo" "brief photo" "lines photo"}
+}
+
+/* ---------- v11.3 LocalVibe rhythm: the city on its own clock ---------- */
+.rh{margin:2px 0 12px;padding:12px 13px 11px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.rh-top{display:flex;align-items:baseline;gap:7px}
+.rh-top b{font-size:19px;font-weight:850;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.rh-top span{font-size:11px;color:var(--muted);font-weight:650}
+.rh-pill{margin-left:auto;font-style:normal;font-size:10.5px;font-weight:800;padding:3px 8px;border-radius:99px;color:#fff}
+.rh-pill.peak{background:var(--brand)}
+.rh-pill.open{background:var(--teal,#0f7b6c)}
+.rh-pill.break{background:#B7791F}
+.rh-pill.closed{background:var(--muted)}
+.rh-tz{font-size:10px;color:var(--muted)}
+.rh-bar{position:relative;height:9px;margin-top:9px;border-radius:99px;background:var(--surface-3);overflow:hidden}
+.rh-seg{position:absolute;top:0;bottom:0;display:block;border-radius:2px}
+.rh-seg.peak{background:var(--brand);opacity:.92}
+.rh-seg.open{background:var(--ink2);opacity:.42}
+.rh-seg.break{background:repeating-linear-gradient(135deg,var(--ink2) 0 2px,transparent 2px 5px);opacity:.3}
+.rh-seg.closed{background:transparent}
+.rh-now{position:absolute;top:-3px;bottom:-3px;width:2px;margin-left:-1px;background:var(--ink);box-shadow:0 0 0 2px var(--surface)}
+.rh-hrs{display:flex;justify-content:space-between;margin-top:3px;font-size:9px;color:var(--muted);font-variant-numeric:tabular-nums}
+.rh-msg{margin-top:5px;font-size:11.5px;color:var(--ink2);line-height:1.45}
+/* the colours on the bar mean something only if the screen says what they mean */
+.rh-leg{display:flex;flex-wrap:wrap;gap:3px 11px;margin-top:6px;font-size:9.5px;font-weight:650;color:var(--muted)}
+.rh-leg span{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.rh-leg .sw{width:9px;height:9px;border-radius:2px;display:block;flex:0 0 auto}
+.rh-leg .sw.now{width:2px;height:11px;border-radius:1px;margin:0 3px 0 2px;background:var(--ink)}
+.rh-leg .sw.peak{background:var(--brand);opacity:.92}
+.rh-leg .sw.open{background:var(--ink2);opacity:.42}
+.rh-leg .sw.brk{background:repeating-linear-gradient(135deg,var(--ink2) 0 2px,transparent 2px 5px);opacity:.5;box-shadow:inset 0 0 0 1px var(--line)}
+.rh-leg .sw.closed{background:var(--surface-3);box-shadow:inset 0 0 0 1px var(--line-strong,rgba(0,0,0,.14))}
+
+/* ❌ / ✅ on the LocalVibe cards */
+.lv-tips{display:flex;flex-direction:column;gap:4px;border-top:1px solid var(--line2);padding-top:7px;margin-top:3px}
+.lv-tips em{display:flex;gap:5px;font-style:normal;font-size:10.5px;line-height:1.45;font-weight:650}
+.lv-tips i{flex:0 0 13px;font-style:normal;font-size:9px;font-weight:900;text-align:center;line-height:13px;height:13px;border-radius:4px;margin-top:1px}
+.lv-x{color:var(--ink2)}
+.lv-x i{background:rgba(200,67,30,.12);color:var(--brand)}
+.lv-o{color:var(--ink)}
+.lv-o i{background:rgba(15,123,108,.14);color:var(--teal,#0f7b6c)}
+/* a tip that is not the "do this instead" of the ✕ above it stays a plain note */
+.lv-n{color:var(--ink2)}
+.lv-n i{color:var(--muted);background:transparent}
+.lv-ph.noimg{background:linear-gradient(135deg,#F6EEE4,var(--surface-3))}
+.lv-ph.noimg:after{display:none}
+.lv-ph.noimg .lv-w{position:static;display:block;padding:26px 13px 24px;color:var(--ink);text-shadow:none;font-size:22px}
+
+/* ---------- home: now-card + price teaser ---------- */
+.now-card{display:flex;align-items:stretch;gap:11px;width:100%;padding:0;text-align:left;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface);box-shadow:var(--shadow-sm)}.now-ph{flex:0 0 96px;background:var(--surface-3);overflow:hidden}
+.now-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.now-tx{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:2px;padding:10px 0}
+.now-k{display:flex;align-items:center;gap:5px;font-size:12.5px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.now-k em{font-style:normal;font-size:11px;font-weight:700;color:var(--muted);margin-left:2px}
+.now-s{font-size:12.5px;font-weight:850;color:var(--brand)}
+.now-s.peak{color:var(--brand)}
+.now-s.open{color:var(--teal,#0f7b6c)}
+.now-s.break{color:#8A5A11}
+.now-s.closed{color:var(--muted)}
+.now-l{font-size:11px;color:var(--ink2);line-height:1.4;white-space:normal;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.now-go{flex:0 0 auto;display:flex;align-items:center;gap:2px;padding:0 10px 0 0;font-size:10.5px;font-weight:800;color:var(--muted)}
+.now-go svg{width:13px;height:13px}
+.price-teaser{display:flex;align-items:center;gap:9px;width:100%;margin-top:8px;padding:11px 13px;text-align:left;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.price-teaser:active{background:var(--surface-2)}
+.pt-q{flex:1 1 auto;min-width:0;font-size:12px;font-weight:700;color:var(--ink2);white-space:normal;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.35}
+.pt-p{flex:0 0 auto;font-size:13px;font-weight:850;color:var(--brand);font-variant-numeric:tabular-nums}
+.price-teaser svg{width:14px;height:14px;color:var(--muted);flex:0 0 auto}
+.home-vibe{margin-top:22px;padding-bottom:8px}
+@media (min-width:1024px){
+  /* the two blocks fill the city grid's 1176px instead of stopping at 640 */
+  #homeLocal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:stretch}
+  .now-card{max-width:none}
+  .price-teaser{max-width:none;margin-top:0}
+  .now-ph{flex-basis:132px}
+  .now-l{white-space:nowrap;display:block}
+  .pt-q{white-space:nowrap;display:block}
+  .home-vibe{margin-top:34px}
 }

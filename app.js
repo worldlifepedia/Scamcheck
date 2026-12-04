@@ -7,7 +7,7 @@
   // One version string for every place the app shows its own version. It used to
   // drift (settings said v8.2, my trip said v9), so the settings sheet and the trip
   // summary now read this one constant.
-  const VER = "11.0";
+  const VER = "11.4";
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -24,8 +24,8 @@
   const I18N = {
     ko: {
       kicker: "2026 여행지 물가 · 바가지 판정",
-      heroTitle: "혹시 지금 바가지?",
-      heroSub: "택시부터 야시장까지, 현지 실제 물가 3초 확인",
+      heroTitle: "이 가격, 내도 되나?",
+      heroSub: "53개 도시 현지 시세 · 지금 현지인은 뭐 할까",
       facts: (n, c) => `${c}개 도시 · ${n.toLocaleString("ko-KR")}개 품목`,
       searchPh: "도시·음식 검색 (예: 방콕 망고)",
       pickTitle: "어디로 가세요?",
@@ -308,6 +308,9 @@
   const t = (k) => I18N[state.lang][k];
   // a plain string is possible in old data; never index into it (that returned one letter)
   const L = (arr) => (typeof arr === "string" ? arr : ((arr && arr[state.lang === "ko" ? 0 : 1]) || (arr && arr[0]) || ""));
+  // holiday and climate text is {ko,en}, not [ko,en]
+  const LB = (o) => (o && typeof o === "object" && !Array.isArray(o)
+    ? (o[state.lang === "ko" ? "ko" : "en"] || o.ko || o.en || "") : L(o));
 
   const state = {
     lang: "ko", home: "KR", city: null, cat: "all", q: "", scamOnly: false,
@@ -777,11 +780,16 @@
       const lo = Math.round(got.reduce((a, d) => a + d.lo, 0) / got.length);
       const hi = Math.round(got.reduce((a, d) => a + d.hi, 0) / got.length);
       const wet = got.filter(d => d.rain != null && d.rain >= 50).length;
-      return `${lo}~${hi}°${wet ? (ko ? ` · 비 ${wet}일` : ` · wet ${wet}d`) : (ko ? " · 비 올 일 거의 없어요" : " · mostly dry")}`;
+      return `${lo}~${hi}° · ${ko ? `비 ${wet}일/${got.length}일` : `rain ${wet} of ${got.length} days`}`;
     }
+    // Climate is a monthly figure: say it as one, so it cannot disagree with the
+    // monthly table in the panel.
     const cl = climateOf(cs, start, end);
     if (!cl) return ko ? "날씨 정보 없음" : "no weather data";
-    return `${cl.lo}~${cl.hi}°${cl.rain ? (ko ? ` · 비 ${cl.rain}일` : ` · ${cl.rain}d wet`) : (ko ? " · 비 거의 없음" : " · mostly dry")}`;
+    const m = +start.slice(5, 7);
+    const cm = (cs.climate.months || [])[m - 1] || {};
+    const rd = cm.rain_days != null ? cm.rain_days : cl.rain;
+    return `${cl.lo}~${cl.hi}° · ${ko ? `${m}월 평년 비 ${rd}일/월` : `${rd} wet days in ${m}`}`;
   }
   // A weekly/seasonal habit (Sunday closures, lunch break, monsoon) does not fit on a
   // 165px card line, so it is collected here for the briefing: every day of the stay is
@@ -795,53 +803,121 @@
     }
     return out.sort((a, b) => (rank[b.severity] || 0) - (rank[a.severity] || 0));
   }
+  // What to do about an impact, in the imperative. The note says what happens;
+  // this says what the traveller does with the day.
+  const IMPACT_ACTION = {
+    closed: ["관공서·은행 휴무 — 서류 일은 전날로", "offices and banks shut — do paperwork the day before"],
+    shop_closed: ["상점 휴무 — 장보기·기념품은 전날", "shops shut — buy food and gifts the day before"],
+    attractions_closed: ["관광지 휴무 — 공식 시간 확인하고 대체 일정", "sights shut — check official hours, keep a backup"],
+    some_closed: ["일부 상점 휴무 — 체인·편의점 위주로", "some shops shut — chains and convenience stores stay open"],
+    early_close: ["조기 마감 — 오전에 먼저 가기", "early closing — go before noon"],
+    alcohol_ban: ["주류 판매 중단 — 전날 미리 사두기", "alcohol sales stop — buy the day before"],
+    crowded: ["인파 몰림 — 오전에 움직이고 인기 식당은 예약", "crowds — move in the morning, book popular tables"],
+    price_up: ["값 오름 — 숙소·항공은 미리 예약", "prices rise — book rooms and flights early"],
+    transport_busy: ["교통 혼잡 — 30분 일찍, 택시보다 철도", "transit busy — leave 30 min earlier, rail over taxis"],
+    traffic_control: ["도로 통제 — 도보·철도로 우회", "road closures — walk or take rail"],
+    book_ahead: ["예약 필수 — 2~3일 전에", "book ahead — two or three days before"],
+    quiet: ["한산 — 예약 없이도 여유", "quiet — no booking needed"],
+    heat: ["한낮 더위 — 11~15시는 실내", "midday heat — indoors 11:00–15:00"],
+    rain: ["비 — 오전 야외, 오후 실내", "rain — outdoors in the morning, indoors after"],
+  };
+  const impactAction = (h, ko) => ((h && h.impact) || []).filter(k => IMPACT_ACTION[k]).slice(0, 2)
+    .map(k => IMPACT_ACTION[k][ko ? 0 : 1]).join(" · ");
+
   function briefRows(cs, t, fc, ko) {
     const hits = holidayHits(cs, t.start, t.end);
-    const warn = hits.filter(x => x.h.severity === "high" || x.h.severity === "medium");
-    const fest = hits.filter(x => x.h.type === "festival");
-    const fmt = (x, max) => (x.date ? mmdd(x.date) + " " : "") + shortName(x.h.name, ko, ko ? max : Math.round(max * 1.8));
-    // one habit, said in full: the sentence is the point here, not a badge
+    // Christmas Day and a "Christmas shutdown" period are one fact: keep the
+    // heavier entry for each date instead of printing the day twice.
+    const score = (h) => (h.type === "period" ? 3 : 0) + ({ high: 3, medium: 2, low: 1 }[h.severity] || 0);
+    const byDate = new Map();
+    hits.forEach(x => {
+      const k = x.date || "z";
+      const prev = byDate.get(k);
+      if (!prev || score(x.h) > score(prev.h)) byDate.set(k, x);
+    });
+    const uniq = [...byDate.values()].sort((a, b) => String(a.date || "9999").localeCompare(String(b.date || "9999")));
+    const warn = uniq.filter(x => x.h.type !== "festival" && (x.h.severity === "high" || x.h.severity === "medium"));
+    const fest = uniq.filter(x => x.h.type === "festival");
+    const firstAct = (h) => ((h && h.impact) || []).filter(k => IMPACT_ACTION[k]).slice(0, 1)
+      .map(k => IMPACT_ACTION[k][ko ? 0 : 1]).join("");
+    const line = (x, max) => {
+      const when = x.date ? mmdd(x.date) + " " : "";
+      const act = firstAct(x.h);
+      return `${when}${shortName(x.h.name, ko, max)}${act ? " · " + act : ""}`;
+    };
     const pats = patternsInWindow(cs, t).slice(0, 1)
       .map(p => (p.title && (ko ? p.title.ko : p.title.en)) || "");
-    return {
-      warn: { icon: warn.length ? "⚠" : "", text: warn.length ? warn.slice(0, 2).map(x => fmt(x, 12)).join(" · ") : (ko ? "이 기간에 숨는 가게는 없어요" : "no closures flagged") },
-      fest: { icon: fest.length ? "🎉" : "", text: fest.length ? fest.slice(0, 2).map(x => fmt(x, 14)).join(" · ") : (ko ? "이 기간엔 큰 축제가 없어요" : "no major festivals") },
-      pat: { icon: pats.length ? "💡" : "", text: pats.filter(Boolean).join(" · ") },
-      wx: { icon: "☀", text: wxLine(cs, t.start, t.end, fc, ko) },
-    };
+    const out = [];
+    if (warn.length) out.push({ cls: "warn", icon: "⚠", text: warn.slice(0, 2).map(x => line(x, 12)).join(" · ") });
+    if (fest.length) out.push({ cls: "fest", icon: "🎉", text: fest.slice(0, 2).map(x => line(x, 14)).join(" · ") });
+    if (pats.filter(Boolean).length) out.push({ cls: "pat", icon: "💡", text: pats.filter(Boolean).join(" · ") });
+    out.push({ cls: "wx", icon: "☀", text: wxLine(cs, t.start, t.end, fc, ko) });
+    return out;
   }
-  function tableHtml(cs, t, fc, ko, page) {
-    const days = spanDays(t.start, t.end), per = 7;
-    const pages = Math.max(1, Math.ceil(days / per));
-    const from = Math.min(page, pages - 1) * per;
-    let rows = "";
-    for (let i = from; i < Math.min(days, from + per); i++) {
-      const iso = addDays(t.start, i), m = +iso.slice(5, 7);
-      const cl = (cs.climate && cs.climate.months[m - 1]) || {};
-      const f = fc && fc.days[iso];
-      const lo = f ? f.lo : cl.lo, hi = f ? f.hi : cl.hi;
-      const wet = f ? (f.rain != null ? f.rain + "%" : "—") : (cl.rain_days != null ? (ko ? cl.rain_days + "일/월" : cl.rain_days + "/mo") : "—");
-      const hs = holidayHits(cs, iso, iso).filter(x => x.h.severity !== "low");
-      const memo = hs.length ? shortName(hs[0].h.name, ko, 12) : "";
-      const wd = ko ? "월화수목금토일".charAt((new Date(dayNum(iso)).getUTCDay() + 6) % 7) : "Mon Tue Wed Thu Fri Sat Sun".split(" ")[(new Date(dayNum(iso)).getUTCDay() + 6) % 7];
-      rows += `<tr class="${hs.length ? "on" : ""}"><td>${mmdd(iso)}</td><td>${wd}</td><td>${lo != null ? lo + "~" + hi + "°" : "—"}</td><td>${wet}</td><td>${esc(memo)}</td></tr>`;
+
+  // The panel under the briefing. A live forecast is shown day by day; outside
+  // the 16-day horizon the same monthly mean is NOT reprinted for every date —
+  // one climate card, then only the dates that actually change the day.
+  function seasonPanelHtml(cs, t, fc, ko) {
+    const days = spanDays(t.start, t.end);
+    const fcDays = [];
+    for (let i = 0; i < days; i++) { const iso = addDays(t.start, i); if (fc && fc.days[iso]) fcDays.push(iso); }
+    const cl = climateOf(cs, t.start, t.end);
+    let html = "";
+    if (fcDays.length) {
+      const rows = fcDays.map(iso => {
+        const f = fc.days[iso];
+        const hs = holidayHits(cs, iso, iso).filter(x => x.h.severity !== "low");
+        const wd = ko ? "월화수목금토일".charAt((new Date(dayNum(iso)).getUTCDay() + 6) % 7) : "Mon Tue Wed Thu Fri Sat Sun".split(" ")[(new Date(dayNum(iso)).getUTCDay() + 6) % 7];
+        return `<tr class="${hs.length ? "on" : ""}"><td>${mmdd(iso)}</td><td>${wd}</td><td>${f.lo}~${f.hi}°</td><td>${f.rain != null ? f.rain + "%" : "—"}</td><td>${esc(hs.length ? shortName(hs[0].h.name, ko, 12) : "")}</td></tr>`;
+      }).join("");
+      html += `<table><thead><tr><th>${ko ? "날짜" : "Date"}</th><th>${ko ? "요일" : "Day"}</th><th>${ko ? "기온" : "Temp"}</th><th>${ko ? "강수" : "Rain"}</th><th>${ko ? "휴무·축제" : "Closed / event"}</th></tr></thead><tbody>${rows}</tbody></table>`;
+      const rest = days - fcDays.length;
+      if (rest > 0) html += `<p class="hb-note">${ko ? `예보는 ${mmdd(fcDays[fcDays.length - 1])}까지 — 남은 ${rest}일은 예보 범위 밖이라 아래 평년 기준을 보세요.` : `Forecast runs to ${mmdd(fcDays[fcDays.length - 1])}; the last ${rest} day(s) are beyond it — see the averages below.`}</p>`;
     }
-    return `<table><thead><tr><th>${ko ? "날짜" : "Date"}</th><th>${ko ? "요일" : "Day"}</th><th>${ko ? "기온" : "Temp"}</th><th>${ko ? "비" : "Rain"}</th><th>${ko ? "메모" : "Note"}</th></tr></thead><tbody>${rows}</tbody></table>` +
-      (pages > 1 ? `<div class="hb-page"><button type="button" data-page="${from / per - 1}" ${from === 0 ? "disabled" : ""}>‹</button><span>${from + 1}–${Math.min(days, from + per)} / ${days}</span><button type="button" data-page="${from / per + 1}" ${from / per >= pages - 1 ? "disabled" : ""}>›</button></div>` : "");
+    if (cl && (!fcDays.length || fcDays.length < days)) {
+      const m = +t.start.slice(5, 7);
+      const cm = (cs.climate.months || [])[m - 1] || {};
+      const season = (cs.climate.seasons || []).find(sn => (sn.from <= sn.to ? (m >= sn.from && m <= sn.to) : (m >= sn.from || m <= sn.to)));
+      html += `<div class="hb-wxsum">
+        <div class="hb-wx-top"><b>${cl.lo}~${cl.hi}°</b><em>${ko ? `${m}월 평년 · ${days}일 기준` : `${m} month average · ${days} days`}</em></div>
+        ${season ? `<p class="hb-wx-pack"><span>${esc(LB(season.label))}</span>${esc(LB(season.pack))}</p>` : ""}
+        <p class="hb-wx-fig">${ko ? `비 ${m}월 평년 ${cm.rain_days || 0}일/월 → 이 기간 약 ${cl.rain}일` : `Rain: ${cm.rain_days || 0} days in a ${m}-month, about ${cl.rain} in this window`}</p>
+      </div>`;
+    }
+    // Only the dates that carry a closure or a festival: no empty notes.
+    const evs = [];
+    const seen = new Set();
+    const byDay = new Map();
+    holidayHits(cs, t.start, t.end).forEach(x => {
+      if (x.h.severity === "low") return;
+      const k = x.date || "z";
+      const sc = (h) => (h.type === "period" ? 3 : 0) + ({ high: 3, medium: 2, low: 1 }[h.severity] || 0);
+      const prev = byDay.get(k);
+      if (!prev || sc(x.h) > sc(prev.h)) byDay.set(k, x);
+    });
+    byDay.forEach(x => { if (!seen.has(x.h.id)) { seen.add(x.h.id); evs.push(x); } });
+    evs.sort((a, b) => String(a.date || "9999").localeCompare(String(b.date || "9999")));
+    if (evs.length) {
+      html += `<ul class="hb-events">${evs.slice(0, 6).map(x => {
+        const act = impactAction(x.h, ko);
+        const note = LB(x.h.note);
+        return `<li><span class="he-d">${x.date ? mmdd(x.date) : ""}</span><div><b>${esc(shortName(x.h.name, ko, 18))}</b>${note ? `<span>${esc(note)}</span>` : ""}${act ? `<em>${esc(act)}</em>` : ""}</div></li>`;
+      }).join("")}</ul>`;
+    }
+    return html;
   }
+
   function briefCard(cs, t, fc, ko, slug) {
     const days = spanDays(t.start, t.end), nights = Math.max(0, days - 1);
     const rows = briefRows(cs, t, fc, ko);
-    const src = fc ? (ko ? "실시간 예보" : "live forecast") : (ko ? "10년 평균" : "10-year average");
+    const src = fc ? (ko ? "실시간 예보" : "live forecast") : (ko ? "10년 평년" : "10-year average");
     return `<div class="hb-head">
         <span class="hb-title">${ko ? "내 일정 브리핑" : "My trip briefing"} <b>${esc(tripRangeTxt(t))}</b> <em>${ko ? `${nights}박${days}일` : `${nights}n ${days}d`}</em></span>
         <button type="button" class="hb-edit" data-trip-edit>${ko ? "변경" : "Edit"}</button>
       </div>
       <div class="hb-rows">
-        <p class="hb-row warn"><span>${rows.warn.icon}</span>${esc(rows.warn.text)}</p>
-        <p class="hb-row fest"><span>${rows.fest.icon}</span>${esc(rows.fest.text)}</p>
-        ${rows.pat.text ? `<p class="hb-row pat"><span>${rows.pat.icon}</span>${esc(rows.pat.text)}</p>` : ""}
-        <p class="hb-row wx"><span>${rows.wx.icon}</span>${esc(rows.wx.text)}</p>
+        ${rows.map(r => `<p class="hb-row ${r.cls}"><span>${r.icon}</span>${esc(r.text)}</p>`).join("")}
       </div>
       <button type="button" class="hb-toggle" aria-expanded="false"><span>${ko ? "날짜별 날씨·휴무 보기" : "Day-by-day weather & closures"}</span><svg><use href="#i-chev"/></svg></button>
       <div class="hb-table" hidden></div>
@@ -852,11 +928,7 @@
     if (edit) edit.onclick = () => openTripSheet(slug);
     const tg = box.querySelector(".hb-toggle"), tbl = box.querySelector(".hb-table");
     if (!tg || !tbl) return;
-    let page = 0;
-    const paint = () => {
-      tbl.innerHTML = tableHtml(cs, t, fc, ko, page);
-      tbl.querySelectorAll("[data-page]").forEach(b => b.onclick = () => { const p = +b.dataset.page; if (p >= 0) { page = p; paint(); } });
-    };
+    const paint = () => { tbl.innerHTML = seasonPanelHtml(cs, t, fc, ko); };
     tg.onclick = () => {
       const open = tbl.hidden;
       tbl.hidden = !open;
@@ -1140,6 +1212,107 @@
     const db = $("#tripBtnDesk");
     if (db) { db.textContent = tripLabel(ko); db.classList.toggle("on", !!t); }
   }
+  /* ---------- home: the city on its own clock, and one price to test ---------- */
+  const HOME_LOCAL = ["barcelona", "bangkok", "tokyo", "madrid", "taipei"];
+  const ISO2 = { thailand: "TH", vietnam: "VN", japan: "JP", taiwan: "TW", "hong-kong": "HK", china: "CN",
+    philippines: "PH", malaysia: "MY", singapore: "SG", indonesia: "ID", india: "IN", korea: "KR", "south-korea": "KR",
+    france: "FR", spain: "ES", "united-kingdom": "GB", italy: "IT", netherlands: "NL", "czech-republic": "CZ",
+    portugal: "PT", hungary: "HU", austria: "AT", germany: "DE", greece: "GR", switzerland: "CH", turkey: "TR",
+    "united-arab-emirates": "AE", qatar: "QA", morocco: "MA", egypt: "EG", guam: "GU", "united-states": "US",
+    usa: "US", australia: "AU", canada: "CA", mexico: "MX", macau: "MO" };
+  function flagEmoji(code) {
+    const c = String(code || "").toUpperCase();
+    if (!/^[A-Z]{2}$/.test(c)) return "";
+    return String.fromCodePoint(...[...c].map(ch => 127397 + ch.charCodeAt(0)));
+  }
+
+  function heroTeaser(meta, ko) {
+    const top = (meta.top || []);
+    const at = meta.airTaxi;
+    const taxi = at ? { id: at.id, n: at.n, f: at.f }
+      : top.find(t => t.c === "taxi" && /공항|airport/i.test(L(t.n)) && /택시|taxi|그랩|grab|우버|uber/i.test(L(t.n)));
+    const meal = top.find(t => t.c === "food" && /한 끼|meal/i.test(L(t.n))) || top.find(t => t.c === "food");
+    const it = taxi || meal || top[0];
+    if (!it) return null;
+    // One short line on a 375px phone: the city is already on the card above, and
+    // "Bangkok Airport taxi → Asok / Siam — what's normal?" used to end in "Sia…".
+    const nm = ko ? L(it.n) : L(it.n).replace(/\s*[/·]\s*[^/·]+$/, "");
+    const q = ko ? `${nm}, 얼마가 정상?` : `${nm} — normal fare?`;
+    return {
+      slug: meta.slug, id: it.id,
+      q,
+      price: range({ f: it.f }, meta),
+    };
+  }
+  async function paintHomeLocal() {
+    const box = $("#homeLocal");
+    if (!box) return;
+    const ko = state.lang === "ko";
+    let data, rhythm;
+    try { data = await loadLocal(); } catch (e) { data = null; }
+    await loadRhythm(); await loadSeason();
+    if (!box.isConnected || state.view !== "home") return;
+    const list = state.list || [];
+    const p = S.prefs();
+    const slug = (state.city && list.some(c => c.slug === state.city) && state.city)
+      || (p.lastCity && list.some(c => c.slug === p.lastCity) && p.lastCity)
+      || "bangkok";
+    const meta = list.find(c => c.slug === slug) || list[0];
+    if (!meta) return;
+    const clock = cityClock(slug);
+    const rows = (RH.data && RH.data.cities && RH.data.cities[slug]) || [];
+    const cur = clock ? slotAt(rows, clock.min) : null;
+    const nxt = clock ? nextSlot(rows, clock.min) : null;
+    const st = cur ? cur[2] : "";
+    const lbl = RH_LBL[st] || RH_LBL.closed;
+    const line = cur
+      ? (ko ? `${L(cur[3])}${nxt && nxt !== cur ? ` · 다음 ${nxt[0]} ${L(nxt[3])}` : ""}`
+            : `${L(cur[4])}${nxt && nxt !== cur ? ` · ${L(nxt[4])} ${nxt[0]}` : ""}`)
+      : (ko ? "지금 현지인은?" : "What locals are doing");
+    const tea = heroTeaser(meta, ko);
+    box.hidden = false;
+    box.innerHTML = `<button type="button" class="now-card" data-now="${esc(slug)}">
+        <span class="now-ph">${meta.im ? `<img src="${esc(meta.im)}" alt="" loading="lazy" decoding="async">` : ""}</span>
+        <span class="now-tx">
+          <span class="now-k">${flagBadge(ISO2[meta.countrySlug] || meta.cur)} ${esc(L(meta.name))}${clock ? `<em>${esc(clock.hhmm)} · ${esc(clock.wd)}</em>` : ""}</span>
+          <b class="now-s ${esc(st)}">${clock ? `${esc(ko ? lbl[0] : lbl[1])}` : esc(ko ? "하루 리듬" : "daily rhythm")}</b>
+          <span class="now-l">${esc(line)}</span>
+        </span>
+        <span class="now-go">${ko ? "열기" : "Open"}<svg><use href="#i-chev"/></svg></span>
+      </button>
+      ${tea ? `<button type="button" class="price-teaser" data-tea="${esc(tea.slug)}" data-item="${esc(tea.id)}">
+        <span class="pt-q">${esc(tea.q)}</span><b class="pt-p">${esc(tea.price)}</b><svg><use href="#i-chev"/></svg>
+      </button>` : ""}`;
+    box.querySelectorAll("[data-now]").forEach(b => b.onclick = () => go("#/c/" + b.dataset.now));
+    const t = box.querySelector("[data-tea]");
+    if (t) t.onclick = () => openQuickJudge(t.dataset.tea, t.dataset.item);
+  }
+
+  /* the culture rail, one screen further down so the picker stays in the first view */
+  async function paintHomeVibe() {
+    const box = $("#homeVibe");
+    if (!box) return;
+    const ko = state.lang === "ko";
+    let data;
+    try { data = await loadLocal(); } catch (e) { return; }
+    if (!box.isConnected || state.view !== "home") return;
+    const rows = [];
+    HOME_LOCAL.forEach(slug => {
+      const cards = (data && data.cities && data.cities[slug]) || [];
+      const c = cards.find(x => x.img);
+      const meta = (state.list || []).find(x => x.slug === slug);
+      if (c && meta) rows.push({ slug, c, meta });
+    });
+    if (rows.length < 3) return;
+    box.hidden = false;
+    box.innerHTML = `<div class="hl-head"><h2>LocalVibe</h2><span>${ko ? "현지인은 이렇게 산다" : "How locals actually live"}</span></div>
+      <div class="hl-rail">${rows.map(r => `<button type="button" class="hl-card" data-hl="${esc(r.slug)}">
+        <span class="hl-ph"><img src="${esc(r.c.img)}" alt="" loading="lazy" decoding="async"><b>${esc(r.c.word)}</b></span>
+        <span class="hl-n">${esc(L(r.meta.name))}</span>
+      </button>`).join("")}</div>`;
+    box.querySelectorAll("[data-hl]").forEach(b => b.onclick = () => go("#/c/" + b.dataset.hl));
+  }
+
   function renderHome() {
     $("#heroKicker").textContent = t("kicker");
     $("#heroTitle").textContent = t("heroTitle"); $("#heroSub").textContent = t("heroSub");
@@ -1149,6 +1322,7 @@
     if (ps) ps.textContent = state.lang === "ko" ? "빅맥 지수 · 서울 대비 · 로컬 한 끼" : "Big Mac price · vs home · local meal";
     $("#allCitiesBtn").innerHTML = t("allCities") + " " + (state.list ? state.list.length : 28) + '<svg><use href="#i-chev"/></svg>';
     renderHeroFacts(); renderHomeBase(); renderRegions(); renderCityPicker(); renderQuickBar();
+    paintHomeLocal(); paintHomeVibe();
     const qj = $("#homeQuickJudge");
     if (qj) {
       qj.onclick = () => openQuickJudge();
@@ -1226,10 +1400,7 @@
     const v = v9City(meta.slug);
     const he = v9HomeEntry();
     $("#hubTopName").textContent = L(meta.name);
-    const day = v ? conv(v.budgets.mid.total, meta.cur, h.cur) : null;
-    const ratio = day != null && he ? day / conv(he.budgets.mid.total, he.cur, h.cur) : null;
     const hero = v && v.hero ? (ko ? v.hero[0] : (v.hero[1] || v.hero[0])) : "";
-    const ex = v && v.example ? v.example : null;
     const countrySlug = meta.countrySlug;
 
     const rows = countrySlug ? checkGroups(countrySlug) : [];
@@ -1241,101 +1412,404 @@
       : (ko ? "이 도시 준비물 보기" : "Packing checklist");
     const postN = commPosts().filter(p => p.city === meta.slug).length;
 
+    // The hub is the city's cover, not a second menu: a price strip, the real
+    // spots, the neighbourhoods, the prices people ask about, then the dates.
+    // The tabs already carry tips and the map, so those rows are gone.
     $("#hubBody").innerHTML = `
       <div class="hub-hero">
         <span class="hub-country">${esc(L(meta.country))}${v ? " · " + esc(meta.cur) : ""}</span>
-        <h1>${esc(L(meta.name))}</h1>
+        <div class="hub-h1row">
+          <h1>${esc(L(meta.name))}</h1>
+          <button type="button" class="hub-judge-btn" id="hubJudge"><svg><use href="#i-tag"/></svg>${ko ? "판정" : "Check"}</button>
+        </div>
         ${hero ? `<p class="hub-line">${esc(hero)}</p>` : ""}
       </div>
-      <div class="hub-photo"><img src="${meta.im}" alt="${esc(L(meta.name))}" width="800" height="500" loading="lazy" decoding="async"></div>
-      <div class="hub-kpi">
-        <span class="hk-l">${ko ? "숙소 제외 1일 표준" : "1 day, stay excluded"}</span>
-        <div class="hk-row"><b class="hk-v">${day != null ? esc(homeLabel(day)) : "—"}</b>
-          ${ratio ? `<span class="hk-r ${ratioTone(ratio)}">${ratioTxt(ratio)}</span>` : ""}</div>
-        ${ex ? `<em class="hk-e">${ko ? "로컬 한 끼" : "Local meal"} ${esc(money(ex.meal, meta.sym, meta.cur))} · ${esc(homePlain(conv(ex.meal, meta.cur, h.cur)))}</em>` : ""}
-        ${ex ? `<em class="hk-e">${ko ? "커피" : "Coffee"} ${esc(money(ex.coffee, meta.sym, meta.cur))} · ${esc(homePlain(conv(ex.coffee, meta.cur, h.cur)))}</em>` : ""}
-        <em class="hk-stamp">${ko ? "기준" : "data"} ${updatedTxt()}${fxLine(meta.cur) ? " · " + fxLine(meta.cur) : ""}</em>
-      </div>
-      ${tripGet() ? `<section class="hub-brief" id="hubBrief" hidden></section>` : ""}
-      <div class="hub-cards">
-        <button class="hub-card hub-judge" id="hubJudge">
-          <span class="hc-ico judge"><svg><use href="#i-tag"/></svg></span>
-          <span class="hc-t"><b>${ko ? "지금 이 가격, 바가지?" : "Is this price fair?"}</b><em>${ko ? "부른 값을 넣으면 바로 판정" : "Type the quote, get a verdict"}</em></span>
-          <svg class="hc-chev"><use href="#i-chev"/></svg>
-        </button>
-        <button class="hub-card" data-go="prices">
-          <span class="hc-ico prices"><svg><use href="#i-wallet"/></svg></span>
-          <span class="hc-t"><b>${ko ? "물가 & 하루 예산" : "Prices & daily budget"}</b><em>${ko ? `알뜰·중간·고급 3단과 ${meta.count}개 품목` : `3 budget tiers, ${meta.count} items`}</em></span>
-          <svg class="hc-chev"><use href="#i-chev"/></svg>
-        </button>
-        <button class="hub-card" data-go="tips">
-          <span class="hc-ico tips"><svg><use href="#i-book"/></svg></span>
-          <span class="hc-t"><b>${ko ? "꿀팁 & 할인" : "Tips & deals"}</b><em>${ko ? "도착 직후 · 시즌 · 필수 정보 · 결제" : "Arrival, season, must-know, paying"}</em></span>
-          <svg class="hc-chev"><use href="#i-chev"/></svg>
-        </button>
-        <button class="hub-card" data-go="spots">
-          <span class="hc-ico spots"><svg><use href="#i-pin"/></svg></span>
-          <span class="hc-t"><b>${ko ? "스팟 지도" : "Spots & areas"}</b><em>${ko ? "동네별 숙소·맛집 거리와 입장료" : "Areas to stay, eat and visit"}</em></span>
-          <svg class="hc-chev"><use href="#i-chev"/></svg>
-        </button>
-      </div>
+      <div class="hub-photo"><img src="${esc(meta.im)}" alt="${esc(L(meta.name))}" width="800" height="500" loading="lazy" decoding="async"></div>
+      ${hubBenchHTML(meta, v, he, ko)}
+      <section class="hub-spots" id="hubSpots" hidden></section>
+      <section class="hub-areas" id="hubAreas" hidden></section>
+      <section class="hub-local" id="hubLocal" hidden></section>
+      <section class="hub-prices" id="hubPrices" hidden></section>
+      ${tripGet() ? `<section class="hub-brief" id="hubBrief" hidden></section>` : `<section class="hub-season" id="hubSeason"></section>`}
       <div class="hub-lines">
         <button class="hub-line-row" id="hubCheck"><span class="hl-ico"><svg><use href="#i-bag"/></svg></span><span>${esc(chkTxt)}</span><svg><use href="#i-chev"/></svg></button>
         <button class="hub-line-row" id="hubComm"><span class="hl-ico"><svg><use href="#i-chat"/></svg></span><span>${ko ? `이 도시 이야기 보기 · ${postN}개` : `${postN} city posts`}</span><svg><use href="#i-chev"/></svg></button>
       </div>`;
-    $("#hubBody").querySelectorAll("[data-go]").forEach(b => b.onclick = () => go("#/c/" + meta.slug + "/" + b.dataset.go));
     const hj = $("#hubJudge"); if (hj) hj.onclick = () => openQuickJudge(meta.slug);
     const hc = $("#hubCheck"); if (hc) hc.onclick = () => openChecklist(countrySlug);
     const hm = $("#hubComm"); if (hm) hm.onclick = () => openCommunity(meta.slug);
     const hubEl = $(".hub");
     if (hubEl) hubEl.classList.toggle("has-brief", !!tripGet());
+    paintHubSpots(meta);
+    paintHubAreas(meta);
+    paintHubLocal(meta);
+    paintHubPrices(meta);
+    if (tripGet()) paintBrief(meta); else paintSeason(meta);
     renderQuickBar();
-    // The briefing sits under the grey one-day card, never above the city name:
-    // the name and its one-line intro are the cover of the page.
-    if (tripGet()) paintBrief(meta);
   }
 
-  /* ---------- prices: 3-tier day budget + 7-item home comparison + item list ---------- */
+  /* ---------- hub: the four numbers a traveller compares first ---------- */
+  function hubBenchHTML(meta, v, he, ko) {
+    const h = homeC();
+    const cells = [];
+    const ex = v && v.example;
+    const hb = he && he.bench;
+    const ratioEm = (r) => (r && isFinite(r) ? `<em class="hbn-r ${ratioTone(r)}">${esc(ratioTxt(r))}</em>` : "");
+    const bm = v && v.bigmac;
+    if (bm && bm.local != null) {
+      const pct = bm.pct;
+      // same phrasing as the other three tiles, so one strip reads as one sentence
+      const em = pct != null
+        ? `<em class="hbn-r ${pct <= -5 ? "good" : pct >= 5 ? "bad" : "mid"}">${esc(ratioTxt(1 + pct / 100))}</em>`
+        : "";
+      cells.push({ l: ko ? "빅맥 지수" : "Big Mac", v: money(bm.local, meta.sym, meta.cur), h: homeLabel(conv(bm.local, meta.cur, h.cur)), em });
+    }
+    const addEx = (label, amt, base) => {
+      if (amt == null) return;
+      const r = base ? conv(amt, meta.cur, h.cur) / base : null;
+      cells.push({ l: label, v: money(amt, meta.sym, meta.cur), h: homeLabel(conv(amt, meta.cur, h.cur)), em: ratioEm(r) });
+    };
+    addEx(ko ? "로컬 한 끼" : "Local meal", ex && ex.meal, hb ? hb.meal_local : null);
+    addEx(ko ? "카페 커피" : "Coffee", ex && ex.coffee, hb ? hb.coffee : null);
+    const air = (meta.m || []).find(x => x.k === "air");
+    const at = meta.airTaxi;
+    const airLabel = air ? L(air.n) : "";
+    const airWord = (lbl) => (/철도|rail|train/i.test(lbl) ? (ko ? "철도" : "rail")
+      : /버스|bus/i.test(lbl) ? (ko ? "버스" : "bus")
+        : /보트|boat|ferry|수상/i.test(lbl) ? (ko ? "보트" : "boat") : lbl);
+    if (at) {
+      // Only a real taxi row may sit under "공항 택시"; the rail/bus fare goes in the aside.
+      const alt = air && !/택시|taxi/i.test(airLabel)
+        ? `<em class="hbn-r alt">${esc(airWord(airLabel))} ${esc(money(air.f[0], meta.sym, meta.cur))}</em>` : "";
+      cells.push({ l: ko ? "공항 택시" : "Airport taxi", v: range({ f: at.f }, meta), h: homeAmtRange(at.f[0], at.f[1], meta.cur), em: alt });
+    } else if (air) {
+      // No taxi row in this city's data: name what the number really is.
+      cells.push({ l: airLabel || (ko ? "공항 교통" : "Airport transfer"), v: range({ f: air.f }, meta), h: homeAmtRange(air.f[0], air.f[1], meta.cur), em: "" });
+    }
+    if (!cells.length) return "";
+    return `<section class="hbn" aria-label="${ko ? "기준 물가" : "Benchmark prices"}">
+        ${cells.map(c => `<div class="hbn-cell"><span class="hbn-l">${esc(c.l)}</span><b class="hbn-v">${esc(c.v)}</b><span class="hbn-h">${esc(c.h)}</span>${c.em}</div>`).join("")}
+      </section>
+      <p class="hub-stamp">${ko ? "기준" : "data"} ${updatedTxt()}${fxLine(meta.cur) ? " · " + esc(fxLine(meta.cur)) : ""} · ${ko ? "일반 상권 중위값" : "median, ordinary districts"}</p>`;
+  }
+
+  /* ---------- hub: the neighbourhoods, one line each ---------- */
+  const AREA_KIND_WORD = {
+    sight: ["사원·유적", "sights"], market: ["시장", "market"], food: ["맛집", "food"],
+    night: ["밤거리", "nightlife"], shop: ["쇼핑", "shops"], area: ["산책", "walks"],
+  };
+  async function paintHubAreas(meta) {
+    const box = $("#hubAreas");
+    if (!box) return;
+    const ko = state.lang === "ko";
+    let data;
+    try { data = await loadSpots(); } catch (e) { return; }
+    if (!box.isConnected || state.city !== meta.slug) return;
+    const city = (data.cities || {})[meta.slug];
+    if (!city) return;
+    const list = (city.areas || []).map(a => {
+      const ss = (city.spots || []).filter(s => s.a === a.id);
+      const kinds = {};
+      ss.forEach(s => { kinds[s.k || "sight"] = (kinds[s.k || "sight"] || 0) + 1; });
+      const vibe = Object.keys(kinds).sort((x, y) => kinds[y] - kinds[x]).slice(0, 2)
+        .map(k => (AREA_KIND_WORD[k] || AREA_KIND_WORD.sight)[ko ? 0 : 1]).join(" · ");
+      const fees = ss.map(s => s.fee).filter(f => f > 0);
+      const price = fees.length
+        ? (ko ? `입장 ${meta.sym}${shortNum(Math.min(...fees), meta.cur)}–${shortNum(Math.max(...fees), meta.cur)}` : `entry ${meta.sym}${shortNum(Math.min(...fees), meta.cur)}–${shortNum(Math.max(...fees), meta.cur)}`)
+        : (ko ? "무료로 걷기" : "free to walk");
+      return { a, n: ss.length, vibe, price };
+    }).filter(x => x.n >= 2).sort((x, y) => y.n - x.n).slice(0, 6);
+    if (!list.length) return;
+    box.hidden = false;
+    box.innerHTML = `<div class="hs-head"><h2>${ko ? "동네 한눈에" : "Neighbourhoods"}</h2><button type="button" class="hs-all" data-hsmap>${ko ? "지도" : "Map"}<svg><use href="#i-chev"/></svg></button></div>
+      <div class="ha-grid">${list.map(x => `<button type="button" class="ha-card" data-area="${esc(x.a.id)}">
+        <b>${esc(L(x.a.n))}</b><span class="ha-v">${esc(x.vibe)}</span><em>${ko ? `스팟 ${x.n}곳` : `${x.n} spots`} · ${esc(x.price)}</em></button>`).join("")}</div>`;
+    const map = box.querySelector("[data-hsmap]");
+    if (map) map.onclick = () => { pendingSpotArea = null; go("#/c/" + meta.slug + "/spots"); };
+    box.querySelectorAll("[data-area]").forEach(b => b.onclick = () => {
+      pendingSpotArea = b.dataset.area;
+      go("#/c/" + meta.slug + "/spots");
+    });
+  }
+
+  /* ---------- LocalVibe: the city's own clock and rhythm ---------- */
+  const RH = { data: null, loading: null };
+  async function loadRhythm() {
+    if (RH.data) return RH.data;
+    if (!RH.loading) RH.loading = fetch("data/city_rhythm.json", { cache: "no-cache" })
+      .then(r => r.json()).then(j => { RH.data = j; return j; }).catch(() => null);
+    return RH.loading;
+  }
+  const toMin = (t) => { const p = String(t).split(":").map(Number); return (p[0] % 24) * 60 + (p[1] || 0); };
+  const pad2 = (n) => String(n).padStart(2, "0");
+  /* Local wall clock from the city's IANA zone — never a fixed offset, because
+     daylight saving moves Europe, the US and Australia by an hour. */
+  function cityClock(slug) {
+    const cs = seasonCity(slug);
+    const tz = cs && cs.tz;
+    if (!tz) return null;
+    try {
+      const parts = new Intl.DateTimeFormat("en-GB", { timeZone: tz, hour: "2-digit", minute: "2-digit", weekday: "short", hour12: false })
+        .formatToParts(new Date());
+      const g = (k) => (parts.find(x => x.type === k) || {}).value;
+      const hh = Number(g("hour")) % 24;
+      return { hhmm: `${pad2(hh)}:${g("minute")}`, min: hh * 60 + Number(g("minute")), wd: g("weekday"), tz };
+    } catch (e) { return null; }
+  }
+  function slotAt(slots, min) {
+    const list = slots || [];
+    for (const s of list) {
+      const a = toMin(s[0]), b = toMin(s[1]) || 1440;
+      if (a <= b ? (min >= a && min < b) : (min >= a || min < b)) return s;
+    }
+    // a 20-minute gap between two slots should not read as "closed"
+    const before = list.filter(s => toMin(s[0]) <= min).sort((x, y) => toMin(y[0]) - toMin(x[0]))[0];
+    return before || list[list.length - 1] || null;
+  }
+  function nextSlot(slots, min) {
+    const ahead = (slots || []).map(s => ({ s, a: toMin(s[0]) })).filter(x => x.a > min).sort((x, y) => x.a - y.a)[0];
+    return ahead ? ahead.s : (slots || [])[0];
+  }
+  const RH_LBL = {
+    peak: ["한창", "in full swing"], open: ["영업 중", "open"],
+    break: ["브레이크·한산", "break, quiet"], closed: ["닫힘", "shut"],
+  };
+  function rhythmHTML(slug, ko) {
+    const rows = (RH.data && RH.data.cities && RH.data.cities[slug]) || [];
+    if (!rows.length) return "";
+    const clock = cityClock(slug);
+    const min = clock ? clock.min : null;
+    const cur = min != null ? slotAt(rows, min) : null;
+    const nxt = min != null ? nextSlot(rows, min) : null;
+    const segs = rows.flatMap(s => {
+      const a = toMin(s[0]);
+      const b = toMin(s[1]) || 1440;
+      // 23:00–07:00 wraps midnight: draw it as 23–24 and 0–7, not a negative width.
+      return b > a ? [[a, b, s[2]]] : [[a, 1440, s[2]], [0, b, s[2]]];
+    }).map(([a, b, k]) => `<i class="rh-seg ${esc(k)}" style="left:${(a / 14.4).toFixed(2)}%;width:${((b - a) / 14.4).toFixed(2)}%"></i>`).join("");
+    const state = cur ? cur[2] : "closed";
+    const lbl = RH_LBL[state] || RH_LBL.closed;
+    const msg = cur
+      ? (ko ? `${L(cur[3])}${nxt && nxt !== cur ? ` · 다음 ${nxt[0]} ${L(nxt[3])}` : " · 오늘 마지막 시간대"}`
+            : `${L(cur[4])}${nxt && nxt !== cur ? ` · next ${nxt[0]} ${L(nxt[4])}` : " · last slot today"}`)
+      : (ko ? "지금 시각을 불러오지 못했어요 — 하루 흐름만 보여드립니다" : "Couldn't read the local clock — showing the day's shape only");
+    return `<div class="rh">
+      <div class="rh-top">
+        ${clock ? `<b>${esc(clock.hhmm)}</b><span>${esc(clock.wd)}</span>` : ""}
+        ${clock ? `<em class="rh-pill ${esc(state)}">${esc(ko ? lbl[0] : lbl[1])}</em>` : ""}
+        <span class="rh-tz">${esc(ko ? "현지 시각" : "local time")}</span>
+      </div>
+      <div class="rh-bar">${segs}${clock ? `<i class="rh-now" style="left:${(min / 14.4).toFixed(2)}%"></i>` : ""}</div>
+      <div class="rh-hrs"><span>0</span><span>6</span><span>12</span><span>18</span><span>24</span></div>
+      <div class="rh-leg" aria-hidden="true">
+        <span><i class="sw now"></i>${ko ? "지금" : "now"}</span>
+        <span><i class="sw peak"></i>${ko ? "한창" : "in full swing"}</span>
+        <span><i class="sw open"></i>${ko ? "영업" : "open"}</span>
+        <span><i class="sw brk"></i>${ko ? "브레이크·한산" : "break, quiet"}</span>
+        <span><i class="sw closed"></i>${ko ? "닫힘" : "shut"}</span>
+      </div>
+      <p class="rh-msg">${esc(msg)}</p>
+    </div>`;
+  }
+
+  /* ---------- hub: LocalVibe — how the city actually runs ---------- */
+  const LOCAL = { data: null, loading: null };
+  async function loadLocal() {
+    if (LOCAL.data) return LOCAL.data;
+    if (!LOCAL.loading) LOCAL.loading = fetch("data/like_local.json", { cache: "no-cache" })
+      .then(r => r.json()).then(j => { LOCAL.data = j; return j; }).catch(() => null);
+    return LOCAL.loading;
+  }
+  async function paintHubLocal(meta) {
+    const box = $("#hubLocal");
+    if (!box) return;
+    const ko = state.lang === "ko";
+    let data;
+    try { data = await loadLocal(); } catch (e) { return; }
+    if (!box.isConnected || state.city !== meta.slug) return;
+    const rows = (data && data.cities && data.cities[meta.slug]) || [];
+    if (!rows.length) return;
+    await loadRhythm(); await loadSeason();
+    if (!box.isConnected || state.city !== meta.slug) return;
+    box.hidden = false;
+    box.innerHTML = `<div class="hs-head"><h2>LocalVibe</h2><span class="hs-n">${ko ? "현지인만 아는 이 도시의 하루" : "How locals actually live in this city"}</span></div>
+      ${rhythmHTML(meta.slug, ko)}
+      <div class="lv-rail">${rows.map((r, i) => {
+        let dont = r.dont ? (ko ? r.dont.ko : r.dont.en) : "";
+        let tip = r.do ? (ko ? r.do.ko : r.do.en) : (ko ? r.tip.ko : r.tip.en);
+        // some tips are really warnings: never print them under ✓
+        if (tip && /(마세요|하지 마|금지|안 됩니다|닫|끝납|없습니다|없어요|피하|주의|조심|브레이크타임|떨어집|붐빕|줄이 깁|별도 요금|do not|don't|never|avoid|closes|closed|shut|sells out)/i.test(tip)) {
+          if (!dont) dont = tip;
+          tip = "";
+        }
+        return `<button type="button" class="lv-card" data-lv="${i}">
+        <span class="lv-ph${r.img ? "" : " noimg"}">${r.img ? `<img src="${esc(r.img)}" alt="" loading="lazy" decoding="async">` : ""}<span class="lv-w">${esc(r.word)}</span>${r.name ? `<span class="lv-spot">${esc((r.rel === "example" ? (ko ? "예: " : "e.g. ") : "") + L(r.name))}</span>` : ""}</span>
+        <span class="lv-tx"><b>${esc(ko ? r.title.ko : r.title.en)}</b>
+          <span class="lv-b">${esc(ko ? r.body.ko : r.body.en)}</span>
+          ${(dont || tip) ? `<span class="lv-tips">
+            ${dont ? `<em class="lv-x"><i>✕</i>${esc(dont)}</em>` : ""}
+            ${tip ? (dont ? `<em class="lv-n"><i>·</i>${esc(tip)}</em>` : `<em class="lv-o"><i>✓</i>${esc(tip)}</em>`) : ""}</span>` : ""}
+        </span>
+      </button>`; }).join("")}</div>`;
+    box.querySelectorAll("[data-lv]").forEach(b => b.onclick = async () => {
+      const r = rows[+b.dataset.lv];
+      if (!r || !r.spot) return go("#/c/" + meta.slug + "/spots");
+      let spots;
+      try { spots = await loadSpots(); } catch (e) { return; }
+      const s = ((spots.cities || {})[meta.slug] || { spots: [] }).spots.find(x => x.id === r.spot);
+      if (!s) return go("#/c/" + meta.slug + "/spots");
+      let pack = state.packs[meta.slug] || null;
+      if (!pack) { try { pack = await loadCity(meta.slug); } catch (e) { } }
+      openSpotCard(meta, s, pack);
+    });
+  }
+
+  /* ---------- hub: the eight prices people ask about ---------- */
+  const HUB_PRICE_WANT = [
+    { re: /로컬 한 끼|현지 한 끼|한 끼 식사|local meal|one meal|street meal/i, ko: "한 끼", en: "A meal" },
+    { re: /아메리카노|카페 커피|커피|coffee|americano/i, ko: "커피", en: "Coffee" },
+    { re: /공항철도|공항 철도|공항급행|공항버스|공항 리무진|airport (rail|express|bus|limousine)/i, ko: "공항철도", en: "Airport rail" },
+    { re: /마사지|massage|스파|\bspa\b/i, ko: "마사지", en: "Massage" },
+    { re: /유심|\bSIM\b/i, ko: "유심", en: "SIM card" },
+    { re: /맥주|\bbeer\b/i, ko: "맥주", en: "Beer" },
+    { re: /생수|bottled water|water, 1/i, ko: "생수", en: "Water" },
+    { re: /입장|ticket|입장료/i, ko: "입장료", en: "Entry" },
+  ];
+  async function paintHubPrices(meta) {
+    const box = $("#hubPrices");
+    if (!box) return;
+    const ko = state.lang === "ko";
+    let pack;
+    try { pack = await loadCity(meta.slug); } catch (e) { return; }
+    if (!box.isConnected || state.city !== meta.slug) return;
+    const items = (pack.items || []).filter(i => i.f && i.f[0] > 0 && !/[×x]\s*\d|\d+\s?개입|multipack|pack of/i.test(`${i.n[0]} ${i.n[1] || ""}`));
+    const picked = [];
+    const used = new Set();
+    HUB_PRICE_WANT.forEach(w => {
+      const hit = items
+        .filter(i => (w.re.test(i.n[0]) || w.re.test(i.n[1] || "")) && L(i.n).length <= 24)
+        .sort((a, b) => (b.top === 1) - (a.top === 1) || L(a.n).length - L(b.n).length)[0];
+      if (hit && !used.has(hit.id)) { used.add(hit.id); picked.push({ w, it: hit }); }
+    });
+    if (!picked.length) return;
+    box.hidden = false;
+    box.innerHTML = `<div class="hs-head"><h2>${ko ? "대표 시세" : "What things cost"}</h2><span class="hs-n">${ko ? `전체 ${pack.items.length}개` : `${pack.items.length} items`}</span></div>
+      <div class="hp-list">${picked.map(({ w, it }) => `<button type="button" class="hp-row" data-pitem="${esc(it.id)}">
+        <span class="hp-t"><b>${esc(ko ? w.ko : w.en)}</b><em>${esc(L(it.n))}</em></span>
+        <span class="hp-p"><b>${esc(range(it, pack))}</b><em>${esc(homeRangeShort(it, pack.cur))}</em></span>
+      </button>`).join("")}</div>
+      <button type="button" class="hp-all" id="hubPricesAll">${ko ? `전체 ${pack.items.length}개 품목 보기` : `See all ${pack.items.length} items`}<svg><use href="#i-chev"/></svg></button>`;
+    box.querySelectorAll("[data-pitem]").forEach(b => b.onclick = () => {
+      const it = (pack.items || []).find(i => i.id === b.dataset.pitem);
+      if (it) openItem(pack, it);
+    });
+    const all = $("#hubPricesAll");
+    if (all) all.onclick = () => go("#/c/" + meta.slug + "/prices");
+  }
+
+  /* ---------- hub without dates: this month's weather, in one line ---------- */
+  async function paintSeason(meta) {
+    const box = $("#hubSeason");
+    if (!box) return;
+    const ko = state.lang === "ko";
+    await loadSeason();
+    const cs = seasonCity(meta.slug);
+    if (!cs || !box.isConnected || state.city !== meta.slug) return;
+    const today = todayIn(cs.tz);
+    const m = +today.slice(5, 7);
+    const cm = (cs.climate.months || [])[m - 1];
+    if (!cm) return;
+    const season = (cs.climate.seasons || []).find(sn => (sn.from <= sn.to ? (m >= sn.from && m <= sn.to) : (m >= sn.from || m <= sn.to)));
+    const seasonTxt = season ? L(season.label) : "";
+    const packTxt = season ? L(season.pack) : "";
+    const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+    const events = holidayHits(cs, today, addDays(today, 30)).slice(0, 3);
+    box.innerHTML = `<div class="hbs-head"><h2>${ko ? `${m}월의 ${L(meta.name)}` : `${L(meta.name)} in ${MON[m - 1]}`}</h2>
+        <button type="button" class="hs-all" data-season-dates>${ko ? "날짜 넣기" : "Add dates"}<svg><use href="#i-chev"/></svg></button></div>
+      <p class="hbs-line"><b>${cm.lo}~${cm.hi}°</b>${seasonTxt ? ` · ${esc(seasonTxt)}` : ""} · ${ko ? `비 ${cm.rain_days}일/월` : `${cm.rain_days} wet days/mo`}</p>
+      ${packTxt ? `<p class="hbs-pack">${esc(packTxt)}</p>` : ""}
+      ${events.length ? `<ul class="hb-events">${events.map(x => {
+        const act = impactAction(x.h, ko);
+        return `<li><span class="he-d">${x.date ? mmdd(x.date) : ""}</span><div><b>${esc(shortName(x.h.name, ko, 16))}</b><span>${esc(LB(x.h.note))}</span>${act ? `<em>${esc(act)}</em>` : ""}</div></li>`;
+      }).join("")}</ul>` : ""}`;
+    const b = box.querySelector("[data-season-dates]");
+    if (b) b.onclick = () => openTripSheet(meta.slug);
+  }
+
+  /* ---------- hub photo strip: the city's own spots, not stock photos ---------- */
+  // Five or six real spots with a licensed photo, ranked so a city shows a sight,
+  // a market and a place to eat rather than five temples in a row.
+  const spotRank = (s) => (s.rating || 4) * 10 + Math.log10((s.reviews || 1) + 1);
+  // A sight, a market and a place to eat say more about a city than three temples,
+  // so the kind sets the order and the rating only breaks ties inside it.
+  const SPOT_PRIO = { sight: 0, market: 1, food: 2, night: 3, area: 4, shop: 5 };
+  function spotRailPick(city, max) {
+    const spots = ((city && city.spots) || []).filter(s => s && s.img && s.n);
+    const sorted = spots.slice().sort((a, b) =>
+      ((SPOT_PRIO[a.k] != null ? SPOT_PRIO[a.k] : 6) - (SPOT_PRIO[b.k] != null ? SPOT_PRIO[b.k] : 6)) || (spotRank(b) - spotRank(a)));
+    const out = [], per = {};
+    for (const s of sorted) {
+      const k = s.k || "sight";
+      if ((per[k] || 0) >= 2) continue;
+      per[k] = (per[k] || 0) + 1;
+      out.push(s);
+      if (out.length >= max) break;
+    }
+    for (const s of sorted) {
+      if (out.length >= max) break;
+      if (out.indexOf(s) < 0) out.push(s);
+    }
+    return out;
+  }
+  function spotRailCard(s, meta, ko) {
+    const k = SPOT_KIND[s.k] || SPOT_KIND.sight;
+    const line = [spotPrice(s, meta, ko, true), s.rating ? `★ ${Number(s.rating).toFixed(1)}` : ""].filter(Boolean).join(" · ");
+    return `<button type="button" class="hs-card" data-hspot="${esc(s.id)}">
+      <span class="hs-ph"><img src="${esc(s.img)}" alt="" width="280" height="350" loading="lazy" decoding="async"><span class="hs-k"><i style="--kc:${esc(k[2])}"></i>${esc(ko ? k[0] : k[1])}</span></span>
+      <span class="hs-n">${esc(L(s.n))}</span>
+      <span class="hs-m">${esc(line)}</span>
+    </button>`;
+  }
+  function bindSpotRail(box, picked, meta) {
+    box.querySelectorAll("[data-hspot]").forEach(b => b.onclick = async () => {
+      const s = picked.find(x => x.id === b.dataset.hspot);
+      if (!s) return;
+      let pack = state.packs[meta.slug] || null;
+      if (!pack) { try { pack = await loadCity(meta.slug); } catch (e) { } }
+      openSpotCard(meta, s, pack);
+    });
+  }
+  async function paintHubSpots(meta) {
+    const box = $("#hubSpots");
+    if (!box) return;
+    const ko = state.lang === "ko";
+    let data;
+    try { data = await loadSpots(); } catch (e) { return; }
+    if (!box.isConnected || state.city !== meta.slug || state.view !== "hub") return;
+    const picked = spotRailPick((data.cities || {})[meta.slug], 6);
+    if (!picked.length) return;
+    box.hidden = false;
+    box.innerHTML = `<div class="hs-head"><h2>${ko ? "꼭 가볼 곳" : "Worth the detour"}</h2>
+        <button type="button" class="hs-all" data-hsall>${ko ? "스팟 지도" : "Spots map"}<svg><use href="#i-chev"/></svg></button></div>
+      <div class="hs-rail">${picked.map(s => spotRailCard(s, meta, ko)).join("")}</div>`;
+    const all = box.querySelector("[data-hsall]");
+    if (all) all.onclick = () => go("#/c/" + meta.slug + "/spots");
+    bindSpotRail(box, picked, meta);
+    // the spots row's own thumbnail in the hub card, so the row is not just text
+    const shot = $("#hcShot");
+    if (shot && picked[0]) shot.innerHTML = `<img src="${esc(picked[0].img)}" alt="" loading="lazy" decoding="async">`;
+  }
+
+  /* ---------- prices: the item list first, the home comparison beside it ---------- */
+  // A "one day" total is a personal number, not a city fact: the page now opens
+  // on what things actually cost, sorted by category.
   function renderPrices(pack) {
     const ko = state.lang === "ko";
     const h = homeC();
-    const meta = state.list.find(c => c.slug === pack.slug) || pack;
-    $("#pricesTopName").textContent = L(pack.name);
     const v = v9City(pack.slug);
     const he = v9HomeEntry();
-    $("#priceStamp").innerHTML = `${ko ? "기준" : "data"} ${updatedTxt()}${fxLine(pack.cur) ? " · " + esc(fxLine(pack.cur)) : ""}`;
-
-    const tabs = $("#priceTabs");
-    if (tabs) {
-      tabs.innerHTML = `<button type="button" class="${state.priceTab !== "items" ? "on" : ""}" data-ptab="budget">${ko ? "하루 예산" : "Daily budget"}</button><button type="button" class="${state.priceTab === "items" ? "on" : ""}" data-ptab="items">${ko ? `품목 시세 ${pack.items.length}` : `Item prices ${pack.items.length}`}</button>`;
-      tabs.querySelectorAll("[data-ptab]").forEach(b => b.onclick = () => { state.priceTab = b.dataset.ptab; renderPrices(pack); });
-    }
-    const itemsTab = state.priceTab === "items";
-    ["budgetSeg", "budgetBody", "compareBody"].forEach(id => { const el = $("#" + id); if (el) el.hidden = itemsTab; });
-    const pl = $("#priceList"); if (pl) pl.hidden = !itemsTab;
-
-    // 3-tier budget segmented control
-    const seg = $("#budgetSeg");
-    seg.innerHTML = TIER_ORDER.map(k => `<button type="button" role="tab" aria-selected="${state.tier === k}" class="${state.tier === k ? "on" : ""}" data-tier="${k}">${ko ? TIER[k][0] : TIER[k][1]}</button>`).join("");
-    seg.querySelectorAll("[data-tier]").forEach(b => b.onclick = () => { state.tier = b.dataset.tier; renderPrices(pack); });
-
-    const tier = state.tier || "mid";
-    const tb = v ? v.budgets[tier] : null;
-    const homeTier = he ? he.budgets[tier] : null;
-    const totalHome = tb ? conv(tb.total, pack.cur, h.cur) : null;
-    const homeTotal = homeTier ? conv(homeTier.total, he.cur, h.cur) : null;
-    const dayRatio = totalHome && homeTotal ? totalHome / homeTotal : null;
-    const line = (it) => {
-      const lab = BLABEL[it.label] ? (ko ? BLABEL[it.label][0] : BLABEL[it.label][1]) : it.label;
-      return `<div class="brow"><span>${esc(lab)}</span><b>${esc(money(it.amt, pack.sym, pack.cur))}</b><em>${esc(homeLabel(conv(it.amt, pack.cur, h.cur)))}</em></div>`;
-    };
-    $("#budgetBody").innerHTML = tb ? `
-      <section class="budget-card">
-        <div class="bc-head"><span>${ko ? "하루 예산" : "One day"} · ${ko ? TIER[tier][0] : TIER[tier][1]}</span><em>${ko ? "숙소 제외" : "no stay"}</em></div>
-        <div class="bc-total"><b>${esc(homeLabel(totalHome))}</b><span>${esc(money(tb.total, pack.sym, pack.cur))}</span></div>
-        <div class="bc-rows">${tb.items.map(line).join("")}</div>
-        ${dayRatio ? `<p class="bc-cmp ${ratioTone(dayRatio)}">${ko ? "내 나라 같은 하루" : "Same day at home"} ${esc(homeLabel(homeTotal))} · ${esc(ratioTxt(dayRatio))}</p>` : ""}
-      </section>` : `<section class="budget-card"><p class="bc-cmp">${ko ? "이 도시 예산 데이터가 없습니다" : "No budget data for this city"}</p></section>`;
+    $("#pricesTopName").textContent = L(pack.name);
+    $("#priceStamp").innerHTML = `${ko ? "기준" : "data"} ${updatedTxt()}${fxLine(pack.cur) ? " · " + esc(fxLine(pack.cur)) : ""} · ${pack.items.length}${ko ? "개 품목" : " items"}`;
 
     // 7 fixed benchmarks against home
     const hb = he ? he.bench : null;
@@ -1440,6 +1914,106 @@
     { k: "pay", ko: "결제·할인", en: "Pay & deals", ico: "i-card" },
     { k: "plan", ko: "일정", en: "Plan", ico: "i-route" },
   ];
+  /* ---------- tips: the small diagrams that carry the advice ---------- */
+  // A scam row should say what kind of trick it is before the sentence is read.
+  // One classifier, so the same trick wears the same badge on every screen.
+  const SCAM_KIND = [
+    ["taxi", /택시|미터|툭툭|오토릭샤|쏭태우|쁘띠택시|마차|수상택시|승차|우회|백색 ?택시|백택시|모터사이|기사|taxi|meter|tuk|rickshaw|driver/i, "i-taxi"],
+    ["money", /환전|지폐|거스름|잔돈|환율|원화|DCC|ATM|카드|수수료|위안|달러|유로|스키밍|skimm|exchange|currency|banknote|change|card|DCC|cash/i, "i-wallet"],
+    ["price", /메뉴|가격|바가지|부르|흥정|저울|무게|자릿세|봉사료|서비스|추가금|추가요금|계산서|물값|팁|이중|할증|요금|price|menu|bill|weigh|scale|tip|overcharg|fare|charge/i, "i-receipt"],
+    ["ticket", /티켓|입장권|암표|리셀|ticket|resell|scalper/i, "i-ticket"],
+    ["theft", /소매치기|날치기|절도|지갑|강도|훔|pickpocket|theft|stolen|snatch/i, "i-bag"],
+    ["rental", /렌탈|담보|파손|보상|여권|스쿠터|제트스키|스노클|장비|rental|deposit|damage|passport|scooter|jet ?ski|snorkel/i, "i-bike"],
+    ["bar", /클럽|병값|드링크|스파이크|이자카야|오토오시|보틀|KTV|파두|루인바|버킷|바 ?계산|club|drink|bottle|spike/i, "i-bar"],
+    ["police", /경찰|공무원|사칭|검찰|단속|벌금|세관|police|officer|fine|immigration/i, "i-shield"],
+    ["fake", /가품|가짜|명품|시계|가죽|향수|골동|진주|아르간|대마초|약물|fake|counterfeit|knock|drug/i, "i-gem"],
+    ["culture", /복장|예절|라마단|사찰|사원|기부|점술|dress|etiquette|temple|donation|ramadan/i, "i-temple"],
+    ["tout", /호객|유인|낚시|강매|압박|가이드|재단사|보석|카펫|헤나|팔찌|향신료|사진|구두닦이|미끼|권유|투어|공연|touts?|tour|guide|gem|henna|bracelet|photo|shill/i, "i-alert"],
+    ["safety", /이안류|태풍|자외선|낙상|눈길|해변|시위|파업|사고|도로|자전거|rip|current|typhoon|uv|fall|protest|strike|accident|road/i, "i-alert"],
+  ];
+  function scamKind(m) {
+    const txt = `${L(m.t)} ${L(m.h)}`;
+    for (const [k, re, ico] of SCAM_KIND) if (re.test(txt)) return [k, ico];
+    return ["other", "i-alert"];
+  }
+  function scamRowHTML(m, extra, cls) {
+    const [k, ico] = scamKind(m);
+    return `<div class="scam-row${cls ? " " + cls : ""}"><span class="scam-k sk-${esc(k)}" aria-hidden="true"><svg><use href="#${ico}"/></svg></span>` +
+      `<span class="scam-tx"><b>${esc(L(m.t))}</b><span>${esc(L(m.h))}</span><em>${esc(L(m.f))}</em>${extra || ""}</span></div>`;
+  }
+  // A small picture on the left of an advice block: the eye finds the topic first.
+  function tipBlockHTML(ico, title, text, cls) {
+    return `<div class="tipblock tipblock-ic${cls ? " " + cls : ""}"><span class="tb-ic" aria-hidden="true"><svg><use href="#${ico}"/></svg></span>` +
+      `<span class="tb-tx"><b>${esc(title)}</b><p>${esc(text)}</p></span></div>`;
+  }
+  // Card terminal / ATM: the one screen where a tap costs 3–5%.
+  function payVizHTML(meta, ko) {
+    const h = homeC();
+    return `<figure class="viz viz-pay">
+      <div class="vz-dev">
+        <span class="vz-tag">${ko ? "카드 단말기 · ATM" : "Card terminal · ATM"}</span>
+        <div class="vz-screen">
+          <span class="vz-q">${ko ? "결제 통화를 고르세요" : "Choose the currency"}</span>
+          <div class="vz-opts">
+            <span class="vz-opt bad"><b>${esc(h.sym)} ${esc(h.cur)}</b><em>${ko ? "내 통화" : "home"}</em><i aria-hidden="true">✕</i></span>
+            <span class="vz-opt good"><b>${esc(meta.sym)} ${esc(meta.cur)}</b><em>${ko ? "현지 통화" : "local"}</em><i aria-hidden="true">✓</i></span>
+          </div>
+        </div>
+        <span class="vz-keys" aria-hidden="true">${"<i></i>".repeat(8)}<i class="ok"></i></span>
+      </div>
+      <figcaption class="vz-cap">${ko ? "오른쪽, 현지 통화를 누르세요. 내 통화로 고르면 카드사 환전 마진 3~5%가 붙고, ATM 출금 화면에서도 같은 선택이 나옵니다." : "Take the right-hand, local currency. Choosing your home currency adds a 3–5% card-issuer margin, and the ATM asks the same question."}</figcaption>
+    </figure>`;
+  }
+  // Meter or app: the same 5 km, two prices, and the one line to say at the door.
+  function taxiVizHTML(pack, ko) {
+    const items = (pack && pack.items) || [];
+    const hit = (re) => items.find(i => re.test(i.n[0] || "") || re.test(i.n[1] || ""));
+    const meter = hit(/미터 택시|Metered taxi/i) || items.find(i => /미터|meter/i.test(`${i.n[0]} ${i.n[1] || ""}`));
+    const appCands = items.filter(i => /그랩|Grab|앱 택시|Ride-hail|볼트|Bolt|Uber|Gojek|Did i|Ola/i.test(`${i.n[0]} ${i.n[1] || ""}`));
+    const app = appCands.find(i => /5 ?km/i.test(`${i.n[0]} ${i.n[1] || ""}`)) || appCands.find(i => /시내|in town/i.test(`${i.n[0]} ${i.n[1] || ""}`)) || appCands[0];
+    const apps = ((CHECK_DATA[pack && pack.countrySlug] || {}).apps);
+    const ride = apps ? L(apps).split(",").map(s => s.trim()).find(s => /grab|uber|bolt|gojek|didi|ola|kakao|yandex|indrive|maxim|^go$|xanh|cabify|line man/i.test(s)) : "";
+    const meterP = meter ? range(meter, pack) : (ko ? "미터 요금" : "on the meter");
+    const appP = app ? range(app, pack) : (ko ? "앱에 찍힌 값" : "the app fare");
+    return `<figure class="viz viz-taxi">
+      <div class="vz-pair">
+        <div class="vz-side meter">
+          <span class="vz-art" aria-hidden="true"><svg viewBox="0 0 56 40"><rect x="3" y="4" width="50" height="26" rx="5"/><rect x="9" y="10" width="20" height="12" rx="2" class="fill"/><path d="M35 14h10"/><path d="M35 20h6"/><path d="M14 34h28"/></svg></span>
+          <b>${ko ? "미터 택시" : "Metered taxi"}</b>
+          <em>${ko ? "미터기 ON" : "meter on"}</em>
+          <strong>${esc(meterP)}</strong>
+          <span class="vz-note">${ko ? "\"미터 켜주세요\" — 안 켜면 내립니다" : "\"Meter, please\" — get out if it stays off"}</span>
+        </div>
+        <span class="vz-vs" aria-hidden="true">${ko ? "vs" : "vs"}</span>
+        <div class="vz-side app">
+          <span class="vz-art" aria-hidden="true"><svg viewBox="0 0 56 40"><rect x="17" y="2" width="22" height="36" rx="4"/><path d="M22 10h12"/><circle cx="28" cy="31" r="2" class="fill"/><path d="M24 16l4 4 4-4"/></svg></span>
+          <b>${ko ? (ride ? ride + " 같은 앱" : "정찰 앱") : (ride || "ride-hail")}</b>
+          <em>${ko ? "출발 전 고정가" : "fixed before pickup"}</em>
+          <strong>${esc(appP)}</strong>
+          <span class="vz-note">${ko ? "앱 값만 — 취소 후 현금 요구는 거절" : "the app fare only — refuse a cash ask after cancelling"}</span>
+        </div>
+      </div>
+      <figcaption class="vz-cap">${ko ? "5km 같은 거리, 두 가지 값. 줄이 길면 앱, 차가 보이면 미터기를 먼저 확인하세요." : "Same 5 km, two prices. A long queue favours the app; a waiting cab needs the meter first."}</figcaption>
+    </figure>`;
+  }
+  async function paintSpotRail(box, slug, max, headKo, headEn, withAll) {
+    if (!box) return;
+    const ko = state.lang === "ko";
+    let data;
+    try { data = await loadSpots(); } catch (e) { return; }
+    if (!box.isConnected) return;
+    const picked = spotRailPick((data.cities || {})[slug], max);
+    if (!picked.length) return;
+    const meta = (state.list || []).find(c => c.slug === slug) || { slug, name: [slug, slug], sym: "", cur: "" };
+    box.hidden = false;
+    box.innerHTML = `<div class="hs-head"><h2>${esc(ko ? headKo : headEn)}</h2>` +
+      (withAll ? `<button type="button" class="hs-all" data-hsall>${ko ? "스팟 지도" : "Spots map"}<svg><use href="#i-chev"/></svg></button>` : "") + `</div>
+      <div class="hs-rail">${picked.map(s => spotRailCard(s, meta, ko)).join("")}</div>`;
+    const all = box.querySelector("[data-hsall]");
+    if (all) all.onclick = () => go("#/c/" + slug + "/spots");
+    bindSpotRail(box, picked, meta);
+  }
+
   function renderTips(pack) {
     const ko = state.lang === "ko";
     const meta = (state.list || []).find(c => c.slug === pack.slug) || {};
@@ -1468,7 +2042,9 @@
 
     if (ch === "arrive") {
       body.innerHTML = `<section class="tip-sec">
-        ${pack.guide && pack.guide.air ? `<div class="tipblock"><b>${ko ? "공항에서 시내로" : "Airport to city"}</b><p>${esc(L(pack.guide.air))}</p></div>` : ""}
+        ${pack.guide && pack.guide.air ? tipBlockHTML("i-plane", ko ? "공항에서 시내로" : "Airport to city", L(pack.guide.air)) : ""}
+        ${sec(ko ? "택시, 미터기부터" : "Taxi: the meter first")}
+        ${taxiVizHTML(pack, ko)}
         ${sec(ko ? "도착 직후 할 일" : "On arrival")}
         ${bullets(tips.arrive)}
       </section>`;
@@ -1483,6 +2059,7 @@
       }).join("");
       const topItems = (pack.items || []).filter(i => i.top === 1).slice(0, 6);
       body.innerHTML = `<section class="tip-sec">
+        <section class="hub-spots exp-spots" id="expSpots" hidden></section>
         ${sec(ko ? "이 도시에서 놓치면 아까운 것" : "Don't miss", ko ? "가격은 실제 기준" : "real prices")}
         <div class="exp-grid">${tops}</div>
         ${topItems.length ? `${sec(ko ? "값까지 확인하는 대표 품목" : "Top items with prices")}
@@ -1502,13 +2079,13 @@
       body.innerHTML = `<section class="tip-sec">
         ${sec(ko ? "돈·결제·환전" : "Money & exchange")}
         <div class="infogrid">
-          ${pack.guide && pack.guide.tip ? `<div class="tipblock"><b>${ko ? "팁·자릿세" : "Tipping"}</b><p>${esc(L(pack.guide.tip))}</p></div>` : ""}
-          ${pack.guide && pack.guide.cash ? `<div class="tipblock"><b>${ko ? "카드·현금" : "Card & cash"}</b><p>${esc(L(pack.guide.cash))}</p></div>` : ""}
-          ${pack.guide && pack.guide.fx ? `<div class="tipblock"><b>${ko ? "환전" : "Exchange"}</b><p>${esc(L(pack.guide.fx))}</p></div>` : ""}
-          ${pack.guide && pack.guide.trap ? `<div class="tipblock warn"><b>${ko ? "물값·주의" : "Watch out"}</b><p>${esc(L(pack.guide.trap))}</p></div>` : ""}
+          ${pack.guide && pack.guide.tip ? tipBlockHTML("i-coin", ko ? "팁·자릿세" : "Tipping", L(pack.guide.tip)) : ""}
+          ${pack.guide && pack.guide.cash ? tipBlockHTML("i-card", ko ? "카드·현금" : "Card & cash", L(pack.guide.cash)) : ""}
+          ${pack.guide && pack.guide.fx ? tipBlockHTML("i-wallet", ko ? "환전" : "Exchange", L(pack.guide.fx)) : ""}
+          ${pack.guide && pack.guide.trap ? tipBlockHTML("i-water", ko ? "물값·주의" : "Watch out", L(pack.guide.trap), "warn") : ""}
         </div>
         ${ms.length ? `${sec(ko ? "이 도시에서 실제로 당하는 수법" : "Scams that happen here", `${ms.length}${ko ? "건" : ""}`)}
-          <div class="scam-list">${ms.map(m => `<div class="scam-row"><b>${esc(L(m.t))}</b><span>${esc(L(m.h))}</span><em>${esc(L(m.f))}</em></div>`).join("")}</div>
+          <div class="scam-list">${ms.map(m => scamRowHTML(m)).join("")}</div>
           <p class="cmp-note">${esc(L(pack.safety.note))}</p>` : ""}
         ${sec(ko ? "응급 연락처" : "Emergency")}
         <div class="emg-grid">${emgRows(pack).map(e => `<a class="emg" href="tel:${esc(e.tel)}"><b>${esc(e.n)}</b><span>${esc(e.t)}</span></a>`).join("")}</div>
@@ -1520,9 +2097,10 @@
         <div class="cp-list">${cps.map(c => cpCard(c, ko)).join("")}</div>` : "";
       body.innerHTML = `<section class="tip-sec">
         ${sec(ko ? "계산 전에 보여줄 것" : "Show before you pay")}
+        ${payVizHTML(meta, ko)}
         <button class="big-action" id="payDcc"><span class="ba-ico"><svg><use href="#i-coin"/></svg></span><span><b>${ko ? "원화 말고 현지 통화로" : "Charge in local currency"}</b><em>${ko ? "카드 단말기 앞에서 크게 보여주기" : "Full-screen card at the terminal"}</em></span><svg><use href="#i-chev"/></svg></button>
         <button class="big-action" id="payTax"><span class="ba-ico"><svg><use href="#i-receipt"/></svg></span><span><b>${ko ? "세금·팁 계산기" : "Tax & tip calculator"}</b><em>${ko ? "메뉴판 금액에 ++와 팁을 더한 실제 청구액" : "Menu price plus service and tip"}</em></span><svg><use href="#i-chev"/></svg></button>
-        ${tt ? `<div class="tipblock"><b>${ko ? "이 도시의 세금·팁" : "Tax & tipping here"}</b><p>${esc(L(tt.note))}</p></div>` : ""}
+        ${tt ? tipBlockHTML("i-receipt", ko ? "이 도시의 세금·팁" : "Tax & tipping here", L(tt.note)) : ""}
         ${cpSec}
         ${tips.practical ? `${sec(ko ? "돈·유심·입장권" : "Money, SIM, tickets")}${bullets(tips.practical)}` : ""}
         <p class="cmp-note">${ko ? "쿠폰·면세 할인은 매장·당국 공식 안내와 확인일이 있는 것만 다룹니다. 바코드·QR을 앱에서 새로 만들지 않습니다." : "Only store- or authority-official coupons with a checked date. We never generate barcodes or QR codes."}</p>
@@ -1539,6 +2117,7 @@
       const it = (pack.items || []).find(i => i.id === b.dataset.exp);
       if (it) openItem(pack, it);
     });
+    if (ch === "exp") paintSpotRail($("#expSpots"), pack.slug, 5, "사진으로 먼저", "In pictures", true);
     const dcc = $("#payDcc"); if (dcc) dcc.onclick = () => openCard(pack, false);
     const tax = $("#payTax"); if (tax) tax.onclick = () => openCard(pack, false);
     body.querySelectorAll("[data-cp]").forEach(b => b.onclick = () => {
@@ -1830,15 +2409,27 @@
   function spotOrig(s) {
     if (!s || !s.orig) return "";
     const ko = state.lang === "ko";
-    const parts = [s.orig[0], s.orig[1]].filter(Boolean);
+    // Dishoom · Dishoom: the same name twice is not information. Compare
+    // case- and space-insensitively, in either language.
+    const parts = [];
+    const seen = new Set();
+    [s.orig[0], s.orig[1]].forEach(x => {
+      const t = String(x || "").trim();
+      const k = t.toLowerCase().replace(/\s+/g, " ");
+      if (!t || seen.has(k)) return;
+      seen.add(k);
+      parts.push(t);
+    });
     if (ko) return parts.join(" · ");
     const shown = String((s.n && s.n[1]) || "").trim().toLowerCase();
-    return parts.filter(x => x.trim().toLowerCase() !== shown).join(" · ");
+    return parts.filter(x => x.toLowerCase() !== shown).join(" · ");
   }
   const spotWhy = (s) => (s && s.why ? (s.why[state.lang === "ko" ? 0 : 1] || s.why[0]) : "");
-  function spotPrice(s, meta, ko) {
+  function spotPrice(s, meta, ko, short) {
     if (s.price && s.price[1]) {
-      return (ko ? "1인 " : "1p ") + meta.sym + shortNum(s.price[0], meta.cur) + "–" + shortNum(s.price[1], meta.cur);
+      const amt = meta.sym + shortNum(s.price[0], meta.cur) + "–" + shortNum(s.price[1], meta.cur);
+      // the 132px spot rail has no room for " / person"; the sheet does
+      return ko ? "1인 " + amt : amt + (short ? " pp" : " / person");
     }
     if (s.fee > 0) return (ko ? "입장 " : "entry ") + money(s.fee, meta.sym, meta.cur);
     return ko ? "무료" : "free";
@@ -2108,7 +2699,7 @@
   function orderBuilderHTML(meta, s, menu, ko) {
     if (!menu.length) return "";
     const has = (id) => !!optionPhrase(meta, s, id);
-    const priceTxt = (d) => d.price ? (ko ? "1인 " : "1p ") + meta.sym + shortNum(d.price[0], meta.cur) + (d.price[1] !== d.price[0] ? "–" + shortNum(d.price[1], meta.cur) : "") : "";
+    const priceTxt = (d) => d.price ? (ko ? "1인 " : "") + meta.sym + shortNum(d.price[0], meta.cur) + (d.price[1] !== d.price[0] ? "–" + shortNum(d.price[1], meta.cur) : "") + (ko ? "" : " / person") : "";
     const extras = ["coriander", "peanut", "sweet", "ice", "takeaway"].filter(has);
     return `<section class="ord-build" id="ordBuild">
       <div class="ob-head"><h3>${ko ? "주문 만들기" : "Build the order"}</h3><span>${ko ? "골라서 화면으로 보여주세요" : "Pick, then show"}</span></div>
@@ -2177,7 +2768,7 @@
     let priceTxt = "";
     if (d.price) {
       const lo = d.price[0] * st.qty, hi = d.price[1] * st.qty;
-      const one = `${ko ? "1인" : "1p"} ${meta.sym}${shortNum(d.price[0], meta.cur)}${d.price[1] !== d.price[0] ? "–" + shortNum(d.price[1], meta.cur) : ""}`;
+      const one = `${meta.sym}${shortNum(d.price[0], meta.cur)}${d.price[1] !== d.price[0] ? "–" + shortNum(d.price[1], meta.cur) : ""}${ko ? " (1인)" : " per person"}`;
       const est = `${st.qty}${ko ? "인분" : ""} ${ko ? "약" : "≈"} ${meta.sym}${shortNum(lo, meta.cur)}${hi !== lo ? "–" + shortNum(hi, meta.cur) : ""}`;
       priceTxt = st.qty === 1 ? one : `${one} · ${est}`;
     }
@@ -2796,6 +3387,83 @@
   }
 
   /* ---------- field tools ---------- */
+  // Real note colours per currency: at a market the note is recognised by colour
+  // before the number. Values are the notes people actually hand over.
+  const NOTE_SET = {
+    THB: [[20, "#4C9E5A"], [50, "#3E6FA8"], [100, "#C0403A"], [500, "#7A5AA6"], [1000, "#8B6C50"]],
+    JPY: [[1000, "#4E79B8"], [5000, "#8A63B0"], [10000, "#8A6544"]],
+    EUR: [[5, "#9AA0A6"], [10, "#C4553F"], [20, "#3C6EA5"], [50, "#C97A2B"], [100, "#4C8F5B"]],
+    USD: [[5, "#759464"], [10, "#6E8D5F"], [20, "#68875B"], [50, "#628256"], [100, "#5C7D52"]],
+    VND: [[20000, "#4C86A8"], [50000, "#C0587A"], [100000, "#4E8F62"], [200000, "#B05A4A"], [500000, "#3F7FA8"]],
+    CNY: [[10, "#3E6FA8"], [20, "#8A6A44"], [50, "#4C8F5B"], [100, "#C0403A"]],
+    TWD: [[100, "#C0554E"], [200, "#4C8F5B"], [500, "#8A6A44"], [1000, "#3C5FA0"]],
+    HKD: [[20, "#3E6FA8"], [50, "#4C8F5B"], [100, "#C0403A"], [500, "#8A6A44"], [1000, "#C9A227"]],
+    SGD: [[2, "#7A5AA6"], [5, "#4C8F5B"], [10, "#C0403A"], [50, "#3C6EA5"], [100, "#C97A2B"]],
+    GBP: [[5, "#3FA7A0"], [10, "#C97A2B"], [20, "#7A5AA6"], [50, "#C0554E"]],
+    KRW: [[1000, "#3E6FA8"], [5000, "#C0554E"], [10000, "#4C8F5B"], [50000, "#C9A227"]],
+    AUD: [[5, "#8A63B0"], [10, "#3E6FA8"], [20, "#C0554E"], [50, "#C9A227"]],
+    CAD: [[5, "#3E6FA8"], [10, "#7A5AA6"], [20, "#4C8F5B"], [50, "#C0554E"]],
+    MYR: [[5, "#4C8F5B"], [10, "#C0554E"], [20, "#8A6A44"], [50, "#3F8FA0"], [100, "#7A5AA6"]],
+    PHP: [[50, "#C0554E"], [100, "#7A5AA6"], [200, "#4C8F5B"], [500, "#C9A227"], [1000, "#3C6EA5"]],
+    IDR: [[2000, "#7C8A98"], [5000, "#8A6A44"], [10000, "#7A5AA6"], [50000, "#3C6EA5"], [100000, "#C0554E"]],
+    INR: [[50, "#7A5AA6"], [100, "#8C7AAE"], [200, "#C9A227"], [500, "#8A8177"]],
+    CZK: [[100, "#4C8F5B"], [200, "#C97A2B"], [500, "#C0554E"], [1000, "#7A5AA6"]],
+    HUF: [[1000, "#3C6EA5"], [2000, "#8A6A44"], [5000, "#C9A227"], [10000, "#3F8FA0"], [20000, "#4C8F5B"]],
+    CHF: [[10, "#C9A227"], [20, "#C0554E"], [50, "#4C8F5B"], [100, "#3C6EA5"]],
+    TRY: [[10, "#C0554E"], [20, "#4C8F5B"], [50, "#C97A2B"], [100, "#3C6EA5"], [200, "#C0557A"]],
+    AED: [[5, "#8A6A44"], [10, "#4C8F5B"], [50, "#C08A3E"], [100, "#C0566E"], [500, "#3F8FA0"]],
+    QAR: [[10, "#4C8F5B"], [50, "#C0554E"], [100, "#7A5AA6"], [500, "#3F8FA0"]],
+    MAD: [[20, "#3C6EA5"], [50, "#4C8F5B"], [100, "#C0554E"], [200, "#3F8FA0"]],
+    EGP: [[10, "#8A7A5A"], [20, "#4C8F5B"], [50, "#7A5AA6"], [100, "#C0554E"], [200, "#C9A227"]],
+    MXN: [[20, "#3C6EA5"], [50, "#7A5AA6"], [100, "#C0554E"], [200, "#4C8F5B"], [500, "#3F8FA0"]],
+  };
+  const NOTE_FALLBACK = ["#7C848E", "#949CA6", "#AEB6BF"];
+  function noteSetFor(cur, lad) {
+    if (NOTE_SET[cur]) return NOTE_SET[cur];
+    return lad.map((v, i) => [v, NOTE_FALLBACK[i] || NOTE_FALLBACK[NOTE_FALLBACK.length - 1]]);
+  }
+  // What one note buys, from the city's own rows: the most expensive thing a
+  // traveller already knows the price of that this note still covers (water,
+  // coffee, a beer, a massage, a meal). Not a random item that happens to be near.
+  const NOTE_ANCHOR = [/생수|\bwater\b|bottled water/i, /커피|\bcoffee\b/i, /맥주|\bbeer\b/i, /라면|\bramen\b|noodle/i, /마사지|\bmassage\b/i, /한 ?끼|\bmeal\b/i];
+  function noteBuy(pack, v, meta, ko) {
+    const rows = (pack && pack.items) || [];
+    let best = null, bestMid = -1, bestLen = 99;
+    for (const it of rows) {
+      if (!it.f || !(it.f[0] > 0)) continue;
+      if (it.c === "gift" || it.c === "taxi") continue;
+      const name = `${it.n[0]} ${it.n[1] || ""}`;
+      if (!NOTE_ANCHOR.some(re => re.test(name))) continue;
+      const mid = (it.f[0] + it.f[1]) / 2;
+      if (mid < v * 0.42 || mid > v * 1.05) continue;
+      const len = L(it.n).length;
+      if (len > 18) continue;
+      if (mid > bestMid + 0.001 || (Math.abs(mid - bestMid) <= 0.001 && len < bestLen)) { best = it; bestMid = mid; bestLen = len; }
+    }
+    return best ? "≈ " + L(best.n) : "";
+  }
+  function noteCardHTML(v, col, i, n, meta, pack) {
+    const h = homeC();
+    const home = homeLabel(conv(v, meta.cur, h.cur));
+    const w = Math.round(84 + (n > 1 ? i / (n - 1) : 0) * 24);
+    const buy = pack ? noteBuy(pack, v, meta, state.lang === "ko") : "";
+    return `<div class="note-card" data-note="${v}" style="--nc:${col};--ncw:${w}px">
+      <span class="nc-bill"><b class="nc-d">${esc(fmtNum(v, meta.cur))}</b><span class="nc-sym">${esc(meta.sym)}</span></span>
+      <span class="nc-home">${esc(home)}</span>
+      <span class="nc-buy" title="${esc(buy)}">${esc(buy)}</span>
+    </div>`;
+  }
+  // The pack arrives after the first paint; the "what it buys" line fills in.
+  function paintNoteBuys(pack, meta) {
+    const rail = $("#noteRail");
+    if (!rail || !pack) return;
+    rail.querySelectorAll("[data-note]").forEach(el => {
+      const buy = el.querySelector(".nc-buy");
+      if (!buy || buy.textContent.trim()) return;
+      const txt = noteBuy(pack, Number(el.dataset.note), meta, state.lang === "ko");
+      if (txt) buy.textContent = txt;
+    });
+  }
   function toolsCity() {
     const slug = state.city || state.toolCity || S.prefs().toolCity || "bangkok";
     return state.list.find(c => c.slug === slug) || state.list[0];
@@ -2818,8 +3486,8 @@
       TWD: [100, 500, 1000], SGD: [10, 50, 100], HKD: [100, 500, 1000], CNY: [10, 50, 100],
       KRW: [1000, 5000, 10000], EUR: [5, 10, 20], USD: [5, 10, 20], GBP: [5, 10, 20],
       CHF: [5, 10, 20], AUD: [5, 10, 20], CAD: [5, 10, 20], NZD: [5, 10, 20],
-      AED: [50, 100, 500], TRY: [100, 200, 500], MXN: [100, 500, 1000], BRL: [10, 50, 100],
-      INR: [100, 500, 1000], IDR: [10000, 50000, 100000], MYR: [10, 50, 100],
+      AED: [50, 100, 500], TRY: [50, 100, 200], MXN: [100, 500, 1000], BRL: [10, 50, 100],
+      INR: [100, 200, 500], IDR: [10000, 50000, 100000], MYR: [10, 50, 100],
       PHP: [100, 500, 1000], CZK: [100, 500, 1000], HUF: [1000, 5000, 10000],
       PLN: [10, 50, 100], SEK: [50, 100, 500], NOK: [50, 100, 500], DKK: [50, 100, 500],
       ZAR: [50, 100, 200], EGP: [50, 100, 200], MAD: [20, 50, 100], ILS: [20, 50, 100],
@@ -2870,11 +3538,8 @@
       <div class="tools-col tools-col-b">
       <section class="tool-card">
         <div class="secthead"><h2>${ko ? "암산 치트시트" : "Mental maths"}</h2><span>${fxLine(c) || "1:1"}</span></div>
-        <div class="anchor-grid">
-          <div class="anchor"><span>${esc(anchorLocal(lad[0], c))}</span><b>${esc(homePlain(conv(lad[0], c, h.cur)))}</b></div>
-          <div class="anchor"><span>${esc(anchorLocal(lad[1], c))}</span><b>${esc(homePlain(conv(lad[1], c, h.cur)))}</b></div>
-          <div class="anchor"><span>${esc(anchorLocal(lad[2], c))}</span><b>${esc(homePlain(conv(lad[2], c, h.cur)))}</b></div>
-        </div>
+        <p class="note-hint">${ko ? "색이 액면입니다 — 시장에서 지폐 색만 보고 구분하세요." : "Colour is the denomination — recognise the note before the number."}</p>
+        <div class="note-rail" id="noteRail">${noteSetFor(c, lad).map(([nv, nc], i, arr) => noteCardHTML(nv, nc, i, arr.length, meta, state.packs[meta.slug])).join("")}</div>
         <p class="cmp-note">${ko ? "지폐를 먼저 내 돈으로 읽는 연습이 빠릅니다. 환율은 실시간 공개 환율, 기준 " : "Read the note first, then your money. Live public rates, "}${updatedTxt()}. ${ko ? "시장·노점에서는 100·1,000 단위로 반올림해 부르세요." : "Round to 100s or 1,000s at markets."}</p>
       </section>
       </div>
@@ -2961,7 +3626,11 @@
     updateSplit();
     // the city's own "++" note needs the pack; the tools screen itself never loads one
     if (!(state.packs[meta.slug] || {}).tax_tip) {
-      loadCity(meta.slug).then(() => { if (state.view === "tools") updateSplit(); }).catch(() => { });
+      loadCity(meta.slug).then(() => {
+        if (state.view === "tools") { updateSplit(); paintNoteBuys(state.packs[meta.slug], meta); }
+      }).catch(() => { });
+    } else {
+      paintNoteBuys(state.packs[meta.slug], meta);
     }
     const loadAnd = (fn) => async () => { try { const p = await loadCity(meta.slug); fn(p); } catch (e) { toast(t("cityLoadFail")); } };
     const ts = $("#toolShow"); if (ts) ts.onclick = loadAnd((p) => openShowcards(p, "order"));
@@ -4245,7 +4914,7 @@
     hits.sort((a, b) => b.sc - a.sc || (a.row.ko.length - b.row.ko.length) || a.row.ko.localeCompare(b.row.ko));
     return hits.slice(0, 24).map(h => ({ it: h.row.it, sub: L(h.row.it.s) }));
   }
-  async function openQuickJudge(slug) {
+  async function openQuickJudge(slug, itemId) {
     const ko = state.lang === "ko";
     const list = state.list || [];
     const first = slug || state.city || S.prefs().lastCity || "bangkok";
@@ -4389,6 +5058,15 @@
     const sel = $("#qjCity");
     if (sel) sel.onchange = () => load(sel.value);
     await load(city0.slug);
+    if (itemId) {
+      const it = pack && pack.items.find(x => x.id === itemId);
+      if (it) {
+        const s = $("#qjSearch"); if (s) s.value = L(it.n);
+        const r = $("#qjResults"); if (r) r.hidden = true;
+        const c = $("#qjChips"); if (c) c.hidden = true;
+        setPicked(it); paintJudge(it);
+      }
+    }
   }
 
   function affFor(city, it) {
@@ -4441,7 +5119,7 @@
       const key = gearKeyFor(m);
       let gear = "";
       if (key && !used.has(key)) { used.add(key); gear = mgCard(key, lg === "ko" ? "이 수법엔 이게 좋아요" : "This one helps here"); }
-      return `<div class="method"><b>${esc(L(m.t))}</b><span>${esc(L(m.h))}</span><em>→ ${esc(L(m.f))}</em>${gear}</div>`;
+      return scamRowHTML(m, gear, "method");
     }).join("");
     const rest = (state.home === "KR" && lg === "ko" ? KR_GEAR.map(g => g.id) : M.products.map(g => g.id)).filter(id => !used.has(id)).slice(0, 3);
     const strip = rest.length ? `<h3 class="mg-h">${lg === "ko" ? "가기 전에 챙기면 좋은 것" : "Worth packing before you go"}</h3><div class="mg-row">${rest.map(id => mgCard(id, lg === "ko" ? "준비물" : "Gear")).join("")}</div>` : "";
@@ -4476,7 +5154,7 @@
       const key = gearKeyFor(m);
       let gear = "";
       if (key && !used.has(key)) { used.add(key); gear = gearMini(key); }
-      return `<div class="scam-row"><b>${esc(L(m.t))}</b><span>${esc(L(m.h))}</span><em>${esc(L(m.f))}</em>${gear}</div>`;
+      return scamRowHTML(m, gear);
     }).join("");
     box.innerHTML = `<div class="scam-top"><span class="scam-ico"><svg><use href="#i-shield"/></svg></span>
         <span class="scam-tt"><b>${esc(t("scamHead"))} ${ms.length}${state.lang === "ko" ? "건" : ""}</b><em>${esc(L(city.safety.note))}</em></span></div>

@@ -703,6 +703,8 @@ def load():
             it["ic"] = icon_for(it)
         cleanup(c)
         classify(c)
+        _air = next((x for x in metrics_of(c) if x["k"] == "air"), None)
+        AIR_TAXI[c["slug"]] = air_taxi_of(c, (_air["n"][0] + " " + _air["n"][1]) if _air else None)
         if v71:
             v71.apply(c)
         # the unit tag must be a unit, not a pricing mode or a repeated price
@@ -769,6 +771,86 @@ def money(it, c, lang):
         return f"{c['sym']}{fmt(lo, c['cur'])}"
     return f"{c['sym']}{fmt(lo, c['cur'])}–{fmt(hi, c['cur'])}".replace(c["sym"], c["sym"], 1)
 
+# R1: an airport taxi tile must never borrow the airport rail or bus fare. The
+# citylist's top three can put "Airport JR rapid" first; that is a train, not a taxi.
+AIR_TAXI_RE = re.compile(r"택시|taxi|툭툭|tuk[- ]?tuk|그랩|grab|우버|uber|\bbolt\b|볼트|차량|car with driver", re.I)
+# An airport into town row does not always spell out the word "공항": city data has
+# "CDG → 파리 택시", "피우미치노 → 시내 택시", "말펜사 → 시내 택시". Recognise the airport.
+AIRPORT_RE = re.compile(
+    r"([가-힣]{2,12}\s?공항|공항|[A-Za-z]{3,}\s+Airport|airport|"
+    r"\b(CDG|ORY|JFK|EWR|LGA|LAX|DXB|IST|SAW|YVR|HKG|MFM|ICN|GMP|NRT|HND|KIX|ITM|FCO|CIA|MXP|"
+    r"LHR|LGW|LTN|STN|AMS|ZRH|VIE|MUC|FRA|ATH|MAD|BCN|PRG|BUD|LIS|DOH|CAI|CMN|DEL|BKK|DMK|CNX|HKT|SGN|"
+    r"HAN|DAD|CXR|PQC|KUL|BKI|DPS|MNL|CEB|TPE|PVG|SHA|PEK|PKX|SYD|MEL|CUN)\b|"
+    r"나리타|하네다|인천|김포|간사이|이타미|수완나품|돈므앙|깜란|노이바이|탄손녓|타오위안|스키폴|샤를|오를리|"
+    r"히스로|히드로|루턴|게트윅|개트윅|엘프|말펜사|피우미치노|차암피노|프라트|사비하|메나라|모하메드|바츠|"
+    r"서우두|훙차오|푸둥|창이|응우라라이|알막툼|마르코 폴로|페레톨라|바츨라프|클로텐|엘레프테리오스|"
+    r"스탠스테드|뉴왁|라과디아)", re.I)
+GENERIC_AIR = {"공항", "airport", "공 항"}
+AIR_NOT_TAXI_RE = re.compile(
+    r"JR|\bARL\b|\bMTR\b|\bBTS\b|\bMRT\b|철도|지하철|메트로|리무진|버스|급행|쾌속|라피트|스카이라이너|"
+    r"모노레일|rail|train|express|bus|limousine|metro|subway|tram|shuttle|boat|ferry|vaporetto|"
+    r"셔틀|기차|전철|페리|보트", re.I)
+
+
+def air_taxi_of(c, air_name=None):
+    """The airport-into-town *taxi* item, or None. Same rule the hub tile uses.
+
+    The item must name a taxi in its own name (택시·그랩·우버·툭툭…). Rail, bus and
+    boat rows are called what they are, so they can never land in the taxi tile.
+    Ranking: the same airport the city's air metric uses, then into-town wording,
+    then the top flag, then the shorter (cheaper) standard fare.
+    """
+    airport = None
+    if air_name:
+        for m in AIRPORT_RE.finditer(air_name):
+            tok = m.group(0).strip()
+            if tok.lower() not in GENERIC_AIR:
+                airport = tok
+                break
+    pool = []
+    for i in c["items"]:
+        if i.get("c") != "taxi":
+            continue
+        nm = (i["n"][0] if i.get("n") else "") + " " + ((i["n"][1] if i.get("n") and len(i["n"]) > 1 else "") or "")
+        if not AIRPORT_RE.search(nm):
+            continue
+        if not AIR_TAXI_RE.search(nm) or AIR_NOT_TAXI_RE.search(nm):
+            continue
+        if price_kind(i) == "tout":
+            continue
+        pool.append(i)
+    if not pool:
+        return None
+    if not airport:
+        # which airport do this city's rows actually talk about? (Osaka: KIX, not Itami)
+        seen = {}
+        for i in pool:
+            for m in AIRPORT_RE.finditer(i["n"][0] + " " + (i["n"][1] or "")):
+                tok = m.group(0).strip()
+                if tok.lower() not in GENERIC_AIR:
+                    seen[tok] = seen.get(tok, 0) + 1
+        if seen:
+            airport = sorted(seen.items(), key=lambda kv: (-kv[1], len(kv[0])))[0][0]
+
+    def key(i):
+        nm = i["n"][0] + " " + (i["n"][1] or "")
+        named = [m.group(0).strip() for m in AIRPORT_RE.finditer(nm)
+                 if m.group(0).strip().lower() not in GENERIC_AIR]
+        if not named:
+            same = 1  # "공항 → 시내": this city's own generic airport row
+        else:
+            same = 0 if (airport and any(airport.lower() in x.lower() for x in named)) else 2
+        word = 0 if re.search(r"택시|taxi", nm, re.I) else 1
+        into = 0 if re.search(r"→|->|시내|다운타운|중심가|역|downtown|station|centre|center", nm, re.I) else 1
+        return (0 if i.get("top") == 1 else 1, same, word, into, i["f"][0])
+
+    best = sorted(pool, key=key)[0]
+    return {"n": best["n"], "f": best["f"], "c": best["c"], "id": best["id"]}
+
+
+AIR_TAXI = {}
+
+
 def citylist(meta, cities):
     out = []
     for c in cities:
@@ -783,6 +865,7 @@ def citylist(meta, cities):
             "warn": c["warn"], "level": c["safety"]["level"], "flag": FLAG.get(c["countrySlug"], "🌍"),
             "im": "img/cities/%s.jpg" % c["slug"], "m": metrics_of(c),
             "top": [{"n": i["n"], "f": i["f"], "c": i["c"], "id": i["id"]} for i in top],
+            "airTaxi": AIR_TAXI.get(c["slug"]),
         })
     return out
 
