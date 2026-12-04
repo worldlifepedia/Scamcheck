@@ -7,7 +7,7 @@
   // One version string for every place the app shows its own version. It used to
   // drift (settings said v8.2, my trip said v9), so the settings sheet and the trip
   // summary now read this one constant.
-  const VER = "11.4";
+  const VER = "11.5";
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -367,6 +367,21 @@
     const [a, b] = it.f;
     if (a === b) return money(a, c.sym, c.cur);
     return c.sym + shortNum(a, c.cur) + "–" + shortNum(b, c.cur);
+  }
+  // A fare band that starts at 0 is "some hotels are free", not "0원". The airport
+  // tile used to print "버스 ¥0" for Shanghai, Milan and LA; a zero lower bound now
+  // reads as the ceiling ("~¥24") and a fully free row reads "무료/free".
+  function fareRange(f, sym, cur) {
+    const a = Number(f && f[0]), b = Number(f && f[1]);
+    if (a > 0) return range({ f: [a, b] }, { sym, cur });
+    if (b > 0) return (state.lang === "ko" ? "~" : "up to ") + money(b, sym, cur);
+    return state.lang === "ko" ? "무료" : "free";
+  }
+  function fareFrom(f, sym, cur) {
+    const a = Number(f && f[0]), b = Number(f && f[1]);
+    if (a > 0) return money(a, sym, cur);
+    if (b > 0) return "~" + money(b, sym, cur);
+    return state.lang === "ko" ? "무료" : "free";
   }
   // A converted amount is a reference, not an invoice. Round it so a city card
   // reads "약 1,800원" instead of "₩1,770" — the exact won digit is calculator noise.
@@ -1475,16 +1490,16 @@
     const at = meta.airTaxi;
     const airLabel = air ? L(air.n) : "";
     const airWord = (lbl) => (/철도|rail|train/i.test(lbl) ? (ko ? "철도" : "rail")
-      : /버스|bus/i.test(lbl) ? (ko ? "버스" : "bus")
+      : /버스|bus|플라이어웨이|flyaway/i.test(lbl) ? (ko ? "버스" : "bus")
         : /보트|boat|ferry|수상/i.test(lbl) ? (ko ? "보트" : "boat") : lbl);
     if (at) {
       // Only a real taxi row may sit under "공항 택시"; the rail/bus fare goes in the aside.
       const alt = air && !/택시|taxi/i.test(airLabel)
-        ? `<em class="hbn-r alt">${esc(airWord(airLabel))} ${esc(money(air.f[0], meta.sym, meta.cur))}</em>` : "";
+        ? `<em class="hbn-r alt">${esc(airWord(airLabel))} ${esc(fareFrom(air.f, meta.sym, meta.cur))}</em>` : "";
       cells.push({ l: ko ? "공항 택시" : "Airport taxi", v: range({ f: at.f }, meta), h: homeAmtRange(at.f[0], at.f[1], meta.cur), em: alt });
     } else if (air) {
       // No taxi row in this city's data: name what the number really is.
-      cells.push({ l: airLabel || (ko ? "공항 교통" : "Airport transfer"), v: range({ f: air.f }, meta), h: homeAmtRange(air.f[0], air.f[1], meta.cur), em: "" });
+      cells.push({ l: airLabel || (ko ? "공항 교통" : "Airport transfer"), v: fareRange(air.f, meta.sym, meta.cur), h: homeAmtRange(air.f[0], air.f[1], meta.cur), em: "" });
     }
     if (!cells.length) return "";
     return `<section class="hbn" aria-label="${ko ? "기준 물가" : "Benchmark prices"}">
@@ -4631,7 +4646,7 @@
     const sym = city.sym, cur = city.cur;
     return `<div class="judge">
         <div class="judge-label"><span>${t("fairRange")}</span><b>${esc(range(it, city))} <em>${esc(homeRange(it, cur))}</em></b></div>
-        <label class="judge-in"><span>${sym}</span><input id="jIn" type="text" inputmode="decimal" autocomplete="off" placeholder="0"><em>${cur}</em></label>
+        <label class="judge-in"><span>${sym}</span><input id="jIn" type="text" inputmode="decimal" autocomplete="off" placeholder="${esc(t("pricePh"))}" aria-label="${esc(t("pricePh"))} (${esc(cur)})"><em>${cur}</em></label>
         <div class="judge-home" id="jHome"></div>
         <div class="gauge" id="gauge">
           <div class="g-track"><i class="z-fair"></i><i class="z-nego"></i><i class="z-rip"></i><b class="g-mark" id="gMark"></b></div>
@@ -5680,8 +5695,9 @@
     const ko = state.lang === "ko";
     const meta = (state.list || []).find(c => c.slug === city.slug) || {};
     const air = (meta.m || []).find(m => m.k === "air" || m.k === "transfer" || m.k === "airport") || null;
-    const airTxt = air ? (air.f[0] === air.f[1] ? money(air.f[0], city.sym, city.cur)
-      : city.sym + shortNum(air.f[0], city.cur) + "–" + shortNum(air.f[1], city.cur)) : "";
+    const airTxt = air ? (air.f[0] === air.f[1] ? fareRange(air.f, city.sym, city.cur)
+      : air.f[0] > 0 ? city.sym + shortNum(air.f[0], city.cur) + "–" + shortNum(air.f[1], city.cur)
+        : fareRange(air.f, city.sym, city.cur)) : "";
     const airTip = (city.guide && city.guide.air) ? L(city.guide.air) : "";
     const box = document.createElement("section");
     box.className = "scam-sec arrival-sprint";

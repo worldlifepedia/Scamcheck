@@ -493,13 +493,13 @@ def metrics_of(c):
     want = [
             ("meal", "-meal", ("한 끼 식사", "One meal"), (r"로컬 한 끼|local meal",))]
     out = []
-    h = hero_of(c)
+    h = air_headline(c)
     t = h["n"][0]
     if "공항버스·공항철도" in t:
         label = ("공항 교통", "Airport transport")
     elif re.search(r"택시|taxi", t):
         label = ("공항 택시", "Airport taxi")
-    elif re.search(r"버스|bus|리무진|limousine|셔틀|shuttle", t):
+    elif re.search(r"버스|bus|리무진|limousine|셔틀|shuttle|플라이어웨이|flyaway", t):
         label = ("공항 버스", "Airport bus")
     elif re.search(r"지하철|메트로|metro|subway|기차|train|철도|rail|라피트|스카이라이너|N'EX|모노레일|ARL|공항철도", t):
         label = ("공항 철도", "Airport rail")
@@ -1067,6 +1067,31 @@ def hero_of(c):
     return sorted(c["items"], key=lambda i: (i.get("top", 9), -i["f"][1]))[0]
 
 
+# A hotel shuttle is the hotel's own van (often free), and a fare band that starts at
+# zero says "some hotels charge nothing" — neither is the public airport transfer a
+# traveller budgets for. v11.5: Shanghai, Milan and LA had the shuttle as the headline
+# row and the hub printed "버스 ¥0". When the headline is that row, the cheapest posted
+# airport transfer takes its place, with a bus/limousine first because it is the one
+# transfer every city sells at a board price.
+HOTEL_SHUTTLE_RE = re.compile(r"호텔\s*셔틀|hotel\s*shuttle", re.I)
+AIR_BUS_RE = re.compile(r"버스|bus|리무진|limousine|셔틀|shuttle|플라이어웨이|flyaway", re.I)
+
+
+def air_headline(c):
+    """hero_of, but never a hotel shuttle and never a band that starts at zero."""
+    h = hero_of(c)
+    name = h["n"][0] + " " + (h["n"][1] or "")
+    if h["f"][0] > 0 and not HOTEL_SHUTTLE_RE.search(name):
+        return h
+    pool = [i for i in c["items"] if i["c"] == "taxi" and i["f"][0] > 0
+            and price_kind(i) != "tout"
+            and not HOTEL_SHUTTLE_RE.search(i["n"][0] + " " + (i["n"][1] or ""))
+            and AIRPORT_RE.search(i["n"][0] + " " + (i["n"][1] or ""))]
+    bus = [i for i in pool if AIR_BUS_RE.search(i["n"][0] + " " + (i["n"][1] or ""))]
+    pick = sorted(bus or pool, key=lambda i: (0 if i.get("top") == 1 else 1, i["f"][0]))
+    return pick[0] if pick else h
+
+
 def sentence(txt):
     """Turn a stray field into a sentence so it never ends a FAQ with 'T2는 게이트 7, T3는 B5'."""
     t = (txt or "").strip().rstrip(".")
@@ -1092,7 +1117,7 @@ def plain_name(s):
 def faq_for(c, lang):
     """Four numeric Q&A per city — airport transport, a dish, money, and scams."""
     ko = lang == "ko"
-    t = hero_of(c) if any(i["c"] == "taxi" for i in c["items"]) else None
+    t = air_headline(c) if any(i["c"] == "taxi" for i in c["items"]) else None
     food = (next((i for i in c["items"] if i["c"] == "dining" and i.get("top")), None)
             or next((i for i in c["items"] if i["c"] == "fruit" and price_kind(i) != "tout"), None)
             or next((i for i in c["items"] if i["c"] == "dining"), None))
@@ -1223,7 +1248,7 @@ def city_page(c, lang, cities, meta):
     ko = lang == "ko"
     title = (f"{name} 물가·택시비·대표음식 시세 (2026) — 바가지 기준·호객 사기 총정리 | LocalVible" if ko
              else f"{name} Prices & Tourist Scams (2026) — The Local Travel Bible")
-    hero = hero_of(c)
+    hero = air_headline(c)
     mets = {m["k"]: m for m in metrics_of(c)}
     meal = mets.get("meal")
     desc = (f"{name} 2026 물가 {len(c['items'])}개 품목. "

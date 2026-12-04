@@ -1005,7 +1005,7 @@ body.locked .quickbar,body.sheet-open .quickbar{display:none}
 .row{align-items:center}
 .row-main{min-width:0;flex:1}
 .row-name{display:flex;align-items:flex-start;gap:6px;min-width:0}
-.row-name-txt{min-width:0;flex:1;overflow:hidden;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.25;word-break:keep-all}
+.row-name-txt{min-width:0;flex:1;overflow:hidden;white-space:normal;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;line-height:1.25;word-break:keep-all}
 .row-top,.row-scam{flex-shrink:0;margin-top:2px}
 /* the TOP badge and the caution mark are two signals — keep 4px of air between them */
 .row-name .row-top+ .row-scam,.row-name .row-scam{margin-left:4px}
@@ -1758,12 +1758,19 @@ html[data-theme="dark"] .price-in,html[data-theme="dark"] .sheet-search,html[dat
 .scene-banner button{min-height:30px;padding:6px 9px;font-size:10.5px;white-space:nowrap}
 
 /* ---------- price row: two lines, one price column ---------- */
+/* v11.5: a row's name and its unit line wrap instead of ending in an ellipsis. The names
+   that used to be cut were all airport transfers ("공항 지하철 8호선 → 누에보스 미니스토리오스",
+   "Airport JR rapid → Sapporo Station") — the one word a reader needs on that row. */
 .city-body .row{gap:9px;padding:8px 10px;min-height:62px}
 .city-body .row-img,.city-body .row-ico{width:40px;height:40px;border-radius:10px}
 .city-body .row-ico svg{width:18px;height:18px}
 .city-body .row-name{font-size:13.5px;font-weight:800;letter-spacing:-.3px;line-height:1.26}
-.city-body .row-name-txt{-webkit-line-clamp:2}
-.row-meta{display:block;font-size:10px;font-weight:600;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35;margin-top:1px}
+.city-body .row-name-txt{-webkit-line-clamp:3}
+.row-meta{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;font-size:10px;font-weight:600;color:var(--muted);white-space:normal;word-break:keep-all;overflow-wrap:break-word;overflow:hidden;line-height:1.35;margin-top:1px}
+/* v11.5: the unit line ("1병 기준 · 병 용량 · 매장별 시세") is the reason the row has a
+   price at all, so it wraps instead of ending in an ellipsis (KO 13 / EN 17 rows were cut
+   on a 375px screen). Measured across the 53 cities: KO needs at most 2 lines, EN one row
+   needs 3, so a 3-line ceiling shows every row whole. */
 .city-body .row-price{max-width:44%;gap:1px}
 .city-body .row-price b{font-size:14px;font-weight:850;letter-spacing:-.45px;line-height:1.12;white-space:nowrap}
 .city-body .row-price em{font-size:9.5px;line-height:1.2;white-space:nowrap;color:#8A837A}
@@ -2905,7 +2912,7 @@ html[data-theme="dark"] .glist li{background:none}
 /* price rows: keep the name readable and the price column stable */
 .row{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(84px,auto) 12px;align-items:center;gap:12px}
 .row-main{min-width:0}
-.row-name-txt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14.5px;line-height:1.35}
+.row-name-txt{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:14.5px;line-height:1.35}
 .row-price{display:flex;flex-direction:column;align-items:flex-end;gap:1px;min-width:84px;text-align:right}
 .row-price b{white-space:nowrap}
 .row-cap{font-style:normal;font-size:10.5px;color:var(--rip-ink);white-space:nowrap}
@@ -3021,7 +3028,12 @@ html[data-theme="dark"] .hub-brief{border-color:var(--line)}
   .date-chip{display:none}
   .hero-row{display:flex;align-items:center;gap:12px;margin-top:24px}
   .hero-row .searchbar{margin-top:0;flex:1;max-width:none}
-  .date-btn-desk{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:260px;height:44px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-size:14px;font-weight:500;color:var(--ink2);white-space:nowrap}
+  .date-btn-desk{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:auto;min-width:0;padding:0 18px;height:44px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-size:14px;font-weight:500;color:var(--ink2);white-space:nowrap}
+  /* the sentence and its "변경" link belong together: the row used to stretch the text and
+     push the link 380px away to the right edge, reading as two unrelated things */
+  .base-row{justify-content:flex-start;gap:6px}
+  .base-row .base-line-row{flex:0 1 auto;min-width:0}
+  .base-change{padding:0 6px;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line-strong)}
   .date-btn-desk:hover{background:var(--surface-2)}
   .date-btn-desk.on{border-color:var(--brand);color:var(--brand-dark,#9A3412)}
   #hubBody.has-brief{grid-template-areas:"hero brief" "kpi brief" "cards photo" "lines photo"}
@@ -3638,14 +3650,16 @@ html[data-theme="dark"] .tipblock.warn .tb-ic{background:var(--surface-3);border
 .rh-hrs{display:flex;justify-content:space-between;margin-top:3px;font-size:9px;color:var(--muted);font-variant-numeric:tabular-nums}
 .rh-msg{margin-top:5px;font-size:11.5px;color:var(--ink2);line-height:1.45}
 /* the colours on the bar mean something only if the screen says what they mean */
-.rh-leg{display:flex;flex-wrap:wrap;gap:3px 11px;margin-top:6px;font-size:9.5px;font-weight:650;color:var(--muted)}
+.rh-leg{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:7px;font-size:11px;font-weight:650;color:var(--ink2)}
 .rh-leg span{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
-.rh-leg .sw{width:9px;height:9px;border-radius:2px;display:block;flex:0 0 auto}
-.rh-leg .sw.now{width:2px;height:11px;border-radius:1px;margin:0 3px 0 2px;background:var(--ink)}
+.rh-leg .sw{width:10px;height:10px;border-radius:2px;display:block;flex:0 0 auto}
+.rh-leg .sw.now{width:2px;height:12px;border-radius:1px;margin:0 3px 0 2px;background:var(--ink)}
 .rh-leg .sw.peak{background:var(--brand);opacity:.92}
 .rh-leg .sw.open{background:var(--ink2);opacity:.42}
 .rh-leg .sw.brk{background:repeating-linear-gradient(135deg,var(--ink2) 0 2px,transparent 2px 5px);opacity:.5;box-shadow:inset 0 0 0 1px var(--line)}
-.rh-leg .sw.closed{background:var(--surface-3);box-shadow:inset 0 0 0 1px var(--line-strong,rgba(0,0,0,.14))}
+/* "닫힘" was a #F2F3F5 square on a white card: 1.1:1, i.e. invisible. The fill stays
+   light, the outline now carries the meaning. */
+.rh-leg .sw.closed{background:var(--surface-3);box-shadow:inset 0 0 0 1.5px var(--muted)}
 
 /* ❌ / ✅ on the LocalVibe cards */
 .lv-tips{display:flex;flex-direction:column;gap:4px;border-top:1px solid var(--line2);padding-top:7px;margin-top:3px}
