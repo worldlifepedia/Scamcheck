@@ -4460,3 +4460,10 @@ html[data-theme="dark"] .fx-buys,html[data-theme="dark"] .lgq-item,html[data-the
 .lg-switch .chip{min-height:34px;font-size:12px}
 .hap-none{color:var(--muted);font-weight:700}
 .hap-row.empty{opacity:.72}
+/* v12.1 fix: the split-row pattern only stayed inside its card because
+   .split-card constrained its children; the new cards carry it too */
+.fx-card>*,.plan-card>*,.plan-out>*,.lg-head>*,.lg-day>*{max-width:100%;min-width:0}
+.fx-card .split-amt,.plan-manual{width:100%;max-width:100%}
+.fx-card .split-in,.plan-manual .split-in{width:100%;max-width:100%;min-width:0}
+.fx-card .split-in input,.plan-manual .split-in input{flex:1 1 0;min-width:0;width:auto}
+.lgq .split-in{width:100%;max-width:100%}
