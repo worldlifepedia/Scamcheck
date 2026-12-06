@@ -6799,7 +6799,7 @@
             <b id="jQtyTxt">${ko ? "1인분" : "×1"}</b>
             <button type="button" data-jq="1" aria-label="${ko ? "하나 늘리기" : "One more"}">+</button>
           </div>
-          ${hasTax ? `<button type="button" class="jtax" id="jTax" aria-pressed="false">${esc(taxToggleLabel(city))}</button>` : ""}
+          ${hasTax ? `<button type="button" class="jtax" id="jTax" aria-pressed="false">${esc(taxToggleLabel(city, false))}</button>` : ""}
         </div>
         <div class="judge-home" id="jHome"></div>
         <div class="gauge" id="gauge">
@@ -10376,7 +10376,7 @@
   }
   // Exact, not “약”: a fee-included figure is closer to a receipt than a reference.
   function homeExact(v) {
-    if (!(v > 0)) return "";
+    if (!isFinite(v)) return "";
     const h = homeC();
     const n = NO_DEC.has(h.cur) ? Math.round(v) : Math.round(v * 100) / 100;
     const s = n.toLocaleString(state.lang === "ko" ? "ko-KR" : "en-US", { maximumFractionDigits: NO_DEC.has(h.cur) ? 0 : 2 });
@@ -10390,15 +10390,18 @@
     const vat = Number(tt.vat) || 0, svc = Number(tt.svc) || 0;
     return (1 + vat / 100) * (1 + svc / 100) - 1;
   }
-  function taxToggleLabel(city) {
+  function taxToggleLabel(city, on) {
     const ko = state.lang === "ko";
     const tt = (city && city.tax_tip) || {};
     const vat = Number(tt.vat) || 0, svc = Number(tt.svc) || 0;
-    if (!vat && !svc) return ko ? "세금·봉사료 포함" : "Tax & service included";
     const bits = [];
     if (vat) bits.push(`${ko ? "세금" : "VAT"} ${vat}%`);
     if (svc) bits.push(`${ko ? "봉사료" : "service"} ${svc}%`);
-    return (ko ? "이미 포함: " : "incl. ") + bits.join(" · ");
+    const rate = bits.join(" · ");
+    if (on === undefined) return rate ? (ko ? `세금 포함가 (${rate})` : `tax included (${rate})`) : (ko ? "세금·봉사료 포함" : "tax & service included");
+    return on
+      ? (ko ? `${rate} 뺀 값으로 비교` : `comparing before ${rate}`)
+      : (ko ? `${rate} 포함된 값이에요` : `price includes ${rate}`);
   }
   // gross = what was quoted · net = the menu-level amount · unit = per person
   function judgeAmts(it, city, raw) {
@@ -10408,12 +10411,16 @@
     const fairMid = it && Array.isArray(it.f) ? (Number(it.f[0]) + Number(it.f[1])) / 2 : 0;
     return { gross, net, unit, fairMid };
   }
-  function paintJudgeCtl() {
+  function paintJudgeCtl(city) {
     const el = $("#jQtyTxt");
     if (el) el.textContent = state.lang === "ko" ? `${jQty}인분` : `×${jQty}`;
     $$("[data-jq]").forEach(b => { b.disabled = b.dataset.jq === "-1" ? jQty <= 1 : jQty >= 20; });
     const tx = $("#jTax");
-    if (tx) { tx.setAttribute("aria-pressed", jTax ? "true" : "false"); tx.classList.toggle("on", jTax); }
+    if (tx) {
+      tx.setAttribute("aria-pressed", jTax ? "true" : "false");
+      tx.classList.toggle("on", jTax);
+      if (city) tx.textContent = taxToggleLabel(city, jTax);
+    }
   }
   // Three lines that finish the job the verdict started: how many times the
   // base, what the difference is in the local's money, and what the card bill
@@ -10435,7 +10442,8 @@
         `${money(a.unit, sym, cur)} <em>${ko ? `${jQty}인분 총` : `of ${jQty} ×`} ${money(a.gross, sym, cur)}</em>`]);
     }
     if (jTax) {
-      rows.push([ko ? "세금·봉사료 빼면" : "Before tax & service", money(a.net / (jQty > 1 ? jQty : 1), sym, cur)]);
+      rows.push([ko ? "세금·봉사료 빼면" : "Before tax & service",
+        `${money(a.net, sym, cur)} <em>${ko ? "메뉴판 기준" : "menu level"}</em>`]);
     }
     if (a.fairMid > 0) {
       const ratio = a.unit / a.fairMid;
@@ -10462,12 +10470,12 @@
     }
     $$("[data-jq]").forEach(b => b.onclick = () => {
       jQty = Math.max(1, Math.min(20, jQty + Number(b.dataset.jq || 0)));
-      paintJudgeCtl();
+      paintJudgeCtl(city);
       updateJudge(it, city);
     });
     const tx = $("#jTax");
-    if (tx) tx.onclick = () => { jTax = !jTax; paintJudgeCtl(); updateJudge(it, city); };
-    paintJudgeCtl();
+    if (tx) tx.onclick = () => { jTax = !jTax; paintJudgeCtl(city); updateJudge(it, city); };
+    paintJudgeCtl(city);
     const lg = $("#jLedger");
     if (lg) lg.onclick = () => {
       const raw = numVal(($("#jIn") || {}).value || "");
@@ -10687,6 +10695,7 @@
       </div>`;
     };
     box.innerHTML = `
+      ${lgTrips().length > 1 ? `<div class="lg-switch" id="lgSwitch">${lgTrips().slice().sort((a, b) => b.createdAt - a.createdAt).map(t => `<button type="button" class="chip${t.id === trip.id ? " on" : ""}" data-lg-trip="${esc(t.id)}">${esc(t.name)}</button>`).join("")}</div>` : ""}
       <section class="lg-head">
         <div class="lg-top"><b>${esc(trip.name)}</b><em>${esc(meta ? L(meta.name) : trip.slug || "")}${days ? ` · ${ko ? days - 1 + "박 " + days + "일" : days + " days"}` : ""}${trip.start ? ` · ${mmdd(trip.start)}${trip.end ? "–" + mmdd(trip.end) : ""}` : ""}</em></div>
         <div class="lg-figs">
@@ -10712,6 +10721,7 @@
         <button type="button" class="btn-ghost" id="lgNew">${ko ? "새 여행" : "New trip"}</button>
       </section>
       <p class="cmp-note">${ko ? "모든 기록은 이 기기의 브라우저에만 저장됩니다. 로그인·서버 전송 없음." : "Every entry stays in this browser. No sign-in, no upload."}</p>`;
+    box.querySelectorAll("[data-lg-trip]").forEach(b => b.onclick = () => { lgSetCurrent(b.dataset.lgTrip); renderLedger(); });
     const add = $("#lgAdd"); if (add) add.onclick = () => openLedgerQuick({ slug: trip.slug, cur: trip.cur });
     const set = $("#lgSettle"); if (set) set.onclick = () => openSettle(trip);
     const csv = $("#lgCsv"); if (csv) csv.onclick = () => lgExportCSV(trip);
@@ -10771,76 +10781,99 @@
     const t = lgTotals(trip);
     const pace = lgPace(trip, t);
     const meta = (state.list || []).find(c => c.slug === trip.slug);
-    const W = 1080, H = 1920;
+    const W = 1080, H = 1920, PAD = 88;
     const c = document.createElement("canvas"); c.width = W; c.height = H;
     const x = c.getContext("2d");
-    x.fillStyle = "#0c0f14"; x.fillRect(0, 0, W, H);
+    const INK = "#0d1014", LINE = "rgba(255,255,255,.16)";
+    x.fillStyle = INK; x.fillRect(0, 0, W, H);
+    // photo band on top, fading into the panel — the numbers below stay legible
+    const bandH = 720;
     const img = meta ? await loadImg(meta.im) : null;
-    if (img) { coverDraw(x, img, W, H); x.fillStyle = "rgba(8,11,16,0.74)"; x.fillRect(0, 0, W, H); }
-    const pad = 84;
+    if (img) {
+      x.save();
+      x.beginPath(); x.rect(0, 0, W, bandH); x.clip();
+      coverDraw(x, img, W, bandH);
+      x.restore();
+      const g = x.createLinearGradient(0, bandH * 0.35, 0, bandH);
+      g.addColorStop(0, "rgba(13,16,20,0.30)");
+      g.addColorStop(0.72, "rgba(13,16,20,0.86)");
+      g.addColorStop(1, INK);
+      x.fillStyle = g; x.fillRect(0, 0, W, bandH);
+    }
     x.textAlign = "left";
-    x.fillStyle = "#ffffff";
-    x.font = "700 40px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
-    x.fillText(ko ? "여행 결산" : "TRIP SUMMARY", pad, 220);
     x.fillStyle = "rgba(255,255,255,.62)";
-    x.font = "500 30px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
-    x.fillText(String(trip.name || "").slice(0, 26), pad, 274);
+    x.font = "700 26px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
+    x.fillText(ko ? "여행 결산" : "TRIP SUMMARY", PAD, 132);
+    x.fillStyle = "#ffffff";
+    x.font = "800 54px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
+    x.fillText(String(trip.name || "").slice(0, 22), PAD, 206);
     const span = trip.start ? `${mmdd(trip.start)}${trip.end ? "–" + mmdd(trip.end) : ""}` : "";
     const days = trip.start && trip.end ? spanDays(trip.start, trip.end) : 0;
-    x.fillText([span, days ? (ko ? `${days - 1}박 ${days}일` : `${days} days`) : "", meta ? L(meta.name) : ""].filter(Boolean).join(" · "), pad, 322);
-    // total
-    x.fillStyle = "#ffffff";
-    x.font = "800 96px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
-    x.fillText(homeExact(t.spent).replace(/^약\s*/, ""), pad, 470);
-    x.fillStyle = "rgba(255,255,255,.62)";
+    x.fillStyle = "rgba(255,255,255,.66)";
     x.font = "500 28px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
-    x.fillText(`${ko ? "총지출" : "total"} · ${t.n}${ko ? "건" : " entries"}${days ? ` · ${ko ? "하루 평균" : "per day"} ${homeExact(t.spent / days)}` : ""}`, pad, 520);
+    x.fillText([span, days ? (ko ? `${days - 1}박 ${days}일` : `${days} days`) : "", meta ? L(meta.name) : ""].filter(Boolean).join(" · "), PAD, 252);
+    // the one big number
+    x.fillStyle = "#ffffff";
+    x.font = "800 104px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
+    x.fillText(homeExact(t.spent), PAD, 430);
+    x.fillStyle = "rgba(255,255,255,.66)";
+    x.font = "500 28px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
+    x.fillText(`${ko ? "총지출" : "total"} · ${t.n}${ko ? "건" : " entries"}${days ? ` · ${ko ? "하루 평균" : "per day"} ${homeExact(t.spent / days)}` : ""}`, PAD, 486);
     if (pace.budget > 0) {
-      const diff = trip.budget ? Math.round((t.spent - trip.budget) / trip.budget * 100) : 0;
-      x.fillText(`${ko ? "계획" : "plan"} ${homeExact(trip.budget)} · ${diff >= 0 ? "+" : ""}${diff}%`, pad, 566);
+      const diff = Math.round((t.spent - pace.budget) / (pace.budget || 1) * 100);
+      x.fillStyle = diff > 0 ? "#F0785A" : "rgba(255,255,255,.66)";
+      x.font = "600 28px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
+      x.fillText(`${ko ? "계획" : "plan"} ${homeExact(trip.budget)} · ${diff >= 0 ? "+" : ""}${diff}%`, PAD, 540);
     }
-    // category bars
-    let y = 680;
-    x.font = "600 28px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
+    // the split by category, as bars with the amount on the line below
     const byCat = {};
     t.list.forEach(e => { byCat[e.cat] = (byCat[e.cat] || 0) + lgCost(e); });
-    const cats = Object.keys(byCat).sort((a, b) => byCat[b] - byCat[a]).slice(0, 6);
-    x.fillStyle = "rgba(255,255,255,.55)";
-    x.fillText(ko ? "항목 비중" : "Where it went", pad, y - 42);
+    const cats = Object.keys(byCat).sort((a, b) => byCat[b] - byCat[a]).slice(0, 5);
+    let y = 690;
+    x.fillStyle = "rgba(255,255,255,.5)";
+    x.font = "700 24px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
+    x.fillText(ko ? "항목 비중" : "WHERE IT WENT", PAD, y);
+    y += 42;
     cats.forEach(k => {
       const share = t.spent > 0 ? byCat[k] / t.spent : 0;
-      x.fillStyle = "rgba(255,255,255,.14)";
-      canvasRound(x, pad, y, W - pad * 2, 18, 9); x.fill();
+      x.fillStyle = "rgba(255,255,255,.13)";
+      canvasRound(x, PAD, y, W - PAD * 2, 14, 7); x.fill();
       x.fillStyle = "#F5A25D";
-      canvasRound(x, pad, y, Math.max(18, (W - pad * 2) * share), 18, 9); x.fill();
+      canvasRound(x, PAD, y, Math.max(14, (W - PAD * 2) * share), 14, 7); x.fill();
       x.fillStyle = "#ffffff";
       x.font = "600 27px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
-      x.fillText(`${lgCatLabel(k)}  ${Math.round(share * 100)}%`, pad, y + 60);
-      x.font = "500 25px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
-      x.fillStyle = "rgba(255,255,255,.7)";
+      x.fillText(lgCatLabel(k), PAD, y + 58);
       x.textAlign = "right";
-      x.fillText(homeExact(byCat[k]), W - pad, y + 60);
+      x.fillStyle = "rgba(255,255,255,.78)";
+      x.font = "700 27px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
+      x.fillText(`${Math.round(share * 100)}%  ${homeExact(byCat[k])}`, W - PAD, y + 58);
       x.textAlign = "left";
-      y += 118;
+      y += 104;
     });
+    // the traveller's own line, inside a rule
     if (memo) {
-      y += 20;
-      x.fillStyle = "rgba(255,255,255,.9)";
-      x.font = "500 34px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
-      const words = String(memo).slice(0, 90);
-      const lines = [];
+      y += 24;
+      x.strokeStyle = LINE; x.lineWidth = 2;
+      x.beginPath(); x.moveTo(PAD, y); x.lineTo(W - PAD, y); x.stroke();
+      y += 62;
+      x.fillStyle = "rgba(255,255,255,.92)";
+      x.font = "500 36px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
       let line = "";
-      words.split("").forEach(ch => {
-        if (x.measureText(line + ch).width > W - pad * 2) { lines.push(line); line = ch; } else line += ch;
+      const lines = [];
+      String(memo).slice(0, 90).split("").forEach(ch => {
+        if (x.measureText(line + ch).width > W - PAD * 2 - 40) { lines.push(line); line = ch; } else line += ch;
       });
       lines.push(line);
-      lines.slice(0, 3).forEach((ln, i) => x.fillText(`“${i === 0 ? "" : ""}${ln}”`, pad, y + i * 48));
+      lines.slice(0, 3).forEach((ln, i) => x.fillText(i === 0 ? `“${ln}` : ln, PAD, y + i * 50));
+      const last = Math.min(3, lines.length) - 1;
+      x.fillText(`${lines[last]}”`, PAD, y + last * 50 + 52);
     }
-    x.fillStyle = "rgba(255,255,255,.5)";
-    x.font = "500 24px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
-    x.fillText("LocalVible · worldlifepedia.github.io/Scamcheck", pad, H - 80);
+    x.fillStyle = "rgba(255,255,255,.42)";
+    x.font = "500 22px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
+    x.fillText("LocalVible · worldlifepedia.github.io/Scamcheck", PAD, H - 92);
     return c;
   }
+
   function openSettle(trip) {
     const ko = state.lang === "ko";
     const t = lgTotals(trip);
@@ -11114,6 +11147,13 @@
     const h = homeC();
     const hb = (v9HomeEntry() || {}).bench;
     const cb = v && v.bench;
+    // A fixed basket is the only honest cross-city yardstick: meal medians in this
+    // data are a street bowl in Bangkok and a restaurant plate in Seoul, so a meal
+    // ratio read as "feels like 12x". The Big Mac index is the same item everywhere.
+    const homeCity = (state.list || []).find(x => x.country && x.country[1] === h.name[1]);
+    const hv = homeCity ? v9City(homeCity.slug) : null;
+    const hBm = hv && hv.bigmac ? Number(hv.bigmac.local) : 0;
+    const cBm = v && v.bigmac ? Number(v.bigmac.local) : 0;
     const paint = () => {
       state.fxAmt = amt.value;
       const raw = numVal(amt.value);
@@ -11122,13 +11162,19 @@
       set("fxHome", a ? homeLabel(conv(a, meta.cur, h.cur)) : "—");
       set("fxSpend", a ? homeExact(spendValue(a, meta.cur)) : "—");
       set("fxSpendNote", a ? (ko ? `수수료 ${feeLbl()} 더한 값` : `+ ${feeLbl()} fee`) : (ko ? "수수료 포함" : "fee included"));
-      if (a && hb && cb && hb.meal_local > 0 && cb.meal_local > 0) {
-        const feel = conv(a, meta.cur, h.cur) * (hb.meal_local / cb.meal_local);
-        set("fxFeel", homeLabel(feel));
-        set("fxFeelNote", ko ? "내 동네 밥값 기준" : "at home meal prices");
+      const homeVal = conv(a, meta.cur, h.cur);
+      if (a && homeCity && homeCity.slug === meta.slug) {
+        set("fxFeel", homeLabel(homeVal));
+        set("fxFeelNote", ko ? "같은 도시예요" : "same city");
+      } else if (a && hBm > 0 && cBm > 0) {
+        set("fxFeel", homeLabel(homeVal * (hBm / cBm)));
+        set("fxFeelNote", ko ? "빅맥값 기준 · 내 동네 물가로" : "at home Big Mac prices");
+      } else if (a && hb && cb && hb.meal_local > 0 && cb.meal_local > 0) {
+        set("fxFeel", homeLabel(homeVal * (hb.meal_local / cb.meal_local)));
+        set("fxFeelNote", ko ? "밥값 기준 · 내 동네 물가로" : "at home meal prices");
       } else {
-        set("fxFeel", "—");
-        set("fxFeelNote", "");
+        set("fxFeel", a ? homeLabel(homeVal) : "—");
+        set("fxFeelNote", a ? (ko ? "환율 그대로" : "at the rate") : "");
       }
       const buys = [];
       if (a && cb) {
@@ -11203,14 +11249,18 @@
     const transitRows = items.filter(i => /지하철|버스|메트로|기차|전철|metro|subway|bus|train|rail/i.test(i.n[0] + " " + (i.n[1] || ""))).length;
     const move = clamp(4.4 - Math.min(2.6, airs * 0.55 + transitRows / 26));
     const cashTxt = (((pack && pack.guide && pack.guide.cash) || []).join(" "));
-    const pay = clamp(2.6 + (/현금만|현금 위주|현금이|cash only|only cash/i.test(cashTxt) ? 1.4 : 0)
-      - (/어디서나 카드|카드 .*가능|cards everywhere|card is fine|카드 결제가/i.test(cashTxt) ? 0.8 : 0));
+    const cashOnly = /현금만|현금 위주|현금이|cash only|only cash/i.test(cashTxt);
+    const cardOk = /어디서나 카드|카드 .*가능|cards everywhere|card is fine|카드 결제가/i.test(cashTxt);
+    const pay = clamp(2.6 + (cashOnly ? 1.4 : 0) - (cardOk ? 0.8 : 0));
     const lvl = { "매우 양호": 1, "안전": 1.5, "양호": 2, "보통": 3.5, "주의": 4.5 }[meta.level] || 3;
+    const payWhy = cashOnly ? (ko ? "현금 위주 — 잔돈·ATM 준비" : "mostly cash — carry small notes")
+      : cardOk ? (ko ? "카드·QR이 넓게 통해요" : "cards and QR work widely")
+        : (ko ? "현금·카드 섞임 — 소액 현금" : "cash and card mixed — carry some cash");
     return [
       { k: "haggle", l: ko ? "흥정" : "Haggling", v: haggle, why: ko ? `품목 ${Math.round(ngShare * 100)}%가 흥정·현지가 협상 대상` : `${Math.round(ngShare * 100)}% of rows are open to a local price` },
-      { k: "lang", l: ko ? "말 통하기" : "Language", v: lang, why: ko ? "관광지 영어 의사소통 감각(낮을수록 쉬움)" : "How far English goes in tourist areas (lower is easier)" },
+      { k: "lang", l: ko ? "말" : "Language", v: lang, why: ko ? "관광지에서 영어가 통하는 정도(높을수록 어려움)" : "How far English goes in tourist areas (higher is harder)" },
       { k: "move", l: ko ? "이동" : "Getting around", v: move, why: ko ? `공항 이동 ${airs}가지 · 대중교통 품목 ${transitRows}개` : `${airs} airport options · ${transitRows} transit rows` },
-      { k: "pay", l: ko ? "결제" : "Paying", v: pay, why: cashTxt ? clip(cashTxt, 46) : (ko ? "결제 안내 없음" : "no payment note") },
+      { k: "pay", l: ko ? "결제" : "Paying", v: pay, why: cashTxt ? payWhy : (ko ? "결제 안내 없음" : "no payment note") },
       { k: "safety", l: ko ? "안전" : "Safety", v: clamp(lvl), why: ko ? `안전 등급: ${meta.level || "—"}` : `safety level: ${meta.level || "—"}` },
     ];
   }
@@ -11222,7 +11272,7 @@
         : avg <= 3.4 ? (ko ? "조금 준비가 필요해요" : "a little preparation helps")
           : (ko ? "준비를 넉넉히 하세요" : "come prepared");
     return `<section class="hub-dist">
-        <div class="hs-head"><h2>${ko ? "여행 난이도 5축" : "Trip difficulty, five axes"}</h2><span>${ko ? "1 쉬움 ~ 5 어려움" : "1 easy – 5 hard"}</span></div>
+        <div class="hs-head"><h2>${ko ? "여행 난이도 5축" : "Trip difficulty, five axes"}</h2><span>${ko ? "막대가 길수록 어려움" : "longer bar = harder"}</span></div>
         <p class="hd-lead"><b>${esc(word)}</b> ${ko ? `· 다섯 축 평균 ${avg.toFixed(1)}` : `· average ${avg.toFixed(1)}`}</p>
         <div class="hd-axes">${axes.map(a => `<div class="hd-axis">
           <span class="hda-l">${esc(a.l)}</span>
@@ -11251,25 +11301,33 @@
     const city = data && data.cities && data.cities[meta.slug];
     if (!city) return;
     if (!box.isConnected || state.city !== meta.slug) return;
-    const bench = city.bench || {};
-    const rows = Object.keys(city.areas).map(id => Object.assign({ id }, city.areas[id]))
-      .sort((a, b) => ((a.meal[0] + a.meal[1]) / 2) - ((b.meal[0] + b.meal[1]) / 2));
+    const base = Number(city.meal_base) || 0;
+    const rows = Object.keys(city.areas).map(id => Object.assign({ id }, city.areas[id]));
+    const hasMeal = rows.filter(r => r.meal);
+    if (hasMeal.length < 2) return;
     const midOf = (r) => (r.meal[0] + r.meal[1]) / 2;
-    const base = bench.meal_local || 1;
+    rows.sort((a, b) => (a.meal ? midOf(a) : 1e12) - (b.meal ? midOf(b) : 1e12));
     const rngTxt = (r) => `${esc(meta.sym)}${esc(shortNum(r[0], meta.cur))}–${esc(shortNum(r[1], meta.cur))}`;
     box.innerHTML = `<section class="hub-areap">
-        <div class="hs-head"><h2>${ko ? "동네 물가 한눈에" : "Prices by district"}</h2><span>${ko ? "한 끼 기준 · 편집 추정" : "by a local meal · estimate"}</span></div>
-        <div class="hap-head"><span>${ko ? "동네" : "District"}</span><b>${ko ? "한 끼" : "Meal"}</b><b>${ko ? "커피" : "Coffee"}</b><em>${ko ? "도시 중위" : "vs. city"}</em></div>
+        <div class="hs-head"><h2>${ko ? "동네 물가 한눈에" : "Prices by district"}</h2><span>${ko ? "맛집 표본 · 한 끼" : "listed food spots"}</span></div>
+        <div class="hap-head"><span>${ko ? "동네" : "District"}</span><b>${ko ? "한 끼" : "Meal"}</b><b>${ko ? "커피(추정)" : "Coffee (est.)"}</b><em>${ko ? "도시 표본 대비" : "vs. city"}</em></div>
         ${rows.map(r => {
-      const d = Math.round((midOf(r) / base - 1) * 100);
+      if (!r.meal) {
+        return `<div class="hap-row static empty">
+            <span class="hap-n"><b>${esc(L(r.n))}</b><em>${esc(L(r.char))}</em></span>
+            <b class="hap-none">${ko ? "—" : "—"}</b>
+            <b>${rngTxt(r.coffee)}</b>
+            <em class="mid">${ko ? "표본 없음" : "no sample"}</em></div>`;
+      }
+      const d = base > 0 ? Math.round((midOf(r) / base - 1) * 100) : 0;
       const tone = d >= 8 ? "bad" : d <= -8 ? "good" : "mid";
       return `<button type="button" class="hap-row" data-hap="${esc(r.id)}">
-            <span class="hap-n"><b>${esc(L(r.n))}</b><em>${esc(L(r.char))}</em></span>
+            <span class="hap-n"><b>${esc(L(r.n))}</b><em>${esc(L(r.char))} · ${ko ? `맛집 ${r.meal_n}곳` : `${r.meal_n} spots`}</em></span>
             <b>${rngTxt(r.meal)}</b>
-            <b>${rngTxt([r.coffee[0], r.coffee[1]])}</b>
+            <b>${rngTxt(r.coffee)}</b>
             <em class="${tone}">${d > 0 ? "▲" : d < 0 ? "▼" : "＝"}${Math.abs(d)}%</em></button>`;
     }).join("")}
-        <p class="hle-note">${ko ? "한 끼는 동네 맛집 스팟 표본 중위, 커피·생수는 도시 중위 × 동네 성격 계수 추정입니다. 같은 동네에서도 가게마다 다릅니다." : "Meals are the median of the district's listed food spots; coffee and water are the city median times a district character coefficient. Shops differ within a district."}</p>
+        <p class="hle-note">${ko ? "한 끼는 그 동네 맛집 스팟의 공개 가격 표본 중위이고, 비교는 같은 방식으로 계산한 도시 맛집 표본 중위입니다. 커피는 도시 중위 × 동네 성격 계수 추정. 맛집 표본이 2곳 미만인 동네는 값을 만들지 않습니다." : "A meal is the median of that district's listed food spots, compared with the city median of the same kind. Coffee is the city median times a district coefficient; districts with fewer than two food spots get no meal figure."}</p>
       </section>`;
     box.hidden = false;
     box.querySelectorAll("[data-hap]").forEach(b => b.onclick = () => go("#/c/" + meta.slug + "/hood/" + b.dataset.hap));
@@ -11281,29 +11339,35 @@
     const a = city && city.areas && city.areas[areaId];
     if (!a) return;
     if (!box.isConnected || state.city !== meta.slug || state.view !== "hood") return;
-    const bench = city.bench || {};
+    const base = Number(city.meal_base) || 0;
+    const rngTxt = (r) => `${esc(meta.sym)}${esc(shortNum(r[0], meta.cur))}–${esc(shortNum(r[1], meta.cur))}`;
     const rel = (v, b) => {
       if (!(b > 0)) return "";
       const d = Math.round((v / b - 1) * 100);
       return `<em class="${d >= 8 ? "bad" : d <= -8 ? "good" : "mid"}">${d > 0 ? "▲" : d < 0 ? "▼" : "＝"}${Math.abs(d)}%</em>`;
     };
     const midOf = (r) => (r[0] + r[1]) / 2;
-    const row = (label, r, b) => `<div class="hap-row static">
-        <span class="hap-n"><b>${esc(label)}</b></span>
-        <b>${esc(meta.sym)}${esc(shortNum(r[0], meta.cur))}–${esc(shortNum(r[1], meta.cur))}</b>
-        <em>${rel(midOf(r), b)}</em></div>`;
     box.innerHTML = `<section class="hd-sec hood-price">
         <div class="secthead"><h2>${ko ? "이 동네 시세" : "What things cost here"}</h2><span>${esc(L(a.char))}</span></div>
         <div class="hap-table">
-          ${row(ko ? "한 끼" : "A meal", a.meal, bench.meal_local || 0)}
-          ${row(ko ? "커피" : "Coffee", a.coffee, bench.coffee)}
-          ${row(ko ? "생수 500ml" : "Water 500ml", a.water, bench.water)}
+          ${a.meal ? `<div class="hap-row static">
+            <span class="hap-n"><b>${ko ? "한 끼" : "A meal"}</b><em>${ko ? `맛집 ${a.meal_n}곳 표본` : `${a.meal_n} food spots`}</em></span>
+            <b>${rngTxt(a.meal)}</b>${rel(midOf(a.meal), base)}</div>`
+        : `<div class="hap-row static empty">
+            <span class="hap-n"><b>${ko ? "한 끼" : "A meal"}</b><em>${ko ? "맛집 가격 표본이 아직 없어요" : "no listed food spots yet"}</em></span>
+            <b class="hap-none">—</b><em class="mid"></em></div>`}
+          <div class="hap-row static">
+            <span class="hap-n"><b>${ko ? "커피" : "Coffee"}</b><em>${ko ? "추정" : "estimate"}</em></span>
+            <b>${rngTxt(a.coffee)}</b><em class="mid"></em></div>
+          <div class="hap-row static">
+            <span class="hap-n"><b>${ko ? "생수 500ml" : "Water 500ml"}</b><em>${ko ? "추정" : "estimate"}</em></span>
+            <b>${rngTxt(a.water)}</b><em class="mid"></em></div>
         </div>
         <p class="hle-note">${ko
-        ? (a.meal_src === "spots" ? `한 끼는 이 동네 맛집 ${a.meal_n}곳의 공개 가격 표본 중위. ` : "한 끼는 도시 중위값에서 계산한 추정. ")
-        + "커피·생수는 도시 중위 × 동네 성격 계수(관광지 1.2 · 번화가 1.1 · 로컬 0.9) 추정입니다."
-        : (a.meal_src === "spots" ? `Meal from ${a.meal_n} listed food spots in this district. ` : "Meal estimated from the city median. ")
-        + "Coffee and water are the city median times the district coefficient."}</p>
+        ? (a.meal ? `한 끼는 이 동네 맛집 ${a.meal_n}곳의 공개 가격 표본 중위를 도시 맛집 표본 중위와 비교한 값. ` : "이 동네는 맛집 가격 표본이 2곳 미만이라 한 끼 값을 만들지 않았습니다. ")
+        + "커피·생수는 도시 중위 × 동네 성격 계수 추정이며, 같은 동네에서도 가게마다 다릅니다."
+        : (a.meal ? `Meal from ${a.meal_n} listed food spots here, against the city's food-spot median. ` : "Fewer than two food spots here, so no meal figure. ")
+        + "Coffee and water are estimates; shops differ within a district."}</p>
       </section>`;
     box.hidden = false;
   }

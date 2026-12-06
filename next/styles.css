@@ -4455,3 +4455,8 @@ html[data-theme="dark"] .fx-buys,html[data-theme="dark"] .lgq-item,html[data-the
   .plan-card,.plan-out,.lg-head{max-width:760px}
   .lg-figs{grid-template-columns:repeat(4,1fr)}
 }
+.lg-switch{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:0 0 8px}
+.lg-switch::-webkit-scrollbar{display:none}
+.lg-switch .chip{min-height:34px;font-size:12px}
+.hap-none{color:var(--muted);font-weight:700}
+.hap-row.empty{opacity:.72}
