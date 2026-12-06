@@ -923,7 +923,7 @@ def page_shell(lang, title, desc, rel, canonical, body, jsonld="", hreflang=None
 <link rel="stylesheet" href="{rel}styles.css">
 {jsonld}
 </head><body class="doc-body">
-<header class="doc-top"><a class="doc-brand" href="{rel}{lang}/">{esc('로컬바이블' if lang=='ko' else 'LocalVible')}</a>
+<header class="doc-top"><a class="doc-brand" href="{rel}{lang}/">{esc('LocalVible' if lang=='ko' else 'LocalVible')}</a>
 <nav class="doc-nav"><a href="{rel}{lang}/">{"도시" if lang=='ko' else "Cities"}</a><a href="{rel}{lang}/methodology/">{"기준" if lang=='ko' else "Method"}</a><a href="{rel}{lang}/about/">{"소개" if lang=='ko' else "About"}</a><a href="{rel}contact.html">{"문의" if lang=='ko' else "Contact"}</a><a class="doc-lang" href="{rel}{'en' if lang=='ko' else 'ko'}/">{"EN" if lang=='ko' else "Korean"}</a></nav></header>
 {body}
 <footer class="doc-foot"><p>{footer_aff}</p>
@@ -1435,9 +1435,9 @@ def lang_index(cities, lang):
 
 INFO = {
  "about": {
-   "ko": ("소개", "로컬바이블은 여행지에서 불린 값이 정상인지 3초 안에 판정하는 도구입니다.", [
+   "ko": ("소개", "LocalVible은 여행지에서 불린 값이 정상인지 3초 안에 판정하는 도구입니다.", [
      ("무엇을 하는가", "도시를 고르면 택시 구간, 과일·길거리 음식, 식당·카페, 기념품, 입장권·마사지까지 2026년 시세를 정상 범위와 바가지 기준으로 보여줍니다. 숫자를 넣으면 🟢 정가 / 🟡 흥정 / 🔴 바가지로 판정하고, 필요하면 현지어 문장을 크게 띄워 보여줄 수 있습니다."),
-     ("왜 만들었나", "여행 정보는 넘치는데, 정작 공항 택시를 타기 직전이나 야시장에서 값을 부를 때 쓸 판단은 없습니다. 로컬바이블은 그 순간에 필요한 숫자와 문장만 남깁니다."),
+     ("왜 만들었나", "여행 정보는 넘치는데, 정작 공항 택시를 타기 직전이나 야시장에서 값을 부를 때 쓸 판단은 없습니다. LocalVible은 그 순간에 필요한 숫자와 문장만 남깁니다."),
      ("어떻게 쓰나", "지도에서 도시를 누르고 품목을 누른 뒤, 상인이 부른 값을 입력하세요. 오프라인에서도 최근 본 도시는 열립니다."),
      ("연락", "worldlifepedia@gmail.com")]),
    "en": ("About", "LocalVible tells you in three seconds whether the price you were quoted is normal.", [
@@ -1446,7 +1446,7 @@ INFO = {
      ("How to use", "Open the map, tap a city, tap an item, type the quoted price. Cities you opened stay available offline."),
      ("Contact", "worldlifepedia@gmail.com")])},
  "privacy": {
-   "ko": ("개인정보처리방침", "로컬바이블의 개인정보 처리 방침.", [
+   "ko": ("개인정보처리방침", "LocalVible의 개인정보 처리 방침.", [
      ("수집하는 정보", "가격 제보·설정(언어·통화·최근 도시·여행 날짜)·동네 도장·영수증 기록은 이용자 브라우저(localStorage)에만 저장됩니다. 서버로 전송하지 않으며 이름·전화번호·이메일을 받지 않습니다."),
      ("외부 요청", "환율 표시를 위해 open.er-api.com, 여행 날짜의 날씨 예보를 위해 api.open-meteo.com에 익명 요청을 보냅니다. 지도는 OpenStreetMap·Esri 타일을 씁니다. 이름·계정 정보는 전송하지 않습니다."),
      ("쿠키·광고", "이 사이트는 Google AdSense 광고를 게재할 수 있고, Google을 포함한 제3자 광고 사업자는 쿠키로 광고를 표시할 수 있습니다. 맞춤 광고는 adssettings.google.com, 제3자 쿠키는 aboutads.info/choices에서 거부할 수 있습니다. 자세한 내용은 개인정보처리방침(privacy.html) 5장에 있습니다."),
@@ -1475,7 +1475,7 @@ INFO = {
      ("Limits", "Prices move with FX, inflation and season. A verdict is a bargaining reference, not a legal ruling. In an emergency contact local police or your embassy.")])},
  "affiliate": {
    "ko": ("제휴 고지", "제휴 링크와 수익에 관한 고지.", [
-     ("아마존", "로컬바이블은 Amazon Associates 프로그램의 참여자이며, 자격을 갖춘 구매에서 수수료를 받습니다. 링크에는 rel=\"sponsored\"가 붙습니다."),
+     ("아마존", "LocalVible은 Amazon Associates 프로그램의 참여자이며, 자격을 갖춘 구매에서 수수료를 받습니다. 링크에는 rel=\"sponsored\"가 붙습니다."),
      ("쿠팡", "쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 한국 사용자에게는 쿠팡 상품 링크가 표시됩니다."),
      ("독립성", "제휴 수수료는 가격 데이터와 판정에 영향을 주지 않습니다. 광고·제휴 업체의 가격을 정상가로 올리지 않습니다."),
      ("광고", "공항 호객·비공식 업체 광고는 받지 않습니다.")]),

@@ -1,4 +1,4 @@
-/* LocalVible (로컬바이블) — photo-first travel price checker
+/* LocalVible — photo-first travel price checker
    Flow: search / region / city card (photo + 3 labelled prices) → city hero + practical guide
    → sticky search + category tabs (真 filter) → item sheet with instant verdict + local phrase. */
 (function () {
@@ -7,7 +7,7 @@
   // One version string for every place the app shows its own version. It used to
   // drift (settings said v8.2, my trip said v9), so the settings sheet and the trip
   // summary now read this one constant.
-  const VER = "11.7";
+  const VER = "11.8";
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -29,7 +29,7 @@
       heroTitle: "이 가격, 내도 되나?",
       heroSub: "53개 도시 현지 시세 · 지금 현지인은 뭐 할까",
       facts: (n, c) => `${c}개 도시 · ${n.toLocaleString("ko-KR")}개 품목`,
-      searchPh: "품목·스팟·LocalVibe 검색",
+      searchPh: "도시·음식·택시·스팟 검색",
       pickTitle: "어디로 가세요?",
       pickSub: "도시를 고르면 공항 교통·한 끼·빅맥 시세부터 보여드립니다",
       qbSearch: "검색", qbCard: "카드 결제", qbOffline: "오프라인", qbGuide: "가이드", qbScam: "스캠",
@@ -96,7 +96,15 @@
       searchIn: "이 도시에서 검색 (예: 망고)",
       fair: "정상", negotiable: "깎으면 OK", rip: "바가지",
       negoBand: "흥정·조건 확인",
-      judgeCond: "정상 범위는 거리·차량·1인분·톨비 등 조건에 따라 달라집니다. 같은 조건인지 먼저 확인하세요.",
+      judgeCond: "정상 범위는 조건에 따라 달라집니다. 같은 조건인지 먼저 확인하세요.",
+      judgeCondBy: {
+        taxi: "정상 범위는 거리·차량·톨비·시간대에 따라 달라집니다. 같은 구간·같은 조건인지 먼저 확인하세요.",
+        dining: "정상 범위는 1인분 양·노점/식당 여부·곁들임에 따라 달라집니다. 같은 메뉴·같은 양인지 먼저 확인하세요.",
+        gift: "정상 범위는 재질·크기·파는 곳(시장/상점)에 따라 달라집니다. 같은 물건인지 먼저 확인하세요.",
+        ticket: "정상 범위는 성인/아동·시간대·공식/리셀 여부에 따라 달라집니다. 공식 가격인지 확인하세요.",
+        fruit: "정상 범위는 중량·계절·포장 단위에 따라 달라집니다. 1kg·1개 기준인지 확인하세요.",
+        mart: "정상 범위는 용량·포장 단위·매장 종류에 따라 달라집니다. 같은 용량인지 확인하세요.",
+      },
       fairTop: "정상 상한", caution: "흥정 시작", ripShort: "바가지",
       pricePh: "부른 값", verdictIdle: "부른 값을 넣으면 바로 판정해요",
       payFair: "그대로 내도 됩니다", payNego: "정상 상한까지 깎아보세요", payRip: "이 값이면 사지 마세요",
@@ -153,7 +161,7 @@
       guideNote: "2026년 12월 확인 기준입니다. 규정·요금은 바뀔 수 있으니 출발 전 공식 사이트에서 한 번 더 확인하세요.",
       guideEmpty: "이 갈래에 올린 내용이 아직 없습니다. 위의 다른 갈래를 보세요.",
       fixedBadge: "정찰제 · 게시 가격", fixedNote: "부르는 값이 아니라 게시된 가격입니다. 기준일과 단위를 확인하고, 아래 팁과 문장을 보세요.",
-      showTitle: "현장 쇼카드", showSub: "주문·가격·응급 쇼카드",
+      showTitle: "현장 쇼카드", showSub: "주문·요청·응급 쇼카드",
       showTabOrder: "주문·요청", showTabHelp: "응급·연락", showJump: "현장 쇼카드 · 주문·응급",
       showGroupOrder: "식당·주문", showGroupAsk: "가격·택시·안내",
       orderHint: "카드를 누르면 한 문장씩 크게 열립니다",
@@ -173,7 +181,7 @@
       heroTitle: "Are you getting ripped off?",
       heroSub: "Taxis, street food, markets — check real local prices in 3 sec.",
       facts: (n, c) => `${c} cities · ${n.toLocaleString("en-US")} items`,
-      searchPh: "Search food, spots, LocalVibe",
+      searchPh: "Search city, food, taxi, spots",
       pickTitle: "Where to?",
       pickSub: "Pick a city to see airport transfer, one meal and Big Mac prices first",
       qbSearch: "Search", qbCard: "Card", qbOffline: "Offline", qbGuide: "Guide", qbScam: "Scams",
@@ -222,7 +230,15 @@
       searchIn: "Search in this city (e.g. mango)",
       fair: "Fair", negotiable: "Bargain", rip: "Overcharged",
       negoBand: "Haggle / check terms",
-      judgeCond: "The fair range depends on conditions — distance, vehicle, one portion, tolls. Check that the quote is for the same thing.",
+      judgeCond: "The fair range depends on conditions. Check that the quote is for the same thing.",
+      judgeCondBy: {
+        taxi: "The fair range depends on distance, vehicle, tolls and time of day. Check it is the same route and conditions.",
+        dining: "The fair range depends on portion size, stall vs restaurant, and sides. Check it is the same dish and size.",
+        gift: "The fair range depends on material, size and where it is sold (market or shop). Check it is the same item.",
+        ticket: "The fair range depends on adult/child, time slot and official vs resold tickets. Check it is the official price.",
+        fruit: "The fair range depends on weight, season and pack size. Check it is per kilo or per piece.",
+        mart: "The fair range depends on volume, pack size and store type. Check it is the same size.",
+      },
       fairTop: "Fair top", caution: "Bargain line", ripShort: "Overcharged",
       pricePh: "Quoted price", verdictIdle: "Type a price to judge it",
       payFair: "Pay it — this is normal", payNego: "Counter down to the fair top", payRip: "Don’t pay this price",
@@ -278,7 +294,7 @@
       guideNote: "Checked December 2026. Rules and fares change — confirm on the official site before you fly.",
       guideEmpty: "Nothing filed under this heading yet — see the other one above.",
       fixedBadge: "Fixed price · as posted", fixedNote: "A posted price, not a quote. Check the unit and the date; use the tip and phrase below.",
-      showTitle: "Show cards", showSub: "Ordering, prices, help",
+      showTitle: "Show cards", showSub: "Ordering, asking, help",
       showTabOrder: "Order & ask", showTabHelp: "Help & contacts", showJump: "Show cards · order & help",
       showGroupOrder: "Restaurant & ordering", showGroupAsk: "Price, taxi, asking",
       orderHint: "Tap a card to open one line full screen",
@@ -444,7 +460,10 @@
     return A === B ? pre[0] + f(A) + pre[1] : pre[0] + f(A) + "–" + f(B) + pre[1];
   }
   function homeAmt(amt, cur) { return homeAmtRange(amt, amt, cur); }
-  function homeRange(it, cur) { return homeAmtRange(it.f[0], it.f[1], cur); }
+  // One formatter for every range on screen: the item list, the hood row and the
+  // judge sheet used to round/abbreviate differently (2,400 vs 2,300; 3.1만원 vs
+  // 31,000원), so the same baht range read differently on two screens.
+  function homeRange(it, cur) { return homeRangeShort(it, cur); }
   // v8.3: the row's second price line. "약 149,000–197,000원" ate half the price
   // column on a 375px screen; from 10,000원 it reads as "약 14.9만–19.7만원".
   function homeRangeShort(it, cur) {
@@ -491,6 +510,7 @@
         else if (state.view === "trip") renderTrip();
         else if (state.view === "home") { paintHomeLocal(); paintHomeVibe(); }
         else if (state.view === "prices" && state.city && state.packs[state.city]) renderPrices(state.packs[state.city]);
+        else if (state.view === "hood" && state.city && state.hoodArea && state.packs[state.city]) { const m = state.list.find(c => c.slug === state.city); if (m) renderHood(m, state.packs[state.city], state.hoodArea); }
         else if (state.view === "hub" && state.city) { const m = state.list.find(c => c.slug === state.city); if (m) renderHub(m); }
       }
     } catch (e) { }
@@ -1166,6 +1186,7 @@
   async function showHoodRoute(slug, areaId) {
     const meta = state.list.find(c => c.slug === slug);
     if (!meta || !areaId) return showCityRoute(slug, "spots");
+    state.hoodArea = areaId;
     showView("hood");
     $("#hoodTopName").textContent = L(meta.name);
     paintCityCtx("hood", meta);
@@ -1445,18 +1466,28 @@
       </button>` : ""}
       ${homeToolRow(meta, ko)}`;
     bindHomeTools(meta);
+    // The scene card is the city itself: tapping the photo, the name or the tip
+    // opens the hub. Before v11.8 only the three small buttons did anything, and
+    // the biggest target on the first screen was dead.
+    const nowCard = box.querySelector(".now-card.scene");
+    if (nowCard) {
+      nowCard.classList.add("tappable");
+      nowCard.setAttribute("role", "link");
+      nowCard.setAttribute("tabindex", "0");
+      nowCard.setAttribute("aria-label", `${L(meta.name)} ${ko ? "도시 열기" : "open the city"}`);
+      const openHub = () => go("#/c/" + meta.slug);
+      nowCard.addEventListener("click", (e) => { if (e.target.closest("button, a, input")) return; openHub(); });
+      nowCard.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openHub(); }
+      });
+    }
     box.querySelectorAll("[data-now-act]").forEach(b => b.onclick = async () => {
       const what = b.dataset.nowAct;
       if (what === "judge") return openQuickJudge(meta.slug);
       if (what === "card") { let pk = state.packs[meta.slug] || null; if (!pk) { try { pk = await loadCity(meta.slug); } catch (e) { return; } } return openShowcards(pk, "order"); }
-      if (wantKey >= 0) {
-        try {
-          const spots = await loadSpots();
-          const s = ((spots.cities || {})[meta.slug] || { spots: [] }).spots.find(x => x.id === card0.spot);
-          if (s) { let pk = state.packs[meta.slug] || null; if (!pk) { try { pk = await loadCity(meta.slug); } catch (e) { } } return openSpotCard(meta, s, pk); }
-        } catch (e) { }
-      }
-      go("#/c/" + meta.slug);
+      // [스팟] is the city's spots board, not the one spot behind the tip: the
+      // button says what you are about to see, and one restaurant is not it.
+      return go("#/c/" + meta.slug + "/spots");
     });
     const t = box.querySelector("[data-tea]");
     if (t) t.onclick = () => openQuickJudge(t.dataset.tea, t.dataset.item);
@@ -1643,6 +1674,50 @@
     // date was entered, so the traveller lost information by asking for more.
     paintSeason(meta);
     renderQuickBar();
+    // On a 1440px screen the old grid put the photo in the right column and left
+    // two thirds of the page blank under it. The sections now pack into two
+    // independent columns (mobile keeps the DOM order exactly as it was).
+    hubFlat = null;
+    hubLayout();
+    bindHubResize();
+  }
+
+  /* ---------- PC hub: two packed columns, mobile order untouched ---------- */
+  let hubFlat = null;
+  let hubResizeBound = false;
+  function hubLayout() {
+    const body = $("#hubBody");
+    if (!body) return;
+    if (!body.querySelector(".hub-col")) hubFlat = Array.from(body.children);
+    if (!hubFlat || !hubFlat.length || !hubFlat[0].isConnected) return;
+    const pc = window.matchMedia("(min-width:1024px)").matches;
+    if (!pc) {
+      if (body.querySelector(".hub-col")) {
+        body.classList.remove("hub-cols");
+        hubFlat.forEach(el => body.appendChild(el));
+      }
+      return;
+    }
+    if (body.querySelector(".hub-col")) return;
+    const side = document.createElement("div");
+    side.className = "hub-col hub-col-side";
+    const main = document.createElement("div");
+    main.className = "hub-col hub-col-main";
+    const sideSel = ".hub-photo, .hub-prices, .hub-areas, .hub-season, .hub-brief";
+    hubFlat.forEach(el => (el.matches && el.matches(sideSel) ? side : main).appendChild(el));
+    body.appendChild(main);
+    body.appendChild(side);
+    body.classList.add("hub-cols");
+  }
+  function bindHubResize() {
+    if (hubResizeBound) return;
+    hubResizeBound = true;
+    let raf = 0;
+    window.addEventListener("resize", () => {
+      if (state.view !== "hub") return;
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(hubLayout);
+    });
   }
 
   /* ---------- hub: the four numbers a traveller compares first ---------- */
@@ -1723,7 +1798,7 @@
     const scene = c ? (matched ? (ko ? c.title.ko : c.title.en) : (ko ? c.title.ko : c.title.en)) : "";
     box.hidden = false;
     box.innerHTML = `<div class="hn-top"><span>${ko ? "지금 이 도시 한 장면" : "Right now, here"}</span><b>${esc(clock.hhmm)}</b><em>${esc(wdTxt)}</em></div>
-      <p class="hn-line"><i class="hn-dot ${esc(st)}"></i>${esc(ko ? lbl[0] : lbl[1])}${nxt && nxt !== cur ? `<span>${ko ? "다음" : "next"} ${esc(nxt[0])} ${esc(L(nxt[3]))}</span>` : ""}</p>
+      <p class="hn-line"><i class="hn-dot ${esc(st)}"></i>${esc(ko ? lbl[0] : lbl[1])}${cur && L(cur[3]) ? `<b class="hn-act-t">${esc(L(cur[3]))}</b>` : ""}${nxt && nxt !== cur ? `<span>${ko ? "다음" : "next"} ${esc(nxt[0])} ${esc(L(nxt[3]))}</span>` : ""}</p>
       ${scene ? `<p class="hn-scene"><span>💡</span><b>${esc(matched ? (ko ? "지금 할 한 가지 · " : "one thing now · ") : (ko ? "이 도시 메모 · " : "city note · "))}${esc(scene)}</b></p>` : ""}
       <div class="hn-acts">
         <button type="button" class="hn-act" data-hnow-act="spot"><svg><use href="#i-pin"/></svg>${ko ? "스팟" : "Spots"}</button>
@@ -1731,17 +1806,7 @@
         <button type="button" class="hn-act" data-hnow-act="card"><svg><use href="#i-chat"/></svg>${ko ? "쇼카드" : "Show card"}</button>
       </div>`;
     const pickSpot = async () => {
-      if (c && c.spot) {
-        try {
-          const spots = await loadSpots();
-          const s = ((spots.cities || {})[meta.slug] || { spots: [] }).spots.find(x => x.id === c.spot);
-          if (s) {
-            let pack = state.packs[meta.slug] || null;
-            if (!pack) { try { pack = await loadCity(meta.slug); } catch (e) { } }
-            return openSpotCard(meta, s, pack);
-          }
-        } catch (e) { }
-      }
+      // the whole city's spots, not whichever one the tip happens to name
       go("#/c/" + meta.slug + "/spots");
     };
     box.querySelectorAll("[data-hnow-act]").forEach(b => b.onclick = async () => {
@@ -1783,7 +1848,7 @@
       const price = fees.length
         ? (lo === hi
           ? (ko ? `${ss.length}곳 · 유료 ${fees.length} · ${meta.sym}${shortNum(lo, meta.cur)}` : `${ss.length} spots · ${fees.length} paid · ${meta.sym}${shortNum(lo, meta.cur)}`)
-          : (ko ? `${ss.length}곳 · 유료 ${fees.length} · ${meta.sym}${shortNum(lo, meta.cur)}+` : `${ss.length} spots · ${fees.length} paid · ${meta.sym}${shortNum(lo, meta.cur)}+`))
+          : (ko ? `${ss.length}곳 · 유료 ${fees.length} · ${meta.sym}${shortNum(lo, meta.cur)}–${shortNum(hi, meta.cur)}` : `${ss.length} spots · ${fees.length} paid · ${meta.sym}${shortNum(lo, meta.cur)}–${shortNum(hi, meta.cur)}`))
         : (ko ? `${ss.length}곳 · 무료로 걷기` : `${ss.length} spots · free to walk`);
       return { a, n: ss.length, vibe, price };
     }).filter(x => x.n >= 2).sort((x, y) => y.n - x.n).slice(0, 6);
@@ -1876,6 +1941,7 @@
         <span><i class="sw brk"></i>${ko ? "브레이크·한산" : "break, quiet"}</span>
         <span><i class="sw closed"></i>${ko ? "닫힘" : "shut"}</span>
       </div>
+      <p class="rh-note">${ko ? "‘한창’은 현지인이 가장 많이 나오는 시간대라는 뜻이에요. 실제 영업 여부는 현장에서 확인하세요." : "‘In full swing’ means the hour locals come out most; check actual opening hours on the ground."}</p>
       <p class="rh-msg">${esc(msg)}</p>
     </div>`;
   }
@@ -2597,7 +2663,7 @@
     if (count) {
       return lf().divIcon({
         className: "lbm lbm-cluster",
-        html: `<span class="lbm-count">${count}</span>`,
+        html: `<span class="lbm-count" title="${count}${state.lang === "ko" ? "곳" : " places"}">${count}<em>${state.lang === "ko" ? "곳" : ""}</em></span>`,
         iconSize: [34, 34], iconAnchor: [17, 17],
       });
     }
@@ -2770,11 +2836,15 @@
      book the app already ships (data/meta.json → order), topped up with the few
      words that book does not carry (맵게, 땅콩, 덜 달게). */
   const ORDER_LANG_BY_COUNTRY = {
-    thailand: "th", vietnam: "vi", japan: "ja", taiwan: "zh", france: "fr",
-    "united-kingdom": "en", singapore: "en", indonesia: "id", italy: "it",
-    "south-korea": "ko", spain: "es", portugal: "pt", czechia: "cs", hungary: "hu",
-    turkiye: "tr", uae: "ar", morocco: "fr", egypt: "ar", india: "hi",
-    mexico: "es", netherlands: "nl", "united-states": "en",
+    "thailand": "th", "japan": "ja", "vietnam": "vi", "indonesia": "id",
+    "singapore": "en", "taiwan": "zh", "south-korea": "ko", "spain": "es",
+    "france": "fr", "italy": "it", "portugal": "pt", "czechia": "cs",
+    "hungary": "hu", "turkiye": "tr", "uae": "ar", "morocco": "fr",
+    "egypt": "ar", "india": "hi", "netherlands": "nl", "united-kingdom": "en",
+    "united-states": "en", "mexico": "es", "hong-kong": "zh-hant", "macau": "zh-hant",
+    "china": "zh", "philippines": "en", "malaysia": "en", "austria": "de",
+    "switzerland": "de", "germany": "de", "greece": "el", "qatar": "ar",
+    "australia": "en", "canada": "en",
   };
   const ORDER_OPTS = {
     th: {
@@ -2810,6 +2880,9 @@
       takeaway: ["打包，謝謝", "dǎbāo, xièxie"],
     },
     fr: {
+      sauce: ["La sauce à part, s'il vous plaît", ""],
+      "less-salt": ["Moins salé, s'il vous plaît", ""],
+      water: ["Une carafe d'eau, s'il vous plaît", ""],
       hot: ["Bien épicé, s'il vous plaît", ""],
       coriander: ["Sans coriandre, s'il vous plaît", ""],
       peanut: ["Sans cacahuètes, s'il vous plaît", ""],
@@ -2834,6 +2907,9 @@
       takeaway: ["Bungkus, ya", ""],
     },
     it: {
+      sauce: ["La salsa a parte, per favore", ""],
+      "less-salt": ["Meno sale, per favore", ""],
+      water: ["Una caraffa d'acqua, per favore", ""],
       hot: ["Molto piccante, per favore", ""],
       coriander: ["Senza coriandolo, per favore", ""],
       peanut: ["Senza arachidi, per favore", ""],
@@ -2841,68 +2917,524 @@
       ice: ["Poco ghiaccio, per favore", ""],
       takeaway: ["Da asporto, per favore", ""],
     },
+    "es": {
+      "mild": ["Poco picante, por favor", ""],
+      "hot": ["Muy picante, por favor", ""],
+      "coriander": ["Sin cilantro, por favor", ""],
+      "peanut": ["Sin cacahuetes, por favor", ""],
+      "sauce": ["La salsa aparte, por favor", ""],
+      "less-salt": ["Con poca sal, por favor", ""],
+      "water": ["Agua del grifo, por favor", ""],
+      "ice": ["Sin hielo, por favor", ""],
+      "sweet": ["Menos dulce, por favor", ""],
+      "takeaway": ["Para llevar, por favor", ""],
+    },
+    "pt": {
+      "mild": ["Pouco picante, por favor", ""],
+      "hot": ["Bem picante, por favor", ""],
+      "coriander": ["Sem coentros, por favor", ""],
+      "peanut": ["Sem amendoim, por favor", ""],
+      "sauce": ["O molho à parte, por favor", ""],
+      "less-salt": ["Com pouco sal, por favor", ""],
+      "water": ["Água da torneira, por favor", ""],
+      "ice": ["Sem gelo, por favor", ""],
+      "sweet": ["Menos doce, por favor", ""],
+      "takeaway": ["Para levar, por favor", ""],
+    },
+    "cs": {
+      "mild": ["Méně pálivé, prosím", ""],
+      "hot": ["Velmi pálivé, prosím", ""],
+      "coriander": ["Bez koriandru, prosím", ""],
+      "peanut": ["Bez arašídů, prosím", ""],
+      "sauce": ["Omáčku zvlášť, prosím", ""],
+      "less-salt": ["Méně slané, prosím", ""],
+      "water": ["Vodu z kohoutku, prosím", ""],
+      "ice": ["Bez ledu, prosím", ""],
+      "sweet": ["Méně sladké, prosím", ""],
+      "takeaway": ["S sebou, prosím", ""],
+    },
+    "hu": {
+      "mild": ["Kevesebb csípőset, kérem", ""],
+      "hot": ["Nagyon csípős legyen, kérem", ""],
+      "coriander": ["Koriander nélkül, kérem", ""],
+      "peanut": ["Földimogyoró nélkül, kérem", ""],
+      "sauce": ["A szószt külön, kérem", ""],
+      "less-salt": ["Kevesebb sóval, kérem", ""],
+      "water": ["Csapvízet, kérem", ""],
+      "ice": ["Jég nélkül, kérem", ""],
+      "sweet": ["Kevesebb cukorral, kérem", ""],
+      "takeaway": ["Elvitelre, kérem", ""],
+    },
+    "tr": {
+      "mild": ["Az acı olsun, lütfen", ""],
+      "hot": ["Çok acı olsun, lütfen", ""],
+      "coriander": ["Kişnişsiz, lütfen", ""],
+      "peanut": ["Fıstıksız, lütfen", ""],
+      "sauce": ["Sos ayrı olsun, lütfen", ""],
+      "less-salt": ["Az tuzlu olsun, lütfen", ""],
+      "water": ["Musluk suyu, lütfen", ""],
+      "ice": ["Buzsuz, lütfen", ""],
+      "sweet": ["Az şekerli, lütfen", ""],
+      "takeaway": ["Paket olsun, lütfen", ""],
+    },
+    "ar": {
+      "mild": ["غير حار من فضلك", "ghayr ḥārr min faḍlik"],
+      "hot": ["حار جداً من فضلك", "ḥārr jiddan min faḍlik"],
+      "coriander": ["بدون كزبرة من فضلك", "bidūn kuzbara min faḍlik"],
+      "peanut": ["بدون فول سوداني", "bidūn fūl sūdānī"],
+      "sauce": ["الصلصة على الجانب", "aṣ-ṣalṣa ʿalā al-jānib"],
+      "less-salt": ["ملح أقل من فضلك", "milḥ aqall min faḍlik"],
+      "water": ["ماء من الحنفية", "māʾ min al-ḥanafiyya"],
+      "ice": ["بدون ثلج", "bidūn thalj"],
+      "sweet": ["سكر أقل", "sukkar aqall"],
+      "takeaway": ["سفري من فضلك", "safarī min faḍlik"],
+    },
+    "hi": {
+      "mild": ["कम तीखा, कृपया", "kam tīkhā"],
+      "hot": ["ज़्यादा तीखा, कृपया", "zyādā tīkhā"],
+      "coriander": ["धनिया नहीं, कृपया", "dhaniyā nahīṁ"],
+      "peanut": ["मूंगफली नहीं, कृपया", "mūṅgphalī nahīṁ"],
+      "sauce": ["सॉस अलग, कृपया", "sŏs alag"],
+      "less-salt": ["कम नमक, कृपया", "kam namak"],
+      "water": ["नल का पानी, कृपया", "nal kā pānī"],
+      "ice": ["बर्फ़ नहीं, कृपया", "barf nahīṁ"],
+      "sweet": ["कम मीठा, कृपया", "kam mīṭhā"],
+      "takeaway": ["पार्सल, कृपया", "pārsal"],
+    },
+    "nl": {
+      "mild": ["Niet te pittig, alstublieft", ""],
+      "hot": ["Heel pittig, alstublieft", ""],
+      "coriander": ["Zonder koriander, alstublieft", ""],
+      "peanut": ["Zonder pinda's, alstublieft", ""],
+      "sauce": ["De saus apart, alstublieft", ""],
+      "less-salt": ["Minder zout, alstublieft", ""],
+      "water": ["Kraanwater, alstublieft", ""],
+      "ice": ["Zonder ijs, alstublieft", ""],
+      "sweet": ["Minder zoet, alstublieft", ""],
+      "takeaway": ["Om mee te nemen, alstublieft", ""],
+    },
+    "de": {
+      "mild": ["Bitte nicht so scharf", ""],
+      "hot": ["Bitte sehr scharf", ""],
+      "coriander": ["Bitte ohne Koriander", ""],
+      "peanut": ["Bitte ohne Erdnüsse", ""],
+      "sauce": ["Die Soße bitte extra", ""],
+      "less-salt": ["Bitte weniger salzig", ""],
+      "water": ["Leitungswasser, bitte", ""],
+      "ice": ["Bitte ohne Eis", ""],
+      "sweet": ["Bitte weniger süß", ""],
+      "takeaway": ["Zum Mitnehmen, bitte", ""],
+    },
+    "el": {
+      "mild": ["Όχι πολύ καυτερό, παρακαλώ", "Óchi polý kauteró, parakaló"],
+      "hot": ["Πολύ καυτερό, παρακαλώ", "Polý kauteró, parakaló"],
+      "coriander": ["Χωρίς κόλιανδρο, παρακαλώ", "Chorís kóliandro, parakaló"],
+      "peanut": ["Χωρίς φιστίκια, παρακαλώ", "Chorís fistíkia, parakaló"],
+      "sauce": ["Τη σάλτσα χωριστά, παρακαλώ", "Ti sáltsa choristá, parakaló"],
+      "less-salt": ["Λιγότερο αλάτι, παρακαλώ", "Ligótero aláti, parakaló"],
+      "water": ["Νερό βρύσης, παρακαλώ", "Neró vrýsis, parakaló"],
+      "ice": ["Χωρίς πάγο, παρακαλώ", "Chorís págo, parakaló"],
+      "sweet": ["Λιγότερη ζάχαρη, παρακαλώ", "Ligóteri záchari, parakaló"],
+      "takeaway": ["Σε πακέτο, παρακαλώ", "Se pakéto, parakaló"],
+    },
+    "zh-hant": {
+      "mild": ["微辣，謝謝", "wēi là, xièxie"],
+      "hot": ["大辣，謝謝", "dà là, xièxie"],
+      "coriander": ["不要香菜，謝謝", "bùyào xiāngcài, xièxie"],
+      "peanut": ["不要花生，謝謝", "bùyào huāshēng, xièxie"],
+      "sauce": ["醬料分開，謝謝", "jiàngliào fēnkāi, xièxie"],
+      "less-salt": ["少鹽，謝謝", "shǎo yán, xièxie"],
+      "water": ["自來水，謝謝", "zìláishuǐ, xièxie"],
+      "ice": ["少冰，謝謝", "shǎo bīng, xièxie"],
+      "sweet": ["少糖，謝謝", "shǎo táng, xièxie"],
+      "takeaway": ["打包，謝謝", "dǎbāo, xièxie"],
+    },
+    "ko": {
+      "mild": ["덜 맵게 해 주세요", ""],
+      "hot": ["맵게 해 주세요", ""],
+      "coriander": ["고수 빼 주세요", ""],
+      "peanut": ["땅콩 빼 주세요", ""],
+      "sauce": ["소스 따로 주세요", ""],
+      "less-salt": ["덜 짜게 해 주세요", ""],
+      "water": ["물 주세요", ""],
+      "ice": ["얼음 빼 주세요", ""],
+      "sweet": ["덜 달게 해 주세요", ""],
+      "takeaway": ["포장해 주세요", ""],
+    },
   };
   const ORDER_DISHES = {
-    bangkok: [
-      { ko: "팟타이", en: "Pad Thai", local: "ผัดไทย", rom: "phàt thai", key: "팟타이" },
-      { ko: "똠얌꿍", en: "Tom yum goong", local: "ต้มยำกุ้ง", rom: "dtôm yam gûng", key: "똠얌꿍" },
-      { ko: "카오팟", en: "Khao pad", local: "ข้าวผัด", rom: "khâao phàt", key: "카오팟" },
-      { ko: "쏨땀", en: "Som tam", local: "ส้มตำ", rom: "sôm dtam", key: "쏨땀" },
-      { ko: "팟씨유", en: "Pad see ew", local: "ผัดซีอิ๊ว", rom: "phàt sii-íu", key: "팟씨유" },
+    "amsterdam": [
+      { ko: "스트룹와플", en: "Stroopwafel", local: "Stroopwafel", kind: "dessert" },
+      { ko: "비터발렌", en: "Bitterballen", local: "Bitterballen", kind: "food" },
+      { ko: "하링", en: "Haring", local: "Haring", kind: "food" },
+      { ko: "포페이터", en: "Poffertjes", local: "Poffertjes", kind: "dessert" },
+      { ko: "카페 베르케르트", en: "Coffee", local: "Koffie verkeerd", kind: "drink" },
+    ],
+    "athens": [
+      { ko: "수블라키", en: "Souvlaki", local: "Σουβλάκι", rom: "souvláki", kr: "수블라키", kind: "food" },
+      { ko: "무사카", en: "Moussaka", local: "Μουσακάς", rom: "mousakás", kr: "무사카스", kind: "food" },
+      { ko: "기로스", en: "Gyros", local: "Γύρος", rom: "gýros", kr: "기로스", kind: "food" },
+      { ko: "그리스 샐러드", en: "Greek salad", local: "Χωριάτικη σαλάτα", rom: "choriatikí saláta", kr: "호리아티키 살라타", kind: "food" },
+      { ko: "프라페", en: "Frappé", local: "Φραπέ", rom: "frapé", kr: "프라페", kind: "drink" },
+    ],
+    "bali": [
+      { ko: "나시고렝", en: "Nasi goreng", local: "Nasi goreng", kind: "rice" },
+      { ko: "미고렝", en: "Mie goreng", local: "Mie goreng", kind: "noodle" },
+      { ko: "바비굴링", en: "Babi guling", local: "Babi guling", kind: "rice" },
+      { ko: "사테 릴리트", en: "Sate lilit", local: "Sate lilit", kind: "food" },
+      { ko: "에스 클라파", en: "Coconut water", local: "Es kelapa", kind: "drink" },
+    ],
+    "bangkok": [
+      { ko: "팟타이", en: "Pad Thai", local: "ผัดไทย", rom: "phàt thai", kr: "팟타이", kind: "noodle" },
+      { ko: "똠얌꿍", en: "Tom yum goong", local: "ต้มยำกุ้ง", rom: "dtôm yam gûng", kr: "똠얌꿍", kind: "food" },
+      { ko: "카오팟", en: "Khao pad", local: "ข้าวผัด", rom: "khâao phàt", kr: "카오팟", kind: "rice" },
+      { ko: "쏨땀", en: "Som tam", local: "ส้มตำ", rom: "sôm dtam", kr: "쏨땀", kind: "food" },
+      { ko: "팟씨유", en: "Pad see ew", local: "ผัดซีอิ๊ว", rom: "phàt sii-íu", kr: "팟씨유", kind: "noodle" },
+      { ko: "차옌", en: "Thai iced tea", local: "ชาเย็น", rom: "chaa yen", kr: "차옌", kind: "drink" },
+    ],
+    "barcelona": [
+      { ko: "파에야", en: "Paella", local: "Paella", kind: "rice" },
+      { ko: "파타타스 브라바스", en: "Patatas bravas", local: "Patatas bravas", kind: "food" },
+      { ko: "하몬 이베리코", en: "Jamón ibérico", local: "Jamón ibérico", kind: "food" },
+      { ko: "크레마 카탈라나", en: "Crema catalana", local: "Crema catalana", kind: "dessert" },
+      { ko: "상그리아", en: "Sangria", local: "Sangría", kind: "drink" },
+    ],
+    "beijing": [
+      { ko: "베이징덕", en: "Peking duck", local: "北京烤鸭", rom: "Běijīng kǎoyā", kr: "베이징 카오야", kind: "food" },
+      { ko: "자장면", en: "Zhajiang noodles", local: "炸酱面", rom: "zhájiàngmiàn", kr: "자장미엔", kind: "noodle" },
+      { ko: "바오쯔", en: "Steamed buns", local: "包子", rom: "bāozi", kr: "바오쯔", kind: "food" },
+      { ko: "훠궈", en: "Hot pot", local: "火锅", rom: "huǒguō", kr: "훠궈", kind: "food" },
+      { ko: "쏸메이탕", en: "Sour plum drink", local: "酸梅汤", rom: "suānméitāng", kr: "쏸메이탕", kind: "drink" },
+    ],
+    "budapest": [
+      { ko: "굴야시", en: "Goulash", local: "Gulyás", kind: "food" },
+      { ko: "랑고시", en: "Lángos", local: "Lángos", kind: "food" },
+      { ko: "할라슬레", en: "Halászlé", local: "Halászlé", kind: "food" },
+      { ko: "퀴르퇴슈칼라치", en: "Kürtőskalács", local: "Kürtőskalács", kind: "dessert" },
+      { ko: "프뢰치", en: "Wine spritzer", local: "Fröccs", kind: "drink" },
+    ],
+    "cairo": [
+      { ko: "코샤리", en: "Koshari", local: "كشري", rom: "kusharī", kr: "코샤리", kind: "rice" },
+      { ko: "타메야", en: "Ta'meya", local: "طعمية", rom: "ṭaʿmeya", kr: "타메야", kind: "food" },
+      { ko: "풀 메담메스", en: "Ful medames", local: "فول مدمس", rom: "fūl mudammas", kr: "풀 메담메스", kind: "food" },
+      { ko: "하와우시", en: "Hawawshi", local: "حواوشي", rom: "ḥawāwshī", kr: "하와우시", kind: "food" },
+      { ko: "샤이", en: "Tea", local: "شاي", rom: "shāy", kr: "샤이", kind: "drink" },
+    ],
+    "cancun": [
+      { ko: "타코스 알 파스토르", en: "Tacos al pastor", local: "Tacos al pastor", kind: "food" },
+      { ko: "코치니타 피빌", en: "Cochinita pibil", local: "Cochinita pibil", kind: "food" },
+      { ko: "세비체", en: "Ceviche", local: "Ceviche", kind: "food" },
+      { ko: "과카몰리", en: "Guacamole", local: "Guacamole", kind: "food" },
+      { ko: "오르차타", en: "Horchata", local: "Horchata", kind: "drink" },
+    ],
+    "cebu": [
+      { ko: "레촌", en: "Lechon", local: "Lechon", kind: "food" },
+      { ko: "시니강", en: "Sinigang", local: "Sinigang", kind: "food" },
+      { ko: "아도보", en: "Adobo", local: "Adobo", kind: "rice" },
+      { ko: "할로할로", en: "Halo-halo", local: "Halo-halo", kind: "dessert" },
+      { ko: "부코 주스", en: "Coconut juice", local: "Buko juice", kind: "drink" },
+    ],
+    "chiang-mai": [
+      { ko: "카오소이", en: "Khao soi", local: "ข้าวซอย", rom: "khâao sɔɔi", kr: "카오소이", kind: "noodle" },
+      { ko: "사이우아", en: "Sai ua", local: "ไส้อั่ว", rom: "sâi ùa", kr: "싸이우아", kind: "food" },
+      { ko: "카오카무", en: "Khao kha moo", local: "ข้าวขาหมู", rom: "khâao khǎa mǔu", kr: "카오카무", kind: "rice" },
+      { ko: "남프릭옹", en: "Nam prik ong", local: "น้ำพริกอ่อง", rom: "nám phrík ɔ̀ng", kr: "남프릭옹", kind: "food" },
+      { ko: "차옌", en: "Thai iced tea", local: "ชาเย็น", rom: "chaa yen", kr: "차옌", kind: "drink" },
     ],
     "da-nang": [
-      { ko: "포보", en: "Pho bo", local: "Phở bò", rom: "", key: "포보" },
-      { ko: "반미", en: "Banh mi", local: "Bánh mì", rom: "", key: "반미" },
-      { ko: "까오러우", en: "Cao lau", local: "Cao lầu", rom: "", key: "까오러우" },
-      { ko: "분짜", en: "Bun cha", local: "Bún chả", rom: "", key: "분짜" },
-      { ko: "분보후에", en: "Bun bo hue", local: "Bún bò Huế", rom: "", key: "분보" },
+      { ko: "포보", en: "Pho bo", local: "Phở bò", kind: "noodle" },
+      { ko: "반미", en: "Banh mi", local: "Bánh mì", kind: "food" },
+      { ko: "까오러우", en: "Cao lau", local: "Cao lầu", kind: "noodle" },
+      { ko: "분짜", en: "Bun cha", local: "Bún chả", kind: "noodle" },
+      { ko: "분보후에", en: "Bun bo hue", local: "Bún bò Huế", kind: "noodle" },
+      { ko: "까페 스어 다", en: "Vietnamese iced coffee", local: "Cà phê sữa đá", kind: "drink" },
     ],
-    tokyo: [
-      { ko: "라멘", en: "Ramen", local: "ラーメン", rom: "rāmen", key: "라멘" },
-      { ko: "스시", en: "Sushi", local: "寿司", rom: "sushi", key: "스시" },
-      { ko: "야키토리", en: "Yakitori", local: "焼き鳥", rom: "yakitori", key: "야키토리" },
-      { ko: "소바", en: "Soba", local: "そば", rom: "soba", key: "소바" },
-      { ko: "우동", en: "Udon", local: "うどん", rom: "udon", key: "우동" },
+    "delhi": [
+      { ko: "버터 치킨", en: "Butter chicken", local: "बटर चिकन", rom: "baṭar cikan", kr: "버터 치킨", kind: "food" },
+      { ko: "촐레 바투레", en: "Chole bhature", local: "छोले भटूरे", rom: "chhole bhaṭūre", kr: "촐레 바투레", kind: "food" },
+      { ko: "마살라 도사", en: "Masala dosa", local: "मसाला डोसा", rom: "masālā ḍosā", kr: "마살라 도사", kind: "food" },
+      { ko: "비리야니", en: "Biryani", local: "बिरयानी", rom: "biryānī", kr: "비리야니", kind: "rice" },
+      { ko: "마살라 차이", en: "Masala chai", local: "मसाला चाय", rom: "masālā chāy", kr: "마살라 차이", kind: "drink" },
     ],
-    osaka: [
-      { ko: "타코야키", en: "Takoyaki", local: "たこ焼き", rom: "takoyaki", key: "타코야키" },
-      { ko: "오코노미야키", en: "Okonomiyaki", local: "お好み焼き", rom: "okonomiyaki", key: "오코노미야키" },
-      { ko: "쿠시카츠", en: "Kushikatsu", local: "串カツ", rom: "kushikatsu", key: "쿠시카츠" },
-      { ko: "우동", en: "Udon", local: "うどん", rom: "udon", key: "우동" },
-      { ko: "라멘", en: "Ramen", local: "ラーメン", rom: "rāmen", key: "라멘" },
+    "doha": [
+      { ko: "마치부스", en: "Machboos", local: "مجبوس", rom: "machbūs", kr: "마치부스", kind: "rice" },
+      { ko: "샤와르마", en: "Shawarma", local: "شاورما", rom: "shāwarmā", kr: "샤와르마", kind: "food" },
+      { ko: "루카이마트", en: "Luqaimat", local: "لقيمات", rom: "luqaymāt", kr: "루카이마트", kind: "dessert" },
+      { ko: "후무스", en: "Hummus", local: "حمص", rom: "ḥummuṣ", kr: "후무스", kind: "food" },
+      { ko: "카락 차이", en: "Karak tea", local: "كرك", rom: "karak", kr: "카락", kind: "drink" },
     ],
-    taipei: [
-      { ko: "우육면", en: "Beef noodle soup", local: "牛肉麵", rom: "niúròu miàn", key: "우육면" },
-      { ko: "루러우판", en: "Lu rou fan", local: "滷肉飯", rom: "lǔ ròu fàn", key: "루러우판" },
-      { ko: "샤오롱바오", en: "Xiaolongbao", local: "小籠包", rom: "xiǎolóngbāo", key: "샤오롱바오" },
+    "dubai": [
+      { ko: "샤와르마", en: "Shawarma", local: "شاورما", rom: "shāwarmā", kr: "샤와르마", kind: "food" },
+      { ko: "마치부스", en: "Machboos", local: "مجبوس", rom: "machbūs", kr: "마치부스", kind: "rice" },
+      { ko: "루카이마트", en: "Luqaimat", local: "لقيمات", rom: "luqaymāt", kr: "루카이마트", kind: "dessert" },
+      { ko: "후무스", en: "Hummus", local: "حمص", rom: "ḥummuṣ", kr: "후무스", kind: "food" },
+      { ko: "카락 차이", en: "Karak tea", local: "كرك", rom: "karak", kr: "카락", kind: "drink" },
     ],
-    paris: [
-      { ko: "스테이크 프리트", en: "Steak frites", local: "Steak frites", rom: "", key: "스테이크 프리트" },
-      { ko: "프렌치 어니언 수프", en: "French onion soup", local: "Soupe à l'oignon", rom: "", key: "프렌치 어니언" },
-      { ko: "크렘 브륄레", en: "Crème brûlée", local: "Crème brûlée", rom: "", key: "크렘 브륄레" },
+    "florence": [
+      { ko: "비스테카 알라 피오렌티나", en: "Bistecca alla fiorentina", local: "Bistecca alla fiorentina", kind: "food" },
+      { ko: "리볼리타", en: "Ribollita", local: "Ribollita", kind: "food" },
+      { ko: "람프레도토", en: "Lampredotto", local: "Lampredotto", kind: "food" },
+      { ko: "젤라토", en: "Gelato", local: "Gelato", kind: "dessert" },
+      { ko: "에스프레소", en: "Espresso", local: "Caffè", kind: "drink" },
     ],
-    london: [
-      { ko: "피시앤칩스", en: "Fish and chips", local: "Fish and chips", rom: "", key: "피시앤칩스" },
-      { ko: "선데이 로스트", en: "Sunday roast", local: "Sunday roast", rom: "", key: "선데이 로스트" },
-      { ko: "풀 잉글리시", en: "Full English breakfast", local: "Full English breakfast", rom: "", key: "풀 잉글리시" },
-      { ko: "스테이크 파이", en: "Steak pie", local: "Steak pie", rom: "", key: "스테이크 파이" },
+    "fukuoka": [
+      { ko: "하카타 라멘", en: "Hakata ramen", local: "博多ラーメン", rom: "Hakata rāmen", kr: "하카타 라멘", kind: "noodle" },
+      { ko: "멘타이코", en: "Mentaiko", local: "明太子", rom: "mentaiko", kr: "멘타이코", kind: "food" },
+      { ko: "모츠나베", en: "Motsunabe", local: "もつ鍋", rom: "motsunabe", kr: "모츠나베", kind: "food" },
+      { ko: "우동", en: "Udon", local: "うどん", rom: "udon", kr: "우동", kind: "noodle" },
+      { ko: "야키토리", en: "Yakitori", local: "焼き鳥", rom: "yakitori", kr: "야키토리", kind: "food" },
     ],
-    singapore: [
-      { ko: "락사", en: "Laksa", local: "Laksa", rom: "", key: "락사" },
-      { ko: "치킨라이스", en: "Chicken rice", local: "Chicken rice", rom: "", key: "치킨라이스" },
-      { ko: "칠리크랩", en: "Chili crab", local: "Chili crab", rom: "", key: "칠리크랩" },
+    "guam": [
+      { ko: "켈라구엔", en: "Kelaguen", local: "Kelaguen", kind: "food" },
+      { ko: "레드 라이스", en: "Red rice", local: "Red rice", kind: "rice" },
+      { ko: "차모로 바비큐", en: "Chamorro BBQ", local: "Chamorro BBQ", kind: "food" },
+      { ko: "코코넛 캔디", en: "Coconut candy", local: "Coconut candy", kind: "dessert" },
+      { ko: "코코넛 워터", en: "Coconut water", local: "Coconut water", kind: "drink" },
     ],
-    bali: [
-      { ko: "나시고렝", en: "Nasi goreng", local: "Nasi goreng", rom: "", key: "나시고렝" },
-      { ko: "미고렝", en: "Mie goreng", local: "Mie goreng", rom: "", key: "미고렝" },
-      { ko: "바비굴링", en: "Babi guling", local: "Babi guling", rom: "", key: "바비굴링" },
-      { ko: "사테 릴리트", en: "Sate lilit", local: "Sate lilit", rom: "", key: "사테 릴리트" },
+    "hanoi": [
+      { ko: "포보", en: "Pho bo", local: "Phở bò", kind: "noodle" },
+      { ko: "분짜", en: "Bun cha", local: "Bún chả", kind: "noodle" },
+      { ko: "반미", en: "Banh mi", local: "Bánh mì", kind: "food" },
+      { ko: "분리우", en: "Bun rieu", local: "Bún riêu", kind: "noodle" },
+      { ko: "에그 커피", en: "Egg coffee", local: "Cà phê trứng", kind: "drink" },
     ],
-    rome: [
-      { ko: "카르보나라", en: "Carbonara", local: "Carbonara", rom: "", key: "카르보나라" },
-      { ko: "카치오 에 페페", en: "Cacio e pepe", local: "Cacio e pepe", rom: "", key: "카치오" },
-      { ko: "피자 마르게리타", en: "Pizza margherita", local: "Pizza margherita", rom: "", key: "마르게리타" },
-      { ko: "수플리", en: "Supplì", local: "Supplì", rom: "", key: "수플리" },
+    "ho-chi-minh": [
+      { ko: "포보", en: "Pho bo", local: "Phở bò", kind: "noodle" },
+      { ko: "반미", en: "Banh mi", local: "Bánh mì", kind: "food" },
+      { ko: "껌땀", en: "Broken rice", local: "Cơm tấm", kind: "rice" },
+      { ko: "분보후에", en: "Bun bo hue", local: "Bún bò Huế", kind: "noodle" },
+      { ko: "까페 스어 다", en: "Vietnamese iced coffee", local: "Cà phê sữa đá", kind: "drink" },
+    ],
+    "hong-kong": [
+      { ko: "완탕면", en: "Wonton noodles", local: "雲吞麵", rom: "wàhn tān mihn", kr: "완탕민", kind: "noodle" },
+      { ko: "딤섬", en: "Dim sum", local: "點心", rom: "dím sām", kr: "딤섬", kind: "food" },
+      { ko: "에그타르트", en: "Egg tart", local: "蛋撻", rom: "daahn tāat", kr: "단탓", kind: "dessert" },
+      { ko: "시우응오", en: "Roast goose", local: "燒鵝", rom: "sīu ngóh", kr: "시우응오", kind: "food" },
+      { ko: "홍콩 밀크티", en: "Milk tea", local: "奶茶", rom: "naaih chàh", kr: "나이차", kind: "drink" },
+    ],
+    "honolulu": [
+      { ko: "포케", en: "Poke", local: "Poke", kind: "food" },
+      { ko: "플레이트 런치", en: "Plate lunch", local: "Plate lunch", kind: "food" },
+      { ko: "로코 모코", en: "Loco moco", local: "Loco moco", kind: "rice" },
+      { ko: "스팸 무스비", en: "Spam musubi", local: "Spam musubi", kind: "rice" },
+      { ko: "셰이브 아이스", en: "Shave ice", local: "Shave ice", kind: "dessert" },
+    ],
+    "istanbul": [
+      { ko: "되네르", en: "Döner", local: "Döner", kind: "food" },
+      { ko: "라흐마준", en: "Lahmacun", local: "Lahmacun", kind: "food" },
+      { ko: "케밥", en: "Kebab", local: "Kebap", kind: "food" },
+      { ko: "바클라바", en: "Baklava", local: "Baklava", kind: "dessert" },
+      { ko: "차이", en: "Turkish tea", local: "Çay", kind: "drink" },
+    ],
+    "kota-kinabalu": [
+      { ko: "락사", en: "Laksa", local: "Laksa", kind: "noodle" },
+      { ko: "나시 르막", en: "Nasi lemak", local: "Nasi lemak", kind: "rice" },
+      { ko: "히나바", en: "Hinava", local: "Hinava", kind: "food" },
+      { ko: "시날라우 바카스", en: "Sinalau bakas", local: "Sinalau bakas", kind: "food" },
+      { ko: "테 타릭", en: "Teh tarik", local: "Teh tarik", kind: "drink" },
+    ],
+    "kyoto": [
+      { ko: "유도후", en: "Yudofu", local: "湯豆腐", rom: "yudōfu", kr: "유도후", kind: "food" },
+      { ko: "가이세키", en: "Kaiseki", local: "懐石", rom: "kaiseki", kr: "가이세키", kind: "food" },
+      { ko: "사바즈시", en: "Mackerel sushi", local: "鯖寿司", rom: "saba zushi", kr: "사바즈시", kind: "rice" },
+      { ko: "타이야키", en: "Taiyaki", local: "たい焼き", rom: "taiyaki", kr: "타이야키", kind: "dessert" },
+      { ko: "말차", en: "Matcha", local: "抹茶", rom: "matcha", kr: "맛차", kind: "drink" },
+    ],
+    "lisbon": [
+      { ko: "파스텔 드 나타", en: "Pastel de nata", local: "Pastel de nata", kind: "dessert" },
+      { ko: "바칼라우", en: "Bacalhau", local: "Bacalhau", kind: "food" },
+      { ko: "비파나", en: "Bifana", local: "Bifana", kind: "food" },
+      { ko: "진지냐", en: "Ginjinha", local: "Ginjinha", kind: "drink" },
+      { ko: "비카", en: "Espresso", local: "Bica", kind: "drink" },
+    ],
+    "london": [
+      { ko: "피시앤칩스", en: "Fish and chips", local: "Fish and chips", kind: "food" },
+      { ko: "선데이 로스트", en: "Sunday roast", local: "Sunday roast", kind: "food" },
+      { ko: "풀 잉글리시", en: "Full English breakfast", local: "Full English breakfast", kind: "food" },
+      { ko: "스테이크 파이", en: "Steak pie", local: "Steak pie", kind: "food" },
+      { ko: "스티키 토피 푸딩", en: "Sticky toffee pudding", local: "Sticky toffee pudding", kind: "dessert" },
+    ],
+    "los-angeles": [
+      { ko: "타코", en: "Taco", local: "Taco", kind: "food" },
+      { ko: "코리안 바비큐", en: "Korean BBQ", local: "Korean BBQ", kind: "food" },
+      { ko: "치즈버거", en: "Cheeseburger", local: "Cheeseburger", kind: "food" },
+      { ko: "도넛", en: "Donut", local: "Donut", kind: "dessert" },
+      { ko: "아사이 볼", en: "Acai bowl", local: "Acai bowl", kind: "dessert" },
+    ],
+    "macau": [
+      { ko: "에그타르트", en: "Egg tart", local: "葡撻", rom: "pou tāat", kr: "포우탓", kind: "dessert" },
+      { ko: "완탕면", en: "Wonton noodles", local: "雲吞麵", rom: "wàhn tān mihn", kr: "완탕민", kind: "noodle" },
+      { ko: "포크찹번", en: "Pork chop bun", local: "豬扒包", rom: "jyū páa bāau", kr: "쥐파바우", kind: "food" },
+      { ko: "아프리칸 치킨", en: "African chicken", local: "非洲雞", rom: "fēi jāu gāi", kr: "페이자우가이", kind: "food" },
+      { ko: "밀크티", en: "Milk tea", local: "奶茶", rom: "naaih chàh", kr: "나이차", kind: "drink" },
+    ],
+    "madrid": [
+      { ko: "하몬", en: "Jamón", local: "Jamón", kind: "food" },
+      { ko: "보카디요 데 칼라마레스", en: "Bocadillo de calamares", local: "Bocadillo de calamares", kind: "food" },
+      { ko: "파에야", en: "Paella", local: "Paella", kind: "rice" },
+      { ko: "추로스", en: "Churros", local: "Churros", kind: "dessert" },
+      { ko: "베르무트", en: "Vermut", local: "Vermut", kind: "drink" },
+    ],
+    "marrakech": [
+      { ko: "타진", en: "Tagine", local: "طاجين", rom: "ṭājīn", kr: "타진", kind: "food" },
+      { ko: "쿠스쿠스", en: "Couscous", local: "كسكس", rom: "kuskus", kr: "쿠스쿠스", kind: "food" },
+      { ko: "하리라", en: "Harira", local: "حريرة", rom: "ḥarīra", kr: "하리라", kind: "food" },
+      { ko: "므스멘", en: "Msemen", local: "مسمن", rom: "msemmen", kr: "므스멘", kind: "food" },
+      { ko: "민트 티", en: "Mint tea", local: "أتاي بالنعناع", rom: "atāy bnaʿnāʿ", kr: "아타이 비나나", kind: "drink" },
+    ],
+    "melbourne": [
+      { ko: "플랫 화이트", en: "Flat white", local: "Flat white", kind: "drink" },
+      { ko: "미트 파이", en: "Meat pie", local: "Meat pie", kind: "food" },
+      { ko: "피시앤칩스", en: "Fish and chips", local: "Fish and chips", kind: "food" },
+      { ko: "아보카도 토스트", en: "Avocado toast", local: "Avocado toast", kind: "food" },
+      { ko: "라밍턴", en: "Lamington", local: "Lamington", kind: "dessert" },
+    ],
+    "milan": [
+      { ko: "리조또", en: "Risotto", local: "Risotto", kind: "rice" },
+      { ko: "판제로티", en: "Panzerotti", local: "Panzerotti", kind: "food" },
+      { ko: "스프리츠", en: "Spritz", local: "Spritz", kind: "drink" },
+      { ko: "에스프레소", en: "Espresso", local: "Caffè", kind: "drink" },
+      { ko: "젤라토", en: "Gelato", local: "Gelato", kind: "dessert" },
+    ],
+    "munich": [
+      { ko: "바이스부르스트", en: "Weisswurst", local: "Weißwurst", kind: "food" },
+      { ko: "브레첸", en: "Pretzel", local: "Brezel", kind: "food" },
+      { ko: "슈바인스학세", en: "Schweinshaxe", local: "Schweinshaxe", kind: "food" },
+      { ko: "아펠슈트루델", en: "Apfelstrudel", local: "Apfelstrudel", kind: "dessert" },
+      { ko: "맥주", en: "Beer", local: "Bier", kind: "drink" },
+    ],
+    "new-york": [
+      { ko: "피자 슬라이스", en: "Pizza slice", local: "Pizza slice", kind: "food" },
+      { ko: "베이글", en: "Bagel", local: "Bagel", kind: "food" },
+      { ko: "핫도그", en: "Hot dog", local: "Hot dog", kind: "food" },
+      { ko: "파스트라미 샌드위치", en: "Pastrami sandwich", local: "Pastrami sandwich", kind: "food" },
+      { ko: "치즈케이크", en: "Cheesecake", local: "Cheesecake", kind: "dessert" },
+    ],
+    "nha-trang": [
+      { ko: "반 깐", en: "Banh can", local: "Bánh căn", kind: "food" },
+      { ko: "넴 느엉", en: "Nem nuong", local: "Nem nướng", kind: "food" },
+      { ko: "분 짜 까", en: "Bun cha ca", local: "Bún chả cá", kind: "noodle" },
+      { ko: "해산물 구이", en: "Grilled seafood", local: "Hải sản nướng", kind: "food" },
+      { ko: "까페 스어 다", en: "Vietnamese iced coffee", local: "Cà phê sữa đá", kind: "drink" },
+    ],
+    "osaka": [
+      { ko: "타코야키", en: "Takoyaki", local: "たこ焼き", rom: "takoyaki", kr: "타코야키", kind: "food" },
+      { ko: "오코노미야키", en: "Okonomiyaki", local: "お好み焼き", rom: "okonomiyaki", kr: "오코노미야키", kind: "food" },
+      { ko: "쿠시카츠", en: "Kushikatsu", local: "串カツ", rom: "kushikatsu", kr: "쿠시카츠", kind: "food" },
+      { ko: "우동", en: "Udon", local: "うどん", rom: "udon", kr: "우동", kind: "noodle" },
+      { ko: "라멘", en: "Ramen", local: "ラーメン", rom: "rāmen", kr: "라멘", kind: "noodle" },
+    ],
+    "paris": [
+      { ko: "스테이크 프리트", en: "Steak frites", local: "Steak frites", kind: "food" },
+      { ko: "프렌치 어니언 수프", en: "French onion soup", local: "Soupe à l'oignon", kind: "food" },
+      { ko: "크루아상", en: "Croissant", local: "Croissant", kind: "dessert" },
+      { ko: "크렘 브륄레", en: "Crème brûlée", local: "Crème brûlée", kind: "dessert" },
+      { ko: "카페 크렘", en: "Coffee with milk", local: "Café crème", kind: "drink" },
+    ],
+    "phu-quoc": [
+      { ko: "해산물", en: "Seafood", local: "Hải sản", kind: "food" },
+      { ko: "분 꾸아이", en: "Bun quay", local: "Bún quậy", kind: "noodle" },
+      { ko: "헤링 샐러드", en: "Herring salad", local: "Gỏi cá trích", kind: "food" },
+      { ko: "후추 게", en: "Pepper crab", local: "Cua rang muối", kind: "food" },
+      { ko: "심 와인", en: "Sim wine", local: "Rượu sim", kind: "drink" },
+    ],
+    "phuket": [
+      { ko: "팟타이", en: "Pad thai", local: "ผัดไทย", rom: "phàt thai", kr: "팟타이", kind: "noodle" },
+      { ko: "똠얌", en: "Tom yum", local: "ต้มยำ", rom: "dtôm yam", kr: "똠얌", kind: "food" },
+      { ko: "마싸만 커리", en: "Massaman curry", local: "แกงมัสมั่น", rom: "kaeng mát-sà-màn", kr: "깽 맛싸만", kind: "rice" },
+      { ko: "망고 스티키 라이스", en: "Mango sticky rice", local: "ข้าวเหนียวมะม่วง", rom: "khâao nǐao má-mûang", kr: "카오니아오 마무앙", kind: "dessert" },
+      { ko: "로띠", en: "Roti", local: "โรตี", rom: "roo-dtii", kr: "로띠", kind: "food" },
+    ],
+    "prague": [
+      { ko: "스비치코바", en: "Svíčková", local: "Svíčková", kind: "food" },
+      { ko: "굴라시", en: "Goulash", local: "Guláš", kind: "food" },
+      { ko: "트르들닉", en: "Trdelník", local: "Trdelník", kind: "dessert" },
+      { ko: "스마제니 시르", en: "Fried cheese", local: "Smažený sýr", kind: "food" },
+      { ko: "필스너", en: "Pilsner", local: "Pilsner", kind: "drink" },
+    ],
+    "rome": [
+      { ko: "카르보나라", en: "Carbonara", local: "Carbonara", kind: "noodle" },
+      { ko: "카치오 에 페페", en: "Cacio e pepe", local: "Cacio e pepe", kind: "noodle" },
+      { ko: "피자 마르게리타", en: "Pizza margherita", local: "Pizza margherita", kind: "food" },
+      { ko: "수플리", en: "Supplì", local: "Supplì", kind: "food" },
+      { ko: "젤라토", en: "Gelato", local: "Gelato", kind: "dessert" },
+    ],
+    "sapporo": [
+      { ko: "미소 라멘", en: "Miso ramen", local: "味噌ラーメン", rom: "miso rāmen", kr: "미소 라멘", kind: "noodle" },
+      { ko: "스프 카레", en: "Soup curry", local: "スープカレー", rom: "sūpu karē", kr: "스프 카레", kind: "rice" },
+      { ko: "징기스칸", en: "Jingisukan", local: "ジンギスカン", rom: "jingisukan", kr: "징기스칸", kind: "food" },
+      { ko: "해산물 덮밥", en: "Seafood bowl", local: "海鮮丼", rom: "kaisendon", kr: "카이센동", kind: "rice" },
+      { ko: "소프트 아이스크림", en: "Soft serve", local: "ソフトクリーム", rom: "sofuto kurīmu", kr: "소프트 크림", kind: "dessert" },
+    ],
+    "seoul": [
+      { ko: "김치찌개", en: "Kimchi stew", local: "김치찌개", rom: "kimchi jjigae", kr: "김치찌개", kind: "food" },
+      { ko: "김밥", en: "Gimbap", local: "김밥", rom: "gimbap", kr: "김밥", kind: "rice" },
+      { ko: "떡볶이", en: "Tteokbokki", local: "떡볶이", rom: "tteokbokki", kr: "떡볶이", kind: "food" },
+      { ko: "삼겹살", en: "Pork belly BBQ", local: "삼겹살", rom: "samgyeopsal", kr: "삼겹살", kind: "food" },
+      { ko: "식혜", en: "Sweet rice drink", local: "식혜", rom: "sikhye", kr: "식혜", kind: "drink" },
+    ],
+    "shanghai": [
+      { ko: "샤오롱바오", en: "Xiaolongbao", local: "小籠包", rom: "xiǎolóngbāo", kr: "샤오롱바오", kind: "food" },
+      { ko: "성젠바오", en: "Shengjianbao", local: "生煎包", rom: "shēngjiānbāo", kr: "성젠바오", kind: "food" },
+      { ko: "훙샤오러우", en: "Braised pork", local: "红烧肉", rom: "hóngshāoròu", kr: "훙샤오러우", kind: "rice" },
+      { ko: "총유반면", en: "Scallion oil noodles", local: "葱油拌面", rom: "cōngyóu bànmiàn", kr: "총유반미엔", kind: "noodle" },
+      { ko: "쏸메이탕", en: "Sour plum drink", local: "酸梅汤", rom: "suānméitāng", kr: "쏸메이탕", kind: "drink" },
+    ],
+    "singapore": [
+      { ko: "락사", en: "Laksa", local: "Laksa", kind: "noodle" },
+      { ko: "치킨라이스", en: "Chicken rice", local: "Chicken rice", kind: "rice" },
+      { ko: "칠리크랩", en: "Chili crab", local: "Chili crab", kind: "food" },
+      { ko: "카야 토스트", en: "Kaya toast", local: "Kaya toast", kind: "food" },
+      { ko: "테 타릭", en: "Teh tarik", local: "Teh tarik", kind: "drink" },
+    ],
+    "sydney": [
+      { ko: "플랫 화이트", en: "Flat white", local: "Flat white", kind: "drink" },
+      { ko: "미트 파이", en: "Meat pie", local: "Meat pie", kind: "food" },
+      { ko: "피시앤칩스", en: "Fish and chips", local: "Fish and chips", kind: "food" },
+      { ko: "아보카도 토스트", en: "Avocado toast", local: "Avocado toast", kind: "food" },
+      { ko: "라밍턴", en: "Lamington", local: "Lamington", kind: "dessert" },
+    ],
+    "taipei": [
+      { ko: "우육면", en: "Beef noodle soup", local: "牛肉麵", rom: "niúròu miàn", kr: "뉴러우미엔", kind: "noodle" },
+      { ko: "루러우판", en: "Lu rou fan", local: "滷肉飯", rom: "lǔ ròu fàn", kr: "루러우판", kind: "rice" },
+      { ko: "샤오롱바오", en: "Xiaolongbao", local: "小籠包", rom: "xiǎolóngbāo", kr: "샤오롱바오", kind: "food" },
+      { ko: "오아젠", en: "Oyster omelette", local: "蚵仔煎", rom: "ézǐ jiān", kr: "어쯔젠", kind: "food" },
+      { ko: "버블 밀크티", en: "Bubble milk tea", local: "珍珠奶茶", rom: "zhēnzhū nǎichá", kr: "전주 나이차", kind: "drink" },
+    ],
+    "tokyo": [
+      { ko: "라멘", en: "Ramen", local: "ラーメン", rom: "rāmen", kr: "라멘", kind: "noodle" },
+      { ko: "스시", en: "Sushi", local: "寿司", rom: "sushi", kr: "스시", kind: "rice" },
+      { ko: "야키토리", en: "Yakitori", local: "焼き鳥", rom: "yakitori", kr: "야키토리", kind: "food" },
+      { ko: "소바", en: "Soba", local: "そば", rom: "soba", kr: "소바", kind: "noodle" },
+      { ko: "우동", en: "Udon", local: "うどん", rom: "udon", kr: "우동", kind: "noodle" },
+    ],
+    "vancouver": [
+      { ko: "스시", en: "Sushi", local: "Sushi", kind: "rice" },
+      { ko: "푸틴", en: "Poutine", local: "Poutine", kind: "food" },
+      { ko: "연어 요리", en: "Salmon", local: "Salmon", kind: "food" },
+      { ko: "라멘", en: "Ramen", local: "Ramen", kind: "noodle" },
+      { ko: "나나이모 바", en: "Nanaimo bar", local: "Nanaimo bar", kind: "dessert" },
+    ],
+    "venice": [
+      { ko: "치케티", en: "Cicchetti", local: "Cicchetti", kind: "food" },
+      { ko: "먹물 파스타", en: "Squid ink pasta", local: "Pasta al nero di seppia", kind: "noodle" },
+      { ko: "에스프레소", en: "Espresso", local: "Caffè", kind: "drink" },
+      { ko: "젤라토", en: "Gelato", local: "Gelato", kind: "dessert" },
+      { ko: "스프리츠", en: "Spritz", local: "Spritz", kind: "drink" },
+    ],
+    "vienna": [
+      { ko: "슈니첼", en: "Schnitzel", local: "Schnitzel", kind: "food" },
+      { ko: "작허토르테", en: "Sachertorte", local: "Sachertorte", kind: "dessert" },
+      { ko: "캐제크라이너", en: "Käsekrainer", local: "Käsekrainer", kind: "food" },
+      { ko: "아펠슈트루델", en: "Apfelstrudel", local: "Apfelstrudel", kind: "dessert" },
+      { ko: "멜란게", en: "Coffee", local: "Melange", kind: "drink" },
+    ],
+    "zurich": [
+      { ko: "퐁뒤", en: "Fondue", local: "Fondue", kind: "food" },
+      { ko: "라클레트", en: "Raclette", local: "Raclette", kind: "food" },
+      { ko: "뢰스티", en: "Rösti", local: "Rösti", kind: "food" },
+      { ko: "촙", en: "Zopf", local: "Zopf", kind: "food" },
+      { ko: "핫초코", en: "Hot chocolate", local: "Heisse Schoggi", kind: "drink" },
     ],
   };
   const ORDER_QTY = {
@@ -2971,9 +3503,9 @@
   };
   // What a dish kind offers when the spot carries no option list of its own.
   const KIND_DEFAULT_OPTS = {
-    rice: ["mild", "sauce", "less-salt", "takeaway"],
-    noodle: ["mild", "coriander", "noodle-less", "takeaway"],
-    food: ["mild", "sauce", "takeaway"],
+    rice: ["mild", "sauce", "less-salt", "water", "takeaway"],
+    noodle: ["mild", "coriander", "noodle-less", "water", "takeaway"],
+    food: ["mild", "sauce", "less-salt", "water", "takeaway"],
     drink: ["ice", "less-ice", "sweet", "takeaway"],
     dessert: ["sweet", "takeaway"],
   };
@@ -3130,7 +3662,7 @@
     const ids = dishOptIds(meta, s, kind);
     if (!ids.length) return "";
     const head = ids.slice(0, 4), rest = ids.slice(4);
-    return `<p class="ob-lab">${ko ? "옵션" : "Options"}<em>${esc((KIND_WORD[kind] || KIND_WORD.food)[ko ? 0 : 1])}</em></p>
+    return `<p class="ob-lab">${ko ? "옵션" : "Options"}<em> · ${esc((KIND_WORD[kind] || KIND_WORD.food)[ko ? 0 : 1])}</em></p>
       <div class="chips ob-extras">${head.map(id => `<button type="button" class="chip" data-extra="${esc(id)}">${esc(optLabel(id, ko))}</button>`).join("")}
       ${rest.length ? `<button type="button" class="chip chip-more" data-omore="1">${ko ? `더보기 +${rest.length}` : `More +${rest.length}`}</button>` : ""}</div>
       ${rest.length ? `<div class="chips ob-extras ob-extras-more" hidden>${rest.map(id => `<button type="button" class="chip" data-extra="${esc(id)}">${esc(optLabel(id, ko))}</button>`).join("")}</div>` : ""}`;
@@ -3890,12 +4422,12 @@
         <div class="hd-now"><i class="hn-dot ${esc(st)}"></i><b>${esc(clock ? clock.hhmm : "--:--")}</b><span>${esc(ko ? lbl[0] : lbl[1])}</span>${cur ? `<em>${esc(L(cur[3]))}</em>` : ""}</div>
         <p class="hd-sub">${esc(vibeWord)} · ${ko ? `스팟 ${mine.length}곳` : `${mine.length} spots`}${fees.length ? ` · ${ko ? `유료 ${fees.length}곳 ` : `paid ${fees.length}: `}${meta.sym}${shortNum(feeLo, meta.cur)}${feeLo !== feeHi ? "–" + shortNum(feeHi, meta.cur) : ""}` : ""}</p>
         <div class="hd-acts">
-          <button type="button" class="hd-stamp${stamped ? " on" : ""}" id="hoodStamp"><span>${stamped ? "✓" : "○"}</span><b>${stamped ? (ko ? "다녀옴" : "Been here") : (ko ? "다녀옴 도장" : "Stamp it")}</b></button>
+          <button type="button" class="hd-stamp${stamped ? " on" : ""}" id="hoodStamp"><span>${stamped ? "✓" : "○"}</span><b>${stamped ? (ko ? "다녀옴" : "Been here") : (ko ? "다녀옴 표시" : "Mark visited")}</b></button>
           <span class="hd-prog">${ko ? `가본 동네 ${doneN}/${total}` : `stamped ${doneN}/${total}`}</span>
         </div>
       </div>
       <section class="hd-sec" id="hoodVibe" ${showCards.length ? "" : "hidden"}>
-        <div class="secthead"><h2>${ko ? "이 동네 결" : "What this district feels like"}</h2><span>${ko ? "리듬·행동만" : "rhythm, not live status"}</span></div>
+        <div class="secthead"><h2>${ko ? "이 동네 분위기" : "What this district feels like"}</h2><span>${ko ? "시간대별 현지인 행동" : "rhythm, not live status"}</span></div>
         <div class="lv-rail">${showCards.map((r, i) => {
           let dont = r.dont ? (ko ? r.dont.ko : r.dont.en) : "";
           let tip = r.do ? (ko ? r.do.ko : r.do.en) : (ko ? r.tip.ko : r.tip.en);
@@ -3926,7 +4458,7 @@
       const on = toggleHoodStamp(meta.slug, stampKey);
       stampBtn.classList.toggle("on", on);
       stampBtn.querySelector("span").textContent = on ? "✓" : "○";
-      stampBtn.querySelector("b").textContent = on ? (ko ? "다녀옴" : "Been here") : (ko ? "다녀옴 도장" : "Stamp it");
+      stampBtn.querySelector("b").textContent = on ? (ko ? "다녀옴" : "Been here") : (ko ? "다녀옴 표시" : "Mark visited");
       const prog = box.querySelector(".hd-prog");
       if (prog) {
         const n = Object.keys(hoodStamps(meta.slug)).filter(id => liveAreas.some(a => a.id === id)).length;
@@ -5324,8 +5856,19 @@
   // you were quoted (judgement), and the single number to say back (counter-offer).
   // The gauge keeps the shape without repeating the amounts, and the haggle ladder
   // sits behind a closed <details> so a phone screen is not five prices at once.
+  // The range depends on what is being priced: a bowl of noodles has no tolls and a
+  // fridge magnet has no portion size. One shared sentence told every item the same
+  // story, so the condition line now follows the item's category.
+  function judgeCondFor(it) {
+    const by = t("judgeCondBy") || {};
+    return (it && by[it.c]) || t("judgeCond");
+  }
   function judgeHTML(it, city) {
     const sym = city.sym, cur = city.cur;
+    // the gauge's three marks, so a bar without numbers is not a guessing game
+    const gLo = Number(it.f && it.f[0]) || 0, gHi = Number(it.f && it.f[1]) || 0;
+    const gRip = Number(it.cau) || Number(it.rip) || gHi * 1.25;
+    const gAmt = (v) => (v > 0 ? sym + shortNum(v, cur) : "");
     return `<div class="judge">
         <div class="judge-label"><span>${t("fairRange")}</span><b>${esc(range(it, city))} <em>${esc(homeRange(it, cur))}</em></b></div>
         <label class="judge-in"><span>${sym}</span><input id="jIn" type="text" inputmode="decimal" autocomplete="off" placeholder="${esc(t("pricePh"))}" aria-label="${esc(t("pricePh"))} (${esc(cur)})"><em>${cur}</em></label>
@@ -5333,8 +5876,9 @@
         <div class="gauge" id="gauge">
           <div class="g-track"><i class="z-fair"></i><i class="z-nego"></i><i class="z-rip"></i><b class="g-mark" id="gMark"></b></div>
           <div class="g-labels"><span class="gl-fair">${t("fair")}</span><span class="gl-nego">${t("negoBand")}</span><span class="gl-rip">${t("ripShort")}</span></div>
+          <div class="g-nums" aria-hidden="true"><span class="gn-lo">${esc(gAmt(gLo))}</span><span class="gn-hi">${esc(gAmt(gHi))}</span><span class="gn-rip">${esc(gAmt(gRip))}</span></div>
         </div>
-        <p class="judge-cond">${esc(t("judgeCond"))}</p>
+        <p class="judge-cond">${esc(judgeCondFor(it))}</p>
         <div class="verdict" id="verdict"><span class="v-chip">—</span><span class="v-main">${t("verdictIdle")}</span><span class="v-sub"></span></div>
         <div class="offer-slot" id="offerSlot"></div>
       </div>`;
@@ -5533,7 +6077,7 @@
     if (kind !== "nego" && kind !== "rip") { slot.innerHTML = ""; return; }
     // a posted fare has no counter-offer to make: the alternatives are the answer
     if (!isHaggleable(it)) {
-      slot.innerHTML = `<p class="offer-posted">${state.lang === "ko" ? "게시된 가격 범위입니다 — 흥정 대상이 아니에요. 아래에서 다른 선택을 보세요." : "A posted range, not a quote — there is nothing to counter. See the options below."}</p>` + altsHTML(city, it);
+      slot.innerHTML = `<p class="offer-posted">${state.lang === "ko" ? "이 도시의 게시된 가격 범위(메뉴판·정찰제)입니다 — 부른 값이 아니라 기준이고, 흥정 대상이 아니에요. 아래에서 다른 선택을 보세요." : "This is the city's posted range, not a quote — there is nothing to counter. See the options below."}</p>` + altsHTML(city, it);
       bindAlts(city, it);
       return;
     }
@@ -5604,7 +6148,14 @@
     fruit: [["이 값이면 사지 마세요", "Don't buy at this price"], ["다른 노점 가격을 확인하세요", "Check another stall"], ["사지 마세요", "Don't buy"]],
     mart: [["이 값이면 사지 마세요", "Don't buy at this price"], ["다른 매장 가격을 확인하세요", "Check another store"], ["사지 마세요", "Don't buy"]],
   };
-  const ripCopy = (it) => { const c = state.lang === "ko" ? 0 : 1; const row = RIP_COPY[it && it.c] || RIP_COPY.gift; return row[c]; };
+  // v11.8: the old call returned a [KO, EN] pair for the current language, so
+  // `[1]` put the English sentence under the Korean verdict. Pick the column once
+  // and read both lines from it.
+  const ripCopy = (it, which) => {
+    const c = state.lang === "ko" ? 0 : 1;
+    const row = RIP_COPY[it && it.c] || RIP_COPY.gift;
+    return which === "sub" ? row[1][c] : row[0][c];
+  };
   function updateJudge(it, city) {
     const v = numVal($("#jIn").value);
     const h = homeC();
@@ -5630,7 +6181,7 @@
       const map = {
         fair: [t("fair"), "🟢", t("payFair"), ""],
         nego: [t("negotiable"), "🟡", t("payNego"), state.lang === "ko" ? "아래 추천가부터 다시 부르세요" : "Open again at the counter price below"],
-        rip: [t("rip"), "🔴", ripCopy(it)[0], ripCopy(it)[1]],
+        rip: [t("rip"), "🔴", ripCopy(it, "main"), ripCopy(it, "sub")],
       };
       const m = map[kind];
       vd.querySelector(".v-chip").textContent = m[0];
@@ -5672,6 +6223,34 @@
     return out;
   }
   const qjFlat = (s) => String(s == null ? "" : s).toLowerCase().replace(/[\s·,\.\-–()/]+/g, "");
+  // A traveller types the word they use, the data uses the shop's word: "티셔츠"
+  // found nothing while "코끼리 패턴 반팔 셔츠" sat right there. Each alias expands
+  // both ways inside the index, so a synonym is a real hit, not a last-resort scan.
+  const QJ_SYN = {
+    "티셔츠": ["셔츠", "반팔", "tee", "t-shirt"],
+    "셔츠": ["티셔츠", "남방", "shirt"],
+    "원피스": ["드레스", "dress"],
+    "바지": ["팬츠", "pants", "trousers"],
+    "신발": ["슬리퍼", "샌들", "운동화", "shoes", "sneakers"],
+    "모자": ["캡", "hat", "cap"],
+    "가방": ["백", "bag"],
+    "커피": ["아메리카노", "라떼", "coffee", "americano", "latte"],
+    "맥주": ["비어", "beer"],
+    "물": ["생수", "water"],
+    "과일": ["망고", "바나나", "fruit", "mango"],
+    "마사지": ["스파", "massage", "spa"],
+    "입장료": ["입장권", "티켓", "ticket", "entry"],
+    "택시": ["미터", "taxi", "meter"],
+    "버스": ["bus"],
+    "유심": ["sim", "데이터"],
+    "기념품": ["자석", "souvenir", "magnet"],
+  };
+  const QJ_SYN_BY_KEY = {};
+  // A three-letter Latin alias matches inside longer words ("tee" inside
+  // "mangosteen", "bag" inside "baguette"), so short Latin aliases stay out of
+  // the index; Hangul aliases of two syllables are safe.
+  const qjAliasOk = (a) => (/[가-힣]/.test(a) ? a.length >= 2 : a.length >= 4);
+  Object.keys(QJ_SYN).forEach(k => { QJ_SYN_BY_KEY[qjFlat(k)] = QJ_SYN[k].map(qjFlat).filter(qjAliasOk); });
   // One index per city load: matching 400 rows on every keystroke is a scan, not a
   // build, so the rows are prepared once (name, original name, sub line, category).
   function qjIndex(pack) {
@@ -5685,9 +6264,21 @@
       return {
         it, ko, en, sk, se, cat, catEn,
         nKo: qjFlat(ko), nEn: qjFlat(en),
-        hay: qjFlat(ko + " " + en + " " + sk + " " + se + " " + cat + " " + catEn),
+        hay: qjFlat(ko + " " + en + " " + sk + " " + se + " " + cat + " " + catEn + " " + QJ_ALIAS_TXT(qjFlat(ko + " " + en))),
       };
     });
+  }
+  // the aliases an item's own name implies (shirt → t-shirt, mango → fruit)
+  function QJ_ALIAS_TXT(flat) {
+    const extra = [];
+    Object.keys(QJ_SYN_BY_KEY).forEach(k => {
+      const aliases = QJ_SYN_BY_KEY[k];
+      if (flat.includes(k) || aliases.some(a => flat.includes(a))) {
+        extra.push(k);
+        aliases.forEach(a => extra.push(a));
+      }
+    });
+    return Array.from(new Set(extra)).join(" ");
   }
   function qjScore(row, qn) {
     if (!qn) return 0;
@@ -6119,7 +6710,14 @@
   function emgRows(city) {
     const rows = (city.emg || []).map(e => ({ k: e.k, n: e.n, t: L(e.t), tel: String(e.n).replace(/[^0-9+]/g, "") }));
     const cons = M.consular;
-    if (cons) rows.push({ k: "consular", n: cons.num, t: t("consular"), tel: cons.tel });
+    // 0404 only works from inside Korea; a traveller abroad has to dial the
+    // international number. Show the international one and keep the local short
+    // code in the label so a call from a Korean phone still makes sense.
+    if (cons) {
+      const intl = cons.intl || cons.num;
+      const local = cons.num && cons.num !== intl ? ` · ${state.lang === "ko" ? "한국에서 " : "in Korea "}${cons.num}` : "";
+      rows.push({ k: "consular", n: intl, t: t("consular") + local, tel: cons.tel });
+    }
     return rows;
   }
   async function copyText(txt) {
@@ -6150,11 +6748,440 @@
     { k: "stay", ko: "숙소·편의", en: "Hotel & practical", ico: "i-bed" },
   ];
   const SHOW_WHEN = {
-    dining: ["숫가락 드기 전에", "before you order"],
+    dining: ["숟가락 들기 전에", "before you order"],
     taxi: ["차에 타기 직전", "at the kerb"],
     shop: ["값을 물을 때", "asking the price"],
     diet: ["주문 전에 한 번 더", "before ordering"],
     stay: ["프런트·매장에서", "at the desk"],
+  };
+  // v11.8: the country book carries ten lines; five show-card categories split them
+  // three ways, so a category held one or two cards. These are the everyday asks a
+  // traveller actually makes, in the country's own language, and each one is filed
+  // under the card where it is used.
+  const SHOW_EXTRA = {
+    "en": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "What do you recommend?" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Can I pay by card?" },
+      { cat: "dining", ko: "영수증 주세요", en: "A receipt, please", loc: "Could I have a receipt, please?" },
+      { cat: "dining", ko: "2인분 주세요", en: "Two portions, please", loc: "Two portions, please" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "To the airport, please" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "What's the total?" },
+      { cat: "taxi", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Can I pay by card?" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "Please wait here a moment" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "Could you show me another one?" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "Is tax-free shopping available?" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "A bag, please" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "I have a peanut allergy" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "Do you have vegetarian dishes?" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "Can you make it gluten-free?" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "Can I leave my luggage here?" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "What's the Wi-Fi password?" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "What time is breakfast?" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "I'd like to check in" },
+    ],
+    "th": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "แนะนำอะไรดีครับ/ค่ะ", rom: "nae-nam a-rai dii khráp/khâ", kr: "내남 아라이 디 캅/카" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "จ่ายบัตรได้ไหมครับ/ค่ะ", rom: "jàai bàt dâi mái khráp/khâ", kr: "짜이 받 다이 마이 캅/카" },
+      { cat: "dining", ko: "영수증 주세요", en: "A receipt, please", loc: "ขอใบเสร็จด้วยครับ/ค่ะ", rom: "khɔ̌ɔ bai-sèt dûai khráp/khâ", kr: "커 바이셋 두아이 캅/카" },
+      { cat: "dining", ko: "2인분 주세요", en: "Two portions, please", loc: "ขอสองที่ครับ/ค่ะ", rom: "khɔ̌ɔ sɔ̌ɔng thîi khráp/khâ", kr: "커 송 티 캅/카" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "ไปสนามบินครับ/ค่ะ", rom: "pai sà-nǎam-bin khráp/khâ", kr: "빠이 사남빈 캅/카" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "ทั้งหมดเท่าไหร่ครับ/ค่ะ", rom: "tháng-mòt thâo-rài khráp/khâ", kr: "탕못 타오라이 캅/카" },
+      { cat: "taxi", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "จ่ายด้วยบัตรเครดิตได้ไหมครับ/ค่ะ", rom: "jàai dûai bàt khrêe-dìt dâi mái", kr: "짜이 두아이 받 크레딧 다이 마이" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "รอสักครู่นะครับ/ค่ะ", rom: "rɔɔ sàk khrûu khráp/khâ", kr: "러 삭 크루 캅/카" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "ขอดูอันอื่นหน่อยครับ/ค่ะ", rom: "khɔ̌ɔ duu an ʉ̀ʉn nɔ̀i", kr: "커 두 안 으은 노이" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "ขอคืนภาษีได้ไหมครับ/ค่ะ", rom: "khɔ̌ɔ khuʉn phaa-sǐi dâi mái", kr: "커 큰 파시 다이 마이" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "ขอถุงด้วยครับ/ค่ะ", rom: "khɔ̌ɔ thǔng dûai", kr: "커 퉁 두아이" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "แพ้ถั่วครับ/ค่ะ", rom: "pháe thùa khráp/khâ", kr: "패 투아 캅/카" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "มีเมนูเจไหมครับ/ค่ะ", rom: "mii mee-nuu jee mái", kr: "미 메누 제 마이" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "ไม่ใส่แป้งสาลีได้ไหมครับ/ค่ะ", rom: "mâi sài pâeng sǎa-lii dâi mái", kr: "마이 싸이 팽 살리 다이 마이" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "ฝากกระเป๋าได้ไหมครับ/ค่ะ", rom: "fàak krà-pǎo dâi mái", kr: "파크 끄라빠오 다이 마이" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "รหัสไวไฟคืออะไรครับ/ค่ะ", rom: "rá-hàt wai-fai khʉʉ a-rai", kr: "라핫 와이파이 크 아라이" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "อาหารเช้าเริ่มกี่โมงครับ/ค่ะ", rom: "aa-hǎan cháo rə̂əm kìi moong", kr: "아한 차오 름 키 몽" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "ขอเช็คอินครับ/ค่ะ", rom: "khɔ̌ɔ chék-in khráp/khâ", kr: "커 첵인 캅/카" },
+    ],
+    "ja": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "おすすめは何ですか？", rom: "osusume wa nan desu ka", kr: "오스스메 와 난 데스까" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "カードで払えますか？", rom: "kādo de haraemasu ka", kr: "카도 데 하라에마스까" },
+      { cat: "dining", ko: "2인분 주세요", en: "Two portions, please", loc: "二人分お願いします", rom: "futari-bun onegaishimasu", kr: "후타리분 오네가이시마스" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "空港までお願いします", rom: "kūkō made onegaishimasu", kr: "쿠코 마데 오네가이시마스" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "全部でいくらですか？", rom: "zenbu de ikura desu ka", kr: "젠부 데 이쿠라 데스까" },
+      { cat: "taxi", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "クレジットカードは使えますか？", rom: "kurejitto kādo wa tsukaemasu ka", kr: "쿠레짓토 카도 와 츠카에마스까" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "ここで少し待ってください", rom: "koko de sukoshi matte kudasai", kr: "코코 데 스코시 맛테 쿠다사이" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "別のものを見せてください", rom: "betsu no mono o misete kudasai", kr: "베츠노 모노 오 미세테 쿠다사이" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "免税できますか？", rom: "menzei dekimasu ka", kr: "멘제이 데키마스까" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "袋をください", rom: "fukuro o kudasai", kr: "후쿠로 오 쿠다사이" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "ピーナッツアレルギーがあります", rom: "pīnattsu arerugī ga arimasu", kr: "피낫츠 아레루기 가 아리마스" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "ベジタリアンメニューはありますか？", rom: "bejitarian menyū wa arimasu ka", kr: "베지타리안 메뉴 와 아리마스까" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "グルテンフリーにできますか？", rom: "guruten furī ni dekimasu ka", kr: "구루텐 후리 니 데키마스까" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "荷物を預かってもらえますか？", rom: "nimotsu o azukatte moraemasu ka", kr: "니모츠 오 아즈캇테 모라에마스까" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "Wi-Fiのパスワードは何ですか？", rom: "waifai no pasuwādo wa nan desu ka", kr: "와이파이 노 파스와도 와 난 데스까" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "朝食は何時からですか？", rom: "chōshoku wa nanji kara desu ka", kr: "초쇼쿠 와 난지 카라 데스까" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "チェックインをお願いします", rom: "chekku in o onegaishimasu", kr: "첵쿠인 오 오네가이시마스" },
+    ],
+    "zh": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "有什么推荐的？", rom: "yǒu shénme tuījiàn de", kr: "유 션머 투이지앤 더" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "可以刷卡吗？", rom: "kěyǐ shuākǎ ma", kr: "커이 슈아카 마" },
+      { cat: "dining", ko: "영수증 주세요", en: "A receipt, please", loc: "请给我收据", rom: "qǐng gěi wǒ shōujù", kr: "칭 게이 워 쇼우쥐" },
+      { cat: "dining", ko: "2인분 주세요", en: "Two portions, please", loc: "两份，谢谢", rom: "liǎng fèn, xièxie", kr: "량 펀, 셰셰" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "去机场，谢谢", rom: "qù jīchǎng, xièxie", kr: "취 지창, 셰셰" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "一共多少钱？", rom: "yígòng duōshao qián", kr: "이궁 둬샤오 치엔" },
+      { cat: "taxi", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "可以刷卡吗？", rom: "kěyǐ shuākǎ ma", kr: "커이 슈아카 마" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "请在这里等一下", rom: "qǐng zài zhèlǐ děng yíxià", kr: "칭 짜이 저리 덩 이샤" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "可以看别的吗？", rom: "kěyǐ kàn bié de ma", kr: "커이 칸 비에 더 마" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "可以退税吗？", rom: "kěyǐ tuìshuì ma", kr: "커이 투이수이 마" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "请给我袋子", rom: "qǐng gěi wǒ dàizi", kr: "칭 게이 워 다이쯔" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "我对花生过敏", rom: "wǒ duì huāshēng guòmǐn", kr: "워 두이 화성 궈민" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "有素食吗？", rom: "yǒu sùshí ma", kr: "유 수스 마" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "可以无麸质吗？", rom: "kěyǐ wú fūzhì ma", kr: "커이 우 푸즈 마" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "可以寄放行李吗？", rom: "kěyǐ jìfàng xínglǐ ma", kr: "커이 지팡 싱리 마" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "Wi-Fi密码是多少？", rom: "Wi-Fi mìmǎ shì duōshao", kr: "와이파이 미마 스 둬샤오" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "早餐几点开始？", rom: "zǎocān jǐ diǎn kāishǐ", kr: "짜오찬 지 디앤 카이스" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "我想办入住", rom: "wǒ xiǎng bàn rùzhù", kr: "워 샹 반 루주" },
+    ],
+    "zh-hant": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "有什麼推薦的？", rom: "yǒu shénme tuījiàn de", kr: "유 션머 투이지앤 더" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "可以刷卡嗎？", rom: "kěyǐ shuākǎ ma", kr: "커이 슈아카 마" },
+      { cat: "dining", ko: "영수증 주세요", en: "A receipt, please", loc: "請給我收據", rom: "qǐng gěi wǒ shōujù", kr: "칭 게이 워 쇼우쥐" },
+      { cat: "dining", ko: "2인분 주세요", en: "Two portions, please", loc: "兩份，謝謝", rom: "liǎng fèn, xièxie", kr: "량 펀, 셰셰" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "去機場，謝謝", rom: "qù jīchǎng, xièxie", kr: "취 지창, 셰셰" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "一共多少錢？", rom: "yígòng duōshao qián", kr: "이궁 둬샤오 치엔" },
+      { cat: "taxi", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "可以刷卡嗎？", rom: "kěyǐ shuākǎ ma", kr: "커이 슈아카 마" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "請在這裡等一下", rom: "qǐng zài zhèlǐ děng yíxià", kr: "칭 짜이 저리 덩 이샤" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "可以看別的嗎？", rom: "kěyǐ kàn bié de ma", kr: "커이 칸 비에 더 마" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "可以退稅嗎？", rom: "kěyǐ tuìshuì ma", kr: "커이 투이수이 마" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "請給我袋子", rom: "qǐng gěi wǒ dàizi", kr: "칭 게이 워 다이쯔" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "我對花生過敏", rom: "wǒ duì huāshēng guòmǐn", kr: "워 두이 화성 궈민" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "有素食嗎？", rom: "yǒu sùshí ma", kr: "유 수스 마" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "可以無麩質嗎？", rom: "kěyǐ wú fūzhì ma", kr: "커이 우 푸즈 마" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "可以寄放行李嗎？", rom: "kěyǐ jìfàng xínglǐ ma", kr: "커이 지팡 싱리 마" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "Wi-Fi密碼是多少？", rom: "Wi-Fi mìmǎ shì duōshao", kr: "와이파이 미마 스 둬샤오" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "早餐幾點開始？", rom: "zǎocān jǐ diǎn kāishǐ", kr: "짜오찬 지 디앤 카이스" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "我想辦入住", rom: "wǒ xiǎng bàn rùzhù", kr: "워 샹 반 루주" },
+    ],
+    "fr": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "Qu'est-ce que vous recommandez ?" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Je peux payer par carte ?" },
+      { cat: "dining", ko: "영수증 주세요", en: "A receipt, please", loc: "Un reçu, s'il vous plaît" },
+      { cat: "dining", ko: "2인분 주세요", en: "Two portions, please", loc: "Deux portions, s'il vous plaît" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "À l'aéroport, s'il vous plaît" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "C'est combien en tout ?" },
+      { cat: "taxi", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Je peux payer par carte ?" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "Attendez ici un instant, s'il vous plaît" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "Vous pouvez m'en montrer un autre ?" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "La détaxe est possible ?" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "Un sac, s'il vous plaît" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "Je suis allergique aux cacahuètes" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "Vous avez des plats végétariens ?" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "Sans gluten, c'est possible ?" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "Je peux laisser mes bagages ?" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "Quel est le mot de passe du Wi-Fi ?" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "Le petit-déjeuner est à quelle heure ?" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "Je voudrais faire le check-in" },
+    ],
+    "it": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "Cosa mi consiglia?" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Posso pagare con la carta?" },
+      { cat: "dining", ko: "영수증 주세요", en: "A receipt, please", loc: "Uno scontrino, per favore" },
+      { cat: "dining", ko: "2인분 주세요", en: "Two portions, please", loc: "Due porzioni, per favore" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "All'aeroporto, per favore" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "Quanto è in tutto?" },
+      { cat: "taxi", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Posso pagare con la carta?" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "Aspetti qui un momento, per favore" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "Me ne fa vedere un altro?" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "Si può fare il tax free?" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "Un sacchetto, per favore" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "Sono allergico alle arachidi" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "Avete piatti vegetariani?" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "Senza glutine, è possibile?" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "Posso lasciare i bagagli?" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "Qual è la password del Wi-Fi?" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "A che ora è la colazione?" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "Vorrei fare il check-in" },
+    ],
+    "es": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "¿Qué me recomienda?" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "¿Puedo pagar con tarjeta?" },
+      { cat: "dining", ko: "영수증 주세요", en: "A receipt, please", loc: "Un recibo, por favor" },
+      { cat: "dining", ko: "2인분 주세요", en: "Two portions, please", loc: "Dos raciones, por favor" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "Al aeropuerto, por favor" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "¿Cuánto es en total?" },
+      { cat: "taxi", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "¿Puedo pagar con tarjeta?" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "Espere aquí un momento, por favor" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "¿Me enseña otro?" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "¿Se puede pedir la devolución de impuestos?" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "Una bolsa, por favor" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "Soy alérgico a los cacahuetes" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "¿Tienen platos vegetarianos?" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "¿Sin gluten, es posible?" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "¿Puedo dejar el equipaje?" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "¿Cuál es la contraseña del wifi?" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "¿A qué hora es el desayuno?" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "Quisiera hacer el check-in" },
+    ],
+    "pt": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "O que recomenda?" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Posso pagar com cartão?" },
+      { cat: "dining", ko: "영수증 주세요", en: "A receipt, please", loc: "Um recibo, por favor" },
+      { cat: "dining", ko: "2인분 주세요", en: "Two portions, please", loc: "Duas doses, por favor" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "Para o aeroporto, por favor" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "Quanto é ao todo?" },
+      { cat: "taxi", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Posso pagar com cartão?" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "Espere aqui um momento, por favor" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "Pode mostrar-me outro?" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "Pode fazer a devolução do IVA?" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "Um saco, por favor" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "Sou alérgico a amendoim" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "Têm pratos vegetarianos?" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "Sem glúten, é possível?" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "Posso deixar a bagagem?" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "Qual é a palavra-passe do Wi-Fi?" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "A que horas é o pequeno-almoço?" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "Gostaria de fazer o check-in" },
+    ],
+    "cs": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "Co doporučujete?" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Můžu platit kartou?" },
+      { cat: "dining", ko: "영수증 주세요", en: "A receipt, please", loc: "Účtenku, prosím" },
+      { cat: "dining", ko: "2인분 주세요", en: "Two portions, please", loc: "Dvě porce, prosím" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "Na letiště, prosím" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "Kolik to je celkem?" },
+      { cat: "taxi", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Můžu platit kartou?" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "Počkejte tu chvíli, prosím" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "Můžete mi ukázat jiný?" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "Je možné vrácení DPH?" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "Tašku, prosím" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "Mám alergii na arašídy" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "Máte vegetariánská jídla?" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "Bez lepku, je to možné?" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "Můžu tu nechat zavazadla?" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "Jaké je heslo k Wi-Fi?" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "V kolik hodin je snídaně?" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "Chtěl bych se ubytovat" },
+    ],
+    "hu": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "Mit ajánl?" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Fizethetek kártyával?" },
+      { cat: "dining", ko: "영수증 주세요", en: "A receipt, please", loc: "Kérek egy nyugtát" },
+      { cat: "dining", ko: "2인분 주세요", en: "Two portions, please", loc: "Két adagot, kérem" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "A repülőtérre, kérem" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "Mennyi összesen?" },
+      { cat: "taxi", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Fizethetek kártyával?" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "Kérem, várjon itt egy kicsit" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "Megmutatna egy másikat?" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "Lehet áfát visszaigényelni?" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "Kérek egy szatyrot" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "Földimogyoró-allergiám van" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "Van vegetáriánus étel?" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "Gluténmentesen elkészíthető?" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "Itt hagyhatom a csomagomat?" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "Mi a Wi-Fi jelszava?" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "Hánykor van a reggeli?" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "Szeretnék bejelentkezni" },
+    ],
+    "tr": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "Ne önerirsiniz?" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Kartla ödeyebilir miyim?" },
+      { cat: "dining", ko: "영수증 주세요", en: "A receipt, please", loc: "Fiş alabilir miyim?" },
+      { cat: "dining", ko: "2인분 주세요", en: "Two portions, please", loc: "İki porsiyon, lütfen" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "Havalimanına, lütfen" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "Toplam ne kadar?" },
+      { cat: "taxi", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Kartla ödeyebilir miyim?" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "Burada biraz bekleyin, lütfen" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "Başka bir tane gösterebilir misiniz?" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "Vergi iadesi yapılıyor mu?" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "Bir poşet, lütfen" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "Fıstık alerjim var" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "Vejetaryen yemeğiniz var mı?" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "Glutensiz olabilir mi?" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "Bagajımı bırakabilir miyim?" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "Wi-Fi şifresi nedir?" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "Kahvaltı saat kaçta?" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "Giriş yapmak istiyorum" },
+    ],
+    "ar": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "بماذا تنصحني؟", rom: "bimādhā tanṣaḥunī", kr: "비마자 탄사흐니" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "هل يمكنني الدفع بالبطاقة؟", rom: "hal yumkinunī ad-dafʿ bil-biṭāqa", kr: "할 윰키누니 앗다프 빌비타카" },
+      { cat: "dining", ko: "영수증 주세요", en: "A receipt, please", loc: "فاتورة من فضلك", rom: "fātūra min faḍlik", kr: "파투라 민 파들릭" },
+      { cat: "dining", ko: "2인분 주세요", en: "Two portions, please", loc: "حصتان من فضلك", rom: "ḥiṣṣatān min faḍlik", kr: "히싸탄 민 파들릭" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "إلى المطار من فضلك", rom: "ilā al-maṭār min faḍlik", kr: "일라 알마타르 민 파들릭" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "كم المجموع؟", rom: "kam al-majmūʿ", kr: "캄 알마즈무" },
+      { cat: "taxi", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "هل يمكنني الدفع بالبطاقة؟", rom: "hal yumkinunī ad-dafʿ bil-biṭāqa", kr: "할 윰키누니 앗다프 빌비타카" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "انتظر هنا قليلاً من فضلك", rom: "intaẓir hunā qalīlan min faḍlik", kr: "인타지르 후나 칼릴란 민 파들릭" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "هل يمكنني رؤية غيره؟", rom: "hal yumkinunī ruʾyat ghayrih", kr: "할 윰키누니 루야트 가이리" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "هل يمكن استرداد الضريبة؟", rom: "hal yumkin istirdād aḍ-ḍarība", kr: "할 윰킨 이스티르다드 앗다리바" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "كيس من فضلك", rom: "kīs min faḍlik", kr: "키스 민 파들릭" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "لدي حساسية من الفول السوداني", rom: "ladayya ḥasāsiyya min al-fūl as-sūdānī", kr: "라다야 하사시야 민 알풀 앗수다니" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "هل لديكم أطباق نباتية؟", rom: "hal ladaykum aṭbāq nabātiyya", kr: "할 라다이쿰 아트바크 나바티야" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "بدون غلوتين من فضلك", rom: "bidūn ghūtīn min faḍlik", kr: "비둔 글루틴 민 파들릭" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "هل يمكنني ترك أمتعتي؟", rom: "hal yumkinunī tark amtiʿatī", kr: "할 윰키누니 타르크 암티아티" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "ما كلمة مرور الواي فاي؟", rom: "mā kalimat murūr al-wāy fāy", kr: "마 칼리마트 무루르 알와이파이" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "في أي ساعة الفطور؟", rom: "fī ayy sāʿa al-fuṭūr", kr: "피 아이 사아 알푸투르" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "أريد تسجيل الدخول", rom: "urīd tasjīl ad-dukhūl", kr: "우리드 타스질 앗두훌" },
+    ],
+    "hi": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "आप क्या सुझाव देंगे?", rom: "āp kyā sujhāv deṅge", kr: "아프 캬 수자브 덴게" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "क्या मैं कार्ड से भुगतान कर सकता हूँ?", rom: "kyā maiṁ kārḍ se bhugatān kar saktā hūṁ", kr: "캬 마인 카드 세 부가탄 카르 삭타 훈" },
+      { cat: "dining", ko: "영수증 주세요", en: "A receipt, please", loc: "रसीद दीजिए", rom: "rasīd dījie", kr: "라시드 디지에" },
+      { cat: "dining", ko: "2인분 주세요", en: "Two portions, please", loc: "दो प्लेट, कृपया", rom: "do pleṭ, kṛpayā", kr: "도 플레트 크르파야" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "एयरपोर्ट चलिए", rom: "eyarporṭ chaliye", kr: "에어포트 찰리에" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "कुल कितना है?", rom: "kul kitnā hai", kr: "쿨 키트나 하이" },
+      { cat: "taxi", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "कार्ड चलेगा?", rom: "kārḍ calegā", kr: "카드 찰레가" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "यहाँ थोड़ी देर रुकिए", rom: "yahāṁ thoṛī der rukiye", kr: "야한 토리 데르 루키예" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "कोई और दिखाइए", rom: "koī aur dikhāie", kr: "코이 아우르 디카이에" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "टैक्स रिफंड मिलेगा?", rom: "ṭaeks rifaṇḍ milegā", kr: "택스 리펀드 밀레가" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "थैला दीजिए", rom: "thailā dījie", kr: "탤라 디지에" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "मुझे मूंगफली से एलर्जी है", rom: "mujhe mūṅgphalī se elarjī hai", kr: "무제 뭉팔리 세 엘러지 하이" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "शाकाहारी खाना है?", rom: "śākāhārī khānā hai", kr: "샤카하리 카나 하이" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "ग्लूटेन-फ्री मिलेगा?", rom: "glūṭen-frī milegā", kr: "글루텐프리 밀레가" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "सामान यहाँ रख सकता हूँ?", rom: "sāmān yahāṁ rakh saktā hūṁ", kr: "사만 야한 라크 삭타 훈" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "वाई-फाई का पासवर्ड क्या है?", rom: "vāī-fāī kā pāsvarḍ kyā hai", kr: "와이파이 카 파스워드 캬 하이" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "नाश्ता कितने बजे है?", rom: "nāśtā kitne baje hai", kr: "나슈타 키트네 바제 하이" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "चेक-इन करना है", rom: "chek-in karnā hai", kr: "체크인 카르나 하이" },
+    ],
+    "nl": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "Wat raadt u aan?" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Kan ik met de kaart betalen?" },
+      { cat: "dining", ko: "영수증 주세요", en: "A receipt, please", loc: "Een bonnetje, alstublieft" },
+      { cat: "dining", ko: "2인분 주세요", en: "Two portions, please", loc: "Twee porties, alstublieft" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "Naar de luchthaven, alstublieft" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "Hoeveel is het in totaal?" },
+      { cat: "taxi", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Kan ik met de kaart betalen?" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "Wacht u hier even, alstublieft" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "Kunt u mij een andere laten zien?" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "Kan ik de btw terugkrijgen?" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "Een zakje, alstublieft" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "Ik ben allergisch voor pinda's" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "Hebt u vegetarische gerechten?" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "Kan het glutenvrij?" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "Kan ik mijn bagage hier laten?" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "Wat is het wifiwachtwoord?" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "Hoe laat is het ontbijt?" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "Ik wil graag inchecken" },
+    ],
+    "de": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "Was empfehlen Sie?" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Kann ich mit Karte zahlen?" },
+      { cat: "dining", ko: "영수증 주세요", en: "A receipt, please", loc: "Eine Quittung, bitte" },
+      { cat: "dining", ko: "2인분 주세요", en: "Two portions, please", loc: "Zwei Portionen, bitte" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "Zum Flughafen, bitte" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "Wie viel macht das zusammen?" },
+      { cat: "taxi", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Kann ich mit Karte zahlen?" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "Warten Sie bitte kurz hier" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "Können Sie mir ein anderes zeigen?" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "Ist eine Tax-Rückerstattung möglich?" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "Eine Tüte, bitte" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "Ich habe eine Erdnussallergie" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "Haben Sie vegetarische Gerichte?" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "Geht das glutenfrei?" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "Kann ich mein Gepäck hier lassen?" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "Wie lautet das WLAN-Passwort?" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "Um wie viel Uhr gibt es Frühstück?" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "Ich möchte einchecken" },
+    ],
+    "el": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "Τι μου προτείνετε;", rom: "Ti mou proteínete", kr: "티 무 프로티네테" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Μπορώ να πληρώσω με κάρτα;", rom: "Boró na pliróso me kárta", kr: "보로 나 플리로소 메 카르타" },
+      { cat: "dining", ko: "영수증 주세요", en: "A receipt, please", loc: "Μια απόδειξη, παρακαλώ", rom: "Mia apódeixi, parakaló", kr: "미아 아포딕시, 파라칼로" },
+      { cat: "dining", ko: "2인분 주세요", en: "Two portions, please", loc: "Δύο μερίδες, παρακαλώ", rom: "Dýo merídes, parakaló", kr: "디오 메리데스, 파라칼로" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "Στο αεροδρόμιο, παρακαλώ", rom: "Sto aerodrómio, parakaló", kr: "스토 아에로드로미오" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "Πόσο κάνει συνολικά;", rom: "Póso kánei synoliká", kr: "포소 카니 시놀리카" },
+      { cat: "taxi", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Μπορώ να πληρώσω με κάρτα;", rom: "Boró na pliróso me kárta", kr: "보로 나 플리로소 메 카르타" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "Περιμένετε εδώ λίγο, παρακαλώ", rom: "Periménete edó lígo, parakaló", kr: "페리메네테 에도 리고" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "Μπορείτε να μου δείξετε άλλο;", rom: "Boreíte na mou deíxete állo", kr: "보리테 나 무 딕세테 알로" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "Γίνεται επιστροφή ΦΠΑ;", rom: "Gínetai epistrofí FPA", kr: "기네테 에피스트로피 에프피아" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "Μια σακούλα, παρακαλώ", rom: "Mia sakoúla, parakaló", kr: "미아 사쿨라" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "Έχω αλλεργία στα φιστίκια", rom: "Écho allergía sta fistíkia", kr: "에호 알레르기아 스타 피스티키아" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "Έχετε χορτοφαγικά πιάτα;", rom: "Échete chortofagiká piáta", kr: "에헤테 호르토파기카 피아타" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "Χωρίς γλουτένη, γίνεται;", rom: "Chorís glouténi, gínetai", kr: "호리스 글루테니, 기네테" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "Μπορώ να αφήσω τις αποσκευές μου;", rom: "Boró na afíso tis aposkevés mou", kr: "보로 나 아피소 티스 아포스케베스 무" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "Ποιος είναι ο κωδικός του Wi-Fi;", rom: "Poios eínai o kodikós tou Wi-Fi", kr: "피오스 이네 오 코디코스 투 와이파이" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "Τι ώρα είναι το πρωινό;", rom: "Ti óra eínai to proinó", kr: "티 오라 이네 토 프로이노" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "Θέλω να κάνω check-in", rom: "Thélo na káno check-in", kr: "텔로 나 카노 체크인" },
+    ],
+    "id": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "Apa yang Anda rekomendasikan?" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Bisa bayar pakai kartu?" },
+      { cat: "dining", ko: "영수증 주세요", en: "A receipt, please", loc: "Struknya, ya" },
+      { cat: "dining", ko: "2인분 주세요", en: "Two portions, please", loc: "Dua porsi, ya" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "Ke bandara, ya" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "Berapa totalnya?" },
+      { cat: "taxi", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Bisa bayar pakai kartu?" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "Tolong tunggu di sini sebentar" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "Bisa lihat yang lain?" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "Bisa minta pengembalian pajak?" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "Tolong kantongnya" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "Saya alergi kacang tanah" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "Ada menu vegetarian?" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "Bisa tanpa gluten?" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "Bisa titip bagasi?" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "Apa kata sandi Wi-Fi?" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "Jam berapa sarapannya?" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "Saya mau check-in" },
+    ],
+
+    "vi": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "Bạn gợi ý món gì?", rom: "ban goi y mon gi", kr: "반 고이 몬 지" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Có thể trả bằng thẻ không?", rom: "ko the tra bang the khong", kr: "꼬 테 짜 방 테 콩" },
+      { cat: "dining", ko: "영수증 주세요", en: "A receipt, please", loc: "Cho mình xin hóa đơn", rom: "cho minh xin hoa don", kr: "쪼 민 신 화 된" },
+      { cat: "dining", ko: "2인분 주세요", en: "Two portions, please", loc: "Hai phần, cảm ơn", rom: "hai phan, cam on", kr: "하이 판, 깜 언" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "Đến sân bay, cảm ơn", rom: "den san bay, cam on", kr: "덴 산 바이, 깜 언" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "Tổng cộng bao nhiêu?", rom: "tong cong bao nhieu", kr: "똥 콩 바오 니에우" },
+      { cat: "taxi", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "Trả bằng thẻ được không?", rom: "tra bang the duoc khong", kr: "짜 방 테 드억 콩" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "Chờ mình một chút nhé", rom: "cho minh mot chut nhe", kr: "쪼 민 못 춧 네" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "Cho mình xem cái khác", rom: "cho minh xem cai khac", kr: "쪼 민 셈 까이 칵" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "Có hoàn thuế không?", rom: "co hoan thue khong", kr: "꼬 호안 투에 콩" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "Cho mình xin túi", rom: "cho minh xin tui", kr: "쪼 민 신 뚜이" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "Mình bị dị ứng đậu phộng", rom: "minh bi di ung dau phong", kr: "민 비 지 응 다우 퐁" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "Có món chay không?", rom: "co mon chay khong", kr: "꼬 몬 짜이 콩" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "Không dùng bột mì được không?", rom: "khong dung bot mi duoc khong", kr: "콩 중 봇 미 드억 콩" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "Mình gửi hành lý được không?", rom: "minh gui hanh ly duoc khong", kr: "민 귀 하인 리 드억 콩" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "Mật khẩu Wi-Fi là gì?", rom: "mat khau wi-fi la gi", kr: "맛 카우 와이파이 라 지" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "Mấy giờ có bữa sáng?", rom: "may gio co bua sang", kr: "머이 지오 꼬 부아 상" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "Mình muốn nhận phòng", rom: "minh muon nhan phong", kr: "민 무온 년 퐁" },
+    ],
+    "ko": [
+      { cat: "dining", ko: "추천 메뉴가 뭐예요?", en: "What do you recommend?", loc: "추천 메뉴가 뭐예요?" },
+      { cat: "dining", ko: "카드로 결제되나요?", en: "Can I pay by card?", loc: "카드로 결제되나요?" },
+      { cat: "dining", ko: "영수증 주세요", en: "A receipt, please", loc: "영수증 주세요" },
+      { cat: "taxi", ko: "공항까지 가 주세요", en: "To the airport, please", loc: "공항까지 가 주세요" },
+      { cat: "taxi", ko: "총액이 얼마예요?", en: "What is the total?", loc: "총액이 얼마예요?" },
+      { cat: "taxi", ko: "여기서 잠깐 기다려 주세요", en: "Please wait here a moment", loc: "여기서 잠깐 기다려 주세요" },
+      { cat: "shop", ko: "다른 것도 보여 주세요", en: "Show me another one", loc: "다른 것도 보여 주세요" },
+      { cat: "shop", ko: "면세 되나요?", en: "Is it tax-free?", loc: "면세 되나요?" },
+      { cat: "shop", ko: "봉투 주세요", en: "A bag, please", loc: "봉투 주세요" },
+      { cat: "diet", ko: "땅콩 알레르기가 있어요", en: "I have a peanut allergy", loc: "땅콩 알레르기가 있어요" },
+      { cat: "diet", ko: "채식 메뉴 있나요?", en: "Any vegetarian dishes?", loc: "채식 메뉴 있나요?" },
+      { cat: "diet", ko: "글루텐 없이 되나요?", en: "Can it be gluten-free?", loc: "글루텐 없이 되나요?" },
+      { cat: "stay", ko: "짐을 맡길 수 있나요?", en: "Can I leave my luggage?", loc: "짐을 맡길 수 있나요?" },
+      { cat: "stay", ko: "와이파이 비밀번호가 뭐예요?", en: "What's the Wi-Fi password?", loc: "와이파이 비밀번호가 뭐예요?" },
+      { cat: "stay", ko: "조식은 몇 시예요?", en: "What time is breakfast?", loc: "조식은 몇 시예요?" },
+      { cat: "stay", ko: "체크인하고 싶어요", en: "I'd like to check in", loc: "체크인하고 싶어요" },
+    ],
+  };
+  // One more diet line: some countries' ten rows file ice and water under the
+  // dining card, so the allergy card could stop at four. "Less salt" belongs to
+  // the diet card everywhere and is understood at any kitchen.
+  const SHOW_SALT = {
+    en: { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "Less salt, please" },
+    th: { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "ไม่เค็มมากครับ/ค่ะ", rom: "mâi khem mâak", kr: "마이 켐 막" },
+    vi: { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "Ít mặn ạ", rom: "it man a", kr: "잇 믄 아" },
+    ja: { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "塩少なめでお願いします", rom: "shio sukuname de onegaishimasu", kr: "시오 스쿠나메데 오네가이시마스" },
+    zh: { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "少盐，谢谢", rom: "shǎo yán, xièxie", kr: "샤오 옌, 셰셰" },
+    "zh-hant": { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "少鹽，謝謝", rom: "shǎo yán, xièxie", kr: "샤오 옌, 셰셰" },
+    fr: { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "Moins salé, s'il vous plaît" },
+    it: { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "Meno sale, per favore" },
+    es: { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "Con poca sal, por favor" },
+    pt: { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "Com pouco sal, por favor" },
+    cs: { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "Méně slané, prosím" },
+    hu: { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "Kevesebb sóval, kérem" },
+    tr: { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "Az tuzlu olsun, lütfen" },
+    ar: { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "ملح أقل من فضلك", rom: "milḥ aqall min faḍlik", kr: "밀흐 아칼 민 파들릭" },
+    hi: { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "कम नमक, कृपया", rom: "kam namak, kṛpayā", kr: "캄 나막, 크르파야" },
+    nl: { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "Minder zout, alstublieft" },
+    de: { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "Bitte weniger salzig" },
+    el: { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "Λιγότερο αλάτι, παρακαλώ", rom: "Ligótero aláti, parakaló", kr: "리고테로 알라티, 파라칼로" },
+    id: { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "Kurangi garamnya" },
+    ko: { ko: "덜 짜게 해 주세요", en: "Less salt, please", loc: "덜 짜게 해 주세요" },
   };
   function catOfSentence(r) {
     const s = `${r.ko || ""} ${r.en || ""}`;
@@ -6202,7 +7229,18 @@
         if (hit) push(Object.assign({ ko: optLabel(id, ko), en: optLabel(id, !ko) }, hit));
       });
     }
-    return out.slice(0, 10);
+    // 4. the everyday asks in this country's language: recommend, card, receipt,
+    // luggage, Wi-Fi. Without them a category held one or two cards.
+    const lang = ORDER_LANG_BY_COUNTRY[city.countrySlug] || "en";
+    (SHOW_EXTRA[lang] || []).forEach(r => {
+      if (r.cat !== cat) return;
+      push({ loc: r.loc, rom: r.rom || "", kr: r.kr || "", ko: r.ko, en: r.en });
+    });
+    if (cat === "diet" && SHOW_SALT[lang]) {
+      const r = SHOW_SALT[lang];
+      push({ loc: r.loc, rom: r.rom || "", kr: r.kr || "", ko: r.ko, en: r.en });
+    }
+    return out.slice(0, 12);
   }
   // the first spot in this city whose data can say this option in its own words
   function showOptionSource(city, id) {
@@ -6262,7 +7300,7 @@
       <div class="sheet-head"><span class="sh-ico" style="--ac:${city.accent}"><svg><use href="#i-chat"/></svg></span>
         <div class="sh-txt"><h2 id="sheetTitle">${esc(t("showTitle"))}</h2><p>${esc(L(city.name))} · ${esc(t("showSub"))}</p></div>
         <button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
-      <div class="gtabs">${tbtn("order", t("showTabOrder"))}${tbtn("help", t("showTabHelp"))}<button type="button" class="gtab gtab-sos" data-stab="help" aria-label="${esc(lg2() ? "응급 연락처" : "Emergency numbers")}"><svg><use href="#i-alert"/></svg>${lg2() ? "응급" : "SOS"}</button></div>
+      <div class="gtabs">${tbtn("order", t("showTabOrder"))}${tbtn("help", t("showTabHelp"))}</div>
       <div class="gbody" id="showBody">${showCardsBody(city, state.showTab)}</div>`;
     openSheet();
     body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
@@ -6707,35 +7745,52 @@
   // menu) — and the options are option phrases, never the base itself.
   function signatureDishes(city) {
     const table = ORDER_DISHES[city.slug];
-    if (table && table.length) return table.map(d => ({ loc: d.local, ko: d.ko, en: d.en, rom: d.rom, kr: "" }));
+    if (table && table.length) return table.map(d => ({
+      loc: d.local, ko: d.ko, en: d.en, rom: d.rom || "", kr: d.kr || "",
+      kind: d.kind || dishKind(null, null, `${d.ko} ${d.local}`),
+    }));
     const data = SPOTS.data && SPOTS.data.cities && SPOTS.data.cities[city.slug];
     for (const s of ((data && data.spots) || [])) {
       if (!(s.menu && s.menu.length)) continue;
       if (!(s.k === "food" || s.k === "night")) continue;
-      const rows = s.menu.slice(0, 4).map(m => ({
+      const rows = s.menu.slice(0, 6).map(m => ({
         loc: m.local || (m.n && (m.n[1] || m.n[0])) || "",
         ko: (m.n && m.n[0]) || m.local || "",
         en: (m.n && m.n[1]) || m.local || "",
         rom: m.rom || "", kr: "",
+        kind: dishKind(null, s, `${m.local || ""} ${(m.n && (m.n[0] || "")) || ""}`),
       })).filter(d => d.loc);
       if (rows.length) return rows;
     }
     // last resort: the country's first sentence that is a thing to ask for, not a modifier
     return orderPhrases(city).filter(o => !/맵|고수|얼음|빼|덜|sweet|spicy|ice|coriander/i.test(`${o.ko} ${o.en}`))
-      .slice(0, 4).map(o => ({ loc: o.loc, ko: o.ko, en: o.en, rom: o.rom || "", kr: o.kr || "" }));
+      .slice(0, 6).map(o => ({ loc: o.loc, ko: o.ko, en: o.en, rom: o.rom || "", kr: o.kr || "", kind: "food" }));
   }
-  function fingerMods(city) {
+  // The option row follows the dish: a ramen gets broth and noodle asks, a milk tea
+  // gets ice and sugar, a steak gets sauce and doneness. The old board held one
+  // city-wide list of seven, so Tokyo ramen offered "no ice" and Cairo koshari
+  // offered "no coriander". Words come from the spot's own data first, then the
+  // country's reviewed sentence, then the language option table.
+  function fingerMods(city, kind) {
     const ko = state.lang === "ko";
-    const ids = ["mild", "coriander", "peanut", "ice", "sweet", "sauce", "takeaway"];
-    return ids.map(id => {
+    const k = kind || "food";
+    const ids = (KIND_DEFAULT_OPTS[k] || KIND_DEFAULT_OPTS.food).slice();
+    const lang = orderLang(city);
+    const out = [];
+    ids.forEach(id => {
+      const meta = optMeta(id);
+      if (meta.spice && !SPICY_COUNTRIES.has(city.countrySlug)) return;
+      if (!kindAllows(id, k)) return;
+      const base = { id, ko: optLabel(id, ko), en: optLabel(id, !ko) };
       const src = showOptionSource(city, id);
-      if (!src) {
-        const r = orderPhrases(city).find(x => { const re = OPT_MATCH[id]; return re && (re.test(x.ko || "") || re.test(x.en || "")); });
-        if (!r) return null;
-        return { id, loc: r.loc, ko: optLabel(id, ko), en: optLabel(id, !ko), rom: r.rom || "", kr: r.kr || "" };
-      }
-      return { id, loc: src.loc, ko: optLabel(id, ko), en: optLabel(id, !ko), rom: src.rom || "", kr: src.kr || "" };
-    }).filter(Boolean);
+      if (src) { out.push(Object.assign(base, src)); return; }
+      const re = OPT_MATCH[id];
+      const row = re ? orderPhrases(city).find(x => re.test(x.ko || "") || re.test(x.en || "")) : null;
+      if (row) { out.push(Object.assign(base, { loc: row.loc, rom: row.rom || "", kr: row.kr || "" })); return; }
+      const dict = ORDER_OPTS[lang] && ORDER_OPTS[lang][id];
+      if (dict && dict[0]) out.push(Object.assign(base, { loc: dict[0], rom: dict[1] || "", kr: "" }));
+    });
+    return out;
   }
   function buildFingerOrder(base, qty, mods) {
     const ko = state.lang === "ko";
@@ -6756,11 +7811,11 @@
     const ko = state.lang === "ko";
     const dishes = signatureDishes(city);
     if (!dishes.length) return "";
-    const mods = fingerMods(city);
+    const mods = fingerMods(city, (dishes[0] || {}).kind || "food");
     return `<div class="hotel-box" id="fingerBoard">
       <div class="hb-head"><b>${ko ? "손가락 주문판" : "Finger order board"}</b><em>${ko ? "메뉴·수량·옵션을 고르고 크게 띄우기" : "Pick the dish, count and options, then show it big"}</em></div>
       <div class="finger-label">${ko ? "무엇을" : "What"}</div>
-      <div class="finger-chips" id="fingerBase">${dishes.slice(0, 4).map((o, i) => `<button type="button" class="chip${i === 0 ? " on" : ""}" data-fidx="${i}">${esc(ko ? o.ko : o.en)}</button>`).join("")}</div>
+      <div class="finger-chips" id="fingerBase">${dishes.slice(0, 6).map((o, i) => `<button type="button" class="chip${i === 0 ? " on" : ""}" data-fidx="${i}">${esc(ko ? o.ko : o.en)}</button>`).join("")}</div>
       <div class="finger-label">${ko ? "수량" : "How many"}</div>
       <div class="finger-chips" id="fingerQty">${[1, 2, 3].map(n => `<button type="button" class="chip${n === 1 ? " on" : ""}" data-fqty="${n}">${ko ? `${n}인분` : `×${n}`}</button>`).join("")}</div>
       <div class="finger-label">${ko ? "옵션 (여러 개 선택)" : "Options (pick any)"}</div>
@@ -6771,21 +7826,33 @@
   function bindFingerOrder(city, st) {
     const board = $("#fingerBoard"); if (!board) return;
     const dishes = signatureDishes(city);
-    const mods = fingerMods(city);
     const ko = state.lang === "ko";
     if (!st.mods) st.mods = new Set();
+    let mods = fingerMods(city, (dishes[st.idx] || dishes[0] || {}).kind || "food");
     const paint = () => {
       board.querySelectorAll("[data-fqty]").forEach(b => b.classList.toggle("on", +b.dataset.fqty === st.qty));
       board.querySelectorAll("[data-fidx]").forEach(b => b.classList.toggle("on", +b.dataset.fidx === st.idx));
       board.querySelectorAll("[data-fmod]").forEach(b => b.classList.toggle("on", st.mods.has(b.dataset.fmod)));
     };
+    const bindMods = () => {
+      board.querySelectorAll("[data-fmod]").forEach(b => b.onclick = () => {
+        const id = b.dataset.fmod;
+        if (st.mods.has(id)) st.mods.delete(id); else st.mods.add(id);
+        paint();
+      });
+    };
+    // a new base dish swaps the option row and drops any pick that no longer applies
+    const paintMods = () => {
+      mods = fingerMods(city, (dishes[st.idx] || dishes[0] || {}).kind || "food");
+      const allowed = new Set(mods.map(m => m.id));
+      for (const id of Array.from(st.mods)) if (!allowed.has(id)) st.mods.delete(id);
+      const box = board.querySelector("#fingerMods");
+      if (box) box.innerHTML = mods.map(m => `<button type="button" class="chip" data-fmod="${esc(m.id)}">${esc(ko ? m.ko : m.en)}</button>`).join("");
+      bindMods(); paint();
+    };
     board.querySelectorAll("[data-fqty]").forEach(b => b.onclick = () => { st.qty = +b.dataset.fqty; paint(); });
-    board.querySelectorAll("[data-fidx]").forEach(b => b.onclick = () => { st.idx = +b.dataset.fidx; paint(); });
-    board.querySelectorAll("[data-fmod]").forEach(b => b.onclick = () => {
-      const id = b.dataset.fmod;
-      if (st.mods.has(id)) st.mods.delete(id); else st.mods.add(id);
-      paint();
-    });
+    board.querySelectorAll("[data-fidx]").forEach(b => b.onclick = () => { st.idx = +b.dataset.fidx; paintMods(); });
+    bindMods();
     paint();
     const launch = board.querySelector("#fingerLaunchBtn");
     if (launch) launch.onclick = () => {
@@ -7527,7 +8594,8 @@
     const cm = (cs.climate.months || [])[m - 1];
     if (!cm) return "";
     const season = (cs.climate.seasons || []).find(sn => (sn.from <= sn.to ? (m >= sn.from && m <= sn.to) : (m >= sn.from || m <= sn.to)));
-    return `${cm.lo}~${cm.hi}°C${season ? ` · ${L(season.label)}` : ""} · ${ko ? `${m}월 평년` : `${m}-month average`}`;
+    const sLbl = season ? String(L(season.label) || "").trim() : "";
+    return `${cm.lo}~${cm.hi}°C${sLbl ? ` · ${sLbl}` : ""} · ${ko ? `${m}월 평년` : `${m}-month average`}`;
   }
   function rhythmNowLine(slug, ko) {
     const rows = (RH.data && RH.data.cities && RH.data.cities[slug]) || [];
@@ -7623,9 +8691,9 @@
         const score = g * 3 + y;
         const sq = marks.map(m => m === "g" ? "🟩" : m === "y" ? "🟨" : "🟥").join("");
         body.innerHTML = `<div class="sheet-head"><span class="sh-ico" style="--ac:#C27A18"><svg><use href="#i-star"/></svg></span>
-          <div class="sh-txt"><h2 id="sheetTitle">${ko ? "물가 감각 테스트" : "Price sense test"}</h2><p>${esc(L(meta.name))} · ${ko ? "범위로 채점해요" : "graded on the range"}</p></div>
+          <div class="sh-txt"><h2 id="sheetTitle">${ko ? "물가 감각 테스트" : "Price sense test"}</h2><p>${esc(L(meta.name))} · ${ko ? "3문제 · 9점 만점 (범위 안 3점, 한 단계 낮으면 1점)" : "3 questions, 9 points (inside the range 3, one step low 1)"}</p></div>
           <button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
-          <div class="quiz-res"><div class="qr-top"><b>${score}/9</b><span>${sq}</span></div>
+          <div class="quiz-res"><div class="qr-top"><b>${score}/9</b><span>${sq}</span><em class="qr-scale">${ko ? "3문제 × 3점" : "3 × 3 points"}</em></div>
           <p>${ko ? "정확한 금액이 아니라 '이 도시에서 이 값이 어느 쪽인지'를 보는 테스트예요. 해설의 기준일·범위를 같이 보세요." : "This grades which side of the range your guess fell on — check the date and range under each item."}</p>
           <div class="qr-list">${qs.map((q, i) => `<div class="qr-row"><b>${esc(L(q.it.n))}</b><em>${esc(range(q.it, pack))} · ${esc(catLabel(q.it.c))}</em><span>${marks[i] === "g" ? "🟩" : marks[i] === "y" ? "🟨" : "🟥"}</span></div>`).join("")}</div>
           <div class="qr-acts"><button type="button" class="btn-primary" id="quizShare">${ko ? "일행에게 보내기" : "Send to your group"}</button><button type="button" class="btn-ghost" id="quizAgain">${ko ? "다시 풀기" : "Again"}</button></div></div>`;
@@ -7835,10 +8903,22 @@
           || (pack.items || []).find(i => /공항철도|airport (rail|train|mrt)/i.test(`${i.n[0]} ${i.n[1] || ""}`));
         if (air) out.push({ l: /철도|rail|train|mrt/i.test(`${air.n[0]} ${air.n[1] || ""}`) ? (ko ? "공항철도" : "Airport rail") : (ko ? "공항 택시" : "Airport taxi"), v: range(air, pack) });
       }
-      const meal = (pack.items || []).find(i => /로컬 한 끼|현지 한 끼|한 끼 식사|local meal|one meal/i.test(`${i.n[0]} ${i.n[1] || ""}`)) || (pack.items || []).find(i => i.c === "dining" && i.top === 1);
-      const drink = (pack.items || []).find(i => /아메리카노|커피|coffee/i.test(`${i.n[0]} ${i.n[1] || ""}`) && !/아이스크림|ice cream/i.test(`${i.n[0]} ${i.n[1] || ""}`));
-      if (meal) out.push({ l: ko ? "한 끼" : "A meal", v: range(meal, pack) });
-      if (drink) out.push({ l: ko ? "커피" : "Coffee", v: range(drink, pack) });
+      // One label, one number: the card sits next to the hub's 대표 시세, so it has
+      // to pick the same row the hub calls "한 끼 (범위)". The old first-match regex
+      // took "람부뜨리 골목 로컬 한 끼" (฿60–110) while the hub showed 로컬 한 끼
+      // (฿50–90), and the same card then printed "한 끼" over the wrong band.
+      const briefPick = (suf, re, not) => {
+        const items = (pack.items || []).filter(i => i.f && Number(i.f[0]) > 0);
+        const byId = items.find(i => i.id === `${pack.slug}${suf}` || i.id.endsWith(suf));
+        if (byId) return byId;
+        const pool = items.filter(i => (re.test(i.n[0]) || re.test(i.n[1] || "")) && !(not && not.test(`${i.n[0]} ${i.n[1] || ""}`)) && L(i.n).length <= 20);
+        return pool.sort((a, b) => (b.top === 1) - (a.top === 1) || L(a.n).length - L(b.n).length)[0] || null;
+      };
+      const meal = briefPick("-meal", /^(로컬 한 끼|현지 한 끼|한 끼 식사|local meal)$/i);
+      const drink = briefPick("-coffee", /아메리카노|카페 커피|americano|cafe coffee|coffee/i, /아이스크림|ice cream|원두|bean|250\s*g/i);
+      // the row's own name is the honest label: "로컬 한 끼" or "카페 아메리카노"
+      if (meal) out.push({ l: L(meal.n), v: range(meal, pack) });
+      if (drink) out.push({ l: L(drink.n), v: range(drink, pack) });
       return out;
     };
     const phrase = () => {

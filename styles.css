@@ -316,6 +316,9 @@ body:not(.subview) main{padding-bottom:24px}
 .g-mark.show{opacity:1}
 .g-labels{display:flex;justify-content:space-between;margin-top:6px;font-size:10px;color:#766F67;font-weight:750}
 .gl-fair{color:var(--fair)} .gl-rip{color:var(--rip)}
+.g-nums{position:relative;height:13px;margin-top:2px;font-size:10px;font-weight:600;color:#8A8379;font-variant-numeric:tabular-nums}
+.g-nums span{position:absolute;top:0;white-space:nowrap}
+.gn-lo{left:0} .gn-hi{left:var(--pos-fair,36%);transform:translateX(-50%)} .gn-rip{left:var(--pos-rip,70%);transform:translateX(-50%)}
 .verdict{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:10px;padding:10px 12px;border-radius:12px;background:#F0EBE2;color:#4A4540}
 .verdict .v-chip{font-size:10.5px;font-weight:900;padding:3px 8px;border-radius:99px;background:rgba(255,255,255,.85)}
 .verdict .v-main{font-size:14px;font-weight:800;letter-spacing:-.2px}
@@ -1281,6 +1284,7 @@ body.in-city .city-top{background:var(--bg);-webkit-backdrop-filter:none;backdro
 .g-labels .gl-rip{left:var(--pos-rip,70%);transform:translateX(-50%)}
 .g-labels .gl-rip{text-align:right}
 .g-labels .gl-nego{left:calc((var(--pos-fair,36%) + var(--pos-rip,70%)) / 2);transform:translateX(-50%);color:#9A7128;font-weight:750}
+.g-nums{color:var(--muted)}
 .judge-cond{margin:7px 1px 0;font-size:10.5px;line-height:1.5;color:var(--muted);font-weight:600}
 .verdict{background:var(--surface-3);color:var(--ink2);border-radius:14px}
 .v-fair{background:var(--fair-bg);color:var(--fair-ink)}
@@ -2734,16 +2738,23 @@ html[data-theme="dark"] .tabbar{background:rgba(14,16,19,.96)}
   .pagehead h1{font-size:34px}
   .pagelead{font-size:15px}
 
-  /* hub: content + sticky summary */
+  /* hub: two packed columns (sections are moved into .hub-col wrappers on PC) */
   .hub-hero{padding:40px 0 24px}
   .hub-hero h1{font-size:44px}
-  #hubBody{display:grid;grid-template-columns:minmax(0,1fr) 420px;column-gap:56px;grid-template-areas:"hero photo" "kpi photo" "cards photo" "lines photo";align-items:start}
-  .hub-hero{grid-area:hero}
-  .hub-photo{display:block;grid-area:photo;border-radius:14px;overflow:hidden;background:var(--surface-2);align-self:start;height:auto;min-height:0;max-height:560px;aspect-ratio:4/5;position:sticky;top:88px}
-  .hub-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
-  .hub-kpi{grid-area:kpi;border-top:1px solid var(--line);padding-top:18px;margin-top:8px}
-  .hub-cards{grid-area:cards}
-  .hub-lines{grid-area:lines}
+  #hubBody.hub-cols{display:grid;grid-template-columns:minmax(0,1fr) 400px;grid-template-areas:none;grid-template-rows:none;column-gap:56px;align-items:start}
+  .hub-col{display:flex;flex-direction:column;min-width:0}
+  .hub-col-main{grid-column:1;grid-row:1}
+  .hub-col-side{grid-column:2;grid-row:1}
+  .hub-col > *{width:100%}
+  .hub-col-side .hub-photo{display:block;border-radius:14px;overflow:hidden;background:var(--surface-2);position:static;height:auto;max-height:none;aspect-ratio:4/5;margin:0 0 18px}
+  .hub-col-side .hub-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
+  .hub-col-main .hub-lines{margin-top:18px}
+  .hub-col-side .hub-prices{margin-top:0}
+  .hub-col-side .hp-list{grid-template-columns:1fr}
+  .hub-col-side .ha-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hub-col-side .hub-season{padding-top:0}
+
+  /* hub: legacy grid helper names kept for other views */
   .hk-v{font-size:36px}
 
   /* prices: budget left, comparison right */
@@ -3900,7 +3911,7 @@ html[data-theme="dark"] .tipblock.warn .tb-ic{background:var(--surface-3);border
 .quiz-res p{margin-top:6px;font-size:12px;color:var(--ink2);line-height:1.5}
 .qr-list{display:grid;gap:6px;margin-top:12px}
 .qr-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:12px;font-size:12.5px}
-.qr-row b{font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.qr-row b{font-weight:800;overflow-wrap:anywhere;line-height:1.3}
 .qr-row em{font-style:normal;color:var(--muted);font-size:11.5px}
 .qr-acts{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:14px}
 .qr-acts .btn-primary{min-height:46px}
@@ -3973,3 +3984,19 @@ html[data-theme="dark"] .tipblock.warn .tb-ic{background:var(--surface-3);border
   #hoodBody .hd-judge,#hoodBody .hd-show,#hoodBody .hd-map{max-width:360px}
 }
 .offer-posted{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:var(--surface-2);font-size:12px;line-height:1.45;color:var(--ink2)}
+
+/* ================= v11.8 ================= */
+/* home scene card: the photo, name and tip are the way into the city */
+.now-card.scene.tappable{cursor:pointer}
+.now-card.scene.tappable:active{background:var(--surface-2)}
+.now-card.scene.tappable:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.hn-act-t{font-weight:800;color:var(--ink)}
+.rh-note{margin:5px 0 0;font-size:10.5px;line-height:1.45;color:var(--muted)}
+.qr-scale{font-style:normal;font-size:11px;font-weight:700;color:var(--muted);margin-left:auto}
+/* the finger board's dish row shows all 4-6 choices at once, not one and a half */
+#fingerBase{flex-wrap:wrap;overflow:visible;padding-bottom:4px}
+@media (min-width:1024px){
+  .spots-side .spot-t b{font-size:15.5px;font-weight:650}
+  .spots-side .spot-n{font-size:13px;line-height:1.55}
+}
+.lbm-count em{font-style:normal;font-size:8px;font-weight:700;opacity:.8;margin-left:1px;line-height:1}
