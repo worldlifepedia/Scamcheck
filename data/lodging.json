@@ -1,0 +1,17 @@
+{
+  "updated": "2026-12-07",
+  "method": "2인 1실·1박 기준(호스텔은 1인 1베드). KAYAK·Agoda·각국 공개 통계(2026년 12월 확인)를 편집 정리한 추정 범위이며, 세금·시티택스는 별도입니다. 실제 요금은 날짜·동네에 따라 달라집니다.",
+  "method_en": "Per room per night for two (hostel = one bed). An editorial range built from KAYAK, Agoda and national hotel statistics checked in December 2026; taxes and city tax excluded. Rates move with dates and neighbourhoods.",
+  "cities": {
+    "bangkok": { "cur": "THB", "hostel": [300, 600], "mid": [1100, 1900], "high": [2800, 4500], "src": "KAYAK 2026-12 · Bank of Thailand 평균 객실단가" },
+    "da-nang": { "cur": "VND", "hostel": [150000, 300000], "mid": [700000, 1000000], "high": [1300000, 1800000], "src": "Agoda 2026-09 · HotelsCombined 2026-12" },
+    "tokyo": { "cur": "JPY", "hostel": [4300, 8000], "mid": [16000, 22000], "high": [28000, 42000], "src": "HotelBank 2026-10 · KAYAK 2026-12" },
+    "osaka": { "cur": "JPY", "hostel": [3000, 5000], "mid": [9000, 15000], "high": [17000, 26000], "src": "KAYAK 2026-12 · HotelsCombined 2026-12" },
+    "taipei": { "cur": "TWD", "hostel": [600, 1000], "mid": [1800, 3000], "high": [3000, 4500], "src": "KAYAK 2026-12 · World Stay Tracker 2026-11" },
+    "paris": { "cur": "EUR", "hostel": [35, 65], "mid": [100, 200], "high": [200, 300], "src": "KAYAK 2026-12 · trivago 2026-12" },
+    "london": { "cur": "GBP", "hostel": [30, 55], "mid": [90, 170], "high": [160, 260], "src": "KAYAK 2026-12" },
+    "singapore": { "cur": "SGD", "hostel": [40, 70], "mid": [150, 230], "high": [210, 290], "src": "Singapore Tourism Board 2026 · KAYAK 2026-10" },
+    "bali": { "cur": "IDR", "hostel": [150000, 300000], "mid": [700000, 1000000], "high": [1500000, 2200000], "src": "Agoda 2026 · Skyscanner 2026" },
+    "rome": { "cur": "EUR", "hostel": [35, 60], "mid": [80, 140], "high": [140, 200], "src": "KAYAK 2026-12 · CoStar 2025" }
+  }
+}

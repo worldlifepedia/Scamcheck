@@ -1,11 +1,11 @@
-/* LocalVible v12.0 service worker
+/* LocalVible v12.1 service worker
    Network-first for HTML / JS / CSS / JSON so a new deploy is visible on the next open,
    cache-first only for images and fonts. skipWaiting + clients.claim so the phone swaps
    to the new version immediately. */
-const V = "lb-v12-0";
+const V = "lb-v12-1";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "store.js", "data.js", "map.js",
   "manifest.json", "favicon.svg", "assets/icon-192.png", "data/citylist.json", "data/search.json",
-  "fonts/NotoSansThai-subset.woff2", "data/v9.json", "data/coupons.json", "data/spots.json", "data/safety_zones.json", "data/seasonal_alerts.json", "data/like_local.json", "data/city_rhythm.json", "data/localvibe.json", "data/phrases.json", "data/packing.json", "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css",
+  "fonts/NotoSansThai-subset.woff2", "data/v9.json", "data/coupons.json", "data/spots.json", "data/safety_zones.json", "data/seasonal_alerts.json", "data/like_local.json", "data/city_rhythm.json", "data/localvibe.json", "data/phrases.json", "data/packing.json", "data/area_prices.json", "data/lodging.json", "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css",
   "about.html", "contact.html", "privacy.html", "terms.html"];
 
 self.addEventListener("install", (e) => {

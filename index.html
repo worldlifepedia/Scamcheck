@@ -28,7 +28,7 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" onerror="this.onerror=null;this.href='vendor/leaflet/leaflet.css'">
-<link rel="stylesheet" href="styles.css?v=12.0.0">
+<link rel="stylesheet" href="styles.css?v=12.1.0">
 </head>
 <body>
 
@@ -270,9 +270,39 @@
   <section class="view" id="view-trip" hidden>
     <div class="pagehead">
       <h1 data-ko="내 여행" data-en="My trip">내 여행</h1>
-      <p class="pagelead" data-ko="준비물, 저장한 도시, 커뮤니티, 설정" data-en="Checklist, saved cities, community, settings">준비물, 저장한 도시, 커뮤니티, 설정</p>
+      <p class="pagelead" data-ko="계획·가계부·준비물·설정" data-en="Plan, ledger, checklist, settings">계획·가계부·준비물·설정</p>
     </div>
     <div id="tripBody"></div>
+  </section>
+
+  <!-- TRIP PLAN -->
+  <section class="view" id="view-plan" hidden>
+    <div class="subtop">
+      <button class="iconbtn" id="planBack" aria-label="뒤로"><svg><use href="#i-back"/></svg></button>
+      <span class="subtop-name" id="planTopName"></span>
+      <button class="pill city-home-pill" id="planTopHome" aria-label="내 나라·통화 바꾸기"><span id="planTopFlag"><i class="cflag">KR</i></span><span id="planTopCur">KRW</span></button>
+    </div>
+    <nav class="crumbs" aria-label="위치" data-ko-aria="위치" data-en-aria="Breadcrumb"><a href="#/" data-ko="홈" data-en="Home">홈</a><span class="sep">/</span><a href="#/trip" data-ko="내 여행" data-en="My trip">내 여행</a><span class="sep">/</span><span class="crumb-here" data-ko="여행 계획" data-en="Trip plan">여행 계획</span></nav>
+    <div class="pagehead">
+      <h1 data-ko="여행 계획" data-en="Trip plan">여행 계획</h1>
+      <p class="pagelead" data-ko="도시·일수·스타일로 항목별 예상 경비를 계산합니다" data-en="City, days and style, item by item">도시·일수·스타일로 항목별 예상 경비를 계산합니다</p>
+    </div>
+    <div id="planBody"></div>
+  </section>
+
+  <!-- LEDGER -->
+  <section class="view" id="view-ledger" hidden>
+    <div class="subtop">
+      <button class="iconbtn" id="ledgerBack" aria-label="뒤로"><svg><use href="#i-back"/></svg></button>
+      <span class="subtop-name" id="ledgerTopName"></span>
+      <button class="pill city-home-pill" id="ledgerTopHome" aria-label="내 나라·통화 바꾸기"><span id="ledgerTopFlag"><i class="cflag">KR</i></span><span id="ledgerTopCur">KRW</span></button>
+    </div>
+    <nav class="crumbs" aria-label="위치" data-ko-aria="위치" data-en-aria="Breadcrumb"><a href="#/" data-ko="홈" data-en="Home">홈</a><span class="sep">/</span><a href="#/trip" data-ko="내 여행" data-en="My trip">내 여행</a><span class="sep">/</span><span class="crumb-here" data-ko="여행 가계부" data-en="Trip ledger">여행 가계부</span></nav>
+    <div class="pagehead">
+      <h1 data-ko="여행 가계부" data-en="Trip ledger">여행 가계부</h1>
+      <p class="pagelead" data-ko="오늘 쓴 돈을 3초에 기록 · 이 기기에만 저장" data-en="Record in three seconds — this device only">오늘 쓴 돈을 3초에 기록 · 이 기기에만 저장</p>
+    </div>
+    <div id="ledgerBody"></div>
   </section>
 
 </main>
@@ -307,10 +337,10 @@
 
 <div class="toast" id="toast" hidden></div>
 
-<script src="data.js?v=12.0.0"></script>
+<script src="data.js?v=12.1.0"></script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-<script src="map.js?v=12.0.0"></script>
-<script src="store.js?v=12.0.0"></script>
-<script src="app.js?v=12.0.0"></script>
+<script src="map.js?v=12.1.0"></script>
+<script src="store.js?v=12.1.0"></script>
+<script src="app.js?v=12.1.0"></script>
 </body>
 </html>

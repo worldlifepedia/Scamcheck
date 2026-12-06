@@ -7,7 +7,7 @@
   // One version string for every place the app shows its own version. It used to
   // drift (settings said v8.2, my trip said v9), so the settings sheet and the trip
   // summary now read this one constant.
-  const VER = "12.0";
+  const VER = "12.1";
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -1119,7 +1119,7 @@
   }
 
   /* ---------- routing ---------- */
-  const VIEWS = ["home", "hub", "prices", "tips", "spots", "hood", "map", "tools", "trip"];
+  const VIEWS = ["home", "hub", "prices", "tips", "spots", "hood", "map", "tools", "trip", "plan", "ledger"];
   async function route() {
     const h = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
     const parts = h.split("/").filter(Boolean);
@@ -1136,7 +1136,7 @@
     if (!parts.length) return showHomeRoute();
     if (parts[0] === "map") return showMapRoute();
     if (parts[0] === "tools") return showToolsRoute();
-    if (parts[0] === "trip") return showTripRoute();
+    if (parts[0] === "trip") return showTripRoute(parts[1] || "");
     if (parts[0] === "c" && parts[1]) return showCityRoute(parts[1], parts[2] || "", parts[3] || "");
     return showCityRoute(parts[0], parts[1] || "", parts[2] || "");
   }
@@ -1358,8 +1358,10 @@
     showView("tools");
     renderTools();
   }
-  async function showTripRoute() {
+  async function showTripRoute(sub) {
     await loadV9();
+    if (sub === "plan") { showView("plan"); return renderPlan(); }
+    if (sub === "ledger") { showView("ledger"); return renderLedger(); }
     showView("trip");
     renderTrip();
   }
@@ -1371,6 +1373,8 @@
     if (v === "map") return showMapRoute();
     if (v === "tools") return renderTools();
     if (v === "trip") return renderTrip();
+    if (v === "plan") return renderPlan();
+    if (v === "ledger") return renderLedger();
     if (state.city) {
       if (v === "prices") return showPricesRoute(state.city);
       if (v === "tips") return showTipsRoute(state.city);
@@ -1880,6 +1884,9 @@
       <div class="hub-photo"><img src="${esc(meta.im)}" alt="${esc(L(meta.name))}" width="800" height="500" loading="lazy" decoding="async"></div>
       <section class="hub-local" id="hubLocal" hidden></section>
       ${hubBenchHTML(meta, v, he, ko)}
+      <section class="hub-lens" id="hubLens" hidden></section>
+      <section class="hub-dist" id="hubDist" hidden></section>
+      <section class="hub-areap" id="hubAreaP" hidden></section>
       <section class="hub-spots" id="hubSpots" hidden></section>
       <section class="hub-areas" id="hubAreas" hidden></section>
       <section class="hub-prices" id="hubPrices" hidden></section>
@@ -1901,6 +1908,9 @@
     paintHubNow(meta);
     paintHubLocal(meta);
     paintHubPrices(meta);
+    paintHubLens(meta, v, ko);
+    paintHubDist(meta, null, ko);
+    paintHubAreaPrices(meta, ko);
     if (tripGet()) paintBrief(meta);
     // the dates panel sits above this month's card instead of replacing it: v11.6
     // traded the 12월의 방콕 card (and its holidays) for the briefing the moment a
@@ -5233,6 +5243,7 @@
         <button type="button" class="btn-primary hd-judge" id="hoodJudge">${ko ? "다른 품목 · 부른 값 3초 판정" : "Other item · 3-second verdict"}</button>
         <button type="button" class="btn-ghost hd-show" id="hoodShow">${ko ? "주문·요청 쇼카드" : "Order & ask cards"}</button>
       </section>
+      <section class="hd-sec" id="hoodAreaP" hidden></section>
       <section class="hd-sec" id="hoodSpotsSec">
         <div class="secthead"><h2>${ko ? "이 동네 스팟" : "Spots in this district"}</h2><span>${mine.length}${ko ? "곳" : ""}</span></div>
         <div class="spot-list">${mine.map(s => spotRow(s, meta, ko)).join("")}</div>
@@ -5258,6 +5269,7 @@
     const hb = $("#hoodJudge"); if (hb) hb.onclick = () => openQuickJudge(meta.slug);
     const hs = $("#hoodShow"); if (hs) hs.onclick = () => openShowcards(pack, "order");
     const hm = $("#hoodMap"); if (hm) hm.onclick = () => { pendingSpotArea = area.id; go("#/c/" + meta.slug + "/spots"); };
+    paintHoodAreaPrice(meta, area.id, ko);
   }
 
   /* ---------- spots fallback: areas + signature prices (18 other cities) ---------- */
@@ -5441,6 +5453,7 @@
       <label class="fld tool-city"><span>${ko ? "도시" : "City"}</span>
         <select id="toolCitySel">${state.list.map(x => `<option value="${x.slug}"${x.slug === meta.slug ? " selected" : ""}>${esc(L(x.name))} · ${x.cur}</option>`).join("")}</select>
       </label>
+      ${fxCardHTML(meta, ko)}
       <section class="tool-card split-card">
         <div class="secthead"><h2>${ko ? "N빵 계산기" : "Split the bill"}</h2><span>${ko ? "현장 계산서" : "at the table"}</span></div>
         <label class="split-amt"><span>${ko ? "영수증 총액" : "Bill total"}</span>
@@ -5633,6 +5646,7 @@
     } else {
       paintNoteBuys(state.packs[meta.slug], meta);
     }
+    wireFxCard(meta, v, ko);
     const loadAnd = (fn) => async () => { try { const p = await loadCity(meta.slug); fn(p); } catch (e) { toast(t("cityLoadFail")); } };
     const ts = $("#toolShow"); if (ts) ts.onclick = loadAnd((p) => openShowcards(p, "order"));
     const tc = $("#toolCard"); if (tc) tc.onclick = loadAnd((p) => openCard(p, false));
@@ -5663,7 +5677,24 @@
     const saved = (state.list || []).filter(c => S.packPersisted(c.slug));
     const dark = isDark();
     const ko2 = ko;
+    const lgTripNow = lgCurrent();
+    const lgT = lgTripNow ? lgTotals(lgTripNow) : null;
+    const lgP = lgTripNow ? lgPace(lgTripNow, lgT) : null;
+    const planNow = planDraft();
+    const planMeta = (planNow.slug && (state.list || []).find(c => c.slug === planNow.slug)) || toolsCity();
     $("#tripBody").innerHTML = `
+      <section class="trip-card trip-money">
+        <button class="trip-big" id="tripPlan">
+          <span class="tb-ico"><svg><use href="#i-calendar"/></svg></span>
+          <span class="tb-t"><b>${ko ? "여행 계획" : "Trip plan"}</b><em>${planMeta ? (ko ? `${esc(L(planMeta.name))} · ${planNow.days - 1}박 ${planNow.days}일 예상 경비` : `${esc(L(planMeta.name))} · ${planNow.days} days`) : (ko ? "도시·일수로 예상 경비 계산" : "Estimate a city budget")}</em></span>
+          <svg><use href="#i-chev"/></svg>
+        </button>
+        <button class="trip-big" id="tripLedger">
+          <span class="tb-ico"><svg><use href="#i-receipt"/></svg></span>
+          <span class="tb-t"><b>${ko ? "여행 가계부" : "Trip ledger"}</b><em>${lgTripNow ? (ko ? `${lgTripNow.name} · ${lgT.n}건 · ${homeExact(lgT.spent)}` : `${lgTripNow.name} · ${lgT.n} entries · ${homeExact(lgT.spent)}`) : (ko ? "여행을 만들고 오늘 쓴 돈을 기록" : "Create a trip and record today")}</em></span>
+          ${lgTripNow && lgP.budget > 0 ? `<span class="tb-pct">${Math.min(100, Math.round(lgT.spent / lgP.budget * 100))}%</span>` : `<svg><use href="#i-chev"/></svg>`}
+        </button>
+      </section>
       <section class="trip-card">
         <button class="trip-big" id="tripCheck">
           <span class="tb-ico"><svg><use href="#i-bag"/></svg></span>
@@ -5688,6 +5719,8 @@
         <button type="button" class="set-row" id="tripSettings"><span class="set-ico"><svg><use href="#i-gear"/></svg></span><span class="set-txt"><b>${ko ? "설정 더 보기" : "More settings"}</b><em>${ko ? "오프라인 저장 · 기준 통화" : "Offline saving, base currency"}</em></span><svg class="set-chev"><use href="#i-chev"/></svg></button>
       </section>
       <p class="set-note">${ko ? `LocalVible v${VER} · 데이터 기준 ${updatedTxt()} · 설정은 이 기기에만 저장됩니다.` : `LocalVible v${VER} · data ${updatedTxt()} · settings stay on this device.`}</p>`;
+    const tp0 = $("#tripPlan"); if (tp0) tp0.onclick = () => go("#/trip/plan");
+    const tl0 = $("#tripLedger"); if (tl0) tl0.onclick = () => go("#/trip/ledger");
     const tc = $("#tripCheck"); if (tc) tc.onclick = () => openChecklist(slug);
     const tm = $("#tripComm"); if (tm) tm.onclick = () => openCommunity(state.city || "all");
     const tsv = $("#tripSaved"); if (tsv) tsv.onclick = openOffline;
@@ -5800,7 +5833,7 @@
     if (v === "spots" || v === "map" || v === "hood") return "map";
     if (v === "tips") return "tips";
     if (v === "tools") return "tools";
-    if (v === "trip") return "trip";
+    if (v === "trip" || v === "plan" || v === "ledger") return "trip";
     return "home";
   }
   function renderQuickBar() {
@@ -6749,13 +6782,25 @@
   }
   function judgeHTML(it, city) {
     const sym = city.sym, cur = city.cur;
+    const ko = state.lang === "ko";
+    // every new card starts at one person and a quoted (not tax-inclusive) price
+    jQty = 1; jTax = false;
     // the gauge's three marks, so a bar without numbers is not a guessing game
     const gLo = Number(it.f && it.f[0]) || 0, gHi = Number(it.f && it.f[1]) || 0;
     const gRip = Number(it.cau) || Number(it.rip) || gHi * 1.25;
     const gAmt = (v) => (v > 0 ? sym + shortNum(v, cur) : "");
+    const hasTax = taxRate(city) > 0;
     return `<div class="judge">
         <div class="judge-label"><span>${t("fairRange")}</span><b>${esc(range(it, city))} <em>${esc(homeRange(it, cur))}</em></b></div>
         <label class="judge-in"><span>${sym}</span><input id="jIn" type="text" inputmode="decimal" autocomplete="off" placeholder="${esc(t("pricePh"))}" aria-label="${esc(t("pricePh"))} (${esc(cur)})"><em>${cur}</em></label>
+        <div class="jctl">
+          <div class="jqty" role="group" aria-label="${ko ? "수량" : "Quantity"}">
+            <button type="button" data-jq="-1" aria-label="${ko ? "하나 줄이기" : "One fewer"}">−</button>
+            <b id="jQtyTxt">${ko ? "1인분" : "×1"}</b>
+            <button type="button" data-jq="1" aria-label="${ko ? "하나 늘리기" : "One more"}">+</button>
+          </div>
+          ${hasTax ? `<button type="button" class="jtax" id="jTax" aria-pressed="false">${esc(taxToggleLabel(city))}</button>` : ""}
+        </div>
         <div class="judge-home" id="jHome"></div>
         <div class="gauge" id="gauge">
           <div class="g-track"><i class="z-fair"></i><i class="z-nego"></i><i class="z-rip"></i><b class="g-mark" id="gMark"></b></div>
@@ -6764,7 +6809,9 @@
         </div>
         <p class="judge-cond">${esc(judgeCondFor(it))}</p>
         <div class="verdict" id="verdict"><span class="v-chip">—</span><span class="v-main">${t("verdictIdle")}</span><span class="v-sub"></span></div>
+        <div class="vf" id="jFacts" hidden></div>
         <div class="offer-slot" id="offerSlot"></div>
+        <div class="judge-rec"><button type="button" class="btn-primary" id="jLedger" hidden>${ko ? "이 값으로 가계부 기록" : "Record this in the ledger"}</button></div>
       </div>`;
   }
 
@@ -6913,11 +6960,7 @@
     const ratioBadge = renderHomeMultiplierBadge(it, city);
     const titleEl = sheet.querySelector("#sheetTitle");
     if (ratioBadge && titleEl) titleEl.insertAdjacentHTML("afterend", ratioBadge);
-    const input = $("#jIn");
-    if (input) {
-      input.addEventListener("input", () => updateJudge(it, city));
-      input.addEventListener("focus", () => setTimeout(() => input.scrollIntoView({ block: "center", behavior: "smooth" }), 250));
-    }
+    if (isJudgeable(it)) wireJudge(it, city);
     sheet.querySelectorAll("[data-show]").forEach(b => b.onclick = () => showPhrase(phrases[+b.dataset.show], city));
     const ss = $("#sayShow"); if (ss) ss.onclick = () => openShowcards(city, "order");
     const rc = sheet.querySelector("[data-rec]");
@@ -7130,9 +7173,12 @@
     return which === "sub" ? row[1][c] : row[0][c];
   };
   function updateJudge(it, city) {
-    const v = numVal($("#jIn").value);
+    const raw = numVal($("#jIn").value);
+    const amts = judgeAmts(it, city, raw);
+    // the verdict is about one person's portion, at menu-level money
+    const v = amts.unit;
     const h = homeC();
-    $("#jHome").textContent = isFinite(v) && v > 0 && h.cur !== city.cur ? homeLabel(conv(v, city.cur, h.cur)) : "";
+    $("#jHome").textContent = amts.gross > 0 && h.cur !== city.cur ? homeLabel(conv(amts.gross, city.cur, h.cur)) : "";
     const redLine = Number(it.cau) || it.rip;
     const pos = gaugePosPct(v, it.f[1], redLine);
     $("#gMark").style.left = (isFinite(v) && v > 0 ? pos : 0) + "%";
@@ -7161,6 +7207,7 @@
       vd.querySelector(".v-main").textContent = m[2];
       vd.querySelector(".v-sub").textContent = m[3] || "";
     }
+    paintFacts(it, city, amts);
     renderOfferSlot(it, city, kind);
     syncHaggleLadder(it, city, isFinite(v) && v > 0 ? v : 0);
   }
@@ -7280,7 +7327,7 @@
     hits.sort((a, b) => b.sc - a.sc || (a.row.ko.length - b.row.ko.length) || a.row.ko.localeCompare(b.row.ko));
     return hits.slice(0, 24).map(h => ({ it: h.row.it, sub: L(h.row.it.s) }));
   }
-  async function openQuickJudge(slug, itemId) {
+  async function openQuickJudge(slug, itemId, amount) {
     const ko = state.lang === "ko";
     const list = state.list || [];
     const first = slug || state.city || S.prefs().lastCity || "bangkok";
@@ -7311,6 +7358,7 @@
     body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
 
     let pack = null, index = null, chipIds = new Set(), chipCount = 0;
+    let qjPrefill = Number(amount) > 0 ? Number(amount) : 0;
     const paintJudge = (it) => {
       const box = $("#qjJudge"); if (!box || !it) return;
       if (!isJudgeable(it)) {
@@ -7322,8 +7370,12 @@
       }
       box.innerHTML = judgeHTML(it, pack);
       judgeCtx = { city: pack, it };
-      const input = $("#jIn");
-      if (input) input.addEventListener("input", () => updateJudge(it, pack));
+      wireJudge(it, pack);
+      if (qjPrefill > 0) {
+        const inp = $("#jIn");
+        if (inp) inp.value = String(Math.round(qjPrefill));
+        qjPrefill = 0;
+      }
       updateJudge(it, pack);
       const more = $("#qjMore");
       if (more) {
@@ -9983,8 +10035,10 @@
       const out = $("#recOut");
       const url = canvas.toDataURL("image/png");
       out.innerHTML = `<div class="rec-prev"><img src="${url}" alt="${ko ? "영수증 카드 미리보기" : "Receipt card preview"}"></div>
-        <div class="rec-acts"><button type="button" class="btn-primary" id="recShare">${ko ? "공유" : "Share"}</button><button type="button" class="btn-ghost" id="recSave">${ko ? "이미지 저장" : "Save image"}</button></div>`;
+        <div class="rec-acts"><button type="button" class="btn-primary" id="recShare">${ko ? "공유" : "Share"}</button><button type="button" class="btn-ghost" id="recSave">${ko ? "이미지 저장" : "Save image"}</button><button type="button" class="btn-ghost" id="recLedger">${ko ? "가계부에 기록" : "Add to ledger"}</button></div>`;
       const name = `localvible-${meta.slug}-${dt.iso}.png`;
+      const rl = $("#recLedger");
+      if (rl) rl.onclick = () => openLedgerQuick({ slug: meta.slug, item: st.item, amount: a, unit: a, verdict: st.item ? verdictOf(st.item, a) : "" });
       $("#recSave").onclick = () => saveCanvas(canvas, name);
       $("#recShare").onclick = () => shareCanvas(canvas, name, ko ? `${L(meta.name)} ${dt.iso} · ${L(it.n)} ${meta.sym}${fmtAmt(a, pack.cur)}` : "");
       receiptRemember(st.item || { n: [st.manual, st.manual], id: "" }, a);
@@ -10284,6 +10338,976 @@
     return c;
   }
 
+  /* ======================================================================
+     v12.1 — one exchange fee everywhere, a verdict that finishes the
+     arithmetic, a trip budget and a device-only ledger that talks to both.
+
+     Rules this block keeps:
+       1. the fee is decided in one place (`feePct`) and never touches the
+          fair range — a quote is judged in local money, as it is quoted;
+       2. money is recorded in the currency it was paid in, with the rate and
+          fee kept at the moment of recording, so a later rate change cannot
+          rewrite an old entry;
+       3. everything lives in localStorage on this device. No account, no
+          upload, and every screen says so.
+     ====================================================================== */
+
+  /* ---------- 1. exchange fee: one number for every screen ---------- */
+  const FEE_DEF = 3;
+  const FEE_PRESETS = [0, 1.5, 2.5, 3, 5];
+  function feePct() {
+    const v = Number(S.prefs().feePct);
+    return isFinite(v) && v >= 0 && v <= 30 ? v : FEE_DEF;
+  }
+  function setFeePct(v) {
+    const n = Math.max(0, Math.min(30, Number(v) || 0));
+    const r = Math.round(n * 10) / 10;
+    S.setPref("feePct", r);
+    return r;
+  }
+  function feeLbl(v) {
+    const n = v == null ? feePct() : Number(v);
+    return (Math.round(n * 10) / 10).toString().replace(/\.0$/, "") + "%";
+  }
+  // A local amount as the money that actually leaves the account.
+  function spendValue(local, cur) {
+    const h = homeC();
+    return conv(local, cur, h.cur) * (1 + feePct() / 100);
+  }
+  // Exact, not “약”: a fee-included figure is closer to a receipt than a reference.
+  function homeExact(v) {
+    if (!(v > 0)) return "";
+    const h = homeC();
+    const n = NO_DEC.has(h.cur) ? Math.round(v) : Math.round(v * 100) / 100;
+    const s = n.toLocaleString(state.lang === "ko" ? "ko-KR" : "en-US", { maximumFractionDigits: NO_DEC.has(h.cur) ? 0 : 2 });
+    return state.lang === "ko" && h.cur === "KRW" ? s + "원" : h.sym + s;
+  }
+
+  /* ---------- 2. the verdict: quantity and tax, then the three numbers ---------- */
+  let jQty = 1, jTax = false;
+  function taxRate(city) {
+    const tt = (city && city.tax_tip) || {};
+    const vat = Number(tt.vat) || 0, svc = Number(tt.svc) || 0;
+    return (1 + vat / 100) * (1 + svc / 100) - 1;
+  }
+  function taxToggleLabel(city) {
+    const ko = state.lang === "ko";
+    const tt = (city && city.tax_tip) || {};
+    const vat = Number(tt.vat) || 0, svc = Number(tt.svc) || 0;
+    if (!vat && !svc) return ko ? "세금·봉사료 포함" : "Tax & service included";
+    const bits = [];
+    if (vat) bits.push(`${ko ? "세금" : "VAT"} ${vat}%`);
+    if (svc) bits.push(`${ko ? "봉사료" : "service"} ${svc}%`);
+    return (ko ? "이미 포함: " : "incl. ") + bits.join(" · ");
+  }
+  // gross = what was quoted · net = the menu-level amount · unit = per person
+  function judgeAmts(it, city, raw) {
+    const gross = isFinite(raw) && raw > 0 ? raw : 0;
+    const net = gross && jTax ? gross / (1 + taxRate(city)) : gross;
+    const unit = net && jQty > 1 ? net / jQty : net;
+    const fairMid = it && Array.isArray(it.f) ? (Number(it.f[0]) + Number(it.f[1])) / 2 : 0;
+    return { gross, net, unit, fairMid };
+  }
+  function paintJudgeCtl() {
+    const el = $("#jQtyTxt");
+    if (el) el.textContent = state.lang === "ko" ? `${jQty}인분` : `×${jQty}`;
+    $$("[data-jq]").forEach(b => { b.disabled = b.dataset.jq === "-1" ? jQty <= 1 : jQty >= 20; });
+    const tx = $("#jTax");
+    if (tx) { tx.setAttribute("aria-pressed", jTax ? "true" : "false"); tx.classList.toggle("on", jTax); }
+  }
+  // Three lines that finish the job the verdict started: how many times the
+  // base, what the difference is in the local's money, and what the card bill
+  // will really be once the exchange fee lands.
+  function paintFacts(it, city, a) {
+    const box = $("#jFacts");
+    const btn = $("#jLedger");
+    if (!box) return;
+    if (!(a.gross > 0)) {
+      box.hidden = true; box.innerHTML = "";
+      if (btn) btn.hidden = true;
+      return;
+    }
+    const ko = state.lang === "ko";
+    const sym = city.sym, cur = city.cur;
+    const rows = [];
+    if (jQty > 1) {
+      rows.push([ko ? "1인분 환산" : "Per person",
+        `${money(a.unit, sym, cur)} <em>${ko ? `${jQty}인분 총` : `of ${jQty} ×`} ${money(a.gross, sym, cur)}</em>`]);
+    }
+    if (jTax) {
+      rows.push([ko ? "세금·봉사료 빼면" : "Before tax & service", money(a.net / (jQty > 1 ? jQty : 1), sym, cur)]);
+    }
+    if (a.fairMid > 0) {
+      const ratio = a.unit / a.fairMid;
+      rows.push([ko ? "기준가 대비" : "vs. base price",
+        ratio >= 1.05 ? `<b class="${ratio >= 1.6 ? "bad" : ratio >= 1.25 ? "mid" : ""}">${ratio.toFixed(1)}${ko ? "배" : "x"}</b>`
+          : (ko ? "기준가 이하" : "at or under base")]);
+      const diff = a.unit - a.fairMid;
+      rows.push([ko ? "현지인 기준가" : "Local base",
+        `${money(a.fairMid, sym, cur)} <em>${ko ? "차이" : "diff"} ${diff >= 0 ? "+" : "−"}${money(Math.abs(diff), sym, cur)}</em>`]);
+    }
+    rows.push([ko ? `수수료 ${feeLbl()} 포함 실지출` : `With ${feeLbl()} fee`,
+      `<b>${homeExact(spendValue(a.gross, cur))}</b>`]);
+    box.hidden = false;
+    box.className = "vf" + (a.unit > a.fairMid * 1.05 ? " over" : a.unit > 0 && a.unit <= a.fairMid ? " ok" : "");
+    box.innerHTML = rows.map(r => `<div class="vf-r"><span>${esc(r[0])}</span><b>${r[1]}</b></div>`).join("")
+      + `<p class="vf-n">${ko ? `환율 ${fxLine(cur) || "기준"} · 수수료는 도구 탭에서 한 번만 정합니다` : `Rate ${fxLine(cur) || "reference"} · the fee is set once on the Tools tab`}</p>`;
+    if (btn) { btn.hidden = false; btn.disabled = false; }
+  }
+  function wireJudge(it, city) {
+    const input = $("#jIn");
+    if (input) {
+      input.addEventListener("input", () => updateJudge(it, city));
+      input.addEventListener("focus", () => setTimeout(() => input.scrollIntoView({ block: "center", behavior: "smooth" }), 250));
+    }
+    $$("[data-jq]").forEach(b => b.onclick = () => {
+      jQty = Math.max(1, Math.min(20, jQty + Number(b.dataset.jq || 0)));
+      paintJudgeCtl();
+      updateJudge(it, city);
+    });
+    const tx = $("#jTax");
+    if (tx) tx.onclick = () => { jTax = !jTax; paintJudgeCtl(); updateJudge(it, city); };
+    paintJudgeCtl();
+    const lg = $("#jLedger");
+    if (lg) lg.onclick = () => {
+      const raw = numVal(($("#jIn") || {}).value || "");
+      const a = judgeAmts(it, city, raw);
+      if (!(a.gross > 0)) {
+        toast(state.lang === "ko" ? "금액을 먼저 넣어 주세요" : "Enter the amount first");
+        return;
+      }
+      openLedgerQuick({ slug: city.slug, item: it, amount: a.gross, unit: a.unit, qty: jQty, verdict: verdictOf(it, a.unit) });
+    };
+  }
+
+  /* ---------- 3. trip ledger: storage ---------- */
+  const LG_TRIP = "lgTrips", LG_ENTRY = "lgEntries", LG_CUR = "lgCur";
+  const LG_CATS = [
+    ["food", "식비", "Food"], ["cafe", "카페·간식", "Cafe"], ["transport", "교통", "Transport"],
+    ["stay", "숙소", "Stay"], ["sight", "관광·입장", "Sights"], ["shop", "쇼핑", "Shopping"], ["etc", "기타", "Other"],
+  ];
+  const lgCatLabel = (k) => {
+    const row = LG_CATS.find(x => x[0] === k) || LG_CATS[LG_CATS.length - 1];
+    return state.lang === "ko" ? row[1] : row[2];
+  };
+  const LG_CAT_OF = { dining: "food", mart: "food", fruit: "food", taxi: "transport", ticket: "sight", gift: "shop" };
+  function lgTrips() { const a = S.prefs()[LG_TRIP]; return Array.isArray(a) ? a : []; }
+  function lgSaveTrips(a) { S.setPref(LG_TRIP, a); }
+  function lgTrip(id) { return lgTrips().find(t => t.id === id) || null; }
+  function lgCurrent() { return lgTrip(S.prefs()[LG_CUR]) || lgTrips().slice(-1)[0] || null; }
+  function lgSetCurrent(id) { S.setPref(LG_CUR, id || ""); }
+  function lgEntries(tripId) {
+    const a = S.prefs()[LG_ENTRY];
+    const list = (Array.isArray(a) ? a : []).filter(e => e && (!tripId || e.tripId === tripId));
+    return list.sort((x, y) => y.ts - x.ts);
+  }
+  function lgRecord(tripId, o) {
+    const trip = lgTrip(tripId);
+    if (!trip) return null;
+    const cur = o.cur || trip.cur || "USD";
+    const e = {
+      id: "e" + Date.now().toString(36) + Math.random().toString(36).slice(2, 5),
+      tripId: trip.id, ts: Date.now(), slug: o.slug || trip.slug || "",
+      cur, amount: Number(o.amount) || 0, qty: Math.max(1, Number(o.qty) || 1),
+      name: o.name || "", itemId: o.itemId || "", cat: o.cat || "etc",
+      pay: o.pay === "card" ? "card" : "cash", memo: o.memo || "",
+      verdict: o.verdict || "", rate: rate(cur), fee: feePct(),
+    };
+    const all = (S.prefs()[LG_ENTRY] || []).slice();
+    all.push(e);
+    S.setPref(LG_ENTRY, all.slice(-500));
+    return e;
+  }
+  function lgDelEntry(id) {
+    const all = (S.prefs()[LG_ENTRY] || []).filter(e => e && e.id !== id);
+    S.setPref(LG_ENTRY, all);
+  }
+  // The home value at the rate held in the entry, and what the card actually cost.
+  function lgHome(e) {
+    const h = homeC();
+    const r = Number(e.rate) || rate(e.cur) || 1;
+    return (Number(e.amount) || 0) / r * rate(h.cur);
+  }
+  const lgCost = (e) => lgHome(e) * (1 + (e.pay === "card" ? (Number(e.fee) || 0) / 100 : 0));
+  function lgEnsureTrip(fields) {
+    return lgCurrent() || lgCreateTrip(fields || {});
+  }
+  const lgDayKey = (ts) => {
+    const d = new Date(ts);
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  };
+  const lgDayLbl = (key) => {
+    const [y, m, d] = key.split("-").map(Number);
+    const wd = ["일", "월", "화", "수", "목", "금", "토"][new Date(y, m - 1, d).getDay()];
+    return state.lang === "ko" ? `${m}월 ${d}일 ${wd}요일` : `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+  };
+  function lgTotals(trip) {
+    const list = lgEntries(trip ? trip.id : null);
+    const spent = list.reduce((a, e) => a + lgCost(e), 0);
+    const cash = list.filter(e => e.pay === "cash").reduce((a, e) => a + lgCost(e), 0);
+    const today = lgDayKey(Date.now());
+    const todaySpent = list.filter(e => lgDayKey(e.ts) === today).reduce((a, e) => a + lgCost(e), 0);
+    const rip = list.filter(e => e.verdict === "rip").length;
+    return { list, spent, cash, card: spent - cash, todaySpent, rip, n: list.length };
+  }
+  // The pace line: what is left, over the days that are left.
+  function lgPace(trip, t) {
+    const budget = Number(trip && trip.budget) || 0;
+    const left = budget - t.spent;
+    let daysLeft = 0;
+    if (trip && validIso(trip.start) && validIso(trip.end)) {
+      const today = todayIn("Asia/Seoul");
+      daysLeft = Math.max(0, spanDays(today, trip.end));
+    }
+    return { budget, left, daysLeft, perDay: daysLeft ? left / daysLeft : 0 };
+  }
+
+  /* ---------- 4. the 3-second record sheet ---------- */
+  function openLedgerQuick(preset) {
+    const ko = state.lang === "ko";
+    const p = preset || {};
+    const meta = p.slug ? (state.list || []).find(c => c.slug === p.slug) : (lgCurrent() && (state.list || []).find(c => c.slug === lgCurrent().slug)) || toolsCity();
+    const cur = (p.slug && meta ? meta.cur : (lgCurrent() && lgCurrent().cur) || (meta && meta.cur) || "USD");
+    const sym = (meta && meta.sym) || cur;
+    const item = p.item || null;
+    const st = {
+      amount: p.amount ? String(Math.round(p.amount)) : "",
+      cat: item ? (LG_CAT_OF[item.c] || "etc") : "food",
+      pay: "cash", memo: "",
+      name: item ? L(item.n) : "",
+      qty: p.qty || 1,
+      verdict: p.verdict || "",
+    };
+    const body = $("#sheetBody");
+    const catChips = () => LG_CATS.map(c => `<button type="button" class="chip${st.cat === c[0] ? " on" : ""}" data-lg-cat="${c[0]}">${esc(ko ? c[1] : c[2])}</button>`).join("");
+    body.innerHTML = `
+      <div class="sheet-head"><span class="sh-ico" style="--ac:#0F766E"><svg><use href="#i-receipt"/></svg></span>
+        <div class="sh-txt"><h2 id="sheetTitle">${ko ? "가계부에 기록" : "Add to the ledger"}</h2><p>${esc(meta ? L(meta.name) : (ko ? "내 여행" : "My trip"))} · ${ko ? "이 기기에만 저장" : "this device only"}</p></div>
+        <button class="iconbtn" data-close aria-label="${ko ? "닫기" : "Close"}"><svg><use href="#i-close"/></svg></button></div>
+      <div class="lgq">
+        ${item ? `<div class="lgq-item"><span>${esc(catLabel(item.c))}</span><b>${esc(L(item.n))}</b>${item.f ? `<em>${ko ? "현지 기준" : "fair"} ${esc(range(item, meta))}</em>` : ""}</div>` : ""}
+        <label class="judge-in lgq-in"><span>${esc(sym)}</span><input id="lgAmt" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value="${esc(st.amount)}" aria-label="${ko ? "쓴 금액" : "Amount"}"><em>${esc(cur)}</em></label>
+        <div class="lgq-badge" id="lgBadge" hidden></div>
+        <p class="rec-lab">${ko ? "무엇에 썼나요?" : "What was it for?"}</p>
+        <div class="chips lgq-cats" id="lgCats">${catChips()}</div>
+        <label class="lgq-name"><span>${ko ? "이름 (선택)" : "Name (optional)"}</span>
+          <input id="lgName" type="text" autocomplete="off" value="${esc(st.name)}" placeholder="${ko ? "예: 야시장 국수" : "e.g. night market noodles"}"></label>
+        <div class="lgq-pay">
+          <button type="button" class="chip${st.pay === "cash" ? " on" : ""}" data-lg-pay="cash">${ko ? "현금" : "Cash"}</button>
+          <button type="button" class="chip${st.pay === "card" ? " on" : ""}" data-lg-pay="card">${ko ? "카드" : "Card"}</button>
+          <span class="lgq-fee">${ko ? `카드면 수수료 ${feeLbl()} 포함해 예산에 잡아요` : `Card entries carry the ${feeLbl()} fee in the budget`}</span>
+        </div>
+        <label class="lgq-name"><span>${ko ? "한 줄 메모 (선택)" : "Note (optional)"}</span>
+          <input id="lgMemo" type="text" autocomplete="off" placeholder="${ko ? "누구와, 어디서" : "Who, where"}"></label>
+        <button type="button" class="btn-primary lgq-save" id="lgSave">${ko ? "저장" : "Save"}</button>
+        <p class="cmp-note">${ko ? "기록은 이 기기의 브라우저에만 저장됩니다. 서버로 보내지 않아요." : "Entries stay in this browser. Nothing is uploaded."}</p>
+      </div>`;
+    openSheet();
+    const paintBadge = () => {
+      const el = $("#lgBadge"); if (!el) return;
+      const a = numVal(($("#lgAmt") || {}).value || "");
+      if (!item || !item.f || !(a > 0)) { el.hidden = true; el.innerHTML = ""; return; }
+      const v = verdictOf(item, a / Math.max(1, st.qty));
+      const m = {
+        fair: ["🟢", ko ? "현지 기준 범위" : "inside the local range", "ok"],
+        low: ["🔵", ko ? "범위보다 낮음" : "below the range", "low"],
+        nego: ["🟡", ko ? "조금 높음" : "a little high", "mid"],
+        rip: ["🔴", ko ? "현지 기준보다 높음" : "above the local range", "bad"],
+      }[v] || ["", "", ""];
+      st.verdict = v || "";
+      el.hidden = false;
+      el.className = "lgq-badge " + m[2];
+      el.innerHTML = `<b>${m[0]} ${esc(m[1])}</b><span>${esc(range(item, meta))}${homeAmtRange(item.f[0], item.f[1], meta.cur) ? ` · ${esc(homeAmtRange(item.f[0], item.f[1], meta.cur))}` : ""}</span>`;
+    };
+    const amt = $("#lgAmt"); if (amt) amt.addEventListener("input", paintBadge);
+    const name = $("#lgName"); if (name) name.addEventListener("input", () => { st.name = name.value; });
+    const memo = $("#lgMemo"); if (memo) memo.addEventListener("input", () => { st.memo = memo.value; });
+    body.querySelectorAll("[data-lg-cat]").forEach(b => b.onclick = () => {
+      st.cat = b.dataset.lgCat;
+      body.querySelectorAll("[data-lg-cat]").forEach(x => x.classList.toggle("on", x === b));
+    });
+    body.querySelectorAll("[data-lg-pay]").forEach(b => b.onclick = () => {
+      st.pay = b.dataset.lgPay;
+      body.querySelectorAll("[data-lg-pay]").forEach(x => x.classList.toggle("on", x === b));
+    });
+    body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    paintBadge();
+    if (amt) setTimeout(() => { try { amt.focus({ preventScroll: true }); } catch (e) { } }, 120);
+    const save = $("#lgSave");
+    if (save) save.onclick = () => {
+      const a = numVal(($("#lgAmt") || {}).value || "");
+      if (!(a > 0)) { toast(ko ? "금액을 먼저 넣어 주세요" : "Enter the amount first"); return; }
+      const trip = lgEnsureTrip({ cur, slug: (meta && meta.slug) || "", name: undefined });
+      const e = lgRecord(trip.id, {
+        slug: (meta && meta.slug) || trip.slug, cur, amount: a, qty: st.qty,
+        name: st.name || (item ? L(item.n) : lgCatLabel(st.cat)), itemId: item ? item.id : "",
+        cat: st.cat, pay: st.pay, memo: memo ? memo.value : st.memo, verdict: st.verdict,
+      });
+      if (!e) { toast(ko ? "여행을 먼저 만들어 주세요" : "Create a trip first"); return; }
+      closeSheet();
+      toast(ko ? "기록했어요 · 내 여행 가계부" : "Saved to My trip ledger");
+      if (state.view === "ledger") renderLedger();
+    };
+  }
+
+  /* ---------- 5. the ledger screen ---------- */
+  async function renderLedger() {
+    const ko = state.lang === "ko";
+    const box = $("#ledgerBody"); if (!box) return;
+    const trip = lgCurrent();
+    if (!trip) {
+      box.innerHTML = `
+        <section class="lg-empty">
+          <h2>${ko ? "여행 가계부" : "Trip ledger"}</h2>
+          <p>${ko ? "여행을 만들고 오늘 쓴 돈을 기록하세요. 예산과 남은 날로 하루에 쓸 수 있는 돈을 계산합니다. 기록은 이 기기에만 남습니다." : "Create a trip, then record what you spend. The budget and the days left give you today's allowance. Entries stay on this device."}</p>
+          <button type="button" class="btn-primary" id="lgStart">${ko ? "여행 만들고 시작" : "Create a trip"}</button>
+          <button type="button" class="btn-ghost" id="lgToPlan">${ko ? "먼저 예상 경비 계산하기" : "Estimate the cost first"}</button>
+        </section>`;
+      const st = $("#lgStart"); if (st) st.onclick = () => { lgEnsureTrip(); renderLedger(); };
+      const tp = $("#lgToPlan"); if (tp) tp.onclick = () => go("#/trip/plan");
+      return;
+    }
+    const t = lgTotals(trip);
+    const pace = lgPace(trip, t);
+    const meta = (state.list || []).find(c => c.slug === trip.slug);
+    const h = homeC();
+    const budgetTxt = pace.budget > 0 ? homeExact(pace.budget) : (ko ? "예산 없음" : "no budget");
+    const leftTxt = pace.budget > 0 ? homeExact(Math.max(0, pace.left)) : "—";
+    const pct = pace.budget > 0 ? Math.min(100, Math.round(t.spent / pace.budget * 100)) : 0;
+    const days = trip.start && trip.end ? spanDays(trip.start, trip.end) : null;
+    const groups = {};
+    t.list.forEach(e => { const k = lgDayKey(e.ts); (groups[k] = groups[k] || []).push(e); });
+    const dayKeys = Object.keys(groups).sort().reverse();
+    const rowHTML = (e) => {
+      const v = e.verdict === "fair" ? "🟢" : e.verdict === "nego" ? "🟡" : e.verdict === "rip" ? "🔴" : "";
+      return `<div class="lg-row" data-lge="${esc(e.id)}">
+        <span class="lgr-t"><b>${esc(e.name || lgCatLabel(e.cat))}</b><em>${esc(lgCatLabel(e.cat))} · ${e.pay === "card" ? (ko ? "카드" : "card") : (ko ? "현금" : "cash")}${e.memo ? " · " + esc(e.memo) : ""}</em></span>
+        <span class="lgr-p"><b>${v} ${esc(money(e.amount, (meta && e.cur === meta.cur && meta.sym) || e.cur, e.cur))}</b><em>${esc(homeExact(lgCost(e)))}</em></span>
+        <button type="button" class="lgr-x" data-lgx="${esc(e.id)}" aria-label="${ko ? "이 기록 지우기" : "Delete this entry"}">✕</button>
+      </div>`;
+    };
+    box.innerHTML = `
+      <section class="lg-head">
+        <div class="lg-top"><b>${esc(trip.name)}</b><em>${esc(meta ? L(meta.name) : trip.slug || "")}${days ? ` · ${ko ? days - 1 + "박 " + days + "일" : days + " days"}` : ""}${trip.start ? ` · ${mmdd(trip.start)}${trip.end ? "–" + mmdd(trip.end) : ""}` : ""}</em></div>
+        <div class="lg-figs">
+          <div><span>${ko ? "예산" : "Budget"}</span><b>${esc(budgetTxt)}</b></div>
+          <div><span>${ko ? "쓴 돈" : "Spent"}</span><b>${esc(homeExact(t.spent))}</b></div>
+          <div><span>${ko ? "남은 돈" : "Left"}</span><b class="${pace.budget > 0 && pace.left < 0 ? "bad" : ""}">${esc(leftTxt)}</b></div>
+          <div><span>${ko ? "오늘 쓸 수 있는 돈" : "Today's allowance"}</span><b>${pace.budget > 0 && pace.daysLeft ? esc(homeExact(Math.max(0, pace.perDay - t.todaySpent))) : "—"}</b></div>
+        </div>
+        ${pace.budget > 0 ? `<div class="lg-bar"><i style="width:${pct}%;background:${t.spent > pace.budget ? "var(--rip)" : "var(--brand)"}"></i></div>
+        <p class="lg-note">${ko ? `예산의 ${pct}% · 오늘 ${homeExact(t.todaySpent)} · 남은 ${pace.daysLeft}일` : `${pct}% of budget · today ${homeExact(t.todaySpent)} · ${pace.daysLeft} days left`}</p>` : `<p class="lg-note">${ko ? "예산 없이 기록만 하고 있어요. 여행 계획에서 예산을 잡으면 남은 돈을 계산합니다." : "Recording without a budget — set one in the trip plan to see what is left."}</p>`}
+      </section>
+      <div class="lg-acts-top">
+        <button type="button" class="btn-primary" id="lgAdd">＋ ${ko ? "지출 기록" : "Add spend"}</button>
+      </div>
+      ${dayKeys.length ? dayKeys.map(k => `
+        <section class="lg-day">
+          <div class="lg-dayhead"><b>${esc(lgDayLbl(k))}</b><span>${esc(homeExact(groups[k].reduce((a, e) => a + lgCost(e), 0)))}</span></div>
+          ${groups[k].map(rowHTML).join("")}
+        </section>`).join("") : `<section class="lg-day"><p class="lg-empty-line">${ko ? "아직 기록이 없습니다. 3초 판정이나 영수증에서도 바로 넣을 수 있어요." : "No entries yet — the verdict and receipt screens can add one in a tap."}</p></section>`}
+      <section class="lg-acts">
+        <button type="button" class="btn-ghost" id="lgSettle">${ko ? "여행 결산 카드" : "Trip summary card"}</button>
+        <button type="button" class="btn-ghost" id="lgCsv">${ko ? "CSV 내보내기" : "Export CSV"}</button>
+        <button type="button" class="btn-ghost" id="lgNew">${ko ? "새 여행" : "New trip"}</button>
+      </section>
+      <p class="cmp-note">${ko ? "모든 기록은 이 기기의 브라우저에만 저장됩니다. 로그인·서버 전송 없음." : "Every entry stays in this browser. No sign-in, no upload."}</p>`;
+    const add = $("#lgAdd"); if (add) add.onclick = () => openLedgerQuick({ slug: trip.slug, cur: trip.cur });
+    const set = $("#lgSettle"); if (set) set.onclick = () => openSettle(trip);
+    const csv = $("#lgCsv"); if (csv) csv.onclick = () => lgExportCSV(trip);
+    const nw = $("#lgNew"); if (nw) nw.onclick = () => {
+      const def = ko ? "새 여행" : "New trip";
+      let name = def;
+      try { name = (window.prompt(ko ? "새 여행 이름" : "Trip name", def) || "").trim(); } catch (e) { name = def; }
+      if (!name) return;
+      lgCreateTrip({ name });
+      renderLedger();
+      toast(ko ? "새 여행을 열었어요" : "New trip opened");
+    };
+    box.querySelectorAll("[data-lgx]").forEach(b => b.onclick = (ev) => {
+      ev.stopPropagation();
+      if (b.dataset.arm !== "1") {
+        b.dataset.arm = "1"; b.textContent = ko ? "삭제?" : "Sure?";
+        setTimeout(() => { if (b.isConnected && b.dataset.arm === "1") { b.dataset.arm = ""; b.textContent = "✕"; } }, 2600);
+        return;
+      }
+      lgDelEntry(b.dataset.lgx);
+      renderLedger();
+      toast(ko ? "기록을 지웠어요" : "Entry removed");
+    });
+  }
+
+  /* ---------- 6. CSV and the trip summary card ---------- */
+  function downloadText(name, text, mime) {
+    try {
+      const blob = new Blob([text], { type: mime || "text/plain;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = name;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 4000);
+      return true;
+    } catch (e) { return false; }
+  }
+  function lgExportCSV(trip) {
+    const ko = state.lang === "ko";
+    const list = lgEntries(trip.id).slice().sort((a, b) => a.ts - b.ts);
+    if (!list.length) { toast(ko ? "내보낼 기록이 없어요" : "No entries to export"); return; }
+    const head = ["date", "time", "category", "name", "qty", "amount", "currency", "home_value", "pay", "verdict", "memo"];
+    const esc2 = (v) => `"${String(v == null ? "" : v).replace(/"/g, '""')}"`;
+    const rows = list.map(e => {
+      const d = new Date(e.ts);
+      const date = lgDayKey(e.ts);
+      const time = `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
+      return [date, time, lgCatLabel(e.cat), e.name, e.qty, e.amount, e.cur, Math.round(lgCost(e)), e.pay, e.verdict, e.memo].map(esc2).join(",");
+    });
+    // BOM so Korean Excel opens the file as UTF-8 instead of mojibake
+    const csv = "\ufeff" + [head.join(",")].concat(rows).join("\r\n");
+    const ok = downloadText(`localvible-ledger-${trip.id}.csv`, csv, "text/csv;charset=utf-8");
+    toast(ok ? (ko ? "CSV를 저장했어요" : "CSV saved") : (ko ? "저장하지 못했어요" : "Could not save"));
+  }
+  async function buildSettleCanvas(trip, memo) {
+    const ko = state.lang === "ko";
+    const t = lgTotals(trip);
+    const pace = lgPace(trip, t);
+    const meta = (state.list || []).find(c => c.slug === trip.slug);
+    const W = 1080, H = 1920;
+    const c = document.createElement("canvas"); c.width = W; c.height = H;
+    const x = c.getContext("2d");
+    x.fillStyle = "#0c0f14"; x.fillRect(0, 0, W, H);
+    const img = meta ? await loadImg(meta.im) : null;
+    if (img) { coverDraw(x, img, W, H); x.fillStyle = "rgba(8,11,16,0.74)"; x.fillRect(0, 0, W, H); }
+    const pad = 84;
+    x.textAlign = "left";
+    x.fillStyle = "#ffffff";
+    x.font = "700 40px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
+    x.fillText(ko ? "여행 결산" : "TRIP SUMMARY", pad, 220);
+    x.fillStyle = "rgba(255,255,255,.62)";
+    x.font = "500 30px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
+    x.fillText(String(trip.name || "").slice(0, 26), pad, 274);
+    const span = trip.start ? `${mmdd(trip.start)}${trip.end ? "–" + mmdd(trip.end) : ""}` : "";
+    const days = trip.start && trip.end ? spanDays(trip.start, trip.end) : 0;
+    x.fillText([span, days ? (ko ? `${days - 1}박 ${days}일` : `${days} days`) : "", meta ? L(meta.name) : ""].filter(Boolean).join(" · "), pad, 322);
+    // total
+    x.fillStyle = "#ffffff";
+    x.font = "800 96px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
+    x.fillText(homeExact(t.spent).replace(/^약\s*/, ""), pad, 470);
+    x.fillStyle = "rgba(255,255,255,.62)";
+    x.font = "500 28px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
+    x.fillText(`${ko ? "총지출" : "total"} · ${t.n}${ko ? "건" : " entries"}${days ? ` · ${ko ? "하루 평균" : "per day"} ${homeExact(t.spent / days)}` : ""}`, pad, 520);
+    if (pace.budget > 0) {
+      const diff = trip.budget ? Math.round((t.spent - trip.budget) / trip.budget * 100) : 0;
+      x.fillText(`${ko ? "계획" : "plan"} ${homeExact(trip.budget)} · ${diff >= 0 ? "+" : ""}${diff}%`, pad, 566);
+    }
+    // category bars
+    let y = 680;
+    x.font = "600 28px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
+    const byCat = {};
+    t.list.forEach(e => { byCat[e.cat] = (byCat[e.cat] || 0) + lgCost(e); });
+    const cats = Object.keys(byCat).sort((a, b) => byCat[b] - byCat[a]).slice(0, 6);
+    x.fillStyle = "rgba(255,255,255,.55)";
+    x.fillText(ko ? "항목 비중" : "Where it went", pad, y - 42);
+    cats.forEach(k => {
+      const share = t.spent > 0 ? byCat[k] / t.spent : 0;
+      x.fillStyle = "rgba(255,255,255,.14)";
+      canvasRound(x, pad, y, W - pad * 2, 18, 9); x.fill();
+      x.fillStyle = "#F5A25D";
+      canvasRound(x, pad, y, Math.max(18, (W - pad * 2) * share), 18, 9); x.fill();
+      x.fillStyle = "#ffffff";
+      x.font = "600 27px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
+      x.fillText(`${lgCatLabel(k)}  ${Math.round(share * 100)}%`, pad, y + 60);
+      x.font = "500 25px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
+      x.fillStyle = "rgba(255,255,255,.7)";
+      x.textAlign = "right";
+      x.fillText(homeExact(byCat[k]), W - pad, y + 60);
+      x.textAlign = "left";
+      y += 118;
+    });
+    if (memo) {
+      y += 20;
+      x.fillStyle = "rgba(255,255,255,.9)";
+      x.font = "500 34px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
+      const words = String(memo).slice(0, 90);
+      const lines = [];
+      let line = "";
+      words.split("").forEach(ch => {
+        if (x.measureText(line + ch).width > W - pad * 2) { lines.push(line); line = ch; } else line += ch;
+      });
+      lines.push(line);
+      lines.slice(0, 3).forEach((ln, i) => x.fillText(`“${i === 0 ? "" : ""}${ln}”`, pad, y + i * 48));
+    }
+    x.fillStyle = "rgba(255,255,255,.5)";
+    x.font = "500 24px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
+    x.fillText("LocalVible · worldlifepedia.github.io/Scamcheck", pad, H - 80);
+    return c;
+  }
+  function openSettle(trip) {
+    const ko = state.lang === "ko";
+    const t = lgTotals(trip);
+    if (!t.n) { toast(ko ? "결산할 기록이 없어요" : "No entries to summarise"); return; }
+    const body = $("#sheetBody");
+    body.innerHTML = `
+      <div class="sheet-head"><span class="sh-ico" style="--ac:#C8431E"><svg><use href="#i-star"/></svg></span>
+        <div class="sh-txt"><h2 id="sheetTitle">${ko ? "여행 결산 카드" : "Trip summary card"}</h2><p>${ko ? "한 줄만 남기면 9:16 카드가 됩니다" : "One line, then a 9:16 card"}</p></div>
+        <button class="iconbtn" data-close aria-label="${ko ? "닫기" : "Close"}"><svg><use href="#i-close"/></svg></button></div>
+      <div class="rec-form">
+        <div class="st-figs">
+          <div><span>${ko ? "총지출" : "Total"}</span><b>${esc(homeExact(t.spent))}</b></div>
+          <div><span>${ko ? "기록" : "Entries"}</span><b>${t.n}${ko ? "건" : ""}</b></div>
+          <div><span>${ko ? "바가지 판정" : "Rip-offs"}</span><b>${t.rip}${ko ? "건" : ""}</b></div>
+        </div>
+        <label class="lgq-name"><span>${ko ? "한 줄 메모" : "One line"}</span>
+          <input id="stMemo" type="text" autocomplete="off" placeholder="${ko ? "예: 야시장이 제일 좋았다" : "e.g. the night markets won"}"></label>
+        <button type="button" class="btn-primary" id="stMake">${ko ? "카드 만들기" : "Make the card"}</button>
+        <p class="cmp-note">${ko ? "도시·금액·기간만 담습니다. 이름·연락처는 들어가지 않아요." : "City, amounts and dates only — no name or contact."}</p>
+      </div>
+      <div id="stOut"></div>`;
+    openSheet();
+    body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    const make = $("#stMake");
+    if (make) make.onclick = async () => {
+      const memo = ($("#stMemo") || {}).value || "";
+      const canvas = await buildSettleCanvas(trip, memo);
+      const out = $("#stOut");
+      out.innerHTML = `<div class="rec-prev"><img src="${canvas.toDataURL("image/png")}" alt=""></div>
+        <div class="rec-acts"><button type="button" class="btn-primary" id="stShare">${ko ? "공유" : "Share"}</button>
+        <button type="button" class="btn-ghost" id="stSave">${ko ? "이미지 저장" : "Save image"}</button></div>`;
+      const name = `localvible-settle-${trip.id}.png`;
+      const ss = $("#stSave"); if (ss) ss.onclick = () => saveCanvas(canvas, name);
+      const sh = $("#stShare"); if (sh) sh.onclick = () => shareCanvas(canvas, name, ko ? `${trip.name} 여행 결산 · 총 ${homeExact(t.spent)}` : `${trip.name} · total ${homeExact(t.spent)}`);
+      out.scrollIntoView({ block: "nearest", behavior: reduceMotion() ? "auto" : "smooth" });
+    };
+  }
+
+  /* ---------- 7. lodging and district price data (loaded once) ---------- */
+  const LODGE = { data: null, loading: null };
+  async function loadLodging() {
+    if (LODGE.data) return LODGE.data;
+    if (!LODGE.loading) LODGE.loading = fetch("data/lodging.json", { cache: "no-cache" })
+      .then(r => r.json()).then(j => { LODGE.data = j; return j; }).catch(() => null);
+    return LODGE.loading;
+  }
+  const AREAP = { data: null, loading: null };
+  async function loadAreaPrices() {
+    if (AREAP.data) return AREAP.data;
+    if (!AREAP.loading) AREAP.loading = fetch("data/area_prices.json", { cache: "no-cache" })
+      .then(r => r.json()).then(j => { AREAP.data = j; return j; }).catch(() => null);
+    return AREAP.loading;
+  }
+  function lgCreateTrip(f) {
+    const today = todayIn("Asia/Seoul");
+    const trip = {
+      id: "t" + Date.now().toString(36) + Math.random().toString(36).slice(2, 4),
+      name: f.name || (state.lang === "ko" ? "내 여행" : "My trip"),
+      start: f.start || today, end: f.end || "",
+      slug: f.slug || state.city || S.prefs().lastCity || "",
+      cur: f.cur || (toolsCity() || {}).cur || "USD",
+      budget: Math.round(Number(f.budget) || 0),
+      style: f.style || "mid",
+      createdAt: Date.now(), closedAt: 0,
+    };
+    const all = lgTrips(); all.push(trip); lgSaveTrips(all); lgSetCurrent(trip.id);
+    return trip;
+  }
+
+  /* ---------- 8. N nights, M days: the trip budget ---------- */
+  const PLAN_DEF = { slug: "", days: 4, people: 1, style: "mid", stayManual: "", tourist: false, reserve: true };
+  function planDraft() { return Object.assign({}, PLAN_DEF, S.prefs().planDraft || {}); }
+  function planSave(o) { S.setPref("planDraft", o); }
+  const PLAN_STYLE = [["budget", "알뜰", "Lean"], ["mid", "보통", "Mid"], ["luxury", "여유", "Comfort"]];
+  // What one traveller spends in a day, from this city's own benchmark rows.
+  // The basket is per person, so a couple sharing a room pays half the room.
+  function planCalc(meta, o) {
+    const v = v9City(meta.slug);
+    if (!v || !v.bench) return null;
+    const b = v.bench;
+    const d = Math.max(1, Math.min(30, Math.round(Number(o.days)) || 1));
+    const people = Math.max(1, Math.min(8, Math.round(Number(o.people)) || 1));
+    const nights = Math.max(0, d - 1);
+    const rooms = Math.ceil(people / 2);
+    const style = PLAN_STYLE.some(s => s[0] === o.style) ? o.style : "mid";
+    const tier = style === "budget" ? "hostel" : style === "luxury" ? "high" : "mid";
+    const lod = LODGE.data && LODGE.data.cities[meta.slug];
+    let stayPer = 0, staySrc = "none", stayRange = null;
+    const manual = Number(o.stayManual) || 0;
+    if (manual > 0) {
+      stayPer = manual * rooms / people; staySrc = "manual"; stayRange = [stayPer, stayPer];
+    } else if (lod && lod[tier]) {
+      const lo = lod[tier][0], hi = lod[tier][1];
+      stayPer = ((lo + hi) / 2) * (tier === "hostel" ? 1 : rooms / people);
+      stayRange = [lo * (tier === "hostel" ? 1 : rooms / people), hi * (tier === "hostel" ? 1 : rooms / people)];
+      staySrc = "data";
+    }
+    const mult = o.tourist ? 1.15 : 1;
+    const foodPer = style === "budget" ? b.meal_local * 2 : style === "luxury" ? b.meal_good * 2.5 : b.meal_local * 2 + b.meal_good;
+    const cafePer = style === "budget" ? b.coffee : style === "luxury" ? b.coffee * 3.5 : b.coffee * 3;
+    const waterPer = b.water * 2;
+    const transPer = style === "budget" ? b.transit * 2 : style === "luxury" ? b.taxi5 * 3 : b.transit * 2 + b.taxi5 * 2;
+    const sightPer = style === "budget" ? b.attraction * 0.6 : style === "luxury" ? b.attraction * 3.5 : b.attraction * 3;
+    const lines = [
+      { k: "stay", v: stayPer * nights },
+      { k: "food", v: foodPer * d * mult },
+      { k: "cafe", v: cafePer * d * mult },
+      { k: "water", v: waterPer * d },
+      { k: "trans", v: transPer * d * mult },
+      { k: "sight", v: sightPer * d * mult },
+    ];
+    // A city whose median attraction is expensive (London, Bali) would take
+    // 40% of the budget on "two sights a day", which nobody spends. The sight
+    // line is capped at 40% of the rest, and the screen says so.
+    const other = lines.filter(l => l.k !== "sight").reduce((a, l) => a + l.v, 0);
+    const sightLine = lines.find(l => l.k === "sight");
+    let capped = false;
+    if (sightLine.v > other * 0.4) { sightLine.v = other * 0.4; capped = true; }
+    const subtotal = lines.reduce((a, l) => a + l.v, 0);
+    const fee = subtotal * feePct() / 100;
+    const reserve = o.reserve ? subtotal * 0.10 : 0;
+    return {
+      d, nights, people, rooms, style, tier, lines, subtotal, fee, reserve,
+      total: subtotal + fee + reserve, staySrc, stayRange, capped,
+      perDay: (subtotal + fee + reserve) / d,
+    };
+  }
+  const PLAN_ROW = {
+    stay: ["숙소", "Lodging"], food: ["식비", "Food"], cafe: ["카페·간식", "Cafe"],
+    water: ["생수", "Water"], trans: ["교통", "Transport"], sight: ["관광·체험", "Sights & activities"],
+  };
+  function paintPlanOut(meta, o) {
+    const box = $("#planOut"); if (!box) return;
+    const ko = state.lang === "ko";
+    const r = planCalc(meta, o);
+    if (!r) { box.innerHTML = `<p class="cmp-note">${ko ? "이 도시의 기준 물가가 없어 계산할 수 없어요." : "No benchmark rows for this city."}</p>`; return; }
+    const h = homeC();
+    const lod = LODGE.data && LODGE.data.cities[meta.slug];
+    const local = (v) => money(v, meta.sym, meta.cur);
+    const home = (v) => homeLabel(conv(v, meta.cur, h.cur));
+    const rows = r.lines.map(l => `<div class="po-row"><span>${esc(ko ? PLAN_ROW[l.k][0] : PLAN_ROW[l.k][1])}</span><b>${esc(local(l.v))}</b><em>${esc(home(l.v))}</em></div>`);
+    if (r.fee > 0) rows.push(`<div class="po-row sub"><span>${ko ? `결제 수수료 ${feeLbl()}` : `Card fee ${feeLbl()}`}</span><b>${esc(local(r.fee))}</b><em>${esc(home(r.fee))}</em></div>`);
+    if (r.reserve > 0) rows.push(`<div class="po-row sub"><span>${ko ? "예비비 10%" : "Contingency 10%"}</span><b>${esc(local(r.reserve))}</b><em>${esc(home(r.reserve))}</em></div>`);
+    const stayLine = r.staySrc === "none"
+      ? `<p class="po-warn">${ko ? "이 도시는 숙소 1박 데이터가 아직 없어요. ‘숙소 1박 직접 입력’에 금액을 넣으면 숙소까지 포함해 계산합니다." : "No nightly rate for this city yet — type your own per-night rate to include lodging."}</p>`
+      : r.staySrc === "manual"
+        ? `<p class="po-note">${ko ? "숙소는 직접 입력한 1박 요금으로 계산했어요." : "Lodging uses the nightly rate you typed."}</p>`
+        : `<p class="po-note">${ko ? `숙소는 ${r.style === "budget" ? "호스텔(1인 1베드)" : r.style === "luxury" ? "4성" : "3성"} 1박 ${money(r.stayRange[0], meta.sym, meta.cur)}–${money(r.stayRange[1], meta.sym, meta.cur)} 추정 범위의 중간값입니다. ${esc((lod && lod.src) || "")}` : `Lodging uses the midpoint of the estimated ${r.style === "budget" ? "hostel bed" : r.style === "luxury" ? "4-star" : "3-star"} range.`}</p>`;
+    box.innerHTML = `
+      <div class="po-total">
+        <span>${ko ? `총 예상 경비 · 1인 · ${r.nights}박 ${r.d}일` : `Total per person · ${r.d} days`}</span>
+        <b>${esc(home(r.total))}</b>
+        <em>${esc(local(r.total))} · ${ko ? "하루 평균" : "per day"} ${esc(home(r.perDay))}</em>
+      </div>
+      <div class="po-lines">${rows.join("")}</div>
+      ${stayLine}
+      <p class="po-note">${ko ? `식비는 ${r.style === "budget" ? "로컬 2끼" : r.style === "luxury" ? "맛집 2.5끼" : "로컬 2끼 + 맛집 1끼"} 기준, 관광은 ${r.style === "budget" ? "입장료 1곳" : r.style === "luxury" ? "하루 3.5곳" : "하루 두 곳 + 체험 몫"} 기준입니다.${r.capped ? " 이 도시는 입장료가 높아 관광 항목에 상한(다른 항목의 40%)을 두었어요." : ""}${o.tourist ? " 관광지 위주 +15%를 적용했어요." : ""}` : `Food assumes ${r.style === "budget" ? "two local meals" : r.style === "luxury" ? "2.5 good meals" : "two local meals and one good meal"} a day.`}</p>
+      <p class="po-note">${ko ? `환율 ${fxLine(meta.cur) || "기준"} · 기준가 데이터 ${updatedTxt()} · 실제 지출은 날짜·동네·환율에 따라 달라집니다.` : `Rates ${fxLine(meta.cur) || "reference"} · data ${updatedTxt()}.`}</p>`;
+  }
+  async function renderPlan() {
+    const ko = state.lang === "ko";
+    const box = $("#planBody"); if (!box) return;
+    box.innerHTML = `<div class="loading">${ko ? "불러오는 중…" : "Loading…"}</div>`;
+    try { await Promise.all([loadLodging(), loadV9()]); } catch (e) { }
+    if (state.view !== "plan") return;
+    const o = planDraft();
+    const meta = (o.slug && (state.list || []).find(c => c.slug === o.slug)) || toolsCity();
+    if (!meta) { box.innerHTML = `<p class="cmp-note">${ko ? "도시 목록을 불러오지 못했어요." : "Could not load the city list."}</p>`; return; }
+    o.slug = meta.slug;
+    const top = $("#planTopName"); if (top) top.textContent = ko ? "여행 계획" : "Trip plan";
+    const lod = LODGE.data && LODGE.data.cities[meta.slug];
+    box.innerHTML = `
+      <section class="plan-card">
+        <label class="fld tool-city"><span>${ko ? "도시" : "City"}</span>
+          <select id="planCity">${state.list.map(x => `<option value="${esc(x.slug)}"${x.slug === meta.slug ? " selected" : ""}>${esc(L(x.name))} · ${esc(x.cur)}</option>`).join("")}</select></label>
+        <div class="plan-steps">
+          <div class="plan-step"><span>${ko ? "일수" : "Days"}</span>
+            <div class="split-stepper"><button type="button" class="ss-b" data-plan="days" data-d="-1" aria-label="−">−</button><b id="planDaysTxt">${o.days}${ko ? "일" : "d"}</b><button type="button" class="ss-b" data-plan="days" data-d="1" aria-label="+">+</button></div></div>
+          <div class="plan-step"><span>${ko ? "인원" : "People"}</span>
+            <div class="split-stepper"><button type="button" class="ss-b" data-plan="people" data-d="-1" aria-label="−">−</button><b id="planPeopleTxt">${o.people}${ko ? "명" : ""}</b><button type="button" class="ss-b" data-plan="people" data-d="1" aria-label="+">+</button></div></div>
+        </div>
+        <p class="po-note" id="planStayHint">${lod ? (ko ? `숙소 추정: 호스텔 ${money(lod.hostel[0], meta.sym, meta.cur)}–${money(lod.hostel[1], meta.sym, meta.cur)} · 3성 ${money(lod.mid[0], meta.sym, meta.cur)}–${money(lod.mid[1], meta.sym, meta.cur)} · 4성 ${money(lod.high[0], meta.sym, meta.cur)}–${money(lod.high[1], meta.sym, meta.cur)} (1박, 2인 1실)` : `Lodging estimate: hostel ${money(lod.hostel[0], meta.sym, meta.cur)}–${money(lod.hostel[1], meta.sym, meta.cur)}, 3-star ${money(lod.mid[0], meta.sym, meta.cur)}–${money(lod.mid[1], meta.sym, meta.cur)}, 4-star ${money(lod.high[0], meta.sym, meta.cur)}–${money(lod.high[1], meta.sym, meta.cur)} per room.`) : (ko ? "이 도시는 숙소 1박 데이터가 아직 없습니다 — 아래에 직접 넣어 주세요." : "No nightly rate for this city — enter one below.")}</p>
+      </section>
+      <section class="plan-card">
+        <div class="secthead"><h2>${ko ? "어떻게 다닐까요" : "How you travel"}</h2><span>${ko ? "숙소·식비·교통이 함께 바뀝니다" : "lodging, food and transport move together"}</span></div>
+        <div class="chips plan-styles" id="planStyles">
+          ${PLAN_STYLE.map(s => `<button type="button" class="chip${o.style === s[0] ? " on" : ""}" data-style="${s[0]}">${esc(ko ? s[1] : s[2])}</button>`).join("")}
+        </div>
+        <label class="plan-manual"><span>${ko ? "숙소 1박 직접 입력 (선택)" : "Your nightly rate (optional)"}</span>
+          <div class="split-in"><b>${esc(meta.sym)}</b><input id="planStay" type="text" inputmode="decimal" autocomplete="off" placeholder="${ko ? "1박 1실 금액" : "per room per night"}" value="${esc(o.stayManual || "")}" aria-label="${ko ? "숙소 1박 금액" : "Nightly rate"}"><em>${esc(meta.cur)}</em></div></label>
+        <div class="plan-toggles">
+          <button type="button" class="chip${o.tourist ? " on" : ""}" id="planTourist" aria-pressed="${o.tourist ? "true" : "false"}">${ko ? "관광지 위주 +15%" : "Sight-heavy +15%"}</button>
+          <button type="button" class="chip${o.reserve ? " on" : ""}" id="planReserve" aria-pressed="${o.reserve ? "true" : "false"}">${ko ? "예비비 10%" : "Contingency 10%"}</button>
+        </div>
+      </section>
+      <section class="plan-out" id="planOut"></section>
+      <section class="plan-acts">
+        <button type="button" class="btn-primary" id="planStart">${ko ? "이 계획으로 가계부 시작" : "Start a ledger with this plan"}</button>
+        <p class="cmp-note">${ko ? "여행 전 예상이고, 기록은 이 기기에만 저장됩니다. 시작하면 예산으로 잡아 하루에 쓸 수 있는 돈을 계산합니다." : "A pre-trip estimate. Starting a ledger keeps the budget on this device and works out today's allowance."}</p>
+      </section>`;
+    paintPlanOut(meta, o);
+    const citySel = $("#planCity");
+    if (citySel) citySel.onchange = () => { o.slug = citySel.value; planSave(o); renderPlan(); };
+    box.querySelectorAll("[data-plan]").forEach(b => b.onclick = () => {
+      const key = b.dataset.plan, dd = Number(b.dataset.d);
+      o[key] = Math.max(key === "people" ? 1 : 1, Math.min(key === "people" ? 8 : 30, (Number(o[key]) || 1) + dd));
+      planSave(o);
+      const el = $("#" + (key === "days" ? "planDaysTxt" : "planPeopleTxt"));
+      if (el) el.textContent = key === "days" ? `${o.days}${ko ? "일" : "d"}` : `${o.people}${ko ? "명" : ""}`;
+      paintPlanOut(meta, o);
+    });
+    box.querySelectorAll("[data-style]").forEach(b => b.onclick = () => {
+      o.style = b.dataset.style; planSave(o);
+      box.querySelectorAll("[data-style]").forEach(x => x.classList.toggle("on", x === b));
+      paintPlanOut(meta, o);
+    });
+    const stay = $("#planStay");
+    if (stay) stay.addEventListener("input", () => { o.stayManual = stay.value; planSave(o); paintPlanOut(meta, o); });
+    const tt = $("#planTourist");
+    if (tt) tt.onclick = () => { o.tourist = !o.tourist; planSave(o); tt.classList.toggle("on", o.tourist); tt.setAttribute("aria-pressed", o.tourist ? "true" : "false"); paintPlanOut(meta, o); };
+    const rr = $("#planReserve");
+    if (rr) rr.onclick = () => { o.reserve = !o.reserve; planSave(o); rr.classList.toggle("on", o.reserve); rr.setAttribute("aria-pressed", o.reserve ? "true" : "false"); paintPlanOut(meta, o); };
+    const start = $("#planStart");
+    if (start) start.onclick = () => {
+      const r = planCalc(meta, o);
+      if (!r) { toast(ko ? "계산할 수 없어요" : "Nothing to calculate"); return; }
+      const h = homeC();
+      const today = todayIn(meta.tz || "Asia/Seoul");
+      const trip = lgCreateTrip({
+        name: `${L(meta.name)} ${r.nights}${ko ? "박" : "n"}${r.d}${ko ? "일" : "d"}`,
+        start: today, end: addDays(today, r.d - 1),
+        slug: meta.slug, cur: meta.cur, budget: conv(r.total, meta.cur, h.cur), style: r.style,
+      });
+      toast(ko ? "가계부를 열었어요 — 예산을 잡았습니다" : "Ledger created with the budget");
+      go("#/trip/ledger");
+      return trip;
+    };
+  }
+
+  /* ---------- 9. tools: what the money really costs ---------- */
+  function fxCardHTML(meta, ko) {
+    const f = feePct();
+    const custom = !FEE_PRESETS.some(v => Math.abs(f - v) < 0.01);
+    const amt = state.fxAmt || "";
+    return `<section class="tool-card fx-card" id="fxCard">
+        <div class="secthead"><h2>${ko ? "체감 환산" : "What it really costs"}</h2><span>${ko ? `수수료 ${feeLbl()} 포함` : `incl. ${feeLbl()}`}</span></div>
+        <label class="split-amt"><span>${ko ? "현지 금액" : "Local amount"}</span>
+          <div class="split-in"><b>${esc(meta.sym)}</b><input id="fxAmt" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value="${esc(amt)}" aria-label="${ko ? "현지 금액" : "Local amount"}"><em>${esc(meta.cur)}</em></div></label>
+        <div class="fx-fee"><span>${ko ? "해외결제 수수료" : "Exchange fee"}</span>
+          <div class="chips fx-fee-chips" id="fxFeeChips">
+            ${FEE_PRESETS.map(v => `<button type="button" class="chip${Math.abs(f - v) < 0.01 ? " on" : ""}" data-fee="${v}">${v ? feeLbl(v) : (ko ? "없음" : "0")}</button>`).join("")}
+            <button type="button" class="chip${custom ? " on" : ""}" data-fee="custom">${ko ? "직접" : "Custom"}</button>
+            <input id="fxFeeIn" class="split-pct-in" type="text" inputmode="decimal" value="${custom ? f : ""}" placeholder="%" aria-label="${ko ? "직접 입력한 수수료율" : "Custom fee percent"}"${custom ? "" : " hidden"}>
+          </div>
+        </div>
+        <div class="fx-out">
+          <div class="fx-row"><span>${ko ? "내 돈" : "In your money"}</span><b id="fxHome">—</b></div>
+          <div class="fx-row"><span>${ko ? "실제 나가는 돈" : "Actually charged"}</span><b id="fxSpend">—</b><em id="fxSpendNote">${ko ? "수수료 포함" : "fee included"}</em></div>
+          <div class="fx-row"><span>${ko ? "체감 무게" : "Feels like at home"}</span><b id="fxFeel">—</b><em id="fxFeelNote"></em></div>
+          <div class="fx-buys" id="fxBuys"></div>
+        </div>
+        <div class="fx-acts">
+          <button type="button" class="btn-ghost" id="fxJudge">${ko ? "이 금액 판정" : "Judge this amount"}</button>
+          <button type="button" class="btn-ghost" id="fxLedger">${ko ? "가계부에 기록" : "Add to ledger"}</button>
+        </div>
+        <p class="cmp-note">${ko ? "수수료는 카드·ATM·환전에 붙는 비용을 하나로 묶은 값입니다. 판정 기준가에는 넣지 않아요." : "One number for card, ATM and exchange costs. It never touches the fair range."}</p>
+      </section>`;
+  }
+  function wireFxCard(meta, v, ko) {
+    const amt = $("#fxAmt"); if (!amt) return;
+    const h = homeC();
+    const hb = (v9HomeEntry() || {}).bench;
+    const cb = v && v.bench;
+    const paint = () => {
+      state.fxAmt = amt.value;
+      const raw = numVal(amt.value);
+      const a = isFinite(raw) && raw > 0 ? raw : 0;
+      const set = (id, txt) => { const el = $("#" + id); if (el) el.textContent = txt; };
+      set("fxHome", a ? homeLabel(conv(a, meta.cur, h.cur)) : "—");
+      set("fxSpend", a ? homeExact(spendValue(a, meta.cur)) : "—");
+      set("fxSpendNote", a ? (ko ? `수수료 ${feeLbl()} 더한 값` : `+ ${feeLbl()} fee`) : (ko ? "수수료 포함" : "fee included"));
+      if (a && hb && cb && hb.meal_local > 0 && cb.meal_local > 0) {
+        const feel = conv(a, meta.cur, h.cur) * (hb.meal_local / cb.meal_local);
+        set("fxFeel", homeLabel(feel));
+        set("fxFeelNote", ko ? "내 동네 밥값 기준" : "at home meal prices");
+      } else {
+        set("fxFeel", "—");
+        set("fxFeelNote", "");
+      }
+      const buys = [];
+      if (a && cb) {
+        [["로컬 한 끼", "local meals", cb.meal_local], ["커피", "coffees", cb.coffee], ["택시 5km", "5km taxis", cb.taxi5], ["입장권", "entries", cb.attraction]].forEach(([kk, ke, p]) => {
+          if (!(p > 0)) return;
+          const n = Math.floor(a / p);
+          if (n >= 1) buys.push(`<span><b>${n}</b>${ko ? " " + kk : " " + ke}</span>`);
+        });
+      }
+      const bx = $("#fxBuys");
+      if (bx) bx.innerHTML = a
+        ? (buys.length ? `<em>${ko ? "이 돈이면" : "This buys"}</em>${buys.join("")}` : `<em>${ko ? "현지 품목 하나에도 못 미쳐요" : "Not enough for one local item"}</em>`)
+        : `<em>${ko ? "금액을 넣으면 이 돈으로 뭘 살 수 있는지 보여드려요" : "Enter an amount to see what it buys"}</em>`;
+    };
+    amt.addEventListener("input", paint);
+    $$("#fxFeeChips [data-fee]").forEach(b => b.onclick = () => {
+      if (b.dataset.fee === "custom") {
+        const inp = $("#fxFeeIn");
+        if (inp) { inp.hidden = false; inp.focus(); inp.select(); }
+        return;
+      }
+      setFeePct(Number(b.dataset.fee));
+      renderTools();
+    });
+    const fi = $("#fxFeeIn");
+    if (fi) fi.addEventListener("change", () => { setFeePct(numVal(fi.value)); renderTools(); });
+    const jb = $("#fxJudge");
+    if (jb) jb.onclick = () => { const a = numVal(amt.value); openQuickJudge(meta.slug, null, a > 0 ? a : 0); };
+    const lb = $("#fxLedger");
+    if (lb) lb.onclick = () => { const a = numVal(amt.value); openLedgerQuick({ slug: meta.slug, amount: a > 0 ? a : 0 }); };
+    paint();
+  }
+
+  /* ---------- 10. hub: the weight of money and how hard the city is ---------- */
+  function hubLensHTML(meta, v, ko) {
+    const h = homeC();
+    const cb = v && v.bench;
+    if (!cb) return "";
+    const base = h.cur === "KRW" ? 100000 : conv(100000, "KRW", h.cur);
+    const local = conv(base, h.cur, meta.cur);
+    const items = [
+      [ko ? "로컬 한 끼" : "local meals", cb.meal_local],
+      [ko ? "커피" : "coffees", cb.coffee],
+      [ko ? "택시 5km" : "5km taxis", cb.taxi5],
+      [ko ? "입장권" : "entries", cb.attraction],
+    ].filter(x => x[1] > 0).map(([k, p]) => `<span><b>${Math.floor(local / p)}</b>${ko ? " " + k : " " + k}</span>`);
+    return `<section class="hub-lens">
+        <div class="hle-top"><span>${ko ? "이 돈이면" : "This much buys"}</span><b>${esc(homeExact(base))}</b><em>${esc(money(local, meta.sym, meta.cur))}</em></div>
+        <div class="hle-buys">${items.join("")}</div>
+        <p class="hle-note">${ko ? "도시 중위값 기준 · 환율·계절에 따라 달라집니다." : "At city median prices; rates and seasons move."}</p>
+      </section>`;
+  }
+  // Language ease is the one axis a price file cannot carry: it is a country-level
+  // reading of how far English goes in tourist areas, not a test score.
+  const LANG_EASE = {
+    "united-kingdom": 1, "united-states": 1, usa: 1, australia: 1, canada: 1, "new-zealand": 1, guam: 1,
+    netherlands: 1.5, singapore: 1.5, philippines: 2, malaysia: 2, india: 2, "hong-kong": 2, macau: 2.5,
+    germany: 2.5, austria: 2.5, switzerland: 2.5, portugal: 2.5, greece: 3, spain: 3, italy: 3,
+    france: 3, japan: 3.5, korea: 3.5, "south-korea": 3.5, taiwan: 3.5, china: 4, thailand: 3.5,
+    vietnam: 4, indonesia: 3.5, turkey: 3.5, "united-arab-emirates": 2.5, qatar: 2.5, morocco: 3.5,
+    egypt: 3.5, mexico: 3.5, "czech-republic": 3, hungary: 3.5,
+  };
+  function difficultyOf(meta, pack) {
+    const ko = state.lang === "ko";
+    const items = (pack && pack.items) || [];
+    const clamp = (v) => Math.max(1, Math.min(5, Math.round(v * 2) / 2));
+    const ngShare = items.length ? items.filter(i => i.ng).length / items.length : 0.2;
+    const fare = (pack && pack.fare) || meta.fare || "nego";
+    const haggle = clamp(1.6 + ngShare * 7 + (fare === "nego" ? 0.8 : fare === "meter" ? -0.8 : -1));
+    const lang = clamp(LANG_EASE[meta.countrySlug] || 3);
+    const airs = ((meta.m || []).filter(x => x.k === "air")).length;
+    const transitRows = items.filter(i => /지하철|버스|메트로|기차|전철|metro|subway|bus|train|rail/i.test(i.n[0] + " " + (i.n[1] || ""))).length;
+    const move = clamp(4.4 - Math.min(2.6, airs * 0.55 + transitRows / 26));
+    const cashTxt = (((pack && pack.guide && pack.guide.cash) || []).join(" "));
+    const pay = clamp(2.6 + (/현금만|현금 위주|현금이|cash only|only cash/i.test(cashTxt) ? 1.4 : 0)
+      - (/어디서나 카드|카드 .*가능|cards everywhere|card is fine|카드 결제가/i.test(cashTxt) ? 0.8 : 0));
+    const lvl = { "매우 양호": 1, "안전": 1.5, "양호": 2, "보통": 3.5, "주의": 4.5 }[meta.level] || 3;
+    return [
+      { k: "haggle", l: ko ? "흥정" : "Haggling", v: haggle, why: ko ? `품목 ${Math.round(ngShare * 100)}%가 흥정·현지가 협상 대상` : `${Math.round(ngShare * 100)}% of rows are open to a local price` },
+      { k: "lang", l: ko ? "말 통하기" : "Language", v: lang, why: ko ? "관광지 영어 의사소통 감각(낮을수록 쉬움)" : "How far English goes in tourist areas (lower is easier)" },
+      { k: "move", l: ko ? "이동" : "Getting around", v: move, why: ko ? `공항 이동 ${airs}가지 · 대중교통 품목 ${transitRows}개` : `${airs} airport options · ${transitRows} transit rows` },
+      { k: "pay", l: ko ? "결제" : "Paying", v: pay, why: cashTxt ? clip(cashTxt, 46) : (ko ? "결제 안내 없음" : "no payment note") },
+      { k: "safety", l: ko ? "안전" : "Safety", v: clamp(lvl), why: ko ? `안전 등급: ${meta.level || "—"}` : `safety level: ${meta.level || "—"}` },
+    ];
+  }
+  function hubDistHTML(meta, pack, ko) {
+    const axes = difficultyOf(meta, pack);
+    const avg = axes.reduce((a, x) => a + x.v, 0) / axes.length;
+    const word = avg <= 1.8 ? (ko ? "처음 가도 편해요" : "easy for a first trip")
+      : avg <= 2.6 ? (ko ? "익숙해지면 편해요" : "easy once you land")
+        : avg <= 3.4 ? (ko ? "조금 준비가 필요해요" : "a little preparation helps")
+          : (ko ? "준비를 넉넉히 하세요" : "come prepared");
+    return `<section class="hub-dist">
+        <div class="hs-head"><h2>${ko ? "여행 난이도 5축" : "Trip difficulty, five axes"}</h2><span>${ko ? "1 쉬움 ~ 5 어려움" : "1 easy – 5 hard"}</span></div>
+        <p class="hd-lead"><b>${esc(word)}</b> ${ko ? `· 다섯 축 평균 ${avg.toFixed(1)}` : `· average ${avg.toFixed(1)}`}</p>
+        <div class="hd-axes">${axes.map(a => `<div class="hd-axis">
+          <span class="hda-l">${esc(a.l)}</span>
+          <span class="hda-bar">${[1, 2, 3, 4, 5].map(n => `<i class="${a.v >= n ? "on" : ""}${n >= 4 ? " hi" : ""}"></i>`).join("")}</span>
+          <em>${esc(a.why)}</em></div>`).join("")}</div>
+        <p class="hle-note">${ko ? "안전 등급·결제 안내·공항 이동 수단·흥정 품목 비중에 영어 사용 감각을 더해 계산한 편집 점수입니다." : "An editorial score from the safety level, payment notes, airport options and the share of haggle-able rows, plus language ease."}</p>
+      </section>`;
+  }
+  async function paintHubLens(meta, v, ko) {
+    const box = $("#hubLens"); if (!box) return;
+    const html = hubLensHTML(meta, v, ko);
+    if (!html) return;
+    box.innerHTML = html; box.hidden = false;
+  }
+  async function paintHubDist(meta, pack, ko) {
+    const box = $("#hubDist"); if (!box) return;
+    let p = pack;
+    if (!p) { try { p = await loadCity(meta.slug); } catch (e) { p = null; } }
+    if (!box.isConnected || state.city !== meta.slug) return;
+    box.innerHTML = hubDistHTML(meta, p, ko);
+    box.hidden = false;
+  }
+  async function paintHubAreaPrices(meta, ko) {
+    const box = $("#hubAreaP"); if (!box) return;
+    const data = await loadAreaPrices();
+    const city = data && data.cities && data.cities[meta.slug];
+    if (!city) return;
+    if (!box.isConnected || state.city !== meta.slug) return;
+    const bench = city.bench || {};
+    const rows = Object.keys(city.areas).map(id => Object.assign({ id }, city.areas[id]))
+      .sort((a, b) => ((a.meal[0] + a.meal[1]) / 2) - ((b.meal[0] + b.meal[1]) / 2));
+    const midOf = (r) => (r.meal[0] + r.meal[1]) / 2;
+    const base = bench.meal_local || 1;
+    const rngTxt = (r) => `${esc(meta.sym)}${esc(shortNum(r[0], meta.cur))}–${esc(shortNum(r[1], meta.cur))}`;
+    box.innerHTML = `<section class="hub-areap">
+        <div class="hs-head"><h2>${ko ? "동네 물가 한눈에" : "Prices by district"}</h2><span>${ko ? "한 끼 기준 · 편집 추정" : "by a local meal · estimate"}</span></div>
+        <div class="hap-head"><span>${ko ? "동네" : "District"}</span><b>${ko ? "한 끼" : "Meal"}</b><b>${ko ? "커피" : "Coffee"}</b><em>${ko ? "도시 중위" : "vs. city"}</em></div>
+        ${rows.map(r => {
+      const d = Math.round((midOf(r) / base - 1) * 100);
+      const tone = d >= 8 ? "bad" : d <= -8 ? "good" : "mid";
+      return `<button type="button" class="hap-row" data-hap="${esc(r.id)}">
+            <span class="hap-n"><b>${esc(L(r.n))}</b><em>${esc(L(r.char))}</em></span>
+            <b>${rngTxt(r.meal)}</b>
+            <b>${rngTxt([r.coffee[0], r.coffee[1]])}</b>
+            <em class="${tone}">${d > 0 ? "▲" : d < 0 ? "▼" : "＝"}${Math.abs(d)}%</em></button>`;
+    }).join("")}
+        <p class="hle-note">${ko ? "한 끼는 동네 맛집 스팟 표본 중위, 커피·생수는 도시 중위 × 동네 성격 계수 추정입니다. 같은 동네에서도 가게마다 다릅니다." : "Meals are the median of the district's listed food spots; coffee and water are the city median times a district character coefficient. Shops differ within a district."}</p>
+      </section>`;
+    box.hidden = false;
+    box.querySelectorAll("[data-hap]").forEach(b => b.onclick = () => go("#/c/" + meta.slug + "/hood/" + b.dataset.hap));
+  }
+  async function paintHoodAreaPrice(meta, areaId, ko) {
+    const box = $("#hoodAreaP"); if (!box) return;
+    const data = await loadAreaPrices();
+    const city = data && data.cities && data.cities[meta.slug];
+    const a = city && city.areas && city.areas[areaId];
+    if (!a) return;
+    if (!box.isConnected || state.city !== meta.slug || state.view !== "hood") return;
+    const bench = city.bench || {};
+    const rel = (v, b) => {
+      if (!(b > 0)) return "";
+      const d = Math.round((v / b - 1) * 100);
+      return `<em class="${d >= 8 ? "bad" : d <= -8 ? "good" : "mid"}">${d > 0 ? "▲" : d < 0 ? "▼" : "＝"}${Math.abs(d)}%</em>`;
+    };
+    const midOf = (r) => (r[0] + r[1]) / 2;
+    const row = (label, r, b) => `<div class="hap-row static">
+        <span class="hap-n"><b>${esc(label)}</b></span>
+        <b>${esc(meta.sym)}${esc(shortNum(r[0], meta.cur))}–${esc(shortNum(r[1], meta.cur))}</b>
+        <em>${rel(midOf(r), b)}</em></div>`;
+    box.innerHTML = `<section class="hd-sec hood-price">
+        <div class="secthead"><h2>${ko ? "이 동네 시세" : "What things cost here"}</h2><span>${esc(L(a.char))}</span></div>
+        <div class="hap-table">
+          ${row(ko ? "한 끼" : "A meal", a.meal, bench.meal_local || 0)}
+          ${row(ko ? "커피" : "Coffee", a.coffee, bench.coffee)}
+          ${row(ko ? "생수 500ml" : "Water 500ml", a.water, bench.water)}
+        </div>
+        <p class="hle-note">${ko
+        ? (a.meal_src === "spots" ? `한 끼는 이 동네 맛집 ${a.meal_n}곳의 공개 가격 표본 중위. ` : "한 끼는 도시 중위값에서 계산한 추정. ")
+        + "커피·생수는 도시 중위 × 동네 성격 계수(관광지 1.2 · 번화가 1.1 · 로컬 0.9) 추정입니다."
+        : (a.meal_src === "spots" ? `Meal from ${a.meal_n} listed food spots in this district. ` : "Meal estimated from the city median. ")
+        + "Coffee and water are the city median times the district coefficient."}</p>
+      </section>`;
+    box.hidden = false;
+  }
+
   /* ---------- top bar & inputs ---------- */
   $("#brandBtn").onclick = () => go("#/");
   $("#homeBtn").onclick = openHomeSheet;
@@ -10293,7 +11317,9 @@
   $("#allCitiesBtn").onclick = openAllCities;
   $("#hubBack").onclick = () => go("#/");
   $$("[data-back]").forEach(b => b.onclick = () => go(state.city ? "#/c/" + state.city : "#/"));
-  $$("#cityTopHome, #pricesTopHome, #tipsTopHome, #spotsTopHome").forEach(b => b.onclick = openHomeSheet);
+  $$("#cityTopHome, #pricesTopHome, #tipsTopHome, #spotsTopHome, #planTopHome, #ledgerTopHome").forEach(b => b.onclick = openHomeSheet);
+  { const pb = $("#planBack"); if (pb) pb.onclick = () => go("#/trip"); }
+  { const lb = $("#ledgerBack"); if (lb) lb.onclick = () => go("#/trip"); }
   $("#searchWrap").querySelectorAll("[data-close]").forEach(b => b.onclick = () => { $("#searchWrap").hidden = true; document.body.classList.remove("locked", "sheet-open"); });
 
   // iOS: the sheet is 100dvh but the keyboard shrinks only the visual viewport.
