@@ -7,7 +7,7 @@
   // One version string for every place the app shows its own version. It used to
   // drift (settings said v8.2, my trip said v9), so the settings sheet and the trip
   // summary now read this one constant.
-  const VER = "11.5";
+  const VER = "11.6";
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -19,7 +19,9 @@
     ticket: { emoji: "🎟️", ic: "ticket" }, mart: { emoji: "🏪", ic: "market" },
   };
   const VENUE = { street: ["길거리·야시장", "Street / night market"], local: ["로컬 식당", "Local eatery"], tourist: ["관광지·쇼핑몰", "Tourist / mall"] };
-  const FALLBACK_FX = { USD: 1, KRW: 1334.28, EUR: 0.9143, GBP: 0.7634, CAD: 1.4251, AUD: 1.5048, NZD: 1.8301, CHF: 0.8365, SEK: 10.2616, NOK: 9.8007, PLN: 4.0847, CZK: 22.3206, JPY: 159.54, SGD: 1.2907, TWD: 32.965, HKD: 7.8286, THB: 33.921, VND: 25828.8, IDR: 18342, PHP: 63.802, MYR: 4.1222, INR: 93.155, CNY: 6.6639, AED: 3.6725, SAR: 3.75, BRL: 5.5428, MXN: 19.634, TRY: 50.794, HUF: 352.4, EGP: 48.2, MAD: 9.92 };
+  // v11.6: MOP and QAR were missing, so `rate()` fell back to 1 and Macau's
+  // MOP$33 Big Mac printed as 44,000원. Every currency a city quotes must be here.
+  const FALLBACK_FX = { USD: 1, KRW: 1334.28, EUR: 0.9143, GBP: 0.7634, CAD: 1.4251, AUD: 1.5048, NZD: 1.8301, CHF: 0.8365, SEK: 10.2616, NOK: 9.8007, PLN: 4.0847, CZK: 22.3206, JPY: 159.54, SGD: 1.2907, TWD: 32.965, HKD: 7.8286, THB: 33.921, VND: 25828.8, IDR: 18342, PHP: 63.802, MYR: 4.1222, INR: 93.155, CNY: 6.6639, AED: 3.6725, SAR: 3.75, BRL: 5.5428, MXN: 19.634, TRY: 50.794, HUF: 352.4, EGP: 48.2, MAD: 9.92, MOP: 8.03, QAR: 3.64 };
 
   const I18N = {
     ko: {
@@ -27,7 +29,7 @@
       heroTitle: "이 가격, 내도 되나?",
       heroSub: "53개 도시 현지 시세 · 지금 현지인은 뭐 할까",
       facts: (n, c) => `${c}개 도시 · ${n.toLocaleString("ko-KR")}개 품목`,
-      searchPh: "도시·음식 검색 (예: 방콕 망고)",
+      searchPh: "품목·스팟·LocalVibe 검색",
       pickTitle: "어디로 가세요?",
       pickSub: "도시를 고르면 공항 교통·한 끼·빅맥 시세부터 보여드립니다",
       qbSearch: "검색", qbCard: "카드 결제", qbOffline: "오프라인", qbGuide: "가이드", qbScam: "스캠",
@@ -80,11 +82,12 @@
       offlineSub: "저장한 도시는 비행기 모드에서도 열립니다",
       offlineCached: "지금 오프라인으로 저장된 도시",
       offlineNone: "아직 저장된 도시가 없습니다",
-      offlineSave: "28개 도시 전부 저장",
+      offlineSave: (n) => `${n}개 도시 전부 저장`,
       offlineSaving: "저장 중…",
-      offlineDone: "저장 완료",
+      offlineDone: "수록 완료",
       offlineNeed: "와이파이에서 한 번만 눌러 두세요",
-      offlineSize: (n) => `${n}개 도시 · 약 ${n * 80}KB`,
+      offlineSize: (n, kb) => `${n}개 도시 · 약 ${(kb >= 1024 ? (kb / 1024).toFixed(1) + "MB" : kb + "KB")}`,
+      offStored: (n, total, failed) => failed ? `${n}/${total} 저장됨 (${failed}개 실패)` : `${n}/${total} 저장됨`,
       iconNote: "전용 사진이 없는 품목은 종류 아이콘으로 표시합니다",
       open: "열기", go: "바로 열기",
       cityGuide: "현지 실전 정보",
@@ -92,6 +95,8 @@
       all: "전체", scamOnly: "🚨 바가지 주의만",
       searchIn: "이 도시에서 검색 (예: 망고)",
       fair: "정상", negotiable: "깎으면 OK", rip: "바가지",
+      negoBand: "흥정·조건 확인",
+      judgeCond: "정상 범위는 거리·차량·1인분·톨비 등 조건에 따라 달라집니다. 같은 조건인지 먼저 확인하세요.",
       fairTop: "정상 상한", caution: "흥정 시작", ripShort: "바가지",
       pricePh: "부른 값", verdictIdle: "부른 값을 넣으면 바로 판정해요",
       payFair: "그대로 내도 됩니다", payNego: "정상 상한까지 깎아보세요", payRip: "이 값이면 사지 마세요",
@@ -152,7 +157,7 @@
       showTabOrder: "주문·요청", showTabHelp: "응급·연락", showJump: "현장 쇼카드 · 주문·응급",
       showGroupOrder: "식당·주문", showGroupAsk: "가격·택시·안내",
       orderHint: "카드를 누르면 한 문장씩 크게 열립니다",
-      offerTitle: "되제안 가격", offerSub: "정상 상한 — 이 가격이면 정상",
+      offerTitle: "다시 부를 가격", offerSub: "정상 상한 — 이 가격이면 정상",
       offerBtn: (m) => `${m}에 해 주세요 — 크게 보여주기`,
       dccBig: "원화 말고 현지 통화로 결제해 주세요", dccBigShow: "크게 보여주기",
       emgTitle: "응급 번호", emgHint: "탭하면 바로 걸립니다", consular: "영사콜센터 (24시간)",
@@ -168,7 +173,7 @@
       heroTitle: "Are you getting ripped off?",
       heroSub: "Taxis, street food, markets — check real local prices in 3 sec.",
       facts: (n, c) => `${c} cities · ${n.toLocaleString("en-US")} items`,
-      searchPh: "Search city or food (e.g. Bangkok mango)",
+      searchPh: "Search food, spots, LocalVibe",
       pickTitle: "Where to?",
       pickSub: "Pick a city to see airport transfer, one meal and Big Mac prices first",
       qbSearch: "Search", qbCard: "Card", qbOffline: "Offline", qbGuide: "Guide", qbScam: "Scams",
@@ -203,11 +208,12 @@
       offlineSub: "Saved cities open in airplane mode",
       offlineCached: "Cities saved offline",
       offlineNone: "No city saved yet",
-      offlineSave: "Save all 28 cities",
+      offlineSave: (n) => `Save all ${n} cities`,
       offlineSaving: "Saving…",
       offlineDone: "Saved",
       offlineNeed: "Tap once on Wi-Fi and you are set",
-      offlineSize: (n) => `${n} cities · about ${n * 80}KB`,
+      offlineSize: (n, kb) => `${n} cities · about ${(kb >= 1024 ? (kb / 1024).toFixed(1) + "MB" : kb + "KB")}`,
+      offStored: (n, total, failed) => failed ? `${n}/${total} saved (${failed} failed)` : `${n}/${total} saved`,
       iconNote: "Items without a matching photo show a type icon",
       open: "Open", go: "Open",
       cityGuide: "Practical notes",
@@ -215,6 +221,8 @@
       all: "All", scamOnly: "🚨 Overcharge only",
       searchIn: "Search in this city (e.g. mango)",
       fair: "Fair", negotiable: "Bargain", rip: "Overcharged",
+      negoBand: "Haggle / check terms",
+      judgeCond: "The fair range depends on conditions — distance, vehicle, one portion, tolls. Check that the quote is for the same thing.",
       fairTop: "Fair top", caution: "Bargain line", ripShort: "Overcharged",
       pricePh: "Quoted price", verdictIdle: "Type a price to judge it",
       payFair: "Pay it — this is normal", payNego: "Counter down to the fair top", payRip: "Don’t pay this price",
@@ -364,7 +372,13 @@
     return fmtNum(k, cur) + "k";
   }
   function range(it, c) {
-    const [a, b] = it.f;
+    const [a, b] = it.f.map(Number);
+    // v11.6: a free sight is not “¥0 · about ₩1”. A zero lower bound reads as a
+    // ceiling, and a fully free row reads free.
+    if (!(a > 0)) {
+      if (!(b > 0)) return state.lang === "ko" ? "무료 (Free)" : "free";
+      return "~" + money(b, c.sym, c.cur);
+    }
     if (a === b) return money(a, c.sym, c.cur);
     return c.sym + shortNum(a, c.cur) + "–" + shortNum(b, c.cur);
   }
@@ -386,7 +400,7 @@
   // A converted amount is a reference, not an invoice. Round it so a city card
   // reads "약 1,800원" instead of "₩1,770" — the exact won digit is calculator noise.
   function ring(v, cur) {
-    if (!isFinite(v)) return 0;
+    if (!isFinite(v) || v <= 0) return 0;
     if (NO_DEC.has(cur)) {
       if (v < 1000) return Math.max(1, Math.round(v / 10) * 10);
       if (v < 100000) return Math.round(v / 100) * 100;
@@ -398,6 +412,7 @@
   }
   // v is already in the home currency. No "약" — a Big Mac has one price.
   function homePlain(v) {
+    if (!(v > 0)) return "";
     const h = homeC();
     const n = ring(v, h.cur);
     const dec = NO_DEC.has(h.cur) ? 0 : (n < 10 ? 1 : 0);
@@ -406,6 +421,7 @@
   }
   // v is already in the home currency.
   function homeLabel(v) {
+    if (!(v > 0)) return "";
     const h = homeC();
     const n = ring(v, h.cur);
     const dec = NO_DEC.has(h.cur) ? 0 : (n < 10 ? 1 : 0);
@@ -415,6 +431,13 @@
   function homeAmtRange(a, b, fromCur) {
     const h = homeC();
     if (h.cur === fromCur) return "";
+    // a free row has no home-currency number to show (v11.5 printed “약 1원”)
+    if (!(Number(a) > 0)) {
+      if (!(Number(b) > 0)) return "";
+      const B = ring(conv(b, fromCur, h.cur), h.cur);
+      const txt = B.toLocaleString(state.lang === "ko" ? "ko-KR" : "en-US", { maximumFractionDigits: 0 });
+      return state.lang === "ko" && h.cur === "KRW" ? "~" + txt + "원" : "≤ " + h.sym + txt;
+    }
     const A = ring(conv(a, fromCur, h.cur), h.cur), B = ring(conv(b, fromCur, h.cur), h.cur);
     const pre = state.lang === "ko" && h.cur === "KRW" ? ["약 ", "원"] : ["≈ " + h.sym, ""];
     const f = (v) => v.toLocaleString(state.lang === "ko" ? "ko-KR" : "en-US", { maximumFractionDigits: NO_DEC.has(h.cur) ? 0 : 1 });
@@ -425,6 +448,8 @@
   // v8.3: the row's second price line. "약 149,000–197,000원" ate half the price
   // column on a 375px screen; from 10,000원 it reads as "약 14.9만–19.7만원".
   function homeRangeShort(it, cur) {
+    // zero-lower rows follow the same rule as range(): 무료 / ~upper bound
+    if (!(Number(it.f[0]) > 0)) return homeAmtRange(it.f[0], it.f[1], cur);
     const h = homeC();
     if (h.cur === cur) return "";
     const A = ring(conv(it.f[0], cur, h.cur), h.cur), B = ring(conv(it.f[1], cur, h.cur), h.cur);
@@ -455,7 +480,19 @@
     try {
       const r = await fetch("https://open.er-api.com/v6/latest/USD", { cache: "no-store" });
       const j = await r.json();
-      if (j && j.rates && j.rates.KRW) { Object.assign(state.rates, j.rates); state.fxLive = true; S.setFx({ ts: Date.now(), rates: j.rates }); renderHomeBar(); renderCityPicker(); renderHeroFacts(); }
+      if (j && j.rates && j.rates.KRW) {
+        Object.assign(state.rates, j.rates); state.fxLive = true; S.setFx({ ts: Date.now(), rates: j.rates });
+        // The list and the tools sheet were painted with the fallback table; a
+        // city whose currency is only in the live table kept the wrong number
+        // for the whole session. Repaint whatever is on screen now.
+        renderHomeBar(); renderCityPicker(); renderHeroFacts(); renderMapList();
+        if (state.view === "map") renderMap();
+        else if (state.view === "tools") renderTools();
+        else if (state.view === "trip") renderTrip();
+        else if (state.view === "home") { paintHomeLocal(); paintHomeVibe(); }
+        else if (state.view === "prices" && state.city && state.packs[state.city]) renderPrices(state.packs[state.city]);
+        else if (state.view === "hub" && state.city) { const m = state.list.find(c => c.slug === state.city); if (m) renderHub(m); }
+      }
     } catch (e) { }
   }
 
@@ -488,6 +525,9 @@
       state.list = await r.json(); S.setCitylist(state.list);
     } catch (e) { state.list = S.citylist() || []; }
     await loadV9();
+    // offline packs live in IndexedDB now: read them into the session cache before
+    // any screen counts what is stored (trip, offline sheet)
+    try { if (S.initPacks) await S.initPacks(); } catch (e) { }
     const total = $("#heroTotal"); if (total && state.list) total.textContent = state.list.reduce((a, c) => a + c.count, 0);
     renderHome();
     route();
@@ -591,7 +631,7 @@
     // step up to a unit whose home value is readable (1,000 VND = 51원).
     let unit = 1, v = conv(unit, cur, h.cur);
     while (v < 20 && unit < 1e9) { unit *= 10; v = conv(unit, cur, h.cur); }
-    v = v < 10 ? Math.round(v * 10) / 10 : Math.round(v);
+    v = v < 100 ? Math.round(v * 10) / 10 : Math.round(v);
     return `${fmtNum(unit, cur)} ${cur} = ${fmtNum(v, h.cur)} ${h.cur}`;
   }
   function budgetOf(slug, tier) {
@@ -766,16 +806,27 @@
     if (!cs) return null;
     const key = cs.slug + "|" + start + "|" + end;
     if (FCACHE.has(key)) return FCACHE.get(key);
-    const today = todayIn(cs.tz), horizon = addDays(today, 15);
-    const s = start < today ? today : start, e = end > horizon ? horizon : end;
+    // Open-Meteo serves today…today+14. v11.5 clamped to +15, so any window whose
+    // last day fell on the boundary sent one out-of-range end_date and the whole
+    // request came back 400 — a 16-day trip lost its live forecast entirely.
+    const today = todayIn(cs.tz), horizon = addDays(today, 14);
+    const s = start < today ? today : start;
+    let e = end > horizon ? horizon : end;
     if (s > e) { FCACHE.set(key, null); return null; }
+    const urlFor = (to) => "https://api.open-meteo.com/v1/forecast?latitude=" + cs.lat + "&longitude=" + cs.lng +
+      "&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=" + encodeURIComponent(cs.tz) +
+      "&start_date=" + s + "&end_date=" + to;
     try {
-      const url = "https://api.open-meteo.com/v1/forecast?latitude=" + cs.lat + "&longitude=" + cs.lng +
-        "&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=" + encodeURIComponent(cs.tz) +
-        "&start_date=" + s + "&end_date=" + e;
-      const r = await fetch(url, { cache: "no-store" });
-      if (!r.ok) throw new Error("http " + r.status);
-      const j = await r.json();
+      let j = null;
+      // A device clock a day ahead of the API's own "today" can still trip the
+      // range: step the end back instead of throwing the whole window away.
+      for (let tries = 0; tries < 3; tries++) {
+        const r = await fetch(urlFor(e), { cache: "no-store" });
+        if (r.ok) { j = await r.json(); break; }
+        if (r.status === 400 && e > s) { e = addDays(e, -1); continue; }
+        throw new Error("http " + r.status);
+      }
+      if (!j) throw new Error("no forecast");
       const days = {};
       (j.daily && j.daily.time || []).forEach((d, i) => {
         days[d] = {
@@ -836,8 +887,10 @@
     heat: ["한낮 더위 — 11~15시는 실내", "midday heat — indoors 11:00–15:00"],
     rain: ["비 — 오전 야외, 오후 실내", "rain — outdoors in the morning, indoors after"],
   };
-  const impactAction = (h, ko) => ((h && h.impact) || []).filter(k => IMPACT_ACTION[k]).slice(0, 2)
-    .map(k => IMPACT_ACTION[k][ko ? 0 : 1]).join(" · ");
+  // v11.6: 33 holidays carried the same impact code twice; the card printed
+  // “일부 상점 휴무 — 체인·편의점 위주로 · 일부 상점 휴무 — …”. Dedupe both sides.
+  const impactAction = (h, ko) => [...new Set((h && h.impact) || [])].filter(k => IMPACT_ACTION[k]).slice(0, 2)
+    .map(k => IMPACT_ACTION[k][ko ? 0 : 1]).filter((v, i, a) => a.indexOf(v) === i).join(" · ");
 
   function briefRows(cs, t, fc, ko) {
     const hits = holidayHits(cs, t.start, t.end);
@@ -1023,6 +1076,7 @@
       parts.shift();
     }
     await Promise.all([loadV9(), loadSpots(), loadCoupons()]);
+    syncHomePill();
     if (!parts.length) return showHomeRoute();
     if (parts[0] === "map") return showMapRoute();
     if (parts[0] === "tools") return showToolsRoute();
@@ -1048,6 +1102,9 @@
     }
     VIEWS.forEach(x => { const el = $("#view-" + x); if (el) el.hidden = x !== v; });
     state.view = v;
+    // every screen carries the base-currency chip; a deep link never booted the home
+    // screen, so v11.5 left it as “US USD” next to won prices
+    syncHomePill();
     localizeChrome();
     const inCity = v === "hub" || v === "prices" || v === "tips" || v === "spots";
     document.body.classList.toggle("in-city", inCity);
@@ -1097,6 +1154,7 @@
     if (!meta) return showHomeRoute();
     showView("tips");
     $("#tipsTopName").textContent = L(meta.name);
+    paintCityCtx("tips", meta);
     const tc = document.querySelector("#view-tips .crumb-city"); if (tc) tc.textContent = L(meta.name);
     $("#tipBody").innerHTML = `<div class="loading">${state.lang === "ko" ? "불러오는 중…" : "Loading…"}</div>`;
     let pack;
@@ -1109,6 +1167,7 @@
     if (!meta) return showHomeRoute();
     showView("spots");
     $("#spotsTopName").textContent = L(meta.name);
+    paintCityCtx("spots", meta);
     const sc = document.querySelector("#view-spots .crumb-city"); if (sc) sc.textContent = L(meta.name);
     $("#spotsBody").innerHTML = `<div class="loading">${state.lang === "ko" ? "불러오는 중…" : "Loading…"}</div>`;
     let pack = null;
@@ -1118,6 +1177,7 @@
   }
   function showMapRoute() {
     showView("map");
+    paintMapLegend();
     if (state.city) { /* the tab keeps the chosen city's spots only from the tab bar */ }
     requestAnimationFrame(() => {
       renderMap();
@@ -1125,6 +1185,38 @@
       renderMapList();
       mountWorldMap();
     });
+  }
+
+  // A map needs a key: what a dot is, what a name is, and that zoom reveals more.
+  function paintMapLegend() {
+    const el = $("#mapLegend"); if (!el) return;
+    const ko = state.lang === "ko";
+    const n = (state.list || []).length;
+    el.innerHTML = `<span><i class="ml-dot"></i>${ko ? `도시 ${n}` : `${n} cities`}</span>
+      <span><i class="ml-lab">${ko ? "도쿄" : "Tokyo"}</i>${ko ? "주요 도시" : "major city"}</span>
+      <span><i class="ml-zoom">+</i>${ko ? "확대하면 이름이 더 나옵니다" : "zoom in for every name"}</span>`;
+  }
+
+  // The tips / spots tabs open the last city without saying so. This badge says
+  // which city is on screen and opens a switcher for the same sub-page.
+  function paintCityCtx(kind, meta) {
+    const el = $("#" + kind + "Ctx"); if (!el) return;
+    const ko = state.lang === "ko";
+    el.hidden = false;
+    el.innerHTML = `${flagBadge(ISO2[meta.countrySlug] || meta.cur)}<b>${esc(L(meta.name))}</b><span>${ko ? "기준 도시" : "city"}</span><em>${ko ? "도시 변경" : "Change"}</em>`;
+    el.onclick = () => openCitySwitch(kind);
+  }
+  function openCitySwitch(kind) {
+    const ko = state.lang === "ko";
+    const rows = (state.list || []).slice().sort((a, b) => (a.name[ko ? 0 : 1] || "").localeCompare(b.name[ko ? 0 : 1] || "", "ko"));
+    const body = $("#sheetBody");
+    body.innerHTML = `<div class="sheet-head"><span class="sh-ico" style="--ac:#38bdf8"><svg><use href="#i-pin"/></svg></span>
+        <div class="sh-txt"><h2 id="sheetTitle">${ko ? "어느 도시를 볼까요" : "Which city"}</h2><p>${ko ? "고르면 같은 화면에서 이어집니다" : "Pick one — this screen follows"}</p></div>
+        <button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
+      <div class="pop-list sheet-cities">${rows.map(clusterRow).join("")}</div>`;
+    openSheet();
+    body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    body.querySelectorAll(".pop-city").forEach(b => b.onclick = () => { closeSheet(); go("#/c/" + b.dataset.slug + "/" + kind); });
   }
 
   /* ---------- #/map: Leaflet world view; the SVG map stays as the fallback ---------- */
@@ -1147,7 +1239,10 @@
     if (!el.clientWidth) await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
     // zoomSnap lets the world fit between whole levels: 28 cities span 238° of
     // longitude, which neither zoom 1 (231°) nor zoom 0 fits on a 329px card.
-    const map = lf().map(el, { zoomControl: false, scrollWheelZoom: false, attributionControl: true, minZoom: 1, zoomSnap: 0.25 });
+    // minZoom 0: 53 cities span ~269° of longitude, and at zoom 1 a 335px card
+    // only shows 231° — fitBounds was clamped and the eastern half (Tokyo, Seoul,
+    // Sydney) sat outside the card. Zoom 0 lets the whole set fit.
+    const map = lf().map(el, { zoomControl: false, scrollWheelZoom: false, attributionControl: true, minZoom: 0, zoomSnap: 0.25 });
     lf().control.zoom({ position: "bottomright" }).addTo(map);
     addBaseTiles(map, true, "atlas");
     map.invalidateSize({ animate: false });
@@ -1159,17 +1254,31 @@
       const bm = v && v.bigmac ? v.bigmac : null;
       const bmTxt = bm ? homePlain(conv(bm.local, c.cur, h.cur)) : "—";
       // divIcon, not circleMarker: Leaflet's SVG overlay mis-sizes inside the
-      // padded map card and the dots end up a pixel wide.
+      // padded map card and the dots end up a pixel wide. v11.6: a 40px hit area
+      // replaced the 16px dot a fingertip could not hit, and the city name lives
+      // inside the icon so Leaflet's tooltip placement cannot clip it at the edge.
+      const major = !!MAP_MAJORS[c.slug];
+      // Singapore's neighbours sit right above it; its name goes south, into open water.
+      const side = c.slug === "singapore" ? "south" : c.lng > 115 ? "west" : c.lng < -100 ? "east" : "north";
       const m = lf().marker([c.lat, c.lng], {
-        icon: lf().divIcon({ className: "wdot", html: `<span></span>`, iconSize: [16, 16], iconAnchor: [8, 8] }),
+        icon: lf().divIcon({
+          className: "wdot" + (major ? " major" : ""),
+          html: `<i style="--dot:${esc(c.accent)}"></i><b class="wdot-name ${side}">${esc(L(c.name))}</b>`,
+          iconSize: [44, 44], iconAnchor: [22, 22],
+        }),
         title: L(c.name), riseOnHover: true,
       }).addTo(map);
       m.bindPopup(`<div class="wpop"><b>${esc(L(c.name))}</b><em>${esc(L(c.country))}</em><span>${ko ? "빅맥" : "Big Mac"} ${esc(bmTxt)}</span><a href="#/c/${c.slug}">${ko ? "도시 열기" : "Open city"} →</a></div>`, { closeButton: false, offset: [0, -2] });
       pts.push([c.lat, c.lng]);
     });
-    const fit = () => { if (pts.length) map.fitBounds(lf().latLngBounds(pts), { padding: [10, 10] }); };
+    // Zoom steps: majors are named at every zoom; the rest join from zoom 3.
+    const mapEl = map.getContainer();
+    const applyLabels = () => { mapEl.classList.toggle("zoom-names", map.getZoom() >= 3); };
+    map.on("zoomend", applyLabels);
+    applyLabels();
+    const fit = () => { if (pts.length) map.fitBounds(lf().latLngBounds(pts), { padding: [18, 26] }); };
     fit();
-    setTimeout(() => { map.invalidateSize({ animate: false }); fit(); }, 140);
+    setTimeout(() => { map.invalidateSize({ animate: false }); fit(); applyLabels(); }, 140);
     worldMap = map;
   }
 
@@ -1438,6 +1547,7 @@
           <button type="button" class="hub-judge-btn" id="hubJudge"><svg><use href="#i-tag"/></svg>${ko ? "판정" : "Check"}</button>
         </div>
         ${hero ? `<p class="hub-line">${esc(hero)}</p>` : ""}
+        <div class="hub-now" id="hubNow" hidden></div>
       </div>
       <div class="hub-photo"><img src="${esc(meta.im)}" alt="${esc(L(meta.name))}" width="800" height="500" loading="lazy" decoding="async"></div>
       ${hubBenchHTML(meta, v, he, ko)}
@@ -1457,6 +1567,7 @@
     if (hubEl) hubEl.classList.toggle("has-brief", !!tripGet());
     paintHubSpots(meta);
     paintHubAreas(meta);
+    paintHubNow(meta);
     paintHubLocal(meta);
     paintHubPrices(meta);
     if (tripGet()) paintBrief(meta); else paintSeason(meta);
@@ -1484,7 +1595,7 @@
       const r = base ? conv(amt, meta.cur, h.cur) / base : null;
       cells.push({ l: label, v: money(amt, meta.sym, meta.cur), h: homeLabel(conv(amt, meta.cur, h.cur)), em: ratioEm(r) });
     };
-    addEx(ko ? "로컬 한 끼" : "Local meal", ex && ex.meal, hb ? hb.meal_local : null);
+    addEx(ko ? "로컬 한 끼 중위" : "Local meal (median)", ex && ex.meal, hb ? hb.meal_local : null);
     addEx(ko ? "카페 커피" : "Coffee", ex && ex.coffee, hb ? hb.coffee : null);
     const air = (meta.m || []).find(x => x.k === "air");
     const at = meta.airTaxi;
@@ -1508,6 +1619,56 @@
       <p class="hub-stamp">${ko ? "기준" : "data"} ${updatedTxt()}${fxLine(meta.cur) ? " · " + esc(fxLine(meta.cur)) : ""} · ${ko ? "일반 상권 중위값" : "median, ordinary districts"}</p>`;
   }
 
+  /* ---------- hub: the right now briefing (rhythm + one LocalVibe line) ---------- */
+  // C1: what the clock means today, in one card: the current local slot, the next
+  // one, and the LocalVibe card for that time of day. Nothing here claims live
+  // opening hours — the rhythm is the city's average day.
+  async function paintHubNow(meta) {
+    const box = $("#hubNow"); if (!box) return;
+    const ko = state.lang === "ko";
+    let data = null;
+    try { data = await loadLocal(); } catch (e) { }
+    await loadRhythm();
+    if (!box.isConnected || state.city !== meta.slug) return;
+    const clock = cityClock(meta.slug);
+    if (!clock) return;
+    const rows = (RH.data && RH.data.cities && RH.data.cities[meta.slug]) || [];
+    const cur = slotAt(rows, clock.min), nxt = nextSlot(rows, clock.min);
+    if (!cur) return;
+    const st = cur[2];
+    const lbl = RH_LBL[st] || RH_LBL.closed;
+    const wdTxt = ko ? (WD_KO[clock.wd] || clock.wd) : clock.wd;
+    const cards = (data && data.cities && data.cities[meta.slug]) || [];
+    // pick the card that belongs to the coming slot (night market, breakfast…)
+    const words = String(nxt ? L(nxt[3]) : L(cur[3])).split(/[·,/]/).map(x => x.trim()).filter(x => x.length > 1);
+    let idx = cards.findIndex(c => {
+      const hay = `${ko ? c.title.ko : c.title.en} ${ko ? c.body.ko : c.body.en}`;
+      return words.some(w => hay.includes(w));
+    });
+    // No card talks about this part of the day: fall back to the city's first
+    // LocalVibe line and label it as a city note, not as advice for right now.
+    const matched = idx >= 0;
+    const c = matched ? cards[idx] : cards[0];
+    const tip = c ? (matched ? (ko ? c.tip.ko : c.tip.en) : (ko ? c.title.ko : c.title.en)) : "";
+    const selectedLabel = (ko2, m) => ko2 ? (m ? "지금 팁 · " : "현지 한마디 · ") : (m ? "now · " : "city note · ");
+    box.hidden = false;
+    box.innerHTML = `<div class="hn-top"><span>${ko ? "지금 브리핑" : "Right now"}</span><b>${esc(clock.hhmm)}</b><em>${esc(wdTxt)}</em></div>
+      <p class="hn-line"><i class="hn-dot ${esc(st)}"></i>${esc(ko ? lbl[0] : lbl[1])}${nxt && nxt !== cur ? `<span>${ko ? "다음" : "next"} ${esc(nxt[0])} ${esc(L(nxt[3]))}</span>` : ""}</p>
+      ${tip ? `<button type="button" class="hn-tip" data-hnow="${matched ? idx : 0}"><span>💡</span><b><i>${selectedLabel(ko, matched)}</i>${esc(tip)}</b><svg><use href="#i-chev"/></svg></button>` : ""}`;
+    const btn = box.querySelector("[data-hnow]");
+    if (btn) btn.onclick = async () => {
+      const r = cards[+btn.dataset.hnow];
+      if (!r || !r.spot) return go("#/c/" + meta.slug + "/spots");
+      let spots;
+      try { spots = await loadSpots(); } catch (e) { return; }
+      const s = ((spots.cities || {})[meta.slug] || { spots: [] }).spots.find(x => x.id === r.spot);
+      if (!s) return go("#/c/" + meta.slug + "/spots");
+      let pack = state.packs[meta.slug] || null;
+      if (!pack) { try { pack = await loadCity(meta.slug); } catch (e) { } }
+      openSpotCard(meta, s, pack);
+    };
+  }
+
   /* ---------- hub: the neighbourhoods, one line each ---------- */
   const AREA_KIND_WORD = {
     sight: ["사원·유적", "sights"], market: ["시장", "market"], food: ["맛집", "food"],
@@ -1529,8 +1690,11 @@
       const vibe = Object.keys(kinds).sort((x, y) => kinds[y] - kinds[x]).slice(0, 2)
         .map(k => (AREA_KIND_WORD[k] || AREA_KIND_WORD.sight)[ko ? 0 : 1]).join(" · ");
       const fees = ss.map(s => s.fee).filter(f => f > 0);
+      const lo = fees.length ? Math.min(...fees) : 0, hi = fees.length ? Math.max(...fees) : 0;
       const price = fees.length
-        ? (ko ? `입장 ${meta.sym}${shortNum(Math.min(...fees), meta.cur)}–${shortNum(Math.max(...fees), meta.cur)}` : `entry ${meta.sym}${shortNum(Math.min(...fees), meta.cur)}–${shortNum(Math.max(...fees), meta.cur)}`)
+        ? (lo === hi
+          ? (ko ? `입장 ${meta.sym}${shortNum(lo, meta.cur)}` : `entry ${meta.sym}${shortNum(lo, meta.cur)}`)
+          : (ko ? `입장 ${meta.sym}${shortNum(lo, meta.cur)}–${shortNum(hi, meta.cur)}` : `entry ${meta.sym}${shortNum(lo, meta.cur)}–${shortNum(hi, meta.cur)}`))
         : (ko ? "무료로 걷기" : "free to walk");
       return { a, n: ss.length, vibe, price };
     }).filter(x => x.n >= 2).sort((x, y) => y.n - x.n).slice(0, 6);
@@ -1559,6 +1723,7 @@
   const pad2 = (n) => String(n).padStart(2, "0");
   /* Local wall clock from the city's IANA zone — never a fixed offset, because
      daylight saving moves Europe, the US and Australia by an hour. */
+  const WD_KO = { Mon: "월", Tue: "화", Wed: "수", Thu: "목", Fri: "금", Sat: "토", Sun: "일" };
   function cityClock(slug) {
     const cs = seasonCity(slug);
     const tz = cs && cs.tz;
@@ -1610,7 +1775,7 @@
       : (ko ? "지금 시각을 불러오지 못했어요 — 하루 흐름만 보여드립니다" : "Couldn't read the local clock — showing the day's shape only");
     return `<div class="rh">
       <div class="rh-top">
-        ${clock ? `<b>${esc(clock.hhmm)}</b><span>${esc(clock.wd)}</span>` : ""}
+        ${clock ? `<b>${esc(clock.hhmm)}</b><span>${esc(ko ? (WD_KO[clock.wd] || clock.wd) : clock.wd)}</span>` : ""}
         ${clock ? `<em class="rh-pill ${esc(state)}">${esc(ko ? lbl[0] : lbl[1])}</em>` : ""}
         <span class="rh-tz">${esc(ko ? "현지 시각" : "local time")}</span>
       </div>
@@ -1681,7 +1846,7 @@
 
   /* ---------- hub: the eight prices people ask about ---------- */
   const HUB_PRICE_WANT = [
-    { re: /로컬 한 끼|현지 한 끼|한 끼 식사|local meal|one meal|street meal/i, ko: "한 끼", en: "A meal" },
+    { re: /로컬 한 끼|현지 한 끼|한 끼 식사|local meal|one meal|street meal/i, ko: "한 끼 (범위)", en: "A meal (range)" },
     { re: /아메리카노|카페 커피|커피|coffee|americano/i, ko: "커피", en: "Coffee" },
     { re: /공항철도|공항 철도|공항급행|공항버스|공항 리무진|airport (rail|express|bus|limousine)/i, ko: "공항철도", en: "Airport rail" },
     { re: /마사지|massage|스파|\bspa\b/i, ko: "마사지", en: "Massage" },
@@ -2121,9 +2286,10 @@
         <p class="cmp-note">${ko ? "쿠폰·면세 할인은 매장·당국 공식 안내와 확인일이 있는 것만 다룹니다. 바코드·QR을 앱에서 새로 만들지 않습니다." : "Only store- or authority-official coupons with a checked date. We never generate barcodes or QR codes."}</p>
       </section>`;
     } else {
+      // 25 cities have no tips.plan: an empty “일정 짜기” heading read like a bug.
       body.innerHTML = `<section class="tip-sec">
-        ${sec(ko ? "일정 짜기" : "Build a route")}
-        ${bullets(tips.plan)}
+        ${tips.plan && tips.plan.length ? `${sec(ko ? "일정 짜기" : "Build a route")}
+        ${bullets(tips.plan)}` : ""}
         ${tips.stay ? `${sec(ko ? "어디에 묵을까" : "Where to stay")}${bullets(tips.stay)}` : ""}
         ${tips.depart ? `${sec(ko ? "출국 전" : "Before you fly home")}${bullets(tips.depart)}` : ""}
       </section>`;
@@ -2202,6 +2368,7 @@
       <div class="show-pass">${ko ? "여권 원본 지참 · 계산 전에" : "Passport with you · before you pay"}</div>
       <div class="show-foot">${ko ? "캡처가 아니라 이 화면을 그대로 보여주세요" : "Show this screen, not a screenshot"}</div>`;
     $("#showCard").hidden = false;
+    syncWakeBtn();
     document.body.classList.add("locked");
   }
 
@@ -2632,6 +2799,19 @@
     nl: (d, n) => `Ik wil graag ${n} ${d}, alstublieft`,
     ko: (d, n) => `${d} ${n}인분 주세요`,
   };
+  // v11.6: a Korean traveller reads the local script aloud to the server. The card
+  // used to show only Thai romanisation with tone marks (“phèt mâak”), which cannot
+  // be pronounced at a stall. These are Hangul readings of the same order.
+  const ORDER_QTY_KR = {
+    th: (d, n) => `커 ${d} ${n} 티 캅`,
+    vi: (d, n) => `쩌우 민 ${n} ${d} 아`,
+    ja: (d, n) => `${d}오 ${n}츠 오네가이시마스`,
+    zh: (d, n) => `${d} ${n} 펀, 셰셰`,
+    id: (d, n) => `페산 ${d} ${n} 뽀르시 야`,
+    tr: (d, n) => `${n} ${d}, 뤼트펜`,
+    hi: (d, n) => `${n} ${d} 차히에`,
+    ar: (d, n) => `우리드 ${n} ${d}, 로 삼핫`,
+  };
   const ORDER_EXTRA_LABEL = {
     coriander: ["고수 빼기", "No coriander"],
     peanut: ["땅콩 빼기", "No peanuts"],
@@ -2791,12 +2971,14 @@
       <div class="ord-lang">${esc(L(meta.name))} · ${esc(ko ? "주문" : "Order")}</div>
       <div class="ord-main">${esc(main)}</div>
       ${lines.length ? `<div class="ord-lines">${lines.map(l => `<span>${esc(l[0])}</span>`).join("")}</div>` : ""}
+      ${ko ? `<div class="ord-read"><span>${esc(ko ? "한국어 발음" : "Read aloud")}</span><b>${esc(((ORDER_QTY_KR[lang] || ((x, n) => `${x} ${n}인분`))((d.kr || d.ko || d.name || ""), st.qty)) + (koBits.length > 1 ? " · " + koBits.slice(1).join(" · ") : ""))}</b></div>` : ""}
       ${roms ? `<div class="ord-rom">${esc(roms)}</div>` : ""}
-      <div class="ord-ko">${esc(koBits.join(" · "))}</div>
+      ${ko ? "" : `<div class="ord-ko">${esc(koBits.join(" · "))}</div>`}
       ${priceTxt ? `<div class="ord-price">${esc(priceTxt)}</div>` : ""}
       <div class="show-foot">${ko ? "이 화면을 그대로 보여주세요" : "Show this screen as it is"}</div>
     </div>`;
     $("#showCard").hidden = false;
+    syncWakeBtn();
     document.body.classList.add("locked");
   }
 
@@ -3428,6 +3610,7 @@
     TRY: [[10, "#C0554E"], [20, "#4C8F5B"], [50, "#C97A2B"], [100, "#3C6EA5"], [200, "#C0557A"]],
     AED: [[5, "#8A6A44"], [10, "#4C8F5B"], [50, "#C08A3E"], [100, "#C0566E"], [500, "#3F8FA0"]],
     QAR: [[10, "#4C8F5B"], [50, "#C0554E"], [100, "#7A5AA6"], [500, "#3F8FA0"]],
+    MOP: [[10, "#4C8F5B"], [20, "#3C6EA5"], [50, "#8A6A44"], [100, "#C0554E"], [500, "#7A5AA6"], [1000, "#C9A227"]],
     MAD: [[20, "#3C6EA5"], [50, "#4C8F5B"], [100, "#C0554E"], [200, "#3F8FA0"]],
     EGP: [[10, "#8A7A5A"], [20, "#4C8F5B"], [50, "#7A5AA6"], [100, "#C0554E"], [200, "#C9A227"]],
     MXN: [[20, "#3C6EA5"], [50, "#7A5AA6"], [100, "#C0554E"], [200, "#4C8F5B"], [500, "#3F8FA0"]],
@@ -3436,6 +3619,18 @@
   function noteSetFor(cur, lad) {
     if (NOTE_SET[cur]) return NOTE_SET[cur];
     return lad.map((v, i) => [v, NOTE_FALLBACK[i] || NOTE_FALLBACK[NOTE_FALLBACK.length - 1]]);
+  }
+  // v11.6: the notes a person would hand over for an amount, highest first.
+  // `rest` is what no note covers (coins), shown separately instead of rounded away.
+  function noteBreakdown(v, cur, lad) {
+    const den = noteSetFor(cur, lad).map(x => x[0]).sort((a, b) => b - a);
+    let left = Math.max(0, Number(v) || 0);
+    const out = [];
+    for (const d of den) {
+      let guard = 0;
+      while (left >= d - 1e-6 && out.length < 24 && guard++ < 40) { out.push(d); left -= d; }
+    }
+    return { notes: out, rest: Math.round(left * 100) / 100 };
   }
   // What one note buys, from the city's own rows: the most expensive thing a
   // traveller already knows the price of that this note still covers (water,
@@ -3488,6 +3683,10 @@
     const meta = toolsCity();
     if (!meta) return;
     state.toolCity = meta.slug;
+    // The note ladder's fallback reads the city's example meal; without this the
+    // tools screen threw “v is not defined” for any currency outside NOTE_LADDER
+    // (Macau MOP, Doha QAR) and rendered nothing.
+    const v = v9City(meta.slug);
     const h = homeC();
     const peopleSplit = Math.max(2, Math.min(10, state.splitPeople || 2));
     const splitPct = Math.max(0, Math.min(50, Number(state.splitPct) || 0));
@@ -3547,6 +3746,19 @@
           </div>
           <p class="split-note" id="splitNote"></p>
           <p class="split-tip" id="splitTipNote"></p>
+        </div>
+      </section>
+      <section class="tool-card cash-card" id="cashCard">
+        <div class="secthead"><h2>${ko ? "거스름돈 계산기" : "Change & notes"}</h2><span>${ko ? "현지 지폐로 바로" : "local notes"}</span></div>
+        <div class="cash-grid">
+          <label class="cash-in"><span>${ko ? "가격" : "Price"}</span><div><b>${esc(sym)}</b><input id="cashAmt" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-label="${ko ? "가격" : "Price"}"><em>${esc(c)}</em></div></label>
+          <label class="cash-in"><span>${ko ? "낸 돈 (선택)" : "Paid (optional)"}</span><div><b>${esc(sym)}</b><input id="cashPaid" type="text" inputmode="decimal" autocomplete="off" placeholder="0" aria-label="${ko ? "낸 돈" : "Paid"}"><em>${esc(c)}</em></div></label>
+        </div>
+        <div class="cash-quick" id="cashQuick">${lad.slice().sort((a, b) => a - b).map(v => `<button type="button" class="chip" data-cpay="${v}">${esc(money(v, sym, c))}</button>`).join("")}</div>
+        <div class="cash-out" id="cashOut">
+          <div class="co-line"><span>${ko ? "내 돈으로" : "In your money"}</span><b id="cashHome">—</b></div>
+          <div class="co-line big"><span id="cashChangeLab">${ko ? "지폐로 내면" : "Pay with"}</span><b id="cashChange">—</b></div>
+          <p class="co-notes" id="cashNotes">${ko ? "가격을 넣으면 지폐 조합과 거스름돈이 나옵니다" : "Enter a price to see the notes and the change"}</p>
         </div>
       </section>
       </div>
@@ -3639,6 +3851,53 @@
       paintPct(); updateSplit();
     });
     updateSplit();
+    /* C2 — change & notes: one price in, the home amount and the notes to hand
+       over; add what you paid and it gives the change as notes. */
+    const cashFmt = (v) => (NO_DEC.has(c) ? Math.round(v) : Math.round(v * 100) / 100)
+      .toLocaleString(state.lang === "ko" ? "ko-KR" : "en-US", { maximumFractionDigits: NO_DEC.has(c) ? 0 : 2 });
+    const noteTxt = (n) => `${sym}${cashFmt(n)}`;
+    const cashUpdate = () => {
+      const aIn = $("#cashAmt"), pIn = $("#cashPaid");
+      const rawA = aIn ? numVal(aIn.value) : NaN;
+      const amt = isFinite(rawA) && rawA > 0 ? rawA : 0;
+      const rawP = pIn ? numVal(pIn.value) : NaN;
+      const paid = isFinite(rawP) && rawP > 0 ? rawP : 0;
+      const set = (id, txt) => { const el = $("#" + id); if (el) el.textContent = txt; };
+      set("cashHome", amt > 0 ? (h.cur === c ? noteTxt(amt) : homeLabel(conv(amt, c, h.cur))) : "—");
+      const lab = $("#cashChangeLab"), big = $("#cashChange"), notes = $("#cashNotes");
+      if (!lab || !big || !notes) return;
+      if (amt > 0 && paid > amt) {
+        const change = paid - amt;
+        const bd = noteBreakdown(change, c, lad);
+        lab.textContent = ko ? "거스름돈" : "Change";
+        big.textContent = noteTxt(change);
+        const parts = bd.notes.map(noteTxt).join(" + ");
+        notes.textContent = (parts || (ko ? "동전으로" : "coins")) + (bd.rest > 0 ? (ko ? ` · 외 ${noteTxt(bd.rest)} 동전` : ` · plus ${noteTxt(bd.rest)}`) : "") +
+          (ko ? ` · ${noteTxt(amt)} 냈을 때` : ` · for a ${noteTxt(amt)} bill`);
+      } else if (amt > 0 && paid > 0 && paid < amt) {
+        lab.textContent = ko ? "모자라는 돈" : "Short by";
+        big.textContent = noteTxt(amt - paid);
+        notes.textContent = ko ? `가격 ${noteTxt(amt)} · 낸 돈 ${noteTxt(paid)}` : `Price ${noteTxt(amt)} · paid ${noteTxt(paid)}`;
+      } else if (amt > 0) {
+        const bd = noteBreakdown(amt, c, lad);
+        lab.textContent = ko ? "지폐로 내면" : "Pay with";
+        big.textContent = noteTxt(bd.notes.reduce((a, b) => a + b, 0));
+        const parts = bd.notes.map(noteTxt).join(" + ");
+        notes.textContent = (parts || (ko ? "지폐 없이 동전으로" : "coins only")) + (bd.rest > 0 ? (ko ? ` · 외 ${noteTxt(bd.rest)} 동전` : ` · plus ${noteTxt(bd.rest)}`) : "");
+      } else {
+        lab.textContent = ko ? "지폐로 내면" : "Pay with";
+        big.textContent = "—";
+        notes.textContent = ko ? "가격을 넣으면 지폐 조합과 거스름돈이 나옵니다" : "Enter a price to see the notes and the change";
+      }
+    };
+    ["cashAmt", "cashPaid"].forEach(id => { const el = $("#" + id); if (el) el.addEventListener("input", cashUpdate); });
+    $$("#cashQuick [data-cpay]").forEach(b => b.onclick = () => {
+      const p = $("#cashPaid"); if (!p) return;
+      p.value = cashFmt(+b.dataset.cpay);
+      $$("#cashQuick [data-cpay]").forEach(x => x.classList.toggle("on", x === b));
+      cashUpdate();
+    });
+    cashUpdate();
     // the city's own "++" note needs the pack; the tools screen itself never loads one
     if (!(state.packs[meta.slug] || {}).tax_tip) {
       loadCity(meta.slug).then(() => {
@@ -3657,26 +3916,31 @@
   function renderTrip() {
     const ko = state.lang === "ko";
     const h = homeC();
-    const slug = (state.city && (state.list.find(c => c.slug === state.city) || {}).countrySlug) || S.prefs().lastCity && (state.list.find(c => c.slug === S.prefs().lastCity) || {}).countrySlug || countryToSlug() || "thailand";
-    const rows = checkGroups(slug);
+    // v11.6: the checklist follows the city being visited. v11.5 fell back to the
+    // home country, so a Bangkok trip opened “대한민국 준비물 0/9”. With no city yet
+    // we say so instead of guessing.
+    const lastSlug = (tripGet() && tripGet().city) || state.city || S.prefs().lastCity;
+    const lastMeta = lastSlug ? (state.list || []).find(c => c.slug === lastSlug) : null;
+    const slug = lastMeta ? lastMeta.countrySlug : null;
+    const rows = slug ? checkGroups(slug) : [];
     const prefs = S.prefs().chk || {};
-    const done = rows.filter(r => prefs[chkKey(slug, r.id)]).length;
+    const done = slug ? rows.filter(r => prefs[chkKey(slug, r.id)]).length : 0;
     const pct = rows.length ? Math.round(done / rows.length * 100) : 0;
     const countryName = (() => {
-      const c = state.list.find(x => x.countrySlug === slug);
-      return c ? L(c.country) : slug;
+      const c = lastMeta || null;
+      return c ? L(c.country) : (ko ? "도시를 고르면 그 나라 준비물" : "Pick a city first");
     })();
-    const saved = (state.list || []).filter(c => S.pack(c.slug));
+    const saved = (state.list || []).filter(c => S.packPersisted(c.slug));
     const dark = isDark();
     const ko2 = ko;
     $("#tripBody").innerHTML = `
       <section class="trip-card">
         <button class="trip-big" id="tripCheck">
           <span class="tb-ico"><svg><use href="#i-bag"/></svg></span>
-          <span class="tb-t"><b>${ko ? "준비물 체크리스트" : "Packing checklist"}</b><em>${esc(countryName)} · ${done}/${rows.length}</em></span>
-          <span class="tb-pct">${pct}%</span>
+          <span class="tb-t"><b>${ko ? "준비물 체크리스트" : "Packing checklist"}</b><em>${esc(countryName)}${slug ? ` · ${done}/${rows.length}` : ""}</em></span>
+          <span class="tb-pct">${slug ? pct + "%" : ""}</span>
         </button>
-        <div class="chk-bar thin"><i style="width:${pct}%"></i></div>
+        ${slug ? `<div class="chk-bar thin"><i style="width:${pct}%"></i></div>` : ""}
       </section>
       <section class="trip-card">
         <button class="trip-big" id="tripComm"><span class="tb-ico"><svg><use href="#i-chat"/></svg></span><span class="tb-t"><b>${ko ? "커뮤니티" : "Community"}</b><em>${ko ? "도시별 물가 제보·꿀팁·주의" : "Price reports, tips, warnings"}</em></span><svg><use href="#i-chev"/></svg></button>
@@ -3768,6 +4032,13 @@
     "london": { dx: 0, dy: -15 }, "barcelona": { dx: 0, dy: 17 },
     "dubai": { dx: 10, dy: 4 }, "delhi": { dx: 0, dy: -13 },
     "bangkok": { dx: 0, dy: -13 }, "bali": { dx: 0, dy: 16 }, "tokyo": { dx: -2, dy: -13 },
+  };
+  // Cities that keep their name on the world map at every zoom (Leaflet view).
+  // Chosen for spread, not popularity: one or two per region, so Europe is not a
+  // pile of overlapping labels.
+  const MAP_MAJORS = {
+    "new-york": 1, "los-angeles": 1, "london": 1,
+    "dubai": 1, "bangkok": 1, "singapore": 1, "tokyo": 1, "sydney": 1,
   };
   const measureText = (() => {
     const cv = document.createElement("canvas"), ctx = cv.getContext("2d"), cache = new Map();
@@ -3911,7 +4182,7 @@
     order.forEach(p => {
       const lab = p.label;
       const inCluster = p.group.members.length > 1;
-      let show = p.major ? showLabels || true : showLabels;
+      let show = p.major ? true : showLabels;
       if (inCluster) show = false;
       if (narrow && !p.major && show) show = showLabels && mk > 2.0;
       let box = null;
@@ -4053,15 +4324,19 @@
     if (state.packs[slug]) return state.packs[slug];
     if (loadingPacks[slug]) return loadingPacks[slug];
     loadingPacks[slug] = (async () => {
+      const ctl = (typeof AbortController !== "undefined") ? new AbortController() : null;
+      // Offline, fetch can hang instead of rejecting — the prices screen sat on
+      // “불러오는 중…” forever with no way out. 8s, then the cache or a message.
+      const tm = ctl ? setTimeout(() => ctl.abort(), 8000) : null;
       try {
-        const r = await fetch("packs/" + slug + ".json", { cache: "no-cache" });
+        const r = await fetch("packs/" + slug + ".json", { cache: "no-cache", signal: ctl ? ctl.signal : undefined });
         if (!r.ok) throw new Error("http");
         const d = await r.json(); state.packs[slug] = d; S.setPack(slug, d); return d;
       } catch (e) {
         const c = S.pack(slug);
         if (c) { state.packs[slug] = c; return c; }
         throw e;
-      } finally { delete loadingPacks[slug]; }
+      } finally { if (tm) clearTimeout(tm); delete loadingPacks[slug]; }
     })();
     return loadingPacks[slug];
   }
@@ -4650,8 +4925,9 @@
         <div class="judge-home" id="jHome"></div>
         <div class="gauge" id="gauge">
           <div class="g-track"><i class="z-fair"></i><i class="z-nego"></i><i class="z-rip"></i><b class="g-mark" id="gMark"></b></div>
-          <div class="g-labels"><span class="gl-fair">${t("fair")}</span><span class="gl-rip">${t("ripShort")}</span></div>
+          <div class="g-labels"><span class="gl-fair">${t("fair")}</span><span class="gl-nego">${t("negoBand")}</span><span class="gl-rip">${t("ripShort")}</span></div>
         </div>
+        <p class="judge-cond">${esc(t("judgeCond"))}</p>
         <div class="verdict" id="verdict"><span class="v-chip">—</span><span class="v-main">${t("verdictIdle")}</span><span class="v-sub"></span></div>
         <div class="offer-slot" id="offerSlot"></div>
       </div>`;
@@ -5251,23 +5527,27 @@
   }
 
   /* ---------- offline sheet ---------- */
+  // v11.6: the count is what is actually on disk. A pack the browser refused to
+  // store still opens in this tab (memory fallback), and v11.5 counted those —
+  // the sheet said 53/53 while 20 cities were gone after a reload.
   function offlineParts(list, cached) {
     const rows = cached.length
       ? cached.map(c => `<span class="off-chip">${esc(L(c.name))}</span>`).join("")
       : `<p class="off-none">${esc(t("offlineNone"))}</p>`;
-    return `<div class="off-stat" id="offStat"><b>${cached.length}<span>/${list.length}</span></b><em>${esc(t("offlineCached"))}</em><small>${esc(t("offlineSize")(cached.length))}</small></div>
+    const kb = (S.packKB && S.packKB()) || cached.length * 80;
+    return `<div class="off-stat" id="offStat"><b>${cached.length}<span>/${list.length}</span></b><em>${esc(t("offlineCached"))}</em><small>${esc(t("offlineSize")(cached.length, kb))}</small></div>
       <div class="off-chips" id="offChips">${rows}</div>`;
   }
   function openOffline() {
     const list = state.list || [];
-    const cached = list.filter(c => S.pack(c.slug));
+    const cached = list.filter(c => S.packPersisted(c.slug));
     const body = $("#sheetBody");
     body.innerHTML = `
       <div class="sheet-head"><span class="sh-ico" style="--ac:#38bdf8"><svg><use href="#i-plane"/></svg></span>
         <div class="sh-txt"><h2 id="sheetTitle">${esc(t("offlineTitle"))}</h2><p>${esc(t("offlineSub"))}</p></div>
         <button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
       <div id="offBody">${offlineParts(list, cached)}</div>
-      <button class="btn-primary off-save" id="offSave">${esc(t("offlineSave"))}</button>
+      <button class="btn-primary off-save" id="offSave">${esc(t("offlineSave")(list.length))}</button>
       <p class="aff-note" id="offNote">${esc(t("offlineNeed"))}</p>`;
     openSheet();
     body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
@@ -5286,8 +5566,9 @@
           const r = await fetch("packs/" + c.slug + ".json", { cache: "no-cache" });
           if (!r.ok) throw new Error("http");
           const data = await r.json();
-          // a refused localStorage write is a failure too — the city will not open offline
-          if (S.setPack(c.slug, data) === false) { fails.push(nm + " (" + t("offFailStore") + ")"); }
+          // a refused write is a failure too — the city will not open after a reload
+          const stored = await S.setPack(c.slug, data);
+          if (stored === false) { fails.push(nm + " (" + t("offFailStore") + ")"); }
           else ok++;
         } catch (e) { fails.push(nm + " (" + t("offFailNet") + ")"); }
         btn.textContent = `${t("offlineSaving")} ${ok + fails.length}/${total}`;
@@ -5296,17 +5577,17 @@
         const cl = await fetch("data/citylist.json", { cache: "no-cache" });
         if (cl.ok) S.setCitylist(await cl.json());
       } catch (e) { }
-      btn.textContent = `${t("offlineDone")} · ${ok}/${total}`;
+      btn.textContent = fails.length ? t("offStored")(ok, total, fails.length) : `${t("offlineDone")} · ${ok}/${total}`;
       btn.disabled = false;
       toast(fails.length ? failTxt() : `${t("offlineDone")} · ${ok}/${total}`);
       // repaint the two lists inside the open sheet instead of opening it again
-      const nowCached = list.filter(c => S.pack(c.slug));
+      const nowCached = list.filter(c => S.packPersisted(c.slug));
       $("#offBody").innerHTML = offlineParts(list, nowCached);
       const note = $("#offNote");
-      if (!S.available()) {
+      if (!S.available() && !nowCached.length) {
         note.textContent = t("offFail"); note.classList.add("off-warn");
       } else if (fails.length) {
-        note.innerHTML = `<b>${esc(t("offSummary")(ok, total))}</b> · ${esc(failTxt())}`;
+        note.innerHTML = `<b>${esc(t("offSummary")(nowCached.length, total))}</b> · ${esc(failTxt())}`;
         note.classList.add("off-warn");
       } else {
         note.textContent = t("offlineNeed"); note.classList.remove("off-warn");
@@ -5322,6 +5603,7 @@
       <div class="show-mean">${esc(mean)}</div>
       <div class="show-foot">${esc(foot || t("showBigHint"))}</div>`;
     $("#showCard").hidden = false;
+    syncWakeBtn();
     document.body.classList.add("locked");
   }
   function orderPhrases(city) { return ((M.order || {})[city.countrySlug]) || []; }
@@ -5450,6 +5732,7 @@
       <div class="show-mean">${esc(state.lang === "ko" ? p.ko : p.en)}</div>
       <div class="show-foot">${state.lang === "ko" ? "이 화면을 그대로 보여주세요" : "Show this screen as it is"}</div>`;
     $("#showCard").hidden = false;
+    syncWakeBtn();
     document.body.classList.add("locked");
   }
   // "I will pay X" in the country's own language. %s is the number; the line per
@@ -5478,6 +5761,7 @@
       <div class="show-loc">${esc(loc)}</div><div class="show-mean">${esc(back)}</div>
       <div class="show-foot">${esc(hint)}</div>`;
     $("#showCard").hidden = false;
+    syncWakeBtn();
     document.body.classList.add("locked");
   }
   $("#showClose").onclick = () => closeShowCard();
@@ -6135,7 +6419,7 @@
       if (!g) { g = { slug: c.countrySlug, name: c.country, cities: [] }; countries.push(g); }
       g.cities.push(c);
     });
-    const cur = slug || state.chkCountry || (state.city && (state.list || []).find(c => c.slug === state.city) || {}).countrySlug || "thailand";
+    const cur = slug || state.chkCountry || (state.city && (state.list || []).find(c => c.slug === state.city) || {}).countrySlug || null;
     state.chkCountry = cur;
     const body = $("#sheetBody");
     body.innerHTML = `
@@ -6143,7 +6427,7 @@
         <div class="sh-txt"><h2 id="sheetTitle">${ko ? "준비물 체크리스트" : "Packing checklist"}</h2><p>${ko ? "나라를 고르면 입국·전원·앱까지" : "Pick a country: entry, power, apps"}</p></div>
         <button class="iconbtn" data-close aria-label="${ko ? "닫기" : "Close"}"><svg><use href="#i-close"/></svg></button></div>
       <label class="fld chk-country"><span>${ko ? "나라 · 도시" : "Country / city"}</span>
-        <select id="chkSel">${countries.map(x => `<option value="${x.slug}"${x.slug === cur ? " selected" : ""}>${esc(x.name[ko ? 0 : 1])} · ${esc(x.cities.map(c => c.name[ko ? 0 : 1]).join(" / "))}</option>`).join("")}</select>
+        <select id="chkSel">${cur ? "" : `<option value="" selected disabled>${ko ? "도시·나라를 골라 주세요" : "Choose a country"}</option>`}${countries.map(x => `<option value="${x.slug}"${x.slug === cur ? " selected" : ""}>${esc(x.name[ko ? 0 : 1])} · ${esc(x.cities.map(c => c.name[ko ? 0 : 1]).join(" / "))}</option>`).join("")}</select>
       </label>
       <div id="chkBody"></div>`;
     openSheet();
@@ -6166,6 +6450,10 @@
     const box = $("#chkBody"); if (!box) return;
     const ko = state.lang === "ko";
     const c = state.chkCountry;
+    if (!c) {
+      box.innerHTML = `<p class="cmp-note">${ko ? "위에서 나라를 고르면 입국·전원·앱까지 준비물이 나옵니다. 도시를 먼저 열면 그 나라로 자동 선택됩니다." : "Pick a country above and the entry, power and app checklist appears. Opening a city selects its country automatically."}</p>`;
+      return;
+    }
     const rows = checkGroups(c);
     const prefs = S.prefs().chk || {};
     const done = rows.filter(r => prefs[chkKey(c, r.id)]).length;
@@ -6330,21 +6618,65 @@
     let rows = state.search || [];
     // every word must appear somewhere: "방콕 망고" = city AND item
     if (toks.length) rows = rows.filter(r => { const h = searchHay(r); return toks.every(tk => h.includes(tk)); });
-    if (!q) rows = rows.filter(r => ["bangkok", "da-nang", "nha-trang", "tokyo", "osaka", "fukuoka", "taipei"].includes(r.c)).slice(0, 16);
+    if (!q) rows = rows.filter(r => !r.kind && ["bangkok", "da-nang", "nha-trang", "tokyo", "osaka", "fukuoka", "taipei"].includes(r.c)).slice(0, 16);
     const seen = new Set(); const out = [];
-    for (const r of rows) { const k = r.c + r.i; if (seen.has(k)) continue; seen.add(k); out.push(r); if (out.length >= 60) break; }
+    for (const r of rows) { const k = r.c + r.i + (r.kind || ""); if (seen.has(k)) continue; seen.add(k); out.push(r); if (out.length >= 80) break; }
     if (!out.length) { box.innerHTML = `<div class="empty">${t("noResult")}</div>`; return; }
+    const ko = state.lang === "ko";
+    const items = out.filter(r => !r.kind);
+    const spots = out.filter(r => r.kind === "spot");
+    const vibes = out.filter(r => r.kind === "vibe");
+    const cityRow = (slug) => { const c = state.list.find(x => x.slug === slug); return c ? `<div class="sr-city">${esc(L(c.name))} · ${esc(L(c.country))}</div>` : ""; };
     const groups = {};
-    out.forEach(r => (groups[r.c] = groups[r.c] || []).push(r));
-    box.innerHTML = Object.keys(groups).map(slug => {
-      const c = state.list.find(x => x.slug === slug); if (!c) return "";
-      return `<div class="sr-group"><div class="sr-city">${esc(L(c.name))} · ${esc(L(c.country))}</div>${groups[slug].map(r =>
-        `<button class="sr-row" data-c="${slug}" data-i="${esc(r.i)}"><span>${esc(r.n[state.lang === "ko" ? 0 : 1])}</span><b>${money(r.f[0], c.sym, c.cur)}${r.f[1] !== r.f[0] ? "–" + fmtNum(r.f[1], c.cur) : ""}</b></button>`).join("")}</div>`;
-    }).join("");
+    items.forEach(r => (groups[r.c] = groups[r.c] || []).push(r));
+    let html = "";
+    if (items.length) {
+      html += `<div class="sr-sec">${ko ? "품목" : "Items"} <em>${items.length}</em></div>`;
+      html += Object.keys(groups).slice(0, 8).map(slug => {
+        const c = state.list.find(x => x.slug === slug); if (!c) return "";
+        return `<div class="sr-group">${cityRow(slug)}${groups[slug].slice(0, 6).map(r =>
+          `<button class="sr-row" data-c="${slug}" data-i="${esc(r.i)}"><span>${esc(r.n[ko ? 0 : 1])}</span><b>${money(r.f[0], c.sym, c.cur)}${r.f[1] !== r.f[0] ? "–" + fmtNum(r.f[1], c.cur) : ""}</b></button>`).join("")}</div>`;
+      }).join("");
+    }
+    if (spots.length) {
+      html += `<div class="sr-sec">${ko ? "스팟" : "Spots"} <em>${spots.length}</em></div>`;
+      html += `<div class="sr-group">${spots.slice(0, 12).map(r => {
+        const c = state.list.find(x => x.slug === r.c); if (!c) return "";
+        const fee = r.f && r.f[0] > 0 ? money(r.f[0], c.sym, c.cur) : (ko ? "무료" : "free");
+        return `<button class="sr-row sr-spot" data-sc="${r.c}" data-si="${esc(r.i)}"><span><i class="sr-tag">${ko ? "스팟" : "spot"}</i>${esc(r.n[ko ? 0 : 1])}<em>${esc(L(c.name))}</em></span><b>${esc(fee)}</b></button>`;
+      }).join("")}</div>`;
+    }
+    if (vibes.length) {
+      html += `<div class="sr-sec">LocalVibe <em>${vibes.length}</em></div>`;
+      html += `<div class="sr-group">${vibes.slice(0, 12).map(r => {
+        const c = state.list.find(x => x.slug === r.c); if (!c) return "";
+        return `<button class="sr-row sr-spot" data-vc="${r.c}" data-vs="${esc(r.spot || "")}"><span><i class="sr-tag vibe">${esc(r.w || "vibe")}</i>${esc(r.n[ko ? 0 : 1])}<em>${esc(L(c.name))}</em></span><svg><use href="#i-chev"/></svg></button>`;
+      }).join("")}</div>`;
+    }
+    box.innerHTML = html;
     box.querySelectorAll("[data-c]").forEach(b => b.onclick = () => {
       $("#searchWrap").hidden = true; document.body.classList.remove("locked", "sheet-open");
       openCityItem(b.dataset.c, b.dataset.i, { delay: 140 });
     });
+    box.querySelectorAll("[data-sc]").forEach(b => b.onclick = () => openSearchSpot(b.dataset.sc, b.dataset.si));
+    box.querySelectorAll("[data-vc]").forEach(b => b.onclick = () => openSearchSpot(b.dataset.vc, b.dataset.vs));
+  }
+
+  async function openSearchSpot(slug, id) {
+    $("#searchWrap").hidden = true; document.body.classList.remove("locked", "sheet-open");
+    const meta = (state.list || []).find(c => c.slug === slug);
+    if (!meta) return;
+    try {
+      const spots = await loadSpots();
+      let s = ((spots.cities || {})[slug] || { spots: [] }).spots.find(x => x.id === id);
+      if (!s) {
+        // a LocalVibe card without a spot: land on the city's spot list
+        return go("#/c/" + slug + "/spots");
+      }
+      let pack = state.packs[slug] || null;
+      if (!pack) { try { pack = await loadCity(slug); } catch (e) { } }
+      openSpotCard(meta, s, pack);
+    } catch (e) { toast(t("cityLoadFail")); }
   }
 
   /* ---------- all cities ---------- */
@@ -6401,10 +6733,49 @@
   }
   function closeShowCard() {
     $("#showCard").hidden = true;
+    releaseWake();
     // the item sheet can still be open behind the card: keep the scroll lock then
     if (!$("#sheetWrap").hidden) document.body.classList.add("locked", "sheet-open");
     else document.body.classList.remove("locked", "sheet-open");
   }
+  /* v11.6: at a counter the card must stay lit while the traveller shows it. The
+     browser allows a screen wake lock only from a user tap, so the toggle is in
+     the card and released when the card closes. */
+  let wakeLock = null, wakeWanted = false;
+  async function syncWakeBtn() {
+    const b = $("#showWake"); if (!b) return;
+    const ko = state.lang === "ko";
+    if (!("wakeLock" in navigator)) {
+      b.disabled = true; b.classList.remove("on");
+      b.textContent = ko ? "화면 켜두기 (미지원)" : "Keep screen on (n/a)";
+      b.setAttribute("aria-pressed", "false"); return;
+    }
+    b.disabled = false;
+    b.classList.toggle("on", !!wakeLock);
+    b.setAttribute("aria-pressed", wakeLock ? "true" : "false");
+    b.textContent = wakeLock ? (ko ? "화면 켜둠 · 끄기" : "Screen on · off") : (ko ? "화면 켜두기" : "Keep screen on");
+  }
+  async function requestWake() {
+    if (!("wakeLock" in navigator)) return;
+    try {
+      wakeLock = await navigator.wakeLock.request("screen");
+      wakeWanted = true;
+      wakeLock.addEventListener("release", () => { wakeLock = null; syncWakeBtn(); });
+    } catch (e) { toast(state.lang === "ko" ? "화면 켜두기를 쓸 수 없습니다" : "Could not keep the screen on"); }
+    syncWakeBtn();
+  }
+  function releaseWake() {
+    wakeWanted = false;
+    if (wakeLock) { try { wakeLock.release(); } catch (e) { } wakeLock = null; }
+    syncWakeBtn();
+  }
+  document.addEventListener("visibilitychange", () => {
+    // the browser drops the lock when the tab is hidden; take it back when the
+    // traveller returns to a card they had pinned
+    if (document.visibilityState === "visible" && wakeWanted && !wakeLock && !$("#showCard").hidden) requestWake();
+  });
+  const wakeBtn = $("#showWake");
+  if (wakeBtn) wakeBtn.onclick = () => { if (wakeLock) releaseWake(); else requestWake(); };
   function openSheet() { $("#sheetWrap").hidden = false; document.body.classList.add("locked", "sheet-open"); $("#sheet").scrollTop = 0; bindSheetDelegate(null); }
   function closeSheet() { $("#sheetWrap").hidden = true; judgeCtx = null; judgeQuick = false; document.body.classList.remove("locked", "sheet-open"); }
   $$("#sheetWrap [data-close]").forEach(b => b.onclick = closeSheet);

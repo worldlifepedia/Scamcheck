@@ -874,6 +874,33 @@ def search_index(cities):
     for c in cities:
         for i in c["items"]:
             rows.append({"c": c["slug"], "i": i["id"], "n": i["n"], "k": i["c"], "f": i["f"], "s": i["s"]})
+    # v11.6 unified search: spots (1,223) and LocalVibe words (204) were invisible
+    # to the one search field. `kind` tells the app which sheet to open.
+    try:
+        spots = json.load(open(os.path.join(DATA, "spots.json"), encoding="utf-8"))
+        for slug, city in (spots.get("cities") or {}).items():
+            for s in city.get("spots") or []:
+                nm = s.get("n") or []
+                if not nm:
+                    continue
+                fee = s.get("fee")
+                lo = hi = fee if isinstance(fee, (int, float)) else None
+                rows.append({"c": slug, "i": s.get("id"), "n": nm, "k": "spot", "kind": "spot",
+                             "f": [lo, hi] if lo is not None else None,
+                             "s": s.get("orig") or ["", ""], "a": s.get("a") or ""})
+    except Exception as e:
+        print("search: spots skipped:", e)
+    try:
+        vib = json.load(open(os.path.join(DATA, "like_local.json"), encoding="utf-8"))
+        for slug, cards in (vib.get("cities") or {}).items():
+            for n, card in enumerate(cards):
+                title = card.get("title") or {}
+                word = card.get("word") or ""
+                nm = [title.get("ko") or word, title.get("en") or word]
+                rows.append({"c": slug, "i": "lv%d" % n, "n": nm, "k": "vibe", "kind": "vibe",
+                             "f": None, "s": [word, word], "w": word, "spot": card.get("spot") or ""})
+    except Exception as e:
+        print("search: localvibe skipped:", e)
     return rows
 
 def page_shell(lang, title, desc, rel, canonical, body, jsonld="", hreflang=None, og_img=None):

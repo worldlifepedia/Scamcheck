@@ -26,7 +26,7 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" onerror="this.onerror=null;this.href='vendor/leaflet/leaflet.css'">
-<link rel="stylesheet" href="styles.css?v=11.5.0">
+<link rel="stylesheet" href="styles.css?v=11.6.0">
 </head>
 <body>
 
@@ -178,6 +178,7 @@
 <div class="pagehead">
       <h1 data-ko="꿀팁 &amp; 할인" data-en="Tips &amp; deals">꿀팁 &amp; 할인</h1>
       <p class="pagelead" data-ko="도착 직후부터 결제까지, 이 도시에서 필요한 것만" data-en="From landing to paying — only what this city needs">도착 직후부터 결제까지, 이 도시에서 필요한 것만</p>
+      <button type="button" class="ctx-city" id="tipsCtx" hidden></button>
     </div>
     <div class="chips scroll-lg chapchips" id="tipChips"></div>
     <div id="tipBody"></div>
@@ -194,6 +195,7 @@
 <div class="pagehead">
       <h1 data-ko="스팟 지도" data-en="Spots &amp; areas">스팟 지도</h1>
       <p class="pagelead" data-ko="어느 동네에 묵고, 뭘 보고, 얼마인지" data-en="Where to stay, what to see, what it costs">어느 동네에 묵고, 뭘 보고, 얼마인지</p>
+      <button type="button" class="ctx-city" id="spotsCtx" hidden></button>
     </div>
     <div id="spotsBody"></div>
   </section>
@@ -215,6 +217,7 @@
         <div class="map-pop" id="mapPop" hidden></div>
       </div>
     </div>
+    <div class="map-legend" id="mapLegend"></div>
     <div class="map-list" id="mapList"></div>
   </section>
 
@@ -262,6 +265,7 @@
 
 <div class="showcard" id="showCard" hidden>
   <button class="showcard-close" id="showClose" aria-label="닫기"><svg><use href="#i-close"/></svg></button>
+  <button class="showcard-wake" id="showWake" aria-pressed="false" aria-label="화면 꺼짐 방지">화면 켜두기</button>
   <div class="showcard-inner" id="showInner"></div>
 </div>
 
@@ -270,7 +274,7 @@
 <script src="data.js?v=10.7.0"></script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script src="map.js?v=7.5.0"></script>
-<script src="store.js?v=9.0.0"></script>
-<script src="app.js?v=11.5.0"></script>
+<script src="store.js?v=11.6.0"></script>
+<script src="app.js?v=11.6.0"></script>
 </body>
 </html>
