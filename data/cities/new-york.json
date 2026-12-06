@@ -14255,6 +14255,38 @@
   "trap": [
    "택시 팁·터널비, ‘CD 팔이’와 공원 사기. 가격 먼저 확인.",
    "Taxi tips and tunnel tolls, CD sellers and park scams. Ask the price first."
+  ],
+  "toilet": [
+   "카페·몰·주유소 무료. 맨해튼 공공화장실은 드물어 브라이언트 파크·그랜드 센트럴·체인 카페를 씁니다.",
+   "Cafés, malls and petrol stations are free. Manhattan public toilets are rare — use Bryant Park, Grand Central or a chain café."
+  ],
+  "water": [
+   "수돗물 마셔도 됩니다. 식당 물은 무료로 리필됩니다.",
+   "Tap water is drinkable; restaurants refill it free."
+  ],
+  "transit": [
+   "OMNY에 컨택트리스 태그, 하차 태그는 없습니다. 버스도 같은 카드·폰.",
+   "Tap contactless on OMNY; no exit tap, and buses take the same card or phone."
+  ],
+  "taxfree": [
+   "연방 VAT가 없고 주별 세일즈택스는 환급되지 않습니다. 면세 주(델라웨어·오리건)만 예외.",
+   "No federal VAT and state sales tax is not refundable; only duty-free states such as Delaware and Oregon differ."
+  ],
+  "luggage": [
+   "그랜드 센트럴·펜역 짐 보관은 제한적이고, 호텔 벨데스크나 보관 앱을 씁니다. 하루 $10~20.",
+   "Grand Central and Penn have limited storage; use a hotel bell desk or a bag app, $10–20 a day."
+  ],
+  "power": [
+   "120V, A/B형. 한국 220V 기기는 변압기가 필요합니다 — 고데기·드라이기는 숙소 것을 쓰세요.",
+   "120V, types A/B. Korean 220V appliances need a transformer — use the hotel's dryer and iron."
+  ],
+  "sim": [
+   "공항·시내 유심 $20~40, eSIM은 출국 전 설치. 데이터가 안 되면 APN을 확인하세요.",
+   "SIMs $20–40; install an eSIM before flying. If data fails, check the APN."
+  ],
+  "entry": [
+   "ESTA(esta.cbp.dhs.gov) $21, 출발 72시간 전까지. 대행 사이트가 2배를 받습니다.",
+   "ESTA at esta.cbp.dhs.gov costs $21; apply at least 72 hours ahead. Agencies charge double."
   ]
  },
  "emg": [
@@ -14286,5 +14318,6 @@
    "세금(주·시별 판매세) 별도 표기 흔함, 식당 팁 15~20%+ 별도",
    "Menu prices exclude state and city sales tax; add a 15–20% tip at restaurants."
   ]
- }
+ },
+ "fare": "meter"
 }

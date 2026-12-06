@@ -14047,6 +14047,42 @@
   "trap": [
    "택시 미터 확인, 몰 안 물가 2배. 금 사기 주의.",
    "Watch the meter; mall prices double. Be careful with gold-souk deals."
+  ],
+  "toilet": [
+   "몰·호텔 무료, 비데까지. 두바이몰 화장실이 가장 쾌적합니다.",
+   "Malls and hotels free, bidet spray included; Dubai Mall's are the most comfortable."
+  ],
+  "water": [
+   "수돗물은 마시지 말고 생수. 호텔 얼음은 괜찮습니다.",
+   "Don't drink the tap; buy bottled. Hotel ice is fine."
+  ],
+  "transit": [
+   "두바이 메트로는 Nol 카드 개찰구, 여성·아동 전용 칸이 있습니다. 택시는 미터.",
+   "Dubai Metro uses Nol card gates, with women-and-children carriages. Taxis run on the meter."
+  ],
+  "taxfree": [
+   "VAT 5%. 같은 매장 AED 2,000 이상, 여권 제시 → 공항 환급 키오스크. 물건은 미사용.",
+   "5% VAT. Spend AED 2,000+ in one shop, show your passport, use the airport kiosk. Goods unused."
+  ],
+  "luggage": [
+   "몰·메트로역 코인락커 하루 AED 20~50. 공항은 짐 보관 카운터가 있습니다.",
+   "Mall and metro lockers AED 20–50 a day; the airport has bag storage."
+  ],
+  "power": [
+   "230V, G형(영국식 3핀). 어댑터 필요.",
+   "230V, type G. Adapter needed."
+  ],
+  "sim": [
+   "공항 유심 AED 50~120, eSIM은 출국 전 설치. 여권 등록이 필수입니다.",
+   "Airport SIMs AED 50–120; install an eSIM before flying. Passport registration is required."
+  ],
+  "entry": [
+   "한국 여권 무비자 90일. 입국 때 눈 홍채 스캔이 있습니다.",
+   "Korean passports are visa-free for 90 days; expect an iris scan on arrival."
+  ],
+  "dress": [
+   "모스크는 어깨·무릎, 여성은 머리 스카프와 긴 옷(그랜드 모스크는 현장 대여). 몰은 복장 규제가 없습니다.",
+   "Mosques need shoulders and knees covered; women cover their hair and wear long clothes (the Grand Mosque lends an abaya). Malls have no dress code."
   ]
  },
  "emg": [
@@ -14094,5 +14130,6 @@
    "마트·일반 식당은 5% VAT 포함가 표기 흔하나 호텔·관광 식당은 10% 봉사료·VAT 별도 및 10% 팁 확인 필요",
    "Marts and casual spots usually include 5% VAT; hotels and tourist venues may add 10% service plus VAT and a ~10% tip."
   ]
- }
+ },
+ "fare": "meter"
 }

@@ -14276,6 +14276,38 @@
   "trap": [
    "야타이 값은 미리 확인. 관광지 명란은 100g당 가격 비교.",
    "Confirm yatai prices first; compare mentaiko by the 100 g."
+  ],
+  "toilet": [
+   "역·편의점·공원 어디든 무료, 비데까지. 공원 화장실만 휴지가 없을 때가 있어 티슈를 챙기세요.",
+   "Free everywhere with washlets — stations, konbini, parks. Park toilets sometimes lack paper; carry tissues."
+  ],
+  "water": [
+   "수돗물 그대로 마셔도 됩니다. 식당 물은 무료로 나옵니다.",
+   "Tap water is drinkable, and restaurants serve water free."
+  ],
+  "transit": [
+   "IC카드(스이카·이코카)로 개찰구 태그. 잔액 환불은 역 창구, 스이카 보증금 ¥500·환불 수수료 ¥220.",
+   "Tap an IC card (Suica, ICOCA) at the gates. Refunds at station windows: Suica deposit ¥500, refund fee ¥220."
+  ],
+  "taxfree": [
+   "VAT 10%. 같은 날 같은 매장 ¥5,000 이상, 여권 제시 → 매장에서 바로 면세. 출국 때 세관 확인은 면세품 미사용이 조건.",
+   "10% VAT. Spend ¥5,000+ in one shop on one day and show your passport for instant tax-free. Customs at departure expects the goods unused."
+  ],
+  "luggage": [
+   "역 코인락커 하루 ¥400~800, 28인치 캐리어는 큰 칸(¥700~800). 역이 닫으면 다음날 첫차까지 못 찾습니다.",
+   "Station lockers ¥400–800 a day; a 28-inch case needs the big bay (¥700–800). If the station closes, you wait for the first train."
+  ],
+  "power": [
+   "100V, A형(납작 2핀). 한국 220V 기기는 약해지거나 안 켜집니다 — 고데기·드라이기는 숙소 것을 쓰세요.",
+   "100V, type A. Korean 220V appliances run weak or not at all — use the hotel's dryer, not your own 220V iron."
+  ],
+  "sim": [
+   "공항 유심 ¥3,000~5,000, eSIM은 출국 전 설치. 데이터가 안 되면 APN 수동 설정 상품이 많습니다.",
+   "Airport SIMs ¥3,000–5,000; install an eSIM before you fly. Many plans need the APN entered by hand."
+  ],
+  "entry": [
+   "Visit Japan Web(vjw-lp.digital.go.jp)은 무료. 검색 광고의 대행 사이트는 같은 신고에 돈을 받습니다.",
+   "Visit Japan Web at vjw-lp.digital.go.jp is free. Sponsored 'agency' sites charge for the same declaration."
   ]
  },
  "emg": [
@@ -14315,5 +14347,6 @@
    "소비세 10%(식음료·테이크아웃 8% 경감세율) 포함가 표기 흔함, 팁 문화 없음",
    "Prices usually include 10% consumption tax (8% for takeaway food); there is no tipping."
   ]
- }
+ },
+ "fare": "meter"
 }

@@ -14251,6 +14251,42 @@
   "trap": [
    "택시 미터 거부, ‘호텔 문 닫았다’ 투어 사기. 앱 택시만.",
    "Refused meters and ‘your hotel is closed’ tour scams. Use app taxis."
+  ],
+  "toilet": [
+   "몰·호텔·체인 카페 무료, 공공화장실은 무료지만 휴지가 없습니다. 티슈·물티슈를 챙기세요.",
+   "Malls, hotels and chain cafés free; public toilets are free but paperless. Carry tissues and wipes."
+  ],
+  "water": [
+   "수돗물은 절대 마시지 말고 밀봉 생수만. 얼음도 호텔·레스토랑 것만.",
+   "Never drink the tap — sealed bottled only. Ice only in hotels and restaurants."
+  ],
+  "transit": [
+   "델리 메트로는 개찰구·토큰, 여성 전용 칸이 있습니다. 역 검색대에서 가방 검사.",
+   "Delhi Metro uses gates and tokens, with women-only carriages; bags are scanned at entrances."
+  ],
+  "taxfree": [
+   "VAT 5~28%. 같은 매장 INR 5,000 이상, 여권 제시 → 공항 환급. 서식에 여권 번호.",
+   "5–28% GST. Spend INR 5,000+ in one shop, show your passport, claim at the airport."
+  ],
+  "luggage": [
+   "공항·역 클록룸(짐 보관소) 1일 INR 100~300. 여권 사본을 요구합니다.",
+   "Airport and station cloakrooms INR 100–300 a day; they may ask for a passport copy."
+  ],
+  "power": [
+   "230V, C/D/M형. 한국 플러그는 안 들어가 돼지코 필요.",
+   "230V, types C/D/M. Korean plugs need an adapter."
+  ],
+  "sim": [
+   "공항 유심 INR 500~1,000, eSIM은 출국 전 설치. 여권·사진 등록이 필요합니다.",
+   "Airport SIMs INR 500–1,000; install an eSIM before flying. Passport and photo registration required."
+  ],
+  "entry": [
+   "e-비자(indianvisaonline.gov.in)를 직접 신청. 대행 사이트가 2배를 받습니다.",
+   "Apply for the e-visa at indianvisaonline.gov.in yourself; agencies charge double."
+  ],
+  "dress": [
+   "사원·모스크는 어깨·무릎을 가리고 신발을 벗습니다. 시크교·자이나교 사원은 머리를 가리는 천을 빌려줍니다.",
+   "Temples and mosques need shoulders and knees covered and shoes off; Sikh and Jain temples lend a head covering."
   ]
  },
  "emg": [
@@ -14298,5 +14334,6 @@
    "소매가는 GST 포함 표기 흔하나 식당은 5% GST+10% 봉사료 별도 청구 여부 및 앱 수수료 확인 필요",
    "Retail prices usually include GST; restaurants add 5% GST and often 10% service — check the bill."
   ]
- }
+ },
+ "fare": "nego"
 }

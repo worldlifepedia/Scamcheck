@@ -869,11 +869,52 @@ def citylist(meta, cities):
         })
     return out
 
+# The words a traveller types for a procedure, not a price: "화장실", "검표", "텍스리펀",
+# "eSIM". v11.8's index held items and spots only, so these returned nothing.
+NEED_ROWS = {
+    "toilet": ({"ko": "화장실 · 무료/유료", "en": "Toilets · fees & paper"}, "info",
+               "무료 화장실 휴지 위치 tip toilet WC washroom トイレ 洗手间 厕所"),
+    "water": ({"ko": "수돗물·얼음 안전", "en": "Tap water & ice"}, "info",
+              "수돗물 얼음 배탈 물 tap water ice safe drinking 饮用水"),
+    "transit": ({"ko": "검표·벌금 · 교통 표", "en": "Ticket validation & fines"}, "info",
+                "검표 벌금 승차권 개찰구 펀칭 validate stamp fine penalty ticket 打票 检票"),
+    "taxfree": ({"ko": "텍스리펀 5단계", "en": "Tax refund in 5 steps"}, "pay",
+                "텍스리펀 면세 환급 부가세 tax refund VAT GST 세관 退税 免税"),
+    "luggage": ({"ko": "짐 보관·코인락커", "en": "Luggage lockers"}, "info",
+                "짐 보관 라커 코인락커 캐리어 locker luggage storage cloakroom 寄物 储物柜"),
+    "power": ({"ko": "전압·고데기·플러그", "en": "Power, plugs & hair irons"}, "info",
+              "전압 플러그 콘센트 돼지코 고데기 드라이기 adapter voltage plug 电压 插头"),
+    "sim": ({"ko": "eSIM·데이터 안 될 때", "en": "eSIM & no data"}, "arrive",
+            "eSIM 유심 데이터 로밍 APN 통신 개통 sim data roaming 上网 卡"),
+    "entry": ({"ko": "입국 전자신고 공식 주소", "en": "Arrival card, official site"}, "arrive",
+              "입국신고 전자신고 비자 ETA ESTA 피싱 arrival card visa eTA 入境 申报"),
+    "cash": ({"ko": "ATM·현금 인출", "en": "ATMs & cash"}, "info",
+             "ATM 현금 인출 환전 카드 수수료 인출한도 withdrawal cash machine exchange fee 取款"),
+}
+NEED_CITY_EXTRA = {
+    "citytax": ({"ko": "도시세·관광세", "en": "City tax at the hotel"}, "pay",
+                "도시세 관광세 숙박세 city tax tourist tax resort fee 城市税"),
+}
+
+
 def search_index(cities):
     rows = []
     for c in cities:
         for i in c["items"]:
             rows.append({"c": c["slug"], "i": i["id"], "n": i["n"], "k": i["c"], "f": i["f"], "s": i["s"]})
+        # procedure rows: open the city's tips at the chapter that answers them
+        for key, (nm, chap, kw) in NEED_ROWS.items():
+            if not (c.get("guide") or {}).get(key):
+                continue
+            rows.append({"c": c["slug"], "i": "need-" + key, "n": [nm["ko"], nm["en"]],
+                         "k": "need", "kind": "need", "chap": chap, "f": None,
+                         "s": [kw, kw]})
+        for key, (nm, chap, kw) in NEED_CITY_EXTRA.items():
+            if not (c.get("guide") or {}).get(key):
+                continue
+            rows.append({"c": c["slug"], "i": "need-" + key, "n": [nm["ko"], nm["en"]],
+                         "k": "need", "kind": "need", "chap": chap, "f": None,
+                         "s": [kw, kw]})
     # v11.6 unified search: spots (1,223) and LocalVibe words (204) were invisible
     # to the one search field. `kind` tells the app which sheet to open.
     try:
@@ -885,9 +926,16 @@ def search_index(cities):
                     continue
                 fee = s.get("fee")
                 lo = hi = fee if isinstance(fee, (int, float)) else None
+                kind_word = {"market": "야시장 시장 market night market",
+                             "food": "맛집 식당 food restaurant",
+                             "night": "야시장 밤거리 night market",
+                             "sight": "관광지 사원 sight temple",
+                             "shop": "쇼핑 shop mall",
+                             "area": "동네 산책 area walk"}.get(s.get("k"), "")
                 rows.append({"c": slug, "i": s.get("id"), "n": nm, "k": "spot", "kind": "spot",
                              "f": [lo, hi] if lo is not None else None,
-                             "s": s.get("orig") or ["", ""], "a": s.get("a") or ""})
+                             "s": s.get("orig") or ["", ""], "a": s.get("a") or "",
+                             "t": " ".join(x for x in [s.get("a") or "", kind_word] if x)})
     except Exception as e:
         print("search: spots skipped:", e)
     try:
@@ -1119,6 +1167,53 @@ def air_headline(c):
     return pick[0] if pick else h
 
 
+# v11.9 P0: a posted fare has no bid to make. The static page used the haggle line
+# on whatever row happened to be first, so the Paris page told a reader to bargain
+# over the Le Bus Direct fare and the London page over the Tube. Immigration-grade
+# bus, rail, limousine, shuttle and app rides are posted fares; a flat-fare or
+# metered taxi city is posted too. Those pages compare with the published fare.
+POSTED_FARE_RE = re.compile(
+    r"지하철|메트로|metro|subway|전철|기차|열차|train|철도|rail|하루카|haruka|공항버스|리무진|limousine|"
+    r"셔틀|shuttle|버스|bus|공항철도|airport express|공항 급행|그랩|grab|우버|uber|볼트|bolt", re.I)
+APP_RIDE_RE = re.compile(r"그랩|grab|우버|uber|볼트|bolt", re.I)
+
+
+def posted_fare(it, c):
+    """True when the figure is a published fare or an app price, not a price to haggle."""
+    if it.get("c") != "taxi":
+        return price_kind(it) == "official"
+    txt = (it["n"][0] or "") + " " + (it["n"][1] or "")
+    if POSTED_FARE_RE.search(txt):
+        return True
+    return (c.get("fare") or "nego") in ("fixed", "meter")
+
+
+def posted_note(it, c, ko):
+    """What replaces '넘으면 흥정, 넘으면 바가지' on a posted fare."""
+    txt = (it["n"][0] or "") + " " + (it["n"][1] or "")
+    fare = c.get("fare") or "nego"
+    if APP_RIDE_RE.search(txt):
+        return ("호출앱에 찍힌 금액만 내면 됩니다. 기사가 앱 밖에서 더 부르면 그 차는 타지 마세요." if ko
+                else "Pay the price the app shows; if the driver asks more than the app, skip that car.")
+    if it.get("c") == "taxi" and not POSTED_FARE_RE.search(txt):
+        if fare == "fixed":
+            return ("이 도시 택시는 게시된 정액 요금제입니다. 부른 값이 아니라 공식 승강장에 붙은 게시 요금과 견주세요." if ko
+                    else "Taxis here run on a posted flat fare — compare the ask with the fare on the board at the official rank.")
+        if fare == "meter":
+            return ("이 도시 택시는 미터제입니다. 부른 값이 아니라 미터기와 앱 예상가에 견주고, 미터를 안 켜면 타지 마세요." if ko
+                    else "Taxis here run on the meter — compare with the meter and the app estimate, and skip the ride if the meter stays off.")
+    return ("정찰제 요금이라 흥정할 값이 아닙니다. 요금표·발권기·앱에 나온 금액만 내면 됩니다." if ko
+            else "It is a posted fare, not a bid — pay the price on the fare board, the ticket machine or the app.")
+
+
+def fare_line(it, c, ko):
+    """The posted-fare lead: the published price, then what to compare it with."""
+    if ko:
+        return f"{it['n'][0]} 게시 요금은 {money(it,c,'ko')}({ref_range(it,c,False)})입니다. {posted_note(it,c,True)}"
+    return (f"{plain_name(it['n'][1])}: the posted fare is {money(it,c,'en')} ({ref_range(it,c,True)}). "
+            f"{posted_note(it,c,False)}")
+
+
 def sentence(txt):
     """Turn a stray field into a sentence so it never ends a FAQ with 'T2는 게이트 7, T3는 B5'."""
     t = (txt or "").strip().rstrip(".")
@@ -1155,6 +1250,8 @@ def faq_for(c, lang):
             head = f"{t['n'][0]} 정상 요금은 얼마인가요?"
             if kind == "official":
                 body = f"{t['n'][0]}은 공식 정가 {money(t,c,'ko')}({ref_range(t,c,1 if lang=="en" else 0)})입니다. {sentence(tip_of(t,0))}"
+            elif posted_fare(t, c):
+                body = fare_line(t, c, True) + (" " + sentence(tip_of(t,0)) if sentence(tip_of(t,0)) else "")
             else:
                 body = (f"{t['n'][0]}의 정상 범위는 {money(t,c,'ko')}({ref_range(t,c,1 if lang=="en" else 0)})입니다. "
                         f"🟡 흥정선 {c['sym']}{fmt(t['cau'],c['cur'])}, 🔴 바가지선 {c['sym']}{fmt(t['rip'],c['cur'])}을 기준으로 보세요. {sentence(tip_of(t,0))}")
@@ -1162,6 +1259,8 @@ def faq_for(c, lang):
             head = f"{plain_name(t['n'][1])} — what is a fair price in {c['name'][1]}?"
             if kind == "official":
                 body = f"It is a fixed {money(t,c,'en')} ({ref_range(t,c,1)}). {sentence(tip_of(t,1))}"
+            elif posted_fare(t, c):
+                body = fare_line(t, c, False) + (" " + sentence(tip_of(t,1)) if sentence(tip_of(t,1)) else "")
             else:
                 body = (f"A fair range is {money(t,c,'en')} ({ref_range(t,c,1)}). "
                         f"Above {c['sym']}{fmt(t['cau'],c['cur'])} ask for less; above {c['sym']}{fmt(t['rip'],c['cur'])} it is overcharging. {sentence(tip_of(t,1))}")
@@ -1377,6 +1476,8 @@ def city_page(c, lang, cities, meta):
     if price_kind(quick) == "official":
         quick_txt = (f"{quick['n'][0]} 공식 정가는 {money(quick,c,'ko')}({ref_range(quick,c)}). 매표소·요금표 값 그대로입니다."
                      if ko else f"{plain_name(quick['n'][1])} is a fixed {money(quick,c,'en')} ({ref_range(quick,c,1)}). That is the counter price.")
+    elif posted_fare(quick, c):
+        quick_txt = fare_line(quick, c, ko)
     else:
         quick_txt = (f"{quick['n'][0]} 정상 시세는 {money(quick,c,'ko')}({ref_range(quick,c,False)}). {c['sym']}{fmt(quick['cau'],c['cur'])} 넘으면 흥정, {c['sym']}{fmt(quick['rip'],c['cur'])} 넘으면 바가지입니다."
                      if ko else

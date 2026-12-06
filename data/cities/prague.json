@@ -14065,6 +14065,42 @@
   "trap": [
    "환전 사기와 택시 바가지. 앱 택시·ATM 이용.",
    "Exchange scams and taxi overcharging. Use app taxis and ATMs."
+  ],
+  "toilet": [
+   "역·몰 화장실은 10~20 CZK, 카페는 음료 1잔이 조건.",
+   "Station and mall toilets CZK 10–20; a café needs a drink."
+  ],
+  "water": [
+   "수돗물 마셔도 됩니다. 프라하 수돗물은 깨끗합니다.",
+   "Tap water is drinkable; Prague's is clean."
+  ],
+  "transit": [
+   "트램·버스·메트로 모두 개찰구가 없어 승차 전 단말기에 표를 찍어야 합니다. 미태그는 1,000 CZK 벌금.",
+   "Trams, buses and the metro have no gates — stamp your ticket before boarding. Riding unstamped is a CZK 1,000 fine."
+  ],
+  "taxfree": [
+   "VAT 21%. 같은 매장 2,001 CZK 이상, 여권 제시 → 출국 전 세관 확인 → 환급.",
+   "21% VAT. Spend CZK 2,001+ in one shop, show your passport, get the customs stamp, then collect."
+  ],
+  "luggage": [
+   "역 짐 보관 하루 60~120 CZK. 프라하 중앙역이 가장 큽니다.",
+   "Station lockers CZK 60–120 a day; Prague hlavní nádraží has the most."
+  ],
+  "power": [
+   "230V, C/E형. 돼지코 필요.",
+   "230V, types C/E. Adapter needed."
+  ],
+  "sim": [
+   "공항·시내 유심 300~600 CZK, eSIM은 출국 전 설치.",
+   "SIMs CZK 300–600; install an eSIM before flying."
+  ],
+  "entry": [
+   "한국 여권은 솅겐 무비자 90일.",
+   "Korean passports get 90 days visa-free in Schengen."
+  ],
+  "citytax": [
+   "1인 1박 50 CZK 안팎. 현장 결제.",
+   "Around CZK 50 per person per night, paid on site."
   ]
  },
  "emg": [
@@ -14112,5 +14148,6 @@
    "식음료·마트는 부가세 포함가 표기 흔하며, 식당에서 만족 시 5~10% 정도 팁 관행",
    "Food and mart prices usually include VAT; a 5–10% tip is customary when you are happy."
   ]
- }
+ },
+ "fare": "meter"
 }

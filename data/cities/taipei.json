@@ -14036,6 +14036,38 @@
   "trap": [
    "야시장은 개수·무게 확인. 택시는 미터 요구, 야시장 앞 호객 거절.",
    "Check piece counts and weights at night markets; insist on the meter in taxis."
+  ],
+  "toilet": [
+   "MRT역·편의점·몰 무료, 휴지도 대개 있습니다. 야시장 화장실은 티슈를 챙기세요.",
+   "Free in MRT stations, convenience stores and malls, paper usually included. Night-market toilets: carry tissues."
+  ],
+  "water": [
+   "수돗물은 끓여 마시고, 그냥은 생수를. 식당 얼음은 괜찮습니다.",
+   "Boil the tap water or buy bottled; restaurant ice is fine."
+  ],
+  "transit": [
+   "MRT 개찰구, 버스는 타고 내릴 때 모두 태그. 이지카드 잔액은 편의점에서 환불.",
+   "MRT gates; tap on and off buses. EasyCard balances refund at convenience stores."
+  ],
+  "taxfree": [
+   "VAT 5%. 같은 매장 NT$2,000 이상, 여권 제시 → 공항 환급 카운터. 현금과 카드 중 선택.",
+   "5% VAT. Spend NT$2,000+ in one shop, show your passport, claim at the airport — cash or card."
+  ],
+  "luggage": [
+   "타이베이 역·MRT 코인락커 시간당 NT$10~20, 하루 상한이 있습니다. 큰 캐리어 칸은 적으니 오전에.",
+   "Taipei Main and MRT lockers NT$10–20 an hour with a daily cap; big-case bays are few — go in the morning."
+  ],
+  "power": [
+   "110V, A형. 한국 220V 기기는 약해지거나 안 됩니다 — 변압기가 필요합니다.",
+   "110V, type A. Korean 220V appliances run weak or not at all — you need a step-up transformer."
+  ],
+  "sim": [
+   "공항 유심 NT$300~500(5일), eSIM은 출국 전 설치. 공항 1층 통신사 카운터에서 여권으로.",
+   "Airport SIMs NT$300–500 for five days; install an eSIM before flying. Passport at the carrier counter on arrival."
+  ],
+  "entry": [
+   "한국 여권은 무비자 90일. 입국 카드는 기내에서 받아 작성합니다.",
+   "Korean passports are visa-free for 90 days; the arrival card comes on the plane."
   ]
  },
  "emg": [
@@ -14075,5 +14107,6 @@
    "마트·야시장은 5% 세금 포함가 표기, 식당은 10% 봉사료(+10%)가 별도 붙는 곳 많음",
    "Marts and night markets include the 5% tax; many restaurants add a 10% service charge."
   ]
- }
+ },
+ "fare": "meter"
 }

@@ -1,8 +1,8 @@
-/* LocalVible v11.8 service worker
+/* LocalVible v11.9 service worker
    Network-first for HTML / JS / CSS / JSON so a new deploy is visible on the next open,
    cache-first only for images and fonts. skipWaiting + clients.claim so the phone swaps
    to the new version immediately. */
-const V = "lb-v11-8";
+const V = "lb-v11-9";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "store.js", "data.js", "map.js",
   "manifest.json", "favicon.svg", "assets/icon-192.png", "data/citylist.json", "data/search.json",
   "fonts/NotoSansThai-subset.woff2", "data/v9.json", "data/coupons.json", "data/spots.json", "data/safety_zones.json", "data/seasonal_alerts.json", "data/like_local.json", "data/city_rhythm.json", "vendor/leaflet/leaflet.js", "vendor/leaflet/leaflet.css",

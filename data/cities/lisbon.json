@@ -14176,6 +14176,42 @@
   "trap": [
    "트램 28 소매치기, 관광지 카페 값. 가방 앞으로.",
    "Tram 28 pickpockets and tourist-cafe prices. Bag in front."
+  ],
+  "toilet": [
+   "카페·몰은 손님이면 무료, 역은 €0.50. 리스본은 공공화장실이 적어 카페를 쓰게 됩니다.",
+   "Cafés and malls free for customers; stations €0.50. Lisbon has few public toilets, so you end up in a café."
+  ],
+  "water": [
+   "수돗물 마셔도 됩니다. 식당 물은 유료인 경우가 많습니다.",
+   "Tap water is drinkable; restaurants often charge for bottled water."
+  ],
+  "transit": [
+   "리스본 메트로는 개찰구, 트램·버스는 승차 때 태그. 무임승차는 €120 안팎 벌금.",
+   "Lisbon metro uses gates; tap on trams and buses. Fare evasion runs to about €120."
+  ],
+  "taxfree": [
+   "VAT 23%. 같은 매장 €50 이상, 여권 제시 → 출국 전 세관 확인 → 환급.",
+   "23% VAT. Spend €50+ in one shop, show your passport, get the customs stamp, then collect."
+  ],
+  "luggage": [
+   "역 짐 보관 하루 €3~6. 로시우 역이 가장 큽니다.",
+   "Station lockers €3–6 a day; Rossio has the most."
+  ],
+  "power": [
+   "230V, C/F형. 돼지코 필요.",
+   "230V, types C/F. Adapter needed."
+  ],
+  "sim": [
+   "공항·시내 유심 €15~25, eSIM은 출국 전 설치.",
+   "SIMs €15–25; install an eSIM before flying."
+  ],
+  "entry": [
+   "한국 여권은 솅겐 무비자 90일.",
+   "Korean passports get 90 days visa-free in Schengen."
+  ],
+  "citytax": [
+   "1인 1박 €2(최대 7박). 현장 결제.",
+   "€2 per person per night, capped at 7 nights, paid on site."
   ]
  },
  "emg": [
@@ -14207,5 +14243,6 @@
    "식음료·마트는 부가세 포함가 표기 흔하며, 식당에서 올리브·빵·전채(couvert)를 내놓으면 별도 청구될 수 있음",
    "Food and mart prices usually include VAT; restaurants may charge for couvert (bread and olives brought to the table)."
   ]
- }
+ },
+ "fare": "meter"
 }

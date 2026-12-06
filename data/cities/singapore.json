@@ -13585,6 +13585,38 @@
   "trap": [
    "호커의 물·휴지 값, 관광지 콜드링크는 2배. 서차지·GST 포함 여부 확인.",
    "Water and tissue charges at hawkers; cold drinks double at sights. Check if service charge and GST are included."
+  ],
+  "toilet": [
+   "호커센터·몰·MRT 어디든 무료, 휴지도 있습니다. 동남아에서 가장 편한 도시예요.",
+   "Free and papered everywhere — hawker centres, malls, MRT. The easiest city in Southeast Asia."
+  ],
+  "water": [
+   "수돗물 그대로 마셔도 됩니다. 얼음도 안전.",
+   "Tap water is drinkable, ice included."
+  ],
+  "transit": [
+   "MRT·버스 모두 개찰구/단말기 태그, 하차 때도 태그. 미태그 시 최대 요금이 붙습니다.",
+   "Tap in and out on MRT and buses. Miss the exit tap and you are charged the maximum fare."
+  ],
+  "taxfree": [
+   "GST 9%. 같은 매장 S$100 이상, 여권 제시 → 공항 키오스크에서 환급. 물건은 가방에 넣지 말고 보여줄 수 있게.",
+   "9% GST. Spend S$100+ in one shop, show your passport, claim at the airport kiosk. Keep goods accessible, not checked."
+  ],
+  "luggage": [
+   "MRT역 코인락커 시간당 S$2~4, 창이공항은 24시간 짐 보관 카운터(하루 S$10~20).",
+   "MRT lockers S$2–4 an hour; Changi's 24-hour bag counters run S$10–20 a day."
+  ],
+  "power": [
+   "230V, G형(영국식 3핀). 한국 플러그는 어댑터가 필요합니다.",
+   "230V, type G (UK three-pin). Korean plugs need an adapter."
+  ],
+  "sim": [
+   "공항 유심 S$12~30, eSIM은 출국 전 설치. 관광객용 100GB·3일 상품이 흔합니다.",
+   "Airport SIMs S$12–30; install an eSIM before you fly. Tourist 100 GB / 3-day plans are common."
+  ],
+  "entry": [
+   "SG Arrival Card는 eservices.ica.gov.sg 에서 무료, 입국 3일 전부터. 대행 사이트에 돈 내지 마세요.",
+   "The SG Arrival Card is free at eservices.ica.gov.sg from three days before arrival. Don't pay an agency."
   ]
  },
  "emg": [
@@ -13624,5 +13656,6 @@
    "마트·호커는 9% GST 포함가 표기, 레스토랑은 10% 봉사료+9% GST 별도(++) 붙는 곳 많음",
    "Hawker centres and marts include 9% GST; restaurants usually add 10% service + 9% GST (++)."
   ]
- }
+ },
+ "fare": "meter"
 }

@@ -14419,6 +14419,42 @@
   "trap": [
    "택시 값 흥정, 달러 결제 바가지, 제트스키 보증금.",
    "Taxi haggling, dollar-payment markups, jet-ski deposits."
+  ],
+  "toilet": [
+   "몰·식당은 손님이면 무료, 공공화장실은 MXN 5~10. 휴지는 대개 있습니다.",
+   "Malls and restaurants free for customers; public toilets MXN 5–10, usually with paper."
+  ],
+  "water": [
+   "수돗물은 마시지 말고 생수. 얼음은 호텔·레스토랑 것만.",
+   "Don't drink the tap; bottled only. Ice in hotels and restaurants only."
+  ],
+  "transit": [
+   "멕시코시티 메트로는 개찰구·티켓, 여성·아동 전용 칸이 있습니다. 칸쿤은 버스·ADO·택시.",
+   "Mexico City metro uses gates and tickets, with women-and-children carriages; Cancún runs on buses, ADO coaches and taxis."
+  ],
+  "taxfree": [
+   "VAT 16%. 공항에서 같은 매장 MXN 1,200 이상 환급, 여권 제시. 카드 환급이 일반적입니다.",
+   "16% VAT. Refunds at the airport on MXN 1,200+ in one shop with passport; card refunds are the norm."
+  ],
+  "luggage": [
+   "공항·ADO 터미널 짐 보관 하루 MXN 50~120. 칸쿤 호텔 벨데스크가 편합니다.",
+   "Airport and ADO terminal lockers MXN 50–120 a day; in Cancún a hotel bell desk is easiest."
+  ],
+  "power": [
+   "127V, A/B형. 한국 220V 기기는 약해지거나 안 됩니다 — 변압기가 필요합니다.",
+   "127V, types A/B. Korean 220V appliances run weak or not at all — you need a transformer."
+  ],
+  "sim": [
+   "공항·시내 유심 MXN 200~500, eSIM은 출국 전 설치.",
+   "SIMs MXN 200–500; install an eSIM before flying."
+  ],
+  "entry": [
+   "한국 여권은 무비자지만 미국 비자 소지 여부에 따라 조건이 다릅니다. 전자허가(SAE)를 확인하세요.",
+   "Korean passports are visa-free, but the conditions depend on holding a US visa; check the SAE electronic permit."
+  ],
+  "citytax": [
+   "환경세 MXN 30~80/박. 예약가에 미포함인 경우가 많습니다.",
+   "Environmental fee MXN 30–80 a night, often not in the booking price."
   ]
  },
  "emg": [
@@ -14450,5 +14486,6 @@
    "마트·식당은 16% IVA 포함가 표기 흔하나 식당 팁(propina) 10~15% 별도 관행",
    "Mart and restaurant prices usually include 16% IVA; a 10–15% propina is customary."
   ]
- }
+ },
+ "fare": "meter"
 }

@@ -14457,6 +14457,38 @@
   "trap": [
    "택시 미터 조작과 호안끼엠 호객. 그랩·공식 택시만.",
    "Rigged taxi meters and Hoan Kiem touts. Use Grab or official taxis."
+  ],
+  "toilet": [
+   "카페·몰은 손님이면 무료, 공공화장실은 ₫2,000~5,000. 구시가지 카페 화장실을 쓰는 게 가장 빠릅니다.",
+   "Cafés and malls free for customers; public toilets ₫2,000–5,000. An Old Quarter café is the quickest stop."
+  ],
+  "water": [
+   "수돗물은 마시지 않고 생수 ₫5,000~10,000. 식당 얼음은 대개 공장 얼음이라 괜찮지만, 길거리 얼음은 조심.",
+   "Don't drink tap water; bottled is ₫5,000–10,000. Restaurant ice is usually factory ice; be careful with street ice."
+  ],
+  "transit": [
+   "버스는 개찰구가 없고 승무원에게 현금. 표를 받아 두세요. 그랩·택시는 미터 확인이 기본.",
+   "Buses have no gates — pay the conductor and keep the ticket. In Grab or a taxi, check the meter is on."
+  ],
+  "taxfree": [
+   "VAT 8~10%. 같은 매장 ₫2,000,000 이상, 여권 제시 → 출국 전 세관 확인 → 환급. 물건은 미사용 포장 그대로.",
+   "8–10% VAT. Spend ₫2,000,000+ in one shop, show your passport, get the customs stamp before check-in, then collect. Keep goods unused."
+  ],
+  "luggage": [
+   "역·공항 코인락커 하루 ₫50,000~100,000. 카페 '짐 보관' 간판도 흔하지만 여권은 들고 다니세요.",
+   "Station and airport lockers ₫50,000–100,000 a day. Cafés often hold bags; keep your passport with you."
+  ],
+  "power": [
+   "220V, A/C형. 한국 플러그는 대개 그대로 들어가지만 접지형은 어댑터가 필요.",
+   "220V, types A/C. Korean plugs usually fit; earthed plugs need an adapter."
+  ],
+  "sim": [
+   "공항 유심 ₫150,000~300,000, eSIM은 출국 전 설치. 그랩 인증 문자가 안 오면 데이터 전용 유심 대신 문자 수신이 되는 회선을 남겨 두세요.",
+   "Airport SIMs ₫150,000–300,000; install an eSIM before flying. If Grab's verification SMS never arrives, keep a line that can receive texts."
+  ],
+  "entry": [
+   "전자비자는 evisa.gov.vn 에서 직접. 대행 사이트가 2~3배를 받습니다. 입국심사에서 숙소 주소를 물을 수 있어요.",
+   "Apply for the e-visa at evisa.gov.vn yourself; agencies charge 2–3×. Immigration may ask for your hotel address."
   ]
  },
  "emg": [
@@ -14504,5 +14536,6 @@
    "일반 식당·마트는 8% VAT 포함가 표기, 호텔·양식당은 5% 봉사료·VAT 별도 확인 필요",
    "Diner and mart prices usually include 8% VAT; hotels and Western restaurants may add 5% service and VAT separately."
   ]
- }
+ },
+ "fare": "nego"
 }

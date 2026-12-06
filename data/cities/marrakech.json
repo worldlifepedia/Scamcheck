@@ -14119,6 +14119,42 @@
   "trap": [
    "길 안내 사기, 물건 집어주고 돈 요구. ‘무료’라는 말은 없습니다.",
    "Guide scams and ‘helpful’ hands that demand money. Nothing is free."
+  ],
+  "toilet": [
+   "카페·식당은 손님이면 무료, 메디나 공공화장실은 2~5디르함. 휴지 없으니 티슈를.",
+   "Cafés and restaurants free for customers; medina toilets MAD 2–5 without paper — carry tissues."
+  ],
+  "water": [
+   "수돗물은 마시지 말고 생수. 얼음은 호텔·레스토랑만.",
+   "Don't drink the tap; bottled only. Ice in hotels and restaurants only."
+  ],
+  "transit": [
+   "마라케시는 택시 흥정, 그랜드택시는 출발 전 값 합의. 시내 미터 택시는 20디르함부터.",
+   "In Marrakech you agree the fare first, grand taxis included; city taxis start at MAD 20."
+  ],
+  "taxfree": [
+   "VAT 20%. 같은 매장 MAD 2,000 이상, 여권 제시 → 공항 환급. 서식에 여권 번호를 정확히.",
+   "20% VAT. Spend MAD 2,000+ in one shop, show your passport, claim at the airport — the passport number must match."
+  ],
+  "luggage": [
+   "공항·역 코인락커는 드물고, 리야드·호텔 보관이 일반적입니다. 값은 1일 MAD 20~50.",
+   "Lockers are rare; riads and hotels hold bags, usually MAD 20–50 a day."
+  ],
+  "power": [
+   "220V, C/E형. 한국 플러그는 안 들어가 돼지코 필요.",
+   "220V, types C/E. Korean plugs need an adapter."
+  ],
+  "sim": [
+   "공항·시내 유심 MAD 50~150, eSIM은 출국 전 설치. 여권 등록 필수.",
+   "Airport or town SIMs MAD 50–150; install an eSIM before flying. Passport registration required."
+  ],
+  "entry": [
+   "한국 여권 무비자 90일. 입국카드는 기내에서 작성합니다.",
+   "Korean passports are visa-free for 90 days; the arrival card comes on the plane."
+  ],
+  "dress": [
+   "모스크는 무슬림만 들어갈 수 있는 곳이 많고, 마드라사·묘지는 어깨·무릎을 가립니다.",
+   "Most mosques are Muslim-only inside; madrasas and tombs ask for shoulders and knees covered."
   ]
  },
  "emg": [
@@ -14182,5 +14218,6 @@
    "마트·식당은 부가세 포함가 표기 흔하며, 식당·카페에서 10% 팁(pourboire) 관행",
    "Mart and restaurant prices usually include VAT; a 10% pourboire is customary."
   ]
- }
+ },
+ "fare": "nego"
 }

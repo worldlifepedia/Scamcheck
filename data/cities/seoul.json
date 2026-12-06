@@ -14589,6 +14589,38 @@
   "trap": [
    "심야 택시 할증 20%, 관광지 물가. 택시 앱 사용.",
    "Late-night taxis add 20%; tourist areas cost more. Use a taxi app."
+  ],
+  "toilet": [
+   "지하철역·몰·편의점 무료, 휴지도 있습니다.",
+   "Free and papered — subway stations, malls, convenience stores."
+  ],
+  "water": [
+   "수돗물 마셔도 되고, 식당 물은 무료.",
+   "Tap water is drinkable; restaurants serve water free."
+  ],
+  "transit": [
+   "교통카드 태그, 하차 때도. 심야버스는 현금만 받는 경우가 있습니다.",
+   "Tap in and out. Some late-night buses take cash only."
+  ],
+  "taxfree": [
+   "VAT 10%. 1회 ₩30,000 이상이면 즉시 환급 매장, 출국 때 공항 키오스크에서도 가능.",
+   "10% VAT. Instant refunds from ₩30,000 a purchase; airport kiosks handle the rest."
+  ],
+  "luggage": [
+   "지하철역 물품보관함 4시간 3,000~6,000원, 큰 캐리어는 대형 칸. 서울역·명동역이 가장 많습니다.",
+   "Subway lockers KRW 3,000–6,000 per four hours; big cases need a large bay. Seoul Station and Myeongdong have the most."
+  ],
+  "power": [
+   "220V, C/F형. 그대로 쓰면 됩니다.",
+   "220V, types C/F. Your plugs work as they are."
+  ],
+  "sim": [
+   "공항 유심·eSIM 3~7일 20,000~40,000원. 여권 인증이 필요합니다.",
+   "Airport SIMs and eSIMs run KRW 20,000–40,000 for 3–7 days; passport needed."
+  ],
+  "entry": [
+   "전자입국신고(e-arrivalcard.go.kr)는 무료. 종이 신고서도 기내에서 줍니다.",
+   "The e-Arrival Card at e-arrivalcard.go.kr is free; paper forms are handed out on the plane."
   ]
  },
  "emg": [
@@ -14636,5 +14668,6 @@
    "마트·일반 식당은 부가세 10% 포함가 표기, 팁 문화 없음",
    "Mart and restaurant prices include 10% VAT; there is no tipping."
   ]
- }
+ },
+ "fare": "meter"
 }

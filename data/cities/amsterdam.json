@@ -14145,6 +14145,42 @@
   "trap": [
    "자전거 도로에 서 있으면 안 됩니다. 관광지 물가 2배.",
    "Never stand in the bike lane. Tourist-zone prices double."
+  ],
+  "toilet": [
+   "역·몰 화장실은 €0.50~1(동전·카드), 카페는 음료 1잔이 조건. 공공화장실이 적습니다.",
+   "Station and mall toilets €0.50–1 (coin or card); a café needs a drink. Public toilets are scarce."
+  ],
+  "water": [
+   "수돗물 마셔도 됩니다. 식당 물은 무료로 주는 곳이 많습니다.",
+   "Tap water is drinkable; many places serve it free."
+  ],
+  "transit": [
+   "OV-chipkaart나 컨택트리스로 개찰구 체크인·체크아웃. 체크아웃을 잊으면 최대 요금이 붙습니다.",
+   "Check in and out with OV-chipkaart or contactless. Miss the checkout and you pay the maximum fare."
+  ],
+  "taxfree": [
+   "VAT 21%. 같은 매장 €50 이상, 여권 제시 → 출국 전 세관 확인 → 환급.",
+   "21% VAT. Spend €50+ in one shop, show your passport, get the customs stamp, then collect."
+  ],
+  "luggage": [
+   "역 짐 보관 하루 €5~10, 큰 캐리어 €10~15. 스키폴 공항이 가장 편합니다.",
+   "Station lockers €5–10 a day, €10–15 for a big case; Schiphol is easiest."
+  ],
+  "power": [
+   "230V, C/F형. 돼지코 필요.",
+   "230V, types C/F. Adapter needed."
+  ],
+  "sim": [
+   "공항·시내 유심 €15~30, eSIM은 출국 전 설치. EU 로밍 상품이면 편합니다.",
+   "SIMs €15–30; install an eSIM before flying."
+  ],
+  "entry": [
+   "한국 여권은 솅겐 무비자 90일.",
+   "Korean passports get 90 days visa-free in Schengen."
+  ],
+  "citytax": [
+   "숙박세가 요금의 약 12.5% — 예약가에 포함인지 확인하세요.",
+   "Tourist tax is about 12.5% of the room rate — check whether it is already in the price."
   ]
  },
  "emg": [
@@ -14176,5 +14212,6 @@
    "식음료(9% 감면세율)·마트는 부가세 포함가 표기, 팁은 의무 아님(반올림·소액 정도)",
    "Food (9% reduced rate) and mart prices include VAT; tipping is optional — round up or leave a small amount."
   ]
- }
+ },
+ "fare": "meter"
 }

@@ -173,3 +173,50 @@ countdown) and the five Japanese cities carry `jp-new-year-period`
 - `wt` is generated at build time from `tools/wherebuy.py` (specific rule → city snack/fruit/market default); a stale copy in the data is ignored.
 - All localized strings are `[ko, en]`.
 - Currency uses city `cur`/`sym`. Home conversion is client-side with live FX.
+
+## v11.9 data (2026-12-06, local only) — fare regime, body & procedure, spot meta
+
+The 30-traveller run (`_research/v118-30travelers-sim-2026-12-06.md`) and the community
+research (`_research/travel-community-needs-2026-12-06.md`, `traveler-needs-ai-deepdive-2026-12-06.md`)
+added four optional fields. All are written by `_build/v119_needs.py`; nothing is generated at runtime.
+
+- `cities[slug].fare` — `"fixed" | "meter" | "nego"`. A taxi row in a `fixed` or `meter` city gets no
+  counter-offer card (the sheet shows the posted/metered note plus alternatives). `nego` keeps the
+  counter-offer and the 3-step ladder. Paris/Rome/Milan/Florence/Venice are `fixed`; Japan, Korea, UK,
+  US, most of Europe, Australia and Canada are `meter`; Thailand, Vietnam, Indonesia, the Philippines,
+  Malaysia, India, Egypt, Turkey and Morocco are `nego`.
+- `cities[slug].guide.{toilet,water,transit,taxfree,luggage,power,sim,entry,dress,citytax}` — `[ko, en]`
+  lines. Country defaults + per-city overrides in `_build/v119_needs.py`. Rendered in the tips sheet:
+  `sim`/`entry` in 도착 직후, `toilet`/`water`/`transit`/`luggage`/`power`/`dress` in 필수 정보,
+  `taxfree`/`citytax` in 결제·할인. Each key also becomes a search row (`kind: "need"`, `chap`) so
+  화장실 · 검표 · 텍스리펀 · ATM · eSIM find the chapter that answers them.
+- `spots[].meta` — `{stay: minutes, book: "required"|"advised", dress: "…", pay: "…"}` for 139 sights
+  (stay/booking/dress/payment). Drawn as chips under the Google score; a spot without it draws nothing.
+- `spots[].okind` — now derived from the menu text with a word-boundary rule (`_build/v119_needs.py`);
+  a mixed menu carries no `okind` so each dish is judged by its own name. 150 spots carry one
+  (food 119, noodle 14, drink 7, rice 6, dessert 4).
+
+## v11.9 P0/P1 copy pass (2026-12-07, local only) — posted fares and four labels
+
+From `_research/v119-multi-ai-review-2026-12-07.md`. Copy and markup only; no data regenerated.
+
+- **Static lead / FAQ (`build.py`)** — `posted_fare(it, c)` decides whether the headline row is a
+  published fare: a rail / bus / limousine / shuttle row, an app ride, or any taxi in a `fixed` or
+  `meter` city. Those rows now print `… 게시 요금은 €18–25 … 정찰제 요금이라 흥정할 값이 아닙니다`
+  (EN: `the posted fare is … not a bid`) instead of `넘으면 흥정, 넘으면 바가지`. `nego` cities keep the
+  old line. Of the 31 ko + 31 en pages that carried the haggle line, 22 change: the 18 `fixed`/`meter`
+  cities (Paris, London, Rome, Milan, Barcelona, Shanghai, Dubai, Macau, Prague, Singapore, Taipei, Kyoto,
+  Amsterdam, Lisbon, Budapest, New York, Guam, Cancun) and four `nego` cities whose first row is a posted
+  shuttle / bus / Grab fare (Istanbul, Phu Quoc, Kota Kinabalu, Cebu). The 9 `nego` taxi cities (Hanoi,
+  Da Nang, Ho Chi Minh, Nha Trang, Bali, Phuket, Cairo, Marrakech, Delhi) still read the haggle line.
+- **Verdict sheet (`app.js → taxiRipSub`)** — the red verdict's next line follows the ride: an app ride
+  gets `앱에 찍힌 예상가·공식 승강장 값과 비교하세요`, a taxi in a `fixed` city `게시된 정액 요금·공식
+  승강장·앱 예상가를 확인하세요`, `meter` `공식 큐·미터기·앱 예상가를 확인하세요`, `nego` the old line.
+- **Search rows** — `· ` between the item and the city (`ATM·현금 인출 · 방콕`), `.sr-row em` gets a
+  muted colour and 5 px gap.
+- **Home region chips** — the unfiltered chip is `인기 12` / `Top 12` (it shows twelve), `미주` becomes
+  `미주·대양주` / `Americas · Oceania` ($t("regionsTop")).
+- **Home guide rows** — the 2-line clamp cut words in half, so `clip()` trims at a space and a post-render
+  loop drops whole words until the row fits two lines; `.hg-t em` loses `-webkit-line-clamp`.
+- **Hub rhythm** — a closed slot no longer repeats its own state word: the pill says `닫힘`, the message
+  says `다음 06:00 아침 국수`.

@@ -13596,6 +13596,38 @@
   "trap": [
    "블랙캡 택시는 비쌉니다. 관광지 ‘팁 강요’와 사진 사기.",
    "Black cabs are pricey. Watch for forced tips and photo scams."
+  ],
+  "toilet": [
+   "공공화장실이 드물어 Pret·코스타·백화점·역 화장실을 씁니다. 역은 £0.30~0.50, 카페는 음료 1잔.",
+   "Public toilets are scarce — use Pret, Costa, department stores or station toilets. Stations £0.30–0.50; a café needs a drink."
+  ],
+  "water": [
+   "수돗물 마셔도 됩니다. 식당 물은 요청하면 무료.",
+   "Tap water is drinkable; restaurants serve it free on request."
+  ],
+  "transit": [
+   "컨택트리스 카드·폰으로 개찰구 태그, 하차 때도. 태그를 잊으면 최대 요금, 무임승차는 £100 페널티.",
+   "Tap a contactless card or phone in and out. A missed exit tap charges the maximum; fare evasion is a £100 penalty."
+  ],
+  "taxfree": [
+   "VAT 20%지만 공항에서 바로 환급하는 제도는 2021년에 끝났습니다. 매장이 직접 보내는 방식만 가능.",
+   "20% VAT, but the airport instant-refund scheme ended in 2021 — only retailer-shipped refunds remain."
+  ],
+  "luggage": [
+   "역 left luggage 하루 £6~12, 큰 캐리어 £10~15. 패딩턴·유스턴이 가장 큽니다.",
+   "Station left luggage £6–12 a day, £10–15 for a big case; Paddington and Euston have the most."
+  ],
+  "power": [
+   "230V, G형(영국식 3핀). 어댑터 필요.",
+   "230V, type G. Adapter needed."
+  ],
+  "sim": [
+   "공항·시내 유심 £10~20, eSIM은 출국 전 설치. 지하철에서 데이터가 되는지 확인하세요.",
+   "SIMs £10–20; install an eSIM before flying. Check it works underground on the Tube."
+  ],
+  "entry": [
+   "한국 여권은 무비자 6개월이지만 ETA(전자여행허가)가 필요합니다. gov.uk 에서 직접 신청하세요.",
+   "Korean passports get six months visa-free, but an ETA is required — apply at gov.uk directly."
   ]
  },
  "emg": [
@@ -13635,5 +13667,6 @@
    "VAT 20% 포함가. 런던 식당은 임의(optional) 서비스료 10~12.5%가 계산서에 붙는 경우가 많음 — 이미 붙었으면 추가 팁 불필요, 없으면 10% 안팎. 펍 카운터 주문은 팁 없음",
    "VAT is included; London restaurants often add an optional 10–12.5% service charge — no extra tip if it is already on the bill. Pub counter orders need none."
   ]
- }
+ },
+ "fare": "meter"
 }

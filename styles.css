@@ -480,6 +480,7 @@ body:not(.subview) main{padding-bottom:24px}
 .sr-city{font-size:11px;font-weight:900;color:#766F67;letter-spacing:.4px;padding:6px 2px}
 .sr-row{display:flex;justify-content:space-between;gap:10px;width:100%;padding:11px 10px;border-radius:10px;text-align:left;font-size:13.5px;border-bottom:1px solid var(--line2);min-height:44px}
 .sr-row b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.sr-row em{font-style:normal;color:var(--muted);margin-left:5px}
 /* v11.6 unified search: item / spot / LocalVibe sections */
 .sr-sec{display:flex;align-items:center;gap:6px;margin:16px 2px 2px;font-size:11px;font-weight:900;letter-spacing:.04em;text-transform:uppercase;color:var(--ink2)}
 .sr-sec em{font-style:normal;font-size:10px;font-weight:800;color:var(--muted);background:var(--surface-2);border-radius:99px;padding:1px 6px}
@@ -4000,3 +4001,50 @@ html[data-theme="dark"] .tipblock.warn .tb-ic{background:var(--surface-3);border
   .spots-side .spot-n{font-size:13px;line-height:1.55}
 }
 .lbm-count em{font-style:normal;font-size:8px;font-weight:700;opacity:.8;margin-left:1px;line-height:1}
+
+/* ==========================================================================
+   v11.9 — the three checks on arrival, the body & procedure grid, and the
+   spot's own meta (stay / booking / dress). Same tokens as the rest.
+   ========================================================================== */
+.arrive3{margin:2px 0 16px;padding:14px;border-radius:16px;background:var(--brand-soft);border:1px solid rgba(217,78,40,.22)}
+.a3-head b{display:block;font-size:14.5px;font-weight:850;letter-spacing:-.2px;color:var(--ink)}
+.a3-head em{display:block;font-style:normal;font-size:11.5px;color:var(--muted);margin-top:2px}
+.a3-grid{display:grid;gap:8px;margin-top:10px}
+.a3-grid .tipbox{margin:0;background:var(--surface)}
+.need-sec .secthead{margin-top:18px}
+.need-sec .infogrid .tipbox:last-child{margin-bottom:0}
+.offer-posted{margin:0 0 10px;font-size:12px;line-height:1.6;color:var(--ink2);background:var(--surface-2);border-radius:12px;padding:10px 12px}
+.spot-meta3{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+.sm-chip{display:inline-flex;align-items:center;gap:5px;min-height:30px;padding:5px 10px;border-radius:999px;background:var(--surface-2);border:1px solid var(--line);font-size:11.5px;color:var(--ink2);line-height:1.35}
+.sm-chip svg{width:14px;height:14px;flex:0 0 auto;opacity:.75}
+.sm-chip b{font-weight:850;color:var(--ink);font-size:11px}
+.sm-chip.req{background:rgba(217,78,40,.1);border-color:rgba(217,78,40,.3);color:var(--brand-dark)}
+.sm-chip.req b{color:var(--brand-dark)}
+.sm-chip.wide{width:100%;border-radius:12px;align-items:flex-start;padding:8px 10px}
+.sm-chip.dress{background:rgba(120,90,60,.08)}
+tr.avg td{color:var(--muted)}
+@media (min-width:1024px){
+  /* a city page kept the mobile shell: header.top was display:none, the tab bar is
+     gone on desktop, so there was no way into Tips, Tools or My trip. */
+  body.in-city .top, body.subview .top{display:flex}
+  body.in-city .subtop, body.subview .subtop{top:64px}
+  .a3-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .need-sec .infogrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+}
+
+/* v11.9 home: the arrival & living rail, and the travel-mode headline */
+.home-guide{margin:18px 0 6px}
+.hg-list{display:grid;gap:7px;margin-top:9px}
+.hg-row{display:grid;grid-template-columns:30px minmax(0,1fr) 16px;align-items:center;gap:10px;width:100%;min-height:56px;padding:9px 12px;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-sm)}
+.hg-ico{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand-dark)}
+.hg-ico svg{width:17px;height:17px}
+.hg-t b{display:block;font-size:13.5px;font-weight:800;letter-spacing:-.2px;color:var(--ink)}
+.hg-t em{display:block;font-style:normal;font-size:11.5px;line-height:1.45;color:var(--muted);margin-top:2px;overflow:hidden;word-break:keep-all}
+.hg-chev{width:16px;height:16px;color:var(--muted)}
+#view-home.travel-mode .hero{padding-top:16px;padding-bottom:12px}
+#view-home.travel-mode .hero-kicker{display:none}
+#view-home.travel-mode .hero h1{font-size:22px;letter-spacing:-.02em}
+#view-home.travel-mode .hero p{display:none}
+.city-more{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;border-radius:14px;border:1px dashed var(--line-strong);background:var(--surface);font-size:13px;font-weight:800;color:var(--brand-dark)}
+.city-more svg{width:15px;height:15px}
+.qj-global{display:inline-flex;align-items:center;margin-left:6px;min-height:30px;padding:4px 10px;border-radius:999px;background:var(--brand-soft);color:var(--brand-dark);font-size:11.5px;font-weight:800}

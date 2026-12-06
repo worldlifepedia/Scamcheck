@@ -14081,6 +14081,46 @@
   "trap": [
    "람블라스 소매치기, 파에야 최소 2인, 테라스 요금. 가방은 앞으로.",
    "Las Ramblas pickpockets, paella minimums for two, terrace charges. Wear your bag in front."
+  ],
+  "toilet": [
+   "바·카페는 음료 1잔이면 무료, 역은 €0.50~1. 휴지가 없는 곳이 있어 티슈를 챙기세요.",
+   "Bars and cafés free with a drink; stations €0.50–1. Carry tissues — paper is sometimes missing."
+  ],
+  "water": [
+   "수돗물 마셔도 됩니다. 식당 물은 유료 생수인 경우가 많아 'agua del grifo'라고 하세요.",
+   "Tap water is drinkable; restaurants often bring paid bottled — ask for agua del grifo."
+  ],
+  "transit": [
+   "마드리드·바르셀로나 메트로는 개찰구, 버스는 단말기 태그. 무임승차는 €100 안팎 벌금.",
+   "Madrid and Barcelona metros use gates; tap on buses. Fare evasion is a fine of around €100."
+  ],
+  "taxfree": [
+   "VAT 21%. 같은 매장 €90.16 이상, 여권 제시 → 출국 전 세관 확인 → 환급.",
+   "21% VAT. Spend €90.16+ in one shop, show your passport, get the customs stamp, then collect."
+  ],
+  "luggage": [
+   "역·공항 짐 보관 하루 €4~8. 마감 시각이 역 영업시간과 같습니다.",
+   "Station and airport lockers €4–8 a day, closing with the station."
+  ],
+  "power": [
+   "230V, C/F형. 돼지코 필요.",
+   "230V, types C/F. Adapter needed."
+  ],
+  "sim": [
+   "공항·시내 유심 €15~30, eSIM은 출국 전 설치. EU 로밍 상품이면 편합니다.",
+   "SIMs €15–30; install an eSIM before flying. An EU-roaming plan is easiest."
+  ],
+  "entry": [
+   "한국 여권은 솅겐 무비자 90일. ETIAS는 시행 전입니다.",
+   "Korean passports get 90 days visa-free in Schengen; ETIAS is not live yet."
+  ],
+  "citytax": [
+   "1인 1박 €1.7~4 + 카탈루냐 관광세. 예약가에 미포함인 경우가 많습니다.",
+   "€1.7–4 per person per night plus the Catalan tourist tax; often not in the booking price."
+  ],
+  "dress": [
+   "성당은 어깨를 가리는 게 안전하고, 큰 성당은 허벅지 중간까지 가리도록 안내합니다. 해변 복장으로 들어가면 돌아 나오기 쉽습니다.",
+   "Cover your shoulders in churches; the big ones ask for mid-thigh coverage. Beachwear gets turned away."
   ]
  },
  "emg": [
@@ -14112,5 +14152,6 @@
    "메뉴판 가격에 IVA 포함(식당 10%·일반 21%). 팁 의무 아님, 잔돈 €1~2 또는 좋은 서비스에 5~10%",
    "Menu prices include IVA (10% food, 21% general); tipping is optional (€1–2, or 5–10% for good service)."
   ]
- }
+ },
+ "fare": "meter"
 }

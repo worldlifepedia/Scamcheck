@@ -13427,6 +13427,42 @@
   "trap": [
    "환전 수수료 사기, 스쿠터 임대 흠집 보상 요구. 렌트 전 사진 촬영.",
    "Exchange-fee scams and scooter damage claims. Photograph the bike before renting."
+  ],
+  "toilet": [
+   "몰·카페 무료, 관광지·해변 공공화장실은 IDR 2,000~5,000(문 옆 돈통). 휴지는 거의 없습니다.",
+   "Malls and cafés free; sight and beach toilets IDR 2,000–5,000 (a box by the door). Paper almost never."
+  ],
+  "water": [
+   "수돗물은 절대 마시지 말고 생수. 발리 식당 얼음은 대개 공장 얼음이라 괜찮지만, 길거리 음료 얼음은 피하세요.",
+   "Never drink tap water. Restaurant ice in Bali is usually factory ice; skip ice in street drinks."
+  ],
+  "transit": [
+   "발리엔 지하철이 없습니다. 그랩·고젝이 기본이고, 공항 픽업 구역은 터미널 밖입니다. 공항 택시 카르텔 주의.",
+   "No metro in Bali. Grab and Gojek are the way; airport pickup is outside the terminal. Beware the airport taxi cartel."
+  ],
+  "taxfree": [
+   "VAT 11%. 환급은 매장 1곳 IDR 500,000 이상, 공항 환급 카운터에서. 영수증과 여권을 함께.",
+   "11% VAT. Refunds need IDR 500,000+ in one store; claim at the airport counter with receipt and passport."
+  ],
+  "luggage": [
+   "공항·몰 코인락커 하루 IDR 20,000~50,000. 큰 캐리어는 몰 고객센터에 맡기는 편이 안전합니다.",
+   "Airport and mall lockers IDR 20,000–50,000 a day; big cases are safer at a mall's customer service desk."
+  ],
+  "power": [
+   "230V, C/F형(둥근 2핀). 한국 플러그는 안 들어가 돼지코가 필요합니다.",
+   "230V, types C/F (round two-pin). Korean plugs need an adapter."
+  ],
+  "sim": [
+   "공항 유심 IDR 150,000~300,000, eSIM은 출국 전 설치. 데이터가 안 되면 APN을 수동으로 넣어야 하는 상품도 있어요.",
+   "Airport SIMs IDR 150,000–300,000; install an eSIM before you fly. Some plans need the APN typed in by hand."
+  ],
+  "entry": [
+   "입국은 e-VOA(evisa.imigrasi.go.id)와 세관신고(e-CD)를 온라인으로. 발리 관광세 IDR 150,000은 별도.",
+   "Apply for the e-VOA at evisa.imigrasi.go.id and file the customs e-CD online. Bali's tourist levy IDR 150,000 is separate."
+  ],
+  "citytax": [
+   "관광세 IDR 150,000은 1회, 공항·온라인에서 별도 결제. 숙소 도시세는 없습니다.",
+   "The IDR 150,000 tourist levy is paid once online or at the airport; hotels charge no city tax."
   ]
  },
  "emg": [
@@ -13466,5 +13502,6 @@
    "마트는 11% VAT 포함가 표기, 레스토랑·비치클럽은 5~10% 봉사료와 11% VAT(++) 별도 붙는 곳이 많음",
    "Marts include 11% VAT; restaurants and beach clubs often add 5–10% service plus 11% VAT (++)."
   ]
- }
+ },
+ "fare": "nego"
 }

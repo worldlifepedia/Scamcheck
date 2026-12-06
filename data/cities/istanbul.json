@@ -14391,6 +14391,42 @@
   "trap": [
    "택시 미터 조작, 그랜드바자르 호객. 앱 택시가 안전.",
    "Rigged taxi meters and Grand Bazaar touts. App taxis are safer."
+  ],
+  "toilet": [
+   "모스크 화장실 무료(또는 1~2리라), 몰·카페 무료. 그랜드바자르 화장실은 1~2리라, 휴지는 챙기세요.",
+   "Mosque toilets are free (or TRY 1–2); malls and cafés free. The Grand Bazaar charges TRY 1–2 — carry tissues."
+  ],
+  "water": [
+   "수돗물은 마시지 말고 생수. 식당 얼음은 괜찮습니다.",
+   "Don't drink the tap; bottled only. Restaurant ice is fine."
+  ],
+  "transit": [
+   "이스탄불카르트로 개찰구·트램·버스 태그. 카드 1장으로 여러 명 탈 수 있고, 보증금은 없습니다.",
+   "Tap Istanbulkart at gates, trams and buses; one card pays for several people and has no deposit."
+  ],
+  "taxfree": [
+   "VAT 20%. 같은 매장 TRY 1,000 이상, 여권 제시 → 출국 전 세관 확인 → 환급. 카펫·가죽은 서식 확인.",
+   "20% VAT. Spend TRY 1,000+ in one shop, show your passport, get the customs stamp, then collect. Check the form on carpets and leather."
+  ],
+  "luggage": [
+   "공항·오토가르 코인락커 하루 TRY 50~150. 큰 캐리어는 공항 카운터가 안전합니다.",
+   "Airport and bus-terminal lockers TRY 50–150 a day; big cases are safer at the airport counter."
+  ],
+  "power": [
+   "230V, C/F형. 한국 플러그는 안 들어가 돼지코 필요.",
+   "230V, types C/F. Korean plugs need an adapter."
+  ],
+  "sim": [
+   "공항 유심 TRY 400~900(비쌉니다), eSIM은 출국 전 설치. 여권 등록이 필수입니다.",
+   "Airport SIMs are pricey (TRY 400–900); install an eSIM before flying. Passport registration required."
+  ],
+  "entry": [
+   "한국 여권 무비자 90일. 입국심사에서 숙소 주소를 물을 수 있습니다.",
+   "Korean passports are visa-free for 90 days; immigration may ask for your hotel address."
+  ],
+  "dress": [
+   "모스크는 어깨·무릎을 가리고 여성은 머리 스카프를 씁니다. 입구에서 신발을 벗고 비닐봉지를 받습니다.",
+   "Mosques need shoulders and knees covered; women cover their hair. Shoes come off at the door, with a bag provided."
   ]
  },
  "emg": [
@@ -14422,5 +14458,6 @@
    "식음료·마트는 부가세 포함가 표기 흔하나 관광지 식당은 10% 팁·서비스차지 별도 청구 확인 필요",
    "Food and mart prices usually include VAT; tourist restaurants may add a 10% service charge or expect a tip."
   ]
- }
+ },
+ "fare": "nego"
 }
