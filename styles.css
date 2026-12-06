@@ -4467,3 +4467,8 @@ html[data-theme="dark"] .fx-buys,html[data-theme="dark"] .lgq-item,html[data-the
 .fx-card .split-in,.plan-manual .split-in{width:100%;max-width:100%;min-width:0}
 .fx-card .split-in input,.plan-manual .split-in input{flex:1 1 0;min-width:0;width:auto}
 .lgq .split-in{width:100%;max-width:100%}
+/* v12.1: the fee chips and the two actions need to read as controls on white */
+.fx-fee-chips .chip{border:1px solid var(--line);background:var(--surface);min-height:34px;padding:0 11px;font-size:12.5px}
+.fx-fee-chips .chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.fx-acts .btn-ghost{flex:1 1 0;min-width:0;min-height:42px;border:1px solid var(--line);background:var(--surface-2);white-space:nowrap;font-size:12.5px;padding:0 10px}
+.fx-row+.fx-row{border-top:1px solid var(--line2)}
