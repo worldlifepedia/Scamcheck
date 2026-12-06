@@ -3639,7 +3639,9 @@
       if (!kindAllows(id, kind)) return;
       if (!own.includes(id)) own.push(id);
     });
-    const base = own.length ? own : (KIND_DEFAULT_OPTS[kind] || KIND_DEFAULT_OPTS.food).slice();
+    // A spot that lists one option should not turn the option row into one chip:
+    // its own asks come first, then the kind's standard asks fill the row.
+    const base = own.length >= 3 ? own : Array.from(new Set(own.concat((KIND_DEFAULT_OPTS[kind] || KIND_DEFAULT_OPTS.food))));
     return base.filter(id => !!optionPhrase(meta, s, id));
   }
   function spiceIds(meta, s, kind) {
