@@ -10501,6 +10501,13 @@
     return state.lang === "ko" ? row[1] : row[2];
   };
   const LG_CAT_OF = { dining: "food", mart: "food", fruit: "food", taxi: "transport", ticket: "sight", gift: "shop" };
+  // a coffee is filed under cafe, not under food, even though the row is "dining"
+  const lgCatGuess = (it) => {
+    if (!it) return "food";
+    const txt = `${it.n[0] || ""} ${it.n[1] || ""}`;
+    if (/커피|라떼|아메리카노|에스프레소|coffee|latte|espresso|맥주|beer|와인|wine|칵테일|cocktail|차\b|tea/i.test(txt)) return "cafe";
+    return LG_CAT_OF[it.c] || "etc";
+  };
   function lgTrips() { const a = S.prefs()[LG_TRIP]; return Array.isArray(a) ? a : []; }
   function lgSaveTrips(a) { S.setPref(LG_TRIP, a); }
   function lgTrip(id) { return lgTrips().find(t => t.id === id) || null; }
@@ -10584,7 +10591,7 @@
     const item = p.item || null;
     const st = {
       amount: p.amount ? String(Math.round(p.amount)) : "",
-      cat: item ? (LG_CAT_OF[item.c] || "etc") : "food",
+      cat: lgCatGuess(item),
       pay: "cash", memo: "",
       name: item ? L(item.n) : "",
       qty: p.qty || 1,
