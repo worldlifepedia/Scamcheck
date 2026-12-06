@@ -1906,6 +1906,7 @@
     // traded the 12월의 방콕 card (and its holidays) for the briefing the moment a
     // date was entered, so the traveller lost information by asking for more.
     paintSeason(meta);
+    paintHubPacking(meta);
     renderQuickBar();
     // On a 1440px screen the old grid put the photo in the right column and left
     // two thirds of the page blank under it. The sections now pack into two
@@ -1913,6 +1914,26 @@
     hubFlat = null;
     hubLayout();
     bindHubResize();
+  }
+
+  /* The hub's packing row counted the country's entry kit while My trip showed the
+     city's 13–14 items. Same row, same data source now: the city packing list. */
+  async function paintHubPacking(meta) {
+    const box = $("#hubCheck"); if (!box) return;
+    const ko = state.lang === "ko";
+    const data = await loadPK120();
+    const c = data && data.cities[meta.slug];
+    if (!c || !c.items.length) return;
+    if (!box.isConnected || state.city !== meta.slug) return;
+    const prefs = S.prefs().chk || {};
+    const done = c.items.filter(i => prefs[pkKey(meta.slug, i.id)]).length;
+    const n = c.items.length;
+    const label = done >= n
+      ? (ko ? `이 도시 준비물 ${done}/${n} 완료` : `${done}/${n} packed`)
+      : (ko ? `이 도시 준비물 ${done}/${n} · ${n - done}개 남음` : `${done}/${n} packed · ${n - done} left`);
+    const spans = box.querySelectorAll("span");
+    if (spans[1]) spans[1].textContent = label;
+    box.onclick = () => openCityPacking(meta.slug);
   }
 
   /* ---------- PC hub: two packed columns, mobile order untouched ---------- */
