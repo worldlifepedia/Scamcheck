@@ -5681,7 +5681,9 @@
     const lgT = lgTripNow ? lgTotals(lgTripNow) : null;
     const lgP = lgTripNow ? lgPace(lgTripNow, lgT) : null;
     const planNow = planDraft();
-    const planMeta = (planNow.slug && (state.list || []).find(c => c.slug === planNow.slug)) || toolsCity();
+    const ledTripNow = lgCurrent();
+    const planMeta = (planNow.slug && (state.list || []).find(c => c.slug === planNow.slug))
+      || (ledTripNow && (state.list || []).find(c => c.slug === ledTripNow.slug)) || toolsCity();
     $("#tripBody").innerHTML = `
       <section class="trip-card trip-money">
         <button class="trip-big" id="tripPlan">
@@ -10378,7 +10380,7 @@
   function homeExact(v) {
     if (!isFinite(v)) return "";
     const h = homeC();
-    const n = NO_DEC.has(h.cur) ? Math.round(v) : Math.round(v * 100) / 100;
+    const n = NO_DEC.has(h.cur) || Math.abs(v) >= 100 ? Math.round(v) : Math.round(v * 100) / 100;
     const s = n.toLocaleString(state.lang === "ko" ? "ko-KR" : "en-US", { maximumFractionDigits: NO_DEC.has(h.cur) ? 0 : 2 });
     return state.lang === "ko" && h.cur === "KRW" ? s + "원" : h.sym + s;
   }
@@ -10560,7 +10562,9 @@
   }
   // The pace line: what is left, over the days that are left.
   function lgPace(trip, t) {
-    const budget = Number(trip && trip.budget) || 0;
+    // the budget was set in the home currency of that day; read it back in today's
+    const h = homeC();
+    const budget = trip && trip.budget ? conv(Number(trip.budget), trip.budgetCur || h.cur, h.cur) : 0;
     const left = budget - t.spent;
     let daysLeft = 0;
     if (trip && validIso(trip.start) && validIso(trip.end)) {
@@ -10648,7 +10652,7 @@
       const trip = lgEnsureTrip({ cur, slug: (meta && meta.slug) || "", name: undefined });
       const e = lgRecord(trip.id, {
         slug: (meta && meta.slug) || trip.slug, cur, amount: a, qty: st.qty,
-        name: st.name || (item ? L(item.n) : lgCatLabel(st.cat)), itemId: item ? item.id : "",
+        name: st.name || (item ? L(item.n) : ""), itemId: item ? item.id : "",
         cat: st.cat, pay: st.pay, memo: memo ? memo.value : st.memo, verdict: st.verdict,
       });
       if (!e) { toast(ko ? "여행을 먼저 만들어 주세요" : "Create a trip first"); return; }
@@ -10823,7 +10827,7 @@
       const diff = Math.round((t.spent - pace.budget) / (pace.budget || 1) * 100);
       x.fillStyle = diff > 0 ? "#F0785A" : "rgba(255,255,255,.66)";
       x.font = "600 28px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
-      x.fillText(`${ko ? "계획" : "plan"} ${homeExact(trip.budget)} · ${diff >= 0 ? "+" : ""}${diff}%`, PAD, 540);
+      x.fillText(`${ko ? "계획" : "plan"} ${homeExact(pace.budget)} · ${diff >= 0 ? "+" : ""}${diff}%`, PAD, 540);
     }
     // the split by category, as bars with the amount on the line below
     const byCat = {};
@@ -10936,6 +10940,7 @@
       slug: f.slug || state.city || S.prefs().lastCity || "",
       cur: f.cur || (toolsCity() || {}).cur || "USD",
       budget: Math.round(Number(f.budget) || 0),
+      budgetCur: f.budgetCur || homeC().cur,
       style: f.style || "mid",
       createdAt: Date.now(), closedAt: 0,
     };
@@ -11040,7 +11045,9 @@
     try { await Promise.all([loadLodging(), loadV9()]); } catch (e) { }
     if (state.view !== "plan") return;
     const o = planDraft();
-    const meta = (o.slug && (state.list || []).find(c => c.slug === o.slug)) || toolsCity();
+    const curTrip = lgCurrent();
+    const meta = (o.slug && (state.list || []).find(c => c.slug === o.slug))
+      || (curTrip && (state.list || []).find(c => c.slug === curTrip.slug)) || toolsCity();
     if (!meta) { box.innerHTML = `<p class="cmp-note">${ko ? "도시 목록을 불러오지 못했어요." : "Could not load the city list."}</p>`; return; }
     o.slug = meta.slug;
     const top = $("#planTopName"); if (top) top.textContent = ko ? "여행 계획" : "Trip plan";
@@ -11105,7 +11112,7 @@
       const trip = lgCreateTrip({
         name: `${L(meta.name)} ${r.nights}${ko ? "박" : "n"}${r.d}${ko ? "일" : "d"}`,
         start: today, end: addDays(today, r.d - 1),
-        slug: meta.slug, cur: meta.cur, budget: conv(r.total, meta.cur, h.cur), style: r.style,
+        slug: meta.slug, cur: meta.cur, budget: conv(r.total, meta.cur, h.cur), budgetCur: h.cur, style: r.style,
       });
       toast(ko ? "가계부를 열었어요 — 예산을 잡았습니다" : "Ledger created with the budget");
       go("#/trip/ledger");
