@@ -472,11 +472,9 @@
     const h = homeC();
     if (h.cur === cur) return "";
     const A = ring(conv(it.f[0], cur, h.cur), h.cur), B = ring(conv(it.f[1], cur, h.cur), h.cur);
-    if (h.cur === "KRW" && A >= 10000 && B >= 10000) {
-      if (state.lang === "ko") {
-        const f = (v) => { const m = v / 10000; return (m >= 10 ? Math.round(m) : Math.round(m * 10) / 10).toLocaleString("ko-KR", { maximumFractionDigits: 1 }); };
-        return "약 " + f(A) + (A === B ? "" : "–" + f(B)) + "만원";
-      }
+    // v11.8: one rule for the whole list — won with thousands separators. The old
+    // switch to "3.1–4.3만원" above 10,000 printed two units in one column.
+    if (h.cur === "KRW" && state.lang !== "ko" && A >= 10000 && B >= 10000) {
       const f = (v) => Math.round(v / 1000).toLocaleString("en-US");
       return "≈ ₩" + f(A) + (A === B ? "" : "–" + f(B)) + "k";
     }
