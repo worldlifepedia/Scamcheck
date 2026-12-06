@@ -7,7 +7,7 @@
   // One version string for every place the app shows its own version. It used to
   // drift (settings said v8.2, my trip said v9), so the settings sheet and the trip
   // summary now read this one constant.
-  const VER = "11.6";
+  const VER = "11.7";
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -100,7 +100,7 @@
       fairTop: "정상 상한", caution: "흥정 시작", ripShort: "바가지",
       pricePh: "부른 값", verdictIdle: "부른 값을 넣으면 바로 판정해요",
       payFair: "그대로 내도 됩니다", payNego: "정상 상한까지 깎아보세요", payRip: "이 값이면 사지 마세요",
-      fairRange: "정상 시세", sayIt: "이렇게 말하세요", showIt: "상대에게 보여주기",
+      fairRange: "정상 시세", sayIt: "이렇게 말하세요", showIt: "상대에게 보여주기", receiptCta: "오늘 쓴 돈 남기기 — 영수증 카드",
       sayHint: "카드를 눌러 크게 보여주기",
       showVendor: "기사·상인에게 보여주기",
       tip: "팁", sources: "출처·기준일", whereBuy: "어디서 살까", howRide: "어떻게 탈까",
@@ -151,8 +151,8 @@
       tgPrep: "준비", tgArrive: "도착", tgStay: "숙소", tgEat: "먹거리", tgPhoto: "야경",
       tgPlan: "동선", tgShop: "쇼핑", tgEmergency: "응급", tgDepart: "출국",
       guideNote: "2026년 12월 확인 기준입니다. 규정·요금은 바뀔 수 있으니 출발 전 공식 사이트에서 한 번 더 확인하세요.",
-      guideEmpty: "이 항목은 준비 중입니다.",
-      fixedBadge: "정찰제 · 메뉴판 가격", fixedNote: "부르는 값이 아니라 메뉴·정찰 가격입니다. 아래 팁과 주문 문장만 확인하세요.",
+      guideEmpty: "이 갈래에 올린 내용이 아직 없습니다. 위의 다른 갈래를 보세요.",
+      fixedBadge: "정찰제 · 게시 가격", fixedNote: "부르는 값이 아니라 게시된 가격입니다. 기준일과 단위를 확인하고, 아래 팁과 문장을 보세요.",
       showTitle: "현장 쇼카드", showSub: "주문·가격·응급 쇼카드",
       showTabOrder: "주문·요청", showTabHelp: "응급·연락", showJump: "현장 쇼카드 · 주문·응급",
       showGroupOrder: "식당·주문", showGroupAsk: "가격·택시·안내",
@@ -226,7 +226,7 @@
       fairTop: "Fair top", caution: "Bargain line", ripShort: "Overcharged",
       pricePh: "Quoted price", verdictIdle: "Type a price to judge it",
       payFair: "Pay it — this is normal", payNego: "Counter down to the fair top", payRip: "Don’t pay this price",
-      fairRange: "Fair range", sayIt: "Say it like this", showIt: "Show this to them",
+      fairRange: "Fair range", sayIt: "Say it like this", showIt: "Show this to them", receiptCta: "Keep today's spend — receipt card",
       sayHint: "Tap a card to enlarge",
       showVendor: "Show the driver / vendor",
       tip: "Tip", sources: "Sources & check date", whereBuy: "Where to buy", howRide: "How to ride",
@@ -276,8 +276,8 @@
       tgPrep: "Before", tgArrive: "Arrival", tgStay: "Stay", tgEat: "Eat", tgPhoto: "Night",
       tgPlan: "Route", tgShop: "Shop", tgEmergency: "Help", tgDepart: "Depart",
       guideNote: "Checked December 2026. Rules and fares change — confirm on the official site before you fly.",
-      guideEmpty: "This section is being prepared.",
-      fixedBadge: "Fixed price · as listed", fixedNote: "This is a listed menu or counter price, not a quote. Use the tip and the order phrase below.",
+      guideEmpty: "Nothing filed under this heading yet — see the other one above.",
+      fixedBadge: "Fixed price · as posted", fixedNote: "A posted price, not a quote. Check the unit and the date; use the tip and phrase below.",
       showTitle: "Show cards", showSub: "Ordering, prices, help",
       showTabOrder: "Order & ask", showTabHelp: "Help & contacts", showJump: "Show cards · order & help",
       showGroupOrder: "Restaurant & ordering", showGroupAsk: "Price, taxi, asking",
@@ -935,7 +935,7 @@
     if (fcDays.length) {
       const rows = fcDays.map(iso => {
         const f = fc.days[iso];
-        const hs = holidayHits(cs, iso, iso).filter(x => x.h.severity !== "low");
+        const hs = holidayHits(cs, iso, iso);
         const wd = ko ? "월화수목금토일".charAt((new Date(dayNum(iso)).getUTCDay() + 6) % 7) : "Mon Tue Wed Thu Fri Sat Sun".split(" ")[(new Date(dayNum(iso)).getUTCDay() + 6) % 7];
         return `<tr class="${hs.length ? "on" : ""}"><td>${mmdd(iso)}</td><td>${wd}</td><td>${f.lo}~${f.hi}°</td><td>${f.rain != null ? f.rain + "%" : "—"}</td><td>${esc(hs.length ? shortName(hs[0].h.name, ko, 12) : "")}</td></tr>`;
       }).join("");
@@ -1063,7 +1063,7 @@
   }
 
   /* ---------- routing ---------- */
-  const VIEWS = ["home", "hub", "prices", "tips", "spots", "map", "tools", "trip"];
+  const VIEWS = ["home", "hub", "prices", "tips", "spots", "hood", "map", "tools", "trip"];
   async function route() {
     const h = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
     const parts = h.split("/").filter(Boolean);
@@ -1081,8 +1081,8 @@
     if (parts[0] === "map") return showMapRoute();
     if (parts[0] === "tools") return showToolsRoute();
     if (parts[0] === "trip") return showTripRoute();
-    if (parts[0] === "c" && parts[1]) return showCityRoute(parts[1], parts[2] || "");
-    return showCityRoute(parts[0], parts[1] || "");
+    if (parts[0] === "c" && parts[1]) return showCityRoute(parts[1], parts[2] || "", parts[3] || "");
+    return showCityRoute(parts[0], parts[1] || "", parts[2] || "");
   }
   function go(hash) {
     hideMapPop();
@@ -1106,7 +1106,7 @@
     // screen, so v11.5 left it as “US USD” next to won prices
     syncHomePill();
     localizeChrome();
-    const inCity = v === "hub" || v === "prices" || v === "tips" || v === "spots";
+    const inCity = v === "hub" || v === "prices" || v === "tips" || v === "spots" || v === "hood";
     document.body.classList.toggle("in-city", inCity);
     document.body.classList.toggle("subview", inCity);
     renderQuickBar();
@@ -1120,7 +1120,7 @@
     syncHomePill();
     renderHome();
   }
-  async function showCityRoute(slug, sub) {
+  async function showCityRoute(slug, sub, extra) {
     const meta = state.list && state.list.find(c => c.slug === slug);
     if (!meta) return showHomeRoute();
     state.city = slug;
@@ -1131,6 +1131,7 @@
     if (sub === "prices") return showPricesRoute(slug);
     if (sub === "tips") return showTipsRoute(slug);
     if (sub === "spots") return showSpotsRoute(slug);
+    if (sub === "hood") return showHoodRoute(slug, extra || "");
     showView("hub");
     renderHub(meta);
   }
@@ -1161,6 +1162,19 @@
     try { pack = await loadCity(slug); } catch (e) { toast(t("cityLoadFail")); return; }
     if (state.city !== slug || state.view !== "tips") return;
     renderTips(pack);
+  }
+  async function showHoodRoute(slug, areaId) {
+    const meta = state.list.find(c => c.slug === slug);
+    if (!meta || !areaId) return showCityRoute(slug, "spots");
+    showView("hood");
+    $("#hoodTopName").textContent = L(meta.name);
+    paintCityCtx("hood", meta);
+    const hc = document.querySelector("#view-hood .crumb-city"); if (hc) hc.textContent = L(meta.name);
+    $("#hoodBody").innerHTML = `<div class="loading">${state.lang === "ko" ? "불러오는 중…" : "Loading…"}</div>`;
+    let pack = null;
+    try { pack = await loadCity(slug); } catch (e) { }
+    if (state.city !== slug || state.view !== "hood") return;
+    renderHood(meta, pack, areaId);
   }
   async function showSpotsRoute(slug) {
     const meta = state.list.find(c => c.slug === slug);
@@ -1316,6 +1330,11 @@
     const n = state.list.reduce((a, c) => a + c.count, 0);
     const ko = state.lang === "ko";
     el.innerHTML = `<span><b>${state.list.length}</b> ${ko ? "개 도시" : "cities"}</span><span><b>${n.toLocaleString(ko ? "ko-KR" : "en-US")}</b> ${ko ? "개 품목" : "items"}</span><span>${ko ? "기준" : "data"} ${updatedTxt()}</span>`;
+    // The one sentence every page owes the reader: what this is, and what it is not.
+    const disc = $("#homeDisc");
+    if (disc) disc.textContent = ko
+      ? "참고용 시세·현지 정보입니다. 공개 요금표와 현지 물가 자료를 교차한 범위이며, 현장 조건(거리·단위·시즌)에 따라 달라질 수 있습니다. 판정은 협상의 근거로 쓰세요."
+      : "Reference ranges and local notes, cross-checked from public tariffs and price data; they can differ on the ground (distance, unit, season). Use a verdict as a basis for asking, not as a rule.";
   }
   function renderHomeBase() {
     const el = $("#homeBaseLine"); if (!el) return;
@@ -1394,22 +1413,67 @@
             : `${L(cur[4])}${nxt && nxt !== cur ? ` · ${L(nxt[4])} ${nxt[0]}` : ""}`)
       : (ko ? "지금 현지인은?" : "What locals are doing");
     const tea = heroTeaser(meta, ko);
+    // One scene and three actions: the old card only described the hour, so there
+    // was nothing to press from the first screen except "open the city".
+    const cards = (data && data.cities && data.cities[slug]) || [];
+    const words = String(clock && nxt && nxt !== cur ? L(nxt[3]) : (cur ? L(cur[3]) : ""))
+      .split(/[·,/]/).map(x => x.trim()).filter(x => x.length > 1);
+    let ci = cards.findIndex(c => {
+      const hay = `${ko ? c.title.ko : c.title.en} ${ko ? c.body.ko : c.body.en}`;
+      return words.some(w => hay.includes(w));
+    });
+    if (ci < 0 && cards.length) ci = 0;
+    const card0 = cards[ci] || null;
+    const wantKey = card0 && card0.spot ? cards.indexOf(card0) : -1;
     box.hidden = false;
-    box.innerHTML = `<button type="button" class="now-card" data-now="${esc(slug)}">
+    box.innerHTML = `<div class="now-card scene">
         <span class="now-ph">${meta.im ? `<img src="${esc(meta.im)}" alt="" loading="lazy" decoding="async">` : ""}</span>
         <span class="now-tx">
-          <span class="now-k">${flagBadge(ISO2[meta.countrySlug] || meta.cur)} ${esc(L(meta.name))}${clock ? `<em>${esc(clock.hhmm)} · ${esc(clock.wd)}</em>` : ""}</span>
+          <span class="now-k">${flagBadge(ISO2[meta.countrySlug] || meta.cur)} ${esc(L(meta.name))}${clock ? `<em>${esc(clock.hhmm)} · ${esc(ko ? (WD_KO[clock.wd] || clock.wd) : clock.wd)}</em>` : ""}</span>
           <b class="now-s ${esc(st)}">${clock ? `${esc(ko ? lbl[0] : lbl[1])}` : esc(ko ? "하루 리듬" : "daily rhythm")}</b>
           <span class="now-l">${esc(line)}</span>
+          ${card0 ? `<span class="now-scene">💡 ${esc(ko ? card0.title.ko : card0.title.en)}</span>` : ""}
         </span>
-        <span class="now-go">${ko ? "열기" : "Open"}<svg><use href="#i-chev"/></svg></span>
-      </button>
+        <div class="now-acts">
+          <button type="button" class="now-act" data-now-act="spot">${ko ? "스팟" : "Spots"}</button>
+          <button type="button" class="now-act" data-now-act="judge">${ko ? "3초 판정" : "Check"}</button>
+          <button type="button" class="now-act" data-now-act="card">${ko ? "쇼카드" : "Card"}</button>
+        </div>
+      </div>
       ${tea ? `<button type="button" class="price-teaser" data-tea="${esc(tea.slug)}" data-item="${esc(tea.id)}">
         <span class="pt-q">${esc(tea.q)}</span><b class="pt-p">${esc(tea.price)}</b><svg><use href="#i-chev"/></svg>
-      </button>` : ""}`;
-    box.querySelectorAll("[data-now]").forEach(b => b.onclick = () => go("#/c/" + b.dataset.now));
+      </button>` : ""}
+      ${homeToolRow(meta, ko)}`;
+    bindHomeTools(meta);
+    box.querySelectorAll("[data-now-act]").forEach(b => b.onclick = async () => {
+      const what = b.dataset.nowAct;
+      if (what === "judge") return openQuickJudge(meta.slug);
+      if (what === "card") { let pk = state.packs[meta.slug] || null; if (!pk) { try { pk = await loadCity(meta.slug); } catch (e) { return; } } return openShowcards(pk, "order"); }
+      if (wantKey >= 0) {
+        try {
+          const spots = await loadSpots();
+          const s = ((spots.cities || {})[meta.slug] || { spots: [] }).spots.find(x => x.id === card0.spot);
+          if (s) { let pk = state.packs[meta.slug] || null; if (!pk) { try { pk = await loadCity(meta.slug); } catch (e) { } } return openSpotCard(meta, s, pk); }
+        } catch (e) { }
+      }
+      go("#/c/" + meta.slug);
+    });
     const t = box.querySelector("[data-tea]");
     if (t) t.onclick = () => openQuickJudge(t.dataset.tea, t.dataset.item);
+  }
+
+  /* ---------- the three travel tools, one row ---------- */
+  function homeToolRow(meta, ko) {
+    return `<div class="ht-row">
+      <button type="button" class="ht-card" id="htQuiz"><span class="ht-ico ht-q"><svg><use href="#i-star"/></svg></span><b>${ko ? "물가 감각 테스트" : "Price sense test"}</b><em>${ko ? "3문제 · 스포일러 없이 공유" : "3 questions, no spoilers"}</em></button>
+      <button type="button" class="ht-card" id="htReceipt"><span class="ht-ico ht-r"><svg><use href="#i-receipt"/></svg></span><b>${ko ? "오늘의 영수증" : "Today's receipt"}</b><em>${ko ? "결제 10초 · 카드 한 장" : "10 seconds, one card"}</em></button>
+      <button type="button" class="ht-card" id="htBrief"><span class="ht-ico ht-b"><svg><use href="#i-copy"/></svg></span><b>${ko ? "일행 브리핑" : "Partner briefing"}</b><em>${ko ? "정상가 3개 + 응급번호" : "3 prices + emergency"}</em></button>
+    </div>`;
+  }
+  function bindHomeTools(meta) {
+    const q = $("#htQuiz"); if (q) q.onclick = () => openPriceQuiz(meta.slug);
+    const r = $("#htReceipt"); if (r) r.onclick = () => openReceipt(meta.slug);
+    const b = $("#htBrief"); if (b) b.onclick = () => openTripBrief(meta.slug);
   }
 
   /* the culture rail, one screen further down so the picker stays in the first view */
@@ -1555,14 +1619,17 @@
       <section class="hub-areas" id="hubAreas" hidden></section>
       <section class="hub-local" id="hubLocal" hidden></section>
       <section class="hub-prices" id="hubPrices" hidden></section>
-      ${tripGet() ? `<section class="hub-brief" id="hubBrief" hidden></section>` : `<section class="hub-season" id="hubSeason"></section>`}
+      ${tripGet() ? `<section class="hub-brief" id="hubBrief" hidden></section>` : ""}
+      <section class="hub-season" id="hubSeason"></section>
       <div class="hub-lines">
+        <button class="hub-line-row" id="hubBriefShare"><span class="hl-ico"><svg><use href="#i-copy"/></svg></span><span>${ko ? "일행 브리핑 1장 — 정상가·응급번호 보내기" : "One card for the group — prices and emergency"}</span><svg><use href="#i-chev"/></svg></button>
         <button class="hub-line-row" id="hubCheck"><span class="hl-ico"><svg><use href="#i-bag"/></svg></span><span>${esc(chkTxt)}</span><svg><use href="#i-chev"/></svg></button>
         <button class="hub-line-row" id="hubComm"><span class="hl-ico"><svg><use href="#i-chat"/></svg></span><span>${ko ? `이 도시 이야기 보기 · ${postN}개` : `${postN} city posts`}</span><svg><use href="#i-chev"/></svg></button>
       </div>`;
     const hj = $("#hubJudge"); if (hj) hj.onclick = () => openQuickJudge(meta.slug);
     const hc = $("#hubCheck"); if (hc) hc.onclick = () => openChecklist(countrySlug);
     const hm = $("#hubComm"); if (hm) hm.onclick = () => openCommunity(meta.slug);
+    const hbs = $("#hubBriefShare"); if (hbs) hbs.onclick = () => openTripBrief(meta.slug);
     const hubEl = $(".hub");
     if (hubEl) hubEl.classList.toggle("has-brief", !!tripGet());
     paintHubSpots(meta);
@@ -1570,7 +1637,11 @@
     paintHubNow(meta);
     paintHubLocal(meta);
     paintHubPrices(meta);
-    if (tripGet()) paintBrief(meta); else paintSeason(meta);
+    if (tripGet()) paintBrief(meta);
+    // the dates panel sits above this month's card instead of replacing it: v11.6
+    // traded the 12월의 방콕 card (and its holidays) for the briefing the moment a
+    // date was entered, so the traveller lost information by asking for more.
+    paintSeason(meta);
     renderQuickBar();
   }
 
@@ -1645,31 +1716,49 @@
       const hay = `${ko ? c.title.ko : c.title.en} ${ko ? c.body.ko : c.body.en}`;
       return words.some(w => hay.includes(w));
     });
-    // No card talks about this part of the day: fall back to the city's first
-    // LocalVibe line and label it as a city note, not as advice for right now.
     const matched = idx >= 0;
     const c = matched ? cards[idx] : cards[0];
-    const tip = c ? (matched ? (ko ? c.tip.ko : c.tip.en) : (ko ? c.title.ko : c.title.en)) : "";
-    const selectedLabel = (ko2, m) => ko2 ? (m ? "지금 팁 · " : "현지 한마디 · ") : (m ? "now · " : "city note · ");
+    // One scene, one action. The tip itself stays down in LocalVibe so the same
+    // sentence is not printed twice on one screen (v11.6 printed it twice).
+    const scene = c ? (matched ? (ko ? c.title.ko : c.title.en) : (ko ? c.title.ko : c.title.en)) : "";
     box.hidden = false;
-    box.innerHTML = `<div class="hn-top"><span>${ko ? "지금 브리핑" : "Right now"}</span><b>${esc(clock.hhmm)}</b><em>${esc(wdTxt)}</em></div>
+    box.innerHTML = `<div class="hn-top"><span>${ko ? "지금 이 도시 한 장면" : "Right now, here"}</span><b>${esc(clock.hhmm)}</b><em>${esc(wdTxt)}</em></div>
       <p class="hn-line"><i class="hn-dot ${esc(st)}"></i>${esc(ko ? lbl[0] : lbl[1])}${nxt && nxt !== cur ? `<span>${ko ? "다음" : "next"} ${esc(nxt[0])} ${esc(L(nxt[3]))}</span>` : ""}</p>
-      ${tip ? `<button type="button" class="hn-tip" data-hnow="${matched ? idx : 0}"><span>💡</span><b><i>${selectedLabel(ko, matched)}</i>${esc(tip)}</b><svg><use href="#i-chev"/></svg></button>` : ""}`;
-    const btn = box.querySelector("[data-hnow]");
-    if (btn) btn.onclick = async () => {
-      const r = cards[+btn.dataset.hnow];
-      if (!r || !r.spot) return go("#/c/" + meta.slug + "/spots");
-      let spots;
-      try { spots = await loadSpots(); } catch (e) { return; }
-      const s = ((spots.cities || {})[meta.slug] || { spots: [] }).spots.find(x => x.id === r.spot);
-      if (!s) return go("#/c/" + meta.slug + "/spots");
-      let pack = state.packs[meta.slug] || null;
-      if (!pack) { try { pack = await loadCity(meta.slug); } catch (e) { } }
-      openSpotCard(meta, s, pack);
+      ${scene ? `<p class="hn-scene"><span>💡</span><b>${esc(matched ? (ko ? "지금 할 한 가지 · " : "one thing now · ") : (ko ? "이 도시 메모 · " : "city note · "))}${esc(scene)}</b></p>` : ""}
+      <div class="hn-acts">
+        <button type="button" class="hn-act" data-hnow-act="spot"><svg><use href="#i-pin"/></svg>${ko ? "스팟" : "Spots"}</button>
+        <button type="button" class="hn-act" data-hnow-act="judge"><svg><use href="#i-tag"/></svg>${ko ? "3초 판정" : "Check price"}</button>
+        <button type="button" class="hn-act" data-hnow-act="card"><svg><use href="#i-chat"/></svg>${ko ? "쇼카드" : "Show card"}</button>
+      </div>`;
+    const pickSpot = async () => {
+      if (c && c.spot) {
+        try {
+          const spots = await loadSpots();
+          const s = ((spots.cities || {})[meta.slug] || { spots: [] }).spots.find(x => x.id === c.spot);
+          if (s) {
+            let pack = state.packs[meta.slug] || null;
+            if (!pack) { try { pack = await loadCity(meta.slug); } catch (e) { } }
+            return openSpotCard(meta, s, pack);
+          }
+        } catch (e) { }
+      }
+      go("#/c/" + meta.slug + "/spots");
     };
+    box.querySelectorAll("[data-hnow-act]").forEach(b => b.onclick = async () => {
+      const what = b.dataset.hnowAct;
+      if (what === "spot") return pickSpot();
+      if (what === "judge") return openQuickJudge(meta.slug);
+      let pack = state.packs[meta.slug] || null;
+      if (!pack) { try { pack = await loadCity(meta.slug); } catch (e) { return; } }
+      openShowcards(pack, "order");
+    });
   }
 
   /* ---------- hub: the neighbourhoods, one line each ---------- */
+  // v11.6 left this undefined while "use strict" was on, so every neighbourhood
+  // card and its map button threw before go() ran. It now carries the area a
+  // visitor asked for into the spots map (chip on, list filtered).
+  let pendingSpotArea = null;
   const AREA_KIND_WORD = {
     sight: ["사원·유적", "sights"], market: ["시장", "market"], food: ["맛집", "food"],
     night: ["밤거리", "nightlife"], shop: ["쇼핑", "shops"], area: ["산책", "walks"],
@@ -1693,21 +1782,20 @@
       const lo = fees.length ? Math.min(...fees) : 0, hi = fees.length ? Math.max(...fees) : 0;
       const price = fees.length
         ? (lo === hi
-          ? (ko ? `입장 ${meta.sym}${shortNum(lo, meta.cur)}` : `entry ${meta.sym}${shortNum(lo, meta.cur)}`)
-          : (ko ? `입장 ${meta.sym}${shortNum(lo, meta.cur)}–${shortNum(hi, meta.cur)}` : `entry ${meta.sym}${shortNum(lo, meta.cur)}–${shortNum(hi, meta.cur)}`))
-        : (ko ? "무료로 걷기" : "free to walk");
+          ? (ko ? `${ss.length}곳 · 유료 ${fees.length} · ${meta.sym}${shortNum(lo, meta.cur)}` : `${ss.length} spots · ${fees.length} paid · ${meta.sym}${shortNum(lo, meta.cur)}`)
+          : (ko ? `${ss.length}곳 · 유료 ${fees.length} · ${meta.sym}${shortNum(lo, meta.cur)}+` : `${ss.length} spots · ${fees.length} paid · ${meta.sym}${shortNum(lo, meta.cur)}+`))
+        : (ko ? `${ss.length}곳 · 무료로 걷기` : `${ss.length} spots · free to walk`);
       return { a, n: ss.length, vibe, price };
     }).filter(x => x.n >= 2).sort((x, y) => y.n - x.n).slice(0, 6);
     if (!list.length) return;
     box.hidden = false;
     box.innerHTML = `<div class="hs-head"><h2>${ko ? "동네 한눈에" : "Neighbourhoods"}</h2><button type="button" class="hs-all" data-hsmap>${ko ? "지도" : "Map"}<svg><use href="#i-chev"/></svg></button></div>
       <div class="ha-grid">${list.map(x => `<button type="button" class="ha-card" data-area="${esc(x.a.id)}">
-        <b>${esc(L(x.a.n))}</b><span class="ha-v">${esc(x.vibe)}</span><em>${ko ? `스팟 ${x.n}곳` : `${x.n} spots`} · ${esc(x.price)}</em></button>`).join("")}</div>`;
+        <b>${esc(L(x.a.n))}</b><span class="ha-v">${esc(x.vibe)}</span><em>${esc(x.price)}</em></button>`).join("")}</div>`;
     const map = box.querySelector("[data-hsmap]");
     if (map) map.onclick = () => { pendingSpotArea = null; go("#/c/" + meta.slug + "/spots"); };
     box.querySelectorAll("[data-area]").forEach(b => b.onclick = () => {
-      pendingSpotArea = b.dataset.area;
-      go("#/c/" + meta.slug + "/spots");
+      go("#/c/" + meta.slug + "/hood/" + b.dataset.area);
     });
   }
 
@@ -1847,14 +1935,18 @@
   /* ---------- hub: the eight prices people ask about ---------- */
   const HUB_PRICE_WANT = [
     { re: /로컬 한 끼|현지 한 끼|한 끼 식사|local meal|one meal|street meal/i, ko: "한 끼 (범위)", en: "A meal (range)" },
-    { re: /아메리카노|카페 커피|커피|coffee|americano/i, ko: "커피", en: "Coffee" },
-    { re: /공항철도|공항 철도|공항급행|공항버스|공항 리무진|airport (rail|express|bus|limousine)/i, ko: "공항철도", en: "Airport rail" },
-    { re: /마사지|massage|스파|\bspa\b/i, ko: "마사지", en: "Massage" },
+    { re: /아메리카노|카페 커피|커피|coffee|americano/i, ko: "커피", en: "Coffee", not: /아이스크림|ice cream/i },
+    // "Airport transport", not "airport rail": Tokyo and Paris answer with a bus, and
+    // v11.6 printed a limousine bus under a rail label. A rail row still wins.
+    { re: /공항철도|공항 철도|공항급행|공항버스|공항 리무진|공항 MRT|airport (rail|express|bus|limousine|train)|RER B|Skyliner|모노레일|monorail/i, ko: "공항 교통", en: "Airport transfer", prefer: /철도|rail|RER|Skyliner|MRT|모노레일|monorail|train/i },
+    { re: /마사지|massage|스파(?!게티)|\bspa\b/i, ko: "마사지", en: "Massage" },
     { re: /유심|\bSIM\b/i, ko: "유심", en: "SIM card" },
-    { re: /맥주|\bbeer\b/i, ko: "맥주", en: "Beer" },
-    { re: /생수|bottled water|water, 1/i, ko: "생수", en: "Water" },
-    { re: /입장|ticket|입장료/i, ko: "입장료", en: "Entry" },
+    { re: /맥주|\bbeer\b/i, ko: "맥주", en: "Beer", not: /막대|barrel/i },
+    { re: /생수|bottled water|water, 1/i, ko: "생수", en: "Water", not: /(?:[2-9]|\d{2,})\s*(병|개입|개|팩|봉|캔)|pack|multipack|×/i },
+    { re: /입장|ticket|입장료/i, ko: "입장료", en: "Entry", prefer: /입장|entry|관광|박물관|museum|전망대|observatory|tower|탑|temple|사원|유적|ruins|투어|tour/i, not: /클럽|club|오페라|발레|opera|ballet|공연|show|concert|뮤지컬|musical|유흥|nightlife/i },
   ];
+  // a 12-bottle pack is not the price of a bottle; a club entry is not an entry ticket
+  const MULTIPACK_RE = /(?:[2-9]|\d{2,})\s*(병|개입|병입|팩|봉지|캔|세트)|\d+\s*[×x]\s*\d|multipack|pack of|six-pack/i;
   async function paintHubPrices(meta) {
     const box = $("#hubPrices");
     if (!box) return;
@@ -1862,13 +1954,13 @@
     let pack;
     try { pack = await loadCity(meta.slug); } catch (e) { return; }
     if (!box.isConnected || state.city !== meta.slug) return;
-    const items = (pack.items || []).filter(i => i.f && i.f[0] > 0 && !/[×x]\s*\d|\d+\s?개입|multipack|pack of/i.test(`${i.n[0]} ${i.n[1] || ""}`));
+    const items = (pack.items || []).filter(i => i.f && i.f[0] > 0 && !MULTIPACK_RE.test(`${i.n[0]} ${i.n[1] || ""}`));
     const picked = [];
     const used = new Set();
     HUB_PRICE_WANT.forEach(w => {
-      const hit = items
-        .filter(i => (w.re.test(i.n[0]) || w.re.test(i.n[1] || "")) && L(i.n).length <= 24)
-        .sort((a, b) => (b.top === 1) - (a.top === 1) || L(a.n).length - L(b.n).length)[0];
+      const pool = items.filter(i => (w.re.test(i.n[0]) || w.re.test(i.n[1] || "")) && L(i.n).length <= 24 && !(w.not && w.not.test(`${i.n[0]} ${i.n[1] || ""}`)));
+      const hit = (w.prefer ? pool.filter(i => w.prefer.test(`${i.n[0]} ${i.n[1] || ""}`)).sort((a, b) => (b.top === 1) - (a.top === 1) || L(a.n).length - L(b.n).length)[0] : null)
+        || pool.sort((a, b) => (b.top === 1) - (a.top === 1) || L(a.n).length - L(b.n).length)[0];
       if (hit && !used.has(hit.id)) { used.add(hit.id); picked.push({ w, it: hit }); }
     });
     if (!picked.length) return;
@@ -2144,7 +2236,39 @@
       <figcaption class="vz-cap">${ko ? "오른쪽, 현지 통화를 누르세요. 내 통화로 고르면 카드사 환전 마진 3~5%가 붙고, ATM 출금 화면에서도 같은 선택이 나옵니다." : "Take the right-hand, local currency. Choosing your home currency adds a 3–5% card-issuer margin, and the ATM asks the same question."}</figcaption>
     </figure>`;
   }
-  // Meter or app: the same 5 km, two prices, and the one line to say at the door.
+  // Meter or app: the same 5 km, two prices, and what is actually true in this city.
+  // v11.6 printed "get out if it stays off" in Paris and Tokyo, where a cab meters
+  // by law — the one line a local would laugh at. The note is per country now.
+  const TAXI_NOTE = {
+    thailand: [["미터 켜 주세요 — 안 켜면 타지 않습니다", "앱 값만 — 취소 후 요금 요구는 거절"], ["Meter on before you move — don't ride if it stays off", "the app fare only"], "meter"],
+    vietnam: [["미터 켜 주세요 — 안 켜면 타지 않습니다", "앱 값만 — 취소 후 요금 요구는 거절"], ["Meter on before you move", "the app fare only"], "meter"],
+    egypt: [["미터 켜 주세요 — 안 켜면 타지 않습니다", "우버·케림이 더싸고 정찰"], ["Meter on, or take Uber or Careem", "Uber/Careem price up front"], "meter"],
+    indonesia: [["미터 켜 주세요 — 안 켜면 타지 않습니다", "앱 값만 — 취소 후 요금 요구는 거절"], ["Meter on before you move", "the app fare only"], "meter"],
+    turkiye: [["미터 켜 주세요 — 안 켜면 타지 않습니다", "앱 값만 — 출발 전 고정가 확인"], ["Meter on before you move", "check the app price first"], "meter"],
+    morocco: [["미터 켜 주세요 — 안 켜면 타지 않습니다", "앱이 없으면 출발 전 값 합의"], ["Meter on, or agree the fare first", "agree before you move"], "meter"],
+    japan: [["미터는 법으로 자동 — 팁 없음", "앱 값만 — 취소 후 요금 요구는 거절"], ["Cabs meter by law; no tipping", "the app fare only"], "law"],
+    france: [["시내는 미터, 공항은 정액(CDG→우안 €56·좌안 €65)", "앱 값만 — 출발 전 고정가"], ["Metred in town; CDG is a flat fare", "fixed app price before pickup"], "flat"],
+    spain: [["시내는 미터, 공항은 정액·추가요금 확인", "앱 값만 — 출발 전 고정가"], ["Metred in town; check airport supplements", "fixed app price"], "flat"],
+    italy: [["시내는 미터, 공항은 정액 확인", "앱 값만 — 출발 전 고정가"], ["Metred in town; airport rates are fixed", "fixed app price"], "flat"],
+    portugal: [["시내는 미터, 공항은 정액 확인", "앱 값만 — 출발 전 고정가"], ["Metred in town; airport rates are fixed", "fixed app price"], "flat"],
+    singapore: [["미터 의무 — 피크 25%·심야 50% 할증", "앱 값만 — 서차지 포함 여부 확인"], ["Meter by law; +25% peak, +50% late", "check the surcharge shown"], "law"],
+    "united-kingdom": [["블랙캡은 미터 — 팁 10~15%", "앱 값만 — 서차지 포함 여부 확인"], ["Black cabs meter; tip 10–15%", "check what the app includes"], "law"],
+    "united-states": [["미터 + 팁 15~20%", "앱 값만 — 팁은 앱에서"], ["Meter plus a 15–20% tip", "tip inside the app"], "law"],
+    "south-korea": [["미터 자동 — 심야 할증 20~40%", "앱 값만 — 취소 후 요금 요구는 거절"], ["Meter by law; 20–40% late-night surcharge", "the app fare only"], "law"],
+    netherlands: [["미터 자동 — 공항은 정액", "앱 값만 — 출발 전 고정가"], ["Metred; the airport fare is fixed", "fixed app price"], "law"],
+    czechia: [["미터 자동 — 공항은 정액 확인", "앱 값만 — 출발 전 고정가"], ["Metred; check the airport rate", "fixed app price"], "law"],
+    hungary: [["미터 자동 — 공항은 정액 확인", "앱 값만 — 출발 전 고정가"], ["Metred; check the airport rate", "fixed app price"], "law"],
+    taiwan: [["미터 자동 — 앱 값만 믿지 말고 미터 확인", "앱 값만 — 출발 전 고정가"], ["Meter runs by law", "fixed app price"], "law"],
+    uae: [["미터 자동 — 살릭·우버가 정찰", "앱 값만 — 출발 전 고정가"], ["Metred; Careem and Uber price up front", "fixed app price"], "law"],
+    india: [["미터 또는 앱 값 — 출발 전 확인", "앱 값만 — 취소 후 요금 요구는 거절"], ["Meter or app price, agreed first", "the app fare only"], "meter"],
+    mexico: [["미터 또는 출발 전 합의 — 공항은 정액", "앱 값만 — 출발 전 고정가"], ["Meter or agree first; airport is fixed", "fixed app price"], "meter"],
+  };
+  function taxiNoteFor(countrySlug, ko) {
+    const row = TAXI_NOTE[countrySlug];
+    if (row) return ko ? row[0] : row[1];
+    return ko ? ["미터가 켜져 있는지 보고 타세요", "앱 값만 — 출발 전 고정가 확인"]
+      : ["Check the meter is on before you ride", "check the app price before pickup"];
+  }
   function taxiVizHTML(pack, ko) {
     const items = (pack && pack.items) || [];
     const hit = (re) => items.find(i => re.test(i.n[0] || "") || re.test(i.n[1] || ""));
@@ -2155,6 +2279,7 @@
     const ride = apps ? L(apps).split(",").map(s => s.trim()).find(s => /grab|uber|bolt|gojek|didi|ola|kakao|yandex|indrive|maxim|^go$|xanh|cabify|line man/i.test(s)) : "";
     const meterP = meter ? range(meter, pack) : (ko ? "미터 요금" : "on the meter");
     const appP = app ? range(app, pack) : (ko ? "앱에 찍힌 값" : "the app fare");
+    const note = taxiNoteFor(pack && pack.countrySlug, ko);
     return `<figure class="viz viz-taxi">
       <div class="vz-pair">
         <div class="vz-side meter">
@@ -2162,7 +2287,7 @@
           <b>${ko ? "미터 택시" : "Metered taxi"}</b>
           <em>${ko ? "미터기 ON" : "meter on"}</em>
           <strong>${esc(meterP)}</strong>
-          <span class="vz-note">${ko ? "\"미터 켜주세요\" — 안 켜면 내립니다" : "\"Meter, please\" — get out if it stays off"}</span>
+          <span class="vz-note">${esc(note[0])}</span>
         </div>
         <span class="vz-vs" aria-hidden="true">${ko ? "vs" : "vs"}</span>
         <div class="vz-side app">
@@ -2170,7 +2295,7 @@
           <b>${ko ? (ride ? ride + " 같은 앱" : "정찰 앱") : (ride || "ride-hail")}</b>
           <em>${ko ? "출발 전 고정가" : "fixed before pickup"}</em>
           <strong>${esc(appP)}</strong>
-          <span class="vz-note">${ko ? "앱 값만 — 취소 후 현금 요구는 거절" : "the app fare only — refuse a cash ask after cancelling"}</span>
+          <span class="vz-note">${esc(note[1])}</span>
         </div>
       </div>
       <figcaption class="vz-cap">${ko ? "5km 같은 거리, 두 가지 값. 줄이 길면 앱, 차가 보이면 미터기를 먼저 확인하세요." : "Same 5 km, two prices. A long queue favours the app; a waiting cab needs the meter first."}</figcaption>
@@ -2812,13 +2937,65 @@
     hi: (d, n) => `${n} ${d} 차히에`,
     ar: (d, n) => `우리드 ${n} ${d}, 로 삼핫`,
   };
-  const ORDER_EXTRA_LABEL = {
-    coriander: ["고수 빼기", "No coriander"],
-    peanut: ["땅콩 빼기", "No peanuts"],
-    sweet: ["덜 달게", "Less sweet"],
-    ice: ["얼음 빼기", "Less ice"],
-    takeaway: ["포장", "Takeaway"],
+  /* Every order option the spot data carries, in one table: the Korean label, the
+     English label, which dish kinds may offer it, and whether it belongs to the
+     spice row instead of the option row. v11.6 hard-coded five ids and fell back
+     to a country dictionary, so a chicken rice showed "no ice" and the spot's own
+     "sauce on the side" never appeared. */
+  const ORDER_OPT_META = {
+    mild: { ko: "안 맵게", en: "Not spicy", kinds: ["rice", "noodle", "food"], spice: 1 },
+    mid: { ko: "보통 맵기", en: "Regular", kinds: ["rice", "noodle", "food"], spice: 1 },
+    hot: { ko: "맵게", en: "Spicy", kinds: ["rice", "noodle", "food"], spice: 1 },
+    coriander: { ko: "고수 빼기", en: "No coriander", kinds: ["rice", "noodle", "food"] },
+    peanut: { ko: "땅콩 빼기", en: "No peanuts", kinds: ["rice", "noodle", "food"] },
+    sauce: { ko: "소스 따로", en: "Sauce on the side", kinds: ["rice", "noodle", "food", "drink"] },
+    "less-salt": { ko: "덜 짜게", en: "Less salt", kinds: ["rice", "noodle", "food"] },
+    salt: { ko: "짜게", en: "Extra salt", kinds: ["rice", "noodle", "food"] },
+    "rice-less": { ko: "밥 적게", en: "Less rice", kinds: ["rice"] },
+    "rice-more": { ko: "밥 추가", en: "More rice", kinds: ["rice"] },
+    "noodle-less": { ko: "면 적게", en: "Less noodles", kinds: ["noodle"] },
+    "noodle-more": { ko: "면 곱빼기", en: "Extra noodles", kinds: ["noodle"] },
+    "add-cheese": { ko: "치즈 추가", en: "Add cheese", kinds: ["rice", "noodle", "food"] },
+    "no-sprout": { ko: "숙주 빼기", en: "No bean sprouts", kinds: ["noodle", "food"] },
+    "no-onion": { ko: "양파 빼기", en: "No onion", kinds: ["rice", "noodle", "food"] },
+    ice: { ko: "얼음 없이", en: "No ice", kinds: ["drink", "dessert"] },
+    "less-ice": { ko: "얼음 적게", en: "Less ice", kinds: ["drink", "dessert"] },
+    sweet: { ko: "덜 달게", en: "Less sweet", kinds: ["drink", "dessert"] },
+    water: { ko: "물 주세요", en: "Water", kinds: ["rice", "noodle", "food", "drink"] },
+    "tap-water": { ko: "수돗물 주세요", en: "Tap water", kinds: ["rice", "noodle", "food", "drink"] },
+    "check-cover": { ko: "자릿세 확인", en: "Ask about a seat charge", kinds: ["rice", "noodle", "food", "drink"] },
+    "less-cooked": { ko: "덜 익혀", en: "Less cooked", kinds: ["food", "rice"] },
+    takeaway: { ko: "포장", en: "Takeaway", kinds: ["rice", "noodle", "food", "drink", "dessert"] },
+    cup: { ko: "종이컵", en: "A cup", kinds: ["drink"] },
+    straw: { ko: "빨대", en: "A straw", kinds: ["drink"] },
   };
+  // What a dish kind offers when the spot carries no option list of its own.
+  const KIND_DEFAULT_OPTS = {
+    rice: ["mild", "sauce", "less-salt", "takeaway"],
+    noodle: ["mild", "coriander", "noodle-less", "takeaway"],
+    food: ["mild", "sauce", "takeaway"],
+    drink: ["ice", "less-ice", "sweet", "takeaway"],
+    dessert: ["sweet", "takeaway"],
+  };
+  const KIND_WORD = {
+    rice: ["밥·덮밥", "rice dish"], noodle: ["면", "noodles"], food: ["음식", "dish"],
+    drink: ["음료·카페", "drink"], dessert: ["디저트", "dessert"],
+  };
+  const optMeta = (id) => ORDER_OPT_META[id] || { ko: id, en: id, kinds: ["rice", "noodle", "food", "drink", "dessert"] };
+  const optLabel = (id, ko) => { const m = optMeta(id); return ko ? m.ko : m.en; };
+  const NOODLE_KIND_RE = /면|noodle|라멘|ramen|국수|쌀국수|pho|포\b|파스타|pasta|스파게티|우동|udon|소바|soba|락사|laksa|미고렝|mie|반미|banh mi/i;
+  const RICE_KIND_RE = /라이스|rice|밥|볶음밥|fried rice|덮밥|카오팟|nasi|비리야니|biryani|카레|curry|스시|sushi|초밥|김밥|kimbap|onigiri|오니기리|리조또|risotto|donburi/i;
+  const DRINK_KIND_RE = /커피|coffee|카페|라떼|latte|차\b|tea|음료|주스|juice|스무디|smoothie|맥주|beer|콜라|cola|아이스티|iced tea|밀크티|milk tea/i;
+  const DESSERT_KIND_RE = /디저트|dessert|케이크|cake|아이스크림|ice cream|빙수|젤라토|gelato|푸딩|pudding|타르트|tart/i;
+  function dishKind(meta, s, dishName) {
+    if (s && s.okind) return s.okind;
+    const txt = String(dishName || "");
+    if (NOODLE_KIND_RE.test(txt)) return "noodle";
+    if (RICE_KIND_RE.test(txt)) return "rice";
+    if (DESSERT_KIND_RE.test(txt)) return "dessert";
+    if (DRINK_KIND_RE.test(txt)) return "drink";
+    return "food";
+  }
   const orderLang = (meta) => ORDER_LANG_BY_COUNTRY[(meta && meta.countrySlug) || ""] || "";
   function itemDishPrice(pack, key) {
     if (!pack || !pack.items || !key) return null;
@@ -2841,6 +3018,7 @@
           local,
           rom: d.rom || "",
           price: Array.isArray(d.price) ? d.price.map(Number) : (isFinite(d.price) ? [+d.price, +d.price] : null),
+          kind: dishKind(meta, s, `${local} ${L(d.n) || ""} ${d.n ? d.n[1] || "" : ""}`),
         };
       }).filter(d => d.local);
       if (out.length) return out;
@@ -2853,35 +3031,56 @@
         local: d.local,
         rom: d.rom,
         price: itemDishPrice(pack, d.key),
+        kind: dishKind(meta, s, `${d.local} ${d.ko} ${d.en}`),
       }));
     }
     const local = (s.orig && (s.orig[1] || s.orig[0])) || (s.n && s.n[1]) || L(s.n);
-    return [{ id: "self", name: L(s.n), local, rom: "", price: s.price && s.price.length ? s.price.map(Number) : null }];
+    return [{ id: "self", name: L(s.n), local, rom: "", price: s.price && s.price.length ? s.price.map(Number) : null, kind: dishKind(meta, s, `${local} ${L(s.n)}`) }];
+  }
+  const OPT_ALIAS = {
+    "x-sauce": "sauce", "x-salt": "less-salt", "x-rice-less": "rice-less", "x-cheese": "add-cheese",
+    "x-hot": "hot", "x-mid": "mid", "x-water": "water", "x-tap": "tap-water",
+    "x-cover": "check-cover", "x-cook": "less-cooked", "x-rice": "rice-more",
+  };
+  const optIdOf = (raw) => OPT_ALIAS[raw] || raw || "";
+  const OPT_MATCH = {
+    mild: /안 ?맵게|덜 맵게|맵지 않|not spicy|less spicy|no spice|pas épicé|辛さ控えめ|不辣|微辣/i,
+    hot: /^맵게|매운|extra spicy|spicy|辛め|大辣/i,
+    coriander: /고수|coriander|cilantro|pak ?chi|香菜/i,
+    peanut: /땅콩|peanut|groundnut|kacang/i,
+    ice: /얼음|ice|glaçon|氷|冰/i,
+    sweet: /달게|달지|당도|sweet|sucre|甘さ|糖/i,
+    takeaway: /포장|테이크아웃|takeaway|take away|to go|emport|持ち帰り|打包|bungkus|mang về/i,
+    water: /물|water|agua|eau|水|مياه|mayya/i,
+    sauce: /소스|sauce|salsa|ซอส|ソース|sos/i,
+    "less-salt": /덜 짜|짜지|less salt|not salty|no salt|کم ملح/i,
+  };
+  /* One option, said the way this spot's own data says it. A spot option wins,
+     then this country's reviewed sentence, then the language table. Nothing is
+     invented: if none of the three has the words, the chip is not offered. */
+  function spotOption(meta, s, id) {
+    const raw = s && s.order_options;
+    if (Array.isArray(raw)) {
+      const hit = raw.find(o => o && optIdOf(o.id || o.k || "") === id);
+      if (hit && (hit.local || hit.loc)) return [hit.local || hit.loc, hit.rom || "", hit.kr || "", hit.ko || optMeta(id).ko, hit.n && hit.n[1]];
+    } else if (raw && typeof raw === "object") {
+      const v = raw[id];
+      if (Array.isArray(v)) return [v[0], v[1] || "", "", optMeta(id).ko];
+      if (typeof v === "string") return [v, "", "", optMeta(id).ko];
+    }
+    return null;
   }
   function optionPhrase(meta, s, id) {
-    const raw = s.order_options;
-    if (Array.isArray(raw)) {
-      const hit = raw.find(o => o && (o.id === id || o.k === id));
-      if (hit && (hit.local || hit.loc)) return [hit.local || hit.loc, hit.rom || ""];
-    } else if (raw && typeof raw === "object" && raw[id]) {
-      const v = raw[id];
-      if (Array.isArray(v)) return [v[0], v[1] || ""];
-      if (typeof v === "string") return [v, ""];
-    }
+    const own = spotOption(meta, s, id);
+    if (own && own[0]) return own;
+    const m = optMeta(id);
     const rows = (M.order || {})[meta.countrySlug] || [];
-    const want = {
-      mild: ["안 맵게", "덜 맵게 해 주세요"],
-      coriander: ["고수 빼고"],
-      ice: ["얼음 빼고", "얼음 빼 주세요"],
-      takeaway: ["포장 되나요?", "남은 음식 포장해 주세요"],
-    }[id];
-    if (want) {
-      const row = rows.find(r => want.includes(r.ko));
-      if (row && row.loc) return [row.loc, row.rom || row.kr || ""];
-    }
+    const re = OPT_MATCH[id];
+    const row = re ? rows.find(r => re.test(r.ko || "") || re.test(r.en || "")) : null;
+    if (row && row.loc) return [row.loc, row.rom || "", row.kr || "", m.ko, row.en];
     const lang = orderLang(meta);
     const t2 = ORDER_OPTS[lang] && ORDER_OPTS[lang][id];
-    return t2 ? [t2[0], t2[1]] : null;
+    return t2 ? [t2[0], t2[1], "", m.ko, m.en] : null;
   }
   function googleOf(s) {
     const g = s.google || (s.g && typeof s.g === "object" ? s.g : null);
@@ -2891,11 +3090,58 @@
     if (isFinite(s.rating)) return { rating: +s.rating, reviews: isFinite(s.reviews) ? +s.reviews : null, url: s.gurl || null };
     return null;
   }
+  /* The dish kind decides what may be asked for: a chicken rice gets "less salt /
+     sauce on the side / takeaway", an iced tea gets "less ice / less sweet". The
+     list comes from the spot's own options, narrowed to that kind; only when the
+     spot carries none does the kind's default set fill in. */
+  const DRINK_ONLY_OPTS = new Set(["ice", "less-ice", "sweet", "cup", "straw"]);
+  const SAVORY_OPTS = new Set(["mild", "hot", "mid", "coriander", "peanut", "less-salt", "salt", "sauce", "rice-less", "rice-more", "noodle-less", "noodle-more", "add-cheese", "no-sprout", "no-onion", "less-cooked"]);
+  function kindAllows(id, kind) {
+    const drinkish = kind === "drink" || kind === "dessert";
+    return drinkish ? !SAVORY_OPTS.has(id) : !DRINK_ONLY_OPTS.has(id);
+  }
+  function dishOptIds(meta, s, kind) {
+    const raw = Array.isArray(s && s.order_options) ? s.order_options : [];
+    const own = [];
+    raw.forEach(o => {
+      const id = optIdOf((o && (o.id || o.k)) || "");
+      if (!id || !ORDER_OPT_META[id] || ORDER_OPT_META[id].spice) return;
+      if (!kindAllows(id, kind)) return;
+      if (!own.includes(id)) own.push(id);
+    });
+    const base = own.length ? own : (KIND_DEFAULT_OPTS[kind] || KIND_DEFAULT_OPTS.food).slice();
+    return base.filter(id => !!optionPhrase(meta, s, id));
+  }
+  function spiceIds(meta, s, kind) {
+    if (!["rice", "noodle", "food"].includes(kind)) return [];
+    const raw = Array.isArray(s && s.order_options) ? s.order_options : [];
+    const own = [];
+    raw.forEach(o => {
+      const id = optIdOf((o && (o.id || o.k)) || "");
+      const m = ORDER_OPT_META[id];
+      if (m && m.spice && !own.includes(id)) own.push(id);
+    });
+    // The default mild/hot pair only where spicy food is a real choice: a bakery in
+    // Paris has no spicy version, and a country row must not invent one.
+    const base = own.length ? own : (SPICY_COUNTRIES.has(meta.countrySlug) ? ["mild", "hot"] : []);
+    return base.filter(id => !!optionPhrase(meta, s, id));
+  }
+  function optChipsHTML(meta, s, kind, ko) {
+    const ids = dishOptIds(meta, s, kind);
+    if (!ids.length) return "";
+    const head = ids.slice(0, 4), rest = ids.slice(4);
+    return `<p class="ob-lab">${ko ? "옵션" : "Options"}<em>${esc((KIND_WORD[kind] || KIND_WORD.food)[ko ? 0 : 1])}</em></p>
+      <div class="chips ob-extras">${head.map(id => `<button type="button" class="chip" data-extra="${esc(id)}">${esc(optLabel(id, ko))}</button>`).join("")}
+      ${rest.length ? `<button type="button" class="chip chip-more" data-omore="1">${ko ? `더보기 +${rest.length}` : `More +${rest.length}`}</button>` : ""}</div>
+      ${rest.length ? `<div class="chips ob-extras ob-extras-more" hidden>${rest.map(id => `<button type="button" class="chip" data-extra="${esc(id)}">${esc(optLabel(id, ko))}</button>`).join("")}</div>` : ""}`;
+  }
   function orderBuilderHTML(meta, s, menu, ko) {
     if (!menu.length) return "";
     const has = (id) => !!optionPhrase(meta, s, id);
     const priceTxt = (d) => d.price ? (ko ? "1인 " : "") + meta.sym + shortNum(d.price[0], meta.cur) + (d.price[1] !== d.price[0] ? "–" + shortNum(d.price[1], meta.cur) : "") + (ko ? "" : " / person") : "";
-    const extras = ["coriander", "peanut", "sweet", "ice", "takeaway"].filter(has);
+    const kind0 = menu[0].kind || "food";
+    const spices = spiceIds(meta, s, kind0);
+    const isDrink = kind0 === "drink";
     return `<section class="ord-build" id="ordBuild">
       <div class="ob-head"><h3>${ko ? "주문 만들기" : "Build the order"}</h3><span>${ko ? "골라서 화면으로 보여주세요" : "Pick, then show"}</span></div>
       <p class="ob-lab">${ko ? "메뉴" : "Dish"}</p>
@@ -2903,20 +3149,19 @@
         <b>${esc(d.name)}</b><em>${esc(d.local)}</em>${priceTxt(d) ? `<i>${esc(priceTxt(d))}</i>` : ""}</button>`).join("")}</div>
       <div class="ob-two">
         <div>
-          <p class="ob-lab">${ko ? "인분" : "Portions"}</p>
-          <div class="chips ob-qty">${[1, 2, 3, 4].map(n => `<button type="button" class="chip${n === 1 ? " on" : ""}" data-qty="${n}">${n}${n === 4 ? "+" : ""}${ko ? "인분" : ""}</button>`).join("")}</div>
+          <p class="ob-lab">${isDrink ? (ko ? "수량" : "How many") : (ko ? "인분" : "Portions")}</p>
+          <div class="chips ob-qty">${[1, 2, 3, 4].map(n => `<button type="button" class="chip${n === 1 ? " on" : ""}" data-qty="${n}">${n}${n === 4 ? "+" : ""}${ko ? (isDrink ? "잔" : "인분") : ""}</button>`).join("")}</div>
         </div>
-        <div>
+        ${spices.length ? `<div>
           <p class="ob-lab">${ko ? "맵기" : "Spice"}</p>
           <div class="chips ob-spice">
-            ${has("mild") ? `<button type="button" class="chip" data-spice="mild">${ko ? "안 맵게" : "Mild"}</button>` : ""}
+            ${spices.includes("mild") ? `<button type="button" class="chip" data-spice="mild">${ko ? "안 맵게" : "Mild"}</button>` : ""}
             <button type="button" class="chip on" data-spice="medium">${ko ? "보통" : "Regular"}</button>
-            ${has("hot") ? `<button type="button" class="chip" data-spice="hot">${ko ? "맵게" : "Spicy"}</button>` : ""}
+            ${spices.includes("hot") ? `<button type="button" class="chip" data-spice="hot">${ko ? "맵게" : "Spicy"}</button>` : ""}
           </div>
-        </div>
+        </div>` : ""}
       </div>
-      ${extras.length ? `<p class="ob-lab">${ko ? "옵션" : "Options"}</p>
-      <div class="chips ob-extras">${extras.map(id => `<button type="button" class="chip" data-extra="${id}">${ko ? ORDER_EXTRA_LABEL[id][0] : ORDER_EXTRA_LABEL[id][1]}</button>`).join("")}</div>` : ""}
+      <div id="obOpts">${optChipsHTML(meta, s, kind0, ko)}</div>
       <button type="button" class="btn-primary ob-go" id="ordGo">${ko ? "주문 쇼카드 보기" : "Show the order card"}</button>
     </section>`;
   }
@@ -2924,20 +3169,40 @@
     const ob = $("#ordBuild");
     if (!ob) return;
     const st = { dish: 0, qty: 1, spice: "medium", extras: new Set() };
+    const ko = state.lang === "ko";
+    const kind = () => (menu[st.dish] || menu[0] || {}).kind || "food";
     const sync = () => {
       ob.querySelectorAll("[data-dish]").forEach(b => b.classList.toggle("on", +b.dataset.dish === st.dish));
       ob.querySelectorAll("[data-qty]").forEach(b => b.classList.toggle("on", +b.dataset.qty === st.qty));
       ob.querySelectorAll("[data-spice]").forEach(b => b.classList.toggle("on", b.dataset.spice === st.spice));
       ob.querySelectorAll("[data-extra]").forEach(b => b.classList.toggle("on", st.extras.has(b.dataset.extra)));
     };
-    ob.querySelectorAll("[data-dish]").forEach(b => b.onclick = () => { st.dish = +b.dataset.dish; sync(); });
+    const bindOpts = () => {
+      ob.querySelectorAll("[data-extra]").forEach(b => b.onclick = () => {
+        const id = b.dataset.extra;
+        if (st.extras.has(id)) st.extras.delete(id); else st.extras.add(id);
+        sync();
+      });
+      ob.querySelectorAll("[data-omore]").forEach(b => b.onclick = () => {
+        const more = ob.querySelector(".ob-extras-more");
+        if (!more) return;
+        more.hidden = false;
+        b.hidden = true;
+      });
+    };
+    // a drink after a rice dish swaps the whole option row: the kind travels
+    // with the dish, not with the shop
+    const paintOpts = () => {
+      const box = $("#obOpts"); if (!box) return;
+      const allowed = dishOptIds(meta, s, kind());
+      for (const id of Array.from(st.extras)) if (!allowed.includes(id)) st.extras.delete(id);
+      box.innerHTML = optChipsHTML(meta, s, kind(), ko);
+      bindOpts(); sync();
+    };
+    ob.querySelectorAll("[data-dish]").forEach(b => b.onclick = () => { st.dish = +b.dataset.dish; st.spice = "medium"; paintOpts(); });
     ob.querySelectorAll("[data-qty]").forEach(b => b.onclick = () => { st.qty = +b.dataset.qty; sync(); });
     ob.querySelectorAll("[data-spice]").forEach(b => b.onclick = () => { st.spice = b.dataset.spice; sync(); });
-    ob.querySelectorAll("[data-extra]").forEach(b => b.onclick = () => {
-      const id = b.dataset.extra;
-      if (st.extras.has(id)) st.extras.delete(id); else st.extras.add(id);
-      sync();
-    });
+    bindOpts();
     const go = $("#ordGo");
     if (go) go.onclick = () => openOrderCard(meta, s, menu, st, pack);
   }
@@ -2949,16 +3214,19 @@
     const qtyFn = ORDER_QTY[lang] || ((dish, n) => `${n} × ${dish}`);
     const main = qtyFn(d.local, st.qty);
     const lines = [];
-    if (st.spice === "mild") { const p = optionPhrase(meta, s, "mild"); if (p) lines.push(p); }
-    if (st.spice === "hot") { const p = optionPhrase(meta, s, "hot"); if (p) lines.push(p); }
-    const koBits = [`${d.name} ${st.qty}${ko ? "인분" : ""}`];
-    if (st.spice === "mild") koBits.push(ko ? "안 맵게" : "mild");
-    if (st.spice === "hot") koBits.push(ko ? "맵게" : "spicy");
-    ["coriander", "peanut", "sweet", "ice", "takeaway"].forEach(id => {
+    const say = [], read = [];
+    if (st.spice === "mild") { const p = optionPhrase(meta, s, "mild"); if (p) { lines.push(p); say.push(p[3] || (ko ? "안 맵게" : "mild")); read.push(p[2] || p[1] || ""); } }
+    if (st.spice === "hot") { const p = optionPhrase(meta, s, "hot"); if (p) { lines.push(p); say.push(p[3] || (ko ? "맵게" : "spicy")); read.push(p[2] || p[1] || ""); } }
+    const allowed = dishOptIds(meta, s, d.kind || "food");
+    allowed.forEach(id => {
       if (!st.extras.has(id)) return;
       const p = optionPhrase(meta, s, id);
-      if (p) { lines.push(p); koBits.push(ko ? ORDER_EXTRA_LABEL[id][0] : ORDER_EXTRA_LABEL[id][1]); }
+      if (!p) return;
+      lines.push(p);
+      say.push(optLabel(id, ko));
+      read.push(p[2] || p[1] || "");
     });
+    const koBits = [`${d.name} ${st.qty}${ko ? (d.kind === "drink" ? "잔" : "인분") : ""}`].concat(say);
     const roms = [d.rom, ...lines.map(l => l[1])].filter(Boolean).join(" · ");
     let priceTxt = "";
     if (d.price) {
@@ -2967,11 +3235,12 @@
       const est = `${st.qty}${ko ? "인분" : ""} ${ko ? "약" : "≈"} ${meta.sym}${shortNum(lo, meta.cur)}${hi !== lo ? "–" + shortNum(hi, meta.cur) : ""}`;
       priceTxt = st.qty === 1 ? one : `${one} · ${est}`;
     }
+    const readTxt = ko ? ((ORDER_QTY_KR[lang] || ((x, n) => `${x} ${n}인분`))((d.kr || d.ko || d.name || ""), st.qty) + (read.filter(Boolean).length ? " · " + read.filter(Boolean).join(" · ") : "")) : "";
     $("#showInner").innerHTML = `<div class="ord-card">
       <div class="ord-lang">${esc(L(meta.name))} · ${esc(ko ? "주문" : "Order")}</div>
       <div class="ord-main">${esc(main)}</div>
       ${lines.length ? `<div class="ord-lines">${lines.map(l => `<span>${esc(l[0])}</span>`).join("")}</div>` : ""}
-      ${ko ? `<div class="ord-read"><span>${esc(ko ? "한국어 발음" : "Read aloud")}</span><b>${esc(((ORDER_QTY_KR[lang] || ((x, n) => `${x} ${n}인분`))((d.kr || d.ko || d.name || ""), st.qty)) + (koBits.length > 1 ? " · " + koBits.slice(1).join(" · ") : ""))}</b></div>` : ""}
+      ${ko && readTxt ? `<div class="ord-read"><span>${esc("한국어 발음")}</span><b>${esc(readTxt)}</b></div>` : ""}
       ${roms ? `<div class="ord-rom">${esc(roms)}</div>` : ""}
       ${ko ? "" : `<div class="ord-ko">${esc(koBits.join(" · "))}</div>`}
       ${priceTxt ? `<div class="ord-price">${esc(priceTxt)}</div>` : ""}
@@ -3097,8 +3366,10 @@
     const city = SPOTS.data && SPOTS.data.cities ? SPOTS.data.cities[meta.slug] : null;
     if (spotCtx && spotCtx.map) { spotCtx.map.remove(); spotCtx.map = null; }
     if (!city || !city.spots || !city.spots.length) return renderSpotsZones(meta, pack, ko);
-    // opening the map is the one moment "전체" is the honest state
-    state.spotAreas = [];
+    // opening the map is the one moment "전체" is the honest state — unless a
+    // neighbourhood card sent us here, in which case that district stays on
+    state.spotAreas = pendingSpotArea ? [pendingSpotArea] : [];
+    pendingSpotArea = null;
     state.spotKinds = [];
     state.spotZones = false;
     state.spotZone = null;
@@ -3540,6 +3811,136 @@
     spotCtx.showPreview = showPreview;
   }
 
+  /* ---------- neighbourhood hub: one district, all of it on one screen ----------
+     A traveller standing in Yaowarat does not need all of Bangkok: they need this
+     district's vibe, its spots, what a meal and a ride cost here, and the stamp.
+     Everything is the app's own data — no live claims, no new content invented. */
+  const hoodStamps = (slug) => S.prefs()["hoods_" + slug] || {};
+  function hoodStamp(slug, id) { return !!hoodStamps(slug)[id]; }
+  function toggleHoodStamp(slug, id) {
+    const next = Object.assign({}, hoodStamps(slug));
+    if (next[id]) delete next[id]; else next[id] = new Date().toISOString();
+    S.setPref("hoods_" + slug, next);
+    return !!next[id];
+  }
+  function hoodItemPick(pack, city, areaId) {
+    if (!pack || !pack.items) return [];
+    const mine = city.spots.filter(s => s.a === areaId);
+    const has = (re) => mine.some(s => re.test(`${(s.n || []).join(" ")} ${s.k || ""}`));
+    const want = [];
+    if (has(/food|맛집|시장|market|night|야시장/i)) want.push(/한 끼|로컬 한 끼|street meal|local meal/i, /팟타이|볶음밥|국수|noodle|rice/i, /커피|coffee/i);
+    if (has(/market|시장/i)) want.push(/망고|mango|과일|fruit/i);
+    if (has(/sight|사원|temple|관광/i)) want.push(/입장|entry|ticket/i);
+    if (has(/shop|쇼핑/i)) want.push(/기념품|souvenir/i);
+    want.push(/미터 택시|metered taxi|5km|시내 짧은|short city ride/i, /맥주|beer/i, /생수|water/i);
+    const out = [], seen = new Set();
+    want.forEach(re => {
+      const hit = pack.items.find(i => i.f && i.f[0] > 0 && L(i.n).length <= 26 && re.test(`${i.n[0]} ${i.n[1] || ""}`));
+      if (hit && !seen.has(hit.id)) { seen.add(hit.id); out.push(hit); }
+    });
+    return out.slice(0, 4);
+  }
+  async function renderHood(meta, pack, areaId) {
+    const ko = state.lang === "ko";
+    const box = $("#hoodBody"); if (!box) return;
+    let data; try { data = await loadSpots(); } catch (e) { return; }
+    await loadLocal(); await loadRhythm(); await loadSafetyZones();
+    if (!box.isConnected || state.city !== meta.slug || state.view !== "hood") return;
+    const city = (data.cities || {})[meta.slug];
+    if (!city) return renderSpotsZones(meta, pack, ko);
+    const areas = city.areas || [];
+    const area = areas.find(a => a.id === areaId);
+    if (!area) return renderSpotsZones(meta, pack, ko);
+    const mine = city.spots.filter(s => s.a === areaId);
+    const kinds = {};
+    mine.forEach(s => { kinds[s.k || "sight"] = (kinds[s.k || "sight"] || 0) + 1; });
+    const vibeWord = Object.keys(kinds).sort((x, y) => kinds[y] - kinds[x]).slice(0, 3)
+      .map(k => (AREA_KIND_WORD[k] || AREA_KIND_WORD.sight)[ko ? 0 : 1]).join(" · ");
+    const cards = ((LOCAL.data || {}).cities || {})[meta.slug] || [];
+    const inArea = cards.filter(c => c.spot && mine.some(s => s.id === c.spot));
+    const showCards = (inArea.length ? inArea : cards).slice(0, 3);
+    const clock = cityClock(meta.slug);
+    const rows = (RH.data && RH.data.cities && RH.data.cities[meta.slug]) || [];
+    const cur = clock ? slotAt(rows, clock.min) : null;
+    const st = cur ? cur[2] : "closed";
+    const lbl = RH_LBL[st] || RH_LBL.closed;
+    const zones = ((SAFETY.data && SAFETY.data.cities) || {})[meta.slug] || [];
+    // A caution zone is named only when the district itself is that zone: guessing
+    // from a shared word put a Khao San warning on a Yaowarat page.
+    const nearZone = zones.find(z => {
+      const zn = String((z.n && (state.lang === "ko" ? z.n[0] : z.n[1])) || "");
+      const an = String(L(area.n));
+      return zn && (zn.includes(an) || an.includes(zn));
+    });
+    const fees = mine.map(s => s.fee).filter(f => f > 0);
+    const feeLo = fees.length ? Math.min(...fees) : 0, feeHi = fees.length ? Math.max(...fees) : 0;
+    const stampKey = area.id, stamped = hoodStamp(meta.slug, stampKey);
+    const liveAreas = areas.filter(a => city.spots.some(s => s.a === a.id));
+    const total = liveAreas.length, doneN = Object.keys(hoodStamps(meta.slug)).filter(id => liveAreas.some(a => a.id === id)).length;
+    const picked = hoodItemPick(pack, city, areaId);
+    const priceFor = (s) => {
+      if (!s.fee) return ko ? "무료" : "free";
+      return (ko ? "입장 " : "entry ") + meta.sym + shortNum(s.fee, meta.cur);
+    };
+    box.innerHTML = `
+      <div class="hd-head">
+        <span class="hd-k">${ko ? "동네" : "District"} · ${esc(L(meta.name))}</span>
+        <h1>${esc(L(area.n))}</h1>
+        ${area.orig ? `<p class="hd-orig">${esc(area.orig[0])} · ${esc(area.orig[1] || "")}</p>` : ""}
+        <div class="hd-now"><i class="hn-dot ${esc(st)}"></i><b>${esc(clock ? clock.hhmm : "--:--")}</b><span>${esc(ko ? lbl[0] : lbl[1])}</span>${cur ? `<em>${esc(L(cur[3]))}</em>` : ""}</div>
+        <p class="hd-sub">${esc(vibeWord)} · ${ko ? `스팟 ${mine.length}곳` : `${mine.length} spots`}${fees.length ? ` · ${ko ? `유료 ${fees.length}곳 ` : `paid ${fees.length}: `}${meta.sym}${shortNum(feeLo, meta.cur)}${feeLo !== feeHi ? "–" + shortNum(feeHi, meta.cur) : ""}` : ""}</p>
+        <div class="hd-acts">
+          <button type="button" class="hd-stamp${stamped ? " on" : ""}" id="hoodStamp"><span>${stamped ? "✓" : "○"}</span><b>${stamped ? (ko ? "다녀옴" : "Been here") : (ko ? "다녀옴 도장" : "Stamp it")}</b></button>
+          <span class="hd-prog">${ko ? `가본 동네 ${doneN}/${total}` : `stamped ${doneN}/${total}`}</span>
+        </div>
+      </div>
+      <section class="hd-sec" id="hoodVibe" ${showCards.length ? "" : "hidden"}>
+        <div class="secthead"><h2>${ko ? "이 동네 결" : "What this district feels like"}</h2><span>${ko ? "리듬·행동만" : "rhythm, not live status"}</span></div>
+        <div class="lv-rail">${showCards.map((r, i) => {
+          let dont = r.dont ? (ko ? r.dont.ko : r.dont.en) : "";
+          let tip = r.do ? (ko ? r.do.ko : r.do.en) : (ko ? r.tip.ko : r.tip.en);
+          if (tip && /(마세요|하지 마|금지|안 됩니다|닫|끝납|없습니다|없어요|피하|주의|조심|브레이크타임|떨어집|붐빕|줄이 깁|별도 요금|do not|don't|never|avoid|closes|closed|shut|sells out)/i.test(tip)) { if (!dont) dont = tip; tip = ""; }
+          return `<div class="lv-card hd-card">
+            <span class="lv-ph${r.img ? "" : " noimg"}">${r.img ? `<img src="${esc(r.img)}" alt="" loading="lazy" decoding="async">` : ""}<span class="lv-w">${esc(r.word)}</span></span>
+            <span class="lv-tx"><b>${esc(ko ? r.title.ko : r.title.en)}</b><span class="lv-b">${esc(ko ? r.body.ko : r.body.en)}</span>
+            ${(dont || tip) ? `<span class="lv-tips">${dont ? `<em class="lv-x"><i>✕</i>${esc(dont)}</em>` : ""}${tip ? `<em class="lv-o"><i>✓</i>${esc(tip)}</em>` : ""}</span>` : ""}</span></div>`;
+        }).join("")}</div>
+      </section>
+      <section class="hd-sec" id="hoodPricesSec" ${picked.length ? "" : "hidden"}>
+        <div class="secthead"><h2>${ko ? "여기서 자주 내는 값" : "What people pay here"}</h2><span>${ko ? "부른 값을 바로 판정" : "check the quote"}</span></div>
+        <div class="hp-list">${picked.map(it => `<button type="button" class="hp-row" data-hd-price="${esc(it.id)}">
+          <span class="hp-t"><b>${esc(L(it.n))}</b><em>${esc(catLabel(it.c))} · ${esc(L(it.s))}</em></span>
+          <span class="hp-p"><b>${esc(range(it, pack))}</b><em>${esc(homeRangeShort(it, pack.cur))}</em></span></button>`).join("")}</div>
+        <button type="button" class="btn-primary hd-judge" id="hoodJudge">${ko ? "다른 품목 · 부른 값 3초 판정" : "Other item · 3-second verdict"}</button>
+        <button type="button" class="btn-ghost hd-show" id="hoodShow">${ko ? "주문·요청 쇼카드" : "Order & ask cards"}</button>
+      </section>
+      <section class="hd-sec" id="hoodSpotsSec">
+        <div class="secthead"><h2>${ko ? "이 동네 스팟" : "Spots in this district"}</h2><span>${mine.length}${ko ? "곳" : ""}</span></div>
+        <div class="spot-list">${mine.map(s => spotRow(s, meta, ko)).join("")}</div>
+        <button type="button" class="btn-ghost hd-map" id="hoodMap">${ko ? "지도에서 이 동네만 보기" : "Show this district on the map"}</button>
+      </section>
+      ${nearZone ? `<p class="hd-note">⚠️ ${esc(L(nearZone.n))} — ${esc(L(nearZone.s))}</p>` : ""}
+      <p class="cmp-note">${ko ? "동네 정보는 편집부 정리 기준이며, 영업시간·혼잡도는 현장에서 달라질 수 있습니다." : "District notes are editorial; hours and crowds can differ on the ground."}</p>`;
+    const stampBtn = $("#hoodStamp");
+    if (stampBtn) stampBtn.onclick = () => {
+      const on = toggleHoodStamp(meta.slug, stampKey);
+      stampBtn.classList.toggle("on", on);
+      stampBtn.querySelector("span").textContent = on ? "✓" : "○";
+      stampBtn.querySelector("b").textContent = on ? (ko ? "다녀옴" : "Been here") : (ko ? "다녀옴 도장" : "Stamp it");
+      const prog = box.querySelector(".hd-prog");
+      if (prog) {
+        const n = Object.keys(hoodStamps(meta.slug)).filter(id => liveAreas.some(a => a.id === id)).length;
+        prog.textContent = ko ? `가본 동네 ${n}/${total}` : `stamped ${n}/${total}`;
+      }
+      toast(on ? (ko ? "도장을 찍었어요" : "Stamped") : (ko ? "도장을 지웠어요" : "Stamp removed"));
+    };
+    box.querySelectorAll("[data-hd-price]").forEach(b => b.onclick = () => openQuickJudge(meta.slug, b.dataset.hdPrice));
+    box.querySelectorAll("[data-spot]").forEach(b => b.onclick = () => openSpotCard(meta, city.spots.find(x => x.id === b.dataset.spot), pack));
+    const hb = $("#hoodJudge"); if (hb) hb.onclick = () => openQuickJudge(meta.slug);
+    const hs = $("#hoodShow"); if (hs) hs.onclick = () => openShowcards(pack, "order");
+    const hm = $("#hoodMap"); if (hm) hm.onclick = () => { pendingSpotArea = area.id; go("#/c/" + meta.slug + "/spots"); };
+  }
+
   /* ---------- spots fallback: areas + signature prices (18 other cities) ---------- */
   function renderSpotsZones(meta, pack, ko) {
     const box = $("#spotsBody");
@@ -3775,6 +4176,9 @@
         <button class="big-action" id="toolShow"><span class="ba-ico"><svg><use href="#i-chat"/></svg></span><span><b>${ko ? "주문·요청 쇼카드" : "Order & ask cards"}</b><em>${ko ? "큰 글씨 현지어 문장" : "Full-screen local phrases"}</em></span><svg><use href="#i-chev"/></svg></button>
         <button class="big-action" id="toolCard"><span class="ba-ico"><svg><use href="#i-card"/></svg></span><span><b>${ko ? "카드 결제·세금 계산" : "Card & tax check"}</b><em>${ko ? "원화 결제 손해와 ++ 청구액" : "DCC loss and ++ bill"}</em></span><svg><use href="#i-chev"/></svg></button>
         <button class="big-action" id="toolSafe"><span class="ba-ico"><svg><use href="#i-shield"/></svg></span><span><b>${ko ? "이 도시 수법·응급" : "Scams & emergency"}</b><em>${ko ? "실제로 당하는 수법과 연락처" : "What happens here and who to call"}</em></span><svg><use href="#i-chev"/></svg></button>
+        <button class="big-action" id="toolQuiz"><span class="ba-ico"><svg><use href="#i-star"/></svg></span><span><b>${ko ? "물가 감각 테스트" : "Price sense test"}</b><em>${ko ? "3문제 · 등급 범위 채점" : "3 questions, graded on the range"}</em></span><svg><use href="#i-chev"/></svg></button>
+        <button class="big-action" id="toolReceipt"><span class="ba-ico"><svg><use href="#i-receipt"/></svg></span><span><b>${ko ? "오늘의 영수증" : "Today's receipt"}</b><em>${ko ? "낸 금액을 9:16 카드로" : "The amount you paid as a 9:16 card"}</em></span><svg><use href="#i-chev"/></svg></button>
+        <button class="big-action" id="toolBrief"><span class="ba-ico"><svg><use href="#i-copy"/></svg></span><span><b>${ko ? "일행 브리핑 1장" : "One card for the group"}</b><em>${ko ? "정상가 3개 · 응급번호 · 현지어" : "3 prices, emergency numbers, a phrase"}</em></span><svg><use href="#i-chev"/></svg></button>
       </section>`;
     const sel = $("#toolCitySel");
     if (sel) sel.onchange = () => { state.toolCity = sel.value; S.setPref("toolCity", sel.value); renderTools(); };
@@ -3910,6 +4314,9 @@
     const ts = $("#toolShow"); if (ts) ts.onclick = loadAnd((p) => openShowcards(p, "order"));
     const tc = $("#toolCard"); if (tc) tc.onclick = loadAnd((p) => openCard(p, false));
     const tsa = $("#toolSafe"); if (tsa) tsa.onclick = loadAnd((p) => openSafety(p));
+    const tq = $("#toolQuiz"); if (tq) tq.onclick = () => openPriceQuiz(meta.slug);
+    const tr = $("#toolReceipt"); if (tr) tr.onclick = () => openReceipt(meta.slug);
+    const tb = $("#toolBrief"); if (tb) tb.onclick = () => openTripBrief(meta.slug);
   }
 
   /* ---------- my trip ---------- */
@@ -3982,7 +4389,7 @@
   }
   function currentTab() {
     const v = state.view || "home";
-    if (v === "spots" || v === "map") return "map";
+    if (v === "spots" || v === "map" || v === "hood") return "map";
     if (v === "tips") return "tips";
     if (v === "tools") return "tools";
     if (v === "trip") return "trip";
@@ -4368,11 +4775,11 @@
       ? `<nav class="foot-links" aria-label="사이트 안내"><a href="about.html">소개</a><a href="contact.html">문의</a><a href="privacy.html">개인정보</a><a href="terms.html">이용약관</a><a href="${base}methodology/">데이터 기준</a><a href="${base}affiliate/">제휴 고지</a></nav>
          <p><b>LocalVible</b> 현지 여행 바이블 · 데이터 기준 2026-12-01 · 회원가입 없이 쓰고, 입력한 값은 이 기기에만 저장됩니다.</p>
          <p>환율은 <a href="https://open.er-api.com" target="_blank" rel="noopener noreferrer">open.er-api.com</a>의 공개 환율을 씁니다. 가격은 공개 요금표·현지 물가 자료를 교차한 범위이며 현장에서 달라질 수 있습니다.</p>
-         <p>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. Amazon Associate로서 해당 구매에서 수수료를 받습니다.</p>`
+         <p>이 사이트는 Google AdSense 광고를 게재할 수 있으며, 광고 쿠키는 <a href="privacy.html">개인정보처리방침</a> 5장에서 안내합니다. 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다. Amazon Associate로서 해당 구매에서 수수료를 받습니다.</p>`
       : `<nav class="foot-links" aria-label="Site"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="${base}methodology/">How the data works</a><a href="${base}affiliate/">Affiliate notice</a></nav>
          <p><b>LocalVible</b> — The Local Travel Bible · data as of 2026-12-01 · No account, and what you type stays on this device.</p>
          <p>Rates come from the public <a href="https://open.er-api.com" target="_blank" rel="noopener noreferrer">open.er-api.com</a> feed. Prices are ranges cross-checked against public tariffs and local price data and can differ on the ground.</p>
-         <p>We take part in the Coupang Partners programme and the Amazon Associates programme and may earn a commission on qualifying purchases.</p>`;
+         <p>This site may show Google AdSense ads; advertising cookies are described in section 5 of the <a href="privacy.html">privacy policy</a>. We take part in the Coupang Partners programme and the Amazon Associates programme and may earn a commission on qualifying purchases.</p>`;
   }
 
   // v9: kept for legacy call sites; the active view repaints itself
@@ -4943,7 +5350,72 @@
         <p class="fp-note">${t("fixedNote")}</p>
       </div>`;
   }
-  const isJudgeable = (it) => !!it && !it.fixed && !!(it.ng || it.c === "taxi");
+  /* A board price has nothing to judge — except a range: a market item quoted at
+     155–295 can be checked against a 600 ask. v11.6 only let `ng`/taxi items in,
+     so 986 ranged board rows had no input at all. */
+  const isJudgeable = (it) => !!it && !it.fixed && (!!it.ng || it.c === "taxi" || (Array.isArray(it.f) && Number(it.f[0]) !== Number(it.f[1])));
+  // A posted range (a menu, a stall board) can be judged against the local range,
+  // but there is nobody to counter-offer to. Only meter/taxi and haggle rows keep
+  // the "say this price back" card; the rest get the alternatives.
+  const isHaggleable = (it) => !!it && (!!it.ng || it.c === "taxi");
+  // What a traveller can do instead of paying the quoted price. Only rows the app
+  // already carries (a real fare, a real train, the guide's airport note) — the
+  // dead end after "don't pay this" was the last thing the verdict left open.
+  function altsFor(city, it) {
+    const ko = state.lang === "ko";
+    const items = city.items || [];
+    const find = (re) => items.find(i => re.test(`${i.n[0]} ${i.n[1] || ""}`) && i.id !== it.id);
+    const out = [];
+    const txt = `${it.n[0]} ${it.n[1] || ""}`;
+    if (it.c === "taxi") {
+      const isAir = /공항|airport/i.test(txt);
+      if (isAir && city.guide && city.guide.air) out.push({ t: ko ? "공항 공식 이동" : "Official airport transfer", d: L(city.guide.air) });
+      const rail = find(/공항철도|ARL|RER B|Skyliner|공항 MRT|Airport MRT|모노레일|monorail|공항버스|airport bus|Orlybus|로아시/i);
+      if (rail) out.push({ t: L(rail.n), d: range(rail, city), item: rail });
+      const app = find(/앱 택시|Ride-hail|그랩|Grab|볼트|Bolt|우버|Uber|Gojek|Careem|Did i/i);
+      if (app) out.push({ t: L(app.n), d: range(app, city) + (ko ? " · 출발 전 고정가" : " · fixed before pickup"), item: app });
+      const meter = find(/미터 택시|Metered taxi/i);
+      if (!rail && meter) out.push({ t: L(meter.n), d: range(meter, city) + (ko ? " · 미터로" : " · on the meter"), item: meter });
+    } else if (it.c === "dining") {
+      out.push({ t: ko ? "다른 집 보기" : "Look at another place", d: ko ? "이 도시 맛집·스팟 목록" : "Food spots in this city", spots: 1 });
+      out.push({ t: ko ? "메뉴판 가격 먼저" : "Read the board price first", d: ko ? "정찰 가격이면 흥정 대상이 아니에요" : "A board price is not a bargaining quote" });
+    } else if (it.c === "ticket") {
+      out.push({ t: ko ? "공식 매표소·공식 사이트" : "Official counter or site", d: ko ? "현장 호객·리셀 티켓은 피하세요" : "Skip touts and resold tickets" });
+      out.push({ t: ko ? "운영 시간·마지막 입장 확인" : "Check hours and last entry", d: ko ? "꿀팁의 일정에서 확인" : "See the plan chapter in Tips", tips: "plan" });
+    } else {
+      out.push({ t: ko ? "다른 곳과 비교" : "Compare another stall", d: ko ? "같은 품목 시세를 두 곳에서 확인" : "Check the same item twice" });
+      out.push({ t: ko ? "값 물어보기 카드" : "Ask-the-price card", d: ko ? "얼마예요? 문장으로 보여주기" : "Show the \"how much?\" card", phrase: "howmuch" });
+    }
+    return out.slice(0, 3);
+  }
+  function altsHTML(city, it) {
+    if (!it) return "";
+    const ko = state.lang === "ko";
+    const rows = altsFor(city, it);
+    if (!rows.length) return "";
+    return `<div class="alts" id="altsBox"><div class="alts-head"><b>${ko ? "대신 이렇게" : "Instead"}</b><em>${ko ? "값을 안 내고 끝나지 않도록" : "so you are not left standing there"}</em></div>
+      ${rows.map((r, i) => `<button type="button" class="alt-row" data-alt="${i}"><span class="alt-t"><b>${esc(r.t)}</b><em>${esc(r.d)}</em></span><svg><use href="#i-chev"/></svg></button>`).join("")}</div>`;
+  }
+  function bindAlts(city, it) {
+    const box = $("#altsBox"); if (!box) return;
+    const rows = altsFor(city, it);
+    box.querySelectorAll("[data-alt]").forEach(b => b.onclick = () => {
+      const r = rows[+b.dataset.alt]; if (!r) return;
+      if (r.item) return openItem(city, r.item);
+      if (r.spots) return go("#/c/" + city.slug + "/spots");
+      if (r.phrase) { const p = (city.phr || []).find(x => x.id === r.phrase); if (p) return showPhrase(p, city); }
+      if (r.tips) { state.chapter = r.tips; return go("#/c/" + city.slug + "/tips"); }
+      toast(state.lang === "ko" ? "현장에서 한 번 더 확인하세요" : "Double-check on the spot");
+    });
+  }
+  // The airport queue is metered and posted: a "counter at ฿580" card contradicts the
+  // app's own guide. Those rows get the alternatives instead of a counter-offer.
+  function noCounterOffer(city, it) {
+    if (!it || it.c !== "taxi") return false;
+    const txt = `${it.n[0]} ${it.n[1] || ""}`;
+    if (!/공항|airport/i.test(txt)) return false;
+    return altsFor(city, it).some(r => r.item);
+  }
 
   function openItem(city, it) {
     judgeQuick = false;
@@ -4967,6 +5439,7 @@
         <div class="sh-txt"><h2 id="sheetTitle">${esc(L(it.n))}</h2><p>${esc(catLabel(it.c))}${it.vl ? " · " + esc(venueLabel(it.vl)) : ""} · ${esc(L(it.s))}</p></div>
       </div>
       ${isJudgeable(it) ? judgeHTML(it, city) : fixedHTML(it, city)}
+      <div class="item-tools"><button type="button" class="btn-ghost" data-rec>${t("receiptCta")}</button></div>
       <div class="say">
         <div class="say-head"><h3>${t("sayIt")}</h3><button class="say-more" id="sayShow">${esc(t("showJump"))} →</button></div>
         ${phrases.slice(0, 2).map((p, idx) => `<button class="phrase" data-show="${idx}" aria-label="${esc(lg === "ko" ? p.ko : p.en)}">
@@ -5001,6 +5474,11 @@
     }
     sheet.querySelectorAll("[data-show]").forEach(b => b.onclick = () => showPhrase(phrases[+b.dataset.show], city));
     const ss = $("#sayShow"); if (ss) ss.onclick = () => openShowcards(city, "order");
+    const rc = sheet.querySelector("[data-rec]");
+    if (rc) rc.onclick = () => {
+      const typed = numVal(($("#jIn") || {}).value || "");
+      openReceipt(city.slug, { itemId: it.id, amt: isFinite(typed) && typed > 0 ? typed : null });
+    };
     judgeCtx = { city, it };
     const rb = sheet.querySelector("[data-report]"); if (rb) rb.onclick = () => openReport(city, it);
     const re = sheet.querySelector("[data-rep-empty]"); if (re) re.onclick = () => openReport(city, it);
@@ -5053,6 +5531,17 @@
   function renderOfferSlot(it, city, kind) {
     const slot = $("#offerSlot"); if (!slot) return;
     if (kind !== "nego" && kind !== "rip") { slot.innerHTML = ""; return; }
+    // a posted fare has no counter-offer to make: the alternatives are the answer
+    if (!isHaggleable(it)) {
+      slot.innerHTML = `<p class="offer-posted">${state.lang === "ko" ? "게시된 가격 범위입니다 — 흥정 대상이 아니에요. 아래에서 다른 선택을 보세요." : "A posted range, not a quote — there is nothing to counter. See the options below."}</p>` + altsHTML(city, it);
+      bindAlts(city, it);
+      return;
+    }
+    if (noCounterOffer(city, it)) {
+      slot.innerHTML = altsHTML(city, it);
+      bindAlts(city, it);
+      return;
+    }
     const amt = offerTargetFor(it, city.cur);
     // one converter for the first paint and for every edit, so the won next to the
     // amount never keeps the old number after the traveller changes it
@@ -5098,8 +5587,24 @@
       box.hidden = false; tog.hidden = true;
       const inp = $("#offerCustomAmt"); if (inp) { inp.focus(); inp.select(); }
     };
+    // a red verdict also brings the next step: what to do instead of paying it
+    if (kind === "rip") {
+      slot.insertAdjacentHTML("beforeend", altsHTML(city, it));
+      bindAlts(city, it);
+    }
   }
 
+  // The verdict ends in what the traveller does next, and that depends on what is
+  // being priced: you do not "stop buying" a taxi ride, you skip that cab.
+  const RIP_COPY = {
+    taxi: [["이 값이면 타지 마세요", "Skip this ride"], ["공식 큐·미터·앱 값을 보세요", "Use the official queue, the meter or the app"], ["타지 마세요", "Skip it"]],
+    dining: [["이 값이면 다른 곳 보세요", "Eat somewhere else"], ["같은 동네 다른 집과 비교", "Compare one more place nearby"], ["다른 곳", "Elsewhere"]],
+    ticket: [["이 값이면 이용하지 마세요", "Don't book at this price"], ["공식 매표소 가격을 확인하세요", "Check the official counter price"], ["이용 마세요", "Don't book"]],
+    gift: [["이 값이면 사지 마세요", "Don't buy at this price"], ["다른 가게 가격을 확인하세요", "Check another shop"], ["사지 마세요", "Don't buy"]],
+    fruit: [["이 값이면 사지 마세요", "Don't buy at this price"], ["다른 노점 가격을 확인하세요", "Check another stall"], ["사지 마세요", "Don't buy"]],
+    mart: [["이 값이면 사지 마세요", "Don't buy at this price"], ["다른 매장 가격을 확인하세요", "Check another store"], ["사지 마세요", "Don't buy"]],
+  };
+  const ripCopy = (it) => { const c = state.lang === "ko" ? 0 : 1; const row = RIP_COPY[it && it.c] || RIP_COPY.gift; return row[c]; };
   function updateJudge(it, city) {
     const v = numVal($("#jIn").value);
     const h = homeC();
@@ -5125,7 +5630,7 @@
       const map = {
         fair: [t("fair"), "🟢", t("payFair"), ""],
         nego: [t("negotiable"), "🟡", t("payNego"), state.lang === "ko" ? "아래 추천가부터 다시 부르세요" : "Open again at the counter price below"],
-        rip: [t("rip"), "🔴", t("payRip"), state.lang === "ko" ? "아래 가격을 보여주세요" : "Show the price below"],
+        rip: [t("rip"), "🔴", ripCopy(it)[0], ripCopy(it)[1]],
       };
       const m = map[kind];
       vd.querySelector(".v-chip").textContent = m[0];
@@ -5632,6 +6137,83 @@
       toast(t("copied"));
     } catch (e) { toast(t("copyFail")); }
   }
+  /* ---------- show cards, by what the traveller is standing in front of ----------
+     v11.6 opened on ten country sentences, so Paris and Bangkok shared five. The
+     sheet now has five categories built from the sentence sets the app already
+     carries (reviewed country rows, the city's own phrases, the spot option
+     words), a fixed emergency panel, and the finger board for an actual order. */
+  const SHOW_CATS = [
+    { k: "dining", ko: "식당·카페", en: "Eat & cafe", ico: "i-utensils" },
+    { k: "taxi", ko: "택시·이동", en: "Taxi & rides", ico: "i-taxi" },
+    { k: "shop", ko: "쇼핑·흥정·결제", en: "Shop & pay", ico: "i-bag" },
+    { k: "diet", ko: "알레르기·식단", en: "Allergy & diet", ico: "i-medicine" },
+    { k: "stay", ko: "숙소·편의", en: "Hotel & practical", ico: "i-bed" },
+  ];
+  const SHOW_WHEN = {
+    dining: ["숫가락 드기 전에", "before you order"],
+    taxi: ["차에 타기 직전", "at the kerb"],
+    shop: ["값을 물을 때", "asking the price"],
+    diet: ["주문 전에 한 번 더", "before ordering"],
+    stay: ["프런트·매장에서", "at the desk"],
+  };
+  function catOfSentence(r) {
+    const s = `${r.ko || ""} ${r.en || ""}`;
+    if (/화장실|restroom|toilet|와이파이|wifi|짐|luggage|프런트|front desk/i.test(s)) return "stay";
+    if (/미터|meter|세워|stop here|pull over|총액|total fare|정액|flat fare/i.test(s)) return "taxi";
+    if (/맵|spicy|고수|coriander|땅콩|peanut|덜 짜|짜지|salt|알레르|allerg|글루텐|gluten/i.test(s)) return "diet";
+    // the table, not the till: water, ice, a box, the bill, a seat charge
+    if (/물|water|포장|takeaway|to go|서비스|service|자릿세|seat charge|오토오시|계산서|bill|영수증|receipt|얼음|ice/i.test(s)) return "dining";
+    return "shop";
+  }
+  const PHR_CAT = { meter: "taxi", howmuch: "shop", cheap: "shop", toomuch: "shop", dcc: "shop", no: "shop", receipt: "dining", otoshi: "dining" };
+  const PHR_KO = { meter: "미터기·총액", howmuch: "값 물기", cheap: "깎아 달라", toomuch: "비싸다", dcc: "현지 통화로", no: "사양합니다", receipt: "영수증", otoshi: "자릿세" };
+  // A country whose food is not spicy does not need "not spicy" as its first diet card:
+  // in Paris it is the line nobody says. The country's own reviewed rows still apply.
+  const SPICY_COUNTRIES = new Set(["thailand", "vietnam", "indonesia", "malaysia", "singapore", "china", "taiwan", "south-korea", "japan", "india", "mexico", "turkiye", "morocco", "egypt", "united-arab-emirates", "uae", "philippines"]);
+  function showCardRows(city, cat) {
+    const ko = state.lang === "ko";
+    const out = [], seen = new Set();
+    const push = (r) => {
+      if (!r || !r.loc) return;
+      const key = String(r.loc).replace(/\s+/g, "").toLowerCase();
+      const keyKo = String(r.ko || "").replace(/\s+/g, "");
+      // the same request can arrive as the city's phrase and the country's book line:
+      // compare both the sentence and the option it stands for
+      const mid = r.id || Object.keys(OPT_MATCH).find(k => OPT_MATCH[k].test(r.ko || "") || OPT_MATCH[k].test(r.en || ""));
+      if (seen.has(key) || (keyKo && seen.has("ko:" + keyKo)) || (mid && seen.has("opt:" + mid))) return;
+      seen.add(key); if (keyKo) seen.add("ko:" + keyKo); if (mid) seen.add("opt:" + mid);
+      out.push(r);
+    };
+    // 1. the city's own reviewed lines come first: they are what differs here
+    ((city.phr) || []).forEach(p => {
+      if ((PHR_CAT[p.id] || "shop") !== cat) return;
+      push({ loc: p.loc, rom: p.rom, kr: p.kr, ko: p.ko || PHR_KO[p.id] || "", en: p.en || p.ko || "" });
+    });
+    // 2. the country book, filed under the thing each line is for
+    orderPhrases(city).forEach(r => { if (catOfSentence(r) === cat) push(r); });
+    // 3. options this city's spots carry — the only place "sauce on the side" lives
+    if (cat === "diet" || cat === "dining") {
+      const spicy = SPICY_COUNTRIES.has(city.countrySlug);
+      const want = cat === "diet"
+        ? [spicy ? "mild" : null, "coriander", "peanut", "less-salt", "sauce", "tap-water", "less-cooked"].filter(Boolean)
+        : ["water", "takeaway", "check-cover"];
+      want.forEach(id => {
+        const hit = showOptionSource(city, id);
+        if (hit) push(Object.assign({ ko: optLabel(id, ko), en: optLabel(id, !ko) }, hit));
+      });
+    }
+    return out.slice(0, 10);
+  }
+  // the first spot in this city whose data can say this option in its own words
+  function showOptionSource(city, id) {
+    const data = SPOTS.data && SPOTS.data.cities && SPOTS.data.cities[city.slug];
+    if (!data) return null;
+    for (const s of (data.spots || [])) {
+      const p = spotOption(city, s, id);
+      if (p && p[0]) return { loc: p[0], rom: p[1] || "", kr: p[2] || "" };
+    }
+    return null;
+  }
   function showCardsBody(city, tab) {
     const lg = state.lang === "ko";
     if (tab === "help") {
@@ -5644,40 +6226,49 @@
           <div class="hb-acts"><button class="btn-ghost" id="hotelBig">${esc(t("showIt"))}</button><button class="btn-primary hb-save" id="hotelSave">${esc(t("hotelSave"))}</button></div></div>
         ${refusalThreeCardBlock(city)}`;
     }
-    const list = orderPhrases(city);
-    if (!list.length) return `<p class="gempty">${esc(t("guideEmpty"))}</p>`;
-    // Korean meaning first and big, then the local script and its reading underneath:
-    // a two-ended row (Thai … Korean) is unreadable at arm's length in a restaurant.
-    // v7.5: ten lines split where the traveller is standing — the table, then the street.
-    const row = (o, i) => `<button class="show-row" data-big="${i}">
+    if (!orderPhrases(city).length && !(city.phr || []).length) return `<p class="gempty">${esc(t("guideEmpty"))}</p>`;
+    const cat = state.showCat || "dining";
+    const rows = showCardRows(city, cat);
+    const chip = (c) => {
+      const n = showCardRows(city, c.k).length;
+      return `<button type="button" class="chip show-cat${cat === c.k ? " on" : ""}" data-scat="${c.k}"><svg class="sc-ico"><use href="#${c.ico}"/></svg>${esc(lg ? c.ko : c.en)}<b class="cn">${n}</b></button>`;
+    };
+    const row = (o, i) => `<button class="show-row" data-scard="${esc(cat)}|${i}">
         <span class="sr-txt"><b>${esc(lg ? o.ko : o.en)}</b>
           <span class="sr-loc">${esc(o.loc)}</span>
-          <em>${esc(lg && o.kr ? o.kr : o.rom)}</em></span>
+          <em>${esc((lg && o.kr) ? o.kr : o.rom)}</em>
+          <span class="sr-when">${esc((SHOW_WHEN[cat] || ["", ""])[lg ? 0 : 1])}</span></span>
         <svg><use href="#i-chev"/></svg></button>`;
-    const cut = Math.min(5, list.length);
-    const group = (label, arr, off) => (arr.length ? `<div class="show-group"><span>${esc(label)}</span><i>${arr.length}</i></div>
-      <div class="show-list">${arr.map((o, k) => row(o, k + off)).join("")}</div>` : "");
+    const dietNote = cat === "diet" ? `<p class="cmp-note">${lg ? "심한 알레르기·식이 제한은 주방 사정에 따라 다를 수 있어요. 이 카드는 첫 확인용으로 쓰고, 중요한 경우 통역 앱이나 병원·숙소에 미리 한 번 더 확인하세요." : "Severe allergies depend on the kitchen; use these as a first check and confirm serious ones with a translation app, your hotel or a clinic."}</p>` : "";
+    const stayBox = cat === "stay" ? `<div class="hotel-box"><div class="hb-head"><b>${esc(t("hotelTitle"))}</b><em>${lg ? "프런트·기사에게 보여줄 주소" : "for the desk or a driver"}</em></div>
+      <input id="hotelNote" type="text" maxlength="90" placeholder="${esc(t("hotelPh"))}" value="${esc(hotelNote(city))}">
+      <div class="hb-acts"><button class="btn-ghost" id="hotelBig">${esc(t("showIt"))}</button><button class="btn-primary hb-save" id="hotelSave">${esc(t("hotelSave"))}</button></div></div>` : "";
     return `<p class="d-small show-hint">${esc(t("orderHint"))}</p>
-      ${group(t("showGroupOrder"), list.slice(0, cut), 0)}
-      ${group(t("showGroupAsk"), list.slice(cut), cut)}
-      ${fingerOrderPanel(city)}`;
+      <div class="chips scroll-lg show-cats" id="showCats">${SHOW_CATS.map(chip).join("")}</div>
+      ${stayBox}
+      <div class="show-group"><span>${esc(lg ? (SHOW_CATS.find(c => c.k === cat) || SHOW_CATS[0]).ko : (SHOW_CATS.find(c => c.k === cat) || SHOW_CATS[0]).en)}</span><i>${rows.length}</i></div>
+      ${rows.length ? `<div class="show-list">${rows.map(row).join("")}</div>` : `<p class="gempty">${lg ? "이 갈래에 올린 문장이 아직 없습니다. 다른 갈래를 보세요." : "Nothing filed under this heading yet — pick another."}</p>`}
+      ${dietNote}
+      ${cat === "dining" ? fingerOrderPanel(city) : ""}`;
   }
   function openShowcards(city, tab) {
     if (!city) return;
     // entering from another city must never keep that city's tab
     state.showTab = tab || "order";
+    state.showCat = state.showCat || "dining";
     const body = $("#sheetBody");
     const tbtn = (k, label) => `<button class="gtab${state.showTab === k ? " on" : ""}" data-stab="${k}">${esc(label)}</button>`;
     body.innerHTML = `
       <div class="sheet-head"><span class="sh-ico" style="--ac:${city.accent}"><svg><use href="#i-chat"/></svg></span>
         <div class="sh-txt"><h2 id="sheetTitle">${esc(t("showTitle"))}</h2><p>${esc(L(city.name))} · ${esc(t("showSub"))}</p></div>
         <button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
-      <div class="gtabs">${tbtn("order", t("showTabOrder"))}${tbtn("help", t("showTabHelp"))}</div>
+      <div class="gtabs">${tbtn("order", t("showTabOrder"))}${tbtn("help", t("showTabHelp"))}<button type="button" class="gtab gtab-sos" data-stab="help" aria-label="${esc(lg2() ? "응급 연락처" : "Emergency numbers")}"><svg><use href="#i-alert"/></svg>${lg2() ? "응급" : "SOS"}</button></div>
       <div class="gbody" id="showBody">${showCardsBody(city, state.showTab)}</div>`;
     openSheet();
     body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
     bindShowSheet(city);
   }
+  function lg2() { return state.lang === "ko"; }
   function bindShowSheet(city, fingerState) {
     const body = $("#sheetBody");
     // one order-board state per open: quantity, base phrase and option picks
@@ -5695,6 +6286,19 @@
         bindFingerOrder(city, finger);
         bindRefusalThreeCard(city);
         $("#sheet").scrollTop = 0;
+        return;
+      }
+      const sc = e.target.closest("[data-scat]");
+      if (sc) {
+        state.showCat = sc.dataset.scat;
+        $("#showBody").innerHTML = showCardsBody(city, "order");
+        bindFingerOrder(city, finger);
+        return;      }
+      const card = e.target.closest("[data-scard]");
+      if (card) {
+        const [cat, i] = card.dataset.scard.split("|");
+        const o = showCardRows(city, cat)[+i];
+        if (o) bigCard(o.loc, (state.lang === "ko" && o.kr) ? o.kr : o.rom, state.lang === "ko" ? o.ko : o.en);
         return;
       }
       const big = e.target.closest("[data-big]");
@@ -6020,21 +6624,23 @@
   }
 
   /* ---------- [6] how many times my home country ---------- */
+  // Only a like-for-like number is printed. v11.6 divided a 30 km airport ride by
+  // Seoul's taxi flagfall and a lookout ticket by a Big Mac, so the loudest figure
+  // on the sheet was wrong. Now the badge appears for a meal against a home meal —
+  // the one comparison the data actually supports — and nowhere else.
   function homeRatioInfo(amtInHome, cat) {
     const h = homeC();
     if (!h || !h.base || !isFinite(amtInHome) || amtInHome <= 0) return null;
+    if (cat !== "dining") return null;
     const b = h.base;
-    // the closest thing the traveller already pays at home, per category
-    const ref = cat === "taxi" ? (b.taxi || b.transfer || b.meal)
-      : cat === "dining" ? (b.meal || b.bigmac)
-        : (b.bigmac || b.meal);
+    const ref = b.meal || null;
     if (!ref || ref <= 0) return null;
     const mult = amtInHome / ref;
     if (!isFinite(mult) || mult <= 0) return null;
     const rounded = mult < 0.2 ? mult.toFixed(2) : mult.toFixed(1);
     const label = state.lang === "ko"
-      ? `${h.short[0]} 대비 ${rounded}배`
-      : `~${rounded}x vs ${h.short[1]}`;
+      ? `${h.short[0]} 한 끼 대비 ${rounded}배`
+      : `~${rounded}x a home meal`;
     const tone = mult <= 0.8 ? "good" : (mult >= 1.4 ? "bad" : "mid");
     return { mult, rounded, label, tone };
   }
@@ -6084,6 +6690,7 @@
     const slot = $("#offerSlot"); if (!slot) return;
     const old = slot.querySelector(".haggle-ladder"); if (old) old.remove();
     if (judgeQuick) return;
+    if (!isHaggleable(it)) return;
     if (!(quoted > 0) || verdictOf(it, quoted) === "fair") return;
     const html = renderHaggleLadder(it, city, quoted);
     if (!html) return;
@@ -6094,13 +6701,41 @@
   }
 
   /* ---------- [2] night-market / restaurant finger order board ---------- */
-  // 옵션은 실제 문장 목록에서 고른다: base 문장 자신은 옵션에서 빠지므로 같은 말이 두 번
-  // 찍히지 않는다. 인덱스는 orderPhrases 목록 기준이라 base 를 바꿔도 유지된다.
-  const FINGER_MOD_RE = /맵|고수|얼음|포장|빼|덜/;
-  function modIndices(city, baseIdx) {
-    const list = orderPhrases(city);
-    const hit = list.map((o, i) => i).filter(i => i !== baseIdx && FINGER_MOD_RE.test(list[i].ko)).slice(0, 4);
-    return hit.length ? hit : list.map((o, i) => i).filter(i => i !== baseIdx).slice(0, 3);
+  // v11.6 opened this board on the first country sentence, which is a modifier:
+  // "show it big" produced "Not spicy, please" as the order. The base row is now
+  // what you actually order — the city's signature dishes (or the first spot's
+  // menu) — and the options are option phrases, never the base itself.
+  function signatureDishes(city) {
+    const table = ORDER_DISHES[city.slug];
+    if (table && table.length) return table.map(d => ({ loc: d.local, ko: d.ko, en: d.en, rom: d.rom, kr: "" }));
+    const data = SPOTS.data && SPOTS.data.cities && SPOTS.data.cities[city.slug];
+    for (const s of ((data && data.spots) || [])) {
+      if (!(s.menu && s.menu.length)) continue;
+      if (!(s.k === "food" || s.k === "night")) continue;
+      const rows = s.menu.slice(0, 4).map(m => ({
+        loc: m.local || (m.n && (m.n[1] || m.n[0])) || "",
+        ko: (m.n && m.n[0]) || m.local || "",
+        en: (m.n && m.n[1]) || m.local || "",
+        rom: m.rom || "", kr: "",
+      })).filter(d => d.loc);
+      if (rows.length) return rows;
+    }
+    // last resort: the country's first sentence that is a thing to ask for, not a modifier
+    return orderPhrases(city).filter(o => !/맵|고수|얼음|빼|덜|sweet|spicy|ice|coriander/i.test(`${o.ko} ${o.en}`))
+      .slice(0, 4).map(o => ({ loc: o.loc, ko: o.ko, en: o.en, rom: o.rom || "", kr: o.kr || "" }));
+  }
+  function fingerMods(city) {
+    const ko = state.lang === "ko";
+    const ids = ["mild", "coriander", "peanut", "ice", "sweet", "sauce", "takeaway"];
+    return ids.map(id => {
+      const src = showOptionSource(city, id);
+      if (!src) {
+        const r = orderPhrases(city).find(x => { const re = OPT_MATCH[id]; return re && (re.test(x.ko || "") || re.test(x.en || "")); });
+        if (!r) return null;
+        return { id, loc: r.loc, ko: optLabel(id, ko), en: optLabel(id, !ko), rom: r.rom || "", kr: r.kr || "" };
+      }
+      return { id, loc: src.loc, ko: optLabel(id, ko), en: optLabel(id, !ko), rom: src.rom || "", kr: src.kr || "" };
+    }).filter(Boolean);
   }
   function buildFingerOrder(base, qty, mods) {
     const ko = state.lang === "ko";
@@ -6109,59 +6744,54 @@
     const meanBits = [ko ? base.ko : base.en];
     if (n > 1) meanBits.push(ko ? `${n}인분` : `${n} servings`);
     if (mods.length) meanBits.push(mods.map(m => (ko ? m.ko : m.en)).join(" · "));
+    const read = [base.kr || base.rom].concat(mods.map(m => m.kr || m.rom)).filter(Boolean).join(" · ");
     return {
       loc: lines.join("\n"),
-      sub: ko ? (base.kr || base.rom) : base.rom,
+      sub: read,
       mean: meanBits.join(" · "),
       foot: ko ? "이 화면을 보여주고 손가락으로 수량·옵션을 짚어 주세요" : "Show this screen and point to the quantity and options",
     };
   }
   function fingerOrderPanel(city) {
     const ko = state.lang === "ko";
-    const list = orderPhrases(city);
-    if (!list.length) return "";
-    const mods = modIndices(city, 0).map(i => list[i]);
+    const dishes = signatureDishes(city);
+    if (!dishes.length) return "";
+    const mods = fingerMods(city);
     return `<div class="hotel-box" id="fingerBoard">
-      <div class="hb-head"><b>${ko ? "손가락 주문판" : "Finger order board"}</b><em>${ko ? "수량·옵션을 고르고 크게 띄우기" : "Pick count and options, then show it big"}</em></div>
+      <div class="hb-head"><b>${ko ? "손가락 주문판" : "Finger order board"}</b><em>${ko ? "메뉴·수량·옵션을 고르고 크게 띄우기" : "Pick the dish, count and options, then show it big"}</em></div>
+      <div class="finger-label">${ko ? "무엇을" : "What"}</div>
+      <div class="finger-chips" id="fingerBase">${dishes.slice(0, 4).map((o, i) => `<button type="button" class="chip${i === 0 ? " on" : ""}" data-fidx="${i}">${esc(ko ? o.ko : o.en)}</button>`).join("")}</div>
       <div class="finger-label">${ko ? "수량" : "How many"}</div>
       <div class="finger-chips" id="fingerQty">${[1, 2, 3].map(n => `<button type="button" class="chip${n === 1 ? " on" : ""}" data-fqty="${n}">${ko ? `${n}인분` : `×${n}`}</button>`).join("")}</div>
-      <div class="finger-label">${ko ? "기본 문장" : "Phrase"}</div>
-      <div class="finger-chips" id="fingerBase">${list.slice(0, 4).map((o, i) => `<button type="button" class="chip${i === 0 ? " on" : ""}" data-fidx="${i}">${esc(ko ? o.ko : o.en)}</button>`).join("")}</div>
       <div class="finger-label">${ko ? "옵션 (여러 개 선택)" : "Options (pick any)"}</div>
-      <div class="finger-chips" id="fingerMods">${mods.map((o, i) => `<button type="button" class="chip" data-fmod="${modIndices(city, 0)[i]}">${esc(ko ? o.ko : o.en)}</button>`).join("")}</div>
+      <div class="finger-chips" id="fingerMods">${mods.map(m => `<button type="button" class="chip" data-fmod="${esc(m.id)}">${esc(ko ? m.ko : m.en)}</button>`).join("")}</div>
       <div class="hb-acts"><button type="button" class="btn-primary hb-save" id="fingerLaunchBtn">${ko ? "주문 카드 크게 보기" : "Open the order card"}</button></div>
     </div>`;
   }
   function bindFingerOrder(city, st) {
     const board = $("#fingerBoard"); if (!board) return;
-    const list = orderPhrases(city);
+    const dishes = signatureDishes(city);
+    const mods = fingerMods(city);
     const ko = state.lang === "ko";
+    if (!st.mods) st.mods = new Set();
     const paint = () => {
       board.querySelectorAll("[data-fqty]").forEach(b => b.classList.toggle("on", +b.dataset.fqty === st.qty));
       board.querySelectorAll("[data-fidx]").forEach(b => b.classList.toggle("on", +b.dataset.fidx === st.idx));
-      board.querySelectorAll("[data-fmod]").forEach(b => b.classList.toggle("on", st.mods.has(+b.dataset.fmod)));
-    };
-    // the option row follows the base sentence: the base never appears as its own option
-    const paintMods = () => {
-      const wrap = board.querySelector("#fingerMods"); if (!wrap) return;
-      const idx = modIndices(city, st.idx);
-      for (const m of Array.from(st.mods)) if (!idx.includes(m)) st.mods.delete(m);
-      wrap.innerHTML = idx.map(i => `<button type="button" class="chip" data-fmod="${i}">${esc(ko ? list[i].ko : list[i].en)}</button>`).join("");
-      wrap.querySelectorAll("[data-fmod]").forEach(b => b.onclick = () => {
-        const i = +b.dataset.fmod;
-        if (st.mods.has(i)) st.mods.delete(i); else st.mods.add(i);
-        paint();
-      });
-      paint();
+      board.querySelectorAll("[data-fmod]").forEach(b => b.classList.toggle("on", st.mods.has(b.dataset.fmod)));
     };
     board.querySelectorAll("[data-fqty]").forEach(b => b.onclick = () => { st.qty = +b.dataset.fqty; paint(); });
-    board.querySelectorAll("[data-fidx]").forEach(b => b.onclick = () => { st.idx = +b.dataset.fidx; paintMods(); });
-    paintMods();
+    board.querySelectorAll("[data-fidx]").forEach(b => b.onclick = () => { st.idx = +b.dataset.fidx; paint(); });
+    board.querySelectorAll("[data-fmod]").forEach(b => b.onclick = () => {
+      const id = b.dataset.fmod;
+      if (st.mods.has(id)) st.mods.delete(id); else st.mods.add(id);
+      paint();
+    });
+    paint();
     const launch = board.querySelector("#fingerLaunchBtn");
     if (launch) launch.onclick = () => {
-      const base = list[st.idx] || list[0];
+      const base = dishes[st.idx] || dishes[0];
       if (!base) return;
-      const chosen = Array.from(st.mods).sort((a, b) => a - b).map(i => list[i]).filter(Boolean);
+      const chosen = mods.filter(m => st.mods.has(m.id));
       const built = buildFingerOrder(base, st.qty, chosen);
       bigCard(built.loc, built.sub, built.mean, built.foot);
     };
@@ -6865,6 +7495,451 @@
       if (state.list && state.view === "map") fitRegion(state.list.filter(c => state.region === "all" || c.region === state.region));
     });
   })();
+
+  /* ---------- killer features: scene, receipt, price sense, partner brief ----------
+     All local: canvas, localStorage, a date seed. Nothing is uploaded, no live
+     claim is made — the receipt says where the range came from and what date.
+     Play and judgement stay apart: these cards are light, the verdict UI is not. */
+  const cityMeta = (slug) => (state.list || []).find(c => c.slug === slug) || null;
+  const SITE_BASE = "https://worldlifepedia.github.io/Scamcheck";
+  async function cityPackOf(slug) { if (state.packs[slug]) return state.packs[slug]; return loadCity(slug); }
+  const hashStr = (s) => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
+  function seededShuffle(arr, seed) {
+    const a = arr.slice(); let s = seed >>> 0 || 1;
+    for (let i = a.length - 1; i > 0; i--) {
+      s ^= s << 13; s ^= s >>> 17; s ^= s << 5; s >>>= 0;
+      const j = s % (i + 1); const tmp = a[i]; a[i] = a[j]; a[j] = tmp;
+    }
+    return a;
+  }
+  const cityTz = (slug) => { const cs = seasonCity(slug); return (cs && cs.tz) || "Asia/Seoul"; };
+  function localDateTime(slug) {
+    try {
+      const parts = new Intl.DateTimeFormat("ko-KR", { timeZone: cityTz(slug), year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(new Date());
+      const g = (k) => (parts.find(x => x.type === k) || {}).value;
+      return { iso: `${g("year")}-${g("month")}-${g("day")}`, hhmm: `${g("hour")}:${g("minute")}` };
+    } catch (e) { return { iso: todayIn("Asia/Seoul"), hhmm: "--:--" }; }
+  }
+  function weatherNowLine(slug, ko) {
+    const cs = seasonCity(slug);
+    if (!cs || !cs.climate) return "";
+    const m = +localDateTime(slug).iso.slice(5, 7);
+    const cm = (cs.climate.months || [])[m - 1];
+    if (!cm) return "";
+    const season = (cs.climate.seasons || []).find(sn => (sn.from <= sn.to ? (m >= sn.from && m <= sn.to) : (m >= sn.from || m <= sn.to)));
+    return `${cm.lo}~${cm.hi}°C${season ? ` · ${L(season.label)}` : ""} · ${ko ? `${m}월 평년` : `${m}-month average`}`;
+  }
+  function rhythmNowLine(slug, ko) {
+    const rows = (RH.data && RH.data.cities && RH.data.cities[slug]) || [];
+    const clock = cityClock(slug);
+    if (!rows.length || !clock) return "";
+    const cur = slotAt(rows, clock.min);
+    if (!cur) return "";
+    return ko ? `${L(cur[3])} 시간대` : `${L(cur[4])} hours`;
+  }
+  function fmtAmt(n, cur) { return (NO_DEC.has(cur) ? Math.round(n) : Math.round(n * 100) / 100).toLocaleString(state.lang === "ko" ? "ko-KR" : "en-US", { maximumFractionDigits: NO_DEC.has(cur) ? 0 : 2 }); }
+  function loadImg(src) {
+    return new Promise((res) => {
+      if (!src) return res(null);
+      const im = new Image();
+      im.onload = () => res(im);
+      im.onerror = () => res(null);
+      im.src = src;
+    });
+  }
+  function canvasRound(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+  function coverDraw(ctx, img, w, h) {
+    const r = Math.max(w / img.width, h / img.height);
+    const dw = img.width * r, dh = img.height * r;
+    ctx.drawImage(img, (w - dw) / 2, (h - dh) / 2, dw, dh);
+  }
+  function canvasBlob(canvas) {
+    return new Promise((res) => { try { canvas.toBlob((b) => res(b), "image/png", 0.95); } catch (e) { res(null); } });
+  }
+  async function saveCanvas(canvas, name) {
+    const blob = await canvasBlob(canvas);
+    if (!blob) { toast(state.lang === "ko" ? "이미지를 만들지 못했어요" : "Could not build the image"); return; }
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url; a.download = name;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 4000);
+    toast(state.lang === "ko" ? "이미지를 저장했어요 (사진 앱·다운로드)" : "Image saved to your downloads");
+  }
+  async function shareCanvas(canvas, name, text) {
+    const blob = await canvasBlob(canvas);
+    if (!blob) { toast(state.lang === "ko" ? "이미지를 만들지 못했어요" : "Could not build the image"); return; }
+    const file = new File([blob], name, { type: "image/png" });
+    try {
+      if (navigator.canShare && navigator.canShare({ files: [file] }) && navigator.share) {
+        await navigator.share({ files: [file], text: text || "" });
+        return;
+      }
+      if (navigator.share) { await navigator.share({ text: text || "", url: location.href.split("#")[0] }); return; }
+    } catch (e) { /* the user closed the sheet — fall through to saving */ }
+    return saveCanvas(canvas, name);
+  }
+
+  /* ---------- B3: price sense test ---------- */
+  function quizQuestions(pack, slug, ko) {
+    const pool = (pack.items || []).filter(i => i.f && i.f[0] > 0 && i.f[1] > i.f[0] && L(i.n).length <= 24 && ["dining", "mart", "fruit", "ticket", "taxi"].includes(i.c) && !i.fixed);
+    if (pool.length < 3) return [];
+    const seed = hashStr(`${localDateTime(slug).iso}|${slug}`);
+    const picks = seededShuffle(pool, seed).slice(0, 3);
+    const stepOf = (cur) => offerStep(cur);
+    return picks.map((it, qi) => {
+      const step = stepOf(pack.cur);
+      const lo = Number(it.f[0]), hi = Number(it.f[1]);
+      const round = (v) => Math.max(step, Math.round(v / step) * step);
+      const bands = [round(lo * 0.62), round((lo + hi) / 2), round(hi * 1.75)];
+      const opts = seededShuffle(bands.map((v, i) => ({ v, i })), seed + qi * 97);
+      return { it, lo, hi, opts };
+    });
+  }
+  function quizGrade(q, chosen) {
+    if (chosen >= q.lo && chosen <= q.hi) return "g";
+    if (chosen < q.lo) return "y";
+    return "r";
+  }
+  async function openPriceQuiz(slug) {
+    const ko = state.lang === "ko";
+    const meta = cityMeta(slug) || state.list[0];
+    let pack; try { pack = await cityPackOf(meta.slug); } catch (e) { return; }
+    const qs = quizQuestions(pack, meta.slug, ko);
+    const body = $("#sheetBody");
+    if (!qs.length) { toast(ko ? "이 도시는 테스트 문제를 만들 만큼 범위가 있는 품목이 적어요" : "Not enough ranged items here for a test"); return; }
+    let step = 0; const marks = [];
+    const render = () => {
+      if (step >= qs.length) {
+        const g = marks.filter(m => m === "g").length, y = marks.filter(m => m === "y").length;
+        const score = g * 3 + y;
+        const sq = marks.map(m => m === "g" ? "🟩" : m === "y" ? "🟨" : "🟥").join("");
+        body.innerHTML = `<div class="sheet-head"><span class="sh-ico" style="--ac:#C27A18"><svg><use href="#i-star"/></svg></span>
+          <div class="sh-txt"><h2 id="sheetTitle">${ko ? "물가 감각 테스트" : "Price sense test"}</h2><p>${esc(L(meta.name))} · ${ko ? "범위로 채점해요" : "graded on the range"}</p></div>
+          <button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
+          <div class="quiz-res"><div class="qr-top"><b>${score}/9</b><span>${sq}</span></div>
+          <p>${ko ? "정확한 금액이 아니라 '이 도시에서 이 값이 어느 쪽인지'를 보는 테스트예요. 해설의 기준일·범위를 같이 보세요." : "This grades which side of the range your guess fell on — check the date and range under each item."}</p>
+          <div class="qr-list">${qs.map((q, i) => `<div class="qr-row"><b>${esc(L(q.it.n))}</b><em>${esc(range(q.it, pack))} · ${esc(catLabel(q.it.c))}</em><span>${marks[i] === "g" ? "🟩" : marks[i] === "y" ? "🟨" : "🟥"}</span></div>`).join("")}</div>
+          <div class="qr-acts"><button type="button" class="btn-primary" id="quizShare">${ko ? "일행에게 보내기" : "Send to your group"}</button><button type="button" class="btn-ghost" id="quizAgain">${ko ? "다시 풀기" : "Again"}</button></div></div>`;
+        const url = `${SITE_BASE}/${ko ? "ko" : "en"}/${meta.countrySlug}/${meta.slug}/`;
+        const txt = ko ? `${L(meta.name)} 물가 감각 ${score}/9 ${sq} — 너는?` : `${meta.name[1] || meta.name[0]} price sense ${score}/9 ${sq} — you?`;
+        const sh = $("#quizShare"); if (sh) sh.onclick = () => {
+          const payload = `${txt}\n${url}`;
+          if (navigator.share) navigator.share({ text: payload }).catch(() => copyText(payload));
+          else copyText(payload);
+        };
+        const ag = $("#quizAgain"); if (ag) ag.onclick = () => { step = 0; marks.length = 0; render(); };
+        body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+        return;
+      }
+      const q = qs[step];
+      body.innerHTML = `<div class="sheet-head"><span class="sh-ico" style="--ac:#C27A18"><svg><use href="#i-star"/></svg></span>
+        <div class="sh-txt"><h2 id="sheetTitle">${ko ? "물가 감각 테스트" : "Price sense test"}</h2><p>${esc(L(meta.name))} · ${step + 1}/3</p></div>
+        <button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
+        <div class="quiz">
+          <p class="qz-q">${ko ? `${esc(L(q.it.n))}, 얼마게요?` : `${esc(L(q.it.n))} — how much?`}</p>
+          <p class="qz-sub">${esc(catLabel(q.it.c))} · ${esc(L(q.it.s))}</p>
+          <div class="qz-opts">${q.opts.map(o => `<button type="button" class="qz-opt" data-qz="${o.v}"><b>${esc(meta.sym + fmtAmt(o.v, pack.cur))}</b><em>${esc(pack.cur)}</em></button>`).join("")}</div>
+          <p class="qz-note">${ko ? "정답 금액을 외우는 게 아니라 감을 맞히는 문제예요." : "A feel for the range, not a memorised price."}</p>
+        </div>`;
+      body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+      body.querySelectorAll("[data-qz]").forEach(b => b.onclick = () => {
+        const v = +b.dataset.qz;
+        const mark = quizGrade(q, v);
+        marks[step] = mark;
+        body.querySelectorAll("[data-qz]").forEach(x => {
+          x.disabled = true;
+          if (x === b) x.classList.add("picked", mark === "g" ? "ok" : mark === "y" ? "mid" : "bad");
+        });
+        const fb = document.createElement("div");
+        fb.className = "qz-fb";
+        fb.innerHTML = `<b>${mark === "g" ? (ko ? "🟩 범위 안" : "🟩 inside the range") : mark === "y" ? (ko ? "🟨 한 단계 낮게" : "🟨 a step low") : (ko ? "🟥 관광객 가격대" : "🟥 tourist band")}</b>
+          <span>${ko ? `현지 기준 ${range(q.it, pack)} · ${L(q.it.s)}` : `Fair ${range(q.it, pack)}`}</span>
+          <button type="button" class="btn-primary" id="qzNext">${step === 2 ? (ko ? "결과 보기" : "See result") : (ko ? "다음 문제" : "Next")}</button>`;
+        body.querySelector(".quiz").appendChild(fb);
+        const nx = $("#qzNext"); if (nx) nx.onclick = () => { step++; render(); };
+      });
+    };
+    render();
+    openSheet();
+  }
+
+  /* ---------- B2: today's receipt ---------- */
+  async function openReceipt(slug, preset) {
+    const ko = state.lang === "ko";
+    const meta = cityMeta(slug) || state.list[0];
+    let pack; try { pack = await cityPackOf(meta.slug); } catch (e) { return; }
+    const items = quickItems(pack).concat(pack.items.filter(i => i.top === 1)).filter((v, i, a) => a.findIndex(x => x.id === v.id) === i)
+      .sort((a, b) => (["dining", "mart", "fruit", "ticket", "taxi"].indexOf(a.c) - ["dining", "mart", "fruit", "ticket", "taxi"].indexOf(b.c)))
+      .slice(0, 8);
+    const dt = localDateTime(meta.slug);
+    const stateR = { amt: preset && preset.amt ? String(preset.amt) : "", itemId: (preset && preset.itemId) || (items[0] && items[0].id) || "" };
+    const body = $("#sheetBody");
+    body.innerHTML = `<div class="sheet-head"><span class="sh-ico" style="--ac:#1B7A4E"><svg><use href="#i-receipt"/></svg></span>
+        <div class="sh-txt"><h2 id="sheetTitle">${ko ? "오늘의 영수증" : "Today's receipt"}</h2><p>${esc(L(meta.name))} · ${ko ? "결제 10초, 한 장이 남아요" : "10 seconds, one card saved"}</p></div>
+        <button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
+      <div class="rec-form">
+        <label class="rec-amt"><span>${ko ? "낸 금액" : "You paid"}</span><div><b>${esc(meta.sym)}</b><input id="recAmt" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value="${esc(stateR.amt)}" aria-label="${ko ? "낸 금액" : "Amount paid"}"><em>${esc(meta.cur)}</em></div></label>
+        <p class="rec-lab">${ko ? "무엇에 냈나요" : "What for"}</p>
+        <div class="chips scroll-lg rec-items" id="recItems">${items.map(i => `<button type="button" class="chip${i.id === stateR.itemId ? " on" : ""}" data-rec-item="${esc(i.id)}">${esc(L(i.n))}</button>`).join("")}</div>
+        <button type="button" class="btn-primary" id="recMake">${ko ? "영수증 카드 만들기" : "Make the card"}</button>
+        <p class="cmp-note">${ko ? "사진은 올리지 않아요. 카드에는 도시 사진·현지 시각·평년 날씨·기준 범위만 찍고, 이 기기 안에서 만들어집니다." : "No photo upload: the card uses the city photo, local time, average weather and the fair range, built on this device."}</p>
+      </div>
+      <div id="recOut"></div>`;
+    openSheet();
+    body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    body.querySelectorAll("[data-rec-item]").forEach(b => b.onclick = () => {
+      stateR.itemId = b.dataset.recItem;
+      body.querySelectorAll("[data-rec-item]").forEach(x => x.classList.toggle("on", x === b));
+    });
+    const make = $("#recMake");
+    if (make) make.onclick = async () => {
+      const amt = numVal(($("#recAmt") || {}).value || "");
+      if (!(amt > 0)) { toast(ko ? "금액을 먼저 넣어 주세요" : "Enter the amount first"); return; }
+      const it = pack.items.find(i => i.id === stateR.itemId) || null;
+      const canvas = await buildReceiptCanvas(meta, pack, items.find(i => i.id === stateR.itemId), amt, dt);
+      const out = $("#recOut");
+      const url = canvas.toDataURL("image/png");
+      out.innerHTML = `<div class="rec-prev"><img src="${url}" alt="${ko ? "영수증 카드 미리보기" : "Receipt card preview"}"></div>
+        <div class="rec-acts"><button type="button" class="btn-primary" id="recShare">${ko ? "공유" : "Share"}</button><button type="button" class="btn-ghost" id="recSave">${ko ? "이미지 저장" : "Save image"}</button></div>`;
+      const name = `localvible-${meta.slug}-${dt.iso}.png`;
+      $("#recSave").onclick = () => saveCanvas(canvas, name);
+      $("#recShare").onclick = () => shareCanvas(canvas, name, ko ? `${L(meta.name)} ${dt.iso} · ${it ? L(it.n) : ""} ${meta.sym}${fmtAmt(amt, pack.cur)}` : "");
+      out.scrollIntoView({ block: "nearest", behavior: reduceMotion() ? "auto" : "smooth" });
+    };
+  }
+  async function buildReceiptCanvas(meta, pack, it, amt, dt) {
+    const ko = state.lang === "ko";
+    const W = 1080, H = 1920;
+    const c = document.createElement("canvas"); c.width = W; c.height = H;
+    const x = c.getContext("2d");
+    x.fillStyle = "#0c0f14"; x.fillRect(0, 0, W, H);
+    const img = await loadImg(meta.im);
+    if (img) { coverDraw(x, img, W, H); x.fillStyle = "rgba(8,11,16,0.62)"; x.fillRect(0, 0, W, H); }
+    // the paper
+    const px = 84, py = 210, pw = W - px * 2, ph = H - 300;
+    x.save();
+    x.shadowColor = "rgba(0,0,0,0.45)"; x.shadowBlur = 40; x.shadowOffsetY = 18;
+    x.fillStyle = "#FBF7EE"; canvasRound(x, px, py, pw, ph, 18); x.fill();
+    x.restore();
+    // header
+    x.fillStyle = "#12161d";
+    x.font = "600 34px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+    x.textAlign = "center";
+    x.fillText("LOCALVIBLE", W / 2, py + 92);
+    x.font = "500 26px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+    x.fillStyle = "#6b6a63";
+    x.fillText((meta.name[1] || meta.name[0]).toUpperCase(), W / 2, py + 136);
+    x.strokeStyle = "#d9d3c4"; x.lineWidth = 2; x.setLineDash([10, 9]);
+    x.beginPath(); x.moveTo(px + 48, py + 170); x.lineTo(px + pw - 48, py + 170); x.stroke(); x.setLineDash([]);
+    // the amount and the item
+    x.textAlign = "left";
+    x.font = "600 58px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+    x.fillStyle = "#12161d";
+    x.fillText(`${meta.sym}${fmtAmt(amt, pack.cur)}`, px + 56, py + 292);
+    x.font = "500 30px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+    x.fillStyle = "#3d3a33";
+    const itemName = it ? L(it.n) : (ko ? "현지 결제" : "Paid locally");
+    x.fillText(itemName.slice(0, 24), px + 56, py + 348);
+    // the fair range and where the amount fell
+    let status = "";
+    if (it && it.f) {
+      const v = verdictOf(it, amt);
+      status = v === "fair" ? (ko ? "현지 기준 범위 안" : "inside the local range")
+        : v === "low" ? (ko ? "범위보다 낮음" : "below the range")
+          : v === "nego" ? (ko ? "범위보다 조금 높음" : "a little above the range")
+            : (ko ? "현지 기준보다 높음" : "above the local range");
+    }
+    x.font = "500 27px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+    x.fillStyle = "#6b6a63";
+    if (it) x.fillText((ko ? "현지 기준 " : "Fair ") + range(it, pack) + (status ? ` · ${status}` : ""), px + 56, py + 400);
+    // the stamped facts
+    let ty = py + 500;
+    const line = (k, v) => {
+      x.font = "500 25px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+      x.fillStyle = "#8a8578"; x.fillText(k, px + 56, ty);
+      x.font = "500 29px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+      x.fillStyle = "#26231d";
+      const vv = String(v).slice(0, 34);
+      x.fillText(vv, px + 260, ty);
+      ty += 64;
+    };
+    line(ko ? "현지 시각" : "Local time", `${dt.iso} ${dt.hhmm}`);
+    const wl = weatherNowLine(meta.slug, ko); if (wl) line(ko ? "날씨" : "Weather", wl);
+    const rl = rhythmNowLine(meta.slug, ko); if (rl) line(ko ? "지금" : "Now", rl);
+    if (it) line(ko ? "기준" : "Basis", L(it.s));
+    x.strokeStyle = "#d9d3c4"; x.lineWidth = 2; x.setLineDash([10, 9]);
+    x.beginPath(); x.moveTo(px + 48, ty + 18); x.lineTo(px + pw - 48, ty + 18); x.stroke(); x.setLineDash([]);
+    // the local word, right under the facts, not lost at the bottom of the paper
+    const cards = ((LOCAL.data || {}).cities || {})[meta.slug] || [];
+    const card = cards[0];
+    x.textAlign = "center";
+    if (card) {
+      x.font = "600 92px 'Apple SD Gothic Neo','Noto Sans KR','Noto Sans Thai',system-ui,sans-serif";
+      x.fillStyle = "#12161d";
+      x.fillText(String(card.word || "").slice(0, 14), W / 2, ty + 158);
+      x.font = "500 30px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+      x.fillStyle = "#6b6a63";
+      x.fillText((ko ? card.title.ko : card.title.en).slice(0, 30), W / 2, ty + 216);
+    }
+    // a barcode makes it read as a receipt, and carries the amount
+    x.fillStyle = "#26231d";
+    const bw = pw - 220, bx = (W - bw) / 2, by = py + ph - 300;
+    let seed = hashStr(`${meta.slug}${amt}${dt.iso}`);
+    let cx = bx;
+    while (cx < bx + bw) {
+      seed = (seed * 1103515245 + 12345) & 0x7fffffff;
+      const w0 = 2 + (seed % 7);
+      if (seed % 3) x.fillRect(cx, by, w0, 92);
+      cx += w0 + 4 + (seed % 5);
+    }
+    x.textAlign = "center";
+    x.font = "500 22px 'Apple SD Gothic Neo',system-ui,sans-serif";
+    x.fillStyle = "#8a8578";
+    x.fillText(`LV-${String(hashStr(meta.slug + dt.iso) % 1000000).padStart(6, "0")}  ·  ${meta.sym}${fmtAmt(amt, pack.cur)}`, W / 2, by + 132);
+    // footer
+    x.strokeStyle = "#d9d3c4"; x.setLineDash([8, 8]);
+    x.beginPath(); x.moveTo(px + 48, py + ph - 178); x.lineTo(px + pw - 48, py + ph - 178); x.stroke(); x.setLineDash([]);
+    x.font = "500 24px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+    x.fillStyle = "#8a8578";
+    x.fillText(ko ? "참고용 시세 · 현장 조건에 따라 다를 수 있어요" : "A reference range; conditions vary on the ground", W / 2, py + ph - 118);
+    x.font = "500 22px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+    x.fillText("worldlifepedia.github.io/Scamcheck", W / 2, py + ph - 74);
+    // the app name, small, outside the paper — the only branding on the card
+    x.font = "600 22px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+    x.fillStyle = "rgba(255,255,255,0.75)";
+    x.fillText("LocalVible · 이 가격, 내도 되나?", W / 2, H - 58);
+    return c;
+  }
+
+  /* ---------- B4: one card to send the group ---------- */
+  async function openTripBrief(slug) {
+    const ko = state.lang === "ko";
+    const meta = cityMeta(slug) || state.list[0];
+    let pack; try { pack = await cityPackOf(meta.slug); } catch (e) { return; }
+    const st = { emg: true, phrase: true, hotel: false };
+    const rows = () => {
+      const out = [];
+      if (meta.airTaxi && meta.airTaxi.f) out.push({ l: ko ? "공항 택시" : "Airport taxi", v: range({ f: meta.airTaxi.f }, pack) });
+      else {
+        const air = (pack.items || []).find(i => /공항 택시 →|airport taxi to/i.test(`${i.n[0]} ${i.n[1] || ""}`))
+          || (pack.items || []).find(i => /공항 택시|airport taxi/i.test(`${i.n[0]} ${i.n[1] || ""}`) && !/심야|할증|surcharge|night/i.test(`${i.n[0]} ${i.n[1] || ""}`))
+          || (pack.items || []).find(i => /공항철도|airport (rail|train|mrt)/i.test(`${i.n[0]} ${i.n[1] || ""}`));
+        if (air) out.push({ l: /철도|rail|train|mrt/i.test(`${air.n[0]} ${air.n[1] || ""}`) ? (ko ? "공항철도" : "Airport rail") : (ko ? "공항 택시" : "Airport taxi"), v: range(air, pack) });
+      }
+      const meal = (pack.items || []).find(i => /로컬 한 끼|현지 한 끼|한 끼 식사|local meal|one meal/i.test(`${i.n[0]} ${i.n[1] || ""}`)) || (pack.items || []).find(i => i.c === "dining" && i.top === 1);
+      const drink = (pack.items || []).find(i => /아메리카노|커피|coffee/i.test(`${i.n[0]} ${i.n[1] || ""}`) && !/아이스크림|ice cream/i.test(`${i.n[0]} ${i.n[1] || ""}`));
+      if (meal) out.push({ l: ko ? "한 끼" : "A meal", v: range(meal, pack) });
+      if (drink) out.push({ l: ko ? "커피" : "Coffee", v: range(drink, pack) });
+      return out;
+    };
+    const phrase = () => {
+      const p = (pack.phr || []).find(x => x.id === "meter") || (pack.phr || [])[0];
+      return p ? { loc: p.loc, ko: p.ko || "", kr: p.kr || p.rom || "" } : null;
+    };
+    const body = $("#sheetBody");
+    const paint = () => {
+      const rr = rows(), ph = phrase();
+      const emg = emgRows(pack).slice(0, 4);
+      body.innerHTML = `<div class="sheet-head"><span class="sh-ico" style="--ac:#2C6C96"><svg><use href="#i-copy"/></svg></span>
+        <div class="sh-txt"><h2 id="sheetTitle">${ko ? "일행 브리핑 1장" : "One card for your group"}</h2><p>${esc(L(meta.name))} · ${ko ? "단톡방에 바로 보내는 카드" : "send it straight to the chat"}</p></div>
+        <button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
+        <div class="tb-card" id="tbCard">
+          <div class="tb-head"><b>${esc(L(meta.name))}</b><em>${ko ? `데이터 기준 ${updatedTxt()}` : `data ${updatedTxt()}`}</em></div>
+          <div class="tb-rows">${rr.map(r => `<div class="tb-row"><span>${esc(r.l)}</span><b>${esc(r.v)}</b></div>`).join("")}</div>
+          ${st.emg ? `<div class="tb-emg">${emg.map(e => `<span><b>${esc(e.n)}</b>${esc(e.t)}</span>`).join("")}</div>` : ""}
+          ${st.phrase && ph ? `<div class="tb-ph"><b>${esc(ph.loc)}</b><em>${esc(ph.kr)}</em><span>${esc(ph.ko)}</span></div>` : ""}
+          ${st.hotel ? `<div class="tb-hotel">${esc(hotelNote(pack) || (ko ? "숙소 메모를 먼저 적어 두세요" : "Add your hotel note first"))}</div>` : ""}
+          <div class="tb-foot">${ko ? "참고용 시세 · 현지 조건에 따라 달라질 수 있어요" : "A reference range; conditions vary"}</div>
+        </div>
+        <div class="tb-togs">
+          <button type="button" class="chip${st.emg ? " on" : ""}" data-tog="emg">${ko ? "응급번호" : "Emergency"}</button>
+          <button type="button" class="chip${st.phrase ? " on" : ""}" data-tog="phrase">${ko ? "현지어 한 줄" : "One phrase"}</button>
+          <button type="button" class="chip${st.hotel ? " on" : ""}" data-tog="hotel">${ko ? "숙소 메모 (기본 꺼짐)" : "Hotel note (off)"}</button>
+        </div>
+        ${st.hotel ? `<p class="tb-warn">${ko ? "숙소 이름·주소가 카드에 담깁니다. 보내는 상대를 확인하세요." : "Your hotel name and address go on the card — check who you send it to."}</p>` : ""}
+        <div class="tb-acts"><button type="button" class="btn-primary" id="tbShare">${ko ? "공유" : "Share"}</button><button type="button" class="btn-ghost" id="tbSave">${ko ? "이미지 저장" : "Save image"}</button></div>`;
+      body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+      body.querySelectorAll("[data-tog]").forEach(b => b.onclick = () => { const k = b.dataset.tog; st[k] = !st[k]; paint(); });
+      const build = () => buildBriefCanvas(meta, pack, rows(), st, phrase());
+      const sh = $("#tbShare");
+      if (sh) sh.onclick = async () => { const cv = await build(); shareCanvas(cv, `localvible-${meta.slug}-brief.png`, ko ? `${L(meta.name)} 정상가 3개` : ""); };
+      const sv = $("#tbSave");
+      if (sv) sv.onclick = async () => { const cv = await build(); saveCanvas(cv, `localvible-${meta.slug}-brief.png`); };
+    };
+    paint();
+    openSheet();
+  }
+  async function buildBriefCanvas(meta, pack, rows, st, phrase) {
+    const ko = state.lang === "ko";
+    const W = 1080, H = 1350;
+    const c = document.createElement("canvas"); c.width = W; c.height = H;
+    const x = c.getContext("2d");
+    x.fillStyle = "#0c0f14"; x.fillRect(0, 0, W, H);
+    const img = await loadImg(meta.im);
+    if (img) { coverDraw(x, img, W, H); x.fillStyle = "rgba(8,11,16,0.72)"; x.fillRect(0, 0, W, H); }
+    const gr = x.createLinearGradient(0, 0, 0, H);
+    gr.addColorStop(0, "rgba(6,9,13,0.55)"); gr.addColorStop(0.55, "rgba(6,9,13,0.15)"); gr.addColorStop(1, "rgba(6,9,13,0.7)");
+    x.fillStyle = gr; x.fillRect(0, 0, W, H);
+    x.textAlign = "left";
+    x.fillStyle = "#fff";
+    x.font = "700 76px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+    x.fillText(ko ? L(meta.name) : (meta.name[1] || meta.name[0]), 80, 158);
+    x.font = "500 28px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+    x.fillStyle = "rgba(255,255,255,0.72)";
+    x.fillText(ko ? `LocalVible · 데이터 기준 ${updatedTxt()}` : `LocalVible · data ${updatedTxt()}`, 80, 206);
+    let y = 320;
+    rows.forEach(r => {
+      x.fillStyle = "rgba(255,255,255,0.7)";
+      x.font = "500 32px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+      x.fillText(r.l, 80, y);
+      x.fillStyle = "#fff";
+      x.font = "700 52px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+      x.textAlign = "right"; x.fillText(r.v, W - 80, y); x.textAlign = "left";
+      y += 92;
+    });
+    if (st.emg) {
+      const emg = emgRows(pack).slice(0, 4);
+      y += 10;
+      const boxH = 90 + Math.ceil(emg.length / 2) * 52;
+      x.fillStyle = "rgba(255,255,255,0.16)"; canvasRound(x, 72, y - 44, W - 144, boxH, 18); x.fill();
+      emg.forEach((e, i) => {
+        const col = i % 2, row0 = Math.floor(i / 2);
+        const bx = 100 + col * 450, byy = y + row0 * 52;
+        x.fillStyle = "#fff";
+        x.font = "700 32px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+        x.textAlign = "left"; x.fillText(String(e.n), bx, byy);
+        x.fillStyle = "rgba(255,255,255,0.75)";
+        x.font = "500 24px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+        x.fillText(String(e.t).slice(0, 10), bx + 96, byy);
+      });
+      y += boxH + 70;
+    }
+    if (st.phrase && phrase) {
+      x.fillStyle = "#fff";
+      x.font = "600 44px 'Apple SD Gothic Neo','Noto Sans KR','Noto Sans Thai',system-ui,sans-serif";
+      x.fillText(String(phrase.loc).slice(0, 30), 80, y + 40);
+      x.fillStyle = "rgba(255,255,255,0.7)";
+      x.font = "500 26px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+      x.fillText(`${phrase.kr || ""} · ${phrase.ko || ""}`, 80, y + 82);
+      y += 150;
+    }
+    x.fillStyle = "rgba(255,255,255,0.55)";
+    x.font = "500 26px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+    x.fillText(ko ? "현장에서 부른 값은 앱에 넣으면 3초에 판정됩니다." : "Type a quote into the app for a 3-second verdict.", 80, H - 190);
+    x.fillStyle = "rgba(255,255,255,0.7)";
+    x.font = "500 24px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+    x.fillText(ko ? "참고용 시세 · 현장 조건에 따라 달라질 수 있어요 · worldlifepedia.github.io/Scamcheck" : "A reference range; conditions vary · worldlifepedia.github.io/Scamcheck", 80, H - 66);
+    return c;
+  }
 
   /* ---------- top bar & inputs ---------- */
   $("#brandBtn").onclick = () => go("#/");

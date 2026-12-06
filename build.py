@@ -1447,17 +1447,19 @@ INFO = {
      ("Contact", "worldlifepedia@gmail.com")])},
  "privacy": {
    "ko": ("개인정보처리방침", "로컬바이블의 개인정보 처리 방침.", [
-     ("수집하는 정보", "가격 제보와 설정(언어·통화·최근 도시)은 이용자 브라우저(localStorage)에만 저장됩니다. 서버로 전송하지 않습니다."),
-     ("환율", "환율 표시를 위해 open.er-api.com에 익명 요청을 보냅니다. 이름·계정 정보는 전송하지 않습니다."),
-     ("쿠키·광고", "현재 광고·추적 쿠키를 사용하지 않습니다. 제휴 링크 클릭 시 아마존 어소시에이트 쿠키가 설정될 수 있습니다."),
-     ("오프라인 저장", "오프라인으로 저장한 도시 팩(pack_*), 도시 목록, 검색 색인이 브라우저 저장소에 남습니다. 셋 다 서버로 전송되지 않고, 지우면 함께 삭제됩니다."),
-     ("삭제", "브라우저 사이트 데이터를 지우면 제보와 설정이 모두 삭제됩니다.")]),
+     ("수집하는 정보", "가격 제보·설정(언어·통화·최근 도시·여행 날짜)·동네 도장·영수증 기록은 이용자 브라우저(localStorage)에만 저장됩니다. 서버로 전송하지 않으며 이름·전화번호·이메일을 받지 않습니다."),
+     ("외부 요청", "환율 표시를 위해 open.er-api.com, 여행 날짜의 날씨 예보를 위해 api.open-meteo.com에 익명 요청을 보냅니다. 지도는 OpenStreetMap·Esri 타일을 씁니다. 이름·계정 정보는 전송하지 않습니다."),
+     ("쿠키·광고", "이 사이트는 Google AdSense 광고를 게재할 수 있고, Google을 포함한 제3자 광고 사업자는 쿠키로 광고를 표시할 수 있습니다. 맞춤 광고는 adssettings.google.com, 제3자 쿠키는 aboutads.info/choices에서 거부할 수 있습니다. 자세한 내용은 개인정보처리방침(privacy.html) 5장에 있습니다."),
+     ("오프라인 저장", "오프라인으로 저장한 도시 팩(pack_*), 도시 목록, 검색 색인, 지도·화면 캐시가 브라우저 저장소(IndexedDB·Cache Storage 포함)에 남습니다. 모두 서버로 전송되지 않고, 지우면 함께 삭제됩니다."),
+     ("제휴", "제휴 링크를 누르면 해당 사업자가 쿠키를 설정할 수 있습니다. 구매 금액은 달라지지 않습니다."),
+     ("삭제", "브라우저 사이트 데이터를 지우면 제보·설정·오프라인 저장이 모두 삭제됩니다.")]),
    "en": ("Privacy", "How LocalVible handles your data.", [
-     ("What is stored", "Price reports and settings (language, currency, recent cities) stay in your browser's localStorage. They are not sent to a server."),
-     ("Exchange rates", "We call open.er-api.com anonymously to show home-currency values. No name or account data is sent."),
-     ("Cookies and ads", "No ad or tracking cookies. Clicking an affiliate link may set an Amazon Associates cookie."),
-     ("Offline cache", "Cities you saved for offline use (pack_*), the city list and the search index stay in your browser's storage. None of it is sent to a server, and clearing site data removes it."),
-     ("Deletion", "Clearing site data removes your reports and settings.")])},
+     ("What is stored", "Price reports, settings (language, currency, recent cities, trip dates), district stamps and receipt notes stay in your browser's localStorage. Nothing is sent to a server, and we do not collect your name, phone or email."),
+     ("External calls", "We call open.er-api.com for exchange rates and api.open-meteo.com for the forecast on your travel dates, and use OpenStreetMap/Esri map tiles. No name or account data is sent."),
+     ("Cookies and ads", "This site may show Google AdSense ads; Google and other third-party vendors may use cookies to serve them. Opt out of personalised ads at adssettings.google.com and third-party cookies at aboutads.info/choices. Section 5 of the privacy policy (privacy.html) has the details."),
+     ("Offline cache", "Cities saved for offline use (pack_*), the city list, the search index and map/screen caches stay in your browser (IndexedDB and Cache Storage included). None of it is sent to a server, and clearing site data removes it."),
+     ("Affiliate", "Clicking an affiliate link may set a cookie from that partner. The price you pay does not change."),
+     ("Deletion", "Clearing site data removes your reports, settings and offline copies.")])},
  "methodology": {
    "ko": ("데이터 기준", "시세·판정 기준과 검증 방법.", [
      ("범위", "모든 가격은 현지 통화 기준 정상 범위(하한–상한)입니다. 2026년 공개 요금표(공항·택시·입장권)와 현지 물가 자료, 여행자 물가 글을 교차해 만들었습니다. 직접 현장 관측한 값이 아닙니다."),

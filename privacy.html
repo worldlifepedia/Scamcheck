@@ -18,9 +18,9 @@
 <section class="d-sec"><h2>1. 처리하는 정보</h2>
 <table class="d-table">
 <tr><th>구분</th><th>내용</th><th>저장 위치</th></tr>
-<tr><td>설정</td><td>언어, 내 나라·통화, 최근에 본 도시, 야간 모드, 여행 날짜</td><td>브라우저 저장소(이 기기)</td></tr>
-<tr><td>제보</td><td>이용자가 직접 적은 가격·장소·메모</td><td>브라우저 저장소(이 기기)</td></tr>
-<tr><td>오프라인 저장</td><td>내려받은 도시 데이터, 지도 조각, 글꼴</td><td>브라우저 저장소(이 기기)</td></tr>
+<tr><td>설정</td><td>언어, 내 나라·통화, 최근에 본 도시, 야간 모드, 여행 날짜, 동네 도장</td><td>브라우저 localStorage(이 기기)</td></tr>
+<tr><td>제보·영수증 기록</td><td>이용자가 직접 적은 가격·장소·메모, 영수증 카드에 넣은 금액·품목</td><td>브라우저 localStorage(이 기기)</td></tr>
+<tr><td>오프라인 저장</td><td>내려받은 도시 데이터(약 7~9MB), 지도·화면 캐시, 글꼴</td><td>브라우저 IndexedDB·Cache Storage(이 기기)</td></tr>
 <tr><td>접속 기록</td><td>정적 호스팅 사업자가 서버 운영을 위해 남기는 접속 로그(IP, 브라우저 종류, 시각)</td><td>호스팅 사업자 서버</td></tr>
 </table>
 <p>이름, 휴대폰 번호, 이메일 주소, 계좌·카드 정보, 위치 정보를 앱이 수집하지 않습니다. 위치 기능을 쓰지 않으며, 기기의 GPS를 읽지 않습니다.</p>
@@ -44,6 +44,7 @@
 <table class="d-table">
 <tr><th>서비스</th><th>무엇을 위해</th><th>보내는 것</th></tr>
 <tr><td>open.er-api.com</td><td>실시간 환율</td><td>통화 코드, 일반적인 웹 요청 정보</td></tr>
+<tr><td>api.open-meteo.com</td><td>여행 날짜의 날씨 예보</td><td>도시 좌표, 날짜, IP</td></tr>
 <tr><td>tile.openstreetmap.org</td><td>지도 배경</td><td>지도 위치(타일 좌표), IP</td></tr>
 <tr><td>server.arcgisonline.com</td><td>지도 배경·지명</td><td>지도 위치(타일 좌표), IP</td></tr>
 <tr><td>unpkg.com</td><td>지도 라이브러리(Leaflet) 내려받기</td><td>일반적인 웹 요청 정보</td></tr>
@@ -52,9 +53,17 @@
 <p>이 과정에서 이용자의 IP 주소와 브라우저 정보가 각 사업자에게 전달되며, 사업자는 자체 방침에 따라 처리합니다. 국외 사업자(미국 등)로 전송될 수 있습니다.</p>
 </section>
 
-<section class="d-sec"><h2>5. 쿠키와 광고</h2>
-<p>저희가 직접 심는 추적 쿠키는 없습니다. 현재 화면에 광고를 게재하지 않습니다. 광고를 넣게 되면 이 방침을 먼저 고치고 시행일을 올린 뒤, 광고 사업자의 쿠키 사용과 거부 방법을 함께 안내합니다.</p>
-<p>제휴 링크(쿠팡 파트너스, Amazon Associates, Klook, Airalo 등)를 눌러 그 사이트로 이동하면 해당 사업자가 쿠키를 설정할 수 있습니다. 그때부터는 그 사이트의 개인정보처리방침이 적용됩니다.</p>
+<section class="d-sec"><h2>5. 쿠키·광고·제휴</h2>
+<p>저희가 직접 심는 추적 쿠키는 없습니다. 앱은 회원가입 없이 동작하고, 설정·제보·영수증은 위 표처럼 이 기기에만 저장됩니다.</p>
+<p><b>광고(Google AdSense)</b> — 이 사이트는 Google AdSense 광고를 게재할 수 있습니다. Google을 포함한 제3자 광고 사업자는 쿠키(예: DoubleClick DART 쿠키)를 사용해 이용자가 이 사이트나 다른 사이트를 방문한 기록을 바탕으로 광고를 표시할 수 있습니다.</p>
+<ul class="d-list">
+<li>Google의 광고 쿠키 사용에 대한 자세한 내용과 거부 방법: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/ads</a></li>
+<li>맞춤 광고 끄기: <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">adssettings.google.com</a></li>
+<li>제3자 광고 사업자의 쿠키 일괄 거부(미국·캐나다 등): <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">aboutads.info/choices</a>, 유럽: <a href="https://www.youronlinechoices.com/" target="_blank" rel="noopener noreferrer">youronlinechoices.com</a></li>
+</ul>
+<p>광고는 페이지 내용과 분리해 표시하며, 저희가 가격 데이터나 판정 결과를 광고비를 받고 바꾸지 않습니다. 광고 차단 도구를 쓰셔도 앱의 시세·판정 기능은 그대로 동작합니다.</p>
+<p><b>제휴 링크</b> — 쿠팡 파트너스, Amazon Associates, Klook, Airalo 등 제휴 링크를 눌러 그 사이트로 이동하면 해당 사업자가 쿠키를 설정할 수 있습니다. 그때부터는 그 사이트의 개인정보처리방침이 적용되고, 저희는 구매 금액의 일부를 수수료로 받을 수 있습니다. 이용자가 내는 금액은 달라지지 않습니다.</p>
+<p>브라우저 설정에서 쿠키를 모두 차단해도 시세 확인·3초 판정·쇼카드는 사용할 수 있습니다.</p>
 </section>
 
 <section class="d-sec"><h2>6. 제3자 제공과 처리위탁</h2>
@@ -84,7 +93,7 @@
 
 <section class="d-sec"><h2>11. 방침 변경</h2>
 <p>내용이 바뀌면 이 페이지에 먼저 올리고 시행일을 적습니다. 중요한 변경은 앱 첫 화면에서도 알립니다.</p>
-<p class="d-small">공고일 2026년 12월 3일 · 시행일 2026년 12월 3일</p>
+<p class="d-small">공고일 2026년 12월 6일 · 시행일 2026년 12월 6일</p>
 </section>
 </main>
 <footer class="doc-foot"><p>© 2026 LocalVible · worldlifepedia · 데이터 기준 2026-12-01 · Amazon Associate로서 해당 구매에서 수수료를 받습니다. 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다.</p>
