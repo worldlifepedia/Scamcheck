@@ -2056,8 +2056,10 @@
     const cm = (cs.climate.months || [])[m - 1];
     if (!cm) return;
     const season = (cs.climate.seasons || []).find(sn => (sn.from <= sn.to ? (m >= sn.from && m <= sn.to) : (m >= sn.from || m <= sn.to)));
-    const seasonTxt = season ? L(season.label) : "";
-    const packTxt = season ? L(season.pack) : "";
+    // climate text is {ko,en}, so L() (which reads [ko,en]) returned "" and the
+    // card printed "22~31° · 비 4일" with the season name and packing line missing.
+    const seasonTxt = season ? LB(season.label) : "";
+    const packTxt = season ? LB(season.pack) : "";
     const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
     const events = holidayHits(cs, today, addDays(today, 30)).slice(0, 3);
     box.innerHTML = `<div class="hbs-head"><h2>${ko ? `${m}월의 ${L(meta.name)}` : `${L(meta.name)} in ${MON[m - 1]}`}</h2>
@@ -8594,7 +8596,7 @@
     const cm = (cs.climate.months || [])[m - 1];
     if (!cm) return "";
     const season = (cs.climate.seasons || []).find(sn => (sn.from <= sn.to ? (m >= sn.from && m <= sn.to) : (m >= sn.from || m <= sn.to)));
-    const sLbl = season ? String(L(season.label) || "").trim() : "";
+    const sLbl = season ? String(LB(season.label) || "").trim() : "";
     return `${cm.lo}~${cm.hi}°C${sLbl ? ` · ${sLbl}` : ""} · ${ko ? `${m}월 평년` : `${m}-month average`}`;
   }
   function rhythmNowLine(slug, ko) {
