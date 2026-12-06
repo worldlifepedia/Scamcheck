@@ -6812,8 +6812,8 @@
         <p class="judge-cond">${esc(judgeCondFor(it))}</p>
         <div class="verdict" id="verdict"><span class="v-chip">—</span><span class="v-main">${t("verdictIdle")}</span><span class="v-sub"></span></div>
         <div class="vf" id="jFacts" hidden></div>
-        <div class="offer-slot" id="offerSlot"></div>
         <div class="judge-rec"><button type="button" class="btn-primary" id="jLedger" hidden>${ko ? "이 값으로 가계부 기록" : "Record this in the ledger"}</button></div>
+        <div class="offer-slot" id="offerSlot"></div>
       </div>`;
   }
 
@@ -10461,7 +10461,7 @@
     box.hidden = false;
     box.className = "vf" + (a.unit > a.fairMid * 1.05 ? " over" : a.unit > 0 && a.unit <= a.fairMid ? " ok" : "");
     box.innerHTML = rows.map(r => `<div class="vf-r"><span>${esc(r[0])}</span><b>${r[1]}</b></div>`).join("")
-      + `<p class="vf-n">${ko ? `환율 ${fxLine(cur) || "기준"} · 수수료는 도구 탭에서 한 번만 정합니다` : `Rate ${fxLine(cur) || "reference"} · the fee is set once on the Tools tab`}</p>`;
+      + `<p class="vf-n">${ko ? `${fxLine(cur) || "기준 환율"} · 수수료는 도구 탭에서` : `${fxLine(cur) || "reference rate"} · fee set on Tools`}</p>`;
     if (btn) { btn.hidden = false; btn.disabled = false; }
   }
   function wireJudge(it, city) {
@@ -10742,7 +10742,7 @@
       ev.stopPropagation();
       if (b.dataset.arm !== "1") {
         b.dataset.arm = "1"; b.textContent = ko ? "삭제?" : "Sure?";
-        setTimeout(() => { if (b.isConnected && b.dataset.arm === "1") { b.dataset.arm = ""; b.textContent = "✕"; } }, 2600);
+        setTimeout(() => { if (b.isConnected && b.dataset.arm === "1") { b.dataset.arm = ""; b.textContent = "✕"; } }, 4000);
         return;
       }
       lgDelEntry(b.dataset.lgx);
@@ -10773,7 +10773,7 @@
       const d = new Date(e.ts);
       const date = lgDayKey(e.ts);
       const time = `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
-      return [date, time, lgCatLabel(e.cat), e.name, e.qty, e.amount, e.cur, Math.round(lgCost(e)), e.pay, e.verdict, e.memo].map(esc2).join(",");
+      return [date, time, lgCatLabel(e.cat), e.name || lgCatLabel(e.cat), e.qty, e.amount, e.cur, Math.round(lgCost(e)), e.pay, e.verdict, e.memo].map(esc2).join(",");
     });
     // BOM so Korean Excel opens the file as UTF-8 instead of mojibake
     const csv = "\ufeff" + [head.join(",")].concat(rows).join("\r\n");
