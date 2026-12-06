@@ -2742,6 +2742,7 @@
   }
 
   const TIP_SEGS = [
+    { k: "guide", ko: "도시 가이드", en: "City guide", ico: "i-book" },
     { k: "vibe", ko: "LocalVibe", en: "LocalVibe", ico: "i-star" },
     { k: "phrase", ko: "기본 회화", en: "Phrases", ico: "i-chat" },
     { k: "show", ko: "쇼카드", en: "Show cards", ico: "i-tag" },
@@ -2794,7 +2795,7 @@
     box.innerHTML = TIP_SEGS.map(s => `<button type="button" class="tip-seg${seg === s.k ? " on" : ""}" data-tip-seg="${s.k}" aria-pressed="${seg === s.k}">
       <svg><use href="#${s.ico}"/></svg>${esc(ko ? s.ko : s.en)}</button>`).join("");
     box.querySelectorAll("[data-tip-seg]").forEach(b => b.onclick = () => {
-      state.tipSeg = state.tipSeg === b.dataset.tipSeg ? "guide" : b.dataset.tipSeg;
+      state.tipSeg = b.dataset.tipSeg;
       renderTips(pack);
       window.scrollTo({ top: Math.max(0, box.getBoundingClientRect().top + window.scrollY - 60), behavior: reduceMotion() ? "auto" : "smooth" });
     });
@@ -4629,7 +4630,11 @@
       const cc = $("#hpCancel");
       if (cc) cc.onclick = () => { map.off("click", onClick); tmp.remove(); hotelBarPaint(); };
     };
-    const onClick = (e) => { tmp.setLatLng(e.latlng); paintBar(); };
+    const onClick = (e) => {
+      const t = e.originalEvent && e.originalEvent.target;
+      if (t && t.closest && t.closest(".leaflet-marker-icon")) return;
+      tmp.setLatLng(e.latlng); paintBar();
+    };
     map.on("click", onClick);
     paintBar();
     bar.scrollIntoView({ block: "nearest", behavior: reduceMotion() ? "auto" : "smooth" });
