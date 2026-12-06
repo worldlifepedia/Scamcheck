@@ -10868,9 +10868,24 @@
         if (x.measureText(line + ch).width > W - PAD * 2 - 40) { lines.push(line); line = ch; } else line += ch;
       });
       lines.push(line);
-      lines.slice(0, 3).forEach((ln, i) => x.fillText(i === 0 ? `“${ln}` : ln, PAD, y + i * 50));
-      const last = Math.min(3, lines.length) - 1;
-      x.fillText(`${lines[last]}”`, PAD, y + last * 50 + 52);
+      const shown = Math.min(3, lines.length);
+      lines.slice(0, shown).forEach((ln, i) => {
+        const txt = (i === 0 ? "“" : "") + ln + (i === shown - 1 ? "”" : "");
+        x.fillText(txt, PAD, y + i * 50);
+      });
+      y += shown * 50;
+    }
+    // a card this tall needs something below the numbers; the city's own name,
+    // set low and quiet, carries the picture upward without adding a claim
+    if (meta && y < H - 520) {
+      x.save();
+      x.globalAlpha = 0.07;
+      x.fillStyle = "#ffffff";
+      x.textAlign = "center";
+      x.font = "800 132px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
+      x.fillText(L(meta.name).slice(0, 12), W / 2, H - 330);
+      x.restore();
+      x.textAlign = "left";
     }
     x.fillStyle = "rgba(255,255,255,.42)";
     x.font = "500 22px 'Noto Sans','Apple SD Gothic Neo',system-ui,sans-serif";
