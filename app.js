@@ -10598,7 +10598,7 @@
       verdict: p.verdict || "",
     };
     const body = $("#sheetBody");
-    const catChips = () => LG_CATS.map(c => `<button type="button" class="chip${st.cat === c[0] ? " on" : ""}" data-lg-cat="${c[0]}">${esc(ko ? c[1] : c[2])}</button>`).join("");
+    const catChips = () => LG_CATS.map(c => `<button type="button" class="chip${st.cat === c[0] ? " on" : ""}" data-lg-cat="${c[0]}" aria-pressed="${st.cat === c[0]}">${esc(ko ? c[1] : c[2])}</button>`).join("");
     body.innerHTML = `
       <div class="sheet-head"><span class="sh-ico" style="--ac:#0F766E"><svg><use href="#i-receipt"/></svg></span>
         <div class="sh-txt"><h2 id="sheetTitle">${ko ? "가계부에 기록" : "Add to the ledger"}</h2><p>${esc(meta ? L(meta.name) : (ko ? "내 여행" : "My trip"))} · ${ko ? "이 기기에만 저장" : "this device only"}</p></div>
@@ -10612,8 +10612,8 @@
         <label class="lgq-name"><span>${ko ? "이름 (선택)" : "Name (optional)"}</span>
           <input id="lgName" type="text" autocomplete="off" value="${esc(st.name)}" placeholder="${ko ? "예: 야시장 국수" : "e.g. night market noodles"}"></label>
         <div class="lgq-pay">
-          <button type="button" class="chip${st.pay === "cash" ? " on" : ""}" data-lg-pay="cash">${ko ? "현금" : "Cash"}</button>
-          <button type="button" class="chip${st.pay === "card" ? " on" : ""}" data-lg-pay="card">${ko ? "카드" : "Card"}</button>
+          <button type="button" class="chip${st.pay === "cash" ? " on" : ""}" data-lg-pay="cash" aria-pressed="${st.pay === "cash"}">${ko ? "현금" : "Cash"}</button>
+          <button type="button" class="chip${st.pay === "card" ? " on" : ""}" data-lg-pay="card" aria-pressed="${st.pay === "card"}">${ko ? "카드" : "Card"}</button>
           <span class="lgq-fee">${ko ? `카드면 수수료 ${feeLbl()} 포함해 예산에 잡아요` : `Card entries carry the ${feeLbl()} fee in the budget`}</span>
         </div>
         <label class="lgq-name"><span>${ko ? "한 줄 메모 (선택)" : "Note (optional)"}</span>
@@ -10643,11 +10643,11 @@
     const memo = $("#lgMemo"); if (memo) memo.addEventListener("input", () => { st.memo = memo.value; });
     body.querySelectorAll("[data-lg-cat]").forEach(b => b.onclick = () => {
       st.cat = b.dataset.lgCat;
-      body.querySelectorAll("[data-lg-cat]").forEach(x => x.classList.toggle("on", x === b));
+      body.querySelectorAll("[data-lg-cat]").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
     });
     body.querySelectorAll("[data-lg-pay]").forEach(b => b.onclick = () => {
       st.pay = b.dataset.lgPay;
-      body.querySelectorAll("[data-lg-pay]").forEach(x => x.classList.toggle("on", x === b));
+      body.querySelectorAll("[data-lg-pay]").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
     });
     body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
     paintBadge();
