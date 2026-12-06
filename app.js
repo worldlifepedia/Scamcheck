@@ -1606,6 +1606,7 @@
     let data;
     try { data = await loadLV120(); } catch (e) { return; }
     if (!data) return;
+    await loadSeason();
     await loadRhythm();
     if (!box.isConnected || state.view !== "home") return;
     const p = S.prefs();
@@ -1730,7 +1731,7 @@
           ${c.local ? `<div class="lvc-local"><i>✓</i><span><b>${ko ? "현지인의 실제 선택" : "What locals do"}</b>${esc(c.local)}</span></div>` : ""}
         </div>
         <div class="lvc-acts">
-          ${hasSpot ? `<button type="button" class="btn-primary" id="lvcSpot">📍 ${esc(ko ? `${c.area} 스팟 보기` : `Spots in ${c.area}`)}</button>` : ""}
+          ${hasSpot ? `<button type="button" class="btn-primary" id="lvcSpot">📍 ${esc(ko ? `${c.areaName || c.area} 스팟 보기` : `Spots in ${c.areaName || c.area}`)}</button>` : ""}
           <button type="button" class="${hasSpot ? "btn-ghost" : "btn-primary"}" id="lvcJudge">${ko ? "이 도시 가격 판정" : "Check a price here"}</button>
         </div>
         <p class="lvc-note">${ko ? `${esc((LV120.data && LV120.data.updated) || "2026.12").replace(/-/g, ".")} 기준 · 보통 이렇다는 안내이며, 매장 사정은 현장에서 확인하세요.` : `As of ${(LV120.data && LV120.data.updated) || "2026.12"}; check the place on the day.`}</p>
@@ -4522,10 +4523,13 @@
       return;
     }
     const near = hotelNearSpots(city, pin, 4);
-    const taxi = taxiEstimate(pack, near[0] ? near[0].km : 0);
+    // A city-level reference, not "to the closest pin": 3 km is the short ride a
+    // traveller actually takes, and the city's own meter row scales it.
+    const taxiKm = Math.max(3, near[0] ? near[0].km : 0);
+    const taxi = taxiEstimate(pack, taxiKm);
     const taxiTxt = taxi ? `${money(taxi.lo, meta.sym, meta.cur)}–${money(taxi.hi, meta.sym, meta.cur)}${homeAmtRange(taxi.lo, taxi.hi, pack.cur) ? ` (${homeAmtRange(taxi.lo, taxi.hi, pack.cur)})` : ""}` : "";
     bar.innerHTML = `<div class="hb-card">
-      <div class="hb-h"><span class="hb-ico">🏠</span><span class="hb-t"><b>${ko ? "내 숙소" : "My hotel"}</b><em>${esc(pin.label || (ko ? "지도에서 고른 위치" : "Pinned spot"))}${pin.area ? ` · ${esc(pin.area)}` : ""}</em></span>
+      <div class="hb-h"><span class="hb-ico">🏠</span><span class="hb-t"><b>${ko ? "내 숙소" : "My hotel"}</b><em>${esc(pin.label || (ko ? "지도에서 고른 위치" : "Pinned spot"))}${pin.area && pin.area !== pin.label ? ` · ${esc(pin.area)}` : ""}</em></span>
         <button type="button" class="hb-mini" id="hbEdit">${ko ? "수정" : "Edit"}</button>
         <button type="button" class="hb-mini danger" id="hbDel">${ko ? "삭제" : "Delete"}</button></div>
       <p class="hb-note">${ko ? "점선 원은 직선 1.2km · 실제 길과 이동 시간은 다릅니다" : "Dotted ring is a 1.2 km straight line"}</p>
@@ -4533,7 +4537,7 @@
         <div class="hb-near">${near.map(x => `<button type="button" class="hb-row" data-hb-spot="${esc(x.s.id)}">
           <span class="hb-n"><b>${esc(L(x.s.n))}</b><em>${esc((SPOT_KIND[x.s.k] || SPOT_KIND.sight)[ko ? 0 : 1])} · ${ko ? "직선" : "→"} ${esc(distTxt(x.km))}</em>${walkTxt(x.km, ko) ? `<span class="hb-walk">${esc(walkTxt(x.km, ko))}</span>` : ""}</span>
           <svg class="hb-chev"><use href="#i-chev"/></svg></button>`).join("")}</div>` : ""}
-      ${taxiTxt ? `<p class="hb-taxi">🚕 ${ko ? `택시 참고 · 가까운 스팟까지 약 ${esc(taxiTxt)}` : `Taxi reference · ${esc(taxiTxt)}`}<em>${ko ? `미터기 ${taxi.km}km 기준 추정 · 교통 실황 미반영 · 호객 흥정가 주의` : `estimated from the ${taxi.km} km meter row`}</em></p>` : ""}
+      ${taxiTxt ? `<p class="hb-taxi">🚕 ${ko ? `택시 참고 · 시내 약 ${taxiKm.toFixed(0)}km ${esc(taxiTxt)}` : `Taxi reference · ${esc(taxiTxt)}`}<em>${ko ? `미터기 ${taxi.km}km 기준 추정 · 교통 실황 미반영 · 호객 흥정가 주의` : `estimated from the ${taxi.km} km meter row`}</em></p>` : ""}
       <div class="hb-acts"><button type="button" class="btn-ghost" id="hbFit">${ko ? "지도에서 보기" : "Show on map"}</button><button type="button" class="btn-ghost" id="hbPlace">${ko ? "지도에서 미세조정" : "Fine-tune"}</button></div>
     </div>`;
     bar.querySelectorAll("[data-hb-spot]").forEach(b => b.onclick = () => {
@@ -5471,7 +5475,7 @@
         <button class="big-action" id="toolSafe"><span class="ba-ico"><svg><use href="#i-shield"/></svg></span><span><b>${ko ? "이 도시 수법·응급" : "Scams & emergency"}</b><em>${ko ? "실제로 당하는 수법과 연락처" : "What happens here and who to call"}</em></span><svg><use href="#i-chev"/></svg></button>
         <button class="big-action" id="toolQuiz"><span class="ba-ico"><svg><use href="#i-star"/></svg></span><span><b>${ko ? "물가 감각 테스트" : "Price sense test"}</b><em>${ko ? "3문제 · 등급 범위 채점" : "3 questions, graded on the range"}</em></span><svg><use href="#i-chev"/></svg></button>
         <button class="big-action" id="toolReceipt"><span class="ba-ico"><svg><use href="#i-receipt"/></svg></span><span><b>${ko ? "오늘의 영수증" : "Today's receipt"}</b><em>${ko ? "낸 금액을 9:16 카드로" : "The amount you paid as a 9:16 card"}</em></span><svg><use href="#i-chev"/></svg></button>
-        <button class="big-action" id="toolBrief"><span class="ba-ico"><svg><use href="#i-copy"/></svg></span><span><b>${ko ? "일행 브리핑 1장" : "One card for the group"}</b><em>${ko ? "정상가 3개 · 응급번호 · 현지어" : "3 prices, emergency numbers, a phrase"}</em></span><svg><use href="#i-chev"/></svg></button>
+        <button class="big-action" id="toolBrief"><span class="ba-ico"><svg><use href="#i-copy"/></svg></span><span><b>${ko ? "일행 브리핑 1장" : "One card for the group"}</b><em>${ko ? "최대 6개 · 원화 병기 · 응급번호" : "up to 6 prices in home currency"}</em></span><svg><use href="#i-chev"/></svg></button>
       </section>`;
     const sel = $("#toolCitySel");
     if (sel) sel.onchange = () => { state.toolCity = sel.value; S.setPref("toolCity", sel.value); renderTools(); };
@@ -10076,11 +10080,15 @@
       || items.filter(i => (re.test(i.n[0]) || re.test(i.n[1] || "")) && !(not && not.test(`${i.n[0]} ${i.n[1] || ""}`)))
         .sort((a, b) => (b.top === 1) - (a.top === 1) || L(a.n).length - L(b.n).length)[0] || null;
     const AIR = "__air";
-    const airItem = meta.airTaxi && meta.airTaxi.f ? { id: AIR, n: [meta.airTaxi.n ? L(meta.airTaxi.n) : "공항 택시", "Airport taxi"], f: meta.airTaxi.f, c: "taxi", s: ["", ""] } : null;
+    const airName = (meta.airTaxi && meta.airTaxi.n) ? L(meta.airTaxi.n) : "";
+    const airReal = (airName && items.find(i => L(i.n) === airName))
+      || items.find(i => /공항.*택시|airport taxi/i.test(`${i.n[0]} ${i.n[1] || ""}`) && !/심야|할증|surcharge|night|디즈니|disney|라데팡스|la défense|몽파르나스|montparnasse|에펠|eiffel|오페라|opera/i.test(`${i.n[0]} ${i.n[1] || ""}`))
+      || null;
+    const airItem = airReal || (meta.airTaxi && meta.airTaxi.f ? { id: AIR, n: [airName || "공항 택시", "Airport taxi"], f: meta.airTaxi.f, c: "taxi", s: ["", ""] } : null);
     const meal = bySuf("-meal", /^(로컬 한 끼|현지 한 끼|한 끼 식사|local meal)$/i);
     const coffee = bySuf("-coffee", /아메리카노|카페 커피|americano|cafe coffee|coffee/i, /아이스크림|ice cream|원두|bean|250\s*g/i);
     const st = {
-      sel: new Set([airItem ? AIR : null, meal ? meal.id : null, coffee ? coffee.id : null].filter(Boolean)),
+      sel: new Set([airItem ? airItem.id : null, meal ? meal.id : null, coffee ? coffee.id : null].filter(Boolean)),
       emg: true, phrase: true, hotel: "", hotelOpen: false, q: "",
     };
     const pool = () => (airItem ? [airItem] : []).concat(items);
