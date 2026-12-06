@@ -7,7 +7,7 @@
   // One version string for every place the app shows its own version. It used to
   // drift (settings said v8.2, my trip said v9), so the settings sheet and the trip
   // summary now read this one constant.
-  const VER = "11.9";
+  const VER = "12.0";
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -1579,31 +1579,175 @@
     });
   }
 
-  /* the culture rail, one screen further down so the picker stays in the first view */
+  /* the culture directory: my city's three scenes, six city rows and the full 53 */
+  const HOME_VIBE_SIX = ["bangkok", "barcelona", "tokyo", "da-nang", "taipei", "paris"];
+  function lvPickForNow(cards, slug, n) {
+    const clock = cityClock(slug);
+    const h = clock ? Math.floor(clock.min / 60) : -1;
+    const slotNow = h < 0 ? -1 : h < 5 ? 4 : h < 11 ? 0 : h < 17 ? 1 : h < 19.5 ? 2 : 3;
+    const scored = cards.map((c, i) => {
+      const si = SLOT_ORDER.indexOf(c.slot);
+      const d = (si >= 0 && slotNow >= 0) ? Math.min(Math.abs(si - slotNow), SLOT_ORDER.length - Math.abs(si - slotNow)) : 9;
+      return { c, i, s: d * 10 + (c.kind === "meal" ? 0 : 1) };
+    }).sort((a, b) => a.s - b.s || a.i - b.i);
+    return scored.slice(0, n);
+  }
+  function lvRowHTML(card, idx, ko, withArea) {
+    return `<button type="button" class="lv-row" data-hv-card="${idx}">
+      <span class="lv-row-slot">${esc(slotLabel(card.slot, ko))}</span>
+      <span class="lv-row-t"><b>${esc(ko ? card.title[0] : (card.title[1] || card.title[0]))}</b><em>${esc(card.word)}${card.pron ? ` · ${esc(card.pron)}` : ""}</em></span>
+      ${withArea && card.area ? `<span class="lv-row-a">${esc(card.area)}</span>` : ""}
+      <svg class="lv-chev"><use href="#i-chev"/></svg></button>`;
+  }
   async function paintHomeVibe() {
     const box = $("#homeVibe");
     if (!box) return;
     const ko = state.lang === "ko";
     let data;
-    try { data = await loadLocal(); } catch (e) { return; }
+    try { data = await loadLV120(); } catch (e) { return; }
+    if (!data) return;
+    await loadRhythm();
     if (!box.isConnected || state.view !== "home") return;
-    const rows = [];
-    HOME_LOCAL.forEach(slug => {
-      const cards = (data && data.cities && data.cities[slug]) || [];
-      const c = cards.find(x => x.img);
-      const meta = (state.list || []).find(x => x.slug === slug);
-      if (c && meta) rows.push({ slug, c, meta });
-    });
-    if (rows.length < 3) return;
+    const p = S.prefs();
+    const mySlug = (state.city && data.cities[state.city]) ? state.city
+      : (p.lastCity && data.cities[p.lastCity]) ? p.lastCity : "bangkok";
+    if (!data.cities[mySlug]) return;
+    const myMeta = (state.list || []).find(c => c.slug === mySlug) || { name: data.cities[mySlug].name, countrySlug: "thailand" };
+    const myCards = lvCards(data, mySlug);
+    const mine = lvPickForNow(myCards, mySlug, 3);
+    const total = Object.keys(data.cities).reduce((a, s) => a + lvCards(data, s).length, 0);
+    const LV_FALLBACK = ["osaka", "hanoi", "singapore", "london", "new-york", "bali", "chiang-mai", "cebu"];
+    const six = HOME_VIBE_SIX.concat(LV_FALLBACK).filter((s, i, a) => s !== mySlug && data.cities[s] && a.indexOf(s) === i).slice(0, 6);
     box.hidden = false;
-    box.innerHTML = `<div class="hl-head"><h2>LocalVibe</h2><span>${ko ? "현지인은 이렇게 산다" : "How locals actually live"}</span></div>
-      <div class="hl-rail">${rows.map(r => `<button type="button" class="hl-card" data-hl="${esc(r.slug)}">
-        <span class="hl-ph"><img src="${esc(r.c.img)}" alt="" loading="lazy" decoding="async"><b>${esc(r.c.word)}</b></span>
-        <span class="hl-n">${esc(L(r.meta.name))}</span>
-      </button>`).join("")}</div>`;
-    box.querySelectorAll("[data-hl]").forEach(b => b.onclick = () => go("#/c/" + b.dataset.hl));
+    box.innerHTML = `<div class="hl-head"><h2>LocalVibe</h2><span>${ko ? `현지인은 이렇게 산다 · ${total}편` : `${total} local scenes`}</span></div>
+      <div class="hv-my">
+        <button type="button" class="hv-my-h" data-hv-open="${esc(mySlug)}">
+          <span class="hv-my-f">${flagBadge(ISO2[myMeta.countrySlug] || "")}</span>
+          <b>${esc(L(myMeta.name))}</b><em>${ko ? `내 도시 · ${myCards.length}편` : `${myCards.length} scenes`}</em>
+          <span class="hv-more">${ko ? "전체 보기" : "See all"}<svg><use href="#i-chev"/></svg></span>
+        </button>
+        <div class="lv-list">${mine.map(x => lvRowHTML(x.c, x.i, ko, false)).join("")}</div>
+      </div>
+      <div class="hv-grid">${six.map(s => {
+        const m = (state.list || []).find(c => c.slug === s) || { name: data.cities[s].name, countrySlug: "" };
+        return `<button type="button" class="hv-city" data-hv-city="${esc(s)}">
+          <span class="hv-city-n">${flagBadge(ISO2[m.countrySlug] || "")} ${esc(L(m.name))}</span>
+          <b>${lvCards(data, s).length}<em>${ko ? "편" : ""}</em></b></button>`;
+      }).join("")}</div>
+      <button type="button" class="hv-all" id="hvAll">${ko ? `도시 전체 ${Object.keys(data.cities).length}곳` : `All ${Object.keys(data.cities).length} cities`}<svg><use href="#i-chev"/></svg></button>`;
+    box.querySelectorAll("[data-hv-card]").forEach(b => b.onclick = () => openLocalVibeCard(mySlug, +b.dataset.hvCard));
+    const oh = box.querySelector("[data-hv-open]");
+    if (oh) oh.onclick = () => openLocalVibeList(oh.dataset.hvOpen);
+    box.querySelectorAll("[data-hv-city]").forEach(b => b.onclick = () => openLocalVibeList(b.dataset.hvCity));
+    const all = box.querySelector("#hvAll");
+    if (all) all.onclick = openLocalVibeAll;
   }
 
+  /* ---------- LocalVibe: one city's list, the full directory, and the card sheet ----------
+     Tapping a card never drops the reader into the city hub. It opens the card
+     itself: title, time of day, district, the local routine, trap vs local, and
+     only a spot link when the card's district really exists in the spot data. */
+  async function openLocalVibeList(slug) {
+    const ko = state.lang === "ko";
+    const data = await loadLV120();
+    if (!data || !data.cities[slug]) return;
+    const meta = cityMeta(slug) || { name: data.cities[slug].name, slug };
+    const cards = lvCards(data, slug);
+    const body = $("#sheetBody");
+    const head = `<div class="sheet-head"><span class="sh-ico" style="--ac:var(--brand)"><svg><use href="#i-star"/></svg></span>
+      <div class="sh-txt"><h2 id="sheetTitle">${esc(L(meta.name))} LocalVibe</h2><p>${ko ? `현지인만 아는 이 도시의 하루 · ${cards.length}편` : `${cards.length} local scenes`}</p></div>
+      <button class="iconbtn" data-close aria-label="${ko ? "닫기" : "Close"}"><svg><use href="#i-close"/></svg></button></div>`;
+    body.innerHTML = head + `<div class="lv-sheet-list">${cards.map((c, i) => `<button type="button" class="lv-sheet-row" data-lv-open="${i}">
+        <span class="lv-row-slot">${esc(slotLabel(c.slot, ko))}</span>
+        <span class="lv-sheet-t"><b>${esc(ko ? c.title[0] : (c.title[1] || c.title[0]))}</b>
+          <em>${esc(c.word)}${c.pron ? ` · ${esc(c.pron)}` : ""}${c.area ? ` · ${esc(c.area)}` : ""}</em>
+          <span>${esc(clip(c.routine, 78))}</span></span>
+        <svg class="lv-chev"><use href="#i-chev"/></svg></button>`).join("")}</div>
+      <button type="button" class="btn-ghost lv-city-btn" id="lvOpenCity">${ko ? "이 도시 물가·꿀팁 열기" : "Open the city"}<svg><use href="#i-chev"/></svg></button>`;
+    body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    body.querySelectorAll("[data-lv-open]").forEach(b => b.onclick = () => openLocalVibeCard(slug, +b.dataset.lvOpen, true));
+    const oc = $("#lvOpenCity");
+    if (oc) oc.onclick = () => { closeSheet(); go("#/c/" + slug); };
+    openSheet();
+  }
+  async function openLocalVibeAll() {
+    const ko = state.lang === "ko";
+    const data = await loadLV120();
+    if (!data) return;
+    const body = $("#sheetBody");
+    const st = state.lvAll || (state.lvAll = { region: "all", q: "" });
+    const totalCards = Object.values(data.cities).reduce((a, c) => a + c.cards.length, 0);
+    const paintList = () => {
+      const q = st.q.trim().toLowerCase();
+      const all = Object.keys(data.cities).map(s => {
+        const m = (state.list || []).find(c => c.slug === s) || { region: "", name: data.cities[s].name, countrySlug: "" };
+        return { slug: s, m, cards: lvCards(data, s) };
+      }).filter(x => x.cards.length && (st.region === "all" || x.m.region === st.region))
+        .filter(x => !q || L(x.m.name).toLowerCase().includes(q) || x.cards.some(c => `${c.title[0]} ${c.title[1] || ""} ${c.word}`.toLowerCase().includes(q)))
+        .sort((a, b) => b.cards.length - a.cards.length);
+      const list = $("#lvAllList");
+      if (!list) return;
+      list.innerHTML = all.length ? all.map(x => `<button type="button" class="lv-all-row" data-lv-city="${esc(x.slug)}">
+          <span class="lv-all-n">${flagBadge(ISO2[x.m.countrySlug] || "")} <b>${esc(L(x.m.name))}</b><em>${esc(clip(x.cards[0] ? (ko ? x.cards[0].title[0] : (x.cards[0].title[1] || x.cards[0].title[0])) : "", 40))}</em></span>
+          <span class="lv-all-c">${x.cards.length}${ko ? "편" : ""}</span></button>`).join("")
+        : `<p class="cmp-note">${ko ? "찾는 도시가 없어요." : "No city matches."}</p>`;
+      list.querySelectorAll("[data-lv-city]").forEach(b => b.onclick = () => openLocalVibeList(b.dataset.lvCity));
+    };
+    body.innerHTML = `<div class="sheet-head"><span class="sh-ico" style="--ac:var(--brand)"><svg><use href="#i-star"/></svg></span>
+        <div class="sh-txt"><h2 id="sheetTitle">${ko ? "도시 전체 LocalVibe" : "LocalVibe by city"}</h2><p>${ko ? `53개 도시 · ${totalCards}편` : `53 cities · ${totalCards} scenes`}</p></div>
+        <button class="iconbtn" data-close aria-label="${ko ? "닫기" : "Close"}"><svg><use href="#i-close"/></svg></button></div>
+      <div class="qj-search hv-search"><svg class="qj-s-ico"><use href="#i-search"/></svg>
+        <input id="lvAllQ" type="search" autocomplete="off" placeholder="${ko ? "도시나 장면 검색 — 야시장, tapear…" : "City or scene"}" value="${esc(st.q)}" aria-label="${ko ? "검색" : "Search"}"></div>
+      <div class="finger-chips" id="lvAllRegions">${[["all", ko ? "전체" : "All"], ["asia", ko ? "아시아" : "Asia"], ["europe", ko ? "유럽" : "Europe"], ["mena", ko ? "중동" : "MENA"], ["americas", ko ? "미주·대양주" : "Americas"]].map(([k, l]) => `<button type="button" class="chip${st.region === k ? " on" : ""}" data-lvr="${k}">${l}</button>`).join("")}</div>
+      <div class="lv-all-list" id="lvAllList"></div>`;
+    body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    const inp = $("#lvAllQ");
+    if (inp) inp.oninput = () => { st.q = inp.value; paintList(); };
+    body.querySelectorAll("[data-lvr]").forEach(b => b.onclick = () => { st.region = b.dataset.lvr; body.querySelectorAll("[data-lvr]").forEach(x => x.classList.toggle("on", x === b)); paintList(); });
+    paintList();
+    openSheet();
+  }
+  async function openLocalVibeCard(slug, idx, keepList) {
+    const ko = state.lang === "ko";
+    const data = await loadLV120();
+    const cards = data ? lvCards(data, slug) : [];
+    const c = cards[idx];
+    if (!c) return;
+    const meta = cityMeta(slug) || { name: (data.cities[slug] || {}).name || [slug, slug], slug, im: "" };
+    const body = $("#sheetBody");
+    const hasSpot = !!c.areaId;
+    body.innerHTML = `<div class="lvc-hero${meta.im ? "" : " noimg"}">${meta.im ? `<img src="${esc(meta.im)}" alt="" decoding="async">` : ""}
+        <span class="lvc-hero-shade"></span>
+        <span class="lvc-k">${esc(L(meta.name))} LocalVibe</span>
+        <button class="iconbtn lvc-close" data-close aria-label="${ko ? "닫기" : "Close"}"><svg><use href="#i-close"/></svg></button>
+        <span class="lvc-slot">${esc(slotLabel(c.slot, ko))}${c.area ? ` · ${esc(c.area)}` : ""}</span>
+        <h2>${esc(ko ? c.title[0] : (c.title[1] || c.title[0]))}</h2>
+        <p class="lvc-word">${esc(c.word)}</p>${c.pron ? `<p class="lvc-pron">${esc(c.pron)}</p>` : ""}</div>
+      <div class="lvc-body">
+        <p class="lvc-routine">${esc(c.routine)}</p>
+        <div class="lvc-tl">
+          ${c.trap ? `<div class="lvc-trap"><i>✕</i><span><b>${ko ? "관광객이 하는 선택" : "The tourist move"}</b>${esc(c.trap)}</span></div>` : ""}
+          ${c.local ? `<div class="lvc-local"><i>✓</i><span><b>${ko ? "현지인의 실제 선택" : "What locals do"}</b>${esc(c.local)}</span></div>` : ""}
+        </div>
+        <div class="lvc-acts">
+          ${hasSpot ? `<button type="button" class="btn-primary" id="lvcSpot">📍 ${esc(ko ? `${c.area} 스팟 보기` : `Spots in ${c.area}`)}</button>` : ""}
+          <button type="button" class="${hasSpot ? "btn-ghost" : "btn-primary"}" id="lvcJudge">${ko ? "이 도시 가격 판정" : "Check a price here"}</button>
+        </div>
+        <p class="lvc-note">${ko ? `${esc((LV120.data && LV120.data.updated) || "2026.12").replace(/-/g, ".")} 기준 · 보통 이렇다는 안내이며, 매장 사정은 현장에서 확인하세요.` : `As of ${(LV120.data && LV120.data.updated) || "2026.12"}; check the place on the day.`}</p>
+      </div>`;
+    body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    const sp = $("#lvcSpot");
+    if (sp) sp.onclick = () => {
+      closeSheet();
+      pendingSpotArea = c.areaId;
+      go("#/c/" + slug + "/spots");
+    };
+    const jd = $("#lvcJudge");
+    if (jd) jd.onclick = () => openQuickJudge(slug);
+    // the close X goes back to the list when this card was opened from it
+    if (keepList) body.querySelectorAll("[data-close]").forEach(b => b.onclick = () => openLocalVibeList(slug));
+    openSheet();
+  }
   function renderHome() {
     $("#heroKicker").textContent = t("kicker");
     $("#heroTitle").textContent = t("heroTitle"); $("#heroSub").textContent = t("heroSub");
@@ -1733,10 +1877,10 @@
         <div class="hub-now" id="hubNow" hidden></div>
       </div>
       <div class="hub-photo"><img src="${esc(meta.im)}" alt="${esc(L(meta.name))}" width="800" height="500" loading="lazy" decoding="async"></div>
+      <section class="hub-local" id="hubLocal" hidden></section>
       ${hubBenchHTML(meta, v, he, ko)}
       <section class="hub-spots" id="hubSpots" hidden></section>
       <section class="hub-areas" id="hubAreas" hidden></section>
-      <section class="hub-local" id="hubLocal" hidden></section>
       <section class="hub-prices" id="hubPrices" hidden></section>
       ${tripGet() ? `<section class="hub-brief" id="hubBrief" hidden></section>` : ""}
       <section class="hub-season" id="hubSeason"></section>
@@ -2063,17 +2207,67 @@
       .then(r => r.json()).then(j => { LOCAL.data = j; return j; }).catch(() => null);
     return LOCAL.loading;
   }
+
+  /* ---------- v12.0 collections (lazy, separate from the first bundle) ----------
+     LocalVibe 240 cards, 25-language phrase packs (762 entries), 53-city packing
+     (684 items). Each is fetched the first time a screen needs it, so the home
+     bundle does not grow by ~390 KB before the first paint. */
+  const LV120 = { data: null, loading: null };
+  function loadLV120() {
+    if (LV120.data) return Promise.resolve(LV120.data);
+    if (!LV120.loading) LV120.loading = fetch("data/localvibe.json", { cache: "no-cache" })
+      .then(r => r.json()).then(j => { LV120.data = j; return j; }).catch(() => null);
+    return LV120.loading;
+  }
+  const PH120 = { data: null, loading: null };
+  function loadPH120() {
+    if (PH120.data) return Promise.resolve(PH120.data);
+    if (!PH120.loading) PH120.loading = fetch("data/phrases.json", { cache: "no-cache" })
+      .then(r => r.json()).then(j => { PH120.data = j; return j; }).catch(() => null);
+    return PH120.loading;
+  }
+  const PK120 = { data: null, loading: null };
+  function loadPK120() {
+    if (PK120.data) return Promise.resolve(PK120.data);
+    if (!PK120.loading) PK120.loading = fetch("data/packing.json", { cache: "no-cache" })
+      .then(r => r.json()).then(j => { PK120.data = j; return j; }).catch(() => null);
+    return PK120.loading;
+  }
+  const SLOT_EN = { "아침": "morning", "낮": "day", "노을": "sunset", "밤": "night", "심야": "late night" };
+  const SLOT_ORDER = ["아침", "낮", "노을", "밤", "심야"];
+  const slotLabel = (slot, ko) => (ko ? slot : (SLOT_EN[slot] || slot));
+  function lvCards(data, slug) {
+    const c = data && data.cities && data.cities[slug];
+    return (c && c.cards) || [];
+  }
   async function paintHubLocal(meta) {
     const box = $("#hubLocal");
     if (!box) return;
     const ko = state.lang === "ko";
-    let data;
-    try { data = await loadLocal(); } catch (e) { return; }
+    const data = await loadLV120();
+    const cards = data ? lvCards(data, meta.slug) : [];
+    await loadRhythm();
     if (!box.isConnected || state.city !== meta.slug) return;
-    const rows = (data && data.cities && data.cities[meta.slug]) || [];
+    if (cards.length) {
+      // 2nd place on the city page: the time-of-day scene, then how locals live it.
+      box.hidden = false;
+      box.innerHTML = `<div class="hs-head"><h2>LocalVibe</h2><span class="hs-n">${ko ? `현지인은 이렇게 산다 · ${cards.length}편` : `${cards.length} local scenes`}</span></div>
+        ${rhythmHTML(meta.slug, ko)}
+        <div class="lv-list lv-list-hub">${cards.map((c, i) => `<button type="button" class="lv-sheet-row" data-lv-open="${i}">
+          <span class="lv-row-slot">${esc(slotLabel(c.slot, ko))}</span>
+          <span class="lv-sheet-t"><b>${esc(ko ? c.title[0] : (c.title[1] || c.title[0]))}</b>
+            <em>${esc(c.word)}${c.pron ? ` · ${esc(c.pron)}` : ""}${c.area ? ` · ${esc(c.area)}` : ""}</em>
+            <span>${esc(clip(c.routine, 64))}</span></span>
+          <svg class="lv-chev"><use href="#i-chev"/></svg></button>`).join("")}</div>`;
+      box.querySelectorAll("[data-lv-open]").forEach(b => b.onclick = () => openLocalVibeCard(meta.slug, +b.dataset.lvOpen));
+      return;
+    }
+    // legacy cards (like_local.json) for a city the new collection misses
+    let legacy;
+    try { legacy = await loadLocal(); } catch (e) { return; }
+    if (!box.isConnected || state.city !== meta.slug) return;
+    const rows = (legacy && legacy.cities && legacy.cities[meta.slug]) || [];
     if (!rows.length) return;
-    await loadRhythm(); await loadSeason();
-    if (!box.isConnected || state.city !== meta.slug) return;
     box.hidden = false;
     box.innerHTML = `<div class="hs-head"><h2>LocalVibe</h2><span class="hs-n">${ko ? "현지인만 아는 이 도시의 하루" : "How locals actually live in this city"}</span></div>
       ${rhythmHTML(meta.slug, ko)}
@@ -2546,7 +2740,151 @@
     </section>`;
   }
 
-  function renderTips(pack) {
+  const TIP_SEGS = [
+    { k: "vibe", ko: "LocalVibe", en: "LocalVibe", ico: "i-star" },
+    { k: "phrase", ko: "기본 회화", en: "Phrases", ico: "i-chat" },
+    { k: "show", ko: "쇼카드", en: "Show cards", ico: "i-tag" },
+  ];
+  const PACK_LANG = { es: "es-ES", ca: "ca-ES", th: "th-TH", vi: "vi-VN", ja: "ja-JP", zh: "zh-CN", yue: "zh-HK",
+    ko: "ko-KR", id: "id-ID", fil: "fil-PH", ms: "ms-MY", hi: "hi-IN", "ar-eg": "ar-EG", "ar-gulf": "ar-SA",
+    "ar-ma": "ar-MA", el: "el-GR", tr: "tr-TR", nl: "nl-NL", de: "de-DE", cs: "cs-CZ", hu: "hu-HU",
+    pt: "pt-PT", fr: "fr-FR", it: "it-IT", en: "en-US" };
+  const TTS = { voices: [], bound: false };
+  function ttsInit() {
+    if (TTS.bound || typeof window === "undefined" || !("speechSynthesis" in window)) return;
+    TTS.bound = true;
+    const load = () => { try { TTS.voices = window.speechSynthesis.getVoices() || []; } catch (e) { TTS.voices = []; } };
+    load();
+    try { window.speechSynthesis.addEventListener("voiceschanged", load); } catch (e) { window.speechSynthesis.onvoiceschanged = load; }
+  }
+  function ttsVoice(lang) {
+    if (!lang) return null;
+    const norm = (s) => String(s || "").replace("_", "-").toLowerCase();
+    const want = norm(lang), base = want.split("-")[0];
+    return TTS.voices.find(v => norm(v.lang) === want) || TTS.voices.find(v => norm(v.lang).startsWith(base + "-")) || null;
+  }
+  // Show the button when the engine exists and either has a matching voice or has
+  // not reported its list yet; a click with no voice tells the reader instead of
+  // playing silence.
+  function ttsAvailable(lang) {
+    if (!("speechSynthesis" in window) || !lang) return false;
+    ttsInit();
+    return TTS.voices.length === 0 || !!ttsVoice(lang);
+  }
+  function ttsSpeak(text, lang, ko) {
+    if (!text) return;
+    ttsInit();
+    const v = ttsVoice(lang);
+    if (!v) {
+      toast(ko ? "이 기기에 이 언어 음성이 없어요" : "No voice for this language on this device");
+      return;
+    }
+    try {
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(String(text));
+      u.voice = v; u.lang = v.lang; u.rate = 0.85;
+      window.speechSynthesis.speak(u);
+    } catch (e) { }
+  }
+  function renderTipSegs(pack) {
+    const box = $("#tipSegs"); if (!box) return;
+    const ko = state.lang === "ko";
+    const seg = state.tipSeg || "guide";
+    box.innerHTML = TIP_SEGS.map(s => `<button type="button" class="tip-seg${seg === s.k ? " on" : ""}" data-tip-seg="${s.k}" aria-pressed="${seg === s.k}">
+      <svg><use href="#${s.ico}"/></svg>${esc(ko ? s.ko : s.en)}</button>`).join("");
+    box.querySelectorAll("[data-tip-seg]").forEach(b => b.onclick = () => {
+      state.tipSeg = state.tipSeg === b.dataset.tipSeg ? "guide" : b.dataset.tipSeg;
+      renderTips(pack);
+      window.scrollTo({ top: Math.max(0, box.getBoundingClientRect().top + window.scrollY - 60), behavior: reduceMotion() ? "auto" : "smooth" });
+    });
+  }
+  async function renderTipSeg(pack, seg) {
+    const ko = state.lang === "ko";
+    const body = $("#tipBody"); if (!body) return;
+    if (seg === "vibe") {
+      const data = await loadLV120();
+      await loadRhythm();
+      if (!body.isConnected) return;
+      const cards = data ? lvCards(data, pack.slug) : [];
+      if (!cards.length) { body.innerHTML = `<section class="tip-sec"><p class="cmp-note">${ko ? "이 도시 LocalVibe는 준비 중이에요." : "LocalVibe for this city is being prepared."}</p></section>`; return; }
+      body.innerHTML = `<section class="tip-sec">
+        ${rhythmHTML(pack.slug, ko)}
+        <div class="lv-list lv-list-hub">${cards.map((c, i) => `<button type="button" class="lv-sheet-row" data-tip-lv="${i}">
+          <span class="lv-row-slot">${esc(slotLabel(c.slot, ko))}</span>
+          <span class="lv-sheet-t"><b>${esc(ko ? c.title[0] : (c.title[1] || c.title[0]))}</b>
+            <em>${esc(c.word)}${c.pron ? ` · ${esc(c.pron)}` : ""}${c.area ? ` · ${esc(c.area)}` : ""}</em>
+            <span>${esc(clip(c.routine, 64))}</span></span>
+          <svg class="lv-chev"><use href="#i-chev"/></svg></button>`).join("")}</div>
+        <p class="cmp-note">${ko ? "카드를 누르면 현지 루틴·함정·스팟으로 이어집니다." : "Tap a card for the routine, the trap and the spot."}</p></section>`;
+      body.querySelectorAll("[data-tip-lv]").forEach(b => b.onclick = () => openLocalVibeCard(pack.slug, +b.dataset.tipLv));
+      return;
+    }
+    if (seg === "phrase") {
+      const data = await loadPH120();
+      if (!body.isConnected) return;
+      if (!data || !data.cities[pack.slug]) { body.innerHTML = `<section class="tip-sec"><p class="cmp-note">${ko ? "이 도시 회화는 준비 중이에요." : "Phrases for this city are being prepared."}</p></section>`; return; }
+      const city = data.cities[pack.slug];
+      const lp = data.langs[city.lang] || data.langs[city.primary] || data.langs.en;
+      const lang = PACK_LANG[city.lang] || PACK_LANG[city.primary] || "en-US";
+      const ph = state.phCat || "habits";
+      const cats = [
+        { k: "habits", ko: "현지인 입버릇", en: "Local habits", items: city.slang || [] },
+        { k: "greet", ko: "인사·감사·사과", en: "Greetings", items: lp.greetings || [] },
+        { k: "num", ko: "숫자·단위", en: "Numbers", items: lp.numbers || [] },
+        { k: "order", ko: "식당·계산·이동", en: "Ordering & getting around", items: lp.ordering || [] },
+      ];
+      const cur = cats.find(c => c.k === ph) || cats[0];
+      const ttsOn = ttsAvailable(lang);
+      body.innerHTML = `<section class="tip-sec ph-sec">
+        <div class="ph-head"><div><h2>${ko ? "기본 회화 · 현지 표현" : "Phrases"}</h2><span>${esc((lp.name || ["", ""])[ko ? 0 : 1] || city.lang)} · ${esc(L(pack.name))}</span></div>
+          ${city.numberTip ? `<p class="ph-numtip">${esc(city.numberTip)}</p>` : ""}</div>
+        <div class="ph-cats">${cats.map(c => `<button type="button" class="chip${cur.k === c.k ? " on" : ""}" data-ph-cat="${c.k}">${esc(ko ? c.ko : c.en)}<b>${c.items.length}</b></button>`).join("")}</div>
+        <div class="ph-cards">${cur.items.length ? cur.items.map((p, i) => `<article class="ph-card">
+          <div class="ph-t"><b class="ph-loc">${esc(p.loc)}</b><span class="ph-kr">${esc(p.kr || "")}</span><em class="ph-ko">${esc(ko ? p.ko : (p.en || p.ko))}</em></div>
+          ${(p.tip || p.when) ? `<p class="ph-when"><i>💡</i>${esc(p.tip || p.when)}</p>` : ""}
+          <div class="ph-acts">
+            ${ttsOn ? `<button type="button" class="ph-tts" data-ph-tts="${i}" aria-label="${ko ? "발음 듣기" : "Listen"}"><svg><use href="#i-chat"/></svg>${ko ? "발음 듣기" : "Listen"}</button>` : ""}
+            <button type="button" class="ph-big" data-ph-big="${i}">⛶ ${ko ? "크게" : "Big"}</button>
+          </div></article>`).join("") : `<p class="cmp-note">${ko ? "준비 중이에요." : "Coming soon."}</p>`}</div>
+        <p class="cmp-note">${ko ? "발음은 한국어 근사치이고, 성조 언어는 현장에서 한 번 더 들어보세요. 발음 듣기는 기기에 해당 언어 음성이 있을 때만 나옵니다." : "Romanisation is an approximation. Listen is shown only when this device has a voice for the language."}</p>
+      </section>`;
+      body.querySelectorAll("[data-ph-cat]").forEach(b => b.onclick = () => { state.phCat = b.dataset.phCat; renderTipSeg(pack, "phrase"); });
+      body.querySelectorAll("[data-ph-tts]").forEach(b => b.onclick = () => {
+        const p = cur.items[+b.dataset.phTts]; if (p) ttsSpeak(p.loc, lang, ko);
+      });
+      body.querySelectorAll("[data-ph-big]").forEach(b => b.onclick = () => {
+        const p = cur.items[+b.dataset.phBig];
+        if (p) bigCard(p.loc, p.kr || "", ko ? p.ko : (p.en || p.ko), ko ? "발음 참고용 · 크게 보여주기" : "Reference pronunciation");
+      });
+      return;
+    }
+    // show cards, inline: the same reviewed city lines, opened full screen on tap
+    const rows = [];
+    const seen = new Set();
+    (pack.phr || []).forEach(p => {
+      if (!p.loc || seen.has(p.loc)) return; seen.add(p.loc);
+      rows.push({ loc: p.loc, kr: p.kr || p.rom || "", ko: p.ko, en: p.en || p.ko });
+    });
+    if (rows.length < 4) showCardRows(pack, "order").forEach(r => { if (!seen.has(r.loc)) { seen.add(r.loc); rows.push(r); } });
+    body.innerHTML = `<section class="tip-sec">
+      <div class="secthead"><h2>${ko ? "쇼카드" : "Show cards"}</h2><span>${ko ? "점원·기사에게 크게 보여주기" : "full screen"}</span></div>
+      <div class="show-grid">${rows.slice(0, 10).map((r, i) => `<button type="button" class="show-cell" data-show-cell="${i}">
+        <b>${esc(r.loc)}</b><em>${esc(r.kr || "")}</em><span>${esc(ko ? r.ko : (r.en || r.ko))}</span></button>`).join("")}</div></section>`;
+    body.querySelectorAll("[data-show-cell]").forEach(b => b.onclick = () => {
+      const r = rows[+b.dataset.showCell];
+      if (r) bigCard(r.loc, r.kr || "", ko ? r.ko : (r.en || r.ko));
+    });
+  }
+
+  async function renderTips(pack) {
+    renderTipSegs(pack);
+    if ((state.tipSeg || "guide") !== "guide") {
+      const chips0 = $("#tipChips");
+      if (chips0) { chips0.hidden = true; chips0.innerHTML = ""; }
+      await renderTipSeg(pack, state.tipSeg);
+      return;
+    }
+    const chips0 = $("#tipChips"); if (chips0) chips0.hidden = false;
     const ko = state.lang === "ko";
     const meta = (state.list || []).find(c => c.slug === pack.slug) || {};
     renderQuickBar();
@@ -4118,11 +4456,197 @@
     made.forEach(l => { const el = l.getElement && l.getElement(); if (el) el.classList.add("geo-layer"); });
     return made;
   }
+  /* ---------- my hotel pin: a straight-line base for the spots map ----------
+     v12.0: pick a district or landmark, fine-tune by tapping the map, and the
+     page answers "what is near me" with distances — never a route or a live
+     travel time. Stored per city on this device only. */
+  let hotelCtx = null;
+  const HOTEL_PREFS = "hotel_pins";
+  function hotelPins() { const p = S.prefs()[HOTEL_PREFS]; return (p && typeof p === "object") ? p : {}; }
+  function hotelPin(slug) { const p = hotelPins()[slug]; return (p && isFinite(p.lat) && isFinite(p.lng)) ? p : null; }
+  function setHotelPin(slug, pin) {
+    const all = Object.assign({}, hotelPins());
+    all[slug] = Object.assign({ updated: Date.now() }, pin);
+    S.setPref(HOTEL_PREFS, all);
+  }
+  function delHotelPin(slug) {
+    const all = Object.assign({}, hotelPins());
+    delete all[slug];
+    S.setPref(HOTEL_PREFS, all);
+  }
+  function kmBetween(a, b) {
+    const R = 6371, rad = (d) => d * Math.PI / 180;
+    const dLat = rad(b[0] - a[0]), dLng = rad(b[1] - a[1]);
+    const h = Math.sin(dLat / 2) ** 2 + Math.cos(rad(a[0])) * Math.cos(rad(b[0])) * Math.sin(dLng / 2) ** 2;
+    return 2 * R * Math.asin(Math.sqrt(h));
+  }
+  function distTxt(km) { return km < 0.95 ? `${Math.max(10, Math.round(km * 100) * 10)}m` : `${km.toFixed(1)}km`; }
+  function walkTxt(km, ko) {
+    if (!(km > 0) || km > 1.2) return "";
+    const lo = Math.max(2, Math.round(km / 4.8 * 60 * 0.9));
+    const hi = Math.max(lo + 1, Math.round(km / 4.2 * 60 * 1.1));
+    return ko ? `걸어서 약 ${lo}~${hi}분 (도보권, 직선거리 기준)` : `about ${lo}–${hi} min on foot (straight line)`;
+  }
+  function taxiRound(v, cur) {
+    if (cur === "VND" || cur === "IDR") return Math.round(v / 1000) * 1000;
+    if (cur === "JPY" || cur === "KRW" || cur === "HUF") return Math.round(v / 10) * 10;
+    if (cur === "THB" || cur === "TWD" || cur === "PHP") return Math.round(v / 5) * 5;
+    return Math.max(1, Math.round(v * 2) / 2);
+  }
+  function taxiEstimate(pack, km) {
+    if (!pack || !(km > 0)) return null;
+    const items = pack.items || [];
+    const hit = items.map(i => ({ i, m: `${i.n[0]} ${i.n[1] || ""}`.match(/(?:미터 택시|택시)\s*(\d+(?:\.\d+)?)\s*km/i) }))
+      .find(x => x.m && x.i.f && Number(x.i.f[0]) > 0 && /미터|meter/i.test(x.i.n[0] + x.i.n[1]))
+      || items.map(i => ({ i, m: `${i.n[0]} ${i.n[1] || ""}`.match(/(\d+(?:\.\d+)?)\s*km/i) }))
+        .find(x => x.m && x.i.f && Number(x.i.f[0]) > 0 && /택시|taxi/i.test(x.i.n[0] + x.i.n[1]));
+    if (!hit) return null;
+    const baseKm = Number(hit.m[1]) || 5;
+    const f0 = Number(hit.i.f[0]), f1 = Number(hit.i.f[1]);
+    const k = Math.max(km, 1) / baseKm * 1.3;
+    return { lo: taxiRound(Math.max(f0 * 0.6, f0 * k), pack.cur), hi: taxiRound(Math.max(f1 * 0.6, f1 * k), pack.cur), km: baseKm };
+  }
+  function hotelNearSpots(city, pin, n) {
+    return (city.spots || []).filter(s => s && isFinite(s.lat) && isFinite(s.lng))
+      .map(s => ({ s, km: kmBetween([pin.lat, pin.lng], [s.lat, s.lng]) }))
+      .sort((a, b) => a.km - b.km).slice(0, n);
+  }
+  function hotelBarPaint() {
+    const bar = $("#hotelBar"); if (!bar || !hotelCtx) return;
+    const { meta, city, pack } = hotelCtx;
+    const ko = state.lang === "ko";
+    const pin = hotelPin(meta.slug);
+    if (!pin) {
+      bar.innerHTML = `<button type="button" class="hotel-add" id="hotelAdd"><span class="ha-ico">🏠</span><span class="ha-t"><b>${ko ? "내 숙소 핀 꽂기" : "Pin your hotel"}</b><em>${ko ? "동네·랜드마크로 고르고 지도에서 미세조정" : "Pick an area, fine-tune on the map"}</em></span><svg class="ha-chev"><use href="#i-chev"/></svg></button>`;
+      const add = $("#hotelAdd"); if (add) add.onclick = openHotelSheet;
+      return;
+    }
+    const near = hotelNearSpots(city, pin, 4);
+    const taxi = taxiEstimate(pack, near[0] ? near[0].km : 0);
+    const taxiTxt = taxi ? `${money(taxi.lo, meta.sym, meta.cur)}–${money(taxi.hi, meta.sym, meta.cur)}${homeAmtRange(taxi.lo, taxi.hi, pack.cur) ? ` (${homeAmtRange(taxi.lo, taxi.hi, pack.cur)})` : ""}` : "";
+    bar.innerHTML = `<div class="hb-card">
+      <div class="hb-h"><span class="hb-ico">🏠</span><span class="hb-t"><b>${ko ? "내 숙소" : "My hotel"}</b><em>${esc(pin.label || (ko ? "지도에서 고른 위치" : "Pinned spot"))}${pin.area ? ` · ${esc(pin.area)}` : ""}</em></span>
+        <button type="button" class="hb-mini" id="hbEdit">${ko ? "수정" : "Edit"}</button>
+        <button type="button" class="hb-mini danger" id="hbDel">${ko ? "삭제" : "Delete"}</button></div>
+      <p class="hb-note">${ko ? "점선 원은 직선 1.2km · 실제 길과 이동 시간은 다릅니다" : "Dotted ring is a 1.2 km straight line"}</p>
+      ${near.length ? `<p class="hb-lab">${ko ? "숙소에서 가까운 스팟 (직선거리)" : "Nearest spots (straight line)"}</p>
+        <div class="hb-near">${near.map(x => `<button type="button" class="hb-row" data-hb-spot="${esc(x.s.id)}">
+          <span class="hb-n"><b>${esc(L(x.s.n))}</b><em>${esc((SPOT_KIND[x.s.k] || SPOT_KIND.sight)[ko ? 0 : 1])} · ${ko ? "직선" : "→"} ${esc(distTxt(x.km))}</em>${walkTxt(x.km, ko) ? `<span class="hb-walk">${esc(walkTxt(x.km, ko))}</span>` : ""}</span>
+          <svg class="hb-chev"><use href="#i-chev"/></svg></button>`).join("")}</div>` : ""}
+      ${taxiTxt ? `<p class="hb-taxi">🚕 ${ko ? `택시 참고 · 가까운 스팟까지 약 ${esc(taxiTxt)}` : `Taxi reference · ${esc(taxiTxt)}`}<em>${ko ? `미터기 ${taxi.km}km 기준 추정 · 교통 실황 미반영 · 호객 흥정가 주의` : `estimated from the ${taxi.km} km meter row`}</em></p>` : ""}
+      <div class="hb-acts"><button type="button" class="btn-ghost" id="hbFit">${ko ? "지도에서 보기" : "Show on map"}</button><button type="button" class="btn-ghost" id="hbPlace">${ko ? "지도에서 미세조정" : "Fine-tune"}</button></div>
+    </div>`;
+    bar.querySelectorAll("[data-hb-spot]").forEach(b => b.onclick = () => {
+      const s = (city.spots || []).find(x => x.id === b.dataset.hbSpot);
+      if (s) openSpotCard(meta, s, pack);
+    });
+    const e = $("#hbEdit"); if (e) e.onclick = openHotelSheet;
+    const d = $("#hbDel"); if (d) d.onclick = () => { delHotelPin(meta.slug); hotelBarPaint(); hotelMarkerDraw(); toast(ko ? "숙소 핀을 지웠어요" : "Hotel pin removed"); };
+    const f = $("#hbFit"); if (f) f.onclick = () => {
+      if (!hotelCtx || !hotelCtx.map) return;
+      hotelCtx.map.setView([pin.lat, pin.lng], 15, { animate: true });
+    };
+    const pl = $("#hbPlace"); if (pl) pl.onclick = hotelPlaceMode;
+  }
+  async function openHotelSheet() {
+    if (!hotelCtx) return;
+    const { meta, city } = hotelCtx;
+    const ko = state.lang === "ko";
+    const body = $("#sheetBody");
+    const pin = hotelPin(meta.slug);
+    const st = { q: "" };
+    const areaName = (id) => { const a = (city.areas || []).find(x => x.id === id); return a ? L(a.n) : ""; };
+    const bindRows = (spots) => {
+      body.querySelectorAll("[data-hs-spot]").forEach(b => b.onclick = () => {
+        const s = (city.spots || []).find(x => x.id === b.dataset.hsSpot);
+        if (!s) return;
+        setHotelPin(meta.slug, { lat: s.lat, lng: s.lng, label: L(s.n), area: areaName(s.a) });
+        closeSheet(); hotelBarPaint(); hotelMarkerDraw();
+        toast(ko ? "숙소 핀을 꽂았어요 · 지도에서 미세조정하세요" : "Pinned — fine-tune on the map");
+      });
+    };
+    const paintList = () => {
+      const q = st.q.trim().toLowerCase();
+      const spots = (city.spots || []).filter(s => s && s.n && (!q || `${s.n[0]} ${s.n[1] || ""}`.toLowerCase().includes(q)))
+        .sort((a, b) => ((b.rating || 0) - (a.rating || 0)) || ((b.img ? 1 : 0) - (a.img ? 1 : 0))).slice(0, q ? 20 : 12);
+      const list = $("#hsList"); if (!list) return;
+      list.innerHTML = spots.map(s => `<button type="button" class="hs-row" data-hs-spot="${esc(s.id)}"><span><b>${esc(L(s.n))}</b><em>${esc((SPOT_KIND[s.k] || SPOT_KIND.sight)[ko ? 0 : 1])}${s.a ? ` · ${esc(areaName(s.a))}` : ""}</em></span><svg><use href="#i-chev"/></svg></button>`).join("")
+        || `<p class="cmp-note">${ko ? "이 이름의 스팟이 없어요. 다른 지명으로 찾아보세요." : "No spot by that name."}</p>`;
+      bindRows(spots);
+    };
+    body.innerHTML = `<div class="sheet-head"><span class="sh-ico" style="--ac:var(--brand)">🏠</span>
+      <div class="sh-txt"><h2 id="sheetTitle">${ko ? "내 숙소 핀" : "My hotel pin"}</h2><p>${esc(L(meta.name))} · ${ko ? "어느 동네·랜드마크 근처인가요?" : "Which area or landmark?"}</p></div>
+      <button class="iconbtn" data-close aria-label="${ko ? "닫기" : "Close"}"><svg><use href="#i-close"/></svg></button></div>
+      <p class="hb-sheet-lab">${ko ? "동네로 고르기" : "By district"}</p>
+      <div class="finger-chips hs-areas">${(city.areas || []).map(a => `<button type="button" class="chip" data-hs-area="${esc(a.id)}">${esc(L(a.n))}</button>`).join("")}</div>
+      <p class="hb-sheet-lab">${ko ? "랜드마크·스팟으로 고르기" : "By landmark"}</p>
+      <div class="qj-search"><svg class="qj-s-ico"><use href="#i-search"/></svg><input id="hsQ" type="search" autocomplete="off" placeholder="${ko ? "호텔 근처 지명 검색" : "Search a landmark"}" value="${esc(st.q)}" aria-label="${ko ? "지명 검색" : "Search"}"></div>
+      <div class="hs-list" id="hsList"></div>
+      <button type="button" class="btn-ghost" id="hsPlace">${ko ? "지도에서 직접 찍기" : "Pick on the map"}</button>
+      ${pin ? `<p class="cmp-note">${ko ? "지금 핀: " : "Current: "}${esc(pin.label || "")} · ${pin.lat.toFixed(4)}, ${pin.lng.toFixed(4)}</p>` : `<p class="cmp-note">${ko ? "핀은 이 기기에만 저장되고, 브라우저 데이터를 지우면 사라집니다." : "Saved on this device only."}</p>`}`;
+    body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+    body.querySelectorAll("[data-hs-area]").forEach(b => b.onclick = () => {
+      const a = (city.areas || []).find(x => x.id === b.dataset.hsArea);
+      if (!a) return;
+      const ss = (city.spots || []).filter(s => s.a === a.id && isFinite(s.lat));
+      let lat, lng;
+      if (ss.length) { lat = ss.reduce((t, s) => t + s.lat, 0) / ss.length; lng = ss.reduce((t, s) => t + s.lng, 0) / ss.length; }
+      else { lat = city.center[0]; lng = city.center[1]; }
+      setHotelPin(meta.slug, { lat, lng, label: L(a.n), area: L(a.n) });
+      closeSheet(); hotelBarPaint(); hotelMarkerDraw();
+      toast(ko ? "숙소 핀을 꽂았어요 · 지도에서 미세조정하세요" : "Pinned — fine-tune on the map");
+    });
+    const inp = $("#hsQ");
+    if (inp) inp.oninput = () => { st.q = inp.value; paintList(); };
+    const pl = $("#hsPlace"); if (pl) pl.onclick = () => { closeSheet(); hotelPlaceMode(); };
+    paintList();
+    openSheet();
+  }
+  function hotelPlaceMode() {
+    if (!hotelCtx || !hotelCtx.map) return;
+    const { meta, map } = hotelCtx;
+    const ko = state.lang === "ko";
+    const icon = () => lf().divIcon({ className: "hotel-pin temp", html: "<span>🏠</span>", iconSize: [34, 34], iconAnchor: [17, 30] });
+    const tmp = lf().marker(map.getCenter(), { icon: icon(), zIndexOffset: 1200, keyboard: false }).addTo(map);
+    const bar = $("#hotelBar");
+    const paintBar = () => {
+      if (!bar) return;
+      bar.innerHTML = `<div class="hb-place"><b>${ko ? "지도를 눌러 숙소 위치를 옮기세요" : "Tap the map to place the pin"}</b>
+        <div class="hb-place-acts"><button type="button" class="btn-primary" id="hpSave">${ko ? "여기에 숙소 핀" : "Pin here"}</button><button type="button" class="btn-ghost" id="hpCancel">${ko ? "취소" : "Cancel"}</button></div></div>`;
+      const sv = $("#hpSave");
+      if (sv) sv.onclick = () => {
+        const ll = tmp.getLatLng();
+        map.off("click", onClick);
+        tmp.remove();
+        setHotelPin(meta.slug, { lat: ll.lat, lng: ll.lng, label: ko ? "지도에서 고른 위치" : "Picked on the map", area: "" });
+        hotelBarPaint(); hotelMarkerDraw();
+        toast(ko ? "숙소 핀을 저장했어요" : "Hotel pin saved");
+      };
+      const cc = $("#hpCancel");
+      if (cc) cc.onclick = () => { map.off("click", onClick); tmp.remove(); hotelBarPaint(); };
+    };
+    const onClick = (e) => { tmp.setLatLng(e.latlng); paintBar(); };
+    map.on("click", onClick);
+    paintBar();
+    bar.scrollIntoView({ block: "nearest", behavior: reduceMotion() ? "auto" : "smooth" });
+  }
+  function hotelMarkerDraw() {
+    if (!hotelCtx || !hotelCtx.map) return;
+    const { meta, map } = hotelCtx;
+    if (hotelCtx.marker) { hotelCtx.marker.remove(); hotelCtx.marker = null; }
+    if (hotelCtx.ring) { hotelCtx.ring.remove(); hotelCtx.ring = null; }
+    const pin = hotelPin(meta.slug);
+    if (!pin) return;
+    const icon = lf().divIcon({ className: "hotel-pin", html: `<span>🏠</span><em>${esc(pin.label || "")}</em>`, iconSize: [34, 34], iconAnchor: [17, 30] });
+    hotelCtx.marker = lf().marker([pin.lat, pin.lng], { icon, zIndexOffset: 1200, keyboard: false, title: pin.label || "Hotel" }).addTo(map);
+    hotelCtx.ring = lf().circle([pin.lat, pin.lng], { radius: 1200, className: "hotel-ring", color: "#C2413B", weight: 2, dashArray: "5 7", fill: true, fillColor: "#C2413B", fillOpacity: 0.05, interactive: false }).addTo(map);
+  }
   async function renderSpots(meta, pack) {
     const ko = state.lang === "ko";
     const box = $("#spotsBody");
     const city = SPOTS.data && SPOTS.data.cities ? SPOTS.data.cities[meta.slug] : null;
     if (spotCtx && spotCtx.map) { spotCtx.map.remove(); spotCtx.map = null; }
+    hotelCtx = null;
     if (!city || !city.spots || !city.spots.length) return renderSpotsZones(meta, pack, ko);
     // opening the map is the one moment "전체" is the honest state — unless a
     // neighbourhood card sent us here, in which case that district stays on
@@ -4150,6 +4674,7 @@
       return `<button type="button" class="chip chip-kind" data-kind="${esc(k)}"><i class="kd" style="--c:${m[2]}"></i>${esc(ko ? m[0] : m[1])}<b class="chip-n">${kindN[k]}</b></button>`;
     };
     box.innerHTML = `
+      <div class="hotel-bar" id="hotelBar"></div>
       <div class="spots-split">
         <div class="spots-canvas">
           <div class="spotmap-card"><div id="spotMap" class="spotmap" role="application" aria-label="${esc(L(meta.name))} ${ko ? "스팟 지도" : "spots map"}"></div><button type="button" class="spot-preview" id="spotPreview" hidden></button></div>
@@ -4288,6 +4813,10 @@
     };
     const hidePreview = () => { const el = $("#spotPreview"); if (el) { el.hidden = true; el.innerHTML = ""; } };
     spotCtx = { meta, city, map: null, draw: null };
+    // The distance card does not need the tile layer: render it before Leaflet so a
+    // blocked CDN still leaves the "what is near my hotel" answer on screen.
+    hotelCtx = { meta, city, pack, map: null };
+    hotelBarPaint();
     const ok = await ensureLeaflet();
     const el = $("#spotMap");
     if (!el) return;
@@ -4299,6 +4828,8 @@
     const map = newMap(el, city.center, city.zoom);
     const layer = lf().layerGroup().addTo(map);
     spotCtx.map = map;
+    hotelCtx.map = map;
+    hotelMarkerDraw();
     /* Layer order, not more decoration. The pin layer is always on; a district
        field opens when its chip is on or when you zoom into it; the caution
        layer opens on the ⚠️ chip or at deep zoom. Names live in panes under the
@@ -5111,6 +5642,7 @@
         </button>
         ${slug ? `<div class="chk-bar thin"><i style="width:${pct}%"></i></div>` : ""}
       </section>
+      <section class="trip-card packing-card" id="tripPacking" hidden></section>
       <section class="trip-card">
         <button class="trip-big" id="tripComm"><span class="tb-ico"><svg><use href="#i-chat"/></svg></span><span class="tb-t"><b>${ko ? "커뮤니티" : "Community"}</b><em>${ko ? "도시별 물가 제보·꿀팁·주의" : "Price reports, tips, warnings"}</em></span><svg><use href="#i-chev"/></svg></button>
       </section>
@@ -5136,6 +5668,90 @@
       applyTheme(next); S.setPref("theme", next); renderTrip();
     };
     $("#tripBody").querySelectorAll("[data-triplang]").forEach(b => b.onclick = () => setLang(b.dataset.triplang));
+    paintTripPacking(lastSlug);
+  }
+  const PK_LBL = { essential: ["필수", "Essential"], recommended: ["추천", "Good to have"] };
+  const pkKey = (slug, id) => "pk:" + slug + ":" + id;
+  async function paintTripPacking(slug) {
+    const box = $("#tripPacking"); if (!box) return;
+    const ko = state.lang === "ko";
+    if (!slug) { box.hidden = true; return; }
+    const data = await loadPK120();
+    if (!data || !data.cities[slug]) { box.hidden = true; return; }
+    if (!box.isConnected || state.view !== "trip") return;
+    const items = data.cities[slug].items || [];
+    const ess = items.filter(i => i.tier === "essential");
+    const rec = items.filter(i => i.tier === "recommended");
+    const prefs = S.prefs().chk || {};
+    const done = items.filter(i => prefs[pkKey(slug, i.id)]).length;
+    const pct = items.length ? Math.round(done / items.length * 100) : 0;
+    const meta = (state.list || []).find(c => c.slug === slug) || {};
+    const row = (i) => {
+      const on = !!prefs[pkKey(slug, i.id)];
+      return `<button type="button" class="pk-row${on ? " on" : ""}" data-pk="${esc(i.id)}" aria-pressed="${on}">
+        <span class="chk-box"><svg><use href="#i-check"/></svg></span>
+        <span class="pk-t"><span class="pk-badge ${i.tier}">${esc(PK_LBL[i.tier] ? PK_LBL[i.tier][ko ? 0 : 1] : i.tier)}</span><b>${esc(ko ? i.ko : (i.en || i.ko))}</b>
+        ${(ko ? i.why : (i.why_en || "")) ? `<em>${esc(ko ? i.why : i.why_en)}</em>` : ""}</span></button>`;
+    };
+    box.hidden = false;
+    box.innerHTML = `<div class="pk-head"><span class="tb-ico"><svg><use href="#i-bag"/></svg></span>
+        <div class="pk-h-t"><b>${ko ? `${esc(L(meta.name) || "")} 준비물` : `Packing for ${esc(L(meta.name) || "")}`}</b>
+          <em>${ko ? `필수 ${ess.length} · 추천 ${rec.length} · ${done}/${items.length} 완료` : `${ess.length} essential · ${rec.length} recommended · ${done}/${items.length} done`}</em></div>
+        <span class="tb-pct">${pct}%</span></div>
+      <div class="chk-bar thin"><i style="width:${pct}%"></i></div>
+      <div class="pk-list">${ess.map(row).join("")}${rec.slice(0, 3).map(row).join("")}</div>
+      <button type="button" class="hp-all" id="pkMore">${ko ? `전체 ${items.length}개 보기` : `See all ${items.length}`}<svg><use href="#i-chev"/></svg></button>`;
+    box.querySelectorAll("[data-pk]").forEach(b => b.onclick = () => {
+      const prefs2 = Object.assign({}, S.prefs().chk || {});
+      const k = pkKey(slug, b.dataset.pk);
+      if (prefs2[k]) delete prefs2[k]; else prefs2[k] = 1;
+      S.setPref("chk", prefs2);
+      paintTripPacking(slug);
+    });
+    const more = $("#pkMore"); if (more) more.onclick = () => openCityPacking(slug);
+  }
+  async function openCityPacking(slug) {
+    const ko = state.lang === "ko";
+    const data = await loadPK120();
+    if (!data || !data.cities[slug]) return;
+    const meta = (state.list || []).find(c => c.slug === slug) || {};
+    const items = data.cities[slug].items || [];
+    const body = $("#sheetBody");
+    const paint = () => {
+      const prefs = S.prefs().chk || {};
+      const done = items.filter(i => prefs[pkKey(slug, i.id)]).length;
+      const pct = items.length ? Math.round(done / items.length * 100) : 0;
+      const sec = (tier) => {
+        const list = items.filter(i => i.tier === tier);
+        if (!list.length) return "";
+        return `<div class="pk-sec">${esc(PK_LBL[tier][ko ? 0 : 1])} <b>${list.length}</b></div>${list.map(i => {
+          const on = !!prefs[pkKey(slug, i.id)];
+          return `<button type="button" class="pk-row${on ? " on" : ""}" data-pk2="${esc(i.id)}" aria-pressed="${on}">
+            <span class="chk-box"><svg><use href="#i-check"/></svg></span>
+            <span class="pk-t"><span class="pk-badge ${i.tier}">${esc(PK_LBL[i.tier][ko ? 0 : 1])}</span><b>${esc(ko ? i.ko : (i.en || i.ko))}</b>
+            ${(ko ? i.why : (i.why_en || "")) ? `<em>${esc(ko ? i.why : i.why_en)}</em>` : ""}</span></button>`;
+        }).join("")}`;
+      };
+      body.innerHTML = `<div class="sheet-head"><span class="sh-ico" style="--ac:var(--brand)"><svg><use href="#i-bag"/></svg></span>
+        <div class="sh-txt"><h2 id="sheetTitle">${esc(L(meta.name) || slug)} ${ko ? "준비물" : "packing"}</h2><p>${ko ? `필수 먼저, 추천은 편의 · ${items.length}개` : `${items.length} items`}</p></div>
+        <button class="iconbtn" data-close aria-label="${ko ? "닫기" : "Close"}"><svg><use href="#i-close"/></svg></button></div>
+        <div class="chk-progress"><div class="chk-bar"><i style="width:${pct}%"></i></div><span>${done}/${items.length} ${ko ? "완료" : "done"}</span></div>
+        ${sec("essential")}${sec("recommended")}
+        <p class="chk-note">${ko ? "체크한 항목은 이 기기에 저장됩니다. 입국 규정은 출발 전 공식 사이트에서 한 번 더 확인하세요." : "Ticks stay on this device. Re-check entry rules on the official site before you fly."}</p>
+        <button type="button" class="btn-ghost" id="pkCountry">${ko ? "입국·전원·앱 체크리스트" : "Entry, power and apps"}<svg><use href="#i-chev"/></svg></button>`;
+      body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
+      body.querySelectorAll("[data-pk2]").forEach(b => b.onclick = () => {
+        const prefs2 = Object.assign({}, S.prefs().chk || {});
+        const k = pkKey(slug, b.dataset.pk2);
+        if (prefs2[k]) delete prefs2[k]; else prefs2[k] = 1;
+        S.setPref("chk", prefs2);
+        paint();
+      });
+      const pc = $("#pkCountry");
+      if (pc) pc.onclick = () => openChecklist(meta.countrySlug || null);
+    };
+    paint();
+    openSheet();
   }
 
   /* ---------- five-tab bar ---------- */
@@ -6215,7 +6831,10 @@
   function openItem(city, it) {
     judgeQuick = false;
     const lg = state.lang, sym = city.sym, cur = city.cur;
-    const FALLBACK_PH = { taxi: "meter", fruit: "howmuch", dining: "howmuch", mart: "howmuch", gift: "cheap", ticket: "howmuch" };
+    // v12.0: a city with a posted flat fare (city.fare === "fixed") has no meter
+    // to switch on, so its taxi fallback asks the price instead of saying
+    // "미터기 켜 주세요" at a fixed-fare queue.
+    const FALLBACK_PH = { taxi: (city.fare === "fixed" ? "howmuch" : "meter"), fruit: "howmuch", dining: "howmuch", mart: "howmuch", gift: "cheap", ticket: "howmuch" };
     const fallbackId = (it.c === "taxi" && /페리|보트|boat|ferry|버스|bus|지하철|메트로|metro|기차|train|철도|rail|셔틀|shuttle/i.test(it.n[0] + it.n[1]))
       ? "howmuch" : (FALLBACK_PH[it.c] || "toomuch");
     const phrases = (it.ph && it.ph.length ? it.ph : [fallbackId]).map(id => city.phr.find(p => p.id === id)).filter(Boolean);
@@ -9175,47 +9794,170 @@
     openSheet();
   }
 
-  /* ---------- B2: today's receipt ---------- */
+  /* ---------- B2: today's receipt (v12.0: search first, then recent & this hour) ---------- */
+  function receiptRecent() {
+    return (S.prefs().receipts || []).filter(r => r && r.name).slice(0, 6);
+  }
+  function receiptRemember(it, amt) {
+    if (!it) return;
+    const name = L(it.n);
+    if (!name) return;
+    const list = (S.prefs().receipts || []).filter(r => r && r.name !== name);
+    list.unshift({ name, id: it.id || "", ts: Date.now() });
+    S.setPref("receipts", list.slice(0, 12));
+  }
+  // Six things a traveller pays for at this hour — the city's own rows only.
+  function receiptSuggest(pack, slug, ko) {
+    const clock = cityClock(slug);
+    const h = clock ? clock.min / 60 : 12;
+    const WANT = h < 10
+      ? [/아메리카노|카페 커피|americano|coffee/i, /아침|breakfast|샌드위치|sandwich|토스트|toast/i, /생수|water/i, /빵|bread|베이커리|bakery/i, /과일|fruit|망고|mango/i, /택시|taxi|그랩|grab/i]
+      : h < 16
+        ? [/한 끼|점심|meal|로컬 한 끼/i, /국수|noodle|쌀국수|팟타이|pho|ramen/i, /망고|과일|fruit|mango/i, /생수|water/i, /커피|coffee/i, /마사지|massage/i]
+        : h < 20
+          ? [/맥주|beer/i, /해산물|seafood|구이|grill/i, /마사지|massage/i, /커피|coffee/i, /택시|taxi|그랩|grab/i, /야시장|시장|night market/i]
+          : [/맥주|beer/i, /야시장|국수|noodle|street/i, /해산물|seafood|구이/i, /택시|taxi|그랩|grab/i, /마사지|massage/i, /물|water/i];
+    const pool = (pack.items || []).filter(i => i.f && Number(i.f[0]) > 0 && !MULTIPACK_RE.test(`${i.n[0]} ${i.n[1] || ""}`) && L(i.n).length <= 26);
+    const out = [], seen = new Set();
+    WANT.forEach(re => {
+      const hit = pool.filter(i => re.test(i.n[0]) || re.test(i.n[1] || ""))
+        .sort((a, b) => (b.top === 1) - (a.top === 1) || L(a.n).length - L(b.n).length)[0];
+      if (hit && !seen.has(hit.id)) { seen.add(hit.id); out.push(hit); }
+    });
+    quickItems(pack).forEach(i => { if (out.length < 6 && !seen.has(i.id)) { seen.add(i.id); out.push(i); } });
+    return out.slice(0, 6);
+  }
   async function openReceipt(slug, preset) {
     const ko = state.lang === "ko";
     const meta = cityMeta(slug) || state.list[0];
     let pack; try { pack = await cityPackOf(meta.slug); } catch (e) { return; }
-    const items = quickItems(pack).concat(pack.items.filter(i => i.top === 1)).filter((v, i, a) => a.findIndex(x => x.id === v.id) === i)
-      .sort((a, b) => (["dining", "mart", "fruit", "ticket", "taxi"].indexOf(a.c) - ["dining", "mart", "fruit", "ticket", "taxi"].indexOf(b.c)))
-      .slice(0, 8);
+    const all = (pack.items || []).filter(i => i.f && Number(i.f[0]) > 0 && !MULTIPACK_RE.test(`${i.n[0]} ${i.n[1] || ""}`));
+    const index = qjIndex(pack);
+    const presetId = (preset && preset.itemId) || "";
+    const presetIt = presetId ? (pack.items || []).find(i => i.id === presetId) : null;
+    const st = { q: "", item: presetIt || null, manual: "", amt: (preset && preset.amt) ? String(preset.amt) : "" };
     const dt = localDateTime(meta.slug);
-    const stateR = { amt: preset && preset.amt ? String(preset.amt) : "", itemId: (preset && preset.itemId) || (items[0] && items[0].id) || "" };
     const body = $("#sheetBody");
     body.innerHTML = `<div class="sheet-head"><span class="sh-ico" style="--ac:#1B7A4E"><svg><use href="#i-receipt"/></svg></span>
-        <div class="sh-txt"><h2 id="sheetTitle">${ko ? "오늘의 영수증" : "Today's receipt"}</h2><p>${esc(L(meta.name))} · ${ko ? "결제 10초, 한 장이 남아요" : "10 seconds, one card saved"}</p></div>
-        <button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
+        <div class="sh-txt"><h2 id="sheetTitle">${ko ? "오늘의 영수증" : "Today's receipt"}</h2><p>${esc(L(meta.name))} · ${ko ? "10초에 한 장" : "a card in 10 seconds"}</p></div>
+        <button class="iconbtn" data-close aria-label="${ko ? "닫기" : "Close"}"><svg><use href="#i-close"/></svg></button></div>
       <div class="rec-form">
-        <label class="rec-amt"><span>${ko ? "낸 금액" : "You paid"}</span><div><b>${esc(meta.sym)}</b><input id="recAmt" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value="${esc(stateR.amt)}" aria-label="${ko ? "낸 금액" : "Amount paid"}"><em>${esc(meta.cur)}</em></div></label>
-        <p class="rec-lab">${ko ? "무엇에 냈나요" : "What for"}</p>
-        <div class="chips scroll-lg rec-items" id="recItems">${items.map(i => `<button type="button" class="chip${i.id === stateR.itemId ? " on" : ""}" data-rec-item="${esc(i.id)}">${esc(L(i.n))}</button>`).join("")}</div>
+        <p class="rec-lab">${ko ? "무엇에 냈나요?" : "What did you pay for?"} <em>${ko ? `${all.length.toLocaleString("ko-KR")}개 품목` : `${all.length} items`}</em></p>
+        <div class="qj-search rec-search"><svg class="qj-s-ico"><use href="#i-search"/></svg>
+          <input id="recSearch" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="${ko ? "맥주, 국수, 택시…" : "beer, noodles, taxi…"}" aria-label="${ko ? "품목 검색" : "Search items"}">
+          <button type="button" class="qj-clear" id="recClear" hidden aria-label="${ko ? "지우기" : "Clear"}"><svg><use href="#i-close"/></svg></button></div>
+        <div id="recResults" class="rec-results"></div>
+        <div id="recSel"></div>
+        <label class="rec-amt"><span>${ko ? "얼마 냈나요?" : "You paid"}</span><div><b>${esc(meta.sym)}</b><input id="recAmt" type="text" inputmode="decimal" autocomplete="off" placeholder="0" value="${esc(st.amt)}" aria-label="${ko ? "낸 금액" : "Amount paid"}"><em>${esc(meta.cur)}</em></div></label>
+        <div class="rec-badge" id="recBadge" hidden></div>
         <button type="button" class="btn-primary" id="recMake">${ko ? "영수증 카드 만들기" : "Make the card"}</button>
-        <p class="cmp-note">${ko ? "사진은 올리지 않아요. 카드에는 도시 사진·현지 시각·평년 날씨·기준 범위만 찍고, 이 기기 안에서 만들어집니다." : "No photo upload: the card uses the city photo, local time, average weather and the fair range, built on this device."}</p>
+        <p class="cmp-note">${ko ? "사진은 올리지 않아요. 카드는 이 기기 안에서 만들어집니다." : "No photo upload; the card is made on this device."}</p>
       </div>
       <div id="recOut"></div>`;
     openSheet();
     body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
-    body.querySelectorAll("[data-rec-item]").forEach(b => b.onclick = () => {
-      stateR.itemId = b.dataset.recItem;
-      body.querySelectorAll("[data-rec-item]").forEach(x => x.classList.toggle("on", x === b));
-    });
+    const badge = () => {
+      const el = $("#recBadge"); if (!el) return;
+      const it = st.item;
+      const amt = numVal(($("#recAmt") || {}).value || "");
+      if (!it) { el.hidden = true; el.innerHTML = ""; return; }
+      if (!it.f) {
+        el.hidden = false;
+        el.className = "rec-badge idle";
+        el.innerHTML = `<b>${ko ? "정찰 품목이라 판정 대상이 아니에요" : "A fixed price — nothing to judge"}</b><span>${esc(L(it.note || ["", ""]))}</span>`;
+        return;
+      }
+      if (!(amt > 0)) {
+        el.hidden = false;
+        el.className = "rec-badge idle";
+        el.innerHTML = `<b>${ko ? "부른 값을 넣으면 바로 판정해요" : "Type the amount for a verdict"}</b><span>${ko ? "현지 기준 " : "Fair "}${esc(range(it, pack))}</span>`;
+        return;
+      }
+      const v = verdictOf(it, amt);
+      const map = {
+        fair: ["🟢", ko ? "현지 정상가 범위예요" : "Inside the local range", "ok"],
+        low: ["🔵", ko ? "정상 하한보다 낮아요" : "Below the range", "low"],
+        nego: ["🟡", ko ? "조금 높아요 — 깎아보세요" : "A little high — try less", "mid"],
+        rip: ["🔴", ko ? "바가지예요" : "Above the local range", "bad"],
+      }[v] || ["", "", ""];
+      el.hidden = false;
+      el.className = "rec-badge " + map[2];
+      el.innerHTML = `<b>${map[0]} ${esc(map[1])}</b><span>${ko ? "현지 기준 " : "Fair "}${esc(range(it, pack))}${homeAmtRange(it.f[0], it.f[1], pack.cur) ? ` · ${esc(homeAmtRange(it.f[0], it.f[1], pack.cur))}` : ""}</span>`;
+    };
+    const selected = () => {
+      const el = $("#recSel"); if (!el) return;
+      if (st.item) {
+        el.innerHTML = `<div class="rec-picked"><span class="rp-t"><em>${esc(catLabel(st.item.c))}</em><b>${esc(L(st.item.n))}</b></span><span class="rp-r">${esc(st.item.f ? range(st.item, pack) : (ko ? "정찰 품목" : "fixed price"))}</span><button type="button" class="qp-x" id="recChange" aria-label="${ko ? "바꾸기" : "Change"}"><svg><use href="#i-close"/></svg></button></div>`;
+        const ch = $("#recChange"); if (ch) ch.onclick = () => { st.item = null; selected(); badge(); const s = $("#recSearch"); if (s) { s.value = ""; st.q = ""; paintResults(); s.focus(); } };
+      } else if (st.manual) {
+        el.innerHTML = `<div class="rec-picked manual"><span class="rp-t"><em>${ko ? "직접 기록" : "Typed"}</em><b>${esc(st.manual)}</b></span><button type="button" class="qp-x" id="recChange" aria-label="${ko ? "바꾸기" : "Change"}"><svg><use href="#i-close"/></svg></button></div>`;
+        const ch = $("#recChange"); if (ch) ch.onclick = () => { st.manual = ""; selected(); badge(); };
+      } else el.innerHTML = "";
+    };
+    const paintResults = () => {
+      const box = $("#recResults"); if (!box) return;
+      const q = st.q.trim();
+      const clr = $("#recClear"); if (clr) clr.hidden = !q;
+      if (q) {
+        const rows = qjSearch(index, q, pack).map(r => r.it).filter(i => i.f && Number(i.f[0]) > 0).slice(0, 8);
+        box.innerHTML = rows.length
+          ? `<p class="rec-sub">${ko ? `${rows.length}개 찾음` : `${rows.length} found`}</p>` + rows.map(i => `<button type="button" class="rec-row" data-rec-pick="${esc(i.id)}"><span><b>${esc(L(i.n))}</b><em>${esc(catLabel(i.c))}</em></span><b>${esc(range(i, pack))}</b></button>`).join("")
+          : `<p class="rec-sub">${ko ? `“${esc(q)}” 품목이 없어요` : `No item matches “${esc(q)}”`}</p><button type="button" class="rec-manual" id="recManual">${ko ? `‘${esc(q)}’로 직접 기록` : `Record “${esc(q)}” as typed`}</button>`;
+        box.querySelectorAll("[data-rec-pick]").forEach(b => b.onclick = () => {
+          const it = pack.items.find(x => x.id === b.dataset.recPick);
+          if (!it) return;
+          st.item = it; st.manual = ""; st.q = "";
+          const s = $("#recSearch"); if (s) s.value = "";
+          paintResults(); selected(); badge();
+          const amt = $("#recAmt"); if (amt) amt.focus({ preventScroll: true });
+        });
+        const man = $("#recManual");
+        if (man) man.onclick = () => {
+          st.item = null; st.manual = q; st.q = "";
+          const s = $("#recSearch"); if (s) s.value = "";
+          paintResults(); selected(); badge();
+          const amt = $("#recAmt"); if (amt) amt.focus({ preventScroll: true });
+        };
+        return;
+      }
+      const recent = receiptRecent();
+      const sug = receiptSuggest(pack, meta.slug, ko);
+      box.innerHTML = `
+        ${recent.length ? `<p class="rec-sub">${ko ? "최근" : "Recent"}</p><div class="rec-chips">${recent.map(r => `<button type="button" class="chip" data-rec-name="${esc(r.name)}" data-rec-id="${esc(r.id || "")}">${esc(r.name)}</button>`).join("")}</div>` : ""}
+        <p class="rec-sub">${ko ? "지금 시간대 자주 찾는 항목" : "Common at this hour"}</p>
+        <div class="rec-chips">${sug.map(i => `<button type="button" class="chip" data-rec-pick="${esc(i.id)}">${esc(L(i.n))}</button>`).join("")}</div>`;
+      box.querySelectorAll("[data-rec-pick]").forEach(b => b.onclick = () => {
+        const it = pack.items.find(x => x.id === b.dataset.recPick); if (!it) return;
+        st.item = it; st.manual = ""; selected(); badge();
+      });
+      box.querySelectorAll("[data-rec-name]").forEach(b => b.onclick = () => {
+        const it = b.dataset.recId ? pack.items.find(x => x.id === b.dataset.recId) : null;
+        if (it) { st.item = it; st.manual = ""; } else { st.item = null; st.manual = b.dataset.recName; }
+        selected(); badge();
+      });
+    };
+    const srch = $("#recSearch");
+    if (srch) srch.oninput = () => { st.q = srch.value; paintResults(); };
+    const clr = $("#recClear");
+    if (clr) clr.onclick = () => { st.q = ""; const s = $("#recSearch"); if (s) { s.value = ""; s.focus(); } paintResults(); };
+    const amt = $("#recAmt");
+    if (amt) amt.addEventListener("input", badge);
+    paintResults(); selected(); badge();
     const make = $("#recMake");
     if (make) make.onclick = async () => {
-      const amt = numVal(($("#recAmt") || {}).value || "");
-      if (!(amt > 0)) { toast(ko ? "금액을 먼저 넣어 주세요" : "Enter the amount first"); return; }
-      const it = pack.items.find(i => i.id === stateR.itemId) || null;
-      const canvas = await buildReceiptCanvas(meta, pack, items.find(i => i.id === stateR.itemId), amt, dt);
+      const a = numVal(($("#recAmt") || {}).value || "");
+      if (!(a > 0)) { toast(ko ? "금액을 먼저 넣어 주세요" : "Enter the amount first"); return; }
+      if (!st.item && !st.manual) { toast(ko ? "무엇에 냈는지 골라 주세요" : "Pick what you paid for"); return; }
+      const it = st.item || { id: "", c: "mart", n: [st.manual, st.manual], s: ["", ""], f: null };
+      const canvas = await buildReceiptCanvas(meta, pack, it, a, dt);
       const out = $("#recOut");
       const url = canvas.toDataURL("image/png");
       out.innerHTML = `<div class="rec-prev"><img src="${url}" alt="${ko ? "영수증 카드 미리보기" : "Receipt card preview"}"></div>
         <div class="rec-acts"><button type="button" class="btn-primary" id="recShare">${ko ? "공유" : "Share"}</button><button type="button" class="btn-ghost" id="recSave">${ko ? "이미지 저장" : "Save image"}</button></div>`;
       const name = `localvible-${meta.slug}-${dt.iso}.png`;
       $("#recSave").onclick = () => saveCanvas(canvas, name);
-      $("#recShare").onclick = () => shareCanvas(canvas, name, ko ? `${L(meta.name)} ${dt.iso} · ${it ? L(it.n) : ""} ${meta.sym}${fmtAmt(amt, pack.cur)}` : "");
+      $("#recShare").onclick = () => shareCanvas(canvas, name, ko ? `${L(meta.name)} ${dt.iso} · ${L(it.n)} ${meta.sym}${fmtAmt(a, pack.cur)}` : "");
+      receiptRemember(st.item || { n: [st.manual, st.manual], id: "" }, a);
       out.scrollIntoView({ block: "nearest", behavior: reduceMotion() ? "auto" : "smooth" });
     };
   }
@@ -9263,7 +10005,7 @@
     }
     x.font = "500 27px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
     x.fillStyle = "#6b6a63";
-    if (it) x.fillText((ko ? "현지 기준 " : "Fair ") + range(it, pack) + (status ? ` · ${status}` : ""), px + 56, py + 400);
+    if (it && it.f) x.fillText((ko ? "현지 기준 " : "Fair ") + range(it, pack) + (status ? ` · ${status}` : ""), px + 56, py + 400);
     // the stamped facts
     let ty = py + 500;
     const line = (k, v) => {
@@ -9323,79 +10065,121 @@
     return c;
   }
 
-  /* ---------- B4: one card to send the group ---------- */
+  /* ---------- B4: one card to send the group (v12.0 builder) ---------- */
+  const BRIEF_MAX = 6;
   async function openTripBrief(slug) {
     const ko = state.lang === "ko";
     const meta = cityMeta(slug) || state.list[0];
     let pack; try { pack = await cityPackOf(meta.slug); } catch (e) { return; }
-    const st = { emg: true, phrase: true, hotel: false };
-    const rows = () => {
-      const out = [];
-      if (meta.airTaxi && meta.airTaxi.f) out.push({ l: ko ? "공항 택시" : "Airport taxi", v: range({ f: meta.airTaxi.f }, pack) });
-      else {
-        const air = (pack.items || []).find(i => /공항 택시 →|airport taxi to/i.test(`${i.n[0]} ${i.n[1] || ""}`))
-          || (pack.items || []).find(i => /공항 택시|airport taxi/i.test(`${i.n[0]} ${i.n[1] || ""}`) && !/심야|할증|surcharge|night/i.test(`${i.n[0]} ${i.n[1] || ""}`))
-          || (pack.items || []).find(i => /공항철도|airport (rail|train|mrt)/i.test(`${i.n[0]} ${i.n[1] || ""}`));
-        if (air) out.push({ l: /철도|rail|train|mrt/i.test(`${air.n[0]} ${air.n[1] || ""}`) ? (ko ? "공항철도" : "Airport rail") : (ko ? "공항 택시" : "Airport taxi"), v: range(air, pack) });
-      }
-      // One label, one number: the card sits next to the hub's 대표 시세, so it has
-      // to pick the same row the hub calls "한 끼 (범위)". The old first-match regex
-      // took "람부뜨리 골목 로컬 한 끼" (฿60–110) while the hub showed 로컬 한 끼
-      // (฿50–90), and the same card then printed "한 끼" over the wrong band.
-      const briefPick = (suf, re, not) => {
-        const items = (pack.items || []).filter(i => i.f && Number(i.f[0]) > 0);
-        const byId = items.find(i => i.id === `${pack.slug}${suf}` || i.id.endsWith(suf));
-        if (byId) return byId;
-        const pool = items.filter(i => (re.test(i.n[0]) || re.test(i.n[1] || "")) && !(not && not.test(`${i.n[0]} ${i.n[1] || ""}`)) && L(i.n).length <= 20);
-        return pool.sort((a, b) => (b.top === 1) - (a.top === 1) || L(a.n).length - L(b.n).length)[0] || null;
-      };
-      const meal = briefPick("-meal", /^(로컬 한 끼|현지 한 끼|한 끼 식사|local meal)$/i);
-      const drink = briefPick("-coffee", /아메리카노|카페 커피|americano|cafe coffee|coffee/i, /아이스크림|ice cream|원두|bean|250\s*g/i);
-      // the row's own name is the honest label: "로컬 한 끼" or "카페 아메리카노"
-      if (meal) out.push({ l: L(meal.n), v: range(meal, pack) });
-      if (drink) out.push({ l: L(drink.n), v: range(drink, pack) });
-      return out;
+    const items = (pack.items || []).filter(i => i.f && Number(i.f[0]) > 0 && L(i.n).length <= 26 && !MULTIPACK_RE.test(`${i.n[0]} ${i.n[1] || ""}`));
+    const bySuf = (suf, re, not) => items.find(i => i.id.endsWith(suf))
+      || items.filter(i => (re.test(i.n[0]) || re.test(i.n[1] || "")) && !(not && not.test(`${i.n[0]} ${i.n[1] || ""}`)))
+        .sort((a, b) => (b.top === 1) - (a.top === 1) || L(a.n).length - L(b.n).length)[0] || null;
+    const AIR = "__air";
+    const airItem = meta.airTaxi && meta.airTaxi.f ? { id: AIR, n: [meta.airTaxi.n ? L(meta.airTaxi.n) : "공항 택시", "Airport taxi"], f: meta.airTaxi.f, c: "taxi", s: ["", ""] } : null;
+    const meal = bySuf("-meal", /^(로컬 한 끼|현지 한 끼|한 끼 식사|local meal)$/i);
+    const coffee = bySuf("-coffee", /아메리카노|카페 커피|americano|cafe coffee|coffee/i, /아이스크림|ice cream|원두|bean|250\s*g/i);
+    const st = {
+      sel: new Set([airItem ? AIR : null, meal ? meal.id : null, coffee ? coffee.id : null].filter(Boolean)),
+      emg: true, phrase: true, hotel: "", hotelOpen: false, q: "",
     };
+    const pool = () => (airItem ? [airItem] : []).concat(items);
+    const findItem = (id) => pool().find(i => i.id === id);
     const phrase = () => {
-      const p = (pack.phr || []).find(x => x.id === "meter") || (pack.phr || [])[0];
+      const wantPh = (pack.fare === "fixed" ? "howmuch" : "meter");
+      const p = (pack.phr || []).find(x => x.id === wantPh) || (pack.phr || [])[0];
       return p ? { loc: p.loc, ko: p.ko || "", kr: p.kr || p.rom || "" } : null;
     };
+    const rows = () => Array.from(st.sel).map(findItem).filter(Boolean).map(it => ({
+      l: L(it.n), v: range(it, pack), h: homeAmtRange(it.f[0], it.f[1], pack.cur), it,
+    }));
     const body = $("#sheetBody");
+    const cardHTML = () => {
+      const rr = rows(), ph = phrase(), emg = emgRows(pack).slice(0, 4);
+      return `<div class="tb-card" id="tbCard">
+        <div class="tb-head"><b>${esc(L(meta.name))}</b><em>${ko ? `데이터 기준 ${updatedTxt()}` : `data ${updatedTxt()}`}</em></div>
+        <div class="tb-rows">${rr.map(r => `<div class="tb-row"><span>${esc(r.l)}</span><b>${esc(r.v)}</b>${r.h ? `<em class="tb-home">${esc(r.h)}</em>` : ""}</div>`).join("")}</div>
+        <p class="tb-tipline">${ko ? "💡 정찰제 아닌 곳은 결제 전에 가격 먼저" : "💡 Where there is no board price, ask first"}</p>
+        ${st.emg ? `<div class="tb-emg">${emg.map(e => `<span><b>${esc(e.n)}</b>${esc(e.t)}</span>`).join("")}</div>` : ""}
+        ${st.phrase && ph ? `<div class="tb-ph"><b>${esc(ph.loc)}</b><em>${esc(ph.kr)}</em><span>${esc(ph.ko)}</span></div>` : ""}
+        ${st.hotel ? `<div class="tb-hotel">🏨 ${esc(st.hotel)}</div>` : ""}
+        ${rr.some(r => r.h) ? `<div class="tb-foot">${ko ? "괄호 안은 내 통화 환산 · 환율 기준 " + updatedTxt() : `Home currency in brackets · rates ${updatedTxt()}`}</div>` : `<div class="tb-foot">${ko ? "참고용 시세 · 현지 조건에 따라 달라질 수 있어요" : "A reference range; conditions vary"}</div>`}
+      </div>`;
+    };
     const paint = () => {
-      const rr = rows(), ph = phrase();
-      const emg = emgRows(pack).slice(0, 4);
       body.innerHTML = `<div class="sheet-head"><span class="sh-ico" style="--ac:#2C6C96"><svg><use href="#i-copy"/></svg></span>
-        <div class="sh-txt"><h2 id="sheetTitle">${ko ? "일행 브리핑 1장" : "One card for your group"}</h2><p>${esc(L(meta.name))} · ${ko ? "단톡방에 바로 보내는 카드" : "send it straight to the chat"}</p></div>
-        <button class="iconbtn" data-close aria-label="close"><svg><use href="#i-close"/></svg></button></div>
-        <div class="tb-card" id="tbCard">
-          <div class="tb-head"><b>${esc(L(meta.name))}</b><em>${ko ? `데이터 기준 ${updatedTxt()}` : `data ${updatedTxt()}`}</em></div>
-          <div class="tb-rows">${rr.map(r => `<div class="tb-row"><span>${esc(r.l)}</span><b>${esc(r.v)}</b></div>`).join("")}</div>
-          ${st.emg ? `<div class="tb-emg">${emg.map(e => `<span><b>${esc(e.n)}</b>${esc(e.t)}</span>`).join("")}</div>` : ""}
-          ${st.phrase && ph ? `<div class="tb-ph"><b>${esc(ph.loc)}</b><em>${esc(ph.kr)}</em><span>${esc(ph.ko)}</span></div>` : ""}
-          ${st.hotel ? `<div class="tb-hotel">${esc(hotelNote(pack) || (ko ? "숙소 메모를 먼저 적어 두세요" : "Add your hotel note first"))}</div>` : ""}
-          <div class="tb-foot">${ko ? "참고용 시세 · 현지 조건에 따라 달라질 수 있어요" : "A reference range; conditions vary"}</div>
+        <div class="sh-txt"><h2 id="sheetTitle">${ko ? "일행 브리핑 1장" : "One card for your group"}</h2><p>${esc(L(meta.name))} · ${ko ? "최대 6개 골라 단톡방에" : "pick up to six"}</p></div>
+        <button class="iconbtn" data-close aria-label="${ko ? "닫기" : "Close"}"><svg><use href="#i-close"/></svg></button></div>
+      <div id="tbCardBox">${cardHTML()}</div>
+      <div class="tb-pick">
+        <div class="tb-pick-h"><b>${ko ? "무엇을 보낼까요?" : "What goes on the card?"}</b><em id="tbCount">${st.sel.size}/${BRIEF_MAX}</em></div>
+        <div class="qj-search tb-search"><svg class="qj-s-ico"><use href="#i-search"/></svg>
+          <input id="tbQ" type="search" autocomplete="off" placeholder="${ko ? "항목 검색 — 택시, 맥주, 마사지…" : "Search an item"}" value="${esc(st.q)}" aria-label="${ko ? "항목 검색" : "Search items"}">
         </div>
-        <div class="tb-togs">
-          <button type="button" class="chip${st.emg ? " on" : ""}" data-tog="emg">${ko ? "응급번호" : "Emergency"}</button>
-          <button type="button" class="chip${st.phrase ? " on" : ""}" data-tog="phrase">${ko ? "현지어 한 줄" : "One phrase"}</button>
-          <button type="button" class="chip${st.hotel ? " on" : ""}" data-tog="hotel">${ko ? "숙소 메모 (기본 꺼짐)" : "Hotel note (off)"}</button>
-        </div>
-        ${st.hotel ? `<p class="tb-warn">${ko ? "숙소 이름·주소가 카드에 담깁니다. 보내는 상대를 확인하세요." : "Your hotel name and address go on the card — check who you send it to."}</p>` : ""}
-        <div class="tb-acts"><button type="button" class="btn-primary" id="tbShare">${ko ? "공유" : "Share"}</button><button type="button" class="btn-ghost" id="tbSave">${ko ? "이미지 저장" : "Save image"}</button></div>`;
+        <div class="tb-chips" id="tbChips"></div>
+      </div>
+      <div class="tb-togs">
+        <button type="button" class="chip${st.emg ? " on" : ""}" data-tog="emg">${ko ? "응급번호" : "Emergency"}</button>
+        <button type="button" class="chip${st.phrase ? " on" : ""}" data-tog="phrase">${ko ? "현지어 한 줄" : "One phrase"}</button>
+        <button type="button" class="chip${st.hotelOpen || st.hotel ? " on" : ""}" data-tog="hotel">${ko ? "+ 숙소 이름·메모" : "+ Hotel name / note"}</button>
+      </div>
+      ${st.hotelOpen ? `<label class="tb-hotel-in"><span>${ko ? "숙소 이름·메모" : "Hotel name / note"}</span><input id="tbHotel" type="text" autocomplete="off" value="${esc(st.hotel)}" placeholder="${ko ? "예: 시암 쪽 호텔, 12층" : "e.g. hotel near Siam, 12F"}"></label>
+        <p class="tb-warn">${ko ? "숙소 이름·주소가 카드에 담깁니다. 보내는 상대를 확인하세요." : "Your hotel note goes on the card — check who you send it to."}</p>` : ""}
+      <div class="tb-acts"><button type="button" class="btn-primary" id="tbShare">${ko ? "공유" : "Share"}</button><button type="button" class="btn-ghost" id="tbSave">${ko ? "이미지 저장" : "Save image"}</button></div>`;
       body.querySelectorAll("[data-close]").forEach(b => b.onclick = closeSheet);
-      body.querySelectorAll("[data-tog]").forEach(b => b.onclick = () => { const k = b.dataset.tog; st[k] = !st[k]; paint(); });
+      paintChips();
+      const q = $("#tbQ");
+      if (q) q.oninput = () => { st.q = q.value; paintChips(); };
+      body.querySelectorAll("[data-tog]").forEach(b => b.onclick = () => {
+        const k = b.dataset.tog;
+        if (k === "hotel") st.hotelOpen = !st.hotelOpen; else st[k] = !st[k];
+        paint();
+        if (k === "hotel" && st.hotelOpen) { const hi = $("#tbHotel"); if (hi) hi.focus(); }
+      });
+      const hi = $("#tbHotel");
+      if (hi) hi.oninput = () => { st.hotel = hi.value; const box = $("#tbCardBox"); if (box) box.innerHTML = cardHTML(); };
       const build = () => buildBriefCanvas(meta, pack, rows(), st, phrase());
       const sh = $("#tbShare");
-      if (sh) sh.onclick = async () => { const cv = await build(); shareCanvas(cv, `localvible-${meta.slug}-brief.png`, ko ? `${L(meta.name)} 정상가 3개` : ""); };
+      if (sh) sh.onclick = async () => { const cv = await build(); shareCanvas(cv, `localvible-${meta.slug}-brief.png`, ko ? `${L(meta.name)} 정상가 ${rows().length}개` : ""); };
       const sv = $("#tbSave");
       if (sv) sv.onclick = async () => { const cv = await build(); saveCanvas(cv, `localvible-${meta.slug}-brief.png`); };
+    };
+    const paintChips = () => {
+      const box = $("#tbChips"); if (!box) return;
+      const cnt = $("#tbCount"); if (cnt) cnt.textContent = `${st.sel.size}/${BRIEF_MAX}`;
+      const q = st.q.trim();
+      let list;
+      if (q) {
+        const idx = qjIndex(pack);
+        list = qjSearch(idx, q, pack).map(x => x.it).filter(it => it.f && Number(it.f[0]) > 0 && !MULTIPACK_RE.test(`${it.n[0]} ${it.n[1] || ""}`));
+      } else {
+        const sel = Array.from(st.sel).map(findItem).filter(Boolean);
+        const rest = items.filter(i => !st.sel.has(i.id)).sort((a, b) => (b.top === 1) - (a.top === 1));
+        list = sel.concat(rest).slice(0, 30);
+      }
+      box.innerHTML = list.length ? list.map(it => {
+        const on = st.sel.has(it.id);
+        const full = st.sel.size >= BRIEF_MAX && !on;
+        return `<button type="button" class="tb-chip${on ? " on" : ""}" data-tb-item="${esc(it.id)}" aria-pressed="${on}"${full ? " disabled" : ""}>
+          <span>${esc(L(it.n))}</span><b>${esc(range(it, pack))}</b></button>`;
+      }).join("") : `<p class="cmp-note">${ko ? "이 도시 시세에 없는 항목이에요. 다른 말로 찾아보세요." : "No item matches."}</p>`;
+      box.querySelectorAll("[data-tb-item]").forEach(b => b.onclick = () => {
+        const id = b.dataset.tbItem;
+        if (st.sel.has(id)) st.sel.delete(id);
+        else {
+          if (st.sel.size >= BRIEF_MAX) { toast(ko ? `최대 ${BRIEF_MAX}개까지 고를 수 있어요` : `Up to ${BRIEF_MAX} items`); return; }
+          st.sel.add(id);
+        }
+        const box2 = $("#tbCardBox"); if (box2) box2.innerHTML = cardHTML();
+        paintChips();
+      });
     };
     paint();
     openSheet();
   }
   async function buildBriefCanvas(meta, pack, rows, st, phrase) {
     const ko = state.lang === "ko";
-    const W = 1080, H = 1350;
+    const W = 1080, H = 1560;
     const c = document.createElement("canvas"); c.width = W; c.height = H;
     const x = c.getContext("2d");
     x.fillStyle = "#0c0f14"; x.fillRect(0, 0, W, H);
@@ -9411,41 +10195,51 @@
     x.font = "500 28px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
     x.fillStyle = "rgba(255,255,255,0.72)";
     x.fillText(ko ? `LocalVible · 데이터 기준 ${updatedTxt()}` : `LocalVible · data ${updatedTxt()}`, 80, 206);
-    let y = 320;
+    let y = 300;
     rows.forEach(r => {
       x.fillStyle = "rgba(255,255,255,0.7)";
-      x.font = "500 32px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
-      x.fillText(r.l, 80, y);
+      x.font = "500 30px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+      x.fillText(String(r.l).slice(0, 26), 80, y);
       x.fillStyle = "#fff";
-      x.font = "700 52px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+      x.font = "700 44px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
       x.textAlign = "right"; x.fillText(r.v, W - 80, y); x.textAlign = "left";
-      y += 92;
+      if (r.h) {
+        x.fillStyle = "rgba(255,255,255,0.62)";
+        x.font = "500 26px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+        x.textAlign = "right"; x.fillText(r.h, W - 80, y + 36); x.textAlign = "left";
+      }
+      y += r.h ? 104 : 84;
     });
     if (st.emg) {
       const emg = emgRows(pack).slice(0, 4);
-      y += 10;
-      const boxH = 90 + Math.ceil(emg.length / 2) * 52;
-      x.fillStyle = "rgba(255,255,255,0.16)"; canvasRound(x, 72, y - 44, W - 144, boxH, 18); x.fill();
+      y += 12;
+      const boxH = 78 + Math.ceil(emg.length / 2) * 50;
+      x.fillStyle = "rgba(255,255,255,0.16)"; canvasRound(x, 72, y - 40, W - 144, boxH, 18); x.fill();
       emg.forEach((e, i) => {
         const col = i % 2, row0 = Math.floor(i / 2);
-        const bx = 100 + col * 450, byy = y + row0 * 52;
+        const bx = 100 + col * 450, byy = y + row0 * 50;
         x.fillStyle = "#fff";
-        x.font = "700 32px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+        x.font = "700 30px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
         x.textAlign = "left"; x.fillText(String(e.n), bx, byy);
         x.fillStyle = "rgba(255,255,255,0.75)";
-        x.font = "500 24px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+        x.font = "500 23px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
         x.fillText(String(e.t).slice(0, 10), bx + 96, byy);
       });
-      y += boxH + 70;
+      y += boxH + 56;
+    }
+    if (st.hotel) {
+      x.fillStyle = "rgba(255,255,255,0.9)";
+      x.font = "600 30px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+      x.fillText("🏨 " + String(st.hotel).slice(0, 40), 80, y + 10);
+      y += 66;
     }
     if (st.phrase && phrase) {
       x.fillStyle = "#fff";
-      x.font = "600 44px 'Apple SD Gothic Neo','Noto Sans KR','Noto Sans Thai',system-ui,sans-serif";
-      x.fillText(String(phrase.loc).slice(0, 30), 80, y + 40);
+      x.font = "600 40px 'Apple SD Gothic Neo','Noto Sans KR','Noto Sans Thai',system-ui,sans-serif";
+      x.fillText(String(phrase.loc).slice(0, 30), 80, y + 30);
       x.fillStyle = "rgba(255,255,255,0.7)";
-      x.font = "500 26px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
-      x.fillText(`${phrase.kr || ""} · ${phrase.ko || ""}`, 80, y + 82);
-      y += 150;
+      x.font = "500 25px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";
+      x.fillText(`${phrase.kr || ""} · ${phrase.ko || ""}`, 80, y + 70);
     }
     x.fillStyle = "rgba(255,255,255,0.55)";
     x.font = "500 26px 'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif";

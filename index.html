@@ -28,7 +28,7 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" onerror="this.onerror=null;this.href='vendor/leaflet/leaflet.css'">
-<link rel="stylesheet" href="styles.css?v=11.9.0">
+<link rel="stylesheet" href="styles.css?v=12.0.0">
 </head>
 <body>
 
@@ -143,10 +143,12 @@
 
     <section class="home-local" id="homeLocal" hidden></section>
 
+    <section class="home-vibe" id="homeVibe" hidden></section>
+
     <section class="picker">
       <div class="picker-head">
         <div class="picker-title"><h2 id="pickTitle">어디로 가세요?</h2><p id="pickSub">도시를 고르면 한 끼·커피·택시 시세부터 보여드립니다</p></div>
-        <button class="linkbtn" id="allCitiesBtn">도시 전체 28<svg><use href="#i-chev"/></svg></button>
+        <button class="linkbtn" id="allCitiesBtn">도시 전체 53<svg><use href="#i-chev"/></svg></button>
       </div>
       <div class="chips scroll-lg" id="mapRegions"></div>
       <div class="city-grid" id="cityGrid"></div>
@@ -155,8 +157,6 @@
     </section>
 
     <section class="home-guide" id="homeGuide" hidden></section>
-
-    <section class="home-vibe" id="homeVibe" hidden></section>
   </section>
 
   <!-- CITY HUB -->
@@ -199,6 +199,7 @@
       <p class="pagelead" data-ko="도착 직후부터 결제까지, 이 도시에서 필요한 것만" data-en="From landing to paying — only what this city needs">도착 직후부터 결제까지, 이 도시에서 필요한 것만</p>
       <button type="button" class="ctx-city" id="tipsCtx" hidden></button>
     </div>
+    <div class="tip-segs" id="tipSegs"></div>
     <div class="chips scroll-lg chapchips" id="tipChips"></div>
     <div id="tipBody"></div>
   </section>
@@ -306,10 +307,10 @@
 
 <div class="toast" id="toast" hidden></div>
 
-<script src="data.js?v=11.9.0"></script>
+<script src="data.js?v=12.0.0"></script>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-<script src="map.js?v=11.9.0"></script>
-<script src="store.js?v=11.9.0"></script>
-<script src="app.js?v=11.9.0"></script>
+<script src="map.js?v=12.0.0"></script>
+<script src="store.js?v=12.0.0"></script>
+<script src="app.js?v=12.0.0"></script>
 </body>
 </html>

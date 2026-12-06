@@ -22,8 +22,8 @@ The app draws these when they exist and falls back cleanly when they do not. All
 - Root trust pages `about.html` · `contact.html` · `privacy.html` · `terms.html` are hand-written (not generated); `build.py → page_shell` links them from every static page and the app footer links them too.
 
 ## v11.2 data (2026-12-04, local only) — spot photos and long copy
-- `spots.json` now carries 1,223 pins across the 53 cities (ten launch cities 34–39 each, the other 43 cities 20–21 each). Built on top of v11 by `_build/v11_2/city_01…city_17_*.py` through `_build/v11_2/expand_lib.py` (geocoded with Nominatim, cache `_build/v11_2/geo.json`).
-- `spots[].img` — `img/spots/{spot-id}.jpg`, 560 px wide, JPEG q72 (about 45 KB each). `spots[].img_c = [author, licence, commonsPageUrl]` prints the CC credit under the hero photo. 1,109 of 1,223 spots carry a photo (90.7%); the rest show the category banner — no photo beats a wrong one.
+- `spots.json` now carries 2,094 pins across the 53 cities (ten launch cities 34–39 each, the other 43 cities 20–21 each). Built on top of v11 by `_build/v11_2/city_01…city_17_*.py` through `_build/v11_2/expand_lib.py` (geocoded with Nominatim, cache `_build/v11_2/geo.json`).
+- `spots[].img` — `img/spots/{spot-id}.jpg`, 560 px wide, JPEG q72 (about 45 KB each). `spots[].img_c = [author, licence, commonsPageUrl]` prints the CC credit under the hero photo. 1,109 of 2,094 spots carry a photo (53.0%) — the 871 v12 spots are photo-less until a photo pass runs; the rest show the category banner — no photo beats a wrong one.
 - `spots[].detail = [ko, en]` — the 3–5 sentence description shown in the spot sheet ("이곳은"). Every spot has one. `spots[].bk = [ko, en]` is the optional "best time" line printed under it.
 - Photo sources are Wikipedia `pageimages` (article matched to the pin, coordinates within 8 km) with a Commons file search fallback; maps, flags, logos, SVG, coats of arms, diagrams, satellite images, paintings and portraits are vetoed in `_build/v11_2/fetch_spot_photos.py → bad_file`. Every download was eyeballed on contact sheets (`_build/v11_2/sheets/`); wrong matches were either re-picked (`fix_photos.py`, `fix_title.py`) or deleted.
 - `data/img-credits.json → spots{spot-id: {file, page, author, license, title}}` holds the credit for every image beside the existing `cities{}` / `items{}` maps.
@@ -220,3 +220,22 @@ From `_research/v119-multi-ai-review-2026-12-07.md`. Copy and markup only; no da
   loop drops whole words until the row fits two lines; `.hg-t em` loses `-webkit-line-clamp`.
 - **Hub rhythm** — a closed slot no longer repeats its own state word: the pill says `닫힘`, the message
   says `다음 06:00 아침 국수`.
+
+
+## v12.0 data (2026-12-07) — LocalVibe 240, phrases 762, packing 684, spots 2,094
+
+- `data/spots.json` — merged the 871-place expansion into the 1,223 pins → **2,094** across 53
+  cities. Ids, area codes and Korean names were checked for duplicates before the merge; the
+  expansion's own `dropped` list (97 duplicate / geo-miss rows) stayed out. New rows have
+  `img: null` and keep the research trail in `_meta`.
+- `data/localvibe.json` — **240 cards / 53 cities** (4–5 each). Per card: `slot` (아침·낮·노을·밤·심야),
+  `area` (free prose) + `areaId` (only when the prose really matched a `spots.json` area), `title`
+  [ko,en], `word`, `pron`, `routine`, `trap` vs `local`, `type`. Loaded lazily by the home/hub/tips
+  LocalVibe screens; not part of the first bundle.
+- `data/phrases.json` — **762 entries**: 25 language packs (`greetings` 4 · `numbers` 7 ·
+  `ordering` 5 · `slang`) + 53 cities (`local_slang` 4–5, `numberTip`). `langs[code].name` carries
+  the language label. TTS uses a BCP-47 map in `app.js` (`PACK_LANG`).
+- `data/packing.json` — **684 items / 53 cities**, `tier: essential (266) | recommended (418)`,
+  with `why` (ko) and `why_en` where the source had it. Ticks are stored per city
+  (`pk:<slug>:<id>`) in the same `chk` prefs bucket as the country checklist.
+- Runtime version: `sw.js` `lb-v12-0`, `index.html` `?v=12.0.0`, `app.js` `VER = "12.0"`.
