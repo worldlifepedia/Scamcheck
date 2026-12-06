@@ -11189,10 +11189,14 @@
         set("fxFeel", homeLabel(homeVal));
         set("fxFeelNote", ko ? "같은 도시예요" : "same city");
       } else if (a && hBm > 0 && cBm > 0) {
-        set("fxFeel", homeLabel(homeVal * (hBm / cBm)));
+        // both Big Macs read in the home currency before dividing: 5,700 KRW over
+        // 135 THB is not a ratio until the baht is turned into won
+        const cBmHome = conv(cBm, meta.cur, h.cur);
+        set("fxFeel", homeLabel(homeVal * (hBm / cBmHome)));
         set("fxFeelNote", ko ? "빅맥값 기준 · 내 동네 물가로" : "at home Big Mac prices");
       } else if (a && hb && cb && hb.meal_local > 0 && cb.meal_local > 0) {
-        set("fxFeel", homeLabel(homeVal * (hb.meal_local / cb.meal_local)));
+        const cMealHome = conv(cb.meal_local, meta.cur, h.cur);
+        set("fxFeel", homeLabel(homeVal * (hb.meal_local / cMealHome)));
         set("fxFeelNote", ko ? "밥값 기준 · 내 동네 물가로" : "at home meal prices");
       } else {
         set("fxFeel", a ? homeLabel(homeVal) : "—");
